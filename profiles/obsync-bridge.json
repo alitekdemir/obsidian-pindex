@@ -1,0 +1,74 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Pull pending article links on demand",
+  "Convert articles into Markdown notes with YAML frontmatter",
+  "Download images locally for offline use",
+  "Sort notes into folders by account or keyword rules",
+  "Re-organize previously imported notes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a vault or file sync tool; it manually pulls article links into Markdown notes and does not synchronize across devices.",
+ "extras": "Freemium service with a free daily sync quota; paid plans or invite codes raise it. Manual sync only, with no background polling or telemetry. On desktop it reads Obsidian's obsidian.json to list registered vaults for the target-vault selector; mobile always writes to the current vault. See PRIVACY.md for data handling.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Obsidian has no built-in way to save article links collected in a WeChat Mini Program as offline Markdown notes with their images.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "7e12f5c26c2dcbd81e2f41c59271466631beaa3e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Pair with the companion WeChat Mini Program by entering a short pairing code.",
+   "plugin": "WeChat Mini Program",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Built on the Obsidian sample plugin (0BSD, Dynalist Inc.).",
+   "plugin": "Obsidian sample plugin",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "WeChat account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "SyncBridge service",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "SyncBridge paid plan (higher quota)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Tool that pulls article links from a WeChat Mini Program and archives them as Markdown notes with local images and YAML frontmatter.",
+ "tags": [
+  "wechat",
+  "web-clipper",
+  "archiving",
+  "read-later",
+  "yaml"
+ ],
+ "textHash": "e03aea63c6038ef54612ba9593aaa7fd38246a1a"
+}

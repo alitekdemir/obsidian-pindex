@@ -1,0 +1,105 @@
+{
+ "also": [
+  "integrations",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Play linked or local videos in a separate pane",
+  "Convert Bilibili, Douyin, article, cloud-drive, and web links into notes",
+  "Generate timestamps, transcripts, summaries, translations, and OCR",
+  "Sync Douyin and Bilibili favorites into notes",
+  "Render PDFs and split epub, txt, or md books into chapter notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer",
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a video editor; it plays linked or local videos and creates timestamped notes from them.",
+ "extras": "Desktop-only; uses Electron child_process and a local 127.0.0.1 media proxy; PDF book splitting is not implemented and cloud-drive links only extract metadata.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "video",
+ "problem": "Obsidian lacks a built-in way to play linked or local videos beside notes and convert them into timestamped, transcribed, summarized notes.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "975bf5f68ea67879cf6b7ccd50f75b8b02566cd1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "思路参考了： - aidenlx/media-extended —— 媒体播放 + 时间戳笔记的产品形态",
+   "plugin": "aidenlx/media-extended",
+   "type": "inspired"
+  },
+  {
+   "evidence": "larryxu001/video-transcript-obsidian-fetch —— 字幕优先、无字幕再转写的取舍",
+   "plugin": "larryxu001/video-transcript-obsidian-fetch",
+   "type": "inspired"
+  },
+  {
+   "evidence": "vancoder4-cyber/anycontent-obsidian-importer —— 多平台链接统一成 Markdown 的思路",
+   "plugin": "vancoder4-cyber/anycontent-obsidian-importer",
+   "type": "inspired"
+  },
+  {
+   "evidence": "DiTingAI/obsidian-aiditing —— B站 时间戳跳转的写法",
+   "plugin": "DiTingAI/obsidian-aiditing",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Web Clipper 兼容 | 沿用 source/created/tags: clippings",
+   "plugin": "Web Clipper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "设置里开「使用 magpie 路由」，走本机网关，无需 API Key",
+   "plugin": "magpie",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python 3.9+ with faster-whisper and opencc",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "yt-dlp",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible model API or local magpie gateway",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Bilibili or Douyin account for favorites and login",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Video note studio that plays linked or local videos in a separate pane and turns them into timestamped notes with transcripts, summaries, and favorites import.",
+ "tags": [
+  "bilibili",
+  "timestamps",
+  "transcription",
+  "whisper",
+  "summarization",
+  "translation",
+  "epub"
+ ],
+ "textHash": "a47561e34525cc17794979a7ee46c0c066644d75"
+}

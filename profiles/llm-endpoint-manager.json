@@ -1,0 +1,98 @@
+{
+ "also": [
+  "integrations",
+  "developers"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Store LLM endpoint configurations",
+  "Keep API tokens in Obsidian's keychain",
+  "Check endpoint reachability and detect backends",
+  "List models and set model families or aliases",
+  "Share endpoints with other plugins through an API"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "All configuration is in Settings; there are no commands or ribbon icon. Any installed plugin can call resolve(\"chat\") and receive an endpoint with its token; caller names are self-declared.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To avoid entering the same server address and API token for every plugin that talks to a language model.",
+ "primary": "ai",
+ "problem": "Plugins that talk to language models each ask for the same server address and API token, so users repeat the same setup.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "dbe8998d04c84cc0527d043e32204cc25846abb6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Open WebUI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a preset adds the Claude API as an endpoint of its own kind",
+   "plugin": "Anthropic Claude API",
+   "type": "integrates"
+  },
+  {
+   "evidence": "lingotuner (since 0.10.0) and Koda (since 0.28.0) can use it already",
+   "plugin": "lingotuner",
+   "type": "integrates"
+  },
+  {
+   "evidence": "lingotuner (since 0.10.0) and Koda (since 0.28.0) can use it already",
+   "plugin": "Koda",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "A reachable model server (e.g. LM Studio or Ollama)",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "At least one plugin that uses the API",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "API token for hosted or Anthropic endpoints",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Central registry for LLM endpoints that stores URLs, models, capabilities and API tokens in Obsidian's keychain and shares them with other plugins.",
+ "tags": [
+  "llm",
+  "api-key",
+  "byok",
+  "local-llm",
+  "ollama",
+  "lm-studio",
+  "openai-compatible",
+  "secret-storage"
+ ],
+ "textHash": "3baa8db99625ac2bbaafb0597ed92fb0780b1c61"
+}

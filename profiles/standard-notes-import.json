@@ -1,0 +1,67 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import decrypted Standard Notes JSON or text backups",
+  "Join tag records to notes and write Obsidian tags",
+  "Store source UUID, title, tags and date strings in properties",
+  "Report skipped records, path conflicts and write errors",
+  "Save per-tag destination folder rules and preview changed records (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Free import has no note count limit; Pro features (per-tag destination rules, change preview) need a GitHub Sponsors sponsorship of theluckystrike. The plugin adds a What's new tab promoting other NoteMods plugins and Zovo Chat, and makes no network requests until GitHub sign-in.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Standard Notes backups store notes and tags as separate JSON records, so moving them into Obsidian by hand loses tag links, original titles and source dates.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "b1a11f2f387143970d2d81bd5f51bb0ec6b8239b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Move a decrypted Standard Notes JSON backup into your vault.",
+   "plugin": "Standard Notes",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Standard Notes",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "NoteMods Pro",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Importer that turns a decrypted Standard Notes JSON backup into Markdown notes, keeping source tags, titles and dates in properties.",
+ "tags": [
+  "migration",
+  "plain-text",
+  "zip"
+ ],
+ "textHash": "8b71eb84b34ae8a14f6747d0922706e84aaa19b2"
+}

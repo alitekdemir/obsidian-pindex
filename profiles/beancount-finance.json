@@ -1,0 +1,80 @@
+{
+ "also": [
+  "integrations",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show dashboard tabs for overview, transactions, journal, accounts, income statement and commodities via live BQL",
+  "Add transactions, balance assertions and notes through a modal",
+  "Import bank CSV exports with column mapping and row review",
+  "Schedule recurring transactions and insert, skip or hold each occurrence",
+  "Edit .beancount files with syntax highlighting, diagnostics and autocompletion"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; the main ledger and included files must live inside the vault; full usage guides are on an external documentation portal; bank statement import is marked experimental.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "finance",
+ "problem": "Plain-text Beancount ledgers have no visual overview or guided entry inside Obsidian, so balances, reports and new transactions must be handled by hand or in separate tools.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "93c48b7a985f8ba0e0bf04fac483051a39ec65cf",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin integrates with your existing Beancount setup",
+   "plugin": "Beancount",
+   "type": "integrates"
+  },
+  {
+   "evidence": "bean-price (optional): For automatic commodity price fetching",
+   "plugin": "bean-price",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python 3.8+",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Beancount v3+",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "bean-query (beanquery)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "bean-price (beanprice)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 3
+ },
+ "summary": "Beancount dashboard for Obsidian that runs local BQL queries and adds transaction entry, bank CSV import, recurring schedules and a .beancount file editor.",
+ "tags": [
+  "query-language",
+  "plain-text",
+  "python",
+  "budgeting",
+  "scheduling"
+ ],
+ "textHash": "12bad1c5929bfa7c3218f625511f9eb60a738f7a"
+}

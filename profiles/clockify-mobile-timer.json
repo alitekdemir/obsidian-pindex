@@ -1,0 +1,80 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Start and stop Clockify timers",
+  "Switch between running timers",
+  "Show running timer and today's total",
+  "Start timers from task lines",
+  "Display timer panel and status bar"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Core features are free; Pro features require GitHub Sponsors sponsorship ($9/month or $29 once) and unlock project/tag pickers, reports, entry editing/deletion, and offline queue.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to start, stop or view a Clockify timer from a note.",
+ "profiledAt": "2026-12-04",
+ "provider": "Nvidia",
+ "readmeHash": "623ba49245bf3ecb8749e2fc6d4a62c3e9c09b55",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Mobile Timer for Clockify starts, stops and switches your Clockify timer from a note.",
+   "plugin": "Clockify",
+   "type": "integrates"
+  },
+  {
+   "evidence": "without list and checkbox marks, link brackets, block ids and Tasks plugin dates",
+   "plugin": "Tasks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Clockify",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Clockify API key",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Timer controller that starts, stops and switches Clockify timers from Obsidian notes and shows the running timer and today's total.",
+ "tags": [
+  "time-tracking",
+  "github",
+  "api-key",
+  "secret-storage",
+  "offline",
+  "tasks-plugin"
+ ],
+ "textHash": "f68c1359ebbcff2feaff4953293e5a6a66127cc1"
+}

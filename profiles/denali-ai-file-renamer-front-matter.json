@@ -1,0 +1,70 @@
+{
+ "also": [
+  "ai",
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate filenames from Markdown content using AI",
+  "Rename selected notes or files automatically",
+  "Review and undo renames manually",
+  "Manage Constance account and credit balance"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires a Constance account; offers a free allowance and paid credit purchases via Paddle. Sends selected note input to the AI service and diagnostic/error reports to Datadog.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Manually naming Markdown notes based on their content is repetitive and inconsistent.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "589419162036b77841281c9f6abce613f956295f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Authentication, current offers, free allowance, purchased balance and payment confirmation use the Constance v2 service",
+   "plugin": "Constance v2 service",
+   "type": "integrates"
+  },
+  {
+   "evidence": "New purchases use Paddle and USD.",
+   "plugin": "Paddle",
+   "type": "integrates"
+  },
+  {
+   "evidence": "plugin error reports sent to Datadog.",
+   "plugin": "Datadog",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Constance",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "AI-powered file renamer that generates filenames from Markdown note content and renames files automatically or after manual review.",
+ "tags": [
+  "filenames",
+  "rename",
+  "llm",
+  "freemium"
+ ],
+ "textHash": "bf1108b66a91b4662d89d4f5116381e0bae7f0e6"
+}

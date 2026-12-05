@@ -1,0 +1,70 @@
+{
+ "also": [
+  "visualization",
+  "tasks"
+ ],
+ "audience": [
+  "cyclists"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Fit parts to a clickable bike diagram",
+  "Track wear by distance and calendar",
+  "Flag service as worn, due, or overdue",
+  "Manage spares stock and waiting bikes",
+  "Assign rides to a bike"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Not yet in the community plugin store; install via BRAT or by copying main.js, manifest.json and styles.css into the plugin folder. Cycling/Bike and Cycling/Part tags must be siblings, not nested, or every part reads as a bike.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "Keeping a bicycle maintenance log of parts, wear, and service intervals tied to distance ridden is awkward in a plain vault with no dedicated structure.",
+ "profiledAt": "2026-12-01",
+ "provider": "Baidu",
+ "readmeHash": "dae75c35eaf797d100f1ba8076aefc863ca4a6ee",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "existing garmin-sync activity notes",
+   "plugin": "garmin-sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "in any Dataview FROM #Bike alike",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the same shape Brewin LAN uses for Network/Device and Network/VLAN",
+   "plugin": "Brewin LAN",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "garmin-sync",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "A bicycle workshop plugin that fits part notes to a clickable bike diagram, tracks wear and service by distance ridden, and manages spares stock.",
+ "tags": [
+  "inventory",
+  "color-coding",
+  "due-dates"
+ ],
+ "textHash": "c528163ed0138b623c4f889184d4e7cf8f5c0ae9"
+}

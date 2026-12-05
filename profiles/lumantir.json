@@ -1,0 +1,64 @@
+{
+ "also": [
+  "dates"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert today's briefing at cursor",
+  "Add briefing to today's daily note",
+  "Fetch world risk and market data over HTTPS",
+  "Prevent duplicate briefings in daily notes",
+  "Run briefing on Obsidian startup"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Each briefing consumes 4 daily requests; the entry plan allows 50 per day and 5 per minute. New daily notes are created empty without templates.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian daily notes lack an automated global risk, conflict, and market briefing.",
+ "profiledAt": "2026-12-05",
+ "provider": "Nvidia",
+ "readmeHash": "ef182320c351a071c4f580d680d8d0e8814295e8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Used only when the core Daily notes plugin is off; notes are named YYYY-MM-DD.md.",
+   "plugin": "core Daily notes plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Copy your lum_... key from lumantir.com/en/agente.",
+   "plugin": "lumantir.com",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Lumantir API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "World briefing plugin that inserts a daily geopolitical and market risk summary into Obsidian daily notes.",
+ "tags": [
+  "daily-notes",
+  "api-key",
+  "callouts"
+ ],
+ "textHash": "e9a6326e259da270861d5a45be8fc1cd07c29db9"
+}

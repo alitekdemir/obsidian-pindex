@@ -1,0 +1,81 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Analyze dated notes for mood, energy, connection, and intensity scores",
+  "Chart mood trends over selectable date ranges",
+  "Generate and preserve monthly summary notes",
+  "Run optional cloud analysis via a chosen API provider"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Does not record mood on its own; it analyzes your existing dated notes into a dashboard.",
+ "extras": "Desktop only (Obsidian 1.5.0+; 1.11.4+ to save API keys in secret storage). Local offline analysis needs no key; cloud analysis is off by default and must be enabled per provider. MIT licensed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian has no built-in way to track or visualize mood trends across the dated journal notes you already write.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "86efc33e588dd072a1b9154b6678804cadb32c14",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Groq | openai/gpt-oss-20b | GROQ_API_KEY",
+   "plugin": "Groq",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI | gpt-5.4-mini | OPENAI_API_KEY",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Anthropic Claude | claude-haiku-5-5 | ANTHROPIC_API_KEY",
+   "plugin": "Anthropic Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google Gemini | gemini-3.5-flash-lite | GEMINI_API_KEY",
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "DeepSeek | deepseek-flash | DEEPSEEK_API_KEY",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Cloud provider API key (Groq, OpenAI, Anthropic Claude, Google Gemini, or DeepSeek)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Local-first mood history dashboard that turns dated Markdown notes into trend charts, with optional cloud analysis.",
+ "tags": [
+  "mood-tracking",
+  "journaling",
+  "local-first",
+  "groq",
+  "openai",
+  "claude",
+  "gemini",
+  "deepseek"
+ ],
+ "textHash": "94630b4ac24f080b7e770466e477d3a9c25e5e28"
+}

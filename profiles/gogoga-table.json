@@ -1,0 +1,68 @@
+{
+ "also": [
+  "formatting"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Edit Markdown table cells",
+  "Resize table columns",
+  "Color table cells",
+  "Merge table cells",
+  "Calculate table column formulas"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Encrypted columns use a master password and store ciphertext in HTML comments; diagnostics are stored outside the vault.",
+ "intent": "improve",
+ "intentEvidence": "Enhance Markdown tables (on by default): turn off to go back to Obsidian's own tables.",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "tables",
+ "problem": "Obsidian's native Markdown tables are hard to edit visually, resize, color, or format without leaving plain text.",
+ "profiledAt": "2026-12-04",
+ "provider": "Nvidia",
+ "readmeHash": "825605f45d7dceaae51dfd97fbd843e6b587d9a7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the same format as Meld Encrypt's inline encryption, so either can decrypt it",
+   "plugin": "Meld Encrypt",
+   "type": "integrates"
+  },
+  {
+   "evidence": "exporting a note to an image with the Export Image plugin",
+   "plugin": "Export Image",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Items other plugins add to the right-click menu (such as adjustable-media's \"Wrap in a layout\")",
+   "plugin": "adjustable-media",
+   "type": "integrates"
+  },
+  {
+   "evidence": "gogoga Mind Map and gogoga Table share the same records and switches.",
+   "plugin": "gogoga Mind Map",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Notion-style table editor for Markdown: click cells to edit, resize columns, color cells, while keeping files as plain Markdown tables.",
+ "tags": [
+  "notion",
+  "feishu",
+  "spreadsheet"
+ ],
+ "textHash": "fced31f119f45f0925366c7e4d4e6df257b41850"
+}

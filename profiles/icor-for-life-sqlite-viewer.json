@@ -1,0 +1,59 @@
+{
+ "also": [
+  "charts"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open .db and .sqlite files from the vault",
+  "Browse tables and rows with sorting and filtering",
+  "Run custom SQL queries",
+  "Chart query results",
+  "Save charts as dashboards that reopen"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Beta release. Read-only by design; never writes to databases and makes no network connection. On mobile it reads a synced cache instead of the whole database. Part of the ICOR for Life suite, but each plugin works on its own.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Notes are for knowledge while millions of rows are data, so the author wanted the query to come to the vault instead of dragging the data out of it.",
+ "primary": "data",
+ "problem": "Large data sets such as health archives or analytics logs belong in the vault but cannot be read or queried from Obsidian, and they do not fit in Markdown notes.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "58ca661751b8d2462391b50f76d1b6b75ac281c4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "starts the sqlite3 tool once per query",
+   "plugin": "sqlite3",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "sqlite3",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Read-only viewer for SQLite files stored in a vault that browses tables, runs SQL queries and saves chart dashboards.",
+ "tags": [
+  "sqlite",
+  "sql",
+  "dashboard",
+  "read-only",
+  "local-first"
+ ],
+ "textHash": "7974cab8e7191a66636f40da80adc05fec3e5d0f"
+}

@@ -1,0 +1,87 @@
+{
+ "also": [
+  "images",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate images with built-in SD-Turbo or SDXL-Turbo models",
+  "Connect to local A1111-compatible image servers",
+  "Run ComfyUI workflows for generation, editing, and upscaling",
+  "Save images as attachments or notes with generation details",
+  "Browse and reuse past generation recipes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "No telemetry; model files are stored in Obsidian's profile Cache API outside the vault; the built-in engine needs WebGPU with shader-f16; mobile use is only through Image Playground and Apple Shortcuts.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in image generation, and cloud tools require accounts and send prompts off-device.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "d893a0e4cd8f31928f2dd13f401ad83f51820265",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "a local image server you run yourself — Draw Things, AUTOMATIC1111, Forge, or SD.Next over their shared A1111-compatible HTTP API",
+   "plugin": "Draw Things",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a local image server you run yourself — Draw Things, AUTOMATIC1111, Forge, or SD.Next over their shared A1111-compatible HTTP API",
+   "plugin": "AUTOMATIC1111",
+   "type": "integrates"
+  },
+  {
+   "evidence": "point it at your own running ComfyUI server and a vault folder of workflows",
+   "plugin": "ComfyUI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Runs entirely on-device through Apple's Image Playground via a Shortcut you install once",
+   "plugin": "Image Playground",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Both come from this plugin's model repository on Hugging Face",
+   "plugin": "Hugging Face",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Draw Things, AUTOMATIC1111, Forge, SD.Next, or ComfyUI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Apple Shortcuts",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Obsidian plugin that generates images locally using a built-in WebGPU model, a local A1111-compatible server, ComfyUI workflows, or Apple's Image Playground.",
+ "tags": [
+  "image-generation",
+  "local-first",
+  "privacy",
+  "offline",
+  "prompts",
+  "apple-shortcuts",
+  "ios"
+ ],
+ "textHash": "31132a22e7dcfe96331e39c5fadca0f5599fdc5a"
+}

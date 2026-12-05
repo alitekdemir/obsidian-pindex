@@ -1,0 +1,74 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Ranks notes, sections and blocks by relevance with adjustable field weights",
+  "Matches word forms in 15 languages and forgives typos and wrong keyboard layouts",
+  "Filters with path, file, tag, link and property conditions, exclusions and OR groups",
+  "Searches by meaning with on-device embedding models and shows closeness in percent",
+  "Exposes a search tool to AI agents through CLAUDE.md, AGENTS.md and MCP"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a summarizer or note-generator despite the name; it only searches the vault and explains matches.",
+ "extras": "Semantic search needs a one-time download from Hugging Face (111 MB fast model or 165 MB precise model); the precise model needs about 450 MB of memory while running. The AI agent tool appears only in the desktop app. No accounts or telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Plain text search misses inflected words, typos and paraphrases, and gives no indication of why a note matched or how large it is.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "18e1e7fb2520ce064187f698bdcb1b0660c20186",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Choose Add to CLAUDE.md (Claude Code)",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Add to AGENTS.md (Codex, Cursor and other agents)",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "apps that connect tools over MCP (Claude Desktop, Cursor)",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js 20.16 or newer",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Search plugin that ranks notes, sections and blocks, tolerates word forms and typos, adds on-device semantic search and explains each match.",
+ "tags": [
+  "fuzzy-search",
+  "semantic-search",
+  "embeddings",
+  "multilingual",
+  "mcp",
+  "claude-code",
+  "codex",
+  "hugging-face"
+ ],
+ "textHash": "1643ca7b8d84f04c02572afdfb67a1a1159e985e"
+}

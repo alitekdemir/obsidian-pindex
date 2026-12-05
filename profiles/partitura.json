@@ -1,0 +1,60 @@
+{
+ "also": [
+  "annotation",
+  "music"
+ ],
+ "audience": [
+  "musicians"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Open and page through vault PDF scores",
+  "Annotate pages with pen, marker and text tools",
+  "Bookmark pages and pair two-page spreads",
+  "Export a flattened annotated PDF",
+  "Link practice audio tracks with time markers"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a notation, composition or playback tool; it displays existing PDF scores and adds ink and text annotations on top.",
+ "extras": "In active beta with testing on physical iPads ongoing; practice audio and forScore archive import are marked experimental. Flattened export asks for confirmation on large PDFs (64 MiB mobile, 192 MiB desktop) because pdf-lib holds source and output in memory. Migration steps from BetterScore sidecars are documented.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted a forScore-like score reader with an emphasis on portable, vault-native data.",
+ "primary": "pdf",
+ "problem": "Obsidian cannot display PDF scores with markup, so musicians had no way to annotate sheet music while leaving the original PDF intact and keeping the annotations portable with it.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "be622537bea2acafccbcd1ae00a9b132daa191fe",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It is inspired by forScore, with an emphasis on portable, vault-native data.",
+   "plugin": "forScore",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Rename .betterscore.json annotation sidecars to .partitura.json",
+   "plugin": "BetterScore",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "PDF sheet music reader and annotator that keeps ink annotations, page bookmarks and spread pairing in a versioned sidecar file beside the score.",
+ "tags": [
+  "pdf-annotation",
+  "stylus",
+  "handwriting",
+  "sidecar-files"
+ ],
+ "textHash": "908ef237a5ce7fdd8b383e937be61918ab6a2798"
+}

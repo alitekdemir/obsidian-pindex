@@ -1,0 +1,78 @@
+{
+ "also": [
+  "import",
+  "tables"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import Apple Health exports",
+  "Aggregate daily health metrics",
+  "Display dashboards and workout summaries",
+  "Compare metrics and sleep stages",
+  "Export value tables to Markdown or CSV"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a live health tracker; it reads an Apple Health export file and works offline.",
+ "extras": "Desktop-only (isDesktopOnly: true); no HealthKit access; large exports can take several minutes; health-cache.json is gitignored; documentation and troubleshooting are linked externally.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "Apple's Export.xml can reach several gigabytes and ordinary XML parsers load all of it into memory and crash.",
+ "primary": "charts",
+ "problem": "Apple Health exports are multi-gigabyte XML files that ordinary parsers cannot load, and Obsidian has no built-in health data explorer.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "f87315a31e597afe78347c1c52a6e617e0848bcf",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "reads Apple Health exports",
+   "plugin": "Apple Health",
+   "type": "integrates"
+  },
+  {
+   "evidence": "so Bases and Dataview can combine them with the rest of your vault",
+   "plugin": "Bases",
+   "type": "integrates"
+  },
+  {
+   "evidence": "so Bases and Dataview can combine them with the rest of your vault",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Apple Health",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "iPhone",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Apple Health export importer that charts and tabulates health metrics inside Obsidian.",
+ "tags": [
+  "fitness",
+  "local-first",
+  "offline",
+  "privacy",
+  "svg"
+ ],
+ "textHash": "0f747c005e26cd02efb3669f2823fe727d048835"
+}

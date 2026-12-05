@@ -1,0 +1,63 @@
+{
+ "also": [
+  "bases"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Mark flashcards with hidden HTML markers in notes",
+  "Schedule card reviews with FSRS",
+  "Review due cards from a deck list",
+  "Browse and study cards in a Bases view"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No cloze or reverse cards yet; cards inside cards are unsupported; simultaneous reviews on two devices without syncing cause a JSON sync conflict; a review-data file from a newer plugin version is opened read-only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "flashcards",
+ "problem": "Obsidian has no built-in spaced-repetition review, and wrapping cards in multi-line HTML breaks Live Preview rendering of math and links.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "0b2faef40891dd8cd962f8902e781f13a48ffc3d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "FSRS (the algorithm in current Anki)",
+   "plugin": "Anki",
+   "type": "inspired"
+  },
+  {
+   "evidence": "the code blocks of other plugins (Dataview, TikZJax, …)",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Spaced-repetition flashcard plugin that marks cards with hidden HTML markers inside notes and schedules reviews with FSRS.",
+ "tags": [
+  "spaced-repetition",
+  "fsrs",
+  "anki"
+ ],
+ "textHash": "b95227ba52565625ab72aa32b20c4175268c68e9"
+}

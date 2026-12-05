@@ -1,0 +1,70 @@
+{
+ "also": [
+  "graph",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Visualize task dependencies as a node graph",
+  "Link and create tasks by dragging",
+  "Edit task names, dates, priority and tags in place",
+  "Arrange nodes by layout, date axis and lanes",
+  "Filter, profile and style the graph"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Canvas",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No undo inside the flowchart; it edits task lines directly, so back up or use version control. Translations are not proofread.",
+ "intent": "improve",
+ "intentEvidence": "Requires the Tasks plugin. Visualizes Tasks' id/dependsOn dependencies as an interactive, drag-and-drop node graph",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "Keep the plan in plain notes and show which tasks hold others up.",
+ "primary": "tasks",
+ "problem": "Obsidian's Tasks plugin shows task dependencies only as text fields, making blockers and chains hard to see.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "76e0a1dc4c76e91a70746aeb1a8a1cfce51b973a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Requires the Tasks plugin.",
+   "plugin": "Tasks",
+   "type": "extends"
+  },
+  {
+   "evidence": "the Dataview format [id:: ] and [dependsOn:: ]",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Task dependency flowchart that visualizes Tasks plugin id/dependsOn links as an interactive drag-and-drop node graph.",
+ "tags": [
+  "tasks-plugin",
+  "drag-and-drop",
+  "plain-text",
+  "dataview",
+  "local-first",
+  "diagrams"
+ ],
+ "textHash": "4cf03ddf9795be873e3b59c3e4be892819b3127a"
+}

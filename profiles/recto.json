@@ -1,0 +1,86 @@
+{
+ "also": [
+  "integrations",
+  "ocr"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Import Zotero papers",
+  "Add papers by DOI or arXiv",
+  "Convert PDFs to Markdown with OCR",
+  "Translate papers for side-by-side reading",
+  "Copy citations and export BibTeX"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Search",
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; cloud conversion and translation require a Recto account, and translation uses page credits. Import is not a full Zotero backup and needs local PDF attachments.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "Researchers must switch between PDF readers and translation tools, and copied equations or tables lose formatting instead of becoming searchable notes.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "4c5e4933b8e8e40bb09dadf622625a2d3964f17c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Bring your Zotero paper library into Obsidian",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "adds an editable quick note below the authors in Zotero's Info pane",
+   "plugin": "Recto Quick Note companion for Zotero 10.0.x",
+   "type": "extends"
+  },
+  {
+   "evidence": "can complete them from Crossref",
+   "plugin": "Crossref",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Recto account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Recto page credits",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Zotero paper importer that converts PDFs to Markdown with OCR, translates for bilingual reading, and copies citations.",
+ "tags": [
+  "zotero",
+  "translation",
+  "citations",
+  "bibtex",
+  "doi"
+ ],
+ "textHash": "b043afe7e6734f5719501d6c58f623b2ae529d96"
+}

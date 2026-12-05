@@ -1,0 +1,88 @@
+{
+ "also": [
+  "thinking"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create cards with a cover image, title, description and note",
+  "Group cards into decks and a deck pad",
+  "Search cards and decks fuzzily",
+  "Place cards on Obsidian Canvas",
+  "Print a deck as PDF or order printed cards"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a spaced-repetition flashcard app; cards are visual covers for recalling notes.",
+ "extras": "Free; optional keys are kept in Obsidian's secret storage and not synced; on desktop the PDF save dialog can write outside the vault; every key, setting and gesture is documented in an external guide.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Flat note lists make ideas hard to recall at a glance, with no visual, cover-image card view over vault notes.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "e2119de50500df8714eda4e0810ba8e65f8817db",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Pick a cover from Pixabay's free images",
+   "plugin": "Pixabay",
+   "type": "integrates"
+  },
+  {
+   "evidence": "generate one with your own Gemini key",
+   "plugin": "Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "order real cards from The Game Crafter",
+   "plugin": "The Game Crafter",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Pixabay API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Gemini API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "The Game Crafter API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "The Game Crafter account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Card-based note organizer that stores each idea as a Markdown file with a cover image, grouped into deck folders.",
+ "tags": [
+  "keyboard-navigation",
+  "fuzzy-search",
+  "bookmarks",
+  "youtube",
+  "image-generation",
+  "gemini",
+  "print"
+ ],
+ "textHash": "c710ee19de4c4e21c1bad32869383b3f31ebc505"
+}

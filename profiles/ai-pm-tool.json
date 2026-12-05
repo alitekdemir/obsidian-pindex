@@ -1,0 +1,86 @@
+{
+ "also": [
+  "ai",
+  "data"
+ ],
+ "audience": [
+  "project managers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Show a filterable project overview built from requirement frontmatter",
+  "Edit requirement fields and commit changes to SVN",
+  "Compare SVN snapshots to pull working-copy changes into the view",
+  "Draft, preview and send milestone emails over SMTP",
+  "Create requirement notes from a free-text description via Templater and an LLM"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general AI assistant; the LLM only produces analysis, field suggestions and email drafts, and nothing is written back until a human confirms.",
+ "extras": "Desktop only. Installed by copying main.js, manifest.json and styles.css into the plugin folder until it is listed in the community directory. API keys are stored in the system keychain via SecretStorage; no telemetry or clipboard access. Without a configured model, email drafts fall back to a template; without SMTP, sending only records the draft.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author built it to offload project-management busywork to an LLM while keeping a human in the loop.",
+ "primary": "project-management",
+ "problem": "Requirement notes, milestone progress and stakeholder emails sit in separate places, so a project's status has to be pieced together by hand.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "1fd17d0ee9827b1e61b8867d7caa767041dabcf0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "calls the Templater plugin's API (only if you have it installed & enabled)",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "calls the system svn command-line client via Node child_process.execFile",
+   "plugin": "svn",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "svn command-line client",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible LLM provider",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "SMTP server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Project-management plugin that turns requirement notes into a filterable overview, tracks milestones, and drafts and sends milestone emails with an LLM.",
+ "tags": [
+  "llm",
+  "email",
+  "milestones",
+  "dashboard",
+  "templater",
+  "openai-compatible"
+ ],
+ "textHash": "1bff811f007ed2216f3c826732a7d646eeb8d187"
+}

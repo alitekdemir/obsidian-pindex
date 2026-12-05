@@ -1,0 +1,51 @@
+{
+ "also": [
+  "status-bar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Track app, insider and installer release streams",
+  "Show outdated versions in the status bar",
+  "Announce each new version once with a changelog link",
+  "Warn when bundled Electron falls below 28.2.3",
+  "Link installer and in-app update routes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a community-plugin update checker; it tracks only Obsidian's own app, insider and installer releases.",
+ "extras": "Beta installs require the BRAT plugin. The README lists Plugin Update Tracker and Update Radar as complementary tools (they check community-plugin and theme updates, while this checks Obsidian's own releases) and stresses it never installs anything. Hourly checks use one of GitHub's 60 unauthenticated API requests per hour; a failed check stays silent and keeps the last result rather than reporting up to date.",
+ "intent": "improve",
+ "intentEvidence": "the same file Obsidian's own updater reads",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Turning off Obsidian's automatic updates also disables release checking, and the installer's bundled Electron is never checked, silently withholding gated features.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "6e786c6ede932b97d38106427f6d6edfa9d94c61",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Status-bar and mobile-ribbon notifier that tracks new Obsidian app, insider and installer versions without installing them.",
+ "tags": [
+  "notifications",
+  "github",
+  "ribbon"
+ ],
+ "textHash": "caf4b22ebd3eadc2e5a7125046e24b7e5e9462a5"
+}

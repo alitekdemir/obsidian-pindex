@@ -1,0 +1,78 @@
+{
+ "also": [
+  "project-management"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Render GitHub Discussion cards from URLs",
+  "Show answer state and accepted answer text",
+  "Cache fetched discussion text with fetch time",
+  "Validate discussion URLs and report request errors",
+  "List multiple discussions with answer filters (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: single card free; Pro list requires GitHub Sponsors ($9/month or $29 once). Cached discussion text is stored in data.json. Live authenticated reads, private repositories, mobile, Windows/Linux and Live Preview were not tested.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Project notes lose context because GitHub Discussion text and answer state live outside Obsidian.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "3518fb9b836ff1772714ba355c0753bac2c90157",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Discussion Brief Cards puts GitHub Discussion text beside your project notes.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Pro features need a GitHub Sponsors sponsorship of theluckystrike",
+   "plugin": "GitHub Sponsors",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Discussion read token",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Plugin that renders GitHub Discussion title, body and answer state in a card from a URL code block beside notes.",
+ "tags": [
+  "github",
+  "code-blocks",
+  "api-key",
+  "freemium",
+  "reading-view"
+ ],
+ "textHash": "030ab9d40e463d28b39abb0909d338642956fb56"
+}

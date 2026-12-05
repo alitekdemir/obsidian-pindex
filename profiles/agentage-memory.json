@@ -1,0 +1,80 @@
+{
+ "also": [
+  "integrations",
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Sync a vault to a hosted memory over Git (clone, pull, commit, push)",
+  "Choose an existing memory or create a new one",
+  "Expose the memory to AI clients over MCP",
+  "Flag notes that cannot be merged in a conflicts note",
+  "Show sync status and actions from a status-bar dot"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a device-to-device vault sync; it syncs the vault to a hosted Agentage memory that AI clients read and write over MCP.",
+ "extras": "Desktop only, with mobile planned. Each account includes up to 100 MB of storage; notes are kept in a per-tenant EU-hosted git repo and can be exported. No network requests are made until the user signs in or syncs.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted to stop copying notes into every chatbot and give every AI one shared memory of the vault.",
+ "primary": "syncing",
+ "problem": "Notes must be copied into each AI chat separately, so the same context does not follow the user across apps and the vault is not a shared source.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "fb09433b5ae155c1bf27ca1db827b27996a6791b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claude / ChatGPT / Cursor read and write the same notes",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude / ChatGPT / Cursor read and write the same notes",
+   "plugin": "ChatGPT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude / ChatGPT / Cursor read and write the same notes",
+   "plugin": "Cursor",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Agentage account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "MCP client (Claude, ChatGPT, Cursor)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Two-way Git sync between an Obsidian vault and a hosted Agentage memory that AI clients read and write over MCP.",
+ "tags": [
+  "mcp",
+  "two-way-sync",
+  "ai-agents",
+  "claude",
+  "cursor",
+  "conflict-resolution"
+ ],
+ "textHash": "684492851b006d4f714f96beab1cf067f936f2c3"
+}

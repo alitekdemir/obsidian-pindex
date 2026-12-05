@@ -1,0 +1,140 @@
+{
+ "also": [
+  "ttrpg",
+  "writing"
+ ],
+ "audience": [
+  "ttrpg-game-masters",
+  "worldbuilders",
+  "genealogists"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Draw timelines, family trees, and lineage charts",
+  "Build maps with territories, routes, and time sliders",
+  "Define fantasy calendars and convert dates",
+  "Edit note properties through inspectors and forms",
+  "Export charts, maps, websites, and GEDCOM"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Properties view",
+   "Bases",
+   "Files",
+   "Page preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a universe or space simulator; it visualizes worldbuilding notes as timelines, maps, trees, and calendars.",
+ "extras": "AI-written and not reviewed line by line by a human; the README advises backing up the vault. Not yet in the community plugin list; install via BRAT or manually. Maps over 4096 px need a desktop copy for phones.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian notes lack built-in views for complex fictional worlds, genealogies, territories, and custom calendars.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "f51afb62e753578ecd15d096bf55477070c69075",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Dataview — reads inline fields (born:: 1210), and exposes an API for queries",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Iconize — icon: LiCastle-style names work for map pins.",
+   "plugin": "Iconize",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Templater / core Templates — set a template per note type; Templater commands are run.",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Page Preview / Hover Editor — hover any item with Ctrl held.",
+   "plugin": "Page Preview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Map View / Obsidian Leaflet notes — location: [lat, lng] is read as coordinates.",
+   "plugin": "Map View",
+   "type": "integrates"
+  },
+  {
+   "evidence": "everything the Style Settings plugin used to offer, so it's no longer needed",
+   "plugin": "Style Settings",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Folder notes by Lost Paul (obsidian-folder-notes): the folder note itself",
+   "plugin": "obsidian-folder-notes",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Iconic by Holo (obsidian-iconic): icons on notes in the file explorer and search",
+   "plugin": "Iconic",
+   "type": "inspired"
+  },
+  {
+   "evidence": "drawn with Armoria by Azgaar, offline",
+   "plugin": "Armoria by Azgaar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the real-world map's tiles (OpenStreetMap by default, changeable in settings)",
+   "plugin": "OpenStreetMap",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Iconize",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Page Preview or Hover Editor",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Map View or Obsidian Leaflet",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenStreetMap",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "Worldbuilding plugin that turns Markdown notes into timelines, family trees, maps, calendars, realm charts, and editable tables.",
+ "tags": [
+  "worldbuilding",
+  "timeline",
+  "maps",
+  "genealogy",
+  "fiction"
+ ],
+ "textHash": "a7299fe3177ba93d4812d7b7ddd25314399d987a"
+}

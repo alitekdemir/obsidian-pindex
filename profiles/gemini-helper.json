@@ -1,0 +1,95 @@
+{
+ "also": [
+  "automation",
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with Gemini using streaming replies and file attachments",
+  "Build multi-step workflows in a visual node editor",
+  "Run RAG retrieval across vault files",
+  "Create, edit, rename, and delete notes through confirmed AI tool calls",
+  "Extend chat with agent skills and MCP servers"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Slash commands",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a multi-provider LLM hub; since v1.11.0 it covers only Google Gemini features.",
+ "extras": "Free API key limits RAG sync and blocks image generation; approved Google Search chats disable automatic saving; edit history is in-memory only and cleared on restart.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in AI chat, workflow automation, or semantic search, so Gemini-based vault work needs outside tools.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "c818463c680d01bfd63757a7c5217f5fec4eaa79",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "When both plugins are enabled, Gemini Helper supplies Dashboard Hub with its configured Gemini models",
+   "plugin": "Dashboard Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Gemini Helper automatically registers its available non-image Gemini models with Discussion Hub",
+   "plugin": "Discussion Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A new plugin obsidian-llm-hub has been created with CLI and multiple LLM provider support",
+   "plugin": "obsidian-llm-hub",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Based on kepano/obsidian-skills",
+   "plugin": "kepano/obsidian-skills",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Install speech-popup and a microphone button appears above the send button",
+   "plugin": "speech-popup",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Google Gemini API key",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Tavily or Brave Search API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "speech-popup",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Gemini-powered AI assistant with chat, visual workflow automation, RAG vault search, agent skills, and MCP tool support.",
+ "tags": [
+  "gemini",
+  "ai-chat",
+  "rag",
+  "mcp",
+  "agent-skills",
+  "web-search",
+  "encryption"
+ ],
+ "textHash": "13f21cb60a2ce76e9a4a82eb9e962dcbf8621497"
+}

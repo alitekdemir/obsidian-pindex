@@ -1,0 +1,67 @@
+{
+ "also": [
+  "tables"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import local TBX v2 files",
+  "Select source and target language labels",
+  "Preview concept terms and definitions",
+  "Create bilingual glossary Markdown notes",
+  "Review concept ID merges between imports"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter",
+   "Unique note creator"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general TBX converter; it only imports supported TBX v2 records into bilingual glossary notes.",
+ "extras": "Core import is free and requires no account; Pro batch import and merge review need a GitHub Sponsors sponsorship of theluckystrike ($9/month or $29 once). The plugin is not a general TBX converter and refuses TBX v3, DTD declarations, and ENTITY declarations.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Obsidian lacks a built-in way to import local TBX term bases into bilingual glossary tables with language-label selection and preview.",
+ "profiledAt": "2026-12-04",
+ "provider": "Nvidia",
+ "readmeHash": "fb5a349b6328d69b686670f48110dff9a056f7e3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sign in uses the GitHub device flow.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors sponsorship of theluckystrike",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Term-base importer that reads local TBX v2 files and creates bilingual glossary Markdown notes with preview and merge review.",
+ "tags": [
+  "xml",
+  "local-first",
+  "github",
+  "secret-storage",
+  "offline"
+ ],
+ "textHash": "8fe82791c7d8139a4dfb7dbd83f39f4e5e9c14fc"
+}

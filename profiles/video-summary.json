@@ -1,0 +1,120 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate notes from video links, files or transcripts",
+  "Extract timestamped transcripts and key points",
+  "Search across videos and compare claims",
+  "Read videos beside transcripts with highlights",
+  "Create flashcards and review schedules"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; most features need a local Docker backend; summary model usage is billed by the provider; Windows backend flow is untested; command IDs changed in 2.6.0.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "video",
+ "problem": "Obsidian has no built-in way to turn videos into structured notes with summaries and timestamped transcripts.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "f99c96f8915503fc9ab6b2e24b41f91f6008636c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "YouTube and Bilibili work best",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Bilibili: uploader subtitles, then Bilibili AI subtitles",
+   "plugin": "Bilibili",
+   "type": "integrates"
+  },
+  {
+   "evidence": "DeepSeek deepseek-flash by default, or any OpenAI-compatible model",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "SiliconFlow SenseVoiceSmall, used only for videos without subtitles",
+   "plugin": "SiliconFlow",
+   "type": "integrates"
+  },
+  {
+   "evidence": "agy (Antigravity) also watches the picture at 720p",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  },
+  {
+   "evidence": "sends it to Google Gemini under your own Antigravity account",
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "n8n with yt-dlp and ffmpeg in Docker on your own computer",
+   "plugin": "n8n",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Docker Desktop or OrbStack",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "summary model provider",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "speech-to-text provider",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Bilibili",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Antigravity",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Video Summary Capture browser extension",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Video-to-note plugin that turns links, local media or transcripts into summaries, timestamped transcripts and key points using a self-hosted backend.",
+ "tags": [
+  "youtube",
+  "bilibili",
+  "speech-to-text",
+  "summarization",
+  "timestamps",
+  "docker",
+  "deepseek",
+  "antigravity"
+ ],
+ "textHash": "8b458435f0cbd69303ffbd8965c0b1613ca252ac"
+}

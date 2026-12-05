@@ -1,0 +1,65 @@
+{
+ "also": [
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Apply percent, em, rem, vw and vh sizes from image links",
+  "Fit an image inside a width-by-height box while keeping its aspect ratio",
+  "Read and hide Pandoc attribute blocks after image links",
+  "Set a default size for unsized images per note or vault (Pro)",
+  "Size images in table cells, callouts and embedded notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an image editor or file resizer; it only changes how embedded images are displayed and never writes to notes.",
+ "extras": "Core sizing is free; Pro (default image size and the image-width note property) needs a GitHub Sponsors payment of $29 once or $9 a month. Sizes do not appear in Obsidian Publish, and the plugin never modifies note files.",
+ "intent": "improve",
+ "intentEvidence": "Obsidian reads ![[photo.png|300]] as 300 pixels, and nothing else.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author built it in answer to a forum request asking for relative image units instead of pixels only.",
+ "primary": "images",
+ "problem": "Obsidian accepts only pixel widths in image embeds, so a size that fits a laptop screen is too wide on a phone.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "fd1564ae3029657820c13912787b5d513ffe3c58",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "a Pandoc attribute block such as {width=50%} after the link",
+   "plugin": "Pandoc",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors (Pro)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Image sizing plugin that applies percent, em, rem, vw and vh units written in an embed link, in Live Preview and Reading view.",
+ "tags": [
+  "embeds",
+  "pandoc",
+  "live-preview"
+ ],
+ "textHash": "a834024d867ce9aed4a169ae641cb345c53ee794"
+}

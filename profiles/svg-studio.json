@@ -1,0 +1,60 @@
+{
+ "also": [
+  "drawing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate SVG from text description",
+  "Refine SVG in accept/reject rounds",
+  "Edit element numbers by hand",
+  "Sanitize and preview SVGs",
+  "Export SVG to PNG or JPG"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a full-featured vector editor; the core job is generating and refining SVGs from text with a language model, though it also allows manual numeric edits.",
+ "extras": "Not yet in the community plugin directory (pending review); install manually, via BRAT, or from source. Includes a watchdog and optional auto-draw toggle to guard against SVGs freezing Obsidian; embedded ![[name.svg]] files are not covered. PDF export not offered yet. Full documentation hosted separately (Diátaxis).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to turn a text description into a precise, editable SVG drawing such as an icon, diagram, or floor plan.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "7699b1fb3df2e99a781eab5da8b8918a5c268a2a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "set up in the plugin LLM Endpoint Manager or in this plugin's own settings",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible LLM endpoint",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Text-to-SVG generator that produces exact, editable SVGs and refines them in rounds with accept/reject per element via a local or OpenAI-compatible model.",
+ "tags": [
+  "svg",
+  "diagrams",
+  "llm",
+  "openai-compatible",
+  "local-llm",
+  "image-generation"
+ ],
+ "textHash": "80867b76e1a59e64f9a80dcd9b780babf6c4e465"
+}

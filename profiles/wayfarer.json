@@ -1,0 +1,81 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "travelers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Convert Google Maps links into map stops",
+  "Group stops into days from heading dates",
+  "Show a map and timeline that follow the cursor",
+  "Fetch Google place details and routed legs",
+  "Export the trip as a KML file"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "The optional Google key needs a Google Cloud project with billing enabled; without it the plugin uses link coordinates and straight-line distances. The AI planning skill is installed separately from a terminal. The README notes its mobile captures are reconstructed host chrome, not real device screenshots.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted a trip plan that a person, a friend and an AI assistant can all edit in the same Markdown file while following it on a map.",
+ "primary": "visualization",
+ "problem": "Trip plans are either plain documents with no map, or map apps where the plan is locked in someone else's account and awkward to co-edit.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "ce1d19f6ec2f529af4c2b4acec1e9276cca8250e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Inspired by Ink and Switch's Embark and by Waypoint.",
+   "plugin": "Embark",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Inspired by Ink and Switch's Embark and by Waypoint.",
+   "plugin": "Waypoint",
+   "type": "inspired"
+  },
+  {
+   "evidence": "[Name](geo:lat,lng), the inline format the Map View plugin reads, is also supported.",
+   "plugin": "Map View",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Paste a full Google Maps place link to turn it into a stop.",
+   "plugin": "Google Maps",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Google API key (Places API New and Routes API)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "AI agent that reads skills (Claude Code, Codex)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Trip planner that turns Google Maps links and day headings in a note into a map with a timeline of stops and routed legs.",
+ "tags": [
+  "maps",
+  "ai-agents",
+  "agent-skills",
+  "claude-code",
+  "codex"
+ ],
+ "textHash": "aa2d538b7f74c8d60ec7891c8b2b390f3d021d90"
+}

@@ -1,0 +1,61 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse properties, values and notes in a sidebar tree",
+  "Filter by value and folder to narrow a group of notes",
+  "Save views of chosen properties and folders",
+  "Bulk-edit, rename, merge or delete values with a before/after preview and session undo",
+  "Browse inline fields and convert them to YAML properties"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an upgrade to the core Properties panel; it browses properties in its own sidebar tree and bulk-edits values across notes.",
+ "extras": "Undo restores only the last successful YAML batch in the session and may not restore comments or quoting exactly; optional File explorer folder note counts are a side feature; detailed guides live in external documentation.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "properties",
+ "problem": "Notes are hard to find by their metadata, and inconsistent property values are tedious to fix one note at a time.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "72963ea38a6732b919519119e2641d495c879260",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Value filtering was inspired by RedPandaLi’s Scoped Properties idea.",
+   "plugin": "Scoped Properties",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Search",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Sidebar tree for browsing vault properties, values and notes, with saved views and previewed bulk edits of property values.",
+ "tags": [
+  "yaml",
+  "inline-fields",
+  "batch-processing",
+  "undo"
+ ],
+ "textHash": "3c85d8d6b63c5e875fd01a7996c5f8a609eb573a"
+}

@@ -1,0 +1,116 @@
+{
+ "also": [
+  "flashcards",
+  "ocr"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with an agent that reads, searches, edits and creates notes",
+  "Turn photos, scans and PDFs into Markdown notes with LaTeX formulas",
+  "Write and grade quiz questions from notes with FSRS spaced repetition",
+  "Run on Grill Cloud, an own API key, Ollama, Claude Code, Codex or opencode",
+  "Use MCP servers, Agent Skills and web search from chat"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Embeds",
+   "Themes and CSS snippets"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Grill Cloud gives a few free credits with no sign-up, then costs $7.99 a month with usage limits and optional credit packs; on Grill Cloud, session notes, images and answers pass through the author's server to Anthropic. Claude Code, Codex and opencode engines are desktop only. Version 8.0 removed the earlier no-AI mode.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author takes a lot of notes to learn new material and needed a way to learn them more deeply.",
+ "primary": "ai",
+ "problem": "Notes written for learning are rarely revisited, and Obsidian has no built-in way to be tested on them or to have an AI work directly inside the vault.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "22c74bdf4da76fdebac54606380f425d66d54fdb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Chat can run on the Claude Code or Codex already installed on your computer.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Chat can run on the Claude Code or Codex already installed on your computer.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "opencode is an open-source program of the same kind that works with many models. Grill can install it",
+   "plugin": "opencode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Draw it from memory: optional, with the Excalidraw plugin.",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Spaced Repetition's ==cloze== and ::/? cards and Anki's {{c1::…}} clozes are used as they are.",
+   "plugin": "Spaced Repetition",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Spaced Repetition's ==cloze== and ::/? cards and Anki's {{c1::…}} clozes are used as they are.",
+   "plugin": "Anki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a local model through Ollama, where nothing leaves your machine",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Grill Cloud",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic, OpenAI, Google, DeepSeek or OpenAI-compatible API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code, Codex or opencode",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Excalidraw",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "AI agent that chats inside the vault, edits notes, turns photos, scans and PDFs into notes, and quizzes you on your own notes with spaced repetition.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "spaced-repetition",
+  "fsrs",
+  "mcp",
+  "claude-code",
+  "ollama"
+ ],
+ "textHash": "33fbf192cab793df9d6dae5b993cbf99a735dc3c"
+}

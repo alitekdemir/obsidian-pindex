@@ -1,0 +1,69 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Keep long stack traces across callback and async boundaries",
+  "Open DevTools on mobile and at startup on a chosen panel",
+  "Toggle debug messages for each installed plugin",
+  "Delay plugin loads and measure plugin load times",
+  "Track heap usage and write heap snapshots"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is a demo vault shipped with each release and browsable on GitHub; some features (async long stacks, DevTools, memory troubleshooting) are desktop-only; beta builds install through BRAT.",
+ "intent": "improve",
+ "intentEvidence": "Obsidian's own debug mode, toggled from a command instead of the console",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Errors thrown inside a callback or an await arrive in the console with most of their stack already gone, so debugging meant guessing or adding logging until the path became obvious.",
+ "primary": "developers",
+ "problem": "Errors thrown inside callbacks or awaits reach the console with most of their stack gone, and Obsidian gives no built-in way to switch plugin debug output, inspect load times or watch memory.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "cb592ab2649f78db2a07ae20052c6f7db1ff286d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Different scope; does not open DevTools by itself",
+   "plugin": "Auto DevTools",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative mobile DevTools through eruda",
+   "plugin": "vConsole",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Covers plugin loading from another side: delays plugin loads to expose ordering bugs",
+   "plugin": "Startup Metrics Logger",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Developer debugging toolkit that keeps long stack traces, adds mobile DevTools, and toggles debug messages for each installed plugin.",
+ "tags": [
+  "javascript",
+  "plugin-management",
+  "webview"
+ ],
+ "textHash": "40bf0755f3b213000bd4d62af0b6fa187b09abda"
+}

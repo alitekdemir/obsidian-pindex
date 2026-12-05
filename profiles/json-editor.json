@@ -1,0 +1,69 @@
+{
+ "also": [
+  "code"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Edit JSON files in tree or source mode",
+  "Preserve JSONC comments and formatting",
+  "Render JSON code blocks as collapsible trees",
+  "Validate JSON against companion schemas",
+  "Repair invalid JSON with an LLM"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Page preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Conflicts with other plugins that register a .json editor; tree edits may reorder integer-like object keys; optional LLM repair sends the block to a configured endpoint.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "Built for personal use and released because it might be useful to others.",
+ "primary": "json",
+ "problem": "Obsidian lacks a dedicated JSON tree editor, and raw JSON edits can lose comments, formatting, or structure.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "ff71bcf17049459d0d5063bd9e41b29b26cbeeda",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With the LLM Endpoint Manager plugin installed, the endpoint, its API key and the model come from there",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "LLM provider API key",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "JSON file editor with tree/source modes, JSONC comment preservation, code-block rendering, schema validation, and optional LLM repair.",
+ "tags": [
+  "code-blocks",
+  "syntax-highlighting",
+  "llm",
+  "openai-compatible",
+  "offline"
+ ],
+ "textHash": "a1a8cd01d2e6d9b4d509f5ead7f61d5c1403104e"
+}

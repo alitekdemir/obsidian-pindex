@@ -1,0 +1,66 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Syncs vault files with OneDrive in two directions",
+  "Offers a one-way mode for read-only devices",
+  "Detects conflicts and merges non-overlapping text edits",
+  "Syncs selected Obsidian settings, themes and community plugins",
+  "Restores deleted files from a sync recycle bin"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "No end-to-end encryption: cloud copies are plain files in the user's own OneDrive. OneDrive is the only supported backend (no WebDAV, S3 or Google Drive). Free, MIT-licensed, source on GitHub; the README warns against running it alongside another sync tool on the same vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Keeping one vault consistent across a computer, phone and tablet normally needs a paid service or a third-party relay server.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "d7e6a7cd77f5e38b906bb9acc4b9c5b323c15d5e",
+ "readmeSource": "README-en.md",
+ "relations": [
+  {
+   "evidence": "sign in to OneDrive and sync",
+   "plugin": "OneDrive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If this vault previously synced with Remotely Save, the first sync will ask whether to adopt the old repository automatically",
+   "plugin": "Remotely Save",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Microsoft account with OneDrive",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "OneDrive-based vault sync plugin with two-way and one-way modes, conflict handling, and a recycle bin for deleted files.",
+ "tags": [
+  "onedrive",
+  "two-way-sync",
+  "one-way-sync",
+  "conflict-resolution",
+  "oauth"
+ ],
+ "textHash": "30d33fafc1cd81f420a71d103ac2480d9f9802c5"
+}

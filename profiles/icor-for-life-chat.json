@@ -1,0 +1,97 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with a model beside the open note",
+  "Load AGENTS.md, skills and schema as instructions",
+  "Create named bots with roles, faces and memory",
+  "Mention bots with @ to hand off a message",
+  "Call a bot by voice through ElevenLabs"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Part of the ICOR for Life suite. The Claude Code engine is desktop only; an own API key also works on phones and tablets. Conversation saving is off by default. Keys are kept in Obsidian's keychain or an env file, never in the plugin settings.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built so the chat behaves the way the vault's own files say, not the way a plugin decided.",
+ "primary": "ai",
+ "problem": "Pasting a note into a separate chat window drops the project, people and related notes that shaped the question.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "40c6570059fc3fd16a7911d67664f853c2c47821",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "You need the Claude Code command line tool, installed and signed in on this machine.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Optionally, the Codex command line tool as a second engine.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Optional, and off until you switch it on in the settings (Voice calls) with your own ElevenLabs API key.",
+   "plugin": "ElevenLabs",
+   "type": "integrates"
+  },
+  {
+   "evidence": "You need an account at Anthropic (console.anthropic.com) or OpenRouter (openrouter.ai), and a key from there.",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code command line tool",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex command line tool",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenRouter API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "ElevenLabs API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Chat panel and bots that answer from the open note, selection and the vault's own AGENTS.md, skills and schema, via Claude Code, Codex or an API key.",
+ "tags": [
+  "ai-chat",
+  "claude-code",
+  "codex",
+  "llm",
+  "byok",
+  "elevenlabs",
+  "text-to-speech",
+  "agent-skills"
+ ],
+ "textHash": "6b4e128eb379489e803b3b8e294e13481d0e00bd"
+}

@@ -1,0 +1,83 @@
+{
+ "also": [
+  "ai",
+  "tasks"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Track local AI agent sessions by project and status",
+  "Delegate tasks from note lines to chosen agents and models",
+  "Write session progress, tokens and conclusions back into Markdown",
+  "Switch AI records between outline, table, cards, timeline and board views",
+  "Maintain a Markdown memory library and collaboration dashboard"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Early-stage and may have bugs; full compatibility matrix and limits are in the wiki; macOS menu bar; external clients need Node.js.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To bring AI sessions scattered across local clients into Obsidian and keep Markdown, outlines and daily journals as the single source of truth.",
+ "primary": "integrations",
+ "problem": "AI agent sessions are scattered across local clients, so their work, status and context are not kept with the notes and journals that should be the source of truth.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "aa64bdb0fade66194e3b177898c2ae70f3969d07",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "pair it with Nautilus Spiral so Agent Deck owns the AI writes while Spiral keeps its schedule",
+   "plugin": "Nautilus Spiral",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "AI agent clients (Claude Code, Codex, etc.)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Signed-in AI client account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "AI agent session tracker and delegation deck that logs Claude Code, Codex and other agent work into Markdown notes and boards.",
+ "tags": [
+  "ai-agents",
+  "claude-code",
+  "codex",
+  "antigravity",
+  "mcp",
+  "ollama",
+  "local-first"
+ ],
+ "textHash": "c4b1d45feae3f9251f2797f76e6173e26fcd5c18"
+}

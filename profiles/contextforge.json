@@ -1,0 +1,82 @@
+{
+ "also": [
+  "search",
+  "export"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Search Markdown notes and return exact excerpts with citations",
+  "Fit retrieved context to a token budget and context preset",
+  "Flag conflicting or superseded notes and protect their evidence",
+  "Export cited context as Markdown with change receipts",
+  "Serve context to AI agents over an MCP server"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "The CLI and MCP server work without Obsidian. Indexes and the optional ~35 MB BGE-small model are stored outside the vault under ~/.contextforge/, and semantic search runs locally after a one-time download. MIT licensed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "AI coding agents need relevant project notes with exact citations and a bounded token cost, which ordinary vault search does not provide.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "f2073a20539102e1c77b2e894f77c183d9f6b29b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "For Claude Code, run the following from the project you want to configure.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For Codex, add this entry to the applicable Codex config.toml.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For Cursor, merge this entry into the project's .cursor/mcp.json or your user MCP configuration.",
+   "plugin": "Cursor",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js 22.20 or newer",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "MCP client such as Claude Code, Codex or Cursor",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Local-first retrieval engine that searches Markdown notes and returns cited excerpts within a token budget for AI coding agents.",
+ "tags": [
+  "mcp",
+  "ai-agents",
+  "semantic-search",
+  "rag",
+  "citations",
+  "token-usage",
+  "claude-code",
+  "codex"
+ ],
+ "textHash": "042230c17154434e5474384f0bd63b5b04f8e2f3"
+}

@@ -1,0 +1,61 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Record LLM calls from other plugins",
+  "Write rotating JSONL trace files",
+  "Mask tokens and optional personal data",
+  "Exclude calls by feature or note folder",
+  "Rate recordings and add tags, notes, corrections"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an LLM client or standalone chat tool; it only records calls made by other plugins.",
+ "extras": "Statistics and an export dialog are not built yet; PII masking is pattern-based and not a general anonymizer. Traces are stored in .obsidian/plugins/llm-lab/traces/.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Several Obsidian plugins in the workspace talk to local LLMs and none keep any record of how well those calls actually go.",
+ "primary": "developers",
+ "problem": "Other Obsidian plugins can call local LLMs but keep no record of how well those calls go, so answers cannot be rated or reused as evaluation or fine-tuning material.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "93470522eabe4c03bab75583386f3efbdec5ea28",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The first consumer is vault-rag.",
+   "plugin": "vault-rag",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "A plugin that calls the LLM Lab API",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Recorder that logs local LLM calls from other Obsidian plugins into vault JSONL traces for rating and review.",
+ "tags": [
+  "llm",
+  "local-llm",
+  "privacy",
+  "redaction",
+  "prompts"
+ ],
+ "textHash": "9bb243fca49fd12d37e1d91df9c741b357aac7ce"
+}

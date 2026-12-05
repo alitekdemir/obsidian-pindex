@@ -1,0 +1,58 @@
+{
+ "also": [
+  "hotkeys"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Block Ctrl+X from cutting a line when nothing is selected",
+  "Optionally block Ctrl+C from copying a line when nothing is selected",
+  "Add commands to cut or copy the line on purpose",
+  "Show a notice when a cut or copy is stopped",
+  "Require a second key press to cut the line (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Hotkeys"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: core features free; the second-press mode (Pro) needs a GitHub Sponsors sponsorship of theluckystrike ($9/month or $29 once) plus GitHub sign-in. After updates it opens a promotional What's-new tab suggesting other NoteMods plugins and Zovo Chat; no telemetry, and no network requests until sign-in. Requires Obsidian 1.13.4 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "Built to answer a forum request to disable Ctrl-X / Cmd-X cutting an unselected paragraph.",
+ "primary": "editing",
+ "problem": "In Obsidian, pressing Ctrl+X with only a cursor cuts the whole line or paragraph, so a mistyped or held key can silently remove text.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "ec7038e88bb29985350f11a58ba65a9533365aea",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Guard that stops Ctrl+X (Cmd+X) from cutting the whole line when no text is selected, with an optional matching behavior for copy.",
+ "tags": [
+  "clipboard",
+  "text-selection",
+  "cursor"
+ ],
+ "textHash": "68a53ac0f651ab7fadb5fba63dbe736a819a9d57"
+}

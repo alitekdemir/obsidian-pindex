@@ -1,0 +1,87 @@
+{
+ "also": [
+  "automation"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run JavaScript and TypeScript scripts",
+  "Load CJS, ES, TypeScript, JSON, and npm modules",
+  "Execute code from notes, commands, hotkeys, and startup",
+  "Expose the Obsidian API to scripts at runtime",
+  "Share helper modules across scripting plugins"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not just a require() fixer despite the legacy id; it runs JavaScript/TypeScript from notes, commands, hotkeys, and startup.",
+ "extras": "Legacy plugin id fix-require-modules; formerly Fix Require Modules. Mobile requires iOS 16.4+ or Android System WebView 97+. Beta installs via BRAT. Demo vault ships with releases.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "code",
+ "problem": "Obsidian has no built-in way to run modern JavaScript or TypeScript code with module loading from inside the vault.",
+ "profiledAt": "2026-12-05",
+ "provider": "Nvidia",
+ "readmeHash": "0d210c4299300282b8b3aa0337e7647c8db572a6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "require() it from Dataview, Templater, QuickAdd or CustomJS",
+   "plugin": "CustomJS",
+   "type": "integrates"
+  },
+  {
+   "evidence": "require() it from Dataview, Templater, QuickAdd or CustomJS",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "require() it from Dataview, Templater, QuickAdd or CustomJS",
+   "plugin": "QuickAdd",
+   "type": "integrates"
+  },
+  {
+   "evidence": "require() it from Dataview, Templater, QuickAdd or CustomJS",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Overlaps on module loading; also code buttons, commands, hotkeys and startup scripts",
+   "plugin": "Modules",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Overlaps on in-note code; module system and script entry points beyond blocks",
+   "plugin": "JS Engine",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "JavaScript/TypeScript runner that executes scripts from notes, commands, hotkeys, and startup with a rich module system inside Obsidian.",
+ "tags": [
+  "javascript",
+  "typescript",
+  "npm",
+  "webassembly",
+  "code-blocks",
+  "command-palette"
+ ],
+ "textHash": "a5c20d2fd487dc92c04a8c5297f1910014cf3cbd"
+}

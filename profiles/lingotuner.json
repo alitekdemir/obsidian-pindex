@@ -1,0 +1,79 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Rewrite text using four style dials",
+  "Stream rewrites from a local LLM",
+  "Write results back to note or selection",
+  "Save and reuse dial presets",
+  "Keep round history for re-tuning"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a translation tool; it keeps the text's language and only changes its communication style.",
+ "extras": "Detailed setup guides and a documentation index are hosted on external pages. A mid-size model is recommended; very small models tend to shorten rather than rephrase, and two dial steps missed the reference text's concreteness. Works on desktop and mobile, and the interface ships English and German.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "To act as an interpreter between neurodivergent and neurotypical communication styles, which differ in directness, spelled-out context, social framing, and literalness.",
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to adjust a text's communication style, and rewriting by hand tends to drop or invent information.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "3b4dc0ef80aeb0527e1d151adbd80d625109973e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Every call is also reported to LLM Lab if that plugin is installed.",
+   "plugin": "LLM Lab",
+   "type": "integrates"
+  },
+  {
+   "evidence": "tune with Claude through the LLM Endpoint Manager",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Via AnySource Sideloader, which installs and updates plugins from any git forge.",
+   "plugin": "AnySource Sideloader",
+   "type": "integrates"
+  },
+  {
+   "evidence": "tune on the device through an Apple Shortcut",
+   "plugin": "Apple Shortcut",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible local server (LM Studio, Ollama, or MLX)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key (only for an optional hosted provider)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Style interpreter that rewrites a text with four dials and a local LLM, changing communication style while keeping the information intact.",
+ "tags": [
+  "local-llm",
+  "lm-studio",
+  "ollama",
+  "openai-compatible",
+  "text-styling"
+ ],
+ "textHash": "89154cf9d8f4db8ef4aca9f6dfb8f59644727325"
+}

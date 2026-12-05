@@ -1,0 +1,102 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [
+  "students"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Practise seven question formats from question notes",
+  "Run timed multi-section tests with exam tools",
+  "Schedule spaced review with an interval ladder, FSRS or SM-2",
+  "Import documents and ready-made card decks",
+  "Track classes, assignments, grades and study statistics"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "AI features are off by default; turning PDFs and other documents into question notes requires AI plus a provider key or the OpenCode desktop agent, and there is no offline converter. Free, MIT, no account and no telemetry.",
+ "intent": "alternative",
+ "intentEvidence": "The point is to show the trade-offs, not to claim that one plugin wins every row.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted study to start from questions rather than a deck to maintain, with review state kept in the notes themselves.",
+ "primary": "flashcards",
+ "problem": "Practice questions, review scheduling and exam results sit in separate apps, so students cannot see why they miss a question or when to revisit it.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "53ea274f9a91c21d07ae604fbe9868cc2dd213c4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Spaceforge is a strong spaced-repetition and study suite.",
+   "plugin": "Spaceforge",
+   "type": "alternative"
+  },
+  {
+   "evidence": "keep decks in step with a running Anki desktop through the AnkiConnect add-on",
+   "plugin": "Anki",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "OpenCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install Ollama and start it",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "AnkiConnect",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Anki desktop",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI provider key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenCode desktop agent",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "Question-first study plugin that turns notes into practice questions with timed tests, confidence ratings, mistake tags and spaced review.",
+ "tags": [
+  "spaced-repetition",
+  "fsrs",
+  "sm-2",
+  "anki",
+  "quizzes",
+  "exam-prep",
+  "active-recall",
+  "cloze"
+ ],
+ "textHash": "35d899875618774366ab510497ec7bd8dc758435"
+}

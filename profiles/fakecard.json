@@ -1,0 +1,61 @@
+{
+ "also": [
+  "review"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate Q&A and cloze cards from note rules",
+  "Schedule cards with FSRS and daily new/review caps",
+  "Browse and filter cards with a query syntax",
+  "Import Anki .apkg decks with their media",
+  "Show retention statistics and exam countdown plans"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a placeholder or mock-card generator; it is a full spaced-repetition system that stores real cards as JSON.",
+ "extras": "Cards, review logs and backups stay in fakecard/ folders and the plugin makes no network requests; the settings tab switches between English and Chinese automatically, and the rest of the README is in Chinese.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "flashcards",
+ "problem": "Reviewing notes with spaced repetition usually means copying content into another app or editing the notes themselves to add card markup.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "02e941ed40d51b1827477e4a2c84f3d32bfe16a7",
+ "readmeSource": "README.md#English",
+ "relations": [
+  {
+   "evidence": "Anki import (.apkg): basic, cloze and image-occlusion notes plus their media",
+   "plugin": "Anki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "links to Browse and Review the way the True Recall dashboard does",
+   "plugin": "True Recall",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Spaced-repetition flashcard system that builds Q&A, cloze and image-occlusion cards from notes and keeps them as JSON in a separate folder.",
+ "tags": [
+  "spaced-repetition",
+  "fsrs",
+  "anki",
+  "cloze",
+  "image-occlusion",
+  "statistics"
+ ],
+ "textHash": "5bd59dae56e0d89ee736fecc5e589d5c6b02043a"
+}

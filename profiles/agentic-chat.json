@@ -1,0 +1,85 @@
+{
+ "also": [
+  "automation",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read and search vault notes",
+  "Edit notes through visible tool calls",
+  "Approve, reject, or undo changes",
+  "Connect to OpenRouter, Ollama, or OpenAI-compatible models",
+  "Use remote MCP servers and web search"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13.0+; no shell, no stdio MCP, and no semantic search; documentation is hosted externally.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in privacy-first agent that can inspect and modify notes through visible, approvable tool calls.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "da70e296d1a674c964f003da886233c99d4775e5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "patterns were adapted from lhr0909/pi-obsidian",
+   "plugin": "lhr0909/pi-obsidian",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Bring your own model: OpenRouter, Ollama, or an OpenAI-compatible gateway.",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Bring your own model: OpenRouter, Ollama, or an OpenAI-compatible gateway.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenRouter",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible gateway",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Sidebar AI agent that reads, searches, and edits the vault through visible tool calls using user-supplied models.",
+ "tags": [
+  "ai-chat",
+  "ai-agents",
+  "tool-calling",
+  "openrouter",
+  "ollama",
+  "openai-compatible",
+  "mcp",
+  "privacy"
+ ],
+ "textHash": "e5bcc87710c4822af2d0e341e3666337b001357d"
+}

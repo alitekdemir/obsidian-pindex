@@ -1,0 +1,77 @@
+{
+ "also": [
+  "autocomplete",
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show ghost-text suggestions at the cursor",
+  "Accept suggestions with Tab or next word",
+  "Redact secrets before sending context",
+  "Exclude notes by pattern or property",
+  "Use endpoints from LLM Endpoint Manager"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; requires Obsidian 1.15.1+ and the LLM Endpoint Manager plugin. Endpoint keys are stored in Obsidian's keychain. Documentation and troubleshooting are linked outside the README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian lacks built-in inline ghost-text completion for finishing the current line while typing.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "dfc00d46585aab68a620d12c7481a4f2618f2dee",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Endpoints, keys and the model list come from the LLM Endpoint Manager",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A local LLM server with a model loaded, for example LM Studio.",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "local LLM server (for example LM Studio)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "endpoint API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Local-LLM ghost-text completion that suggests the rest of the current line and accepts it with Tab.",
+ "tags": [
+  "local-llm",
+  "ghost-text",
+  "inline-editing",
+  "qwen",
+  "lm-studio",
+  "redaction",
+  "privacy"
+ ],
+ "textHash": "10afeb24dc7409d36dc47b687d142465ca6ec1ac"
+}

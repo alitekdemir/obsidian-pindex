@@ -1,0 +1,45 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export a note as a single self-contained HTML file",
+  "Preview the export in a popup before writing to disk",
+  "Embed images as data URIs and pre-render Mermaid diagrams to SVG",
+  "Bundle only the CSS snippets whose selectors match the note",
+  "Save the file or hand it to the native share sheet"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Makes no network requests and the exported file has no external references. Fonts are not embedded. On Android the file is written to Download/Obsidian HTML/ because Obsidian does not expose a share sheet to plugins. Installable via BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "A note shared outside the vault breaks because its images, diagrams and styling depend on vault files and external assets.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "f3bf3148d87d2443d2987d65189cbb4fc0a6c939",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Exports a note as one self-contained HTML file with embedded images, pre-rendered Mermaid diagrams and bundled CSS, previewed before anything is saved.",
+ "tags": [
+  "mermaid",
+  "offline",
+  "syntax-highlighting"
+ ],
+ "textHash": "6bf92aa77ccf3f7c5e8207e63a8b6349977f3e33"
+}

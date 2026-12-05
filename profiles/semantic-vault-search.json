@@ -1,0 +1,73 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Indexes chosen folders with a local embedding model",
+  "Searches notes and paragraphs by meaning as you type",
+  "Narrows search to folders with a scope tree and saved presets",
+  "Finds notes related to the current note",
+  "Keeps the index current in the background"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (no iOS or Android). The index and downloaded models are stored outside the vault, per device, so each computer must build its own index; the first model download needs an internet connection. Interface available in English and Japanese.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted the index kept outside the vault so cloud sync never uploads it or creates conflicts between devices.",
+ "primary": "search",
+ "problem": "Word-based search misses notes that express the same idea in different words, or in a different language from the query.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "52078368b74d024213d52427d7b67438825e4195",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "For the Ollama provider: Ollama installed and running.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The models are downloaded from Hugging Face under their own licenses.",
+   "plugin": "Hugging Face",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Semantic search plugin that indexes notes with a local embedding model and finds notes and paragraphs by meaning rather than by matching words.",
+ "tags": [
+  "semantic-search",
+  "embeddings",
+  "ollama",
+  "openai-compatible",
+  "local-first",
+  "multilingual",
+  "japanese"
+ ],
+ "textHash": "ae29c32fd3bfb4af8e223b8b7a4aa9a656e14236"
+}

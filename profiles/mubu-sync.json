@@ -1,0 +1,63 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Copy Mubu outlines into Markdown",
+  "Preserve folder hierarchy, renames, and moves",
+  "Update only changed documents on a schedule",
+  "Convert nodes, notes, tasks, dates, formulas, tables, and images",
+  "Archive remotely deleted documents and preserve local notes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a two-way sync; it only copies Mubu content into Markdown and never edits Mubu.",
+ "extras": "Independent community project; uses Mubu web interfaces that may change. Mobile sync needs Obsidian in the foreground; images stay remote URLs; password-protected and shared documents are untested.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to bring Mubu outlines into the vault without manual export and conversion.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "a5a00314cb5639cdd524fc8dd9ce4391b47d2b33",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "One-way sync from Mubu to local Markdown",
+   "plugin": "Mubu",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The Mubu API shape was researched with reference to Navyum/chrome-extension-mubu-export",
+   "plugin": "Navyum/chrome-extension-mubu-export",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Mubu account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "One-way sync plugin that copies Mubu outlines into an Obsidian vault as Markdown while preserving folder structure and local notes.",
+ "tags": [
+  "one-way-sync",
+  "folder-structure",
+  "due-dates",
+  "privacy"
+ ],
+ "textHash": "1f6ee2f8d8421c05411b7a1d26aeff13b772b34e"
+}

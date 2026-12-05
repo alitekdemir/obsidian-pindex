@@ -1,0 +1,99 @@
+{
+ "also": [
+  "workspaces",
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Shows notes and modules as a card dashboard",
+  "Adds, moves and resizes cards",
+  "Switches between workspaces with backgrounds",
+  "Runs modules for daily notes, tasks, calendar, weather, media and terminal",
+  "Reads and writes data in existing notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Workspaces"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: 21 modules, with modules marked ● requiring an Atrium Complete license after a 30-day trial; some desktop modules run external programs and macOS helpers.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Obsidian has no built-in homepage or modular dashboard for seeing daily notes, tasks and other information at a glance.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "8484f2a401bd505cd3b5f6d232c8f906d35c3bdb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Weather asks Open-Meteo for the forecast",
+   "plugin": "Open-Meteo",
+   "type": "integrates"
+  },
+  {
+   "evidence": "plays YouTube links through YouTube's player",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A spoken command can ask Claude Code, in a terminal card",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "read and edit the Calendar app's events through atrium-calendar",
+   "plugin": "Calendar app",
+   "type": "integrates"
+  },
+  {
+   "evidence": "search the web with DuckDuckGo unless Obsidian's Web viewer names another engine",
+   "plugin": "DuckDuckGo",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Atrium Complete license",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python 3 or expect",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "icalBuddy",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 1
+ },
+ "summary": "Card-based homepage and workspace dashboard that arranges notes and modules such as daily notes, tasks, calendar, weather, media and terminal.",
+ "tags": [
+  "dashboard",
+  "widgets",
+  "start-page",
+  "daily-notes",
+  "weather",
+  "terminal"
+ ],
+ "textHash": "ac246d78565d0c54f225b44bb24fdef59bf1f3fe"
+}

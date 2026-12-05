@@ -1,0 +1,68 @@
+{
+ "also": [
+  "tags",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Write records as plain-text lines",
+  "Assemble matching lines into filterable tables",
+  "Insert record lines with editor triggers",
+  "Filter and paginate tables with query syntax",
+  "Configure per-tag headers and columns"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Tags view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Runs fully offline with no network requests or telemetry; built with AI assistance; MVP limits include no sorting, no CSV export, and no in-table editing.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "To fill the middle ground between filling in frontmatter for every entry and tagging a line that only gives search results, not a table.",
+ "primary": "tables",
+ "problem": "Recording structured entries in Obsidian forces a choice between slow per-note frontmatter or tags that only yield search results, not a table.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "65dd2a1d94ccff88de0be66d71758d2e830a8ac5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The project started from the official Obsidian sample plugin.",
+   "plugin": "official Obsidian sample plugin",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Install and enable BRAT.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Table plugin that turns tag-prefixed, pipe-separated lines into filterable Markdown tables assembled across the vault by query blocks.",
+ "tags": [
+  "query-language",
+  "wikilinks",
+  "text-expansion",
+  "plain-text",
+  "quick-capture"
+ ],
+ "textHash": "0534f000fed4f7c59f1c7986be2a15dc6078153d"
+}

@@ -1,0 +1,68 @@
+{
+ "also": [
+  "syncing",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Start and stop watch sessions",
+  "Count writes to settings and plugin files",
+  "Report note and attachment writes with byte estimates",
+  "Copy results as a Markdown table"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a reader of the Obsidian Sync history service; it only keeps a local record of observed writes.",
+ "extras": "Freemium: saved session history, write rate notices and Sync folder suggestions need GitHub Sponsors; the README states Linux, Windows, Android, iOS, real Sync traffic and live payments were not tested, and that the byte estimate is not a measure of Sync transfer or storage savings. An optional What's new tab opens after updates and suggests other NoteMods plugins and Zovo Chat.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Sync history can grow from settings and plugin files that the vault rewrites constantly, with no local way to see which files cause it.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "94139309cad25eedb6fbf3fc5a9bcdbf6e902c81",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sign in uses the GitHub device flow.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors sponsorship of theluckystrike",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account that sponsors",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Watch session that records how often vault files, especially settings files, are rewritten, to show what fills sync history.",
+ "tags": [
+  "obsidian-sync",
+  "activity-log",
+  "statistics",
+  "vault-health",
+  "freemium",
+  "github"
+ ],
+ "textHash": "e1a9ddcbb7c0869602729f4f908ce379fc32ec18"
+}

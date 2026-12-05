@@ -1,0 +1,69 @@
+{
+ "also": [
+  "properties",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Scan Base files for old property keys",
+  "Preview and apply checked reference changes",
+  "Preserve strings, namespaces, and unknown syntax",
+  "Create restore copies and guard writes",
+  "Save rename maps and restore journal entries"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a note-frontmatter editor; it only rewrites property references in .base files.",
+ "extras": "Freemium: Pro adds saved rename maps and a guarded restore journal and requires a GitHub Sponsors sponsorship. Applying changes rewrites Base files with Obsidian's YAML writer, so comments and original layout are lost; Markdown code blocks are not processed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Obsidian does not notify plugins when a property is renamed, so Base files can keep stale property references.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "4e2cdd8b5b2a7d568c43d9e4b9c34d506c9c81b0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sign in uses the GitHub device flow.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors sponsorship of theluckystrike",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Property-reference repair tool that updates Base file filters, formulas, and view settings after an Obsidian property rename.",
+ "tags": [
+  "rename",
+  "yaml",
+  "batch-processing",
+  "freemium",
+  "github",
+  "offline",
+  "local-first"
+ ],
+ "textHash": "aa33777f91250471f7d96d0aae2825e2f8987531"
+}

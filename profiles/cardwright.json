@@ -1,0 +1,68 @@
+{
+ "also": [
+  "ttrpg"
+ ],
+ "audience": [
+  "ttrpg-game-masters",
+  "board-game-designers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Render note properties as card fronts and backs",
+  "Collect notes from a folder into a deck",
+  "Export decks to duplex-aligned PDF",
+  "Export decks to HTML",
+  "Define custom card systems from YAML templates and stylesheets"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a spaced-repetition flashcard app; it lays notes out as cards for printing and export.",
+ "extras": "PDF export needs the desktop app; everything else works on a phone. Sample card illustrations are downloaded from GitHub on demand; there is no other network access, telemetry or account. The README warns to print PDFs at 100% rather than Fit to page.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Notes hold the content for cards, but Obsidian has no way to lay them out as printable, double-sided sheets.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "ef7ddfb6efde1caf637b1ce6e4868dfc8036d172",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "as Dataview-style inline fields",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "in a Fantasy Statblocks block a note already has",
+   "plugin": "Fantasy Statblocks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian desktop app",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Turns notes into print-ready, double-sided card decks and exports them to PDF or HTML using fourteen bundled card designs.",
+ "tags": [
+  "print",
+  "dnd-5e",
+  "statblocks",
+  "yaml"
+ ],
+ "textHash": "950321085248add18fce7269d2c0c5161eeaee74"
+}

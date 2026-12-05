@@ -1,0 +1,69 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Lock individual base files against edits",
+  "Block cell edits, checkbox toggles, paste and drags",
+  "Hide view settings, sort, group and filter controls",
+  "Apply folder and glob lock rules (Pro)",
+  "Lock all bases vault-wide in kiosk mode (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a file-permission lock; it only blocks Bases UI controls, and notes remain editable in their own editor.",
+ "extras": "Freemium: core locking is free; Pro features (folder/glob rules, editable properties, kiosk mode) require a GitHub Sponsors sponsorship ($29 once or $9/month) that also enables Pro across all NoteMods plugins. No network requests until sign-in and no telemetry; the GitHub token is stored via Obsidian secret storage. Locks are per vault and rely on this device's saved plugin data; the guard does not stop external editors, sync services or other plugins from writing files.",
+ "intent": "improve",
+ "intentEvidence": "The plugin guards Bases controls in the Obsidian interface.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Reading or presenting a Bases view risks accidental edits to cells, checkboxes and view settings.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "30ab3173b8cd74f082b412edcaeb26dbd6df06a2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the build needs Obsidian 1.13.4 or later and the core Bases plugin",
+   "plugin": "Bases",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Bases locking plugin that blocks cell edits, checkbox clicks, typing, paste and drags in locked views while keeping file links clickable.",
+ "tags": [
+  "read-only",
+  "kanban",
+  "checkboxes",
+  "drag-and-drop",
+  "glob-patterns"
+ ],
+ "textHash": "001ec776803b81513e983e6c115862aab85e7ac8"
+}

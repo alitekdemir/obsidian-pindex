@@ -1,0 +1,69 @@
+{
+ "also": [
+  "vim",
+  "interface"
+ ],
+ "audience": [
+  "vim-users"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Numbers each wrapped display row in the editor gutter",
+  "Counts rows relative to the cursor row",
+  "Switches between relative, hybrid, absolute and dual modes",
+  "Shows the Vim motion that reaches a row on hover (Pro)",
+  "Hides the gutter in a single note through a property (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Vim mode"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free core with a paid Pro tier ($29 once or $9 a month via GitHub Sponsors) that unlocks folded-line counting, the per-note property, current-row highlight, motion hints and per-mode colors; Pro works offline for up to 14 days after a check. Needs Obsidian 1.13.4 or later; automated tests run on desktop only. An update tab promotes other NoteMods plugins and Zovo Chat and sends no data.",
+ "intent": "improve",
+ "intentEvidence": "Open \"Settings → Editor\" and turn off \"Show line numbers\". Two gutters of numbers would show together.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "editing",
+ "problem": "Obsidian's built-in gutter numbers document lines only, so a paragraph that wraps over several rows shows one number and counted Vim motions such as 5gj do not land on the row the gutter shows.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "29a430782cca683f6d25def4b03506aadb225961",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With Vimrc Support, add nmap j gj and nmap k gk to your vimrc file.",
+   "plugin": "Vimrc Support",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "NoteMods Pro (GitHub Sponsors)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Editor gutter that numbers every wrapped display row, with relative, hybrid, absolute and dual modes for counted Vim motions.",
+ "tags": [
+  "cursor",
+  "live-preview",
+  "source-mode",
+  "freemium",
+  "github"
+ ],
+ "textHash": "fa7a5d144a4a8ccd1efb926214312f97b0491524"
+}

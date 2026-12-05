@@ -1,0 +1,77 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault to Dropbox",
+  "Preserve deletions with tombstones",
+  "Save concurrent edits to Sync Conflicts",
+  "Preview operations in Debug mode",
+  "Show sync status in sidebar"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Manual sync only, no background sync; 100 MiB per-file limit; OAuth refresh tokens stored in local plugin data (do not commit to GitHub); .obsidian config excluded by default; .trash, .git, and empty directories not synced; first stable release v1.0.0.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to manually sync a vault to Dropbox across Windows and iPhone while preserving deletions and keeping concurrent edits.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "3cab30dc9c409c0fa7ed5b03d744df10ff0d06b1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A manual Dropbox sync plugin for Obsidian on Windows and iPhone",
+   "plugin": "Dropbox",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Do not run Remotely Save and Synced Vault simultaneously on the same vault.",
+   "plugin": "Remotely Save",
+   "type": "alternative"
+  },
+  {
+   "evidence": "the visible Trash/ folder used by Synced Trash",
+   "plugin": "Synced Trash",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Dropbox",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Dropbox App Key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Manual Dropbox sync plugin that synchronizes an Obsidian vault's notes, attachments, and Trash across Windows and iPhone.",
+ "tags": [
+  "dropbox",
+  "windows",
+  "ios",
+  "conflict-resolution",
+  "trash",
+  "two-way-sync"
+ ],
+ "textHash": "a391aa43c509ed18374544c410471915e1c8a500"
+}

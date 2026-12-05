@@ -1,0 +1,128 @@
+{
+ "also": [
+  "finance",
+  "import"
+ ],
+ "audience": [
+  "Magic: The Gathering players and collectors"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Track physical MTG collection and lists",
+  "Build decks and wantlists",
+  "Fetch Scryfall card data and prices",
+  "Import and export CSV and decklists",
+  "Recognize cards from photos"
+ ],
+ "coreOverlap": {
+  "features": [
+   "File recovery",
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Card recognition is beta; camera access has only been tried on Linux and name reading needs WebAssembly SIMD. Prices are third-party indications and can be out of date. Obsidian Sync's Standard plan cannot carry files over 5 MB.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "Obsidian has no built-in way to track a physical Magic: The Gathering collection, decks, wantlists, and card prices.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "4d54f651512f8f385ea8310ae38c1a319c3078a7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "card data and prices from Scryfall",
+   "plugin": "Scryfall",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Card Kingdom's public pricelist",
+   "plugin": "Card Kingdom",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Mana Pool's public price list",
+   "plugin": "Mana Pool",
+   "type": "integrates"
+  },
+  {
+   "evidence": "built from MTGJSON",
+   "plugin": "MTGJSON",
+   "type": "integrates"
+  },
+  {
+   "evidence": "private GitHub repository of your own",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Moxfield, Archidekt, MTGO, Arena",
+   "plugin": "Moxfield",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Moxfield, Archidekt, MTGO, Arena",
+   "plugin": "Archidekt",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Moxfield, Archidekt, MTGO, Arena",
+   "plugin": "MTGO",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Moxfield, Archidekt, MTGO, Arena",
+   "plugin": "Arena",
+   "type": "integrates"
+  },
+  {
+   "evidence": "sync it with Syncthing, iCloud",
+   "plugin": "Syncthing",
+   "type": "integrates"
+  },
+  {
+   "evidence": "sync it with Syncthing, iCloud",
+   "plugin": "iCloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "frankfurter.dev USD/EUR rate",
+   "plugin": "frankfurter.dev",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub fine-grained access token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Local-first Magic: The Gathering collection tracker for physical cards, decks, wantlists, prices, CSV/decklist import and export, and photo recognition.",
+ "tags": [
+  "inventory",
+  "local-first",
+  "github",
+  "privacy",
+  "tesseract",
+  "currency",
+  "offline",
+  "dashboard"
+ ],
+ "textHash": "9abcf5e07c61451c43551a38df757781d9db3160"
+}

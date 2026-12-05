@@ -1,0 +1,103 @@
+{
+ "also": [
+  "search",
+  "audio"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Highlights selected text and persistent regex or keyword matches",
+  "Builds a sidebar index of ==highlighted== passages",
+  "Shows floating teleprompter windows with cursor and scroll sync",
+  "Reads notes aloud and exports selected text as audio",
+  "Provides regex find/replace and a lyrics music panel"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a note-preview tool; its main job is dynamic text highlighting.",
+ "extras": "Several modules are desktop-only; Reading mode is unsupported; the music module is derived from MIT-licensed LyricFlux and obsidian-lyric.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "editing",
+ "problem": "Obsidian lacks live highlighting of repeated selections and persistent regex-based marks, and users need separate tools for cue cards, TTS, regex replace and music.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "c3eeb8d413315a942cd03051ec5782f4f7470684",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "ported from obsidian-regex-replace",
+   "plugin": "obsidian-regex-replace",
+   "type": "fork"
+  },
+  {
+   "evidence": null,
+   "plugin": "LyricFlux",
+   "type": "fork"
+  },
+  {
+   "evidence": "and obsidian-lyric (Copyright (c) 2023 eatgrass)",
+   "plugin": "obsidian-lyric",
+   "type": "fork"
+  },
+  {
+   "evidence": "NetEase account playlists synced to local",
+   "plugin": "NetEase Music",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GPT-SoVITS (default): connects to a local api_v2.py service",
+   "plugin": "GPT-SoVITS",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Qwen3-TTS: VoiceDesign takes a natural-language description",
+   "plugin": "Qwen3-TTS",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GPT-SoVITS",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Qwen3-TTS",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "NetEase Music",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "QQ Music",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "Obsidian plugin that highlights selected or regex-matched text and adds a highlight index, teleprompter, read-aloud, regex replace and music panel.",
+ "tags": [
+  "highlights",
+  "regex",
+  "find-and-replace",
+  "text-to-speech",
+  "lyrics",
+  "playlists"
+ ],
+ "textHash": "885b5f1e93fa22630b2764be301a62a3d93bc761"
+}

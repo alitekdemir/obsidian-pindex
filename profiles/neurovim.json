@@ -1,0 +1,78 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [
+  "Vim learners"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Play 54 story and kata missions",
+  "Fix corrupted lines in real notes with Vim mode",
+  "Track time, keystrokes, XP and best scores",
+  "Show hints and line-level diffs",
+  "Ask an optional LLM handler for Vim advice"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Vim mode"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Vim configuration or AI coding assistant; it is a game for practicing Vim in Obsidian notes.",
+ "extras": "CIPHER uplink is marked experimental and optional; run traces are stored locally in traces.jsonl and can be disabled.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To make learning Vim engaging by wrapping exercises in a story, so the story is the hook.",
+ "primary": "vim",
+ "problem": "Practicing Vim is usually dry and detached from the notes people actually edit in Obsidian.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "5c356a46d20a2fb288f84db6c129800b66754419",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If the LLM Endpoint Manager plugin is installed, the endpoints (and their keys) come from it instead",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "with a Claude entry in its list, CIPHER can use it",
+   "plugin": "Claude",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible LLM endpoint",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "CIPHER endpoint API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Cyberpunk spy-thriller game that teaches Vim through missions edited in real Obsidian notes.",
+ "tags": [
+  "gamification",
+  "keyboard-navigation",
+  "ai-chat",
+  "llm",
+  "local-llm"
+ ],
+ "textHash": "dd4f8a3252f00cb7638667b213bcb1ba1601a4f2"
+}

@@ -1,0 +1,88 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Reload the whole File Explorer pane from disk",
+  "Reload one folder, shallow or with all subfolders",
+  "Re-read files whose size or modification time changed",
+  "Report added, removed and re-read items in a notice",
+  "Hide the reload button in the File Explorer header"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Ships a demo vault that can be opened with a command, downloaded as a zip from Releases, or browsed in the repository; beta versions install through BRAT; debug messages are hidden by default.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The usual remedy, Reload app without saving, discards the whole session to refresh one pane and is slow on a large vault.",
+ "primary": "files",
+ "problem": "Files copied, moved or deleted outside Obsidian leave the File Explorer pane listing stale entries, and the built-in remedy reloads the whole app without saving.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "7dc74f0f1288a1185bb4a903fc82489b10e747a1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same goal, other trigger: reloads only on request, but any folder or the whole vault",
+   "plugin": "Auto Refresh Explorer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps it: with it installed, the pane already keeps up on a local disk",
+   "plugin": "External Rename Handler",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Narrower than it: refreshes the file list only; leaves hidden folders hidden",
+   "plugin": "Rebuild Vault Index",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Wider, on request only: re-reads every changed file in the reloaded folders, open or not",
+   "plugin": "Reload Current File",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal, other trigger: reloads only on request; one folder, shallow or recursive, or the whole vault",
+   "plugin": "SMB Rescan",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal: reads folders from disk on request instead of renaming on a timer",
+   "plugin": "Symlink Refresher",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal, other trigger: reloads only on request; one folder, shallow or recursive, or the whole vault",
+   "plugin": "Vault File Refresh",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Adds commands and a header button that rebuild the File Explorer pane from disk, for the whole vault or one folder, re-reading changed files.",
+ "tags": [
+  "file-explorer",
+  "symlinks"
+ ],
+ "textHash": "ce2dce712e7bb9e187c87f9b82c1bfcdd5a20cac"
+}

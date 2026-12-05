@@ -1,0 +1,71 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search TMDB for movies and TV shows",
+  "Create one Markdown note per title",
+  "Log ratings reviews watch dates and rewatches",
+  "Browse library with tabs filters and layouts",
+  "Import existing Notion movie database"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": null,
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to track movies and TV shows or pull their metadata into notes.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "5209747514eaffa0cf62ee3dc53a2d3667279e2b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Search and add movies and TV shows from TMDB",
+   "plugin": "TMDB",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Notion import for an existing movie database.",
+   "plugin": "Notion",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "TMDB API key",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Notion integration token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Local movie and TV tracker that creates one Markdown note per title with TMDB metadata, ratings, reviews, and watch logs.",
+ "tags": [
+  "tmdb",
+  "movies",
+  "notion",
+  "yaml",
+  "dataview",
+  "local-first",
+  "api-key"
+ ],
+ "textHash": "dff1ad0091d04035c37c6172eacc7576b807629c"
+}

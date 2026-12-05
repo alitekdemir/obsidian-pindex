@@ -1,0 +1,80 @@
+{
+ "also": [
+  "visualization",
+  "integrations"
+ ],
+ "audience": [
+  "Go players"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Render Go boards from inline SGF or .sgf files",
+  "Create numbered figures and cropped board views",
+  "Build interactive Go problems with saved answer lines",
+  "Import games and problems from Go sites",
+  "Edit SGF game trees with a move tree panel"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13 or later. Network access is limited to requested imports/embeds; non-public goproblems.com imports need an API token kept in secret storage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "drawing",
+ "problem": "Obsidian has no built-in way to show Go positions, game records or interactive Go problems in notes.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "96c47da44a53928a4a715ff6430079a92c322264",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Run Kifu: Import a game or puzzle from online-go.com",
+   "plugin": "OGS",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Run Kifu: Import a problem from goproblems.com",
+   "plugin": "goproblems.com",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Run Kifu: Import a joseki from Josekipedia",
+   "plugin": "Josekipedia",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Run Kifu: Import a diagram from Sensei's Library",
+   "plugin": "Sensei's Library",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "goproblems.com API token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Go board renderer that draws print-style positions, numbered figures, interactive problems and SGF files in notes.",
+ "tags": [
+  "diagrams",
+  "svg",
+  "annotations",
+  "highlights",
+  "code-blocks",
+  "wikilinks"
+ ],
+ "textHash": "5d9994e53e482d00cd80e86b0ef2df92449a3c54"
+}

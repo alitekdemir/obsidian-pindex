@@ -1,0 +1,77 @@
+{
+ "also": [
+  "dates",
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Move unfinished tasks from the previous daily note into today's note",
+  "Gather unfinished tasks from past daily notes over a chosen lookback",
+  "Undo a rollover and restore the changed notes",
+  "Send the task at the cursor to tomorrow's daily note",
+  "Skip duplicates, empty tasks and checkboxes inside code blocks"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "On first run it copies settings from Rollover Daily Todos, and the README warns to turn that plugin off so new daily notes do not get tasks twice. Works on desktop and mobile.",
+ "intent": "alternative",
+ "intentEvidence": "This plugin does what Rollover Daily Todos does, and adds the items above",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Unfinished tasks stay behind in yesterday's daily note, so they have to be copied forward by hand every day.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "f3c7b077b3c2631be19912453e87788842c46b06",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin does what Rollover Daily Todos does, and adds the items above",
+   "plugin": "Rollover Daily Todos",
+   "type": "alternative"
+  },
+  {
+   "evidence": "If another plugin such as Templater fills the new note a moment after it is created",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "or from Periodic Notes when its daily notes are on",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Daily notes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Periodic Notes",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Moves unfinished tasks from the previous daily note into today's note when it is created, with undo, duplicate checks and a catch-up gather.",
+ "tags": [
+  "daily-notes",
+  "action-items",
+  "undo",
+  "templater",
+  "periodic-notes"
+ ],
+ "textHash": "02a6ae2cbc7ce8cb1b946f21fedc6dd2dc767877"
+}

@@ -1,0 +1,85 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import Fathom meeting summaries into vault notes",
+  "Create action items as tasks",
+  "Preserve deleted notes and existing edits",
+  "Store API key in secret storage",
+  "Add Pro transcripts, templates, tags, and properties"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates",
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general call recorder or transcription tool; it only imports meetings from Fathom.",
+ "extras": "Unofficial and not affiliated with Fathom. Core sync is free; Pro requires GitHub Sponsors at $9/month or $29 once. Needs a personal Fathom API key, not OAuth. Notes are created once and not updated; deleted notes stay deleted. Each sync reads up to 20 pages.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to pull Fathom meeting summaries and action items into the vault as notes.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "a4a4e1279cd50d01facf29e38643bf04f5e0b849",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "copies your Fathom meeting summaries into your vault",
+   "plugin": "Fathom",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Pro features need a GitHub Sponsors sponsorship of theluckystrike",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Fathom",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Fathom API key",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors sponsorship of theluckystrike",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Fathom meeting-note sync plugin that imports summaries and action items into one vault note per meeting.",
+ "tags": [
+  "meeting-notes",
+  "action-items",
+  "api-key",
+  "secret-storage",
+  "freemium",
+  "transcription",
+  "speaker-diarization"
+ ],
+ "textHash": "c9177f4b2e7f8d92060fee679212f5936dfb52a0"
+}

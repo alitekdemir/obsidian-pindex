@@ -1,0 +1,57 @@
+{
+ "also": [
+  "import",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "import bank and payment-platform statements",
+  "deduplicate transactions across platforms",
+  "review and categorize transactions",
+  "analyze spending by category and merchant",
+  "export ledger data to Markdown, JSON, or CSV"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a bookkeeping app; it only cleans, deduplicates, and reviews imported transaction streams.",
+ "extras": "Basic tier is free forever; Pro licence unlocks AI features, screenshot entry, and deeper analysis. No account required; ledger stored as JSONL in the vault. MIT licensed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "finance",
+ "problem": "Bank and payment-platform exports are raw transaction lists with different fields, and the same payment appears across platforms, causing duplicates and inconsistent data.",
+ "profiledAt": "2026-12-01",
+ "provider": "Nvidia",
+ "readmeHash": "2180d889f877233477638b79c9291c9af89bb479",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI model endpoint key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "bz bill Pro activation code",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "AI ledger that imports and deduplicates bank and payment-platform statements, reviews transactions, and analyzes spending in Obsidian.",
+ "tags": [
+  "screenshots",
+  "local-first",
+  "offline"
+ ],
+ "textHash": "aa735c622684a06a6af7ab535cff59c14df59cc2"
+}

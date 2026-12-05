@@ -1,0 +1,85 @@
+{
+ "also": [
+  "calendar",
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Mirror CalDAV events and tasks as notes",
+  "Mirror CardDAV contacts as notes",
+  "Write changes back via confirmed commands with diffs",
+  "Match existing notes to server entries",
+  "Expose a versioned read/write API for other plugins"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.15.1+. Tested end-to-end only against Radicale; mailbox.org and Nextcloud not verified live. No telemetry; passwords kept in Obsidian's per-device secret storage with no cross-device sync. No bidirectional merge by design, and deletions are never mirrored.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Calendars, tasks and contacts live on a server Obsidian cannot see, so they are not linkable, queryable, or part of the vault.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "0722f6d10db10cc570a15934aecf0205ac8f2f9c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "written the way TaskNotes expects it",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the same standards as mailbox.org and Nextcloud",
+   "plugin": "Nextcloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the same standards as mailbox.org and Nextcloud",
+   "plugin": "mailbox.org",
+   "type": "integrates"
+  },
+  {
+   "evidence": "tested against Radicale",
+   "plugin": "Radicale",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "CalDAV/CardDAV server over HTTPS with Basic Auth",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "CalDAV/CardDAV server account",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Plugin that mirrors CalDAV events, tasks and CardDAV contacts as Markdown notes, with the server as source of truth.",
+ "tags": [
+  "caldav",
+  "nextcloud",
+  "tasknotes",
+  "contacts",
+  "ics"
+ ],
+ "textHash": "7159222596b43ca08dd2eec33dcf271d15ab368a"
+}

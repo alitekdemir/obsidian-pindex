@@ -1,0 +1,59 @@
+{
+ "also": [
+  "code",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open and embed 3D model files in panes",
+  "Render 3d, gltf and shapes code blocks",
+  "Orbit, zoom, pan and save camera angles",
+  "Move and scale top-level glTF nodes into edit files",
+  "Generate models from text prompts via an LLM endpoint"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Page preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general 3D modelling suite; it views and lightly edits existing model files inside notes.",
+ "extras": "Requires Obsidian 1.15.1 or newer and WebGL. Draco-compressed files cannot be read; Meshopt works. Mobile works but large models are slow and the simultaneous 3D view limit is hit sooner. Model by prompt sends prompts to Anthropic when a Claude entry is used.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "Generated 3D output usually lives next to the note that discusses it, but you have to leave Obsidian to look at it.",
+ "primary": "images",
+ "problem": "Generated 3D output such as floor plans, scans or CAD exports normally requires leaving Obsidian to view it.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "3a239ae51110f62f645fabfcfa081ea6c82c8827",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible language model endpoint or Claude entry in LLM Endpoint Manager",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Renders 3D model files and code blocks inline in notes with orbit, zoom and pan controls.",
+ "tags": [
+  "3d",
+  "glb",
+  "gltf",
+  "stl",
+  "webview",
+  "openai-compatible",
+  "claude"
+ ],
+ "textHash": "833e2fbbe907beca63ec11170535965d9fe30425"
+}

@@ -1,0 +1,80 @@
+{
+ "also": [
+  "ai",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render interactive Plotly charts from plotly code blocks",
+  "Fit chart width to the note and to PDF pages",
+  "Build checked chart blocks from CSV files and Markdown tables",
+  "Profile and analyze CSV columns",
+  "Compare existing charts with their source data"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a hand-drawn or sketch chart tool; it renders Plotly charts defined in code blocks.",
+ "extras": "Fork of obsidian-plotly; agent tools must be approved in a compatible host before use, and CSV tools are limited to 100 columns, 100,000 rows and 5 MiB.",
+ "intent": "alternative",
+ "intentEvidence": "It is a fork of obsidian-plotly by Dmitriy Shulha (MIT), updated to Plotly.js 4 and D3 7.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "charts",
+ "problem": "Obsidian cannot draw interactive Plotly charts without JavaScript, and agents writing chart blocks have no way to compute values from vault data or validate the result.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "d3b5bad47e38e340f5fba9b61aade748da434f28",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It is a fork of obsidian-plotly by Dmitriy Shulha (MIT), updated to Plotly.js 4 and D3 7.",
+   "plugin": "obsidian-plotly",
+   "type": "fork"
+  },
+  {
+   "evidence": "Paired with Verbex, an AI agent for Obsidian, you describe the chart you need in plain words",
+   "plugin": "Verbex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "This needs the Dataview plugin with Enable JavaScript queries turned on in its settings.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "build_chart also returns a staticBlock that a compatible HWPX Exporter renders into an HWPX document",
+   "plugin": "HWPX Exporter",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Verbex",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Renders interactive Plotly charts from YAML or JSON code blocks in notes, and provides read-only tools that let LLM agents build and check chart blocks.",
+ "tags": [
+  "dataview",
+  "llm",
+  "ai-agents",
+  "tool-calling",
+  "yaml"
+ ],
+ "textHash": "a654cec81d33c889006511ad103fc9674f953d1e"
+}

@@ -1,0 +1,90 @@
+{
+ "also": [
+  "ai",
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run interactive shell terminals inside Obsidian",
+  "Review Claude Code file edits with word-level diffs",
+  "Coordinate multiple Claude sessions with groups and an inbox",
+  "Explain failed commands and suggest fixes",
+  "Log Claude sessions to vault notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "macOS/Linux only; Windows unsupported. Session logging, agent control, and agent browser are off by default; no default hotkeys.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "developers",
+ "problem": "Obsidian has no built-in terminal, and reviewing Claude Code's file edits or failed commands requires leaving the app or copying context into a separate chat.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "4ace983129160d001b78b541a2198c50496a6dae",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A real terminal inside Obsidian that never lets you lose the thread on what Claude Code just did.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Vault Publisher offers its site preview this way",
+   "plugin": "Vault Publisher",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python 3.9+",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code CLI",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Claude Code login",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "git",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Claude Code auth token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Terminal emulator with shell integration and a Claude Code review workflow for diffs, undo, and multi-agent sessions.",
+ "tags": [
+  "claude-code",
+  "terminal",
+  "cli",
+  "diff",
+  "ai-agents",
+  "agent-skills"
+ ],
+ "textHash": "bf7c50283c7522a687bafb90faae64dfa6b6e2ef"
+}

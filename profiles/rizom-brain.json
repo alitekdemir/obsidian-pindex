@@ -1,0 +1,65 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes and images both ways",
+  "Rename notes across vault and brain",
+  "Settle conflicts side by side",
+  "Ask the brain questions with sources",
+  "Publish entries to the brain"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a standalone AI assistant; it is a sync plugin for a Rizom brain, with chat and publishing as extra features.",
+ "extras": "Notes in folders of your own and canvases are not synced, and Obsidian's own settings are not synced between devices. Publishing needs an admin of the brain. The app password is kept in Obsidian's secret storage, outside the vault, and is readable by other installed plugins.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "A local vault drifts out of step with a Rizom brain, and edits made in both places can be lost.",
+ "profiledAt": "2026-12-01",
+ "provider": "Baidu",
+ "readmeHash": "f7b9d31296bdec532a248171819a1ced2dcc5ac4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Keep an Obsidian vault on your own device in step with your Rizom brain.",
+   "plugin": "Rizom brain",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Rizom brain 0.2.0-alpha.769 or later with its drive turned on",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Rizom brain account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Two-way sync plugin that keeps a local vault in step with a Rizom brain, syncing notes, images, PDFs and EPUBs.",
+ "tags": [
+  "two-way-sync",
+  "conflict-resolution",
+  "epub",
+  "ai-chat"
+ ],
+ "textHash": "38ad9c15780063f9bc38d81065bd7dbdd08ce8f0"
+}

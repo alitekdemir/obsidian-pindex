@@ -1,0 +1,110 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Pair devices with QR invitations",
+  "Exchange notes, attachments, and preferences",
+  "Preserve conflicts and local deletions",
+  "Display OmniCore diary and finance panels",
+  "Connect optional health and bank sources"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "The README documents self-hosted deployment, relay limits, and optional integrations; the meal estimator may download a 90.2 MiB model.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian lacks a self-hosted way to keep notes, attachments, and preferences synchronized across devices without relying on a hosted service.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "79e87cbecf32a24cd02d6eb358f2027ddf717baf",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If you already have a daily step sensor in Home Assistant",
+   "plugin": "Home Assistant",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Mi Fitness cloud access appears as available only when the operator has an approved Xiaomi application",
+   "plugin": "Mi Fitness",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Optional bank connections use SimpleFIN Bridge or the SberBusiness broker",
+   "plugin": "SimpleFIN Bridge",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Optional bank connections use SimpleFIN Bridge or the SberBusiness broker",
+   "plugin": "SberBusiness",
+   "type": "integrates"
+  },
+  {
+   "evidence": "use the signed «Ходьба LifeRPG» shortcut to export an Apple Health report",
+   "plugin": "Apple Health",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OmniCore server",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 22+ and qrencode",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Home Assistant",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Xiaomi application and scope",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "SimpleFIN Bridge or SberBusiness broker",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Cloudflare Worker deployment",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Self-hosted sync plugin that pairs devices by QR and exchanges notes, attachments, and preferences while showing OmniCore panels.",
+ "tags": [
+  "self-hosted",
+  "two-way-sync",
+  "qr-code",
+  "encryption",
+  "local-server",
+  "cloudflare",
+  "apple-shortcuts"
+ ],
+ "textHash": "9a9df939f30a4f3c8155a75c787931d48d9066bd"
+}

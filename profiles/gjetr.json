@@ -1,0 +1,108 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run persistent agents locally or over SSH",
+  "Show live agent terminals as tabs",
+  "Render Claude Code sessions as Markdown",
+  "Control agents from a phone through a relay",
+  "Dictate prompts and read answers aloud"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Callouts",
+   "Task lists",
+   "Themes and CSS snippets"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Mobile access requires a desktop herdr-core machine, gjetr-relay, and Tailscale; the phone cannot run agents. Voice API keys are kept in Obsidian secret storage and may be readable by other plugins in the same vault. The plugin id was herdr through 0.5.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian lacks a built-in way to run and monitor persistent coding agents beside notes across desktop and mobile.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "6c040643e268b48eeaceb341bc761a2e0f7a38b4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Agents run in herdr-core or herdr with your own CLIs, flags and config",
+   "plugin": "herdr",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Agents run in herdr-core or herdr with your own CLIs, flags and config",
+   "plugin": "herdr-core",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Run Claude Code directly from Obsidian to get up and running straight away.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "it reaches herdr-core through gjetr-relay, a small program",
+   "plugin": "gjetr-relay",
+   "type": "integrates"
+  },
+  {
+   "evidence": "published to your Tailscale network only",
+   "plugin": "Tailscale",
+   "type": "integrates"
+  },
+  {
+   "evidence": "or a service you choose: OpenAI, ElevenLabs or a server of your own.",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "or a service you choose: OpenAI, ElevenLabs or a server of your own.",
+   "plugin": "ElevenLabs",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "herdr-core, herdr, or Claude Code",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Tailscale and gjetr-relay",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "voice provider API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Plugin that runs persistent coding agents in the vault via herdr or herdr-core, with terminal tabs, a Claude Code Markdown view, mobile access, and voice.",
+ "tags": [
+  "ai-agents",
+  "claude-code",
+  "terminal",
+  "ssh",
+  "tailscale",
+  "speech-to-text",
+  "text-to-speech",
+  "android"
+ ],
+ "textHash": "936764a35f1a4cb031753709cf068dcb0bca9204"
+}

@@ -1,0 +1,63 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Deploy bundled Python and Playwright backend",
+  "Register a recurring background sync job",
+  "Download Zoom transcripts into a vault folder",
+  "Run interactive Zoom SSO login",
+  "Backfill older notes by expanding the notes list"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a vault-sync tool; it only pulls Zoom AI Companion transcripts into a vault folder.",
+ "extras": "Desktop-only. First deploy needs network access to download portable Python and Playwright browser bits. Not yet in the community plugin directory, so the README recommends BRAT or manual install.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Zoom AI Companion transcripts stay inside Zoom, so getting them into a vault as notes means downloading and filing them by hand.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "eee382221cf98f17328a028d2250fadce597488d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "download Zoom AI Companion / My Notes transcripts into your vault",
+   "plugin": "Zoom",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Zoom account with AI Companion / My Notes",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python 3.11+",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Desktop plugin that deploys and controls a Python and Playwright backend to download Zoom AI Companion transcripts into the vault.",
+ "tags": [
+  "transcription",
+  "meeting-notes",
+  "scheduling",
+  "python"
+ ],
+ "textHash": "e5152657d2e1541f7c8f180ae4d6b13763416ffe"
+}

@@ -1,0 +1,75 @@
+{
+ "also": [
+  "json",
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Apply settings profiles from notes",
+  "Review per-key diffs before writes",
+  "Redact secrets from profiles and chat",
+  "Snapshot and restore settings files",
+  "Draft profiles with a local-LLM chat"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Hotkeys"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Version 1 excludes appearance/CSS and writing app.json, appearance.json, core-plugins.json or community-plugins.json; the chat was tested in mobile emulation, not on a physical device; detailed reference and troubleshooting are in linked documentation.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "Settings live in JSON files inside your configuration folder, and changing them by hand is easy to get wrong and hard to undo.",
+ "primary": "automation",
+ "problem": "Changing JSON settings files by hand is easy to get wrong and hard to undo.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "51b488deb29a4fc69fa535633dbf25cd1c9039f3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Lessons learned from Config Sync (MIT, xooooooooox/obsidian-config-sync) informed several edge cases.",
+   "plugin": "Config Sync",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Endpoints come from the LLM Endpoint Manager if it is installed",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible local server",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Settings profile and local-LLM chat tool that reviews diffs, redacts secrets, and snapshots Obsidian plugin settings before writing.",
+ "tags": [
+  "local-llm",
+  "openai-compatible",
+  "ollama",
+  "lm-studio",
+  "secret-storage",
+  "redaction",
+  "diff",
+  "undo"
+ ],
+ "textHash": "e89abe1ede29568c1f88b163fac0a3c971d33714"
+}

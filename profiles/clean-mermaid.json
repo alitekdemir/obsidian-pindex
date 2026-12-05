@@ -1,0 +1,60 @@
+{
+ "also": [
+  "markdown",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render mermaid blocks as clean cards",
+  "Apply ELK or Dagre layout",
+  "Zoom and pan diagrams",
+  "Export diagrams as PNG or SVG",
+  "Apply built-in and custom themes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; does not load on Obsidian mobile. Requires Obsidian 1.14.4 or newer. Bundles its own Mermaid renderer, making main.js a few MB. Only one Mermaid renderer can be active; shows a one-time notice if another renderer is detected. Exports use the browser download.",
+ "intent": "improve",
+ "intentEvidence": "Clean Mermaid renders every ```mermaid block in Obsidian as a tidy card",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian's built-in Mermaid rendering uses the Dagre layout and stock styling, giving oversized decision diamonds and diagrams that do not fit the pane well.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "7b2db30e5cc8324cca26cd50ea5e665e1d2dadf0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Disabling the plugin restores Obsidian's own Mermaid rendering and leaves nothing behind.",
+   "plugin": "Obsidian's own Mermaid rendering",
+   "type": "replaces"
+  },
+  {
+   "evidence": "The plugin ships its own renderer, so it does not depend on the Mermaid version bundled with Obsidian",
+   "plugin": "Mermaid",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Mermaid renderer that shows each mermaid block as a clean card with ELK layout, auto-fit, zoom and pan, and PNG/SVG export.",
+ "tags": [
+  "mermaid",
+  "diagrams",
+  "svg",
+  "png"
+ ],
+ "textHash": "ac9995ac140a46471863af89faa018f6dbc01686"
+}

@@ -1,0 +1,103 @@
+{
+ "also": [
+  "integrations",
+  "research"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Collect YouTube captions or accept a pasted transcript",
+  "Translate captions into the chosen summary language",
+  "Summarize into a structured study note with keywords and topics",
+  "Bulk summarize a list of links and keep failed ones for retry",
+  "Track channel subscriptions and auto-summarize new videos daily"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13.0 or later; AWS profile and SSO authentication need the desktop runtime with Node.js 20+. Captions are sent to the selected AI provider and may incur usage fees. No speech-to-text fallback when captions are missing.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Getting a YouTube video's content into Obsidian normally means copying transcripts by hand or running separate download and transcription tools.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "0188efc781aa6012b07d36a44f511ca45331cf4f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Fetch YouTube captions inside Obsidian",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Amazon Bedrock with AWS profile authentication first (IAM Roles Anywhere, SSO)",
+   "plugin": "Amazon Bedrock",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI and OpenAI-compatible servers, Anthropic Claude, Google Gemini",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI and OpenAI-compatible servers, Anthropic Claude, Google Gemini",
+   "plugin": "Anthropic Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI and OpenAI-compatible servers, Anthropic Claude, Google Gemini",
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Point an OpenAI-compatible server such as Ollama or LM Studio at a local address",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Point an OpenAI-compatible server such as Ollama or LM Studio at a local address",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key or AWS credentials",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "YouTube Data API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "AWS profile credentials (AWS CLI or aws_signing_helper)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Fetches YouTube captions and turns them into translated, AI-written study notes with a one-line summary, key insights and keywords.",
+ "tags": [
+  "youtube",
+  "summarization",
+  "translation",
+  "llm",
+  "openai",
+  "claude",
+  "gemini",
+  "ollama"
+ ],
+ "textHash": "6274034021182e92ed6b1adf50c4b95701a2b8cf"
+}

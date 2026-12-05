@@ -1,0 +1,63 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read the newest Super Productivity backup",
+  "Write total hours worked to daily-note frontmatter as metric_hours-worked",
+  "Configure the daily notes folder and Moment path format",
+  "Count each top-level task once so subtask time is not double-counted"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a time tracker; it only copies totals from Super Productivity backups into note frontmatter.",
+ "extras": "Desktop only. Reads Super Productivity's local automatic backups and writes no project or task data to the vault. The settings tab shows the exact path it will use.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Hours tracked in Super Productivity are missing from Obsidian daily notes, so weekly and monthly reviews have no record of time worked.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "a46b0c43fd8b40fd74bfbeadafcea24d5a63204e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "reads the newest Super Productivity backup and writes total hours worked into daily-note frontmatter",
+   "plugin": "Super Productivity",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Existing weekly/monthly Dataview blocks pick it up automatically.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Super Productivity",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Desktop plugin that reads the newest Super Productivity backup and writes total hours worked into daily-note frontmatter.",
+ "tags": [
+  "dataview",
+  "daily-notes",
+  "time-tracking"
+ ],
+ "textHash": "02e6a998d07f3c82a4912e24c0df6400ef7d34ef"
+}

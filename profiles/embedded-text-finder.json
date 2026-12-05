@@ -1,0 +1,64 @@
+{
+ "also": [
+  "links"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Find containing notes by embed text",
+  "Search heading and block embeds",
+  "Follow nested embeds two levels deep",
+  "Report missing sources, cycles, and depth limits",
+  "Export results and save search presets"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: presets, incremental index, and export require a GitHub Sponsors sponsorship ($9/month or $29 once) covering all NoteMods plugins; core search is free. Requires Obsidian 1.13.4 or later. No network requests or telemetry until GitHub sign-in, and Pro works offline up to 14 days. Physical mobile devices and Linux desktop were not tested.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Obsidian's search doesn't reveal which note contains a match when the matching text lives inside an embedded note rather than the container's own body.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "5939a639df870ee8fd5f83dea6338882e296f6f5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "GitHub handles the payment.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Search tool that finds containing notes by matching literal text inside their Markdown embeds, showing container and source paths.",
+ "tags": [
+  "wikilinks",
+  "embeds",
+  "block-references"
+ ],
+ "textHash": "a757b0fc3d7d1afad7cc840ea8253a6ac57f8019"
+}

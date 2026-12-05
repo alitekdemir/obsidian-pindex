@@ -1,0 +1,104 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with an OpenAI-compatible model about the vault",
+  "Search notes and read notes, Bases and Canvas files",
+  "Approve or cancel writes outside the Koda folder",
+  "Store memory and skills as Markdown notes",
+  "Attach the open note, tabs or related notes as context"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Full documentation, tutorial and troubleshooting live on a separate site; local model servers need CORS enabled for chat to work.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian offers no built-in way to ask an assistant questions about your notes while keeping control over what it reads and changes.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "128109c0c12bd621a1695ccf14438841848c4477",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With Vault Retrieval installed, Koda adds search by meaning",
+   "plugin": "Vault Retrieval",
+   "type": "integrates"
+  },
+  {
+   "evidence": "any other model gets the text recognised by Image to Markdown",
+   "plugin": "Image to Markdown",
+   "type": "integrates"
+  },
+  {
+   "evidence": "generate_image asks Local Image Generator for a picture",
+   "plugin": "Local Image Generator",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude (Anthropic API) works through the LLM Endpoint Manager",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible chat endpoint (LM Studio, Ollama or a hosted provider)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Hosted provider API key",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Vault Retrieval",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Image to Markdown",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Local Image Generator",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Chat sidebar agent that searches and reads vault notes, proposes writes for approval, and keeps its memory and skills as editable Markdown notes.",
+ "tags": [
+  "ai-agents",
+  "llm",
+  "openai-compatible",
+  "local-llm",
+  "ollama",
+  "lm-studio",
+  "tool-calling",
+  "semantic-search"
+ ],
+ "textHash": "4ec54f22a53f0371453f13c51ac229876a8d1351"
+}

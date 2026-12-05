@@ -1,0 +1,86 @@
+{
+ "also": [
+  "outlining",
+  "markdown"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Edit Markdown headings and list items as mind map nodes",
+  "Import .xmind files and convert them to Markdown notes",
+  "Embed editable or read-only maps in notes via mindmap code blocks",
+  "Export maps as PNG, SVG, or PDF",
+  "Review maps with recite mode and FSRS spaced repetition"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Outline",
+   "Embeds",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation site at obsidian.gogoga.top with live browser examples; interface follows Obsidian's language (English or Simplified Chinese); diagnostics records are kept outside the vault and never uploaded; comments in .xmind files are not imported yet.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian's editor is linear, so there is no visual map view that stays in sync with the same Markdown file.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "6b48c9dacf12affa3a6892a87fb3c52a61b9c978",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Put an .xmind file in your vault and open it directly",
+   "plugin": "XMind",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you also use Markmind, which claims mindmap blocks too",
+   "plugin": "Markmind",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Reading PDFs: copy a selection in PDF++",
+   "plugin": "PDF++",
+   "type": "integrates"
+  },
+  {
+   "evidence": "scheduled with FSRS (the algorithm Anki uses)",
+   "plugin": "Anki",
+   "type": "inspired"
+  },
+  {
+   "evidence": "work like in the gogoga Table plugin, without installing it",
+   "plugin": "gogoga Table",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "PDF++",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Mind map editor that treats Markdown headings and list items as nodes, so map and note edits stay in sync.",
+ "tags": [
+  "mind-map",
+  "xmind",
+  "spaced-repetition",
+  "fsrs",
+  "anki",
+  "active-recall"
+ ],
+ "textHash": "42438946ffaeaf0acc5072b34ff910c3cd87f8d5"
+}

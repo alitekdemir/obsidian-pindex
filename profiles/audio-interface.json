@@ -1,0 +1,78 @@
+{
+ "also": [
+  "integrations",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read notes or selections aloud with system or downloaded voices",
+  "Export notes or selections as WAV files",
+  "Transcribe audio files into notes",
+  "Create spoken-word files through an Apple Shortcut",
+  "Configure voice, rate, output profile, and target folder"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an audio-device or recording interface; it reads notes aloud, exports WAV, and transcribes audio files.",
+ "extras": "WAV export and the downloadable voice are desktop-only; mobile transcription and spoken-word files use an Apple Shortcut. Transcription is off by default and accepts only local addresses.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Reading notes aloud, exporting speech as WAV, and transcribing recordings locally are not available out of the box.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "5dec5c5753806d887b02848e9c64fa5b9cbbea56",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The companion program is audio-ui — speech recognition (Parakeet) running locally on Apple Silicon.",
+   "plugin": "audio-ui",
+   "type": "integrates"
+  },
+  {
+   "evidence": "an Apple Shortcut transcribes audio files and turns text into a spoken-word file",
+   "plugin": "Apple Shortcuts",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.15.1 or newer",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "audio-ui companion program",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Apple Shortcuts",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Audio plugin that reads notes aloud with system or downloaded voices, exports WAV files, and transcribes audio into notes.",
+ "tags": [
+  "text-to-speech",
+  "speech-to-text",
+  "transcription",
+  "apple-shortcuts",
+  "ios",
+  "local-first",
+  "offline",
+  "privacy"
+ ],
+ "textHash": "428f70bd32ab997d270acfde76c02e37bedda283"
+}

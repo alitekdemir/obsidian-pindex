@@ -1,0 +1,71 @@
+{
+ "also": [
+  "backup"
+ ],
+ "audience": [
+  "self-hosters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Synchronize vaults through a self-hosted server",
+  "Merge concurrent edits and preserve conflicted copies",
+  "Encrypt vault files with optional end-to-end encryption",
+  "Browse and restore earlier file versions",
+  "Back up vaults and history to Cloudflare R2"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No hosted service; requires a self-hosted Red Sync server and an invite code. The .obsidian settings folder is not synchronized, and only one sync tool should be used per vault.",
+ "intent": "alternative",
+ "intentEvidence": "Red Sync is a self-hosted alternative to a sync subscription.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Users who want to self-host vault syncing lack an Obsidian plugin that connects their devices through their own server.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "e3adad8141dbf459ce82de662fb93e6601602226",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Red Sync is a self-hosted alternative to a sync subscription.",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Cloudflare R2 keeps every file and a snapshot of each vault",
+   "plugin": "Cloudflare R2",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Red Sync server",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Self-hosted sync plugin that keeps Obsidian vaults in sync across devices with live merging, optional end-to-end encryption, file history, and R2 backups.",
+ "tags": [
+  "self-hosted",
+  "end-to-end-encryption",
+  "cloudflare",
+  "version-history",
+  "conflict-resolution",
+  "qr-code",
+  "docker"
+ ],
+ "textHash": "bc9268bf8f9afda89f2f370e0cb2008e6e710916"
+}

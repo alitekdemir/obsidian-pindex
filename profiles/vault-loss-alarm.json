@@ -1,0 +1,67 @@
+{
+ "also": [
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Compare vault files against a saved baseline",
+  "Report missing paths and last known sizes",
+  "Count delete events in a rolling window",
+  "Detect Markdown notes that became empty",
+  "Write restore checklists for missing files"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a recovery tool; it only detects and reports missing or emptied files.",
+ "extras": "Core features are free; Pro features require a GitHub Sponsors sponsorship of $9/month or $29 once and GitHub sign-in. Pro can work offline for up to 14 days after a successful check.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Obsidian does not alert users when notes or attachments disappear from the vault due to sync or backup issues.",
+ "profiledAt": "2026-12-03",
+ "provider": "Nvidia",
+ "readmeHash": "7876ac2a4863b6f4beda211479d2475315c1b336",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sign in uses the GitHub device flow.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Vault-loss monitor that compares the vault file list against a saved baseline and alerts on missing paths, empty notes, and delete events.",
+ "tags": [
+  "vault-health"
+ ],
+ "textHash": "d6cf9e8cab23230807046f4310d4f480b5d18ef2"
+}

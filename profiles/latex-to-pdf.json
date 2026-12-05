@@ -1,0 +1,67 @@
+{
+ "also": [
+  "pdf",
+  "export"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Compile LaTeX code blocks or .tex.md notes into PDFs",
+  "Use an installed TeX program or built-in pdfTeX",
+  "Write the PDF beside the note or to a property-defined path",
+  "Build every .tex.md note with one command",
+  "Report build results and reuse unchanged PDFs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general Markdown-to-PDF exporter; it compiles a LaTeX document held in a note into a PDF.",
+ "extras": "Desktop Obsidian only; built-in engine is pdfTeX 1.40.21 with LaTeX from February 2020, needs network on first build, cannot use xelatex/lualatex, and does not find files in subfolders; installed-program builds do not run bibtex/biber; PDFs from the two engines are not byte-identical.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "latex",
+ "problem": "Obsidian can display LaTeX source but does not compile a full LaTeX document in a note into a PDF beside it, especially when no local TeX installation is available.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "3b78513e93792b3177009356afc739d42291dc6e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "with pdfTeX made into WebAssembly by the SwiftLaTeX project",
+   "plugin": "SwiftLaTeX",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the files of a TeX Live that the TeXlyre project hands out",
+   "plugin": "TeXlyre",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "LaTeX program (TeX Live, MacTeX or MiKTeX)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "LaTeX-to-PDF plugin that compiles a note's LaTeX code block into a PDF beside the note, using an installed TeX program or a built-in pdfTeX engine.",
+ "tags": [
+  "bibtex",
+  "code-blocks",
+  "academic-writing"
+ ],
+ "textHash": "01ac08770f74e97d383d5230550289b8a61c5c27"
+}

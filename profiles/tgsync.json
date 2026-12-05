@@ -1,0 +1,78 @@
+{
+ "also": [
+  "backup",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault through a private Telegram group",
+  "Encrypt files end-to-end",
+  "Merge concurrent note edits",
+  "Restore older and deleted files",
+  "Manage vault members and keys"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Alpha software; the README warns to test on a copy of your vault first. Automating a Telegram user account is described as a grey area under Telegram's ToS, so traffic must stay modest. Warns against running two sync tools on one vault. Protocol details are in PROTOCOL.md and HACKING.md.",
+ "intent": "alternative",
+ "intentEvidence": "Obsidian Sync, but free.",
+ "lifecycle": "experimental",
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian Sync needs a paid subscription and cloud storage, leaving no free encrypted way to sync a vault across devices.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "c524cb6771debe8627f175c93e6a7fae91e0cce7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Obsidian Sync, but free.",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Your vault lives in a private Telegram group",
+   "plugin": "Telegram",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Telegram",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Telegram API key",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "End-to-end encrypted vault sync that stores the vault in a private Telegram group with CRDT note merging and file history.",
+ "tags": [
+  "telegram",
+  "end-to-end-encryption",
+  "obsidian-sync",
+  "crdt",
+  "version-history"
+ ],
+ "textHash": "f342b3a0bb4075efb68ff71249f64e8aed572cdc"
+}

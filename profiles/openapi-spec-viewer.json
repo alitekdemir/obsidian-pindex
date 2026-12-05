@@ -1,0 +1,65 @@
+{
+ "also": [
+  "code"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Read local OpenAPI files",
+  "Group endpoints by tag",
+  "Show parameters and responses",
+  "Inspect schema references",
+  "Export endpoint notes (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an API client; it only reads OpenAPI files locally and never calls the described API.",
+ "extras": "Freemium: the reader is free; Pro (endpoint notes, bookmarks, saved filters) requires a GitHub Sponsors sponsorship of theluckystrike ($9/month or $29 once), which also unlocks other NoteMods plugins. Not a full OpenAPI validator, with no request runner or URL importer. Not tested on mobile, Linux, Windows, screen readers, or third-party themes.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "developers",
+ "problem": "Obsidian has no built-in way to browse an OpenAPI specification kept in the vault as a readable endpoint reference.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "6e53b6dcc65bfb791b7296a61369828c4972dd4f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sign in uses the GitHub device flow.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Read-only viewer that opens local OpenAPI JSON or YAML files and shows endpoints with parameters, content types, responses, and schema properties.",
+ "tags": [
+  "rest-api",
+  "yaml",
+  "read-only",
+  "local-first"
+ ],
+ "textHash": "9ceff98a2954a3031f5f67f1819efc7c0a020a6b"
+}

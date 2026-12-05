@@ -1,0 +1,69 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Preview chemical structures on hover",
+  "Show compound details and properties",
+  "Look up names via PubChem and Wikidata",
+  "Render fallback structures with RDKit",
+  "Cache resolved compounds for offline use"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Page preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "First lookup and image search require internet; cached compounds can render offline. RDKit WebAssembly is embedded; no separate .wasm file.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "science",
+ "problem": "Obsidian has no built-in way to inspect chemical structures and compound properties from names in notes.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "fabd8c5b6f160d977c51e51c22d16054132cd05d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "ChemHover uses PubChem to resolve chemical names and spelling suggestions",
+   "plugin": "PubChem",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Wikidata as a fallback for Brazilian Portuguese and German names",
+   "plugin": "Wikidata",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Wikipedia to look up structure images",
+   "plugin": "Wikipedia",
+   "type": "integrates"
+  },
+  {
+   "evidence": "renders the structure locally with RDKit",
+   "plugin": "RDKit",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Chemical structure hover previews that show structures and compound details for marked chemical names.",
+ "tags": [
+  "chemistry",
+  "hover-preview",
+  "wikipedia",
+  "offline"
+ ],
+ "textHash": "b345ed6c71a2ef6b634f820d0df2cf6d3def2b59"
+}

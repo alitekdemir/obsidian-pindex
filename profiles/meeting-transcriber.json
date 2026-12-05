@@ -1,0 +1,77 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Record online and in-person meetings",
+  "Transcribe audio with speaker diarization",
+  "Generate meeting summaries with action items",
+  "Rename speakers across notes",
+  "Link meeting notes from source note"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder",
+   "Task lists",
+   "Outgoing links",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; requires uv and ffmpeg; downloads large models on first use; stores voice embeddings locally; recording people may require their consent.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian has no built-in way to record meetings and insert speaker-labelled transcripts and summaries into notes.",
+ "profiledAt": "2026-12-02",
+ "provider": "Nvidia",
+ "readmeHash": "e2e0332f9c5f3b1b1a0d9ca33141e3844d80cc0c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Summary: any Ollama model (default qwen3.5:9b)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "uv",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "ffmpeg",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Meeting recorder that transcribes local audio with speaker diarization and writes summaries into Obsidian notes.",
+ "tags": [
+  "ollama",
+  "qwen",
+  "local-llm",
+  "local-first",
+  "offline",
+  "meeting-notes",
+  "summarization",
+  "action-items"
+ ],
+ "textHash": "fe303c789d06281a098e936494ef36ef4f3bef5c"
+}

@@ -1,0 +1,67 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish a note as a live link",
+  "Pause, resume, regenerate or unpublish a link",
+  "Password-protect a published note",
+  "Hold changes in review mode until published",
+  "Generate a QR code for a link"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: the free plan allows 3 active shared notes, 7 days of version history and no custom link names; Pro is billed through Creem. The plugin is MIT-licensed but the LINVAU server is closed source. AI review and the read-aloud option are only available when LINVAU enables them for an account.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Sharing a note from Obsidian means sending a static copy that goes stale and cannot be withdrawn, so there is no way to give someone one note that stays current.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "b6c744a1874673c83ca0763a94b1ca7067c8430e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "sends the text of that one note to the LINVAU server, which has it processed by Cloudflare Workers AI",
+   "plugin": "Cloudflare Workers AI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "LINVAU account",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "LINVAU Pro subscription",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Publishes individual notes as live web links that update on every save, with pause, password and QR code options.",
+ "tags": [
+  "share-links",
+  "password-protection",
+  "qr-code",
+  "freemium",
+  "cloudflare-workers",
+  "text-to-speech"
+ ],
+ "textHash": "0982e2b19ca1e1bddc97202695995634ea8edf1d"
+}

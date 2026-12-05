@@ -1,0 +1,69 @@
+{
+ "also": [
+  "commands",
+  "utilities"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render ```button code blocks as buttons in Reading view and Live Preview",
+  "Run Obsidian commands by name",
+  "Open web, email and Obsidian links",
+  "Insert, prepend or replace text at chosen lines or in new notes",
+  "Chain several actions in sequence"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Free tier covers command, link, text, copy, inline and chain buttons; Pro ($29 once or $9 a month) adds template buttons, calculate buttons and a vault-wide check. Needs Obsidian 1.13.4 or newer. Command buttons rely on an undocumented Obsidian API and fail with a notice if it changes. Inline buttons show in Reading view only; canvas buttons and nested chains are not supported.",
+ "intent": "alternative",
+ "intentEvidence": "Turn off the Buttons plugin first, or each block shows two buttons.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "automation",
+ "problem": "Notes that already contain ```button blocks need a plugin to render and run them, and writing to a note from a button can lose edits made at the same time.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "42b3cdb7d96a1e60cf555559014ae3c9d7d21f69",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Turn off the Buttons plugin first, or each block shows two buttons.",
+   "plugin": "Buttons",
+   "type": "alternative"
+  },
+  {
+   "evidence": "They look in the folder of the core Templates plugin and of Templater, like Buttons.",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "NoteMods Pro via GitHub Sponsors",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Renders ```button code blocks as clickable buttons that run commands, open links, insert or copy text, using the Buttons plugin's syntax.",
+ "tags": [
+  "code-blocks",
+  "clipboard",
+  "macros",
+  "freemium"
+ ],
+ "textHash": "f5ab8bb06aecb19ce72ae1ea8b31652764fa21bc"
+}

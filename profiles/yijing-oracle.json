@@ -1,0 +1,93 @@
+{
+ "also": [
+  "ai",
+  "images"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Cast three-coin I Ching hexagrams with changing lines",
+  "Save readings as Markdown notes with frontmatter",
+  "Show Wilhelm hexagram texts in German or English",
+  "Stream optional local LLM interpretations",
+  "Generate optional local meditation images"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Optional AI interpretation and image generation are off by default; API keys are stored in Obsidian's OS-encrypted keychain, not the vault.",
+ "intent": "alternative",
+ "intentEvidence": "Native Obsidian re-implementation of the oracle core from the Yijing web/app project.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "A focused plugin where the vault is the oracle journal.",
+ "primary": "utilities",
+ "problem": "Obsidian has no built-in way to cast I Ching hexagrams and keep each reading as a searchable, linkable note.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "3697c36673ded349df473e1015a4a658a8293449",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Native Obsidian re-implementation of the oracle core from the Yijing web/app project.",
+   "plugin": "Yijing web/app project",
+   "type": "alternative"
+  },
+  {
+   "evidence": "through the Local Image Generator plugin",
+   "plugin": "Local Image Generator",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With the LLM Endpoint Manager installed, the endpoints and keys come from there instead.",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "an OpenAI-compatible local server (e.g. LM Studio or Ollama)",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "an OpenAI-compatible local server (e.g. LM Studio or Ollama)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible local server (e.g. LM Studio or Ollama)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key for AI endpoint",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Local Image Generator",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Three-coin I Ching oracle that casts hexagrams, shows Wilhelm texts, and saves each reading as a linked Markdown note.",
+ "tags": [
+  "local-first",
+  "offline",
+  "ollama",
+  "lm-studio",
+  "openai-compatible",
+  "local-llm",
+  "image-generation",
+  "note-creation"
+ ],
+ "textHash": "82e3307d4158e10c16c4eb453a7afa160bb3b0c2"
+}

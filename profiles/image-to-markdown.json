@@ -1,0 +1,77 @@
+{
+ "also": [
+  "pdf",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Transcribe embedded images and PDFs to Markdown",
+  "Stream transcription results into sidebar cards",
+  "Generate descriptions for text-sparse images",
+  "Refine transcripts with prose feedback",
+  "Show a diff before overwriting transcripts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.15.1+; HEIC/HEIF images are skipped; API keys are stored in Obsidian's keychain.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "It was split out of vault-rag because image transcription is not RAG.",
+ "primary": "ocr",
+ "problem": "Obsidian notes can contain text-bearing images and PDFs that cannot be searched or edited as text.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "c3e7410ac6ef72882323f09bc90dca769424fc83",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Image to Markdown was split out of vault-rag 0.2.0 on 2026-06-21 because image transcription is not RAG",
+   "plugin": "vault-rag",
+   "type": "fork"
+  },
+  {
+   "evidence": null,
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI-compatible local server running a vision-capable model (e.g. LM Studio)",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible local server running a vision-capable model",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "OCR plugin that transcribes embedded images and PDFs in a note to Markdown with a local vision LLM, offline and non-destructively.",
+ "tags": [
+  "local-llm",
+  "vision-models",
+  "openai-compatible",
+  "lm-studio",
+  "offline"
+ ],
+ "textHash": "994144f5bbaacf551ce26243550aebf0423a2c21"
+}

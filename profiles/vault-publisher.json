@@ -1,0 +1,100 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Render vault notes through Obsidian into static HTML",
+  "Publish the built site to GitHub Pages",
+  "Preserve Dataview, Bases and Mermaid output",
+  "Publish HTML prototypes and embed them in notes",
+  "Add review comments and password-encrypt the site"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; publishing needs a running Obsidian and a GitHub repository; password protection is a shared secret, not access control; scale is unproven.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted Dataview, Bases and Mermaid output to survive publishing without reimplementing them outside Obsidian.",
+ "primary": "publishing",
+ "problem": "Publishing a vault as a static site usually loses Dataview, Bases and Mermaid output because external converters cannot run Obsidian's renderer.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "dbdc13f7b5060d69a58474ec0dce76611832f52e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With Terminus installed, the preview can open there as well as in your system browser",
+   "plugin": "Terminus",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin commits the built site through the Git Data API and points GitHub Pages at the branch.",
+   "plugin": "GitHub Pages",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Shared comments through GitHub issues.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "An open comment can be filed as an issue in GitHub, Jira or Asana",
+   "plugin": "Jira",
+   "type": "integrates"
+  },
+  {
+   "evidence": "An open comment can be filed as an issue in GitHub, Jira or Asana",
+   "plugin": "Asana",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a Cloudflare Worker and a GitHub App, both under their own accounts",
+   "plugin": "Cloudflare Workers",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian desktop 1.7.2 or later",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account and repository for GitHub Pages",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Terminus",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Static-site publisher that renders notes through Obsidian so Dataview, Bases and Mermaid output survives.",
+ "tags": [
+  "static-site",
+  "github-pages",
+  "dataview",
+  "mermaid",
+  "comments",
+  "password-protection"
+ ],
+ "textHash": "9d002e1a1bba3a61166b4bec502360bb50184067"
+}

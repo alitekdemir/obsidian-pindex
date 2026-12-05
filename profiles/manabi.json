@@ -1,0 +1,144 @@
+{
+ "also": [
+  "flashcards",
+  "templating"
+ ],
+ "audience": [
+  "Japanese language learners"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Create structured notes from one form",
+  "Generate romaji and kanji notes",
+  "Build book, chapter and exercise hierarchy",
+  "Insert live note views and home panel",
+  "Write templates and flashcard review lines"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.15.0 or later; detailed documentation is linked separately. It makes no network requests of its own, but optional Translate sends form text to the configured translation service.",
+ "intent": "alternative",
+ "intentEvidence": "Manabi replaces a stack of scripting plugins (Templater, Dataview, Meta Bind, CustomJS, QuickAdd) with one plugin",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Obsidian lacks a built-in structured workflow for Japanese study notes spanning vocabulary, kanji, grammar, textbook chapters and review.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "efda32583de8ddc8bf4163043671a50203994afd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Manabi replaces a stack of scripting plugins (Templater, Dataview, Meta Bind, CustomJS, QuickAdd) with one plugin",
+   "plugin": "Templater",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Manabi replaces a stack of scripting plugins (Templater, Dataview, Meta Bind, CustomJS, QuickAdd) with one plugin",
+   "plugin": "Dataview",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Manabi replaces a stack of scripting plugins (Templater, Dataview, Meta Bind, CustomJS, QuickAdd) with one plugin",
+   "plugin": "Meta Bind",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Manabi replaces a stack of scripting plugins (Templater, Dataview, Meta Bind, CustomJS, QuickAdd) with one plugin",
+   "plugin": "CustomJS",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Manabi replaces a stack of scripting plugins (Templater, Dataview, Meta Bind, CustomJS, QuickAdd) with one plugin",
+   "plugin": "QuickAdd",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Suggests English and native-language meanings and sentence translations in the forms.",
+   "plugin": "Translate",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Reviews the flashcard lines Manabi writes.",
+   "plugin": "Spaced Repetition",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a banner plugin such as Pixel Banner shows the book's cover on every chapter of it.",
+   "plugin": "Pixel Banner",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Banner and icon plugins (for example Pixel Banner, Iconic)",
+   "plugin": "Iconic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Manabi writes readings and word forms as aliases",
+   "plugin": "Another Quick Switcher",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Manabi writes the linker-include tag and the forms as aliases, so Virtual Linker can link them.",
+   "plugin": "Virtual Linker",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.15.0 or later",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Translate",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Spaced Repetition",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Pixel Banner",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Iconic",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Another Quick Switcher",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Virtual Linker",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Structured Japanese study-notes plugin for vocabulary, kanji, grammar and textbook chapters, with romaji, translations and flashcards.",
+ "tags": [
+  "japanese",
+  "language-learning",
+  "spaced-repetition",
+  "vocabulary",
+  "translation"
+ ],
+ "textHash": "28bf86e469d542c9885a72c057fcb87f632464dd"
+}

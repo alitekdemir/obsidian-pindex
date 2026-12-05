@@ -1,0 +1,84 @@
+{
+ "also": [
+  "files",
+  "developers"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Scans tool-specific folders for skills, agents, commands, rules and memories",
+  "Enables or disables items by moving them into a sibling disabled folder",
+  "Tags, favorites and groups items into cross-tool collections",
+  "Installs and updates items from GitHub with diff review and version history",
+  "Reports context cost, usage, health problems and cleanup candidates"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an in-Obsidian AI assistant; it catalogs and toggles skill files that external coding tools read from disk.",
+ "extras": "Desktop-only, since it reads and writes files on disk and shells out to git. Deleted or updated items go to the system Trash; on macOS the plugin asks once for permission to control Finder. Private repos need credentials saved by cloning once in Terminal.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted to end the graveyard of tool-specific folders and the manual friction of copying the same prompt into every project and agent.",
+ "primary": "ai",
+ "problem": "Skills, agents, commands and rules live in each coding tool's own folders, so nothing shows them all at once and copies pasted between tools drift out of sync.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "212007e213ca47d8a140de89fdad0c99a88e5fb6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Reads Claude Code's installed-plugins registry and Codex's installed plugin cache",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "turns your scattered ~/.claude/skills, ~/.cursor/rules, .github/prompts, and similar folders into one searchable, taggable library",
+   "plugin": "Cursor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Reads Claude Code and Codex session history (~/.claude/projects and ~/.codex/sessions)",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "across every coding tool you use: Claude Code, Cursor, Codex, Gemini CLI, and more",
+   "plugin": "Gemini CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Supported coding tools (Claude Code, Cursor, Codex, etc.)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Library that scans each coding tool's skill, agent, command and rule folders so you can tag, enable, update and track their usage.",
+ "tags": [
+  "agent-skills",
+  "claude-code",
+  "codex",
+  "cursor",
+  "mcp",
+  "github",
+  "token-usage"
+ ],
+ "textHash": "47d98100d1f0a2a886a70442242b701351de38c7"
+}

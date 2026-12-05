@@ -1,0 +1,79 @@
+{
+ "also": [
+  "research",
+  "footnotes"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Insert Pandoc-format citations from Zotero or a vault bibliography file",
+  "Preview citations formatted in a chosen citation style",
+  "List the note's cited sources in a sidebar bibliography tab",
+  "Place citations in footnotes automatically and renumber footnotes",
+  "Replace changed Better BibTeX citation keys in notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Footnotes view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Works on mobile and without Zotero by using .bib, CSL JSON and .csl files kept in the vault; beta and older versions can be installed with BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author, a Religious Studies scholar, built it for his own research and uses it in the university course he teaches.",
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to insert Pandoc-format citations from a reference library or to see a note's formatted bibliography.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "9509610b5cac2dbab7afa826124f30d0e5ad4996",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "cite sources from your Zotero library in Pandoc format",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install the Better BibTeX extension in Zotero — it gives sources their citation keys",
+   "plugin": "Better BibTeX",
+   "type": "integrates"
+  },
+  {
+   "evidence": "when you export with pandoc --citeproc, Quarto or my Pandoc GUI plugin",
+   "plugin": "Pandoc GUI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Better BibTeX",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Cites Zotero or vault bibliography sources in Pandoc format, previews formatted citations, lists the note's bibliography and automates footnotes.",
+ "tags": [
+  "zotero",
+  "citations",
+  "pandoc",
+  "bibtex",
+  "academic-writing"
+ ],
+ "textHash": "2dbb7aa44d1e48ae81bd608e6dd1dc22a0160f37"
+}

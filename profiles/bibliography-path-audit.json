@@ -1,0 +1,70 @@
+{
+ "also": [
+  "files",
+  "research"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Reads saved local path fields from citation tool settings",
+  "Shows path faults such as edge spaces and hidden Markdown suffixes",
+  "Checks a format sample for BibTeX or CSL JSON",
+  "Offers same-folder file matches for missing candidates",
+  "Labels external desktop paths as outside the vault"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Read-only; makes no network requests and includes no telemetry. The What's new tab promotes other NoteMods plugins and Zovo Chat and can be turned off.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Citation tools can fail to load references when a saved bibliography path has a small fault, and users have no built-in way to inspect the path and format.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "983bdbcb9a823e679f9e7b44293b26274a5c5e8d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Choose Citations or Citation Extended in the audit window.",
+   "plugin": "Citations",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Citation Extended lists entries with an explicit local-file or vault-file source and a supported format.",
+   "plugin": "Citation Extended",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Citations",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Citation Extended",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Read-only audit tool that checks saved local bibliography paths in Citations and Citation Extended settings and suggests corrected candidates.",
+ "tags": [
+  "citations",
+  "bibtex",
+  "local-first"
+ ],
+ "textHash": "93e036e282f510150ec8048dce9108cdbdb796a3"
+}

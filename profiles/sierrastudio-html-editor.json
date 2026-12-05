@@ -1,0 +1,63 @@
+{
+ "also": [
+  "editing",
+  "charts"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open and preview .html and .htm files in the vault",
+  "Edit selected elements through a properties panel",
+  "Edit table cells in a grid or paste tab-separated data",
+  "Edit chart titles, colors, legends, and data",
+  "Search HTML content and properties, including nested tags"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a source-code editor; changes are made visually through a properties panel rather than by writing markup.",
+ "extras": "Bundles offline runtimes for ECharts, Chart.js, D3, and Plotly but does not distribute Highcharts; HTML runs in an isolated canvas, so only files from trusted sources should be opened. No telemetry or cloud service.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "html",
+ "problem": "Obsidian cannot open or edit HTML files, so HTML documents in a vault stay as raw source or have to be handled outside the app.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "19d5f2267838758dc2c61e21cdadf61c9ce64ae0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "install Advanced Metadata Cache with its Non-Markdown module enabled",
+   "plugin": "Advanced Metadata Cache",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Editing adapters cover supported ECharts and Chart.js instances",
+   "plugin": "ECharts",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Advanced Metadata Cache",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Visual editor for HTML files in the vault that previews documents and lets you change elements, table cells, and chart data.",
+ "tags": [
+  "wysiwyg"
+ ],
+ "textHash": "4fea4ab66f35c949988a2807211b645b34cba178"
+}

@@ -1,0 +1,83 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync the vault with Supabase in real time",
+  "Edit the same note live across devices",
+  "Keep version history and restore deleted notes",
+  "Store attachments in Supabase Storage",
+  "Query note frontmatter and tags with SQL"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Detailed self-hosting instructions and a platform-by-platform guide are hosted outside the README. The hosted Supabase free plan is sufficient. On first Connect, Supabase emails a confirmation link whose redirect page fails to load; this is expected and the email is already confirmed by then.",
+ "intent": "alternative",
+ "intentEvidence": "this is an unofficial way to sync and back up your notes",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian's official Sync is paid, and there is no built-in way to edit the same note live across devices.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "ce88afa77bff512f94160df19e1023e7adeb69a0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Obsidian Sync is the official option",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "watch the changes show up as you type, a bit like Google Docs",
+   "plugin": "Google Docs",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Supabase project",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Supabase anon public key (and a personal access token or the setup SQL)",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Supabase account with email and password",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Docker (only for self-hosting Supabase)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Real-time vault sync plugin that connects Obsidian to a hosted or self-hosted Supabase project for live cross-device editing.",
+ "tags": [
+  "supabase",
+  "two-way-sync",
+  "self-hosted",
+  "conflict-resolution",
+  "version-history",
+  "offline"
+ ],
+ "textHash": "0e2b6d354cbb3d2b8c14d1df002a0e031d41d3d6"
+}

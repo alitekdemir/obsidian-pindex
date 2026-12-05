@@ -1,0 +1,71 @@
+{
+ "also": [
+  "sidebar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Collect tasks from vault notes into one sidebar panel",
+  "File tasks into time-horizon buckets by date rule or pin",
+  "Move tasks with quick buttons, drag-and-drop or context menu",
+  "Preview and apply a week plan in plan mode",
+  "Report completed tasks with a 10-week graph"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a replacement for the Tasks plugin; it is a separate panel that files existing task lines into buckets and reads Tasks' fields.",
+ "extras": "Beta builds are installed through BRAT. The plugin makes no background connections; links open in the default browser. Panel and settings are translated into 13 languages.",
+ "intent": "improve",
+ "intentEvidence": "Have the Tasks plugin? The two work together.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Tasks are spread over hundreds of notes, so there is no single view of what belongs to today, this week or someday.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "354cdd200c07c8725a566c3ea9752d8fbd4748ec",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Have the Tasks plugin? The two work together.",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Custom… opens the calendar of Kalendae, a companion plugin (1.7.0 or later).",
+   "plugin": "Kalendae",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Kalendae",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sidebar panel that gathers task lines from across the vault into GTD time-horizon buckets and writes each move back to its note.",
+ "tags": [
+  "gtd",
+  "tasks-plugin",
+  "subtasks",
+  "drag-and-drop",
+  "dataview"
+ ],
+ "textHash": "ba9e61c819d03508c4a73bf2225ccbb8d435079c"
+}

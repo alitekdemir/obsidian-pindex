@@ -1,0 +1,75 @@
+{
+ "also": [
+  "data",
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Define typed, signed edges with properties",
+  "Query notes using openCypher",
+  "Declare node types and schema notes",
+  "Render results as graph or table",
+  "Serve agents through an MCP/REST sidecar"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Full docs, a query cheat sheet, and a live demo are hosted on external sites (typedgraph.org); the agent sidecar is a separate headless service that runs without Obsidian, and queries are read-only and never modify notes.",
+ "intent": "new",
+ "intentEvidence": "Your Obsidian notes as a real graph : typed, signed, labeled edges with properties",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "The author wanted one line to say how two notes are related, since Obsidian links only say that they are.",
+ "primary": "graph",
+ "problem": "Obsidian links show that two notes are related but not how they are related.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "4104a83e8caa502ea7b5bb3222add7a236c16bef",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "works like Graph Link Types, so your existing lines keep working",
+   "plugin": "Graph Link Types",
+   "type": "extends"
+  },
+  {
+   "evidence": "a drop-in replacement for lat.md that also links code into the typed graph",
+   "plugin": "lat.md",
+   "type": "alternative"
+  },
+  {
+   "evidence": "local vector search (Ollama)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Typed property graph over your notes with signed, labeled edges, openCypher queries, graph views, and RAG-ready storage for agents.",
+ "tags": [
+  "knowledge-graph",
+  "query-language",
+  "mcp",
+  "rag",
+  "ollama",
+  "embeddings"
+ ],
+ "textHash": "959521f16c4f463d83305db34e74db8fb5cbf557"
+}

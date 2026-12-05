@@ -1,0 +1,62 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vaults with Dropbox",
+  "Merge non-overlapping edits",
+  "Keep conflict copies",
+  "Guard against mass deletion",
+  "Store undo copies"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a vault nesting or organization tool; it syncs each vault to Dropbox.",
+ "extras": "Free; donations voluntary. Not yet in the community plugin directory, so installation is manual. Dropbox is the only provider; .obsidian is not synced; default file size limit 50 MB; encryption is planned.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Syncing an Obsidian vault through Dropbox can produce merge conflicts and accidental mass deletions without dedicated safeguards.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "a3902b31d5e353cb1a2dc3fda4a2e738b2162c37",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Vault Nest uses only its App Folder (Apps/VaultNest Obsidian/) in Dropbox.",
+   "plugin": "Dropbox",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Dropbox",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Dropbox sync plugin for Obsidian that syncs each vault to its own App Folder with automatic three-way merging and safety guards.",
+ "tags": [
+  "dropbox",
+  "two-way-sync",
+  "conflict-resolution",
+  "version-history",
+  "privacy",
+  "secret-storage"
+ ],
+ "textHash": "dcff0241797e328a44cf295907e811ad71e7ed34"
+}

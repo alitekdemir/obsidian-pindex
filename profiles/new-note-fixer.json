@@ -1,0 +1,75 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Creates missing notes in the configured default location",
+  "Resolves ./ and ../ links against the linking note's folder",
+  "Refuses relative links that would leave the vault",
+  "Lists recent folders first in the folder picker",
+  "Opens a bundled demo vault"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a note formatter or template tool; it only changes where a clicked missing link creates the file.",
+ "extras": "The documentation is a demo vault that ships with each release and can be opened with a command on desktop only; beta versions install through BRAT.",
+ "intent": "improve",
+ "intentEvidence": "A link with a folder in it stops ignoring your default-location setting.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Clicking a link to a missing note creates it in inconsistent places: links containing a folder ignore the default-location setting, and relative links can create files outside the vault.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "1b21707361e41e1aa1a7073944d92e7847f48d57",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same creation trigger; decides where the note is created rather than whether",
+   "plugin": "Confirm New Note",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same creation trigger; optional default destination; honors paths and rewrites the resulting link",
+   "plugin": "Create In Chosen Folder",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same creation trigger; keeps the linked name; honors folder and relative paths written in the link",
+   "plugin": "Unresolved Link Helper",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different trigger: follows a clicked missing link",
+   "plugin": "Link Forge",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Link handler that makes clicks on missing notes create files in the configured default location, including folder and relative links.",
+ "tags": [
+  "wikilinks",
+  "relative-paths",
+  "note-creation",
+  "broken-links"
+ ],
+ "textHash": "0f83b2017f407dd9fb5707ed28b9f869515c0a0b"
+}

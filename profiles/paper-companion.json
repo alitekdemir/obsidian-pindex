@@ -1,0 +1,88 @@
+{
+ "also": [
+  "integrations",
+  "ai"
+ ],
+ "audience": [
+  "academics",
+  "students"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Search Zotero library by meaning",
+  "Create literature notes from Zotero items",
+  "Generate page-cited reading notes from PDFs",
+  "Answer questions about a paper",
+  "Find quotes across papers"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a paper-writing tool; it searches a Zotero library and creates literature and reading notes.",
+ "extras": "Requires desktop Obsidian, Zotero or an export fallback, and Ollama models; model-copied quotes should be checked before citing.",
+ "intent": "improve",
+ "intentEvidence": "Paper Companion does not replace it; it adds the parts that need a local model",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "research",
+ "problem": "Obsidian does not provide local semantic search of a Zotero library or page-cited reading notes from paper PDFs.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "4dd39adb4f1e7240b51fcbbf5038852e8211b129",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Zotero's local API is read without a token",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama is on localhost by default",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "let Better BibTeX auto-export Better BibTeX JSON",
+   "plugin": "Better BibTeX",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Paper Companion does not replace it; it adds the parts that need a local model",
+   "plugin": "Zotero Integration",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Zotero paper search and literature-note plugin that uses local embeddings and Ollama to produce page-cited reading notes and answers.",
+ "tags": [
+  "zotero",
+  "ollama",
+  "local-llm",
+  "semantic-search",
+  "literature-notes",
+  "embeddings",
+  "local-first",
+  "citations"
+ ],
+ "textHash": "78b5b773de87d19266c119e4b4579b074c47a21f"
+}

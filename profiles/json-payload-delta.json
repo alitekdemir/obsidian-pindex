@@ -1,0 +1,65 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Compare two local JSON files",
+  "List added, removed, and changed values",
+  "Create a Markdown report note with source links",
+  "Save named file pairs (Pro)",
+  "Ignore JSON Pointer paths (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a patch tool; it only compares two JSON files and writes a report note.",
+ "extras": "Core comparison is free; named file pairs and ignore rules require a GitHub Sponsors sponsorship of $9 per month or $29 once.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "Obsidian has no built-in way to diff two local JSON files and save the differences as a reviewable Markdown note.",
+ "profiledAt": "2026-12-04",
+ "provider": "Nvidia",
+ "readmeHash": "2b4128cbe3a576fb59ea10558efccc794e93303a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sign in uses the GitHub device flow.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "JSON file comparator that finds added, removed, and changed values between two local JSON files and writes a Markdown report note.",
+ "tags": [
+  "local-first",
+  "offline",
+  "github"
+ ],
+ "textHash": "def3f53147f9196ab0af4cb2837c022915557506"
+}

@@ -1,0 +1,60 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Look up selected words offline",
+  "Show phonetics, definitions, and base form",
+  "Collect words with sentence and source",
+  "Write per-article Markdown records",
+  "Guess base forms by rules"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Built-in browser lookup is experimental and relies on undocumented Obsidian Web Viewer internals that may stop working after updates. Desktop only (isDesktopOnly, uses Electron webview). Youdao fallback uses an unofficial endpoint without stability guarantees; turn it off for fully offline use. Not yet in the community directory; install manually or via BRAT. Chinese README available (README.zh-CN.md). minAppVersion 1.9.0.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Obsidian has no built-in way to look up English words while reading or to save a word together with its original sentence and source.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "f06df353cccc76b586ac448e237c44f87393134a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "An optional Youdao fallback covers what the dictionary does not know.",
+   "plugin": "Youdao",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Youdao Dictionary",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Vocabulary collector that looks up selected English words offline and saves each word with its sentence and source to Markdown.",
+ "tags": [
+  "vocabulary",
+  "dictionary",
+  "youdao",
+  "english",
+  "chinese",
+  "offline"
+ ],
+ "textHash": "71e7404faf43fc147382a51dff921ab5a9d62e91"
+}

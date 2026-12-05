@@ -1,0 +1,70 @@
+{
+ "also": [
+  "tables",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Draw one row per item of a list property",
+  "Sort rows by one or several columns",
+  "Group and filter rows (Pro)",
+  "Export the flat table to a Markdown note or CSV (Pro)",
+  "Embed the view in a note"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Markdown table reformatter; it turns the items of a list property into rows of a Bases view.",
+ "extras": "Free version flattens lists from up to 50 notes that have items; Pro ($29 once or $9 a month via GitHub Sponsors) removes that limit and adds grouping, row filters and export. Requires Obsidian 1.13.4 or later, and the list of objects must be written in source mode because the Properties panel cannot edit it.",
+ "intent": "improve",
+ "intentEvidence": "The core table view of Bases gives one row per note, so the whole list is one cell.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "The core Bases table view shows one row per note, so a list of objects stored in a property collapses into a single cell.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "4356caaef9203ae6088698e1280bb5dcd46abefe",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Flatten Table is a view for Bases.",
+   "plugin": "Bases",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "NoteMods Pro (GitHub Sponsors)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Bases view that gives each item of a list property its own table row, with object keys as columns.",
+ "tags": [
+  "sorting",
+  "spreadsheet",
+  "yaml"
+ ],
+ "textHash": "bf5040b5694755166424a8318437fab834956a38"
+}

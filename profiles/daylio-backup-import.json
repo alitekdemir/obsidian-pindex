@@ -1,0 +1,71 @@
+{
+ "also": [
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Convert Daylio backups into journal notes",
+  "Preview entry counts, photos, and conflicts",
+  "Copy referenced photos into vault attachments",
+  "Merge entries into daily notes",
+  "Filter by date and set file name rules"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: core import is free; Pro features (daily-note merge, date filters, file name rules, saved rules) require a GitHub Sponsors sponsorship of theluckystrike ($9/month or $29 once) plus GitHub sign-in. Not tested against a real Daylio backup, iOS backups, or non-PNG photo display.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Daylio journal entries stay locked in a separate app and cannot be brought into an Obsidian vault.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "8082ac6aa15a756c91cdb8f3656348245508bc93",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Convert a local Daylio backup from Android into journal notes.",
+   "plugin": "Daylio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Daylio",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Importer that converts local Daylio v15 backups into journal notes with moods, activities, and photos.",
+ "tags": [
+  "mood-tracking",
+  "journaling",
+  "daily-notes",
+  "android",
+  "png"
+ ],
+ "textHash": "49a1a784aa4f8dd5e6ab449086f3235db678e8c3"
+}

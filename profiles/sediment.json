@@ -1,0 +1,86 @@
+{
+ "also": [
+  "review",
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Gate agent writes with path and operation rules",
+  "Hold and verify pending writes using SHA-256 hashes",
+  "Approve or reject diffs with snapshots and rollback",
+  "Record and export a searchable change timeline",
+  "Expose MCP tools and client setup for agents"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; timeline bounded by 500 tool calls and 200 snapshots; approval is a workflow aid, not a cryptographic sandbox.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Agent edits can change after review, vanish on restart, and leave no durable record of who wrote what or why.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "6bbccc577d75b40275d4b808e73262d8b8c96dcc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "One-click client setup supports 14 clients: OpenCode, Qoder (+ CN), Claude Desktop, Claude Code, Cursor",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "One-click client setup supports 14 clients: OpenCode, Qoder (+ CN), Claude Desktop, Claude Code, Cursor",
+   "plugin": "Cursor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "One-click client setup supports 14 clients: OpenCode, Qoder (+ CN), Claude Desktop, Claude Code, Cursor",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "optional Ollama embeddings are loopback-only with automatic fallback.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Agent client",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Local AI write-auditing layer that gates agent edits with diffs, hash-bound approvals, snapshots, rollback, and a searchable change timeline.",
+ "tags": [
+  "ai-agents",
+  "mcp",
+  "provenance",
+  "local-first",
+  "diff",
+  "version-history"
+ ],
+ "textHash": "7739421b8f5fafce10814cd69995e9d577c6fac4"
+}

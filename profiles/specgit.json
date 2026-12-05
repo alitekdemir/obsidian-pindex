@@ -1,0 +1,81 @@
+{
+ "also": [
+  "git",
+  "syncing"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Co-edit notes live with named cursors",
+  "Comment inline on selected passages",
+  "Resolve overlapping edits with conflict cards",
+  "Review, approve and publish changes to GitHub",
+  "Upload a local vault to a new GitHub repository"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "Canvas",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general Git client; it syncs, reviews and publishes through GitHub via the specgit.com service and needs an account.",
+ "extras": "Free and open source (MIT) plugin; specgit plans are Free ($0, 1 repository, 5 publishes a month), Pro ($8/seat/month) and Pro Plus ($16/seat/month), with the web app and realtime service closed source. On desktop with Stay connected enabled it reads .git/logs/HEAD and .git/logs/refs/stash about once per second; the auth token is kept in Obsidian's encrypted secret storage (Obsidian 1.11.5+). No client-side analytics; an Advanced setting points the plugin at a custom specgit server.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "The README states GitHub is a dependable home for a vault but that cross-device sync and team collaboration is where things break down, and that specgit.com already offered a browser editor for vaults.",
+ "primary": "collaboration",
+ "problem": "Keeping an Obsidian vault in step across devices or working on it with a team leads to colliding edits, feedback scattered across other tools, and publishing that requires everyone to learn Git.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "09e14ad428a09c42301d2fb407c3f1c791a7ca12",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin brings live multiplayer editing and GitHub vault sync inside Obsidian",
+   "plugin": "specgit.com",
+   "type": "extends"
+  },
+  {
+   "evidence": "review or publish changes to GitHub without learning Git",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "specgit sign-in with GitHub",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "GitHub repository",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "specgit Pro or Pro Plus plan (Group together, agent usage)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Collaboration and GitHub sync plugin that adds live co-editing with cursors, inline comment threads, and a review/publish panel for notes, Canvas and Bases.",
+ "tags": [
+  "github",
+  "conflict-resolution",
+  "two-way-sync",
+  "mcp",
+  "freemium"
+ ],
+ "textHash": "a8db8cb3131a461cd2d51e37d581d47f24b0c0cb"
+}

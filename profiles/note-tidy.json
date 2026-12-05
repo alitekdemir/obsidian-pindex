@@ -1,0 +1,78 @@
+{
+ "also": [
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import external images into the vault",
+  "Rename garbled image filenames",
+  "Typeset CJK, English, and formula spacing",
+  "Format QQ and WeChat chat logs",
+  "Organize image locations per note"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Format converter",
+   "Math",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Previously released as Absolute Image Transfer; plugin ID changed in v1.3.0. Linux clipboard support is not yet available. Renaming physical files means editor Ctrl+Z will not restore filenames.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "formatting",
+ "problem": "Obsidian lacks built-in tools to import external-path images, clean garbled filenames, or apply CJK/English/formula spacing and chat-log formatting across notes.",
+ "profiledAt": "2026-12-04",
+ "provider": "Nvidia",
+ "readmeHash": "55b393ac63eb592bb8647cc39f675f7080271912",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "replace the Clear Unused Images ribbon button",
+   "plugin": "Clear Unused Images",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Fix QQ/WeChat chat log formatting",
+   "plugin": "QQ",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Fix QQ/WeChat chat log formatting",
+   "plugin": "WeChat",
+   "type": "integrates"
+  },
+  {
+   "evidence": "paste a thread copied from bgm.tv",
+   "plugin": "bgm.tv",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "pngquant",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Vault tidier that imports external images, renames garbled files, and typesets CJK/English/formula spacing, punctuation, LaTeX, tags, and chat logs.",
+ "tags": [
+  "cjk",
+  "typography",
+  "clipboard",
+  "wikilinks"
+ ],
+ "textHash": "3d58fca2269cb97d45dd1c21c7fb62fe9d7c87fe"
+}

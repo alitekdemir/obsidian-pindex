@@ -1,0 +1,79 @@
+{
+ "also": [
+  "links",
+  "sidebar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Record audio from the ribbon or status bar",
+  "Insert clickable timestamps into notes",
+  "Replay audio at marked moments",
+  "Play existing audio files in a sidebar player",
+  "Transcribe and summarize recordings (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Pro features require an E:LAB Pro subscription and send audio or transcript text to Cloudflare Workers AI; free features make no network requests.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian lacks a built-in way to record audio directly in notes and link to specific moments in those recordings.",
+ "profiledAt": "2026-12-02",
+ "provider": "Nvidia",
+ "readmeHash": "45c4f2d7057d30d1cbda6835653e79a7099fcebe",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the same key unlocks Pro in Tapescript and in Vault Tidy (AI tag cleanup).",
+   "plugin": "Vault Tidy",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Speech recognition is done by Cloudflare Workers AI (Whisper).",
+   "plugin": "Cloudflare Workers AI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Payments are handled by Paddle.com (Merchant of Record).",
+   "plugin": "Paddle.com",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "E:LAB Pro license key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "E:LAB Pro subscription",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Voice note and meeting recorder that inserts clickable timestamps into Obsidian notes and replays audio at those moments.",
+ "tags": [
+  "voice-memos",
+  "timestamps",
+  "meeting-notes",
+  "transcription",
+  "summarization",
+  "whisper",
+  "local-first"
+ ],
+ "textHash": "b35af4763fad475e1ddbb10f96af23477aca355e"
+}

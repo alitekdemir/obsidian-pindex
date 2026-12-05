@@ -1,0 +1,74 @@
+{
+ "also": [
+  "files",
+  "export"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Write named backtick and tilde fences to files",
+  "Join blocks sharing a target path in note order",
+  "Preview complete output text and rejected blocks",
+  "Create missing parent folders and report failed targets",
+  "Save folder profiles and add an export index (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Despite the name, it does not export notes or files out of the vault; it only creates new files inside a chosen vault folder.",
+ "extras": "Freemium: core features are free, Pro (folder profiles, export index) needs a GitHub Sponsors sponsorship of theluckystrike, and one payment enables Pro in every NoteMods plugin. No network requests until 'Sign in with GitHub'; the token is kept in Obsidian secret storage and no vault data is sent. Limits: 2 MiB UTF-8 source, 100 targets, 20 profiles. Batches are not atomic, existing files are never overwritten, and a changed export needs a new folder. A background What's new tab promotes other NoteMods plugins and Zovo Chat and can be disabled. Not tested on real iOS/Android, Linux/Windows, third-party sync conflicts, OS permission failures, or live paid sign-in.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "code",
+ "problem": "Obsidian has no built-in way to turn fenced code blocks inside a note into separate files on disk.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "977c6b640151a623e4846141ffd49ebd870410c7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sign in uses the GitHub device flow.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors sponsorship of theluckystrike ($9/month or $29 once)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "GitHub (device-flow sign-in and sponsorship check)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Command that writes named code blocks from the active note into new files in a chosen vault folder, with a preview of output and rejected blocks.",
+ "tags": [
+  "code-blocks",
+  "filenames",
+  "folder-structure",
+  "freemium",
+  "github"
+ ],
+ "textHash": "7d7e416ecdfb22910e7d52c4d579f458e6ac2612"
+}

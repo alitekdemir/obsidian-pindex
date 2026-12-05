@@ -1,0 +1,63 @@
+{
+ "also": [
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Draw page 1 of a linked PDF as a card cover",
+  "Show a chosen page through a #page=N link",
+  "Open the PDF at the page the card shows",
+  "Browse pages with buttons or the scroll wheel",
+  "Fall back to linked images on cards without a PDF"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a flashcard or spaced-repetition tool; the cards are covers in a Bases card view.",
+ "extras": "Freemium: the free version draws the first 30 PDF covers in a view, while Pro ($29 once or $9 a month) adds cover crop, saved covers, cache-all and PNG contact sheet export, and also unlocks Pro in other NoteMods plugins. No network requests until the user signs in with GitHub; the plugin reads only notes and PDFs and writes new PNG files only on export.",
+ "intent": "improve",
+ "intentEvidence": "It uses core Bases to select, filter and sort notes, and the PDF reader of Obsidian to draw pages.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Bases card views of document notes show only text, so a library of PDFs has no visual preview of each document.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "4789208db76b6a6d448bc036efc6933a2b59d924",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "NoteMods Pro via GitHub Sponsors",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Bases view that draws the first page, or a chosen page, of a note's linked PDF as the card cover.",
+ "tags": [
+  "card-view",
+  "thumbnails",
+  "gallery"
+ ],
+ "textHash": "986d84a0371f9d5065ec55180a571be1207129c0"
+}

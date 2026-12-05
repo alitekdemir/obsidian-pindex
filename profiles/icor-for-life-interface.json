@@ -1,0 +1,66 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Toggle Obsidian chrome, ribbon and file explorer buttons",
+  "Colour, icon and label folders by ICOR stage",
+  "Collapse and restore the status bar",
+  "Set how many heading levels the Outline shows",
+  "Open diagrams in a full-screen viewer"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Themes and CSS snippets",
+   "Outline"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an API or integration layer; it is a settings page for the vault's appearance.",
+ "extras": "Part of the ICOR for Life suite; most switches only take effect while the INKLINE theme is active, though the file explorer buttons, Outline depth, diagram viewer and collapsible status bar work on any theme. Reads _System/schema.json for stage colours and never writes it; makes no network connection.",
+ "intent": "improve",
+ "intentEvidence": "all the switches in one settings page instead of scattered across five",
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "A vault you work in every day should show you what you use and hide what you do not.",
+ "primary": "appearance",
+ "problem": "Appearance controls are scattered across several settings pages and theme settings, so users have to guess which page a given switch lives on.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "7d1a6af254d0eab39fe26d19c5a0599c0aad57ad",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "this plugin steps aside, so the two never disagree",
+   "plugin": "Style Settings",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "ICOR for Life - INKLINE theme",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Style Settings",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Settings page that collects the vault's appearance switches — chrome, folder colours and icons, status bar, Outline depth — read by the INKLINE theme.",
+ "tags": [
+  "color-coding",
+  "headings",
+  "diagrams",
+  "style-settings"
+ ],
+ "textHash": "102ca45e811f62134d617ab92413fbb3d81afccb"
+}

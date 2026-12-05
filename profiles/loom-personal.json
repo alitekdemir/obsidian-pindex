@@ -1,0 +1,94 @@
+{
+ "also": [
+  "navigation",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Park a thought into a Scratch note from a Home box",
+  "Find and open notes from one search box",
+  "Show cards of open, quiet and recent notes, quotes and people",
+  "Bring in screenshots, links, voice notes, photos and YouTube likes from a phone",
+  "Answer questions about notes and file inbox notes with an optional AI"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Quick switcher"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not the Loom video-recording service; it adds a Home page for capturing and finding notes.",
+ "extras": "AI is off by default and the README lists every network call and stored file; the source code is not published, only built release files.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Obsidian has no single place to park a quick thought or jump to a note, and no way to resurface notes you left open or that went quiet.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "5b95493b9ee0aa88b74df9bd5ee3d49358063f4a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "uses Ollama running on your own computer",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Anthropic: uses your own Anthropic API key.",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "When a YouTube link or liked video is filed",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The Apple calendar link you paste",
+   "plugin": "Apple calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "when you import old likes from a Google Takeout file",
+   "plugin": "Google Takeout",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible chat service",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Adds a Home page with one box to find notes or park thoughts, cards of moments from your own notes, and optional AI filing and Q&A.",
+ "tags": [
+  "dashboard",
+  "quick-capture",
+  "ollama",
+  "youtube",
+  "screenshots",
+  "semantic-search"
+ ],
+ "textHash": "766e9ce615429b9bc19912be388a875273301fe8"
+}

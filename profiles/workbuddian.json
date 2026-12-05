@@ -1,0 +1,92 @@
+{
+ "also": [
+  "integrations",
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with local AI agents in Obsidian",
+  "Reference notes and files with @ mentions",
+  "Approve file edits and tool calls in chat",
+  "Show line-level diffs and undo vault edits",
+  "Rewrite selected text inline in notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Slash commands",
+   "Templates",
+   "Command palette"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Windows / macOS); requires Obsidian 1.7.2+; Linux is not supported. Release 2.7.3 fixed two security issues involving special characters in plugin names or custom agents.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no native way to chat with a local AI agent that can read, edit, and manage vault files with per-step user approvals.",
+ "profiledAt": "2026-12-03",
+ "provider": "Nvidia",
+ "readmeHash": "a824ed7beb9b8f6ea34b6045c9f91474b0a9b3c3",
+ "readmeSource": "README.en.md",
+ "relations": [
+  {
+   "evidence": "the CLI behind this plugin's CodeBuddy backend.",
+   "plugin": "CodeBuddy / WorkBuddy",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the agent behind this plugin's Hermes backend.",
+   "plugin": "Hermes Agent",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Workbuddian's UI follows its design patterns (no code copied).",
+   "plugin": "Claudian",
+   "type": "inspired"
+  },
+  {
+   "evidence": "early versions referenced or used parts of its implementation",
+   "plugin": "BuddyBridge",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "CodeBuddy CLI, WorkBuddy desktop app, or Hermes Agent",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "CodeBuddy account or Hermes model provider",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "AI agent chat plugin that connects Obsidian to local Hermes Agent or CodeBuddy CLI with streaming replies, @-note references, tool approvals, and inline diff edits.",
+ "tags": [
+  "ai-chat",
+  "codebuddy",
+  "hermes",
+  "mcp",
+  "local-llm",
+  "local-first",
+  "inline-editing",
+  "templates"
+ ],
+ "textHash": "13b3bde8e409997dd1aa195e2e67f57fb8649dbc"
+}

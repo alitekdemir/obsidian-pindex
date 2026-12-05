@@ -1,0 +1,83 @@
+{
+ "also": [
+  "integrations",
+  "sidebar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chats with Claude, Codex or opencode models in a sidebar",
+  "Reads, writes, edits and searches vault notes through permission cards",
+  "Attaches the open note and @-mentioned files as context",
+  "Extracts memory facts and writes them into Markdown notes",
+  "Manages skills, MCP servers, playbooks and automations in a hub"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only: it spawns the local CLIs with shell access and reads files outside the vault (such as ~/.claude/). No telemetry; the optional Exo Collabo sharing service is off until a service URL and API key are set.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to let a coding agent read, edit and link notes from inside the app without switching to a terminal.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "7120f43b9daeb2906424725b9edbde94e394b99a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claude runs through the Claude Agent SDK on your installed CLI",
+   "plugin": "Claude CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Codex through a persistent codex app-server thread",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "opencode through opencode acp (the Agent Client Protocol)",
+   "plugin": "opencode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "search_vault uses the Sonar index when installed",
+   "plugin": "Sonar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude CLI, Codex CLI or opencode v2+",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Sonar",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Sidebar AI agent that drives the Claude, Codex or opencode CLI against your vault, with permission-gated tool calls and a theme-aware chat UI.",
+ "tags": [
+  "ai-agents",
+  "claude",
+  "codex",
+  "opencode",
+  "mcp",
+  "llm",
+  "local-llm",
+  "agent-skills"
+ ],
+ "textHash": "fd8a0c696fd926c681e42b4ae76c6aab071a14e0"
+}

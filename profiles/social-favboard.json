@@ -1,0 +1,72 @@
+{
+ "also": [
+  "canvas"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Receive favorites from the browser extension over a local port",
+  "Download covers and write cards with title, author, duration, date and link",
+  "Lay out cards on a Canvas board in a non-overlapping grid",
+  "Group cards into named frames by keyword rules",
+  "Skip already-collected items with a duplicate record"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Collection requires the companion browser extension and a desktop Chromium browser; mobile can only view and rearrange existing boards. The target .canvas file must already exist.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Copying saved video links one by one into Obsidian is slow and loses the visual overview of a collection.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "381da82a0887c477cca4190622d356a4e7a18c7e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It needs the Social Favboard browser extension",
+   "plugin": "Social Favboard browser extension",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Import your Douyin / Bilibili / Xiaohongshu favorites in bulk",
+   "plugin": "Douyin, Bilibili and Xiaohongshu",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Social Favboard browser extension",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Chromium 111+ browser (Chrome, Edge, Brave, Vivaldi)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Bulk favorites importer that turns Douyin, Bilibili and Xiaohongshu videos into cover cards on an Obsidian Canvas board, with grid layout and keyword grouping.",
+ "tags": [
+  "bilibili",
+  "xiaohongshu",
+  "browser-extension",
+  "drag-and-drop",
+  "duplicate-detection",
+  "local-server"
+ ],
+ "textHash": "e544ca55ee68593856cd58e6517f3b57e3e374df"
+}

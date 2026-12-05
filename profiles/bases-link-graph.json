@@ -1,0 +1,64 @@
+{
+ "also": [
+  "bases"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Draw base notes as graph nodes",
+  "Draw links between notes as edges",
+  "Show arrows at link targets",
+  "Open notes by clicking nodes",
+  "Export graph to PNG or SVG"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general graph plugin; it only draws notes selected by a Bases base.",
+ "extras": "Pro features require a GitHub Sponsors sponsorship ($29 once or $9/month); core features are free and require no account. Requires the core Bases plugin and Obsidian 1.13.4 or later.",
+ "intent": "improve",
+ "intentEvidence": "The core graph shows the vault or one note. Bases Link Graph uses the filters of a base.",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "graph",
+ "problem": "Obsidian's core graph view shows the whole vault or one note, but cannot graph only the notes filtered by a Bases base.",
+ "profiledAt": "2026-12-05",
+ "provider": "Nvidia",
+ "readmeHash": "4aa7bd25c209bbe079db1ba1c1acdd9cdfbd369d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Bases",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Draws notes selected by a Bases base as a graph, with nodes for notes, edges for links, click-to-open, and hover previews.",
+ "tags": [
+  "mermaid",
+  "freemium"
+ ],
+ "textHash": "9bafb7c6b485445568a74675a3a8f983bb069db3"
+}

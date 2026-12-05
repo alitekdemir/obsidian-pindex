@@ -1,0 +1,76 @@
+{
+ "also": [
+  "annotation",
+  "formats"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read EPUB, FB2 and PDF books in paged or scrolling layout",
+  "Highlight passages in six colours and attach comments",
+  "Export highlights and quotes to Markdown notes with links back to the book",
+  "Track reading progress and organise books in a cover library",
+  "Read aloud with Elton AI and ask an AI about the book or a passage"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Works offline; optional network features (translation, read aloud, AI, cover by link) are off until enabled, and API keys can be kept in the device's secure storage. A daily GitHub version check is on by default and can be turned off. Elton AI balance can be topped-up by card through Prodamus.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "Obsidian cannot open EPUB, FB2 or PDF books, so reading and annotating them means switching to another app.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "7a91d26894fa21097bc4dd37a6906b0fc22f639c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A natural Elton AI voice reads the selection or the book from the current page",
+   "plugin": "Elton AI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Choosing Ollama or LM Studio keeps everything on your own machine",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Elton AI",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenRouter or OpenAI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "E-book reader for EPUB, FB2 and PDF files with highlights, comments, notes and reading progress stored in the vault.",
+ "tags": [
+  "epub",
+  "highlights",
+  "annotations",
+  "text-to-speech",
+  "ai-chat",
+  "reading-progress"
+ ],
+ "textHash": "7b238e16cd5814c15adf61391afd523d73f1d9db"
+}

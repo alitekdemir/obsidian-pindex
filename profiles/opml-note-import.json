@@ -1,0 +1,65 @@
+{
+ "also": [
+  "outlining",
+  "formats"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Convert OPML outlines into Markdown notes",
+  "Select note level, folder, and prefix",
+  "Preview proposed paths and name conflicts",
+  "Preserve child items as nested lists",
+  "Report parse errors and skipped paths"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a feed reader; it turns outline text and URL attributes into notes without downloading articles or subscribing to feeds.",
+ "extras": "Freemium: the core import is free with no account; Pro features (saved layouts, repeated-import diff preview) need a GitHub Sponsors sponsorship ($29 once or $9/month) that also activates Pro across all NoteMods plugins. No network requests occur until GitHub sign-in, and no vault data is sent. Mobile installation is possible but untested.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Obsidian has no built-in way to turn an OPML outline export into a set of ordered, separate Markdown notes.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "40c91b732eb644248d172db8da1c8b5b7b08c8c2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sign in uses the GitHub device flow.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "OPML importer that converts outline exports into ordered Markdown notes, one note per selected item with child items as nested lists.",
+ "tags": [
+  "opml",
+  "xml",
+  "yaml"
+ ],
+ "textHash": "7c656a587d5f3b3fe06b4ee3a40981e9241acac4"
+}

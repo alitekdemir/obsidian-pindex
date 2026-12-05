@@ -1,0 +1,64 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Hide empty and pattern-matched folders in the file explorer",
+  "Configure relevant file types and ignore patterns",
+  "Pin folders to always show or hide",
+  "Reveal hidden folders for the session",
+  "Exclude pattern- or pin-hidden folders from Obsidian Sync"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a graph or tree visualization; it only hides folders in the file explorer.",
+ "extras": "Requires Obsidian 1.15.1+; iOS below 16.4 cannot apply the stylesheet; Sync exclusion uses an internal API and must be turned off before disabling the plugin.",
+ "intent": "improve",
+ "intentEvidence": "Hides empty and irrelevant folders from the file explorer without deleting them",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "folders",
+ "problem": "Obsidian's file explorer fills with empty folders and generated directories such as node_modules when a vault contains code repositories.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "19ba77eff9613ec70f96d6f36abfd7dd0cd0deb3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Optional: exclude from Obsidian Sync",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Obsidian Sync",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Folder-hiding plugin that filters empty and pattern-matched folders from the file explorer without deleting them.",
+ "tags": [
+  "folder-structure",
+  "file-explorer",
+  "glob-patterns",
+  "obsidian-sync",
+  "context-menu"
+ ],
+ "textHash": "05113842a3b8118c77243052562d386857ca29b5"
+}

@@ -1,0 +1,84 @@
+{
+ "also": [
+  "editing",
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with notes in a sidebar or standalone page",
+  "Apply reviewed write-backs with snapshot rollback",
+  "Run skills and MCP tools",
+  "Create structured entries from notes",
+  "Retrieve relevant notes into context"
+ ],
+ "coreOverlap": {
+  "features": [
+   "File recovery",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only (isDesktopOnly); the default microsandbox backend needs macOS Apple Silicon and downloads the msb runtime and OCI images on first use. No telemetry or self-updates; secrets are kept in ~/.config/shibei/secrets.json outside the vault to avoid iCloud sync. Known limitations: Clash fake-ip transparent proxies break the sandbox's last network hop, and some providers without CORS may be blocked. Open-source, free, started for personal use.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "Started for personal use, open-source and free, to combine AI capabilities with Obsidian's Markdown editing in a right-sidebar assistant.",
+ "primary": "ai",
+ "problem": "Obsidian has no built-in AI assistant to chat with notes and apply edits safely with rollback.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "8fd24929a5454c003fa41d8de107240f298be081",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "参考 assistant-ui",
+   "plugin": "assistant-ui",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Notion AI 风格",
+   "plugin": "Notion",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Zed 等支持 Agent Client Protocol 的编辑器可以直接跟拾贝核心对话",
+   "plugin": "Zed",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "MCP server (stdio)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Cloudflare",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Right-sidebar AI assistant for Obsidian that chats with notes, runs skills and MCP tools, and applies reviewed write-backs with snapshot rollback.",
+ "tags": [
+  "openai-compatible",
+  "mcp",
+  "agent-skills",
+  "cloudflare-workers",
+  "self-hosted",
+  "privacy"
+ ],
+ "textHash": "87ad5f5ddb26c419438421960354b2bf2dcb6f1c"
+}

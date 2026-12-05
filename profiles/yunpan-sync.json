@@ -1,0 +1,68 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync files and folders in both directions",
+  "Detect changes against a saved baseline",
+  "Preview and select planned sync tasks",
+  "Preserve conflict copies for concurrent edits",
+  "Resume large-file transfers with hash checks"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an AI writing or chat tool; it synchronizes vault files with a 360AI Cloud Disk folder.",
+ "extras": "Requires Obsidian 1.11.4 or later; mobile automatic sync runs only in the foreground; cloud storage and membership may be paid.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to sync a vault with 360AI Cloud Disk, and manual copying can overwrite edits or lose deletions.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "9520cd6605de67c7af2f1b1a5a0f21b4c65b474a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync a vault with 360AI Cloud Disk (360AI云盘) in both directions.",
+   "plugin": "360AI Cloud Disk",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "360AI Cloud Disk",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "360AI Cloud Disk storage and membership",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Two-way sync plugin that keeps an Obsidian vault aligned with a 360AI Cloud Disk folder, transferring only changed files.",
+ "tags": [
+  "two-way-sync",
+  "conflict-resolution",
+  "android",
+  "ios",
+  "oauth",
+  "glob-patterns",
+  "scheduling"
+ ],
+ "textHash": "4781b5836ec2d1bec3e7d623efaef1f634c2ec40"
+}

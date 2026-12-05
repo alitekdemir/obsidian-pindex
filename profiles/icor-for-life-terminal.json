@@ -1,0 +1,62 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run a login shell in a tab or split",
+  "Open a terminal at the vault folder or the current note's folder",
+  "Launch Claude Code already pointed at the vault",
+  "Rename terminal panes and restore them in the same folder after reload",
+  "Copy and paste through the clipboard"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, macOS and Linux; there is no terminal pane on Windows. Shell sessions end when Obsidian reloads, updates or quits, so the README suggests running tmux or screen in the pane for jobs that must survive. Part of the ICOR for Life suite.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Work that lives in the vault often needs a command run against the vault, and switching to a separate terminal app means finding the right window and typing the right cd each time.",
+ "primary": "developers",
+ "problem": "Running a command against the vault means switching to a separate terminal app and typing the right cd every time.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "b347ad8acce4145619449754d0a237242fdfc0a2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "a one-command start for Claude Code already pointed at your vault",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Terminal pane that runs your login shell in an Obsidian tab or split, with a one-command launcher for Claude Code in the vault folder.",
+ "tags": [
+  "terminal",
+  "cli",
+  "claude-code",
+  "macos",
+  "linux",
+  "clipboard"
+ ],
+ "textHash": "a5014ad98893da658a1733c7ffc490f8e48590e4"
+}

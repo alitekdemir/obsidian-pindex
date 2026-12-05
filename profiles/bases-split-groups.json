@@ -1,0 +1,60 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Splits a List property into one group per list item",
+  "Adds a per-view toggle to the Bases Group menu",
+  "Keeps Bases sorting and puts the no-value group last",
+  "Stores a separate column order for split-mode Kanban",
+  "Restores default joined-list grouping when the toggle is off"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Hooks internal Bases behavior because there is no public group-by API, so an Obsidian update may break it; it falls back to default grouping and restores hooks on unload. Mobile is untested.",
+ "intent": "improve",
+ "intentEvidence": "It addresses the Bases feature request for notes in multiple groups.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author built it to address the Bases feature request for notes appearing in multiple groups.",
+ "primary": "bases",
+ "problem": "Bases groups a list property by its whole value, so a note with several categories lands in one joined group and cannot appear in more than one group.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "d0ad36344818cebf01f1c5df362faeffa2084827",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Add rcsaquino/obsidian-bases-split-groups in BRAT.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.15.1 or later",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Adds a per-view toggle to Bases grouping that makes each list item its own group, so a note can appear in several groups at once.",
+ "tags": [
+  "kanban",
+  "yaml",
+  "sorting",
+  "lists"
+ ],
+ "textHash": "f4051ea6e0a2045dac4760af2ff99c6935e7cb62"
+}

@@ -1,0 +1,80 @@
+{
+ "also": [
+  "outlining",
+  "tasks"
+ ],
+ "audience": [
+  "novelists"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "track word counts and daily goals",
+  "manage timeline, foreshadowing, and lore boards",
+  "browse and replay chapter snapshots",
+  "proofread text locally",
+  "stream writing stats to an OBS overlay"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Word count",
+   "Search",
+   "Task lists",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a web-publishing or web-novel reading tool; it is a local writing studio for drafting novels.",
+ "extras": "Requires Obsidian 1.8.7 or later. Proofreading dictionaries are not bundled and must be downloaded manually; only that download uses the network. The OBS overlay polls a local 127.0.0.1 endpoint. Chapter snapshots depend on device-local File Recovery retention and do not sync with plugin data. MIT licensed with a donation link.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Obsidian's core editor has no project-level writing workflow, so novelists must assemble word-count goals, story timelines, foreshadowing, and lore tracking from separate plugins.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "91260cb1eb25f982e8f1c1841597539a5d82c16b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Requires the File Recovery core plugin",
+   "plugin": "File Recovery",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Real-time writing stats in OBS",
+   "plugin": "OBS",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "File Recovery",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OBS",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 1
+ },
+ "summary": "All-in-one novel-writing studio with word counts, goals, timeline and foreshadowing boards, lore graphs, snapshots, and proofreading.",
+ "tags": [
+  "word-count",
+  "goals",
+  "timeline",
+  "kanban",
+  "typewriter-scrolling",
+  "proofreading",
+  "sticky-notes",
+  "heatmap"
+ ],
+ "textHash": "f01d3c9eff62f64b952a8b5b0f38848297d7bfd2"
+}

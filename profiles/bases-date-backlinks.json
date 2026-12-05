@@ -1,0 +1,87 @@
+{
+ "also": [
+  "dates",
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Adds a shared Bases view embed to the daily notes template",
+  "Shows matching notes automatically below existing daily notes",
+  "Matches date and date-time properties against the daily note date",
+  "Rolls matches up by day, week or month with Pro",
+  "Filters matches by folder and inclusive date ranges"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a backlink indexer; it lists matching notes in a Bases view without writing link properties into them.",
+ "extras": "Freemium: the free tier matches one date property; Pro ($29 once or $9 a month through GitHub Sponsors) adds week and month rollups, extra date properties and inclusive ranges. Pro works offline for up to 14 days after a sponsorship check. A What's new tab promotes other NoteMods plugins and Zovo Chat; the plugin sends no telemetry or vault data.",
+ "intent": "alternative",
+ "intentEvidence": "Why use this instead of Dataview or a plain Bases filter?",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Daily notes show no list of other notes sharing their date unless you write a Dataview or Bases query yourself.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "175998a53108e36b10d1c495cbf60fc18f1c07d2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "How is this different from Date Linker?",
+   "plugin": "Date Linker",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Why use this instead of Dataview or a plain Bases filter?",
+   "plugin": "Dataview",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Choose a template in core Daily notes or Periodic Notes.",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Periodic Notes",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Bases view generator that lists notes whose date properties match the date of a daily note.",
+ "tags": [
+  "daily-notes",
+  "date-format",
+  "periodic-notes",
+  "backlinks"
+ ],
+ "textHash": "0872011460bd6dde583049dff3ec3d4855180416"
+}

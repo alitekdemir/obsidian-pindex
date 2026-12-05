@@ -1,0 +1,90 @@
+{
+ "also": [
+  "ai",
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Highlight and underline document text",
+  "Capture PDF regions around formulas and figures",
+  "Ask AI to explain selected annotations",
+  "Save AI explanations and references in the vault",
+  "Create cross-document knowledge notes from annotations"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian Desktop 1.11.4 or later; local annotation works without AI, but AI features need a provider account, API key, or paid plan.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "Obsidian lacks native contextual document annotation with AI explanations tied to specific highlights, underlines, and region captures.",
+ "profiledAt": "2026-12-04",
+ "provider": "Nvidia",
+ "readmeHash": "840fd26bfb1f29e1281da667fd1b98c4b43ce635",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "select MiniMax Token Plan, DeepSeek API, or Custom",
+   "plugin": "DeepSeek API",
+   "type": "integrates"
+  },
+  {
+   "evidence": "choose Codex or Claude Code. Install the corresponding CLI",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "choose Codex or Claude Code. Install the corresponding CLI",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a local Microsoft Word installation generates a PDF preview",
+   "plugin": "Microsoft Word",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex or Claude Code CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Microsoft Word",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "AI provider account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Document annotation agent that highlights PDFs and text, asks AI about passages and figures, and saves explanations and knowledge notes in the vault.",
+ "tags": [
+  "annotations",
+  "knowledge-graph",
+  "cross-references"
+ ],
+ "textHash": "31a8479550bcd8c0527e48470290413b7d167c2b"
+}

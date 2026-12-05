@@ -1,0 +1,78 @@
+{
+ "also": [
+  "sidebar"
+ ],
+ "audience": [
+  "screenwriters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "List incoming Fountain references to the active note",
+  "Show scene headings and nearby text",
+  "Open saved scripts in Obsidian",
+  "Filter scans to project folders (Pro)",
+  "Export reference reports for selected notes (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general backlinks or graph tool; it only lists Fountain [[>target]] references in its own panel.",
+ "extras": "Core features are free and local; Pro requires a GitHub Sponsors sponsorship and GitHub sign-in, with network requests only after sign-in. Opening scripts needs another plugin that provides a .fountain view. No mobile or Fountain-editor testing is reported.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Obsidian's backlinks and graph do not show references written as [[>target]] inside Fountain scripts.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "38283ae26ed2660e62ba15594814f092d538d2aa",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sign in uses the GitHub device flow.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.13.4 or later",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "a plugin that adds a view for .fountain files",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors sponsorship of theluckystrike",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sidebar panel that lists incoming Fountain script references to the active Markdown note, with scene headings and surrounding text.",
+ "tags": [
+  "screenwriting",
+  "cross-references",
+  "wikilinks",
+  "file-extensions",
+  "privacy"
+ ],
+ "textHash": "e906bd7b66bce963cf6ebcc4d50bf0dde7a2b487"
+}

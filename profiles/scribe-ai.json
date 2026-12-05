@@ -1,0 +1,93 @@
+{
+ "also": [
+  "automation",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Run configured-model agent tasks",
+  "Read, search, and edit notes",
+  "Execute commands under approval modes",
+  "Use skills, web search, and MCP servers",
+  "Generate and analyze media"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not just a transcription or prose assistant; it performs agentic tasks with tools, approvals, and external services.",
+ "extras": "Desktop-only; free AGPL-3.0; model, search, media, and MCP services may need keys, accounts, or fees; .scribe-ai data is excluded from Obsidian Sync.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian does not provide a built-in desktop AI agent that can read, search, edit notes, run commands, and use external tools under explicit permissions.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "1eafc73ca498cabc9fbeecdef742ff0c7c1fd5ca",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The search uses Obsidian's desktop core Search engine",
+   "plugin": "Obsidian",
+   "type": "extends"
+  },
+  {
+   "evidence": "DeepSeek uses its standalone Search API",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "To match ZCode's visualize skill",
+   "plugin": "ZCode",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "configured model provider key or sign-in",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "cloud model, media, speech, search, or MCP provider account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "MCP server or local command program",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "FFmpeg and ffprobe for local video preparation",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "paid model, search, media, or file-analysis quota",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Desktop AI agent plugin that runs model tasks in Obsidian, with note editing, commands, skills, web search, MCP, and media tools.",
+ "tags": [
+  "ai-agents",
+  "mcp",
+  "web-search",
+  "agent-skills",
+  "byok",
+  "api-key"
+ ],
+ "textHash": "0932c12df1387c2cead16598985ece686a5d77a5"
+}

@@ -1,0 +1,70 @@
+{
+ "also": [
+  "integrations",
+  "files"
+ ],
+ "audience": [
+  "enterprise-users"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Connect to an authorized knowledge-base server",
+  "Download changed approved documents",
+  "Retain local copies of renamed or edited files",
+  "Verify a document's approved source",
+  "Show library permissions and grant records"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Interface is Simplified Chinese; HTTP connections are unencrypted and require explicit confirmation; the server is distributed separately.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian users need approved enterprise documents available offline without manually copying files or losing track of the server's current version.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "c1f19e68e6e7cb9729fca3fa3ff4b49935c49c1d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "uses the SimpleSync server protocol.",
+   "plugin": "SimpleSync",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "compatible knowledge-base server",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "account with access to at least one published library",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Enterprise knowledge-base client that downloads approved documents from a compatible server for offline use and verifies their source.",
+ "tags": [
+  "offline",
+  "local-first",
+  "conflict-resolution",
+  "privacy",
+  "secret-storage"
+ ],
+ "textHash": "f676fd803b38ce580f285cea16a3221bd0a0545c"
+}

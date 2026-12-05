@@ -1,0 +1,66 @@
+{
+ "also": [
+  "status-bar",
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Track Obsidian and screen-on timers",
+  "Show full-screen break overlays",
+  "Send system notifications and sounds",
+  "Log completed or skipped breaks",
+  "Measure distance and blink rate with optional camera"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Camera distance and blink checks are experimental, macOS-only, and require a manually installed native helper; mobile has limited reminders.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian users can stare at the screen too long without a forced break reminder.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "a135e1f8ef967ce87fea21cc745956c205f09111",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "本插件自动暂停计时和提醒",
+   "plugin": "OnePage",
+   "type": "integrates"
+  },
+  {
+   "evidence": "同样会被本插件识别",
+   "plugin": "File Cooker",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "LookAwayCamera.app",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Eye-rest reminder plugin that enforces 20-20-20 breaks with timers, overlays, notifications, sounds, and optional camera checks.",
+ "tags": [
+  "reminders",
+  "notifications",
+  "daily-notes",
+  "macos"
+ ],
+ "textHash": "1daa90d02c09caee8fadc76abf0e45d9d9a58371"
+}

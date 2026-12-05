@@ -1,0 +1,111 @@
+{
+ "also": [
+  "pdf",
+  "html"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read notes, PDFs, HTML and web pages aloud",
+  "Highlight and follow the current passage",
+  "Navigate sections with outlines",
+  "Export narration as audio",
+  "Configure local and online voices"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Outline",
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Formerly Note and PDF Voice Reader. Online voices require separate consent and may incur provider fees; scanned PDFs need the optional local OCR helper.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian has no built-in read-aloud workflow for notes, PDFs, HTML and web pages with highlighting, section navigation and audio export.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "20ba1afab41b4c433f0cea44fefc9764c482999d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Install and enable the Copilot community plugin in Obsidian to create and save conversations.",
+   "plugin": "Copilot",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Local HTML's original-page controls require HTML Reader",
+   "plugin": "HTML Reader",
+   "type": "integrates"
+  },
+  {
+   "evidence": "separately install and enable the optional Editing Toolbar community plugin.",
+   "plugin": "Editing Toolbar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian desktop",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Online speech service key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Paid speech provider credit or resource",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "edge-tts helper",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Local CosyVoice runtime and wrapper",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "HTML Reader",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Copilot",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Editing Toolbar",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Read-aloud plugin for notes, PDFs, HTML and web pages with local or online voices, highlighting, outline navigation and audio export.",
+ "tags": [
+  "text-to-speech",
+  "reading",
+  "highlights",
+  "headings",
+  "bookmarks",
+  "webview",
+  "local-first",
+  "byok"
+ ],
+ "textHash": "a6061634c21d3f8e5068abd8b58238dc362adb51"
+}

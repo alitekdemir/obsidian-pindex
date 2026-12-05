@@ -1,0 +1,94 @@
+{
+ "also": [
+  "latex",
+  "export"
+ ],
+ "audience": [
+  "math teachers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Insert LaTeX terms by Option+click or Option+drag",
+  "Turn $$ blocks into aligned derivations",
+  "Export notes to PDF with or without solutions",
+  "Export beamer slides from headings",
+  "Save and manage Latex Suite snippets"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Math",
+   "Slides"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a freehand drawing or whiteboard plugin; its main work is LaTeX math entry, aligned derivations and PDF export.",
+ "extras": "Desktop only. Adds an Excalidraw LaTeX label editor, a colour and stroke strip, an axes tool and a laser pointer. Slides are English only; Hebrew notes get RTL PDFs in culmus fonts.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Chalk was built for Hebrew teaching notes, and right-to-left notes work throughout.",
+ "primary": "math",
+ "problem": "Typing LaTeX math in Obsidian means retyping long terms and writing align environments by hand, and math notes cannot be turned into problem sets, handouts or slides from inside the app.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "855aef352ff80ee4c97084681c9599e1c35ead5e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Saves a Latex Suite snippet (default trigger ;…, options mA)",
+   "plugin": "Latex Suite",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Excalidraw with Excalidraw Extras for LaTeX labels.",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For PDF export: pandoc and LuaLaTeX.",
+   "plugin": "pandoc",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Latex Suite",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Excalidraw",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Excalidraw Extras",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "pandoc",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "LuaLaTeX",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Math-writing toolkit that inserts LaTeX terms by Option+click, builds aligned derivations, and exports notes to PDF or beamer slides with pandoc.",
+ "tags": [
+  "pandoc",
+  "excalidraw",
+  "hebrew",
+  "slides"
+ ],
+ "textHash": "d2a21ae488a7c01c18c9aaf7df68e0ad688e8f22"
+}

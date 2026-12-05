@@ -1,0 +1,49 @@
+{
+ "also": [
+  "images"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Scan QR codes and barcodes in vault images",
+  "Insert decoded text into the note at the cursor",
+  "Copy decoded text to the clipboard",
+  "Report each code's format and exact text",
+  "Set the scan profile to Full, Fast or Frame"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a QR code or barcode generator; it only reads codes from images already in the vault.",
+ "extras": "The decoding engine is embedded in main.js, which weighs about 3 MB; a scan holds Obsidian while it runs (about half a second on a recent Mac). Decoded text is written inside code spans or a fenced block so links and HTML stay plain text.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ocr",
+ "problem": "Obsidian cannot read the QR codes or barcodes inside vault images, so their text has to be retyped by hand.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "9af6b6a29b6a702ce017af1a41f95d71799d0fc8",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Plugin that decodes QR codes and barcodes in images stored in a vault, on-device, and inserts the decoded text into a note.",
+ "tags": [
+  "qr-code",
+  "offline",
+  "clipboard",
+  "png",
+  "jpeg",
+  "webp",
+  "gif"
+ ],
+ "textHash": "b3d2633615b0222888e43d301269dad331b18670"
+}

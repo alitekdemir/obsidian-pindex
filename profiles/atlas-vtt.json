@@ -1,0 +1,79 @@
+{
+ "also": [
+  "images"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run TTRPG battle maps",
+  "Move and resize tokens",
+  "Reveal fog of war for players",
+  "Roll dice and track initiative",
+  "Pin markdown notes to map locations"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Command palette",
+   "Tags view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only for now. Online play is closed beta and requires an Atlas account. Obsidian Sync Standard plan excludes files over 5 MB, so main.js must be copied manually between devices.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "To give the TTRPG community an open source, hackable, free virtual tabletop where campaign files stay local and owned by the user, avoiding subscriptions and external databases.",
+ "primary": "ttrpg",
+ "problem": "Obsidian has no native way to run TTRPG battle maps with tokens, fog of war, grids, dice, and a separate player view inside the vault.",
+ "profiledAt": "2026-12-04",
+ "provider": "Nvidia",
+ "readmeHash": "5d4d09685087a62a68935bd086f25ef0e85f7420",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Link creature notes with the optional Fantasy Statblocks plugin.",
+   "plugin": "Fantasy Statblocks plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Atlas Sidebar is an optional companion plugin.",
+   "plugin": "Atlas Sidebar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Control Atlas from a Stream Deck",
+   "plugin": "Stream Deck",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Atlas account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Stream Deck",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "A local-first virtual tabletop for Obsidian that runs TTRPG battle maps with tokens, fog of war, grids, dice, and a separate player view.",
+ "tags": [
+  "dice-roller",
+  "statblocks",
+  "local-first",
+  "offline",
+  "dnd-5e"
+ ],
+ "textHash": "c2e9f9fa4a1306dd8ed3c44c25893a97adf091f2"
+}

@@ -1,0 +1,79 @@
+{
+ "also": [
+  "research"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Browse and search a Calibre library",
+  "Open books in Obsidian or the default app",
+  "Show book details, tags and covers",
+  "Create literature notes from a template",
+  "Update the highlights section of literature notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Calibre library editor; it only reads a library kept in the vault and never changes it.",
+ "extras": "Desktop only; the Calibre library must be inside the vault. README warns to pause syncing while Calibre is open and not to keep the vault on Google Drive.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Calibre libraries sit outside Obsidian, so books, metadata and reader highlights cannot be browsed or turned into linked literature notes from inside the vault.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "789cd36893fcbac281127c2d6672e7dd9b45afa8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Browse and search a Calibre library kept in your vault.",
+   "plugin": "Calibre",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Finally A Reader (recommended): highlights and notes in EPUBs and PDFs",
+   "plugin": "Finally A Reader",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Templates written for Global Book Search work too.",
+   "plugin": "Global Book Search",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Calibre",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Finally A Reader",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Browser for a Calibre library kept in the vault that opens books and builds literature notes with highlights.",
+ "tags": [
+  "ebooks",
+  "epub",
+  "literature-notes",
+  "highlights",
+  "annotations",
+  "reading"
+ ],
+ "textHash": "c1e494e51569d8406be78808b185c589aa95ffad"
+}

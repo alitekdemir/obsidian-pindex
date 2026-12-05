@@ -1,0 +1,75 @@
+{
+ "also": [
+  "project-management",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "collect tasks from one folder, selected paths, or the whole vault",
+  "move tasks between columns matched by tag, text, status marker, or priority",
+  "edit, complete, cancel, archive, duplicate, and bulk-update tasks in place",
+  "filter tasks with a query language and save reusable views",
+  "group tasks into swimlanes and embed read-only boards in notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free and open source. Embedded boards are read-only and never write to task files. The README notes its screenshots are outdated and lists candidates for replacement.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Tasks written as Markdown checkboxes are scattered across notes with no board view, and moving them into a separate task app separates them from their source files.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "a013b6211fcc5c70b97c732c37ccbb82cf4c5428",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "read and write task metadata from the Obsidian Tasks plugin or Dataview inline fields",
+   "plugin": "Obsidian Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Dataview: due, scheduled, start, done, completion, created, priority, repeat, and arbitrary inline fields",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Obsidian Tasks",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Kanban board that collects Markdown tasks from chosen folders or the whole vault and writes board changes back to the source notes.",
+ "tags": [
+  "kanban",
+  "dataview",
+  "tasks-plugin",
+  "drag-and-drop",
+  "daily-notes",
+  "subtasks",
+  "embeds"
+ ],
+ "textHash": "e877dda8dc5080ad3abe27beec1edee2a159a7ed"
+}

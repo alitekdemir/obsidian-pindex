@@ -1,0 +1,66 @@
+{
+ "also": [
+  "ttrpg"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "send statblocks to Tome server",
+  "send player characters to Tome server",
+  "send maps and props to Tome server",
+  "compile folder notes into PDF reference",
+  "write returned Tome IDs into source blocks"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Folder-to-PDF reference compilation is desktop only and always renders in the light theme; image downscaling is on by default and only replaces an image when the result is smaller.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian notes with TTRPG statblocks, characters, maps, props and encounters cannot be sent to a Tome server or compiled into a PDF reference library without this plugin.",
+ "profiledAt": "2026-12-02",
+ "provider": "Nvidia",
+ "readmeHash": "b6bf6c93c2f22bdb456b9cc7b7b465dd761be4d7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "whether the folder came from ttrpg-convert-cli or was written by hand",
+   "plugin": "ttrpg-convert-cli",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Tome server",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Tome API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Tome Connector sends statblocks, characters, maps, props and encounters from Obsidian notes to a Tome server and compiles folders into PDF references.",
+ "tags": [
+  "dnd-5e",
+  "pf2e",
+  "secret-storage",
+  "api-key",
+  "yaml"
+ ],
+ "textHash": "efebb29e0f4486c4ee193847f36c1e06157fc3bc"
+}

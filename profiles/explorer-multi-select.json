@@ -1,0 +1,71 @@
+{
+ "also": [
+  "folders"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Select files and folders with checkboxes in a touch selection mode",
+  "Select rows with keyboard shortcuts and shrinking range keys",
+  "Select by extension, glob pattern, property value or explorer filter",
+  "Delete a selection with a single confirmation",
+  "Open selected files in new tabs or a new window"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is an interactive demo vault shipped with each release and browsable on GitHub; beta releases install through BRAT.",
+ "intent": "improve",
+ "intentEvidence": "fixes that inside the File explorer you already use, rather than replacing it with a view of its own",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "The File explorer offers only limited multi-select on desktop and none on mobile, and deleting several items means one dialog per item.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "854e3af6d3ee8e5d4f8dd11049b72f563f85d3eb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same selection goal in its own view; keeps the core File explorer",
+   "plugin": "Column Explorer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different surface: selects inside the core File explorer instead of a list of its own",
+   "plugin": "File Commander",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps in the core File explorer on toggle, clear and delete",
+   "plugin": "Sidebar Keyboard Navigation",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Adds multi-select to Obsidian's File explorer with a touch selection mode, keyboard selection, select-by-rule commands and batch actions.",
+ "tags": [
+  "file-explorer",
+  "batch-processing",
+  "keyboard-navigation",
+  "touch",
+  "glob-patterns"
+ ],
+ "textHash": "ec7178993a86a60fd6171c2dc00abbdb9b33c86f"
+}

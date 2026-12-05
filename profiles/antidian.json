@@ -1,0 +1,84 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with notes in the sidebar",
+  "Review inline diff edits",
+  "Undo and redo agent changes",
+  "Search and edit the vault through MCP tools",
+  "Run slash commands and skills"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Command palette",
+   "Backlinks",
+   "Outgoing links",
+   "Properties view",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Obsidian 1.7.2+, not mobile); requires Google sign-in; prompts, attached media, and notes read during a conversation are sent to Google; undo snapshots are stored locally (about 5 MB); renamed from Anti-dian, so custom hotkeys must be reassigned.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in agent that can read and edit existing notes with reviewable changes and undo.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "7a896c9aa249d2e7419289fc6c434cc27ea7152e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "runs the official Antigravity CLI (agy) in the background",
+   "plugin": "Antigravity CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Up to 1.0.1 the plugin was listed as Anti-dian",
+   "plugin": "Anti-dian",
+   "type": "replaces"
+  },
+  {
+   "evidence": "such as Excalidraw MCP, excalidraw-mcp-antidian",
+   "plugin": "Excalidraw MCP",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Antigravity CLI (agy)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "AI chat harness that runs Google's Antigravity CLI in Obsidian, with inline diff review, undo, vault tools, and MCP support.",
+ "tags": [
+  "antigravity",
+  "ai-chat",
+  "ai-agents",
+  "mcp",
+  "agent-skills",
+  "slash-menu",
+  "inline-editing",
+  "undo"
+ ],
+ "textHash": "6322d72318f71a5c23e337259074d0916e9df130"
+}

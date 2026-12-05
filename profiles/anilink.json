@@ -1,0 +1,114 @@
+{
+ "also": [
+  "video",
+  "automation"
+ ],
+ "audience": [
+  "anime viewers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Browse and search anime on Bangumi",
+  "Subscribe to subtitle-group RSS feeds",
+  "Download episodes through qBittorrent",
+  "Play local episodes with Bilibili danmaku",
+  "Sync progress, ratings and reviews to Bangumi"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a link or backlink manager; it manages anime subscriptions, downloads, playback and Bangumi records.",
+ "extras": "Credentials in data.json are unencrypted; cleanup deletes actual files; startup scheduling uses Windows scripts; physical iOS and Android, macOS and Linux still need end-to-end verification.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Watching anime from Obsidian means juggling a separate tracker, RSS reader, torrent client and player, with progress and reviews entered by hand.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "2dbf6e37b72a63cdc80026ef4e0c9859aa176920",
+ "readmeSource": "README_EN.md",
+ "relations": [
+  {
+   "evidence": "Other Obsidian plugins, ANI-RSS, AutoBangumi and public danmaku proxy services are optional integrations",
+   "plugin": "ANI-RSS",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Other Obsidian plugins, ANI-RSS, AutoBangumi and public danmaku proxy services are optional integrations",
+   "plugin": "AutoBangumi",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Download episodes with qBittorrent and open local files in your configured player",
+   "plugin": "qBittorrent",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Update watched progress manually, save ratings and reviews, and push changes through the Bangumi task queue",
+   "plugin": "Bangumi",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Match Bilibili episode sources from selected uploaders, merge XML danmaku",
+   "plugin": "Bilibili",
+   "type": "integrates"
+  },
+  {
+   "evidence": "DanDanPlay, or another configured video player | Local playback",
+   "plugin": "DanDanPlay",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Search Bangumi and find subtitle-group feeds through Mikan, or provide a custom RSS feed",
+   "plugin": "Mikan",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "qBittorrent with Web UI and RSS",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "DanDanPlay or another video player",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python, NumPy and FFmpeg",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Bangumi access token",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Bilibili login session",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Anime shelf and dashboard that searches Bangumi, subscribes to RSS feeds, downloads with qBittorrent, plays episodes with Bilibili danmaku and syncs progress.",
+ "tags": [
+  "bilibili",
+  "rss",
+  "subtitles",
+  "ffmpeg",
+  "webdav"
+ ],
+ "textHash": "cfa4fde53532c6167f6fd92c76e24f660426f58a"
+}

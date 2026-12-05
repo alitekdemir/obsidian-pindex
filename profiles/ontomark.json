@@ -1,0 +1,79 @@
+{
+ "also": [
+  "graph",
+  "properties"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Index typed frontmatter notes",
+  "Run local OWL 2 EL reasoning",
+  "Answer SPARQL queries",
+  "Show reviewed frontmatter diffs",
+  "Extract facts with a chosen model"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; optional model and Jev calls are off by default, and non-local plain HTTP endpoints are refused unless allowed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "Backlinks show that notes are related but not how, leaving large vaults without machine-readable typed facts for reasoning and precise queries.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "d4ced7d89c13790bfaebc87df180e8b1e7b3a670",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The in-note surface and its two tokens follow Cristian Vasquez's Dot Triples",
+   "plugin": "Dot Triples",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Ontomark's bridge joins the two graphs",
+   "plugin": "Dot Triples",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "model endpoint",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "session key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Jev endpoint",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Ontology plugin that indexes typed frontmatter notes, runs local OWL 2 EL reasoning and SPARQL, applies reviewed diffs, and optionally extracts facts.",
+ "tags": [
+  "knowledge-graph",
+  "local-first",
+  "offline",
+  "yaml",
+  "wikilinks",
+  "llm",
+  "byok"
+ ],
+ "textHash": "f9f749d21c03b21193122d358918874fdc58982b"
+}

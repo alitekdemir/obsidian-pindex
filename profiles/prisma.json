@@ -1,0 +1,80 @@
+{
+ "also": [
+  "search",
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert a native search block that searches the current note",
+  "Insert a transparent clock block showing time and date",
+  "Insert a formatted welcome block with phrase, icon and image",
+  "Copy a note section from a hover button on headings",
+  "Position the cursor or view at note end or first/last level-1 heading"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a color or theming tool; it bundles three note blocks with a section copier and cursor positioning.",
+ "extras": "No settings tab; all controls sit in the sidebar. The three standalone plugins it consolidates must be disabled while Prisma is active, and the README is in Portuguese with per-element documentation elsewhere.",
+ "intent": "alternative",
+ "intentEvidence": "Desative os plugins independentes Pesquisa nativa, Relógio Transparente e Boas-vindas e ative Prisma.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Search, clock and welcome blocks each came from a separate plugin, and copying a section or positioning the cursor required yet more plugins.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "a28994c716a8526535756c7c99059b2855f855c1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Desative os plugins independentes Pesquisa nativa, Relógio Transparente e Boas-vindas e ative Prisma.",
+   "plugin": "Pesquisa nativa",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Desative os plugins independentes Pesquisa nativa, Relógio Transparente e Boas-vindas e ative Prisma.",
+   "plugin": "Relógio Transparente",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Desative os plugins independentes Pesquisa nativa, Relógio Transparente e Boas-vindas e ative Prisma.",
+   "plugin": "Boas-vindas",
+   "type": "replaces"
+  },
+  {
+   "evidence": "O copiador integrado funciona sem Copiar Seção ou Copy Section.",
+   "plugin": "Copy Section",
+   "type": "alternative"
+  },
+  {
+   "evidence": "O relógio deriva do Obsidian Widgets de Rafael Veiga",
+   "plugin": "Obsidian Widgets",
+   "type": "inspired"
+  },
+  {
+   "evidence": "deixe em Posicionamento desligado quando preferir a Coordenada Inteligente ou outro plugin de cursor",
+   "plugin": "Coordenada Inteligente",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 2
+ },
+ "summary": "Bundle of three note blocks — native search, transparent clock and welcome — plus a section copier and cursor positioning.",
+ "tags": [
+  "clipboard",
+  "embeds",
+  "clock",
+  "widgets"
+ ],
+ "textHash": "1afa6a1b90d0a1266926b70d6bd2f2f4a5887fb4"
+}

@@ -1,0 +1,86 @@
+{
+ "also": [
+  "drawing",
+  "ocr"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Draw handwritten notes inline",
+  "Annotate images non-destructively",
+  "Edit strokes, text, and images",
+  "Run offline handwriting and image OCR",
+  "Save drawings as standard SVGs"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Offline OCR downloads Tesseract WASM and language data once; cloud OCR sends a rendered PNG to the configured endpoint.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "Obsidian has no native stylus handwriting or non-destructive image annotation, so drawings are hard to edit, move, or keep portable.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "a67fc9255d8c47456388b7569b1982d15d12b135",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Samsung Notes-style textured paper-grain graphite",
+   "plugin": "Samsung Notes",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Also supports Google Gemini Vision, OpenAI-compatible / OpenRouter / Local Ollama",
+   "plugin": "Google Gemini Vision",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Also supports Google Gemini Vision, OpenAI-compatible / OpenRouter / Local Ollama",
+   "plugin": "OpenAI-compatible",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Also supports Google Gemini Vision, OpenAI-compatible / OpenRouter / Local Ollama",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Also supports Google Gemini Vision, OpenAI-compatible / OpenRouter / Local Ollama",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Cloud OCR API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Stylus-first handwriting and image annotation plugin that saves drawings as editable SVGs and supports offline OCR.",
+ "tags": [
+  "stylus",
+  "handwriting",
+  "annotations",
+  "svg",
+  "offline",
+  "tesseract"
+ ],
+ "textHash": "a73ae7961b2a2864ca0cb2bcb9cae115bdb62586"
+}

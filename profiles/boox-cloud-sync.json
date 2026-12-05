@@ -1,0 +1,69 @@
+{
+ "also": [
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import notebooks and memos as PDF or PNG pages",
+  "Convert book highlights into Markdown notes",
+  "Read notes from the tablet or the BOOX cloud",
+  "Keep device folder hierarchy and page order",
+  "Skip files edited outside the plugin"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a two-way sync: it only imports from BOOX and never changes anything on the tablet or in the BOOX account.",
+ "extras": "No API key, companion app or server needed. Handwriting is not turned into searchable text and page templates and backgrounds are not drawn. Tablet source reads BOOX's private on-device databases; cloud source uses BOOX's private cloud API and email-code sign-in that can expire. Requires Obsidian 1.13.0 or newer. Sync logs can contain note titles and file paths.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Obsidian cannot read BOOX handwriting or highlights, which sit in the tablet's private .ksync databases or the BOOX cloud, so those notes stay outside the vault.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "ca669cc9d78088a70b9b01032f5516499322113a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Reads PDF highlights from the book file itself, where NeoReader saves them.",
+   "plugin": "NeoReader",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Through your vault sync (Obsidian Sync or similar)",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "BOOX account with cloud sync on",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "BOOX (Onyx) tablet running Obsidian for Android",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Importer that converts BOOX tablet notebooks, calendar memos and book highlights into PDFs, PNG pages and Markdown notes inside the vault.",
+ "tags": [
+  "e-ink",
+  "handwriting",
+  "png",
+  "one-way-sync",
+  "android"
+ ],
+ "textHash": "c24a6600a2072bbbd57ed88a3c76b05406c3dd40"
+}

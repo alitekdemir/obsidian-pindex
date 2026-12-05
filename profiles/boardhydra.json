@@ -1,0 +1,60 @@
+{
+ "also": [
+  "tasks",
+  "project-management"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync boards, lists and cards into linked notes",
+  "Push note edits back to cards after typing stops",
+  "Map labels to bh/ tags and custom fields to properties",
+  "Color graph groups by label and card type",
+  "Write checklist notes and archive deleted cards"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Tags view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a standalone kanban board; it mirrors boards from the BoardHydra service into notes and back.",
+ "extras": "The plugin is free and MIT-licensed, but syncing needs a paid BoardHydra plan and uses that plan's API requests (Pro includes 500 a day); live updates are free. The access key is stored in the plugin's data.json, which the README says to treat like a password.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Boards kept in a separate service stay outside the vault, so their cards, labels and links never appear in notes or the graph.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "9cac7103c50c27f3b00357e01be6b076b3e8f8f8",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "BoardHydra account",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "BoardHydra Pro or Business plan",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Two-way sync between BoardHydra boards and vault notes, turning each board, list and card into linked notes.",
+ "tags": [
+  "kanban",
+  "two-way-sync",
+  "checkboxes"
+ ],
+ "textHash": "89a8a6b354de484d35ba008d614c39a34bfb0d15"
+}

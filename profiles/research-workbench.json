@@ -1,0 +1,74 @@
+{
+ "also": [
+  "research",
+  "tasks"
+ ],
+ "audience": [
+  "researchers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Browse projects and layered problem cards in a three-column workbench",
+  "Edit project and problem frontmatter fields directly in the panel",
+  "Capture papers, ideas and notes into a pending inbox",
+  "Search, filter, multi-select and toggle archived items",
+  "Create notes from custom templates, optionally through Templater"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Templates",
+   "Task lists",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Reads only the directories configured in settings and keeps Markdown as the source of truth; ships a Node CLI context exporter and a guarded installer that copies the bundle to desktop and mobile configuration directories.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "Obsidian has no built-in place to see a project's problems, tasks, focus and unprocessed material together, so planning and review are spread across separate notes.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "4912b512174aec3d8eef6b4c127f551a85204d3c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "templates containing <% ... %> are executed through Templater at creation time",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "TaskNotes-compatible status, priority, due, projects, and tags fields",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Markdown-backed project workbench that shows projects, problems, tasks and a pending inbox in a three-column panel with editable frontmatter.",
+ "tags": [
+  "tasknotes",
+  "templater",
+  "inbox",
+  "quick-capture",
+  "dashboard",
+  "drag-and-drop",
+  "yaml"
+ ],
+ "textHash": "b27c2d32ac46c601765add6c5612f87a5d46da16"
+}

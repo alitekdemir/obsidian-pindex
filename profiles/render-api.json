@@ -1,0 +1,74 @@
+{
+ "also": [
+  "ai",
+  "developers"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Serve rendered vault content over a local REST API",
+  "Run Dataview DQL queries and DataviewJS code",
+  "Render vault files and arbitrary Markdown as HTML, text or JSON",
+  "Expose the same operations as MCP tools",
+  "Restrict access with an API key and CORS origin"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only. The README states the server binds to 0.0.0.0 in its permissions note but to 127.0.0.1 in the FAQ. On first load it writes mcp-server.js into the plugin folder, and it reads network interfaces for WSL gateway detection.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Rendered Dataview tables, Tasks output and Markdown are only visible inside Obsidian, so external AI tools and scripts cannot read them.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "d5632f18c5da6e1564abd884e7db8eed2a23efeb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "may invoke the dataview plugin's JavaScript API when enabled",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Have Hermes Agent or Claude Code query your vault via API",
+   "plugin": "Hermes Agent",
+   "type": "integrates"
+  },
+  {
+   "evidence": "direct integration with AI tools that support the Model Context Protocol, such as Hermes Agent and Claude Desktop",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Desktop-only plugin that runs a local REST API and MCP server exposing rendered Dataview, Tasks and Markdown output to AI tools and scripts.",
+ "tags": [
+  "rest-api",
+  "mcp",
+  "dataview",
+  "ai-agents",
+  "claude-code",
+  "local-server",
+  "api-key"
+ ],
+ "textHash": "579662587b8fa2f6ecf790d0d7ac5ac3bac8ab81"
+}

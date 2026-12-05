@@ -1,0 +1,100 @@
+{
+ "also": [
+  "import",
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync a server-side mail folder into Markdown notes",
+  "Store original .eml files beside notes",
+  "Send mail and iMIP calendar invitations over SMTP",
+  "Run inbox actions and thread-following commands",
+  "Import .eml files without an account"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only for sync, sending, and inbox; mobile only reads synced notes. OAuth providers are unsupported and TLS is mandatory. The pseudonymizer plugin is not published yet.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no native way to bring mail into the vault without manual copying, and reading mail in a client can disturb unread state.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "48cfbb7acd175ce122133c298380cb93a8435f6b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "delivers iMIP calendar invitations on behalf of the sister plugin calendar-notes.",
+   "plugin": "calendar-notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "once TaskNotes is installed — Create task.",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Filename Sanitizer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "hand every new mail to a separate plugin, pseudonymizer",
+   "plugin": "pseudonymizer",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "IMAP/SMTP account with app password",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "pseudonymizer",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Filename Sanitizer",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "calendar-notes",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "external mail client",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "IMAP/SMTP plugin that turns a designated server-side mail folder into Markdown notes with original .eml files and sends mail, including iMIP invitations.",
+ "tags": [
+  "email",
+  "ics",
+  "yaml",
+  "tasknotes",
+  "privacy"
+ ],
+ "textHash": "94735f04905c1af80422808bd7d4ff3191f37e7b"
+}

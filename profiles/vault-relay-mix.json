@@ -1,0 +1,69 @@
+{
+ "also": [
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Package vault changes into incremental ZIPs",
+  "Verify downloaded ZIP packages",
+  "Review incoming changes before import",
+  "Sync notes and attachments between vaults",
+  "Restrict notes to selected devices with encryption"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a live relay server or cloud sync service; it prepares ZIP packages for transfer through Baidu Netdisk or by hand.",
+ "extras": "Free; no Vault Relay account, relay server, Baidu API key, or paid Baidu membership required. README includes Chinese instructions and links to external documentation.",
+ "intent": "alternative",
+ "intentEvidence": "If you are upgrading from the original vault-relay-v4 ID, migrate your existing settings before enabling Vault Relay Mix.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Moving notes and attachments between vaults on different devices without a relay server or account, while checking incoming changes before import.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "f666841fb1b13bd39423bf42ff353099064a809a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The upload and download controls open Baidu Netdisk (pan.baidu.com) in your browser.",
+   "plugin": "Baidu Netdisk",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you are upgrading from the original vault-relay-v4 ID, migrate your existing settings before enabling Vault Relay Mix.",
+   "plugin": "vault-relay-v4",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Baidu Netdisk",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Plugin that syncs notes and attachments between vaults on multiple platforms using incremental ZIP packages, with review before import.",
+ "tags": [
+  "zip",
+  "encryption",
+  "device-pairing",
+  "multi-vault",
+  "conflict-resolution",
+  "android",
+  "ios",
+  "windows"
+ ],
+ "textHash": "885b471a7b0341f982482242f3fdbc4d55206f43"
+}

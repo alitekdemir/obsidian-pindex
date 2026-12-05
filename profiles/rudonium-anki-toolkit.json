@@ -1,0 +1,73 @@
+{
+ "also": [
+  "flashcards"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Convert Markdown notes into Anki cards",
+  "Preview and export card changes",
+  "Sync fields bidirectionally with Anki",
+  "Audit decks for missing IDs and conflicts",
+  "Migrate and back up card files"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a standalone Anki app; it is an Obsidian plugin for syncing Markdown cards with desktop Anki.",
+ "extras": "Requires AnkiConnect configured with app://obsidian.md in webCorsOriginList; no telemetry or account; development and support are on GitFlic.",
+ "intent": "alternative",
+ "intentEvidence": "Rudonium is based on Obsidian_to_Anki 3.6.0, by Pseudonium and the upstream contributors.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to create, sync, and audit Anki flashcards from Markdown notes.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "9024c25ad6ffa5885b08cb9f7d6972f9047d83ae",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Rudonium is based on Obsidian_to_Anki 3.6.0, by Pseudonium and the upstream contributors.",
+   "plugin": "Obsidian_to_Anki",
+   "type": "fork"
+  },
+  {
+   "evidence": "If AnkiConnect is already installed, check that it is enabled.",
+   "plugin": "AnkiConnect",
+   "type": "integrates"
+  },
+  {
+   "evidence": "export cards to desktop Anki",
+   "plugin": "Anki",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "desktop Anki",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "AnkiConnect",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Anki sync toolkit that converts Markdown notes into flashcards, previews changes, and audits decks.",
+ "tags": [
+  "anki",
+  "spaced-repetition",
+  "two-way-sync",
+  "migration"
+ ],
+ "textHash": "bbfc1fedb086f08cd862da75e3046f905d64c17e"
+}

@@ -1,0 +1,62 @@
+{
+ "also": [
+  "files",
+  "images"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Creates bundle documents from the file menu",
+  "Converts existing notes into bundle folders",
+  "Saves pasted and dropped files into the bundle's assets/ folder",
+  "Adds local or Wikimedia Commons photo covers above the title",
+  "Migrates existing attachment links into the bundle and rewrites them"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a document merger or export tool; it keeps one note and its attachments together in a folder.",
+ "extras": "Bundle internals stay ordinary files that other plugins, sync tools and file managers can see and edit; the File Explorer enhancement depends on Obsidian's current DOM structure and may need to be disabled after an Obsidian update.",
+ "intent": "alternative",
+ "intentEvidence": "Documents Bundle brings that same low-friction feeling to Obsidian.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted Notion's low-friction, page-native attachment handling in Obsidian, without attachment folder housekeeping.",
+ "primary": "attachments",
+ "problem": "Obsidian sends pasted and dropped files to a vault-wide attachments folder, so a note and its supporting files are not kept together.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "86450265ae780ac6c16004309c26c5c76f6c647e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "In Notion, you paste an image or drop a PDF and it simply belongs to the page.",
+   "plugin": "Notion",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Random selection queries commons.wikimedia.org.",
+   "plugin": "Wikimedia Commons",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Turns a Markdown note into a self-contained folder that keeps its images, PDFs and other attachments in a local assets/ directory, with an optional photo cover.",
+ "tags": [
+  "notion",
+  "cover-art",
+  "drag-and-drop",
+  "file-explorer",
+  "relative-paths",
+  "migration"
+ ],
+ "textHash": "a8fd3e0291269c944f139aa67fabe68b4d9ea384"
+}

@@ -1,0 +1,78 @@
+{
+ "also": [
+  "bases"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Lists each checklist task in a base's notes as its own row",
+  "Ticks a task in the view and writes the change to the source line",
+  "Sorts and filters tasks by text, tag, note and heading",
+  "Counts open, done, total and overdue tasks per note",
+  "Groups tasks by date, note, heading or tag (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: the free tier caps a view at 200 tasks or 200 notes; Pro ($29 once or $9 a month through GitHub Sponsors) removes the limit and adds groups, due date editing, bulk actions and recurring task rollover. Pro checks sponsorship through GitHub sign-in and works offline for up to 14 days. A What's new tab promotes other NoteMods plugins and Zovo Chat.",
+ "intent": "improve",
+ "intentEvidence": "Bases Task Rows adds two views to Bases.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Bases lists notes as rows, not the individual checklist tasks inside them, so tasks cannot be sorted, filtered or ticked from a base view.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "24c70e90f99f75ef38700877161d2844f6adc9d0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "it also adds a done date (✅ 2026-10-10 or [completion:: 2026-10-10]), like the Tasks plugin",
+   "plugin": "Tasks",
+   "type": "inspired"
+  },
+  {
+   "evidence": "The same dates as Dataview fields in square or round brackets: due, scheduled, start, completion, created, cancelled.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "NoteMods Pro via GitHub Sponsors",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Adds two Bases views: one row per checklist task with dates, tags and source note, and per-note open/done counts; ticking a box edits the source line.",
+ "tags": [
+  "checkboxes",
+  "due-dates",
+  "dataview",
+  "tasks-plugin",
+  "recurring-tasks",
+  "progress-bar"
+ ],
+ "textHash": "ad4ea8e92a4dd83c8e9d794a07d32eacc0e51bf4"
+}

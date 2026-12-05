@@ -1,0 +1,88 @@
+{
+ "also": [
+  "project-management",
+  "visualization"
+ ],
+ "audience": [
+  "3d-printing hobbyists"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Import print history from the Bambu Lab cloud",
+  "Plan prints on a status queue board",
+  "Track filament spools and match them by colour",
+  "Compute filament, power, and depreciation cost",
+  "Build Bases tables and a spending dashboard"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Uses the undocumented Bambu Lab cloud API, which may change or stop working; if login fails a token can be pasted manually. The password is not stored, but a token is saved in the vault. Works without the cloud, but LAN-only printers are not synced. Not affiliated with Bambu Lab.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "Keep your 3D printing log where the rest of your notes live.",
+ "primary": "data",
+ "problem": "Obsidian has no built-in way to log 3D prints, track filament spools, or calculate print costs.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "9019a3c6b244fbb80541b821874aa27b143e9abb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Imports jobs from your Bambu Lab account",
+   "plugin": "Bambu Lab",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Drop a sliced project from Bambu Studio or OrcaSlicer",
+   "plugin": "Bambu Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Drop a sliced project from Bambu Studio or OrcaSlicer",
+   "plugin": "OrcaSlicer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "paste a MakerWorld, Printables, Thingiverse or Cults3D link",
+   "plugin": "MakerWorld",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin is built to work alongside them",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Bambu Lab",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Bambu Studio or OrcaSlicer",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "3D printing tracker that imports Bambu Lab cloud history, plans prints in a queue, and tracks filament spools and cost via Bases.",
+ "tags": [
+  "3d",
+  "kanban",
+  "budgeting",
+  "local-first"
+ ],
+ "textHash": "608c952c18fea065164dc9c1be1f76a6ed86835f"
+}

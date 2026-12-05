@@ -1,0 +1,65 @@
+{
+ "also": [
+  "import",
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import recipes from URLs or pasted text",
+  "Browse recipes in a photo grid with category pills",
+  "Scale portions and convert units to metric",
+  "Run kitchen timers with screen wake lock",
+  "Plan weekly meals and build shopping lists"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a slide deck or presentation tool; it manages recipe notes plus cooking helpers.",
+ "extras": "Local-first with no telemetry; all recipes, images, and shopping lists are stored as Markdown and image files in the vault. Network access is user-initiated (recipe URL fetch, TheMealDB, optional image download) and can be turned off with Settings -> RecipeDeck -> Offline mode. Uploaded photos are auto-compressed to 50 KB or less. Installation is manual (copy main.js, manifest.json, styles.css) or via BRAT beta plugin.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian has no built-in way to store, browse, and cook from recipes, so recipe data stays scattered outside the vault.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "3566992b2a075bcb94922beb45873055fc6bb49c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Search TheMealDB: Search online or pick a random dish",
+   "plugin": "TheMealDB",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "TheMealDB",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Local-first recipe library that imports recipes, scales portions, runs kitchen timers, plans weekly meals, and builds shopping lists.",
+ "tags": [
+  "recipes",
+  "local-first",
+  "timer",
+  "unit-conversion",
+  "daily-notes",
+  "image-compression",
+  "offline"
+ ],
+ "textHash": "432f9d109f4b40c4f4226ea474eeedc108d1e03d"
+}

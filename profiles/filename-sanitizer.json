@@ -1,0 +1,60 @@
+{
+ "also": [
+  "automation",
+  "links"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Repairs invalid file names using adjustable replacement rules",
+  "Updates links and optionally keeps the old name as an alias",
+  "Logs each rename to a per-device JSONL file",
+  "Provides a review list for manual approval",
+  "Exposes sanitizeName and checkName to other plugins"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Automatic renaming requires Obsidian's 'Automatically update internal links' setting; mobile devices do not repair by default. The plugin never overwrites or deletes files and makes no network requests.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Tools and scripts can create file names with characters that Obsidian Sync or links reject, leaving files that break syncing or links.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "00254be3707dfb5957ae4f472274a59a39e42f9e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "fall back to the same default rules without it, through safeFileName in obsidian-kit",
+   "plugin": "obsidian-kit",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.15.1+",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Rule-based file-name repair tool that renames invalid files, updates links, logs changes, and exposes a naming API.",
+ "tags": [
+  "filenames",
+  "obsidian-sync",
+  "aliases"
+ ],
+ "textHash": "638814be84c513f26d46182eeea081ceb2a0f556"
+}

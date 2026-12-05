@@ -1,0 +1,99 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Turn frontmatter into app panels",
+  "Add board, calendar, timeline, chart, and number views to Bases",
+  "Generate apps from a gallery or prompts",
+  "Log and reconcile data from notes, files, and shortcuts",
+  "Share kinds through an encrypted relay and guest pages"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Optional gizmod Node.js script runs outside Obsidian; public ntfy relay keeps messages about 12 hours; full docs in cookbook and reference.",
+ "intent": "improve",
+ "intentEvidence": "Adds board, calendar, timeline, chart, and number views",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "To avoid installing a dozen single-purpose plugins or locking life in a hidden database; every app should be a plain Markdown note.",
+ "primary": "bases",
+ "problem": "Obsidian users need many single-purpose plugins or hidden databases to build personal apps and track data.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "4d1502d062466028f94b23cb4af97c3fc95ddd87",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Adds board, calendar, timeline, chart, and number views",
+   "plugin": "Obsidian Bases",
+   "type": "extends"
+  },
+  {
+   "evidence": "Stored in plain Markdown notes that Obsidian Bases and Dataview can read",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "sealed end-to-end through an ntfy server (public or self-hosted)",
+   "plugin": "ntfy",
+   "type": "integrates"
+  },
+  {
+   "evidence": "trigger apps from Apple Shortcuts / Raycast / Alfred",
+   "plugin": "Apple Shortcuts",
+   "type": "integrates"
+  },
+  {
+   "evidence": "so iCloud, Syncthing, and Obsidian Sync don't clobber concurrent edits",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It answers HTTP on port 7468 (localhost and Tailscale)",
+   "plugin": "Tailscale",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "ntfy server",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Tailscale",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "No-code app builder that turns note frontmatter into panels, boards, calendars, charts, timelines, and Obsidian Bases views.",
+ "tags": [
+  "dataview",
+  "kanban",
+  "timeline",
+  "heatmap",
+  "budgeting",
+  "plain-text",
+  "local-first",
+  "end-to-end-encryption"
+ ],
+ "textHash": "e61e7aad8d80493579c43544c356f9e035330c91"
+}

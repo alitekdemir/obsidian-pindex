@@ -1,0 +1,68 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show Templater results in Live Preview",
+  "Expose source commands from results",
+  "Enable trusted notes for execution",
+  "Refresh cached template results",
+  "Inspect render errors and output"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a template engine; it only displays results from commands handled by Templater.",
+ "extras": "Core features are free; Pro requires GitHub Sponsors sponsorship and GitHub sign-in. Only enable trusted notes because Templater scripts can change files or send data. Multiline commands, block quotes, indented code, and source mode are unsupported; mobile and some platforms are untested.",
+ "intent": "improve",
+ "intentEvidence": "Show Templater dynamic results beside the text you write in Live Preview.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "templating",
+ "problem": "Obsidian's Live Preview does not show the output of Templater dynamic commands while you edit.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "4e5bb6d7f8cd5970a9649f5f90c39ddbe0d9626b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Templater must be installed and enabled.",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Templater result viewer that shows dynamic command output beside text in Live Preview without writing it into the note.",
+ "tags": [
+  "templater",
+  "live-preview"
+ ],
+ "textHash": "0bf1e28e5e24d847c094cb8cfddd6a2f773f123a"
+}

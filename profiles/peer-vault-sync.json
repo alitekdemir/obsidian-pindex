@@ -1,0 +1,77 @@
+{
+ "also": [
+  "collaboration"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync a whole vault, including hidden folders, between devices",
+  "Three-way merge concurrent Markdown edits and keep the losing version in history",
+  "Browse, compare and restore per-file history and deleted files",
+  "Share a folder or the whole vault with other people under separate keys",
+  "Approve and revoke devices and read an audit log from a dashboard"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "You must deploy and maintain your own Cloudflare Worker relay; the admin dashboard is protected by Cloudflare Access. iOS cannot sync in the background and RTCPeerConnection support on iOS is unconfirmed, so such devices fall back to the mailbox. The README warns to back up the vault before the first sync and to update all devices before using shared folders.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to keep a whole vault, including plugins, themes and settings, in sync across your own devices without a hosted service.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "0acb2473afa877b23aec4bf956cf315939ac7141",
+ "readmeSource": "README.en.md",
+ "relations": [
+  {
+   "evidence": "hand off end-to-end encrypted \"mailbox\" bundles through a self-hosted relay on Cloudflare Workers",
+   "plugin": "Cloudflare Workers",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The dashboard has no password of its own: Cloudflare Access emails you a one-time PIN",
+   "plugin": "Cloudflare Access",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Under Settings you can add TURN credentials (Cloudflare Realtime) for strict networks (optional).",
+   "plugin": "Cloudflare Realtime",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Self-hosted relay on Cloudflare Workers",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Cloudflare account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Peer-to-peer vault sync tool that transfers notes, attachments and the .obsidian folder between devices, with an optional self-hosted Cloudflare relay.",
+ "tags": [
+  "end-to-end-encryption",
+  "cloudflare-workers",
+  "self-hosted",
+  "conflict-resolution",
+  "version-history",
+  "device-pairing"
+ ],
+ "textHash": "b441e633259e0abb420e33a6e5ed0cffea0a399a"
+}

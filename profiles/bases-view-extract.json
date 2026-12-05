@@ -1,0 +1,76 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Copy a named saved view into an embedded query",
+  "Preview and insert or copy the query block",
+  "Preserve shared filters, formulas, labels, and summaries",
+  "Warn about note-context-dependent expressions",
+  "Save named presets and extract multiple views with Pro"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a result-row exporter; it copies the embedded query source, not calculated rows.",
+ "extras": "Core extraction is free; Pro multi-view sections and presets require GitHub Sponsors ($9/month or $29 once). No network requests occur until GitHub sign-in; the token is stored via Obsidian secret storage. Desktop-only testing; phone/tablet, Windows, Linux and third-party themes are untested. A What's new tab suggests other NoteMods plugins and Zovo Chat.",
+ "intent": "improve",
+ "intentEvidence": "Enable the core Bases plugin to render the inserted query.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "A large Base can have several views, and manually copying one view's shared definitions and options into a note is error-prone.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "869e8aeeb360cba44dab4d20402863f80330a706",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Enable the core Bases plugin to render the inserted query.",
+   "plugin": "Bases",
+   "type": "extends"
+  },
+  {
+   "evidence": "Sign in uses the GitHub device flow.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Bases View Extract copies a named saved view from a .base file into a complete embedded query for insertion or copying.",
+ "tags": [
+  "yaml",
+  "embeds",
+  "clipboard",
+  "github",
+  "freemium"
+ ],
+ "textHash": "39ff3b78071172f062afbc68fc97e8f664ac6fc2"
+}

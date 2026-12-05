@@ -1,0 +1,82 @@
+{
+ "also": [
+  "markdown",
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Turn Markdown notes into slide decks",
+  "Render themes and per-slide templates",
+  "Flag overflowing slides at a font floor",
+  "Export decks to PDF and PNG series",
+  "Generate decks from a note via an LLM endpoint"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Slides"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Optional LLM deck generator sends note content to a configured endpoint (local LM Studio by default); secrets in the text are replaced with placeholders and API keys are stored in Obsidian's secret storage. Detailed layout, theming, and troubleshooting guides are hosted as separate documents. Bar charts are static with no animation. Mobile PDF export writes a self-contained HTML file and hands it to the OS to print or share.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "There is no built-in way to turn a Markdown note into a theme-isolated slide deck that exports to PDF or PNG while flagging slides that would become unreadable.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "45e5b90ff245aa1fa5ee7000cfd06f25d43a430e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Requires the local-image-generator plugin (desktop only).",
+   "plugin": "local-image-generator",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If the LLM Endpoint Manager plugin is installed, the endpoints (and their keys) come from it",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "local-image-generator",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible LLM endpoint",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "LLM endpoint API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Slide-deck builder that renders a Markdown note as a theme-isolated presentation with fit-or-warn readability checks and PDF or PNG export.",
+ "tags": [
+  "slides",
+  "png",
+  "mermaid",
+  "code-blocks",
+  "callouts"
+ ],
+ "textHash": "c08f50f567431ecdff9009ae91f375cea6de97e7"
+}

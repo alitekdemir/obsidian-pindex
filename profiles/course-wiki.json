@@ -1,0 +1,95 @@
+{
+ "also": [
+  "integrations",
+  "ai"
+ ],
+ "audience": [
+  "students",
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Search indexed course notes with filters",
+  "Jump to matching source lines",
+  "Verify citation evidence against source changes",
+  "Serve notes to MCP clients locally",
+  "Compile wiki pages with a BYOK model"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Apache-2.0 licensed; requires Obsidian 1.8.0 or newer. MCP server is read-only and loopback-only (127.0.0.1) by default with an optional bearer token; BYOK compilation is off by default and only sends note content to a configured provider when explicitly run. Zero telemetry and no cloud sync; README is bilingual (English/Chinese).",
+ "intent": "alternative",
+ "intentEvidence": "independent TypeScript implementation inspired by the Apache-2.0 project jonex-wiki",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Obsidian's core search lacks course-aware indexing, evidence verification against changing sources, and a way for AI assistants to read line-numbered source evidence locally.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "e146efa1e76706131323d2055c74b5df16440a12",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "independent TypeScript implementation inspired by the Apache-2.0 project jonex-wiki",
+   "plugin": "jonex-wiki",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Run claude mcp add --transport http course-wiki",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Run codex mcp add course-wiki --url",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Merge the course-wiki entry into mcpServers in Antigravity's mcp_config.json",
+   "plugin": "Google Antigravity",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Use the local stdio configuration below to reach this loopback server",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Add a server called course-wiki to the local environment's MCP servers",
+   "plugin": "T3 Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js 20 or newer",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible provider API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Course note indexer that searches lectures, labs, and wiki pages, verifies source evidence, and exposes a local MCP server.",
+ "tags": [
+  "mcp",
+  "byok",
+  "openai-compatible",
+  "citations",
+  "local-first"
+ ],
+ "textHash": "60a469a092ed8a846d04683ac72b865f0d6e2f90"
+}

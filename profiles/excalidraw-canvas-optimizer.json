@@ -1,0 +1,58 @@
+{
+ "also": [
+  "drawing",
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add a navigation minimap",
+  "Smooth zoom and pan gestures",
+  "Freeze the frame during gestures",
+  "Configure minimap and shortcuts"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not for Obsidian's core Canvas feature; it only enhances Excalidraw drawings.",
+ "extras": "Windows desktop only; no external dependencies, background processes, or Python. During gestures the canvas is a frozen bitmap that looks slightly soft until you release. The minimap replaces Excalidraw's native minimap by default (toggle off to restore it). Personal project provided as-is with no support guarantees; architecture and performance data are in docs/DEVELOPMENT.md.",
+ "intent": "improve",
+ "intentEvidence": "a companion plugin for Obsidian + Excalidraw",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "canvas",
+ "problem": "In large Excalidraw drawings, zooming out turns blurry and slow, and every zoom or pan step re-renders the whole scene, causing gestures to stutter.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "24dde009f0eb3862fe8fc3ddd051bbab52f23ed6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Requires obsidian-excalidraw-plugin to be installed and enabled.",
+   "plugin": "obsidian-excalidraw-plugin",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "obsidian-excalidraw-plugin",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Companion plugin for Excalidraw that adds a navigation minimap and smooth zoom/pan for drawings with thousands of strokes.",
+ "tags": [
+  "excalidraw",
+  "minimap",
+  "whiteboard",
+  "zoom"
+ ],
+ "textHash": "f884f65c5bb28a077263407aaa6fc66b65a502f6"
+}

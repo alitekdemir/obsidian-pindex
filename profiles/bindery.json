@@ -1,0 +1,90 @@
+{
+ "also": [
+  "export",
+  "formatting"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Format Markdown typography with curly quotes, dashes, and ellipses",
+  "Merge chapters and export to Markdown, DOCX, EPUB, and PDF",
+  "Manage dialect substitutions and translation glossaries",
+  "Scaffold book workspaces with notes, characters, arcs, and memory",
+  "Generate AI instruction files and mark review regions"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter",
+   "Templates",
+   "Command palette"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Part of a larger toolkit with a VS Code extension and MCP server; the Obsidian plugin works standalone for formatting and export.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "The author built it after frustration with copy-pasting chapters between Word and ChatGPT, versioning issues, and VS Code extensions designed for code rather than long-form writing.",
+ "primary": "writing",
+ "problem": "Writing book-length Markdown in Obsidian requires manual typography fixes, external export steps, and ad-hoc structures for AI feedback.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "53492b56de3dc72b314d5cfd3deaf8cd1b5c2b4e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Obsidian plugin with the same functionality as the VS Code extension",
+   "plugin": "VS Code",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Chapter merge & export — Markdown, DOCX, EPUB, PDF output via Pandoc + LibreOffice",
+   "plugin": "Pandoc",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Chapter merge & export — Markdown, DOCX, EPUB, PDF output via Pandoc + LibreOffice",
+   "plugin": "LibreOffice",
+   "type": "integrates"
+  },
+  {
+   "evidence": "MCP snippet generator — Copy JSON for Claude Desktop integration",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Pandoc",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "LibreOffice",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Book authoring plugin that applies typography formatting and exports Markdown chapters to DOCX, EPUB, and PDF, with workspace scaffolding.",
+ "tags": [
+  "typography",
+  "docx",
+  "epub",
+  "pandoc",
+  "manuscript",
+  "mcp"
+ ],
+ "textHash": "867bf9912673e3d7647a10e4a80b2de26b0e5d99"
+}

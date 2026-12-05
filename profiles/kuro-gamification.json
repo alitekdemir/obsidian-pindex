@@ -1,0 +1,76 @@
+{
+ "also": [
+  "sidebar",
+  "ai"
+ ],
+ "audience": [
+  "people with ADHD or autism"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Award XP from daily-note checkboxes and habits",
+  "Track levels and streaks with freeze tokens",
+  "Drop deterministic loot and reveal lore per level",
+  "Show status in a sidebar widget and code block",
+  "Chat with a user-configured local LLM"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Companion chat is off by default and can send note content to a user-configured LLM endpoint, with a live preview of what is sent. Detailed manual, troubleshooting, and customization docs are external and mostly in German.",
+ "intent": "new",
+ "intentEvidence": "Neurodivergence-friendly gamification for Obsidian — XP, levels, streaks with freeze tokens",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "It was built for ADHD and autism because most note-app gamification plugins are designed for neurotypical brains.",
+ "primary": "tasks",
+ "problem": "Most gamification plugins use punishing streaks, exponential XP curves, and nagging that do not suit neurodivergent users.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "b657ec83589637d80ebb0a74b4d75ef7094ec679",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If TaskNotes is installed and configured differently, Kuro offers to adopt its configuration",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you have the LLM Endpoint Manager plugin installed, the chat takes its endpoints and model from there",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible LLM endpoint (e.g. LM Studio, Ollama)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "LLM endpoint API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Neurodivergence-friendly gamification plugin that reads daily notes to award XP, levels, streaks with freeze tokens, loot, and lore.",
+ "tags": [
+  "gamification",
+  "streaks",
+  "habit-tracking",
+  "daily-notes",
+  "local-llm",
+  "pomodoro"
+ ],
+ "textHash": "d698a30abb2ac0fa98797ddd2aa626df5a7cdff4"
+}

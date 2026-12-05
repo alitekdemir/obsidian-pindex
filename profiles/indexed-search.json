@@ -1,0 +1,45 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Narrows core Search to candidate notes using a trigram index",
+  "Returns Obsidian core Search results unchanged",
+  "Builds and maintains a persistent IndexedDB index",
+  "Skips notes that cannot match a query",
+  "Exposes a typed search API for plugin developers"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a separate search engine; it narrows Obsidian core Search and returns core's exact results.",
+ "extras": "Publishes a typed search API (contract 1.0.0) for plugin developers; beta releases install via the BRAT plugin.",
+ "intent": "improve",
+ "intentEvidence": "Indexed Search keeps core Search and makes it fast.",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Obsidian core Search reads every note in the vault on every query, making it slow on large vaults.",
+ "profiledAt": "2026-12-02",
+ "provider": "Nvidia",
+ "readmeHash": "f78a21a1e7ac510bad849486727e46058a8ca648",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Index-based search accelerator that narrows Obsidian core Search to only candidate notes using a trigram index in IndexedDB.",
+ "tags": [
+  "cjk",
+  "excalidraw",
+  "local-first"
+ ],
+ "textHash": "0d6f7236b8111c0bb7b445a8be448cc103e65f55"
+}

@@ -1,0 +1,67 @@
+{
+ "also": [
+  "folders"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Scan indexed notes, attachments and folders for risky names",
+  "Group findings by the rule each path breaks",
+  "Open flagged files and copy the report as Markdown",
+  "Preview a normalized destination name for a flagged path",
+  "Apply single renames and export report notes (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a sync or migration tool; it only reports path names that may fail on another operating system and never renames, edits or deletes on its own.",
+ "extras": "Free tier includes the full scan, file opening and Markdown copying; Pro ($9/month or $29 once via GitHub Sponsors) adds applying rename suggestions, automatic scans with a desktop status-bar count and export to a note. No network requests are made until the user signs in with GitHub, and the scan only covers paths already indexed by Obsidian.",
+ "intent": "alternative",
+ "intentEvidence": "Safe Filename Linter replaces illegal and link-breaking characters, with automatic and bulk renames available for free.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Names that work on one file system can collide or be rejected on another, and Obsidian gives no warning before a vault is copied to a different device.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "1e6b0168e352d0abc49e7a2e15bb678c4a47ee25",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Safe Filename Linter replaces illegal and link-breaking characters, with automatic and bulk renames available for free.",
+   "plugin": "Safe Filename Linter",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors sponsorship (Pro)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Read-only scanner that reports vault file and folder names likely to break when a vault is moved between operating systems.",
+ "tags": [
+  "filenames",
+  "migration",
+  "windows",
+  "macos",
+  "linux",
+  "android",
+  "ios",
+  "vault-health"
+ ],
+ "textHash": "9492125e5a4f66399f965e76a3d6547134ceb236"
+}

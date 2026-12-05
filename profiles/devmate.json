@@ -1,0 +1,99 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Connect external MCP clients to a local runtime",
+  "Share vault folders read-only or read-write",
+  "Expose note search, properties, graph and trash tools",
+  "Run commands and edit project files through clients",
+  "Delegate tasks to local coding agents"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Properties view",
+   "Graph view",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an in-app coding assistant; it is a local MCP gateway that lets external chat clients work on shared vaults and projects.",
+ "extras": "Desktop only; the runtime keeps running after Obsidian closes; macOS and Linux are untested. No telemetry, account or payment.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Chat clients cannot directly read, search or edit a local Obsidian vault or run project commands without a bridge.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "765f2dd038fe4c318eda5705a99315fcc3dfce81",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "connecting the chat window you already use (ChatGPT on the web, Claude) to your machine",
+   "plugin": "ChatGPT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "connecting the chat window you already use (ChatGPT on the web, Claude) to your machine",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Any number of VS Code windows, Obsidian and the command line share one runtime per machine",
+   "plugin": "VS Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For Claude Code, Codex or Claude Desktop on the same computer",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For Claude Code, Codex or Claude Desktop on the same computer",
+   "plugin": "Codex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js 24+",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Git 2.41+",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "ripgrep",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Local MCP runtime that connects external chat clients to an Obsidian vault and local projects for file, note, command and agent tasks.",
+ "tags": [
+  "mcp",
+  "ai-agents",
+  "ai-chat",
+  "claude",
+  "openai",
+  "codex",
+  "local-first",
+  "tool-calling"
+ ],
+ "textHash": "2a906f3d9f4c0967259c7a8097e8876f85ea67e9"
+}

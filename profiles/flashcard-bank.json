@@ -1,0 +1,74 @@
+{
+ "also": [
+  "integrations",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Collect tagged list-item cards from across notes into one bank",
+  "Browse, search and filter cards by deck, concept, source and note",
+  "Edit cards in place with conflict protection",
+  "Build concept trees and card maps from wikilinks",
+  "Sync selected cards one way to Anki through AnkiConnect"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a spaced-repetition reviewer; it organizes cards kept in notes and sends the ones you choose to Anki for review.",
+ "extras": "Anki sync is one-way (Obsidian wins) and needs Anki open with the AnkiConnect add-on; only cards with a deck are synced. No other network requests or telemetry. The README says the plugin was built with Claude Code.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted a growing flashcard collection to be usable as a knowledge base that can be searched, organized and explored, not only reviewed.",
+ "primary": "flashcards",
+ "problem": "Flashcards written inside notes are scattered and hard to browse, and Anki is built around reviewing single cards rather than exploring the collection as knowledge.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "962a018541185100342a9cd56256c7450619462c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "One-way sync, Obsidian → Anki, through the AnkiConnect add-on.",
+   "plugin": "Anki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "it talks to the AnkiConnect add-on running inside Anki on your own computer",
+   "plugin": "AnkiConnect",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Anki",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "AnkiConnect",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Flashcard manager that gathers cards written as tagged list items across notes, browses and edits them by concept, and syncs one way to Anki.",
+ "tags": [
+  "anki",
+  "spaced-repetition",
+  "wikilinks",
+  "inline-fields",
+  "block-references",
+  "knowledge-graph"
+ ],
+ "textHash": "d171038c1ba712bcfa9a40e2d9a8639ce806711c"
+}

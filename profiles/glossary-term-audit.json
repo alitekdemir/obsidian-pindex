@@ -1,0 +1,72 @@
+{
+ "also": [
+  "csv"
+ ],
+ "audience": [
+  "translators"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "select source and target notes",
+  "load glossary CSV",
+  "check literal terms in prose blocks",
+  "report missing and forbidden term findings",
+  "open notes at affected prose blocks"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a translation tool or glossary manager; it only audits existing translated note pairs against a CSV glossary.",
+ "extras": "Core features are free; Pro requires GitHub Sponsors sponsorship ($9/month or $29 once) and unlocks folder checks and client glossary profiles. The plugin does not translate text or modify notes, and Pro sign-in uses GitHub device flow with tokens stored in Obsidian secret storage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "review",
+ "problem": "Translators must verify approved and forbidden glossary terms in translated notes, but Obsidian lacks a built-in tool to audit paragraph pairs against a CSV glossary.",
+ "profiledAt": "2026-12-04",
+ "provider": "Nvidia",
+ "readmeHash": "1333d250eeb13dd3436099ada37469628d5d8ca3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sign in uses the GitHub device flow.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Translation glossary auditor that checks source and target Markdown notes against approved and forbidden terms and reports missing or forbidden findings.",
+ "tags": [
+  "freemium",
+  "github",
+  "proofreading",
+  "secret-storage"
+ ],
+ "textHash": "eb0bca65d3efd211bca31788fb3c8e101798df16"
+}

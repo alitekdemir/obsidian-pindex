@@ -1,0 +1,68 @@
+{
+ "also": [
+  "visualization",
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Draw a life-in-weeks grid of colored circles",
+  "Create and open a note per week or day",
+  "Store each note's circle in a frontmatter property",
+  "Fill new notes from templates with date placeholders",
+  "Attach photos and videos, optionally from an Immich server"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Page preview",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a wheel-of-life balance assessment; each circle is one week (or day) of your life, linked to a note.",
+ "extras": "Immich is off by default; its API key is stored in plain text in the plugin's data.json, and the exported configuration code includes it. The README warns to update the plugin on every synced device, since an older version can drop new settings.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Obsidian has no way to see a whole life as a grid of weeks and keep a note, a color and photos for each of those weeks.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "8437cf1a9c549e75819862d502e6be74b5eb243b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If you run your own Immich photo server, the \"Create week file\" dialog can show that week's photos",
+   "plugin": "Immich",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Immich",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Immich API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Life-in-weeks grid journal that draws one colored circle per week or day of your life, each circle linked to a Markdown note.",
+ "tags": [
+  "journaling",
+  "daily-notes",
+  "heatmap",
+  "timeline",
+  "localization"
+ ],
+ "textHash": "56be1207058ed8bdb1e4f7ed4a12bdbef3210570"
+}

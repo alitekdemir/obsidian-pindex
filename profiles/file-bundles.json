@@ -1,0 +1,67 @@
+{
+ "also": [
+  "folders",
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Declare dependent files and folders in a frontmatter key",
+  "Move, rename and delete a bundle together with its main file",
+  "Duplicate a bundle with its own copy of the dependents",
+  "Hide dependents in the File Explorer while a bundle is locked",
+  "Create a sidecar note that declares a bundle for a non-note file"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a packaging or export tool; it groups existing vault files so file operations act on the whole group.",
+ "extras": "Full documentation is a demo vault shipped with each release and browsable on GitHub; beta builds are installed through BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Moving or deleting a main file in Obsidian leaves the assets and notes that belong with it behind or orphaned, because Obsidian treats them as separate files.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "4d256b17ae43c8f64e00f45308bc79564c01ce10",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Alternative grouping: declarations, not matching names; any number of files/folders",
+   "plugin": "Sidecars",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative UI: keeps File Explorer; declared grouping controls its rows",
+   "plugin": "Nested Notes",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Plugin that lets a file declare dependent files and folders in its frontmatter and moves, renames, duplicates or deletes them as one bundle.",
+ "tags": [
+  "sidecar-files",
+  "file-explorer",
+  "folder-structure",
+  "relative-paths",
+  "drag-and-drop"
+ ],
+ "textHash": "6b5525f3bf1da6117a0ce332ffda80681d40eab9"
+}

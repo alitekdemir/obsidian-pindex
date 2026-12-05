@@ -1,0 +1,72 @@
+{
+ "also": [
+  "links",
+  "attachments"
+ ],
+ "audience": [
+  "plugin-developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Update links when a note is renamed or moved",
+  "Move a note's attachments and folders with it",
+  "Rewrite HTML, Bases and frontmatter paths",
+  "Delete a note's attachments and empty folders",
+  "Limit handling to include and exclude path lists"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a bulk pattern-based file renamer; it keeps links and attachments consistent when notes are renamed or deleted.",
+ "extras": "Feature documentation lives in a separate demo vault shipped with each release and readable on GitHub; the plugin disables itself with an explanation while another plugin that still owns rename/delete handling is enabled, and it exposes an API for other plugins.",
+ "intent": "improve",
+ "intentEvidence": "This plugin takes over renaming and deleting for the whole vault",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Obsidian updates links when a note is renamed but leaves pasted images under the old name, and deleting a note leaves its attachments orphaned in folders named after nothing.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "188aa0475b3cc69ca385d3a578686e5193423f7e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same lifecycle goal; arbitrary existing layouts; shared attachments; include/exclude paths",
+   "plugin": "Attachment Manager",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative grouping: derives attachments from links and configured folders",
+   "plugin": "File Bundles",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlapping Bases paths, plus links, attachments and HTML paths in notes; no undo history of its own",
+   "plugin": "Base Path Updater",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Broader sweep: whole vault, deepest first, in one command",
+   "plugin": "Remove Empty Folders",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Vault-wide rename and delete handler that updates links, moves a note's attachments with it, and cleans up files a deletion leaves behind.",
+ "tags": [
+  "rename",
+  "wikilinks",
+  "broken-links",
+  "excalidraw"
+ ],
+ "textHash": "dd6ecf56cbfed13ba3bd2ea91bfbff1974ed7a95"
+}

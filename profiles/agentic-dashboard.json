@@ -1,0 +1,59 @@
+{
+ "also": [
+  "tasks",
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Shows a dashboard with clock, weather, tasks, calendar, meetings, recents and inbox",
+  "Creates and updates daily notes, task notes, meetings and briefings",
+  "Captures thoughts, ideas, reflections, books, movies and workflow artifacts into folders",
+  "Exposes the same actions through Obsidian CLI and obsidian:// URIs",
+  "Appends Markdown tables and per-day chat messages to notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an AI chat or LLM plugin; it is a dashboard plus CLI and obsidian:// commands that outside agents can call.",
+ "extras": "Weather needs no API key. CLI actions require Obsidian desktop with the command line interface enabled; URI actions must use op= rather than action= and should omit vault=.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Obsidian has no built-in daily dashboard that gathers tasks, calendar, meetings and inbox in one view without extra plugins.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "2a07c4483346a0b381001866a3f77119ed93b4cf",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "optional weather chip (Open-Meteo, no API key)",
+   "plugin": "Open-Meteo",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 2
+ },
+ "summary": "Crystal-glass dashboard view with daily notes, tasks, meetings, inbox captures and CLI/URI actions for agents.",
+ "tags": [
+  "dashboard",
+  "daily-notes",
+  "quick-capture",
+  "cli",
+  "obsidian-uri",
+  "meeting-notes",
+  "ai-agents"
+ ],
+ "textHash": "c445853291bab2a5cb4723d8a654dbf0a10febc7"
+}

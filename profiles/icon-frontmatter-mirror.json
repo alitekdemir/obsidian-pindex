@@ -1,0 +1,76 @@
+{
+ "also": [
+  "properties"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Copy Iconize icons into note properties",
+  "Keep icon and color properties current",
+  "Resolve conflicts with existing property values",
+  "Mirror icons in bulk on command",
+  "Write extra properties and folder-note icons with Pro"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a two-way icon sync; it only reads Iconize data and writes note properties.",
+ "extras": "Core features are free; Pro needs GitHub Sponsors sponsorship and sign-in. Folder icons and canvas/PDF icons are skipped; Pro-written values remain if Pro turns off.",
+ "intent": "improve",
+ "intentEvidence": "Iconize issue #380 asks for \"a separate option to have the addon write to frontmatter\". This plugin is that option.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "To provide the frontmatter-writing option requested in Iconize issue #380.",
+ "primary": "integrations",
+ "problem": "Iconize stores note icons only in its own data file, so the icons are not available as note properties.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "7931e59e50c67b28f82fe8cb08f1965787ac359f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Iconize issue #380 asks for \"a separate option to have the addon write to frontmatter\". This plugin is that option.",
+   "plugin": "Iconize",
+   "type": "extends"
+  },
+  {
+   "evidence": "Sign in uses the GitHub device flow.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Iconize",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors sponsorship of theluckystrike",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Iconize-to-frontmatter mirror that writes each note's Iconize icon and color into properties and keeps them current.",
+ "tags": [
+  "icon-picker",
+  "yaml",
+  "github",
+  "freemium",
+  "local-first"
+ ],
+ "textHash": "903fcc0c378203a5b28ef340dfe7842e8a9ca29d"
+}

@@ -1,0 +1,84 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with xAI or OpenAI-compatible models",
+  "Store each chat as a Markdown note",
+  "Read and edit vault notes through tools",
+  "Search the web and fetch public pages",
+  "Approve or reject proposed vault changes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Command palette",
+   "Daily notes",
+   "Bases",
+   "Bookmarks",
+   "Search",
+   "Tags view",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; requires Obsidian 1.8.7; sends chat turns, open-tab context, and tool results to the configured server; API keys and tokens are stored in the vault's data.json.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in AI chat that can work with notes while keeping conversations as ordinary Markdown files.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "49dfbefa03c27bd92acbab982a7292ed4b0def51",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Add an xAI account, or an OpenAI-compatible server.",
+   "plugin": "xAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The default is LM Studio at",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Web search asks DuckDuckGo.",
+   "plugin": "DuckDuckGo",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "xAI account or OpenAI-compatible server",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "xAI console API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "AI chat assistant that stores each conversation as a Markdown note and can use tools to read and edit vault content.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "openai-compatible",
+  "lm-studio",
+  "tool-calling",
+  "agent-skills",
+  "web-search"
+ ],
+ "textHash": "02b2ab8da2eddbe4689e8a19ddf93a9690091468"
+}

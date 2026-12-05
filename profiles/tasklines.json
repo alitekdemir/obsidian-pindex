@@ -1,0 +1,72 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "List inline checkbox tasks as rows in Bases",
+  "Show tasks as table, board, calendar and timeline views",
+  "Filter, sort and group tasks by task or note fields",
+  "Tick, edit and add tasks in place",
+  "Color tasks by due date, priority or note property"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not only a timeline tool; it also renders tasks as a table, board and calendar inside Bases.",
+ "extras": "Free, no account, works entirely offline; requires Obsidian 1.13 or newer with the Bases core plugin turned on.",
+ "intent": "improve",
+ "intentEvidence": "Tasklines adds a view to Bases with one row per checkbox task in the notes a base selects",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Obsidian Bases has no built-in way to show individual inline checkbox tasks from many notes as filterable rows with note properties in board, calendar or timeline views.",
+ "profiledAt": "2026-12-04",
+ "provider": "Nvidia",
+ "readmeHash": "ddc1521d5a91f67adac0ad7c6f28c93cec8b855f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Tasklines asks it to complete tasks.",
+   "plugin": "Tasks plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Tasks plugin",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Task view for Obsidian Bases that lists inline checkbox tasks as rows with note properties as columns, supporting table, board, calendar and timeline layouts.",
+ "tags": [
+  "dataview",
+  "tasks-plugin",
+  "eisenhower-matrix",
+  "gtd",
+  "inline-fields",
+  "offline"
+ ],
+ "textHash": "6b9821dba4568872ec73673dfdb37aed82b1401e"
+}

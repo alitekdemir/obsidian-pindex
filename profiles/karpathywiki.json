@@ -1,0 +1,92 @@
+{
+ "also": [
+  "graph"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Extract entities and concepts",
+  "Generate linked wiki pages",
+  "Answer questions with citations",
+  "Lint and repair wiki pages",
+  "Ingest PDFs and Office files"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "MinerU online processing uploads documents to a third-party service; Office files need Markdown conversion; Codex OAuth is experimental.",
+ "intent": "alternative",
+ "intentEvidence": "Other open-source reimplementations of Karpathy's LLM Wiki idea exist — but none ships as a one-click Obsidian plugin.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "The author built it because notes sit in folders and finding relationships means remembering forgotten threads, while existing LLM Wiki implementations are not one-click Obsidian plugins.",
+ "primary": "ai",
+ "problem": "Notes in folders make it hard to discover relationships without manually maintaining links and summaries.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "3bbe814ddbf6fba0fe324e0bbd517826f879a6cf",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Dataview — query the wiki like a database",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Powered by MinerU's Precise parser.",
+   "plugin": "MinerU",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Obsidian Web Clipper — official browser extension.",
+   "plugin": "Obsidian Web Clipper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Marp Slides — turn any wiki page into slide decks",
+   "plugin": "Marp Slides",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "LLM provider API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "MinerU API token",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "ChatGPT Plan (Codex OAuth)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "LLM-powered wiki generator that extracts entities and concepts from notes and PDFs into linked pages with graph-based Q&A.",
+ "tags": [
+  "llm",
+  "knowledge-graph",
+  "local-first",
+  "wikilinks",
+  "citations"
+ ],
+ "textHash": "ac450e4e80ed0f8a04fbfdae5c92aa3272fc5479"
+}

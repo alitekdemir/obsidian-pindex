@@ -1,0 +1,95 @@
+{
+ "also": [
+  "calendar",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Drag task cards onto morning or afternoon slots of a week board",
+  "Parse typed tasks with dates, times, priorities and due dates",
+  "Sync tasks with Todoist and ClickUp",
+  "Pull starred email and iCal calendar events in as notes",
+  "Track routines, habits and weekly priorities"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Beta release. Outlook needs about ten minutes of one-time setup in the user's own Microsoft account, with a guide in docs/. Keys are kept in Obsidian's keychain or in .icor-for-life/.env, and writes back to sources are off by default.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author argues planning fails at the gathering step rather than the deciding step, so putting everything on one surface makes the choice easy.",
+ "primary": "tasks",
+ "problem": "Planning a week means re-reading several task, email and calendar apps and holding the combined answer in your head.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "399132a0235b6edd085a3e2f4dd29b627dcb6a2b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With a key configured it talks to Todoist, ClickUp, your own IMAP host",
+   "plugin": "Todoist",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Title, due date, priority and the note body go back to Todoist and ClickUp",
+   "plugin": "ClickUp",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Outlook and Microsoft 365 connect through their own sign-in.",
+   "plugin": "Outlook",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the same file ICOR Connect and AI Chat use",
+   "plugin": "ICOR Connect",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Todoist",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "ClickUp",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Microsoft account for Outlook",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Proton Bridge",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Weekly planning board that gathers Todoist, ClickUp, starred email and iCal calendars into markdown cards you drag onto mornings and afternoons.",
+ "tags": [
+  "todoist",
+  "ics",
+  "email",
+  "habit-tracking",
+  "time-blocking",
+  "weekly-review",
+  "outlook"
+ ],
+ "textHash": "d18d0b13114a648a6cee35d1d8935d2d715671d3"
+}

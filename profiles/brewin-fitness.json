@@ -1,0 +1,69 @@
+{
+ "also": [
+  "charts",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Schedule routines onto weekdays in a plan",
+  "Log strength, calisthenics, cardio and vitals sets",
+  "Advance progression ladders and track personal records",
+  "Chart logged sets as inline SVG",
+  "Run guided cool-down timers with spoken cues"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Garmin activities and wellness figures are read from notes written by a separate sync script; the plugin does not connect to Garmin itself. No support is promised. Until it is listed in the community directory it can be installed with BRAT or by copying release files.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian has no built-in way to schedule workouts, log individual sets and see training progression over time.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "81d0a3f0d37011cff60a3c00c0a21104b0bce4f6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A missed-session backlog shared with the sibling Brewin plugins",
+   "plugin": "Brewin Habits",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a read-only api.range(\"YYYY-MM-DD\", \"YYYY-MM-DD\"), called from dataviewjs",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Garmin",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Training planner and logger that keeps plans, routines, exercises and logged sets as notes and charts progress from them.",
+ "tags": [
+  "fitness",
+  "habit-tracking",
+  "streaks",
+  "dashboard",
+  "dataview",
+  "svg"
+ ],
+ "textHash": "17bc137dc64f6d7d6d71ad1b28ec988ef7fee2f5"
+}

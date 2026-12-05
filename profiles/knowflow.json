@@ -1,0 +1,82 @@
+{
+ "also": [
+  "flashcards",
+  "formatting"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Clean and reformat web clippings",
+  "Generate AI summaries and knowledge points",
+  "Create and answer Markdown quizzes",
+  "Build a daily review from the quiz bank",
+  "Chat with the article and check outdated facts"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a knowledge-graph or flowchart tool; it organizes clippings and builds study material and quizzes from them.",
+ "extras": "Free and requires no KnowFlow account, but cloud model providers and DeepSeek Search need their own keys and may charge for usage. Requires Obsidian 1.11.5 or later. Automatic organize, summary and quiz generation are not yet available and are planned for 2.0. The interface defaults to Simplified Chinese, and fuller product background is in a Chinese-language requirements document.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Saved web clippings arrive with ads and broken formatting, and Obsidian has no built-in way to turn articles into study material and scheduled review.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "f0edf891be8524862b699bd14dc3f6661691219e",
+ "readmeSource": "README.en.md",
+ "relations": [
+  {
+   "evidence": "Turning on DeepSeek Search in Settings → AI Models keeps those updates",
+   "plugin": "DeepSeek Search",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama and LM Studio connect to the local device by default.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama and LM Studio connect to the local device by default.",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Cloud model provider API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "DeepSeek Search API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "AI learning assistant that cleans web clippings, generates summaries, knowledge points and quizzes, and runs a daily review from a quiz bank.",
+ "tags": [
+  "ai-chat",
+  "summarization",
+  "quizzes",
+  "spaced-repetition",
+  "web-clipper",
+  "translation",
+  "semantic-search"
+ ],
+ "textHash": "a60327ef1cc2a6d408bdca89f9b42592872f3ef4"
+}

@@ -1,0 +1,68 @@
+{
+ "also": [
+  "formatting",
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Scan selected frontmatter keys for unquoted wiki links",
+  "Preview old and new lines before writing",
+  "Quote complete wiki links while preserving list indentation and link text",
+  "Skip ambiguous YAML with reasons",
+  "Save dated restore copies before applying"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general broken-link fixer; it only adds double quotes around complete wiki links in selected raw YAML frontmatter keys.",
+ "extras": "Core features are free; Pro presets and report export require a GitHub Sponsors sponsorship ($9/month or $29 once) and GitHub sign-in. No network requests occur before sign-in. Preview is limited to 200 notes; there is no restore button, so undo means copying text back from the .bak restore copy. The README lists untested cases including real GitHub sign-in, mobile/tablet, very large vaults, and byte order marks.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "properties",
+ "problem": "Unquoted wiki links in raw YAML frontmatter can be parsed as YAML lists or require manual quoting, which is error-prone.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "e2c88a05b57643fc46fe61d07f9c9f6f13b4c974",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sign in uses the GitHub device flow.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors sponsorship of theluckystrike",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Frontmatter Link Repair quotes unquoted wiki links in raw YAML frontmatter after previewing changes and saving restore copies.",
+ "tags": [
+  "yaml",
+  "wikilinks",
+  "quotes",
+  "indentation",
+  "freemium",
+  "github"
+ ],
+ "textHash": "7eafbf9866da0f185e693880a6d984bddbf4daa0"
+}

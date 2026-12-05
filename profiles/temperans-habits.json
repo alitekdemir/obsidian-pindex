@@ -1,0 +1,79 @@
+{
+ "also": [
+  "calendar",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Log habits from a dashboard or an inline note logger",
+  "Track boolean, numeric, avoidance and multi-entry session habits",
+  "Review heatmaps, streaks, consistency and period goals",
+  "Import activity from HTTP APIs and Android companion files",
+  "Sync habit logs between desktop and phone over local Wi-Fi"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No hosted backend or telemetry; manual logging works offline. Peer sync uses encrypted local RPC but the README states it has not had an independent cryptographic assessment. API secrets and pairing keys are kept in Obsidian Secret Storage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Obsidian has no built-in way to log daily habit values, review streaks and consistency, or pull activity data in from outside services.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "8236c5f05c8cd3b38789b7d7a77543f123a12c33",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Export a staging file from Temperance Companion into your vault folder",
+   "plugin": "Temperance Companion",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Health Connect metrics from the optional Android companion into one history",
+   "plugin": "Health Connect",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the optional Monkeytype ApeKey and peer-sync pairing secrets use Obsidian Secret Storage",
+   "plugin": "Monkeytype",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Temperance Companion",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "API endpoint credentials",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Habit tracker that keeps each day's entries in a Markdown note, with dashboards, heatmaps, analytics, API imports and local peer sync.",
+ "tags": [
+  "habit-tracking",
+  "heatmap",
+  "statistics",
+  "streaks",
+  "android",
+  "yaml",
+  "rest-api"
+ ],
+ "textHash": "4e44e4ddb5171fed4d916f03e6d97f99b780d81a"
+}

@@ -1,0 +1,89 @@
+{
+ "also": [
+  "navigation",
+  "appearance"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show a page sidebar with pins, search, and nested pages",
+  "Collect unfinished tasks and deadlines into a reminders page",
+  "Render compact Bases tables with colored tags and board covers",
+  "Edit tags and record titles inline with database undo",
+  "Switch between enhanced and native Obsidian appearance"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Files",
+   "Search",
+   "Quick switcher",
+   "Bookmarks",
+   "Tags view",
+   "Task lists",
+   "Outline"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Notion importer; Notion select, relation, formula and rollup semantics do not migrate through appearance alone.",
+ "extras": "Targets macOS desktop and iPhone; Android, iPad and third-party themes are not individually validated. Optional AI recording needs a user-configured OpenAI, DeepSeek or compatible API key stored in Obsidian SecretStorage. No telemetry or network server. Bundled LXGW WenKai font under SIL OFL. GPL-3.0-only; manual install from GitHub Releases.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Obsidian's default navigation and Bases tables lack a compact, coordinated workspace with colored tags, covers, and inline record editing.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "63879cdc6f08fc0a65eab064b1af59415d33cd6c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Disable the old native-reading-ui development plugin first if present",
+   "plugin": "native-reading-ui",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Its navigation and typography take cues from Codex",
+   "plugin": "Codex",
+   "type": "inspired"
+  },
+  {
+   "evidence": "the mobile sidebar follows ChatGPT's restrained layout",
+   "plugin": "ChatGPT",
+   "type": "inspired"
+  },
+  {
+   "evidence": null,
+   "plugin": "Notion",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases (core plugin)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Workspace and Bases UI layer that adds a page sidebar, reminders, compact database tables, and inline editing over Markdown.",
+ "tags": [
+  "notion",
+  "kanban",
+  "color-coding",
+  "cover-art",
+  "inline-editing"
+ ],
+ "textHash": "3a2a5db12a41ed2631661cbb44d40a24aa3d420a"
+}

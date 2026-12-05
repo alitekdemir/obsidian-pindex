@@ -1,0 +1,79 @@
+{
+ "also": [
+  "appearance",
+  "snippets"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read @settings blocks from theme, snippet and plugin CSS",
+  "Show collapsible settings sections per block",
+  "Import saved values from Style Settings",
+  "Reset single settings or whole sections",
+  "Report broken blocks and skipped values"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Themes and CSS snippets"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a CSS editor; it only reads @settings blocks and never writes to a CSS file.",
+ "extras": "Core features are free; Pro (presets, JSON export and import, gradients, search, undo) needs a GitHub Sponsors payment of $9 a month or $29 once. No network requests are made until you sign in with GitHub, and the plugin applies nothing while Style Settings, Style Manager or Style Tuner is enabled.",
+ "intent": "alternative",
+ "intentEvidence": "Turn off Style Settings. While both plugins are on, CSS Settings Panel applies nothing and shows why.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "theming",
+ "problem": "Settings blocks in theme and snippet CSS need a plugin to display them, and one broken block can hide the rest.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "dc25eca1a7f93360e0917e9336d400650d1550bf",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Turn off Style Settings. While both plugins are on, CSS Settings Panel applies nothing and shows why.",
+   "plugin": "Style Settings",
+   "type": "alternative"
+  },
+  {
+   "evidence": "When Style Settings, Style Manager or Style Tuner is on, CSS Settings Panel applies nothing.",
+   "plugin": "Style Manager",
+   "type": "alternative"
+  },
+  {
+   "evidence": "When Style Settings, Style Manager or Style Tuner is on, CSS Settings Panel applies nothing.",
+   "plugin": "Style Tuner",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Style Settings",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Reads /* @settings */ blocks in theme, snippet and plugin CSS and shows a settings panel for each, in the Style Settings format.",
+ "tags": [
+  "color-picker",
+  "freemium"
+ ],
+ "textHash": "2d6ed1df5497f55fdaade63afd2cd5be7727f25b"
+}

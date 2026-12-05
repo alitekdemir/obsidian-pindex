@@ -1,0 +1,86 @@
+{
+ "also": [
+  "editing",
+  "folders"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Merge notes, folders and folder trees into one note",
+  "Extract selections, headings or rule-bounded blocks into new notes",
+  "Split notes by heading level or into a folder tree",
+  "Bulk rename notes and folders with find and replace and numbering",
+  "Flatten, move, reorder and swap files, folders and selections"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Note composer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not only a note-composing tool: it also merges, splits, swaps and bulk-renames whole folders.",
+ "extras": "Documentation is an interactive demo vault shipped with each release and readable on GitHub; beta versions install through BRAT; on desktop, an opt-in setting records each folder-wide command as its own git commit so it can be reverted.",
+ "intent": "improve",
+ "intentEvidence": "Obsidian's core Note composer moves text between notes, but it moves it bluntly",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author built it because the core Note composer breaks relative links, refuses headings whose titles contain characters a file name cannot hold, and always appends extracted text.",
+ "primary": "files",
+ "problem": "The core Note composer moves text bluntly: relative links break, headings with characters invalid in file names are refused, and extracted text is always appended to the target with no choice of position.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "c6b3a0065fefbf5225712e83794839e545d6c9ff",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Broader editing scope: also merges, swaps and moves notes, folders and selections",
+   "plugin": "Note Refactor",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps on folder merging; subfolders become headings; the result stays a vault note",
+   "plugin": "Advanced Merger",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative splitting: headings; optional recursive folder tree",
+   "plugin": "Note Splitter",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps on text moves; also handles whole notes, headings and folders",
+   "plugin": "Text Transporter",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Merges also preserve keys from Permanent Links when it is enabled",
+   "plugin": "Permanent Links",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 2
+ },
+ "summary": "Plugin that merges, splits, extracts, swaps and bulk-renames notes and folders, extending Obsidian's core Note composer.",
+ "tags": [
+  "batch-processing",
+  "find-and-replace",
+  "rename",
+  "folder-structure"
+ ],
+ "textHash": "3a67b4c2fe026a7607a783439be70bbe4efe0949"
+}

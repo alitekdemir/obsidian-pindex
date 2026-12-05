@@ -1,0 +1,83 @@
+{
+ "also": [
+  "search",
+  "research"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Rank related notes by similarity",
+  "Search notes by meaning",
+  "Answer questions with grounded RAG chat",
+  "Restructure notes into templates with Smart Apply",
+  "Reformat selected text via mechanical or LLM transforms"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Not distributed through Obsidian's community directory; installed via its own catalog (AnySource Sideloader) or manually. Requires Obsidian 1.15.1+. Plugin API v1 is marked experimental. Some diagnostic strings remain in German (being cleaned up). API keys are stored in Obsidian's keychain and do not sync across devices. Full guides live in docs/.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian's built-in search only matches keywords, offering no way to find notes by meaning or get answers grounded in the vault.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "c4921cf4642d98bd14082d6d770d9c93558b8386",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If the LLM Lab plugin is installed, Vault Retrieval reports its LLM calls to it",
+   "plugin": "LLM Lab",
+   "type": "integrates"
+  },
+  {
+   "evidence": "use your index from Claude Code & other agents",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible embedding endpoint (local, e.g. Ollama)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible LLM endpoint (local, e.g. LM Studio) for chat, Smart Apply, LLM reformat",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Hosted provider API key (OpenRouter, Groq, OpenAI, etc.)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Local retrieval plugin that builds an on-device embedding index for related notes, semantic search, and grounded RAG chat with a configurable LLM.",
+ "tags": [
+  "rag",
+  "semantic-search",
+  "embeddings",
+  "local-llm",
+  "mcp",
+  "offline",
+  "ollama",
+  "lm-studio"
+ ],
+ "textHash": "7f9b118f371b211eb68109cd2f9ed4f38256aaab"
+}

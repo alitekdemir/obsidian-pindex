@@ -1,0 +1,76 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Toggle Live Preview math modes",
+  "Apply Smart Math Guard to non-math dollar signs",
+  "Show temporary math popovers on hover or cursor",
+  "Copy and escape dollar signs for external sharing",
+  "Set folder, tag, and per-note math rules"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview",
+   "Math"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Warns that it uses Obsidian's internal HyperMD API (math: false), so future Obsidian updates may affect behavior. Stores all rules in data.json with no network requests or telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "math",
+ "problem": "Unescaped dollar signs in Live Preview trigger unintended MathJax parsing that merges list items, breaks tables, and hides table rows.",
+ "profiledAt": "2026-12-04",
+ "provider": "Nvidia",
+ "readmeHash": "0dd66c6b8b52988e9de49122ec2e5bcb29a3c22a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "uses Obsidian's bundled HyperMD mode with math: false",
+   "plugin": "HyperMD",
+   "type": "extends"
+  },
+  {
+   "evidence": "for GitHub, Notion, or Slack—without ever modifying your Obsidian note",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "for GitHub, Notion, or Slack—without ever modifying your Obsidian note",
+   "plugin": "Notion",
+   "type": "integrates"
+  },
+  {
+   "evidence": "for GitHub, Notion, or Slack—without ever modifying your Obsidian note",
+   "plugin": "Slack",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Automatically reloads synced data.json changes across desktop and mobile devices",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Live Preview math controller that toggles dollar-delimited LaTeX MathJax rendering by note, folder, tag, or vault default without modifying note content.",
+ "tags": [
+  "live-preview",
+  "callouts",
+  "clipboard",
+  "folder-structure",
+  "nested-tags"
+ ],
+ "textHash": "d0d143fb958bcdb3b192649946733e29cadce3d3"
+}

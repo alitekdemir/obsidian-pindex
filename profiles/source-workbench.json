@@ -1,0 +1,100 @@
+{
+ "also": [
+  "files",
+  "research"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "follow RSS and platform feeds",
+  "import articles, PDFs, and transcripts",
+  "track reading progress in a local library",
+  "send selected material to Claudian",
+  "generate discovery and project reports"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian desktop 1.13 or later; feed, discovery, and AI features depend on a separate material service, and some providers charge.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "The author built it after finding that checking creators across apps wasted attention and lost reading progress.",
+ "primary": "integrations",
+ "problem": "Obsidian lacks a unified place to follow feeds, save articles and videos, and resume reading with source evidence.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "9a3ef7098e527c2f86704d3e9fc3a208578811bb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "send a selected article to your AI agent through Claudian.",
+   "plugin": "Claudian",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It draws on AIHOT by Khazix",
+   "plugin": "AIHOT",
+   "type": "inspired"
+  },
+  {
+   "evidence": "uses RSSHub for the optional Bilibili route",
+   "plugin": "RSSHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "material service",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Claudian",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "YouTube Data API",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "model provider",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "feed or model provider",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "X",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Reader workbench that follows feeds, imports articles and videos, tracks reading progress, and sends material to an AI agent.",
+ "tags": [
+  "rss",
+  "wechat",
+  "youtube",
+  "bilibili",
+  "reading-tracker",
+  "local-first",
+  "ai-agents"
+ ],
+ "textHash": "5d4eeff861f75842bd037c97cca12414c65cf711"
+}

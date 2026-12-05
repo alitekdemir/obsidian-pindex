@@ -1,0 +1,64 @@
+{
+ "also": [
+  "properties"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Select rows inside a Bases view",
+  "Preview old and proposed values per note",
+  "Set, append, remove or replace property values",
+  "Apply changes with file conflict checks",
+  "Undo an applied batch"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a spreadsheet-style cell editor; each batch changes one property across the selected notes.",
+ "extras": "Requires Obsidian 1.13.4 or newer with the core Bases plugin enabled. Saved actions and 20 undo batches need the paid NoteMods Pro tier ($29 once or $9 monthly via GitHub Sponsors); free use needs no account and makes no network requests until GitHub sign-in. Apply and undo re-serialize frontmatter, so YAML comments, quoting and key order can change, and undo history is lost when Obsidian restarts.",
+ "intent": "improve",
+ "intentEvidence": "It supplies its own Bases table view through the public API.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Bases tables show notes but cannot change a property on many notes at once, so bulk edits mean opening and editing each note by hand.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "3811ac234c1be4fafeca8715743b458d917fff4a",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "NoteMods Pro",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Bases table view for bulk-editing one property across selected notes, with per-note preview, conflict checks and undo.",
+ "tags": [
+  "yaml",
+  "batch-processing",
+  "undo"
+ ],
+ "textHash": "004901871220baefe3387f00aef1f89898672dfa"
+}

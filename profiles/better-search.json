@@ -1,0 +1,67 @@
+{
+ "also": [
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search titles, aliases, folders and note text",
+  "Match typos, scattered letters and word prefixes",
+  "Group results by note with highlighted lines",
+  "Preview matches with Obsidian's Markdown renderer",
+  "Open results in pop-up or side panel"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Quick switcher"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No default hotkeys; Cmd/Ctrl+Shift+F can be set per vault to replace Obsidian search. Settings tab includes static links to the author's other tools; no telemetry or network requests.",
+ "intent": "alternative",
+ "intentEvidence": "An Omnisearch alternative that works like a quick switcher and find in files in one place.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Obsidian's built-in search does not provide typo-tolerant fuzzy matching, grouped results and live preview in one quick-switcher-style interface.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "ffcd10dc4eaaf4bb3fd16ba81206b870972d29b2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "An Omnisearch alternative that works like a quick switcher and find in files in one place.",
+   "plugin": "Omnisearch",
+   "type": "alternative"
+  },
+  {
+   "evidence": "The Files mode scorer is adapted from Visual Studio Code's quick-open scorer",
+   "plugin": "Visual Studio Code",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Omnisearch",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Fuzzy search plugin for titles, aliases, folders and note text with typo tolerance, grouped results and live preview.",
+ "tags": [
+  "fuzzy-search",
+  "regex",
+  "aliases",
+  "vscode",
+  "live-preview"
+ ],
+ "textHash": "b4de799599f6267e6192371df54444fe202216e7"
+}

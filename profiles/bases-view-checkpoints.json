@@ -1,0 +1,69 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Save a view checkpoint",
+  "Restore a view checkpoint with preview",
+  "Undo the last checkpoint restore",
+  "Save and restore named checkpoints with Pro",
+  "Compare a checkpoint with the current view"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free tier stores one checkpoint per view; Pro adds named checkpoints and compare and requires GitHub Sponsors sponsorship ($9/month or $29 once). No network requests occur until GitHub sign-in. It refuses invalid YAML, duplicate view names, YAML anchors/aliases that cross views, and .inf/.nan values. Mobile and non-macOS tests were not run.",
+ "intent": "improve",
+ "intentEvidence": "Save a Bases view setup and restore it after temporary changes.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Changing a Bases view sort or filter overwrites the old setup, with no built-in way to save and restore it.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "7198391f571950eedda347e2736037c2b751e92d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sign in uses the GitHub device flow.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.13.4 or later",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors sponsorship of theluckystrike",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Bases view checkpoint plugin that saves a .base view setup and shared keys, then restores them after temporary changes.",
+ "tags": [
+  "yaml",
+  "undo",
+  "freemium",
+  "github",
+  "command-palette"
+ ],
+ "textHash": "342654efb2c38d3f36447054d9e228b02247586b"
+}

@@ -1,0 +1,82 @@
+{
+ "also": [
+  "ai",
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Extract a link's title and summary with an AI provider",
+  "Choose a knowledge-base note and section for the link",
+  "Insert a table row and move the inbox note to trash",
+  "Skip URLs already filed and report which note holds them",
+  "Process the whole inbox in one run or undo the last filing"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a bookmark manager; it files each clipped link into an existing knowledge-base note and section rather than keeping a separate link store.",
+ "extras": "Requires Obsidian 1.13.0 or later. Detailed documentation on routing, KB structure, configuration and troubleshooting lives on separate pages. Each link uses roughly 1000 tokens across the AI calls.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Web-clipped links pile up in an inbox and must be sorted by hand into the right knowledge-base note and section.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "0af6a0d7cfb5ca4fe28a5c2d25f6c56517829c4e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Clip a web page into your Inbox folder, via Obsidian Web Clipper or any other method",
+   "plugin": "Obsidian Web Clipper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install BRAT if you haven't already",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Anthropic (Claude) API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenRouter API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Obsidian Web Clipper",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "AI-assisted filer that reads a clipped link note, picks a knowledge-base note and section, and inserts a table row.",
+ "tags": [
+  "web-clipper",
+  "llm",
+  "claude",
+  "ollama",
+  "openrouter",
+  "openai-compatible",
+  "duplicate-detection"
+ ],
+ "textHash": "cd7a427bbd077b565039d31e6c2b44bc963aeeab"
+}

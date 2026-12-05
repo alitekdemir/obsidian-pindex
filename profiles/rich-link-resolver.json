@@ -1,0 +1,52 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Resolve pasted URLs into Markdown links with page title and favicon",
+  "Render standalone URLs as preview cards with title, description, favicon and domain",
+  "Resolve the selected URL or the URL under the cursor from the command palette or context menu",
+  "Adjust favicon position, size, spacing and vertical offset",
+  "Skip conversion for ignored domains and exact URLs"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a broken-link or wikilink resolver; it only turns pasted web URLs into titled links with favicons.",
+ "extras": "Fetches the page title, description and icon directly from the pasted URL on the user's device, with no account, analytics or intermediary server; falls back to a domain-name link after 10 seconds if a site is slow or unreachable.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Bare URLs pasted into notes stay unreadable, and adding a page title and icon by hand is tedious.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "61c88a5dc82b5b96c92ad0c6cbe2b6481d946bc9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the link points to Google's favicon service instead",
+   "plugin": "Google's favicon service",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Converts pasted or selected URLs into Markdown links showing the page title and favicon, or into preview cards.",
+ "tags": [
+  "favicon",
+  "external-links",
+  "link-previews",
+  "auto-linking"
+ ],
+ "textHash": "64947501b4a0c63a6eeab16d16a4fa2543675309"
+}

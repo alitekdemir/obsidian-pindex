@@ -1,0 +1,65 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import Wallabag articles as Markdown notes",
+  "Filter by read state, starred flag or age",
+  "Write tags, authors and annotations into notes",
+  "Apply note and file-name templates",
+  "Archive or star articles from Obsidian"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "One-way import from Wallabag into the vault, not a two-way sync of notes back to the server.",
+ "extras": "Client secret and password are stored in the plugin's data.json inside the vault; the README warns against syncing that file to untrusted places. Written by an autonomous AI agent with a human owner.",
+ "intent": "alternative",
+ "intentEvidence": "Written from scratch as a maintained replacement for the archived community plugin.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wrote it from scratch as a maintained replacement for the archived community plugin.",
+ "primary": "integrations",
+ "problem": "Articles saved in Wallabag stay outside the vault, so their text, tags and highlights cannot be searched or linked from Obsidian notes.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "458ab2b5bb15ce0291db3c05cb07a4f29cbc3f8a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync the articles you save in Wallabag (self-hosted or app.wallabag.it) into Obsidian notes",
+   "plugin": "Wallabag",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Wallabag server",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Wallabag account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Importer that pulls saved Wallabag articles, tags, authors and annotations into Obsidian notes as Markdown.",
+ "tags": [
+  "read-later",
+  "annotations",
+  "highlights",
+  "self-hosted"
+ ],
+ "textHash": "62fbb5c1b9f5818244dae6c57a3c12ec3166b2b4"
+}

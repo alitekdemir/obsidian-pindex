@@ -1,0 +1,64 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "counselors"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Embed a consultation calendar panel in Obsidian",
+  "Edit recurring sessions and apply changes to future occurrences",
+  "Create and open per-session Markdown notes in the vault",
+  "Store case profiles with custom note tags and subfolders",
+  "Show referral call templates at follow-up dates"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a mapping or geography tool; it embeds a consultation scheduling web panel.",
+ "extras": "Schedule data is kept in Obsidian's localStorage rather than in vault files, so it must be backed up before changing devices; React is fetched over the network with a CDN fallback, and the panel is an iframe embed rather than native UI.",
+ "intent": "alternative",
+ "intentEvidence": "不是把 DSH 插件直接移植成 Obsidian 原生 UI，而是嵌入 calendar.html。",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Obsidian has no built-in way to run a recurring consultation schedule and keep session notes tied to each appointment.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "f2b6e76c3657e75537c691eeff7c3c6389b92b88",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "不是把 DSH 插件直接移植成 Obsidian 原生 UI，而是嵌入 calendar.html。",
+   "plugin": "DSH",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "unpkg.com (React CDN)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Consultation scheduling panel embedded in Obsidian that manages recurring sessions, case files and per-session Markdown notes.",
+ "tags": [
+  "scheduling",
+  "recurring-events",
+  "agenda",
+  "meeting-notes",
+  "webview",
+  "chinese"
+ ],
+ "textHash": "5edf17bcf0effee76668b08714994ab420d750e0"
+}

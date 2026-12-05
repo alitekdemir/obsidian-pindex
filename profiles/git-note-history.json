@@ -1,0 +1,61 @@
+{
+ "also": [
+  "review"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse a note's Git timeline",
+  "Compare any two versions",
+  "Restore paragraphs or whole notes",
+  "Resolve merge conflicts",
+  "Search old note content"
+ ],
+ "coreOverlap": {
+  "features": [
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; no network, account, or telemetry; lab tools are off by default; full feature list is in Chinese in docs/FEATURES_zh.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "git",
+ "problem": "Obsidian has no built-in way to inspect a note's Git history, compare versions, or restore a paragraph safely.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "a1cf6288923ed675bebd2f54d98a9573313693d1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Runs git log, git show, git diff, git status and similar read-only commands",
+   "plugin": "Git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Git history browser for notes that shows a timeline, compares any two versions, and restores paragraphs or whole notes with undo.",
+ "tags": [
+  "version-history",
+  "diff",
+  "undo",
+  "conflict-resolution",
+  "timeline"
+ ],
+ "textHash": "d53bd6a6230f7fe98a8374b8a9f2efcf730ed98b"
+}

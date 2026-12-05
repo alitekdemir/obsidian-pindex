@@ -1,0 +1,64 @@
+{
+ "also": [
+  "editing",
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Edit the current note from a spoken or typed instruction",
+  "Insert, replace or rewrite text at a heading or line",
+  "Answer questions from the vault when search is enabled",
+  "Reach other notes by allowed command, path, glob or date phrase",
+  "Follow skills and AGENTS.md folder instructions"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Alpha and not yet reliable; edits written straight to a file cannot be undone with Ctrl+Z and the panel marks them. Session transcript is off by default because it holds note text verbatim. Only Mistral models are supported, and one turn has a step budget of twenty by default.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted the structure and placement handled in the same utterance, so a note can be added to while walking with hands busy.",
+ "primary": "ai",
+ "problem": "Dictation captures the words but leaves the user to add headings, lists and placement afterwards.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "a23cd903decaddc017a88403b1bca69723772ceb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Tyto sends note content to one remote provider: Mistral, at api.mistral.ai.",
+   "plugin": "Mistral",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Mistral API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Voice or typed instruction panel that uses a Mistral model to edit, restructure and query Obsidian notes.",
+ "tags": [
+  "mistral",
+  "speech-to-text",
+  "transcription",
+  "llm",
+  "byok",
+  "tool-calling"
+ ],
+ "textHash": "6725ccd1fd4c77553f710cf38a826eab1bcfda58"
+}

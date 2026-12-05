@@ -1,0 +1,85 @@
+{
+ "also": [
+  "links"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Suggest topic links for paragraphs",
+  "Create topic pages with descriptions",
+  "Maintain two-way linked Notes sections",
+  "Propose sections and summaries for topic pages",
+  "Support cloud AI keys and local Ollama"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Outgoing links"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; requires Obsidian 1.13.2 or later; local Ollama needs about 7 GB free memory and about 30 seconds per suggestion; the AI service may charge under your own account.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian does not automatically connect paragraphs to topic pages, so related notes must be linked manually.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "b37983267fa8758bf1304277481569723d21ffe8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Gemini: key at",
+   "plugin": "Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI: key at",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude: key at",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama, a model on your own computer, no key",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Gemini, OpenAI, or Claude",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "AI-assisted writing plugin that suggests topic pages for paragraphs and links them in one click, using your own AI key or local Ollama.",
+ "tags": [
+  "auto-linking",
+  "wikilinks",
+  "backlinks",
+  "local-llm",
+  "ollama",
+  "openai",
+  "gemini",
+  "claude"
+ ],
+ "textHash": "fba1c73e8f760d7a1b2f33a29d7d68a039ba99a8"
+}

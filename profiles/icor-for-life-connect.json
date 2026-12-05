@@ -1,0 +1,74 @@
+{
+ "also": [
+  "data",
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Connects a myICOR account to the vault",
+  "Shows the myICOR home, roadmap cards and progress in a dashboard",
+  "Searches the Inner Circle knowledge base from inside the vault",
+  "Syncs reflections into the vault as ordinary notes",
+  "Adds per-folder dashboards grouped by ICOR stage"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Unique note creator",
+   "Canvas",
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Beta with rough edges; connect on desktop first, mobile reuses that connection; connection keys live in .icor-for-life/.env and are listed in .gitignore; part of the ICOR for Life suite.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The method and the notes belong together; the author wanted the lesson and the note being written about it in the same place.",
+ "primary": "integrations",
+ "problem": "Course lessons and the notes written about them sit in separate windows, so what is learned has to be carried into the vault by hand.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "f2a67d21340c066a29ef41606955ca5ec7abca3d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Adds myICOR to .mcp.json at the top of your vault when you connect Claude",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the same file ICOR Planner and AI Chat use",
+   "plugin": "ICOR Planner",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "myICOR",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Connects a myICOR account to the vault, showing Journey and Growth Assignment dashboards, knowledge-base search and reflections as notes.",
+ "tags": [
+  "dashboard",
+  "mcp",
+  "claude",
+  "secret-storage"
+ ],
+ "textHash": "5097fe4ac986b12a9bbb01766bc2f16a2fdee0c4"
+}

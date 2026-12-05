@@ -1,0 +1,78 @@
+{
+ "also": [
+  "formats",
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Convert a native ZNote export ZIP into Markdown notes",
+  "Map card fields to YAML properties and file dates",
+  "Copy local resources as embeds or links",
+  "Turn checklists into ordered Markdown tasks",
+  "Produce an import report with warnings"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: core import is free; mapping profiles and export comparison require GitHub Sponsors and a GitHub account. Makes no network requests until GitHub sign-in, has no telemetry, and stores the token via Obsidian secret storage. A write error can leave a partial import; retry in a new folder.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Obsidian cannot read Zoho Notebook native exports, so card data stays locked in a ZIP outside the vault.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "461b3e8b37a368452d2a5fd0d5b3f47a3e19d6c8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The parser examples in zoho-notebook-to-obsidian helped identify the native fields.",
+   "plugin": "zoho-notebook-to-obsidian",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Zoho Znote Import turns supported cards from a local Zoho Notebook native export into Markdown notes.",
+   "plugin": "Zoho Notebook",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zoho Notebook (to export a native ZNote ZIP)",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors sponsorship of theluckystrike ($9/month or $29 once)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account that sponsors theluckystrike",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Importer that converts a local Zoho Notebook native ZNote export ZIP into Markdown notes with YAML properties, tasks, and local attachments.",
+ "tags": [
+  "html-to-markdown",
+  "yaml",
+  "zip",
+  "checkboxes",
+  "local-first",
+  "migration"
+ ],
+ "textHash": "9aebda37dca51fc32edbf6d501906f0b7b6c78f5"
+}

@@ -1,0 +1,64 @@
+{
+ "also": [
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Embed paperless-ngx PDFs inline in notes",
+  "Search the paperless library and insert an embed at the cursor",
+  "Open .paperless files in a full pane",
+  "Cache downloaded PDFs in the vault for offline reading",
+  "Rename stub files to match server document titles"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a backup or document-storage tool; it embeds documents that stay on a paperless-ngx server.",
+ "extras": "Requires Obsidian 1.15.1+; the API token is stored in Obsidian's keychain per device and must be re-entered on each device. The cache folder is hidden in the file explorer by default but remains a normal, syncable folder. The plugin hooks Obsidian's undocumented embedRegistry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author considered public share links the wrong trade-off for tax records, contracts and medical paperwork.",
+ "primary": "integrations",
+ "problem": "Public paperless-ngx share links have no login and would sit in plain text in notes and vault git history, which is unsuitable for sensitive records.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "e8a9f30196c56d9eaebbef0b77d384d67826f02b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Embed documents from your paperless-ngx instance directly in your notes",
+   "plugin": "paperless-ngx",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "paperless-ngx instance",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "paperless-ngx API token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Embeds paperless-ngx documents in notes as small .paperless stub files, fetched with an API token and cached in the vault.",
+ "tags": [
+  "api-key",
+  "self-hosted",
+  "offline"
+ ],
+ "textHash": "63de1cbe45af9ba4f713ea15f45e9567838c40b5"
+}

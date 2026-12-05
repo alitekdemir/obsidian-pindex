@@ -1,0 +1,77 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync a vault and a Google Drive folder both ways",
+  "Keep both versions on conflicting edits",
+  "Pair multiple vault folders with Drive folders",
+  "Sync settings, themes, and plugins across devices",
+  "Resume interrupted syncs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free and open source; setup takes about 10 minutes to create your own Google Cloud OAuth client. The GSync Teams add-on (Shared Drives, access management) is a separate paid plugin. Warns against running GSync on a device whose vault already lives inside Google Drive for Desktop.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "Built for the opposite case of plugins that require an empty vault: notes already live in Google Drive and the user wants them on phone and tablet.",
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in Google Drive sync, and phones and tablets can't run Google Drive for Desktop to sync an existing vault.",
+ "profiledAt": "2026-12-01",
+ "provider": "Baidu",
+ "readmeHash": "290cc52a34c175c327bdca329dd0f20ad6b5c142",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Works alongside Google Drive for Desktop and existing folders.",
+   "plugin": "Google Drive for Desktop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GSync Teams is a separate plugin that works together with GSync.",
+   "plugin": "GSync Teams",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google Cloud OAuth client",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "GSync Teams",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Two-way sync plugin that keeps an Obsidian vault and a Google Drive folder in sync via the Google Drive API, on desktop and mobile.",
+ "tags": [
+  "google-drive",
+  "two-way-sync",
+  "conflict-resolution",
+  "oauth",
+  "android",
+  "ios"
+ ],
+ "textHash": "c1e9419442003c6d5306c72eaf9127af9a207ea4"
+}

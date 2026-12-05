@@ -1,0 +1,65 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Record typing, paste and revision history per note or folder",
+  "Replay a writing session with timeline and speed controls",
+  "Analyze cadence, pauses, bursts and revisions",
+  "Timestamp checkpoints with OpenTimestamps receipts",
+  "Exclude paths and name prefixes from tracking"
+ ],
+ "coreOverlap": {
+  "features": [
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an AI-authorship detector; it records and replays the writing process and reports descriptive measures only.",
+ "extras": "Version 0.0.1; local documentation lives in _doc/ and is excluded from Git and releases, and builds depend on shared modules from the external Obsidian Toolbox repository.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Obsidian keeps no record of how a note was written, so the drafting process and its provenance cannot be reviewed afterwards.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "eb165744b992041edae25832d8a789a24188d843",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "sends writing checkpoint fingerprints to OpenTimestamps from Obsidian and saves the receipts alongside their verifiable manifests",
+   "plugin": "OpenTimestamps",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Syntax",
+   "type": "alternative"
+  },
+  {
+   "evidence": null,
+   "plugin": "To Substack",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Records per-note typing, paste and revision history locally, then replays and analyzes the writing process and timestamps checkpoints.",
+ "tags": [
+  "provenance",
+  "timestamps",
+  "version-history",
+  "local-first",
+  "statistics"
+ ],
+ "textHash": "f35ef81b3d53e147cef9ce4ccc5f42a89d23c40b"
+}

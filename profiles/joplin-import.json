@@ -1,0 +1,67 @@
+{
+ "also": [
+  "attachments",
+  "links"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Preview a JEX archive before any file is written",
+  "Turn notebooks into folders and Joplin links into vault links",
+  "Copy resources into a local attachments folder",
+  "Store source ID, tags and dates in note properties",
+  "Resync changed notes and audit several archives (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Despite the name, it only imports Joplin archives into the vault; it does not export Obsidian notes to Joplin.",
+ "extras": "Core import is free; resync and multi-archive auditing need a paid NoteMods Pro sponsorship through GitHub Sponsors. Archives are limited to 100 MiB, and HTML notes, encrypted items and note history are not imported.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Moving notes out of Joplin into Obsidian otherwise means manually recreating notebooks, internal links, tags and attachments.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "fb579e863a0857d2e807f270ab12ff679f7a995c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Import a Joplin JEX archive into your vault as Markdown notes.",
+   "plugin": "Joplin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Joplin",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub Sponsors account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "NoteMods Pro",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Imports Joplin JEX archives into a vault as Markdown notes, with notebooks as folders, converted links, tags, dates and local attachments.",
+ "tags": [
+  "migration",
+  "wikilinks"
+ ],
+ "textHash": "2c1844abd080a44d3aee07182695580088f3c70b"
+}

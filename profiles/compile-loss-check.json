@@ -1,0 +1,69 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [
+  "longform-authors"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Compares scene paragraphs against a compiled manuscript note",
+  "Lists unmatched paragraphs with scene path and line number",
+  "Saves each result as a new Markdown report note",
+  "Saves comparison profiles with paragraph and scene exclusions (Pro)",
+  "Checks several compiled notes in one run (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Core features are free; Pro features need a GitHub Sponsors sponsorship of $9 a month or $29 once. Needs Obsidian 1.13.4 or later. Checks stop above 2,000 scenes or 20,000,000 characters. The README says the plugin was not tested on phones or tablets, nor with a project compiled by Longform in the app.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "A compiled manuscript can drop or alter paragraphs, and nothing shows which source text is missing from the compiled note.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "b0e7368f5541d6d3f7fff0c116f69e4bdb0f158d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin reads the scene order that Longform saves in the frontmatter of the index note.",
+   "plugin": "Longform",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Longform",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors sponsorship",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Compares a Longform project's scenes with a compiled manuscript note and lists each source paragraph that has no match.",
+ "tags": [
+  "manuscript",
+  "diff",
+  "proofreading"
+ ],
+ "textHash": "6a0042f7555f0e0616f25cecd88c336154c7a8b5"
+}

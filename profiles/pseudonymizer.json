@@ -1,0 +1,66 @@
+{
+ "also": [
+  "formatting"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Replace personal data with stable placeholders",
+  "Encrypt mapping in per-device vault files",
+  "Restore plain text in reading view and Live Preview",
+  "Review findings before writing",
+  "Manage persons, exceptions, devices, keys, and forgetting"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.15.1+. Not anonymization and not legal advice. Does not protect against unlocked Obsidian, other plugins, screen or page readers, placeholder linking, attachments/PDFs/images, re-identification, or prior plain-text copies. Obsidian Sync needs 'Sync all other types' for .pseudo files.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Notes synced, backed up, or read by agents with file access expose personal data as plain text.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "5b37adf65c19b09c3841bf93c09422a114e6ab35",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With BRAT Add johannes-kaindl/pseudonymizer as a beta plugin in the BRAT plugin.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With Obsidian Sync, turn on Sync all other types under Settings → Sync → Selective sync on every device",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the plugin uses the shared building blocks of the kit",
+   "plugin": "obsidian-kit",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Pseudonymizer replaces personal data in notes with stable placeholders, stores an encrypted mapping in the vault, and restores plain text while reading.",
+ "tags": [
+  "privacy",
+  "encryption",
+  "redaction",
+  "local-first",
+  "secret-storage",
+  "obsidian-sync"
+ ],
+ "textHash": "b14213e88161a8b95ba4c95b1c8e63638cf98da6"
+}

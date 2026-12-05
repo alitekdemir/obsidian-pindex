@@ -1,0 +1,126 @@
+{
+ "also": [
+  "ai",
+  "project-management"
+ ],
+ "audience": [
+  "students"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Record lectures with live local transcription",
+  "Pull and match course slides from Canvas or Moodle",
+  "Summarize transcripts with a local model",
+  "Create course notes, review notes, and flashcards",
+  "Mark important moments and catch up on missed content"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; whisper.cpp must be installed separately, and some battery/background behavior is unit-tested but not yet tried in real Obsidian.",
+ "intent": "alternative",
+ "intentEvidence": "Lecture Companion is the choice when the audio must not leave your computer",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian has no built-in way to record a lecture, transcribe it live, attach the day's slides, and turn it into structured course notes.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "34c233fb5f40d6f03aa71faff09eafe2ed940d3a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "transcription through whisper.cpp",
+   "plugin": "whisper.cpp",
+   "type": "integrates"
+  },
+  {
+   "evidence": "summaries through Ollama",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Slides come from Canvas",
+   "plugin": "Canvas",
+   "type": "integrates"
+  },
+  {
+   "evidence": "or Moodle (web service token)",
+   "plugin": "Moodle",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Works with Local Vault Agent",
+   "plugin": "Local Vault Agent",
+   "type": "integrates"
+  },
+  {
+   "evidence": "plugins such as Whisper, Scribe and Obsidian Transcription",
+   "plugin": "Whisper",
+   "type": "alternative"
+  },
+  {
+   "evidence": "plugins such as Whisper, Scribe and Obsidian Transcription",
+   "plugin": "Scribe",
+   "type": "alternative"
+  },
+  {
+   "evidence": "plugins such as Whisper, Scribe and Obsidian Transcription",
+   "plugin": "Obsidian Transcription",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "whisper.cpp",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or OpenAI-compatible server",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Canvas access token",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Moodle web service token",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Local Vault Agent",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "PowerPoint or LibreOffice",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Lecture recording and note-building plugin that transcribes audio locally, pulls course slides, and summarizes lectures into structured course notes.",
+ "tags": [
+  "speech-to-text",
+  "transcription",
+  "whisper",
+  "ollama",
+  "local-first",
+  "spaced-repetition"
+ ],
+ "textHash": "7b362b1a376794b39bccffc696b2e909cf366181"
+}

@@ -1,0 +1,72 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Estimate calories and macros from meal photos or text",
+  "Write each meal as a card into the day's note",
+  "Track water and supplements per day",
+  "Chart monthly, yearly and trend statistics",
+  "Save meals as reusable templates"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "The API key is stored in the vault's data.json and travels with the vault if synced; notes from older versions used Markdown tables and need the 'Rebuild all note cards' command. A free model option (glm-4v-flash) is listed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built so meal logging needs no separate app or spreadsheet and everything stays in the vault.",
+ "primary": "ai",
+ "problem": "Logging meals usually means a separate app or spreadsheet, so the record sits apart from the daily notes where everything else lives.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "99b142ffdae981aed2f80dccb1c9f75d6809c0e5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "install BRAT, then add rshift123/obsidian_plugin_meal_journal",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Enable Write note properties if you want Dataview to see the totals",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a Shortcut can live on your lock screen or in Control Center",
+   "plugin": "Shortcuts",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible vision model API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Photo-based meal logger that sends meal photos to a vision AI model and writes estimated calories and macros into the day's note.",
+ "tags": [
+  "nutrition",
+  "vision-models",
+  "openai-compatible",
+  "byok",
+  "daily-notes",
+  "heatmap"
+ ],
+ "textHash": "c5a7a9d90ec582020f79fdccd12c1b921b80b68b"
+}

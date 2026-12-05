@@ -1,0 +1,79 @@
+{
+ "also": [
+  "backup",
+  "collaboration"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes in real time across devices",
+  "Encrypt notes end-to-end before upload",
+  "Merge offline edits",
+  "Keep note version history and recently deleted notes",
+  "Create optional daily encrypted vault snapshots"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Work in progress; the author is the only tester so far and advises keeping a backup. A free Cloudflare account is required; Workers Paid is optional. No telemetry or ads.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "The author wanted notes on a laptop and phone in sync while typing, without handing them to anyone.",
+ "primary": "syncing",
+ "problem": "Keeping an Obsidian vault in sync across personal devices while retaining end-to-end encryption and control of the sync server.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "cf758fee5b20075060ea1fc64d1d8cbc71a7505f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Ownsync runs on a free Cloudflare Worker in your own account.",
+   "plugin": "Cloudflare",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Real-time sync for Obsidian",
+   "plugin": "Obsidian",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Cloudflare",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Cloudflare Worker",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Workers Paid",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "End-to-end encrypted, real-time sync between the user's devices through their own Cloudflare Worker.",
+ "tags": [
+  "end-to-end-encryption",
+  "cloudflare-workers",
+  "obsidian-sync",
+  "offline",
+  "version-history",
+  "privacy"
+ ],
+ "textHash": "c6e4b930c4e7fb0978df6dc06ba3930f47c213e4"
+}

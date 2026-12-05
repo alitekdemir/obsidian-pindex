@@ -1,0 +1,70 @@
+{
+ "also": [
+  "bases"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add an Alerts view to a base",
+  "Send in-app notices for due date properties",
+  "Record delivery history per device and vault",
+  "Snooze alerts for 15 minutes or longer",
+  "Count missing or invalid date values"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free tier includes all alert sources, due notices and a 15-minute snooze; Pro ($29 once or $9 a month via GitHub Sponsors) adds one-hour, one-day and custom snooze durations. Notices are in-app only and stop when the view is closed, the app is closed, or the device sleeps.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "dates",
+ "problem": "Obsidian has no built-in way to be reminded when a date property in a note comes due, so renewals and reviews kept in notes can be missed.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "7237f2c3cc044b32f5fba429516933047c29a5b9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The separate Reminder plugin supports task reminders; this view serves notes selected by Bases.",
+   "plugin": "Reminder",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Adds an Alerts view to a base that shows in-app notices when notes' date properties come due.",
+ "tags": [
+  "reminders",
+  "due-dates",
+  "notifications",
+  "freemium"
+ ],
+ "textHash": "8a19d4e995b14f04171e7349fab3c0a7e19eae1a"
+}

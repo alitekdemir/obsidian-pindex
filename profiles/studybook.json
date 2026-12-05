@@ -1,0 +1,66 @@
+{
+ "also": [
+  "annotation",
+  "markdown"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render a folder of notes as two facing book pages",
+  "Tick studied headings and show per-chapter, per-note and shelf progress",
+  "Fold away studied text to leave the questions",
+  "Mark up pages with highlighters, pen, arrows, sticky notes and bookmarks",
+  "Ask a locally running Claude about a chapter or passage"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Embeds",
+   "Bookmarks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a flashcard or spaced-repetition tool; it is a paginated reader with manual ticks on headings.",
+ "extras": "Requires Obsidian 1.8.7 or later; runs on desktop and on iPhone/iPad. Pages never reflow, so an item stays on the page it was on, and the plugin never moves, renames or writes to notes. Full feature documentation is in a separate guide; the install script copies files rather than symlinking because iCloud Drive does not sync symlinks.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "The author wanted study progress to sit on the page rather than be held in memory.",
+ "primary": "interface",
+ "problem": "Obsidian shows notes as scrolling documents, so there is no fixed-page reading layout and no record on the page of which headings you have studied.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "2812e0a277ccf15b437b9d8367c33162601db293",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Ask the Claude on your own machine.",
+   "plugin": "Claude",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude running on your own machine",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Book-style reader that turns a folder of notes into two fixed facing pages with per-heading study ticks, page markup, and local Claude questions.",
+ "tags": [
+  "reading-view",
+  "pagination",
+  "highlights",
+  "sticky-notes",
+  "bookmarks",
+  "claude",
+  "local-llm"
+ ],
+ "textHash": "f41ad67d4e9fb8923f227660cf002be6f50adc7d"
+}

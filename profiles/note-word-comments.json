@@ -1,0 +1,66 @@
+{
+ "also": [
+  "annotation",
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Convert inline %% comments %% into Word comments",
+  "Anchor each comment to the preceding word",
+  "Preview the export and flag unsupported Markdown",
+  "Write a new numbered DOCX beside the note",
+  "Join a folder's notes into one DOCX (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free core features; Pro (author labels, tables, local images, joining notes) requires a GitHub Sponsors sponsorship of theluckystrike at $9/month or $29 once, and one payment enables Pro across all NoteMods plugins. No telemetry and no note content is sent. Mobile use and opening the DOCX in Word, LibreOffice, Pages or Google Docs were not tested for this version.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Pandoc exports leave %% comments %% in the DOCX body as plain text, so review notes cannot appear as Word comments.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "5f32a8179218623c888cbce260bae10e31f89179",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A Pandoc export leaves them in the body as plain text.",
+   "plugin": "Pandoc",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors sponsorship of theluckystrike",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "DOCX exporter that turns %% inline comments %% into native Word comments anchored to the preceding word, writing a new file beside the note.",
+ "tags": [
+  "docx",
+  "pandoc",
+  "comments",
+  "drafts"
+ ],
+ "textHash": "0e592422d27aec8bb20a0c56adf45a5bf1121432"
+}

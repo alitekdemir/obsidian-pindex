@@ -1,0 +1,80 @@
+{
+ "also": [
+  "project-management"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Keep one Markdown ledger note per project",
+  "Record task owner, run and trace fields",
+  "File dated receipts under logs/ and subject notes under notes/",
+  "Show board totals, review queue and recent activity",
+  "Install agent skills and helper scripts per harness"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Limits stated: Markdown is a ledger, not a database, with no cross-project queries and no concurrent writers (one agent per file); agents cannot close tasks; per-harness details live in docs/integrations.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "The author runs agents all day across Claude Code, Codex and Hermes and a week later cannot answer what they actually did.",
+ "primary": "tasks",
+ "problem": "Agent work leaves traces only in terminal sessions that get closed, so there is no surviving record of what was asked, when it ran and where the evidence is.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "53d8a85b274f410668e361dfb44dd30cf9b92883",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "gentle-ai brings the flow; Medha keeps the receipt.",
+   "plugin": "gentle-ai",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code | the full loop: /medha-init, /medha-run, /medha-done, /medha-daily",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Codex | skills and scripts; you drive the run yourself",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Hermes | the four board tools, as a plugin",
+   "plugin": "Hermes",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "agent harness (Claude Code, Codex or Hermes)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Traceability ledger and task board that keeps one Markdown note per project, recording each agent run, its receipt and the evidence.",
+ "tags": [
+  "provenance",
+  "agent-skills",
+  "ai-agents",
+  "claude-code",
+  "codex",
+  "checkboxes",
+  "local-first"
+ ],
+ "textHash": "46698afefa9f40380d9fcf66c505f88ba659e1d8"
+}

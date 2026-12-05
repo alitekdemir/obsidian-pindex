@@ -1,0 +1,81 @@
+{
+ "also": [
+  "pdf",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read EPUB, TXT, PDF, and comic files",
+  "Highlight text and attach notes and wikilinks",
+  "Answer questions across a whole book with AI",
+  "Search book text literally and by meaning",
+  "Play read-aloud audio and show reading stats"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Search",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free edition is limited; Pro adds PDF, comics, OCR, semantic search, advanced AI, audio pre-generation, and stats. Semantic search needs bz embeddings.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "Make Obsidian a place to read.",
+ "primary": "files",
+ "problem": "Obsidian lacks a dedicated multi-format reading environment with a bookshelf, reading positions, book-level annotations, audio playback, and book-wide search.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "10025222e9b0b47f95a794a8fe6aa549cd771c5d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The embedding layer comes from bz (Second Brain).",
+   "plugin": "bz",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "foliate-js",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "bz",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible AI endpoint",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Pro license key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Reading plugin that turns a vault into a bookshelf and reader for EPUB, PDF, comics, and text with highlights, AI Q&A, search, audio, and stats.",
+ "tags": [
+  "reading",
+  "ebooks",
+  "epub",
+  "annotations",
+  "text-to-speech",
+  "semantic-search",
+  "freemium"
+ ],
+ "textHash": "3f3f3248c149ebbe12626789d5f9eff1037d0519"
+}

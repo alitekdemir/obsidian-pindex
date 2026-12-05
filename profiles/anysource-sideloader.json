@@ -1,0 +1,80 @@
+{
+ "also": [
+  "developers"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Install plugins from GitHub, Forgejo, Gitea, or raw URLs",
+  "Update tracked plugins with release notes and confirmation",
+  "Subscribe to JSON plugin catalogs",
+  "Verify downloaded release assets against checksums",
+  "Store per-host access tokens in Obsidian's keychain"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general-purpose app sideloader; it installs and updates Obsidian plugins from git forges.",
+ "extras": "First install is manual; private GitHub sources are experimental; raw fallback only knows main and master; checksums prove transport integrity, not authenticity.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "To install and update plugins that are not in the Community Store—personal, private, or self-hosted—and to reduce dependence on a single store and GitHub.",
+ "primary": "integrations",
+ "problem": "Obsidian's Community Store does not cover private, self-hosted, or unpublished plugins and depends on GitHub, making some plugins hard to install or update.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "532b38744067c849680c129528ff0636ba9c9aef",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "GitHub, Forgejo, Gitea, or a plain raw-file URL",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GitHub, Forgejo, Gitea, or a plain raw-file URL",
+   "plugin": "Forgejo",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GitHub, Forgejo, Gitea, or a plain raw-file URL",
+   "plugin": "Gitea",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.15.1 or newer",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Git forge (GitHub, Forgejo, Gitea, or raw URL)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Per-host access token for private repositories",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Obsidian plugin installer and updater for GitHub, Forgejo, Gitea, and raw URLs, with subscribable catalogs and checksum verification.",
+ "tags": [
+  "plugin-management",
+  "github",
+  "gitea",
+  "self-hosted"
+ ],
+ "textHash": "1e812f686186fd6be3c5ed497a8fd7ecfa059cf0"
+}

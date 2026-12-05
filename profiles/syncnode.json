@@ -1,0 +1,72 @@
+{
+ "also": [
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Download notes and media from a WebDAV server into a target folder",
+  "Optionally upload notes from the target folder back to WebDAV",
+  "Route media into a dedicated attachments folder",
+  "Format incoming notes with a template engine",
+  "Append links to the daily note"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a full two-way vault sync; it pulls from a WebDAV server into one folder and only uploads from that folder when explicitly enabled.",
+ "extras": "Upload is off by default and the plugin never issues WebDAV DELETE commands; settings can be moved between devices with a syncnode:// configuration token; interface available in English and Russian.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author built it because most Obsidian sync tools perform full bidirectional synchronization of the entire vault, which adds risk for selective ingestion workflows.",
+ "primary": "syncing",
+ "problem": "Full two-way vault sync can upload private folders, propagate local deletions to the server, and scatter incoming files across the vault.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "9c72806637e277a739d0bc8dc7b5c5b4251d0847",
+ "readmeSource": "README.md#English",
+ "relations": [
+  {
+   "evidence": "Install BRAT (Beta Reviewers Auto-update Tester).",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Nextcloud / ownCloud",
+   "plugin": "Nextcloud",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "WebDAV server",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "WebDAV username and password",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "WebDAV ingestion plugin that downloads remote notes and media into one vault folder and can optionally upload notes from that folder back.",
+ "tags": [
+  "webdav",
+  "one-way-sync",
+  "nextcloud",
+  "daily-notes",
+  "nas"
+ ],
+ "textHash": "8cac419bbb53892fcdba1e0719f86d10cea2e13b"
+}

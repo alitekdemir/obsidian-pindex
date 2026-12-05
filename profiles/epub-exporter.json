@@ -1,0 +1,58 @@
+{
+ "also": [
+  "publishing"
+ ],
+ "audience": [
+  "authors"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Export a note, book note or folder as EPUB3",
+  "Build a book from ordered embeds and frontmatter metadata",
+  "Reorder chapters in a sidebar and write the order back into the note",
+  "Consolidate a book note into numbered chapter files and an assets folder",
+  "Import a folder as a book note"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Builds the EPUB without an external EPUB or ZIP library and needs no network connection, so it also runs on mobile; the \"Share\" output destination writes to a hidden .epub-export folder in the vault and replaces earlier exports there.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Obsidian has no built-in way to produce an EPUB, and assembling a book from separate notes usually needs a separate project file that drifts out of sync with the notes.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "0cb8883df389b630f05da101dd7dd8f453e9d9e1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Generate a cover from the book note when the Local Image Generator plugin is installed.",
+   "plugin": "Local Image Generator",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Local Image Generator",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Exporter that turns a single note, a book note with embedded chapters, or a folder into an EPUB3 file with metadata and a nested table of contents.",
+ "tags": [
+  "epub",
+  "ebooks"
+ ],
+ "textHash": "6678230d54f9913d24581cc3a542d1dc611d98d5"
+}

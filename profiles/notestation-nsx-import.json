@@ -1,0 +1,70 @@
+{
+ "also": [
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import NSX archive into a new folder",
+  "Preserve notebook folders, dates, and tags",
+  "Convert note HTML to Markdown",
+  "Copy local attachments and fix links",
+  "Generate an import report"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: core import is free with no account; notebook mapping profiles and later-backup comparison require NoteMods Pro via a GitHub Sponsors sponsorship. Archive limits are 20 MiB archive, 100 MiB expanded data, 5,000 ZIP members; encrypted, split, and ZIP64 archives are rejected. Mobile, Windows, and Linux were not tested.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Obsidian has no built-in way to import notes from a Synology Note Station NSX backup.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "f718a365da50d10521f1dc249f22e56709a962ed",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Move a local Synology Note Station backup into your vault.",
+   "plugin": "Synology Note Station",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Synology Note Station",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Importer that migrates a Synology Note Station NSX backup into the vault, keeping notebooks, dates, tags, and local attachments.",
+ "tags": [
+  "migration",
+  "html-to-markdown",
+  "checkboxes",
+  "filenames"
+ ],
+ "textHash": "972aeab14734929416a0481e56e51bd2f189bdb3"
+}

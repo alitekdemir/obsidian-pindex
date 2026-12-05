@@ -1,0 +1,69 @@
+{
+ "also": [
+  "review"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add quote-anchored comments to selections or whole notes",
+  "Propose, accept, or decline edit suggestions",
+  "Manage threads with replies, edits, resolve, reopen, and re-anchor",
+  "Copy or export threads as Markdown review notes",
+  "Export skill files for Claude Code and Codex"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Resolve removes threads by default (history mode optional); skill export is desktop-only; mentions are plain text and notify nobody.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "Obsidian has no native comment threads or edit suggestions, and inline markers would pollute prose, exports, and diffs.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "5e5bedd8fcc507d92d85a82c682b0ff54ca264af",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Export for Claude Code (writes ~/.claude/skills/obsidian-tandem-comments/)",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Export for Codex (writes ~/.agents/skills/obsidian-tandem-comments/)",
+   "plugin": "Codex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Quote-anchored comment and edit-suggestion threads for Markdown notes, stored in a fenced block at the file end.",
+ "tags": [
+  "annotations",
+  "wikilinks",
+  "claude-code",
+  "codex",
+  "ai-agents"
+ ],
+ "textHash": "4d6f891fb358951a176d9bff5c8441200f7f2f5a"
+}

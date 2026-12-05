@@ -1,0 +1,99 @@
+{
+ "also": [
+  "canvas",
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert @ inline AI prompts in notes",
+  "Review rendered inline diffs with accept/reject",
+  "Clip PDF text and crop figures into notes",
+  "Orchestrate Canvas cards and artifacts",
+  "Switch between cloud, local AI, and BYOK engines"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Optional paid Verso Cloud plans; free BYOK and local modes; cloud traces may be retained up to 7 days; local MCP binds to 127.0.0.1:27124 by default.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in inline AI editing workflow that keeps prompts, diffs, and source material in the note.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "96f9c21e13152ece0f35cf20c3eb21b2f9b698b2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "click Detect local AI to auto-discover Ollama, LM Studio, Claude Code, Codex CLI, Gemini CLI, or Pi Agent",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "click Detect local AI to auto-discover Ollama, LM Studio, Claude Code, Codex CLI, Gemini CLI, or Pi Agent",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "click Detect local AI to auto-discover Ollama, LM Studio, Claude Code, Codex CLI, Gemini CLI, or Pi Agent",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "click Detect local AI to auto-discover Ollama, LM Studio, Claude Code, Codex CLI, Gemini CLI, or Pi Agent",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "click Detect local AI to auto-discover Ollama, LM Studio, Claude Code, Codex CLI, Gemini CLI, or Pi Agent",
+   "plugin": "Gemini CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "click Detect local AI to auto-discover Ollama, LM Studio, Claude Code, Codex CLI, Gemini CLI, or Pi Agent",
+   "plugin": "Pi Agent",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Local AI runtime such as Ollama, LM Studio, Claude Code, Codex CLI, Gemini CLI, or Pi Agent",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Gemini, Claude, DeepSeek, or OpenAI-compatible provider",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Verso Cloud Pro or Credit Pack",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Document-native inline AI editor that adds @ prompts, rendered diffs, PDF clipping, Canvas orchestration, and HTML artifacts in Obsidian.",
+ "tags": [
+  "ai-chat",
+  "local-llm",
+  "ollama",
+  "lm-studio",
+  "pdf-annotation",
+  "openai-compatible"
+ ],
+ "textHash": "a68bf795030d8ea39c48c53d6a9ed877beee467d"
+}

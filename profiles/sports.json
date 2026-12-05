@@ -1,0 +1,90 @@
+{
+ "also": [
+  "calendar"
+ ],
+ "audience": [
+  "athletes"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Sync an XLSX or ODS training workbook from an HTTPS cloud link",
+  "Generate dashboard, calendar, stats and workout log notes",
+  "Import recorded activities from Garmin, Google Health or FIT/TCX/GPX files",
+  "Write weekly reviews and plan recaps back to the workbook",
+  "Render training charts and a daily activity heatmap locally"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a live sports scores or news feed; it tracks your own training plan and results from a spreadsheet workbook.",
+ "extras": "Desktop only, Obsidian 1.11.4 or later; mobile is not supported. Garmin integration is experimental and uses unofficial endpoints. Guides are hosted on sports.trainvent.com/docs, and development happens in a separate private repository. Settings include a GitHub Sponsors link.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Training plans and results sit in a spreadsheet, leaving no linked place in the vault for calendars, workout logs, goal notes and weekly reflections.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "77b264fb6600e135d48a46f1885d704d895a5cca",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "use Calcrow for everyday Daily-sheet edits. Calcrow is made by Trainvent",
+   "plugin": "Calcrow",
+   "type": "integrates"
+  },
+  {
+   "evidence": "connect under Sources → Smartwatch → Garmin to import recorded activities",
+   "plugin": "Garmin Connect",
+   "type": "integrates"
+  },
+  {
+   "evidence": "connect under Sources → Smartwatch → Google Health with your Google account",
+   "plugin": "Google Health",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Based on the Obsidian sample plugin.",
+   "plugin": "Obsidian sample plugin",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Nextcloud or another HTTPS file host for the workbook",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Garmin Connect",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Google Health",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Training dashboard that syncs an XLSX or ODS workbook into Obsidian calendars, workout logs, goal notes and weekly reviews.",
+ "tags": [
+  "fitness",
+  "spreadsheet",
+  "excel",
+  "ics",
+  "nextcloud",
+  "dashboard"
+ ],
+ "textHash": "8c4bc5b903f844f8fcebf18c15e732b743fe4e0e"
+}

@@ -1,0 +1,77 @@
+{
+ "also": [
+  "ai",
+  "tables"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Draft ledger rows from receipt photos and note text with an AI service",
+  "Review, correct and confirm drafts before anything is written",
+  "Import bank and payment app CSV statements",
+  "Set monthly budgets per category and view charts",
+  "Export the ledger to CSV and keep it as Markdown tables"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not full bookkeeping: it records expense, income and transfer rows but does not model account balances.",
+ "extras": "Free under MIT licence with no account or server of its own; API keys are kept in Obsidian's secret storage and are not synced with the vault; interface is English or Chinese; requires Obsidian 1.13 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "finance",
+ "problem": "Turning receipts and bank statements into a Markdown expense ledger means typing dates, shops, amounts and currencies by hand.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "939b33e17d4816b34f58fd9cce878b0baadf99f5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "DeepSeek is suggested first; pick another service if you like",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI, and any other OpenAI-compatible or local server",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Free, from frankfurter.app, cached in the plugin folder",
+   "plugin": "frankfurter.app",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI service API key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "AI provider (DeepSeek, OpenAI, Gemini and others)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Receipt-to-ledger tool that has an AI service draft multi-currency expense, income and transfer rows in monthly Markdown tables for review.",
+ "tags": [
+  "budgeting",
+  "currency",
+  "vision-models",
+  "openai-compatible",
+  "deepseek"
+ ],
+ "textHash": "c3ea5211380b2795d3c91c708ff09ab265ac5098"
+}

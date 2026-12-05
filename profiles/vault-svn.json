@@ -1,0 +1,61 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Update working copy from repository",
+  "Show change status tree",
+  "Stage and unstage files and folders",
+  "Commit staged changes",
+  "Detect and mark conflicts resolved"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; requires Obsidian 1.13.0+ for the declarative settings API. Manual install by copying main.js, manifest.json, and styles.css. Invokes the system svn CLI and accesses the local filesystem, operating only on configured working-copy paths.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "git",
+ "problem": "Obsidian has no built-in way to run SVN version control operations on files inside a vault.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "88fd7a6f1d2013b8b7256be9c16ee67ec63437c7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "invokes the system svn CLI via Node.js child_process.execFile",
+   "plugin": "SVN",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "SVN CLI",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Desktop-only plugin that manages SVN working copies inside the vault via a visual panel with status, staging, commit, and conflict resolution.",
+ "tags": [
+  "version-history",
+  "conflict-resolution",
+  "diff",
+  "cli",
+  "local-first"
+ ],
+ "textHash": "24508df1f9b24444188e40c62cae7d52bdf8cf80"
+}

@@ -1,0 +1,78 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Embed a board from a board file into any note",
+  "Pick and order lanes and hide checked cards",
+  "Check off cards, with Tasks done dates when Tasks is on",
+  "Move and add cards by drag or card menu (Pro)",
+  "Filter cards and group them into swimlane rows (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free tier has no time or card limit; Pro ($29 once or $9 a month via GitHub Sponsors) adds moving and adding cards, several boards per embed, the card filter and swimlanes. No network requests are made until the user signs in with GitHub; the token is kept in Obsidian's secret storage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "A Kanban board lives in its own file, so other notes cannot show its lanes or check off its cards.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "f5ddd6775fba64254eb6cc247efdf3826496ca4a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "When the board file changes, in the Kanban plugin or after a sync, the embeds of that board draw again.",
+   "plugin": "Kanban",
+   "type": "integrates"
+  },
+  {
+   "evidence": "When the Tasks plugin is on, a card that you check gets the Tasks done date",
+   "plugin": "Tasks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Embeds a Kanban board from a board file into any note, with lane picking, card check-off and live updates.",
+ "tags": [
+  "kanban",
+  "tasks-plugin",
+  "embeds",
+  "drag-and-drop",
+  "checkboxes",
+  "freemium"
+ ],
+ "textHash": "97a70c9ca9c7ab6a7b7969e1522953518eec52a1"
+}

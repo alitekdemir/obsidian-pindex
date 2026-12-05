@@ -1,0 +1,66 @@
+{
+ "also": [
+  "math"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert temporary empty braces in the active inline equation",
+  "Hide plugin-owned braces in the editor",
+  "Remove temporary braces when the caret leaves the equation",
+  "Skip code, display math, tables, headings, lists and callouts",
+  "Toggle the guard and list eligible equations in a side panel (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Math",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Core guard is free; saved folder rules and the equation panel require a GitHub Sponsors Pro payment. Temporary braces can be saved if Obsidian saves the note before cleanup, and a crash can leave them in the file.",
+ "intent": "improve",
+ "intentEvidence": "keeps an active inline equation in math mode when you type a space next to a dollar sign",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "editing",
+ "problem": "Typing a space next to a dollar sign in a plain paragraph can take an inline equation out of math mode while editing.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "7bac98a525d647d0fbafbbcdb96729a2271e52ef",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sign in uses the GitHub device flow.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors sponsorship",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Editor guard that keeps an active inline equation in math mode while you type spaces next to dollar signs by inserting temporary hidden braces.",
+ "tags": [
+  "live-preview",
+  "cursor",
+  "undo",
+  "freemium"
+ ],
+ "textHash": "fbf606f51cbf823b0850cd27c55de9b284e2ef27"
+}

@@ -1,0 +1,79 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with notes using a local LLM",
+  "Search vault files with BM25 and grep",
+  "Restrict AI access to excluded files",
+  "Require approval before changing notes",
+  "Describe local images for search"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Changing the API endpoint away from localhost sends questions and read notes to that machine.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian users need private AI help with sensitive notes without sending vault content to cloud services.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "4e5ae7034ca07b6a50e57339f9874135f6f5daab",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the model runs locally in LM Studio, Ollama, llama.cpp or Jan",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the model runs locally in LM Studio, Ollama, llama.cpp or Jan",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the model runs locally in LM Studio, Ollama, llama.cpp or Jan",
+   "plugin": "llama.cpp",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the model runs locally in LM Studio, Ollama, llama.cpp or Jan",
+   "plugin": "Jan",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "LM Studio, Ollama, llama.cpp, or Jan",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Local-only AI chat plugin that searches and reads an Obsidian vault with a locally hosted LLM without sending notes to the cloud.",
+ "tags": [
+  "local-llm",
+  "ollama",
+  "lm-studio",
+  "llama-cpp",
+  "ai-chat",
+  "privacy",
+  "offline",
+  "tool-calling"
+ ],
+ "textHash": "df5152176834598acd41e902d048c5a48d8620e3"
+}

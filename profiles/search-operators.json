@@ -1,0 +1,68 @@
+{
+ "also": [
+  "links"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "search notes by date",
+  "find notes by links",
+  "filter results by tag and path",
+  "preview result lines",
+  "save searches for reuse"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a core search replacement; it runs in its own modal and leaves Obsidian's search pane unchanged.",
+ "extras": "Freemium: core features are free; Pro features require GitHub Sponsors sponsorship ($29 once or $9/month) and are shared across NoteMods plugins.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Obsidian's core search has no operator for note creation or modification dates and none for links to or from a note.",
+ "profiledAt": "2026-12-05",
+ "provider": "Nvidia",
+ "readmeHash": "adb48e93dd305771b73a0018f6ec8035c825b219",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Use Omnisearch to find a note by its words, and Search Operators",
+   "plugin": "Omnisearch",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Dataview can list notes by date and by link, but you write each query in a code block",
+   "plugin": "Dataview",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "NoteMods Pro",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Search modal that finds notes by creation and modification date, links, tags, and paths with result previews.",
+ "tags": [
+  "wikilinks",
+  "query-language"
+ ],
+ "textHash": "a39f7407e785f77e8a95092e75f68659bf851b35"
+}

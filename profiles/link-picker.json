@@ -1,0 +1,73 @@
+{
+ "also": [
+  "navigation",
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert a link to a note chosen by navigating folders",
+  "Rank matches by exact name, prefix, path, then scattered words",
+  "Define named pickers rooted at a folder with prefix, suffix and trigger",
+  "Return the picked link as a string to templates and scripts",
+  "Preview the highlighted note before linking"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Quick switcher"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is a demo vault shipped with each release and readable on GitHub; the picker is also published as a cross-plugin API (contract 1.2.0) with api.d.ts and api-contract.ts for developers.",
+ "intent": "improve",
+ "intentEvidence": "Obsidian's own link autocomplete searches the whole vault and ranks it fuzzily",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted a picker that can be pointed at a folder and ranks deterministically, so the same query puts the same note first every time.",
+ "primary": "links",
+ "problem": "Obsidian's link autocomplete searches the whole vault with fuzzy ranking, so a link you know belongs in one folder is hard to pin down and results vary between attempts.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "cc98f609b1d164e7eda6056900542fe375310a53",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Overlaps on picking; folder navigation with ..; fixed ranking; script returns a link string",
+   "plugin": "Another Quick Switcher",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative interaction: command/script picker rather than inline completion",
+   "plugin": "Auto Link Suggester",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative interaction: command or script picker; ranking by match strength rather than by use",
+   "plugin": "Suggest Notes",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Folder-navigating note picker that inserts a link with a fixed, predictable ranking and can return the link to templates or scripts.",
+ "tags": [
+  "wikilinks",
+  "fuzzy-search",
+  "folder-structure",
+  "folder-notes",
+  "aliases",
+  "mobile"
+ ],
+ "textHash": "d7eb129eef184212ef46d5a61030813a939d8e1f"
+}

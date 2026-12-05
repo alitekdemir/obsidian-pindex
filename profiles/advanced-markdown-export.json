@@ -1,0 +1,94 @@
+{
+ "also": [
+  "attachments",
+  "links"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Walk a note's attachments and linked notes into a checkbox tree",
+  "Export the ticked selection as a folder, ZIP, EPUB or PDF",
+  "Rewrite links and rename files with a name pattern",
+  "Offer backlinks and log exports into the source note",
+  "Render Dataview and Tasks query blocks as their results"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Full documentation is a separate demo vault shipped with each release and readable on GitHub; beta builds install through BRAT. Desktop gets a system directory picker and PDF output, while mobile writes to a vault-relative folder and offers EPUB only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "A note sent on its own arrives with missing images and dead links, while copying the whole folder over-shares.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "20f0b3c7480ad5d31ae61f03147348384009dd66",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same EPUB output; different selection: notes reached through links, picked in a tree; also Markdown bundles and PDF",
+   "plugin": "EPUB Exporter",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlapping formats (Markdown bundle, EPUB, PDF); adds: linked notes and attachments offered in a tree; no DOCX or HTML",
+   "plugin": "Document Exporter",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same bundle goal; reviewed file tree with per-file choices; no depth setting",
+   "plugin": "Linked Note Exporter",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same ZIP goal; per-file selection; mobile too",
+   "plugin": "Export Markdown ZIP",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different output: separate notes with attachments, or an EPUB or PDF; no merged Markdown or XML",
+   "plugin": "Smart Export",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same EPUB goal for linked notes; adds: per-file choices at any depth, Markdown bundles and PDF; no e-reader delivery",
+   "plugin": "Inkbound",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Exports a note, folder or selection with its attachments and linked notes, picked in a checkbox dependency tree, as a folder, ZIP, EPUB or PDF.",
+ "tags": [
+  "zip",
+  "epub",
+  "backlinks",
+  "filenames"
+ ],
+ "textHash": "ad637bd1ec3359b854729fdc6f5665dd88e2517a"
+}

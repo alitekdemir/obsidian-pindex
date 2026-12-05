@@ -1,0 +1,70 @@
+{
+ "also": [
+  "integrations",
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish notes from one folder as wiki pages",
+  "Pull changed wiki pages into local notes",
+  "Detect remote drift before each write",
+  "Report per-page sync status and collisions",
+  "Import existing wiki pages as notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish",
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a tool for administering a Wiki.js server; it only publishes and syncs notes from one vault folder.",
+ "extras": "Self-described MVP: text only (no image or attachment sync) and no automatic merge of conflicting edits; both are planned for a later version. Requires Obsidian 1.15.1 or newer. Default snapshot folder is the plugin folder, which does not travel with the vault. README is bilingual English/German; further docs (getting started, troubleshooting, smoke checklist, GraphQL schema notes) live in linked files.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Obsidian has no built-in way to publish a folder of notes to a self-hosted wiki while protecting pages edited on the wiki side from silent overwrites.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "2f50ae8df3a2d4e6ac90fc65adbaf0708e72109b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "publishes and syncs notes from one folder of your vault to a Wiki.js 2.x instance",
+   "plugin": "Wiki.js",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Wiki.js 2.x instance reachable over HTTPS",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Wiki.js API key from a group with page write access",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Publishing and sync plugin that mirrors one vault folder to a Wiki.js 2.x instance over GraphQL, checking for remote drift before every push.",
+ "tags": [
+  "wiki",
+  "graphql",
+  "wikilinks",
+  "two-way-sync",
+  "conflict-resolution",
+  "api-key",
+  "self-hosted"
+ ],
+ "textHash": "03f953f03b88f616f7a3d753a9f24809b96656c8"
+}

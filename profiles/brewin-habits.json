@@ -1,0 +1,77 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Track habits and vices with targets or allowances",
+  "Set cadence with RRULE and mark days on a heatmap",
+  "Pause habits while keeping their history",
+  "Award and spend points on chance-based rewards",
+  "Read cross-plugin backlog from sibling notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Not yet listed in the community plugin directory; install via BRAT or by copying main.js, manifest.json and styles.css. MIT licensed; no support promised. Reward odds are deliberately punitive. Reads only its habits and shared backlog folders, not the whole vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Obsidian has no built-in habit tracker, so recurring habits and vices with due dates, streaks, and rewards must be logged manually.",
+ "profiledAt": "2026-12-01",
+ "provider": "Baidu",
+ "readmeHash": "4a6f11913cf4a80df6bd69b45ed323df18d6c076",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "overdue tasks from Brewin Planner",
+   "plugin": "Brewin Planner",
+   "type": "integrates"
+  },
+  {
+   "evidence": "missed sessions from Brewin Fitness",
+   "plugin": "Brewin Fitness",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Both are called from dataviewjs.",
+   "plugin": "dataviewjs",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "dataviewjs",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Habit and vice tracker that logs streaks and a year heatmap, supports pausing, and awards points spent on chance-based reward redemptions.",
+ "tags": [
+  "habit-tracking",
+  "streaks",
+  "heatmap",
+  "due-dates",
+  "recurring-tasks",
+  "gamification"
+ ],
+ "textHash": "01eb535656f81a996891cb503322de7a4db03a24"
+}

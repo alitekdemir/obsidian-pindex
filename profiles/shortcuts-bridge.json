@@ -1,0 +1,85 @@
+{
+ "also": [
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Run an Apple Shortcut from a note",
+  "Pass text to a shortcut",
+  "Receive shortcut output into a note",
+  "Create favourite shortcut commands",
+  "Set default shortcuts per folder"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Command palette"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a keyboard shortcut manager; it sends text to the Apple Shortcuts app.",
+ "extras": "Core features are free; Pro features require a GitHub Sponsors sponsorship of $29 once or $9 per month. The README says testing was done only on the Mac desktop app, not on iPhone or iPad.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian cannot send note text to the Apple Shortcuts app or receive its output back.",
+ "profiledAt": "2026-12-04",
+ "provider": "Nvidia",
+ "readmeHash": "dc1d21d18bd52dcfd304c17b95756f5cdc9906a6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Shortcuts app",
+   "type": "integrates"
+  },
+  {
+   "evidence": "One sponsorship activates Pro in this plugin and across every NoteMods plugin.",
+   "plugin": "NoteMods plugins",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Talk to me and other Obsidian users in Zovo Chat on Telegram.",
+   "plugin": "Zovo Chat",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Sign in with GitHub to turn Pro on.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Shortcuts app",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Runs an Apple Shortcut from a note or command and passes selection, line, note, title, path or clipboard to it, with optional output back into the note.",
+ "tags": [
+  "ios",
+  "macos",
+  "github",
+  "offline"
+ ],
+ "textHash": "50fdae3f9235e947d63528f5b5fa7bdae3569186"
+}

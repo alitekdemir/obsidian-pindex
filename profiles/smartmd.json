@@ -1,0 +1,79 @@
+{
+ "also": [
+  "syncing",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish Markdown to SmartKeep",
+  "Sync vault files with OneDrive",
+  "Review AI edits before applying",
+  "Sync an external folder on Windows",
+  "Undo AI-applied changes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish",
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Markdown formatter; it focuses on publishing notes, syncing files, and reviewing AI edits.",
+ "extras": "Requires Obsidian 1.15.1 or later. AI model access can incur provider charges, and HTTP sends requests and keys without encryption (use HTTPS). Warns to keep only one sync tool in charge of a local vault. Single-note undo backups expire after 72 hours. Interface defaults to English with a Simplified Chinese option. Documentation is on an official website (English/Chinese).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Obsidian has no built-in way to publish notes to a hosted service, sync a vault through OneDrive, or review AI-suggested edits before applying them.",
+ "profiledAt": "2026-11-30",
+ "provider": "Baidu",
+ "readmeHash": "b20939f87d598c3e489bac1adedcc375b0fc8e23",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "SmartMD publishing requires a SmartKeep account.",
+   "plugin": "SmartKeep",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OneDrive sync requires a Microsoft account.",
+   "plugin": "OneDrive",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "SmartKeep account",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Microsoft account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible endpoint key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 2
+ },
+ "summary": "Multi-feature plugin that publishes Markdown to SmartKeep, syncs vault files with OneDrive, and reviews AI edits before applying them.",
+ "tags": [
+  "onedrive",
+  "openai-compatible",
+  "two-way-sync",
+  "web-search",
+  "windows",
+  "android"
+ ],
+ "textHash": "a760e2678ae9c2425c57654fe222ffb7179e4341"
+}

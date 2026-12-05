@@ -1,0 +1,66 @@
+{
+ "also": [
+  "git"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync a vault with a git repository",
+  "Fetch commits and files in small batches",
+  "Merge conflicting text edits line by line",
+  "Compare and revert file changes",
+  "Switch and create branches"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Experimental: tested mainly on emulated Android and desktop; has run on a real device only once (Android tablet), not on a real phone or iOS. Requires a server speaking git protocol v2 with SHA-1 object names. All plugin text is English only. README advises trying it on a copy of a vault first.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Syncing a vault over git on a phone usually needs a git program and holds large amounts of data at once, which phones handle poorly.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "20f2607dbc064d8708c9fc05b90b9f9bb7a7bd97",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "A git host reachable over HTTPS (GitHub, GitLab, or a self-hosted git server)",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Account on the git host",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Repository access token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Git sync plugin that speaks the git protocol itself in small batches, so a vault syncs on a phone with no git program.",
+ "tags": [
+  "github",
+  "gitlab",
+  "self-hosted",
+  "offline",
+  "local-first",
+  "conflict-resolution"
+ ],
+ "textHash": "6665fce29bea3c06c4420d56c2190c531cbecef2"
+}

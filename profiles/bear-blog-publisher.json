@@ -1,0 +1,69 @@
+{
+ "also": [
+  "publishing",
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish Markdown posts and their images to Bear Blog",
+  "Import existing Bear Blog posts and images into the vault",
+  "Update posts in either direction with conflict comparison",
+  "Delete posts from Bear Blog",
+  "Resolve site links to local notes inside the post folder"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not for the Bear note-taking app; it connects to Bear Blog, a blogging service.",
+ "extras": "Requires Obsidian 1.13.0 or later; API access needs a paid Bear Blog upgrade, and the key is stored in the Obsidian keychain. Plugin settings should be synced across devices to update the same posts elsewhere.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Notes written in Obsidian cannot reach a Bear Blog site without copying text and uploading images by hand.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "ee7469726414eb3fefe42947e0620f5133367ec0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Click Publish at the top right to publish the post and its images to Bear Blog.",
+   "plugin": "Bear Blog",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Bear Blog",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Bear Blog API key",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Bear Blog upgrade",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Plugin that publishes, updates, imports, and deletes Bear Blog posts through the Bear Blog API, uploading images and mapping site links to local notes.",
+ "tags": [
+  "blog",
+  "api-key"
+ ],
+ "textHash": "c7070de6412f932a6e313bf1479c22b92ca59893"
+}

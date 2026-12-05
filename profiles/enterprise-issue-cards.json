@@ -1,0 +1,86 @@
+{
+ "also": [
+  "project-management"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Read issue URLs from fenced ticket blocks",
+  "Render issue title, state, labels, author, and body",
+  "Cache issue copies with fetch times",
+  "Refresh cards from a GitHub Enterprise Server",
+  "Manage server profiles and scheduled saved-list refreshes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: core features are free; Pro requires GitHub Sponsors at $9/month or $29 once. Cached private issue text is stored in plugin data.json and can sync with the vault; tokens use Obsidian SecretStorage. Not tested against a live Enterprise Server, mobile, or Linux.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian notes cannot show private GitHub Enterprise issue details inline, so release plans must be kept separate from the tickets.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "de99d10849e7e0f67c18641ea2d0de17af69bbb7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It uses the REST API of the HTTPS Enterprise Server you select.",
+   "plugin": "GitHub Enterprise Server",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It checks if the signed-in account sponsors theluckystrike.",
+   "plugin": "GitHub Sponsors",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GitHub Enterprise Server",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub Enterprise Server account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub Enterprise read token",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors sponsorship",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Plugin that renders private GitHub Enterprise issue fields from a fenced URL block into local note cards with caching and manual refresh.",
+ "tags": [
+  "github",
+  "rest-api",
+  "secret-storage",
+  "offline",
+  "api-key"
+ ],
+ "textHash": "4c84e01dd9972389e415a6223ee1d40ba7900694"
+}

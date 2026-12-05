@@ -1,0 +1,60 @@
+{
+ "also": [
+  "files",
+  "formats"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert local files of any type into notes as embeds",
+  "Preview docx, xlsx, pptx, html and csv in embeds and tabs",
+  "Limit embeds to pages, slides, sheets, cell ranges or HTML elements",
+  "Show a file card for unsupported types that opens in the system app",
+  "Search inside document tabs and restore the last reading position"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "MIT-licensed freeware with no network requests; HTML embeds may load external assets referenced by the embedded page; legacy .doc/.ppt and other unsupported types fall back to a file card; opening in the system app and revealing in the file manager are desktop-only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "attachments",
+ "problem": "Obsidian cannot render Office documents or HTML files, so they can only be opened outside the vault.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "37d5fd2af8cfef29ffa3b8ab4863c45692eca6a6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Compared to WASM-based viewers (e.g. styled-ms-office-viewer), docx/pptx fidelity is lower",
+   "plugin": "styled-ms-office-viewer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "HTML sandbox approach adapted from mnaoumov/obsidian-embed-html",
+   "plugin": "mnaoumov/obsidian-embed-html",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Inserts and previews Word, Excel, PowerPoint, HTML and CSV files inline in notes, with a file card fallback for other types.",
+ "tags": [
+  "docx",
+  "excel",
+  "pptx",
+  "embeds"
+ ],
+ "textHash": "0042ac0efc1f9578a5c52a10d20bbc72d55dd836"
+}

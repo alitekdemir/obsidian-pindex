@@ -1,0 +1,65 @@
+{
+ "also": [
+  "properties"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Validate notes against JSON Schema rules",
+  "Report issues in a sidebar",
+  "Filter rules with selectors",
+  "Show issue counts in the status bar",
+  "Lint a vault from the command line"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Tags view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a note-template tool; it validates frontmatter, tags, and file metadata against JSON Schema rules.",
+ "extras": "Does not validate note bodies, auto-fix frontmatter, or support remote $ref schemas; YAML dates are treated as Date objects.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "Obsidian does not enforce required note properties or tags, so inconsistent metadata can go unnoticed.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "4fe88811c3c75277a2add807023fd700bdc6d320",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.13.0 or later",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node 18 or newer",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Bun",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Local JSON Schema validator that checks note frontmatter, tags, and file metadata, then lists notes needing fixes.",
+ "tags": [
+  "yaml",
+  "local-first",
+  "offline",
+  "cli"
+ ],
+ "textHash": "49b2b3ee9c035b79d4b715ada225791d223bdbad"
+}

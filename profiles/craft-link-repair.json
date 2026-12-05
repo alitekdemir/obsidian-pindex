@@ -1,0 +1,66 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [
+  "craft-users"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Preview Craft page links from info.json identifiers",
+  "Write repaired Markdown copies beside source notes",
+  "Convert day:// links to date note links",
+  "Review unresolved links and write a report",
+  "Add Pro output paths, date formats, and automatic repair"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a Craft account connector; it only repairs links in an unpacked local export folder.",
+ "extras": "Free version writes at most 10 copies per pass; Pro needs GitHub Sponsors and unlocks saved output paths, date formats, and automatic repair. No network requests occur before sign-in.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Imported Craft Markdown keeps page links that open Craft instead of local Obsidian notes.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "157a6a49516087e05bdb7e1ae6e2b93072955cbc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sign in uses the GitHub device flow.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors sponsorship of theluckystrike",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Local repair tool that restores Craft page links from exported info.json identifiers and converts day:// links to date note links.",
+ "tags": [
+  "broken-links",
+  "wikilinks",
+  "date-format",
+  "github",
+  "freemium"
+ ],
+ "textHash": "5d79c12d3863847ccfe7a44e881b958f5ab7e876"
+}

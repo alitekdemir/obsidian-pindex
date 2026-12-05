@@ -1,0 +1,84 @@
+{
+ "also": [
+  "tasks",
+  "project-management"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Start, stop and switch Toggl Track timers",
+  "Show the running timer and today's total",
+  "Log finished time entries into a daily note",
+  "Generate reports by project or day",
+  "Edit or delete past time entries"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a standalone timer; it controls a Toggl Track timer and reads Toggl data.",
+ "extras": "Free core; Pro features need a GitHub Sponsors payment of $29 once or $9 a month. Tokens are stored in Obsidian secret storage, and the plugin states it has no telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Time tracking in Toggl Track otherwise requires switching away from Obsidian, so the plugin puts timer controls and daily totals in notes.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "1c7f0ddc9891a2fc2025cfb9a249a1453861ac30",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "talks to Toggl Track through its public API",
+   "plugin": "Toggl Track",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Sign in uses the GitHub device flow.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Toggl Track account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Toggl API token",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "NoteMods Pro sponsorship",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Timer controller for Toggl Track that starts, stops and switches entries from notes and shows the running timer and today's total.",
+ "tags": [
+  "time-tracking",
+  "timer",
+  "daily-notes",
+  "secret-storage",
+  "github",
+  "offline",
+  "api-key"
+ ],
+ "textHash": "33ab25fcb7a3a27b404dba0d6e52425d4bb6d339"
+}

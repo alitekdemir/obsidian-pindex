@@ -1,0 +1,111 @@
+{
+ "also": [
+  "research",
+  "integrations"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Import Zotero papers into literature notes",
+  "Sync Zotero highlights as page-numbered quotes",
+  "Promote candidates into permanent notes",
+  "Generate synthesis notes per topic",
+  "Log writing sessions in project metalogues"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (macOS, Windows, Linux); no mobile. Free and open source under GPL-3.0, no account or payment. Talks to Zotero locally and downloads pdfannots2json from GitHub (SHA-256 verified); sends no note data anywhere. Strong classroom/Canvas orientation, with separate setup and upgrade guide files (STUDENT-SETUP-GUIDE.md, UPDATING.md, UPDATE-REPORT-2.3.md).",
+ "intent": "alternative",
+ "intentEvidence": "Metalogue is the new name of the plugin previously called Writer's Cabin and, before that, Second Reader.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Obsidian has no built-in path from collecting and annotating papers in Zotero to literature notes, permanent notes, and a log of the writing process.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "27becb685bedfb38c4f8239dbe4c7aa647d20e58",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Import a paper from Zotero into a structured literature note",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the plugin previously called Writer's Cabin and, before that, Second Reader",
+   "plugin": "Writer's Cabin",
+   "type": "replaces"
+  },
+  {
+   "evidence": "the plugin previously called Writer's Cabin and, before that, Second Reader",
+   "plugin": "Second Reader",
+   "type": "replaces"
+  },
+  {
+   "evidence": "the plugin copies the import formats and other settings from the community Zotero Integration plugin",
+   "plugin": "Zotero Integration",
+   "type": "replaces"
+  },
+  {
+   "evidence": "A template that uses Templater is run through Templater",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A Dataview query under \"Permanent notes not yet used\" is replaced by the plugin's list",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A done date added by the Tasks plugin is ignored",
+   "plugin": "Tasks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero 7",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Better BibTeX",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "pdfannots2json (PDF Utility)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Tesseract",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Plugin for reading-to-writing: imports Zotero papers into literature notes, syncs highlights as quotes, and promotes candidates into permanent notes.",
+ "tags": [
+  "zotero",
+  "literature-notes",
+  "academic-writing",
+  "zettelkasten",
+  "citations",
+  "pdf-annotation",
+  "bibtex"
+ ],
+ "textHash": "5f2ff6261f6acff2bc91ee2149a4689e811e6dd6"
+}

@@ -1,0 +1,80 @@
+{
+ "also": [
+  "dates",
+  "templating"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert current Ethiopian date",
+  "Insert current local time",
+  "Resolve Ethiopian template variables",
+  "Browse month calendar with dual dates",
+  "Open daily notes from calendar"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Slash commands",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13.0 or later; works on desktop and mobile. Uses the bundled Kenat library (MIT licensed). The / menu needs the core Slash commands plugin, and opening daily notes needs the Daily notes or Periodic Notes plugin, both of which can be turned off to browse the calendar only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Obsidian's built-in date and calendar tools only handle the Gregorian calendar, leaving users of the Ethiopian calendar without a way to insert or browse Ethiopian dates.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "4f8d120334433b6f064db751f2a76d97ffe447c7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Date conversion and calendar grids come from the Kenat library.",
+   "plugin": "Kenat",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the Periodic Notes plugin's daily settings if you use that instead",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Slash commands",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Daily notes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Periodic Notes",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Ethiopian calendar plugin that inserts Ethiopian dates and times, resolves template variables, and shows a month grid with Ethiopian and Gregorian dates.",
+ "tags": [
+  "date-format",
+  "daily-notes",
+  "periodic-notes",
+  "multilingual",
+  "slash-menu",
+  "keyboard-navigation"
+ ],
+ "textHash": "4f4f46043b729beb0d54eb46c7ac24cdb45684d5"
+}

@@ -1,0 +1,80 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Search Markdown notes across the vault",
+  "Search Graphiti facts by authorized group",
+  "Connect to a local Python companion",
+  "Show connection and service status",
+  "Open notes from vault search results"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Graphiti installer or ingestion tool; it is a read-only search bridge.",
+ "extras": "Read-only; does not ingest, project, install a server, or migrate a vault. Desktop only; local loopback only; no telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Users running a local Graphiti knowledge graph lack a read-only Obsidian interface for searching its facts and vault notes together.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "c6217d453639280d1d58a27dd99f4b43ca170751",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect Obsidian to a local Graphiti knowledge graph.",
+   "plugin": "Graphiti",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Graphiti MCP server",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python companion",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Bridge token",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python 3.11 or later",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Read-only Obsidian interface for searching vault Markdown notes and facts in a local Graphiti knowledge graph.",
+ "tags": [
+  "knowledge-graph",
+  "mcp",
+  "local-first",
+  "read-only",
+  "python",
+  "docker",
+  "privacy"
+ ],
+ "textHash": "4b36e0035a26ede7b09e126305bee8e74ea3299f"
+}

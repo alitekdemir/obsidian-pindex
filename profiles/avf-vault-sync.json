@@ -1,0 +1,97 @@
+{
+ "also": [
+  "files",
+  "backup"
+ ],
+ "audience": [
+  "developers",
+  "self-hosters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Sync encrypted notes, canvases, and attachments",
+  "Pair an owner device and approve other devices",
+  "Manage devices and schedules from a web console",
+  "Run diagnostics, backups, and recovery"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires a specific AVF Debian arm64 server; existing files are not bulk uploaded; background, screen-lock, and WAN-off hotspot behavior remain unverified.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian lacks a self-hosted encrypted sync option for users who want to run their own server.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "c764e17dac1b9a356a49a29cdfad58d6f3d7e4bb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin uses the Obsidian Vault API to read and write files",
+   "plugin": "Obsidian",
+   "type": "extends"
+  },
+  {
+   "evidence": "This project uses Google’s Android Virtualization Framework (AVF).",
+   "plugin": "Android Virtualization Framework",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Optional Docker in the AVF guest",
+   "plugin": "Docker",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Android phone with AVF Debian arm64 guest",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.11.5 or later",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Docker Engine and Compose v2",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "ADB and USB debugging",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Self-hosted encrypted sync plugin that connects Obsidian clients to a Debian AVF server running on an Android phone.",
+ "tags": [
+  "self-hosted",
+  "encryption",
+  "end-to-end-encryption",
+  "android",
+  "local-first",
+  "offline",
+  "device-pairing",
+  "two-way-sync"
+ ],
+ "textHash": "75fa2737cc3dc515c4c03ac568989ee3ea449d3f"
+}

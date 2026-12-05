@@ -1,0 +1,89 @@
+{
+ "also": [
+  "ocr",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import Supernote highlights and digests",
+  "Match highlights to Bookdrop book notes",
+  "Open Supernote .note files in an embedded viewer",
+  "Recognize handwritten comments with OCR or Claude API",
+  "Mirror Supernote folder files into the vault"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general link or backlink tool; it only imports Supernote highlights and opens Supernote .note files.",
+ "extras": "Requires Obsidian 1.7.2 or later; desktop-only features include reading files outside the vault and Apple text recognition.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Supernote highlights, digests, and handwritten notes are trapped on the device and hard to bring into Obsidian alongside book notes.",
+ "profiledAt": "2026-12-02",
+ "provider": "Nvidia",
+ "readmeHash": "660a64572ad62fee39cbc09b8f046cb28cdb18aa",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "highlights go into that note, under ## Highlights › ### Supernote.",
+   "plugin": "Bookdrop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ExCalibre writes under ### Calibre in the same ## Highlights section",
+   "plugin": "ExCalibre",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the Claude API (needs an Anthropic API key, every device, most accurate for handwriting)",
+   "plugin": "Claude API",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Supernote",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Bookdrop",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "ExCalibre",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Supernote reader bridge that imports Supernote highlights and digests into Obsidian book notes and opens .note files in an embedded viewer.",
+ "tags": [
+  "highlights",
+  "epub",
+  "isbn",
+  "handwriting",
+  "reading",
+  "e-ink",
+  "claude"
+ ],
+ "textHash": "b52caa6551c15c71e0355eaa679a12f8f524e99b"
+}

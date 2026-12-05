@@ -1,0 +1,65 @@
+{
+ "also": [
+  "pdf",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export notes to PDF with a live page preview",
+  "Set paper size, orientation, margins, text style and font size",
+  "Add page breaks, headers, footers, page numbers and watermarks",
+  "Build a PDF outline from note headings",
+  "List vault PDFs in a panel and upload them to Lumin"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not Obsidian's Live Preview editing mode; the live preview here is a rendering of the PDF pages as export options change.",
+ "extras": "Export is desktop only and uses Electron's print engine. Uploading is optional, one-way and never runs in the background; Lumin's API cannot list or download documents. Signing is built but switched off in this version. The plugin is free; Lumin upload limits are 20 MB on free plans and 200 MB on paid plans.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Obsidian has no built-in way to turn a note into a print-ready PDF, and no single place to see which PDFs in the vault were shared.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "4be6578f35c8756b701f83a0db575b53c344ab6f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "send a PDF to your Lumin workspace, personal documents or a Space",
+   "plugin": "Lumin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Lumin account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Lumin API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Exports notes to PDF with a live page preview, page setup, headers, footers and bookmarks, plus a panel listing vault PDFs and optional upload to Lumin.",
+ "tags": [
+  "print",
+  "watermark",
+  "bookmarks",
+  "api-key",
+  "secret-storage"
+ ],
+ "textHash": "4b235ffe5d4c889a237c8b974403e6fd45c4fe5a"
+}

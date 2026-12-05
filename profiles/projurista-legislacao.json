@@ -1,0 +1,73 @@
+{
+ "also": [
+  "integrations",
+  "writing"
+ ],
+ "audience": [
+  "lawyers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Look up a provision by citation or by words from the law text",
+  "Insert a ready-to-paste citation at the cursor",
+  "Verify statutory citations in a note against the embedded base",
+  "Serve four lookup and verification tools to Claude over a local MCP server",
+  "Write chosen statutes into the vault as notes with verification hashes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Interface is in Brazilian Portuguese and the plugin is desktop only. The main.js is about 11 MB because the legislation base is embedded uncompressed. It is not yet in the community plugin directory, so installation is via BRAT or by hand. No network access and no telemetry; the MCP server listens only on 127.0.0.1 with a token.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author's stated idea: the text of an article is not written from memory, it is copied from a checked base.",
+ "primary": "research",
+ "problem": "Statutes quoted from memory can misstate the wording or point to a subdivision that does not exist, and notes have no way to check their citations against verified text.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "f64d700241ada386319528f1a09c022878f4f68b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "É o irmão do Projurista MCP, que faz o mesmo com súmulas e precedentes qualificados.",
+   "plugin": "Projurista MCP",
+   "type": "inspired"
+  },
+  {
+   "evidence": "o Claude Desktop e o Claude Code ganham quatro ferramentas",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Desktop or Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Embeds Brazilian federal statutes as literal text to look up, cite and verify provisions in notes and through a local MCP server for Claude.",
+ "tags": [
+  "claude",
+  "mcp",
+  "citations",
+  "local-server",
+  "provenance",
+  "offline"
+ ],
+ "textHash": "bace73ae2c72e9e61a8ec03cc6eb98aab695abec"
+}

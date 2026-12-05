@@ -1,0 +1,69 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes between Obsidian and reMarkable tablet",
+  "Convert notes to reMarkable notebooks and back to Markdown",
+  "Detect and resolve sync conflicts with conflict markers",
+  "Sync highlights and import handwriting as SVG images",
+  "Mirror folders and track renames, moves, and deletes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; uses Node APIs and talks directly to reMarkable servers. Stores a non-expiring device token in Obsidian's secret storage. Warns about containerized Obsidian with no authentication. Plans rmfakecloud self-hosted cloud support after first release.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to sync notes to a reMarkable tablet as editable notebooks instead of PDFs.",
+ "profiledAt": "2026-12-02",
+ "provider": "Nvidia",
+ "readmeHash": "857d352e66cbde41f35539fcc2649b17baa81bfb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If you sync your plugins with Obsidian Sync, the plugin will already be enabled on the other devices.",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Two-way sync between an Obsidian vault and a reMarkable tablet, over the official reMarkable cloud.",
+   "plugin": "reMarkable cloud",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "reMarkable account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "reMarkable tablet",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Two-way sync between an Obsidian vault and a reMarkable tablet over the official reMarkable cloud.",
+ "tags": [
+  "account",
+  "svg",
+  "command-palette",
+  "secret-storage",
+  "obsidian-sync"
+ ],
+ "textHash": "e0a33d6ab806bb01ae5d1340ce1ab4bfde74dd00"
+}

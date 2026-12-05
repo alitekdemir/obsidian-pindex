@@ -1,0 +1,63 @@
+{
+ "also": [
+  "formatting"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Shorten link labels to the item name",
+  "Apply the same behaviour to heading and block links",
+  "Trim index numbers from heading link labels",
+  "Render the source file's Iconize icon",
+  "Fall back to Obsidian's normal label with a leading semicolon"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a link generator or auto-linking tool; it only changes how existing links are labelled.",
+ "extras": "Author states the project is \"basically entirely vibecoded\"; the repository is mirrored from GitLab to GitHub.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Links to notes, headings and blocks show long paths or full heading text as their label, which clutters notes.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "78d136241092a7365cbfdb61e0b157ad578bbc06",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Render the Iconize icon of the source markdown file if it has one",
+   "plugin": "Iconize",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Compatible with Iconize and Header Enhancer",
+   "plugin": "Header Enhancer",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Iconize",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Renders standard Markdown links with just the item name as the label instead of the full path.",
+ "tags": [
+  "wikilinks",
+  "headings",
+  "block-references",
+  "aliases"
+ ],
+ "textHash": "9c0751fabf710d372858cd52fe828a6e99038007"
+}

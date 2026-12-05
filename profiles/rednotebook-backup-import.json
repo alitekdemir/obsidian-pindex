@@ -1,0 +1,73 @@
+{
+ "also": [
+  "dates"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "preview backup contents",
+  "create dated notes",
+  "convert txt2tags to Markdown",
+  "map categories to properties",
+  "merge into existing daily notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a backup tool; it imports existing RedNotebook ZIP backups into dated notes.",
+ "extras": "Pro features require a GitHub Sponsors payment ($9/month or $29 once); free features work offline without an account. Obsidian 1.13.4 or later is required.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Obsidian has no built-in way to convert RedNotebook monthly backup ZIPs into dated Markdown notes while preserving categories.",
+ "profiledAt": "2026-12-03",
+ "provider": "Nvidia",
+ "readmeHash": "2053bb0a8cc0f65d61663bc71e7e64b2a51aac78",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sign in uses the GitHub device flow.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "RedNotebook",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Backup importer that converts local RedNotebook ZIP backups into dated Markdown notes with categories.",
+ "tags": [
+  "zip",
+  "yaml",
+  "daily-notes",
+  "migration",
+  "local-first",
+  "offline",
+  "unicode"
+ ],
+ "textHash": "70b72dce959f736a3e690040e15a1378a361c428"
+}

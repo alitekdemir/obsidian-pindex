@@ -1,0 +1,86 @@
+{
+ "also": [
+  "writing",
+  "ai"
+ ],
+ "audience": [
+  "teachers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Organize projects, actions, groups, and students",
+  "Collect notes, audio, video, images, PDFs, and student work",
+  "Run AI transcription, OCR, image description, and evidence extraction",
+  "Generate action, student, project, and term reports",
+  "Publish redacted public snapshots with two-level review"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; requires Obsidian 1.13.0+. No telemetry and no automatic plugin updates. Organization mode is a single-tenant private deployment (no multi-tenant SaaS), with server code on a separate Git branch. Publishing requires guardian consent; student stories default to aliases and unlisted noindex links, and identifiable faces are not used.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "Obsidian has no built-in way to collect classroom evidence and turn it into evidence-linked literacy assessment reports.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "b76ad77a01d2aa107195ac844f739a1d9df994bf",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "One DeepSeek key. Text, vision, OCR, and short-audio transcription reuse the same configured key",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GetNote remains the long-recording source.",
+   "plugin": "GetNote",
+   "type": "integrates"
+  },
+  {
+   "evidence": "BRAT users can add:",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "DeepSeek",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "GetNote",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "self-hosted organization server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Local-first assessment workbench that collects classroom materials, runs AI evidence extraction, and generates internal and redacted/public literacy reports.",
+ "tags": [
+  "local-first",
+  "deepseek",
+  "transcription",
+  "speech-to-text",
+  "privacy",
+  "redaction",
+  "aliases"
+ ],
+ "textHash": "21dc6561be940e324830633813a78dcef0ea2cd5"
+}

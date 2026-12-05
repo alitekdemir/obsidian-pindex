@@ -1,0 +1,70 @@
+{
+ "also": [
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Capture text from the new-card form",
+  "List drafts with board path and lane",
+  "Copy saved draft text to clipboard",
+  "Dismiss individual saved records",
+  "Persist drafts across plugin reloads"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a Kanban board plugin; it only captures and recovers text from Kanban's new-card form.",
+ "extras": "Freemium: Pro features (saved versions, search, retention limits) need a GitHub Sponsors sponsorship of theluckystrike ($9/month or $29 once), and one payment enables Pro across all NoteMods plugins. Drafts are stored unencrypted in the plugin's data.json and can be carried by vault backups or sync. A background 'What's new' tab promotes other NoteMods plugins and Zovo Chat and links to notemods.com; it sends no data and can be turned off. Many cases are untested (Android/iOS, popout windows, Linux/Windows, custom themes, forced termination, multi-device sync, file renames, Kanban versions other than 2.0.51), and live GitHub OAuth sign-in and paid sponsorship are untested in this build. Targets Kanban 2.0.51 and Obsidian 1.13.4+ on desktop main window.",
+ "intent": "improve",
+ "intentEvidence": "This companion needs the Kanban community plugin.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "A click outside the editor or Escape closes Kanban's new-card form and discards the typed text, so the draft is lost.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "3c26a5954f5bfc3954ed409d89bb4570ec0bc1b6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The integration uses its released form classes.",
+   "plugin": "Kanban",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Kanban",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors sponsorship of theluckystrike",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Companion plugin that captures text from Kanban's new-card form and keeps drafts in a recovery list for later copying.",
+ "tags": [
+  "kanban",
+  "drafts",
+  "clipboard",
+  "version-history",
+  "freemium",
+  "github"
+ ],
+ "textHash": "4d194dc61cfcf7d312336800ec261d00b3a138ef"
+}

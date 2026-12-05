@@ -1,0 +1,90 @@
+{
+ "also": [
+  "integrations",
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with AI providers inside Obsidian",
+  "Expose vault tools to external MCP agents",
+  "Search notes by meaning with local embeddings",
+  "Create and edit notes from natural-language requests",
+  "Generate audio, video, and images into the vault"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a link or graph manager; it connects AI agents and chat providers to the vault.",
+ "extras": "Mobile support is experimental; MCP clients, local desktop providers, semantic search, ingestion, web tools, and data analysis are desktop-only. Network use is documented and there is no telemetry.",
+ "intent": "alternative",
+ "intentEvidence": "Nexus is the successor to Claudesidian.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to let AI agents or chat providers read, search, and edit vault notes.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "bd5c797d8fd42a676ffb48bc0e4cd49090c03ef2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Nexus is the successor to Claudesidian.",
+   "plugin": "Claudesidian",
+   "type": "replaces"
+  },
+  {
+   "evidence": "From external agents like Claude Desktop, Claude Code, Codex CLI, Antigravity, Cursor, Cline, and other MCP clients",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama and LM Studio talk to your own machine and leave it entirely.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "MCP client",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "ChatGPT or GitHub Copilot account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 1
+ },
+ "summary": "AI agent and chat plugin that reads, writes, searches, and organizes vault notes through providers, local models, and MCP clients.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "mcp",
+  "llm",
+  "semantic-search",
+  "image-generation",
+  "local-llm",
+  "claude"
+ ],
+ "textHash": "a6bb4f781d47d0736f0a5abc7389ec39f6f9d20a"
+}

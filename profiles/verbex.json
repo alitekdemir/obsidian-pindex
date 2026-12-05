@@ -1,0 +1,122 @@
+{
+ "also": [
+  "charts",
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Answer questions from vault notes and files",
+  "Review diffs before applying file changes",
+  "Restore applied changes from checkpoints",
+  "Build checked Plotly charts from vault data",
+  "Run skills and workflows stored in vault files"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Daily notes",
+   "Templates",
+   "Bookmarks",
+   "Canvas",
+   "Note composer",
+   "Search",
+   "Backlinks",
+   "Outline",
+   "Word count",
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; interface follows Obsidian's language; provider API keys are stored in Obsidian's keychain; optional companion plugins add charts and HWP/PDF/Office handling; on-demand downloads occur unless the offline pack is used.",
+ "intent": "alternative",
+ "intentEvidence": "Verbex began as a fork of Smart Composer (MIT, Heesu Suh) and was redeveloped from there.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in AI agent that reads vault content, computes facts with tools, and applies reviewed file changes.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "3bfed67a2a6a17b21d89cef5c5b9f3c132195db1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Verbex began as a fork of Smart Composer",
+   "plugin": "Smart Composer",
+   "type": "fork"
+  },
+  {
+   "evidence": "With the Chart Hands plugin, the agent turns CSV files",
+   "plugin": "Chart Hands",
+   "type": "integrates"
+  },
+  {
+   "evidence": "KorDoc Transform | Reading HWP, HWPX, PDF and Office files",
+   "plugin": "KorDoc Transform",
+   "type": "integrates"
+  },
+  {
+   "evidence": "HWP Hands | Opening and editing Hangul HWP/HWPX documents",
+   "plugin": "HWP Hands",
+   "type": "integrates"
+  },
+  {
+   "evidence": "HWPX Exporter | Exporting notes to HWPX and reusing an existing document's formatting",
+   "plugin": "HWPX Exporter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Meta Bind with Verbex Meta Bind Bridge 0.2.0",
+   "plugin": "Meta Bind",
+   "type": "integrates"
+  },
+  {
+   "evidence": "needs Dataview with JavaScript queries on",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "model provider API key",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Chart Hands",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Meta Bind",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Obsidian CLI",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "AI agent for document work that answers from vault notes and files, reviews diffs before edits, and restores changes from checkpoints.",
+ "tags": [
+  "ai-agents",
+  "tool-calling",
+  "agent-skills",
+  "mcp",
+  "local-llm"
+ ],
+ "textHash": "1808dd3494ac761da884e21d65c7370e99d0b4eb"
+}

@@ -1,0 +1,96 @@
+{
+ "also": [
+  "formatting",
+  "markdown"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Write angle-bracket links for paths with spaces",
+  "Add an explicit ./ to relative links",
+  "Convert links in a selection, note, folder or vault",
+  "Force Markdown link style and path style regardless of Obsidian settings",
+  "Demote embeds to plain links"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Outgoing links"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a link preview or backlink tool; it changes how Markdown link paths are written and converts existing links.",
+ "extras": "Documentation is a demo vault shipped with each release and browsable on GitHub; the plugin also publishes an API, generateMarkdownLinkExtended(), for other plugins, and beta versions install through BRAT.",
+ "intent": "improve",
+ "intentEvidence": "decide for itself which style and which path form to write, rather than following Obsidian's own settings",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Wikilinks are not part of the Markdown spec, so a vault using them stops making sense outside Obsidian, and Obsidian's own Markdown links are unreadable and ambiguous.",
+ "primary": "links",
+ "problem": "Obsidian writes Markdown links with %20 escapes and relative paths without a leading ./, which are hard to read and resolve differently in other editors.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "fb70b1483535075d362bb19c2358f4c5e39bd9be",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "renames and deletes are handled by Advanced Rename and Delete Handler, which this plugin offers to install",
+   "plugin": "Advanced Rename and Delete Handler",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Advanced Metadata Cache speeds this plugin up on a large vault",
+   "plugin": "Advanced Metadata Cache",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Broader conversion: selections/folders, angle brackets, leading ./ and automatic save-time conversion",
+   "plugin": "Link Converter",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal for angle brackets; adds the other path and link styles, selection, folder and vault scopes",
+   "plugin": "Pointificate Links",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Broader conversion scope: a selection, note, folder or vault to one style",
+   "plugin": "Wikilinks to MDLinks",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative space handling: angle-bracketed paths; spaces preserved",
+   "plugin": "Markdown Link Space Encoder",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Advanced Rename and Delete Handler",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Rewrites Obsidian's Markdown links into angle-bracket and explicit relative form, and converts existing links in a note, folder or vault.",
+ "tags": [
+  "wikilinks",
+  "relative-paths",
+  "embeds",
+  "broken-links"
+ ],
+ "textHash": "bdb25a667eaecae7fdb35f9cd596fbe457d2a0d5"
+}

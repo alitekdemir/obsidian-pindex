@@ -1,0 +1,64 @@
+{
+ "also": [
+  "formatting"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Fetch page titles from URLs",
+  "Convert pasted URLs to titled Markdown links",
+  "Add titles to bare URLs in notes",
+  "Skip private and listed hosts",
+  "Write page details to note properties"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Outgoing links"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Core features are free; Pro features require GitHub Sponsors ($9/month or $29 once). The plugin declares network_user_hosts: pasted-page-titles and sends no note content.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Obsidian pastes bare URLs without fetching their titles, so users must manually create titled Markdown links.",
+ "profiledAt": "2026-12-04",
+ "provider": "Nvidia",
+ "readmeHash": "19ad27c0097afa600b6d1e1cadd5a07a94ebbc22",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "GitHub handles the payment.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Pastes a URL and converts it to a Markdown link with the page title fetched directly from the target page.",
+ "tags": [
+  "regex",
+  "github",
+  "privacy"
+ ],
+ "textHash": "a04e12e255e0a310692e9018191f9875dc7df1aa"
+}

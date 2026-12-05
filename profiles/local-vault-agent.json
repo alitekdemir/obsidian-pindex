@@ -1,0 +1,83 @@
+{
+ "also": [
+  "search",
+  "automation"
+ ],
+ "audience": [
+  "students",
+  "researchers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Search notes by meaning and keywords",
+  "Answer questions with paragraph citations",
+  "Edit, move, and delete notes through approved diffs",
+  "Run vault checks and suggest fixes",
+  "Build and maintain a local semantic index"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "MIT licensed; no accounts, API keys, or telemetry; beta releases via BRAT; mobile and screen-reader support not fully tested.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "Built as part of a local-first Companion suite for students and researchers who want the machine to do the work and approve every change.",
+ "primary": "ai",
+ "problem": "Obsidian lacks a fully local agent that can search, read, and edit notes across the vault without sending data to a cloud service.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "be19c0c6110ef2934ef1b6df26acc92b981553ea",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "When Lecture Companion is installed and enabled, the agent reads its records through its API",
+   "plugin": "Lecture Companion",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A fully local, agentic AI assistant for Obsidian, powered by Ollama.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama or another local model server",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Lecture Companion",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key for a local server that requires one",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Local-first agentic AI assistant that searches, compiles, and edits Obsidian notes through Ollama, with every write shown as an approvable diff.",
+ "tags": [
+  "local-llm",
+  "ollama",
+  "ai-agents",
+  "semantic-search",
+  "diff",
+  "local-first",
+  "vault-health",
+  "citations"
+ ],
+ "textHash": "6c2f49c5ea62b608c760e4bed2bd07da57786c1d"
+}

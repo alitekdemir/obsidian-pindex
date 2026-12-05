@@ -1,0 +1,66 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Share notes and folders with view or edit links",
+  "Merge disk writes as collaborator edits",
+  "Invite browser guests without accounts",
+  "Join AI agents with signed roles",
+  "Sync Canvas, Bases and attachments in folder shares"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Default relay is a public demo with caps and no uptime promise; self-hosting is documented. The web guest is hosted at mp-share.abhaymettu.com. No telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "collaboration",
+ "problem": "Obsidian has no built-in way for several people to edit the same note or folder together in real time.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "b394ece13aa7a00bfbb085b46bf8b4c2d9d2a7f4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin reads Sync's own settings.",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The obmp-agent CLI and MCP server join a share with their own key and role.",
+   "plugin": "obmp-agent",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "relay server",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Live co-editing plugin for notes and folders with end-to-end encryption, browser guests, and AI agent members.",
+ "tags": [
+  "end-to-end-encryption",
+  "crdt",
+  "local-first",
+  "ai-agents",
+  "mcp"
+ ],
+ "textHash": "41fb11f5340f49bcd4ae6024039d923e3ab21310"
+}

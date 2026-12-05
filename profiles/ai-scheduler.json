@@ -1,0 +1,109 @@
+{
+ "also": [
+  "automation",
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Schedule AI prompts by cron, interval, weekday or one-off time",
+  "Trigger tasks on vault note changes or before calendar events",
+  "Write results to new, replaced, appended or daily notes",
+  "Plan tasks from plain-English goals",
+  "Hold AI note edits for diff approval"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a calendar or task manager: it schedules AI prompts and writes their output to notes.",
+ "extras": "Calendar add-ons are marked beta. Task runs depend on non-public APIs of Claudian, Oh My Claudian and Copilot, so a backend update can break them until AI Scheduler is updated.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To avoid opening a chat sidebar by hand for every AI request: describe the task once, set a cadence, and let the plugin run it.",
+ "primary": "ai",
+ "problem": "Recurring AI work in Obsidian means opening a chat sidebar and retyping the same prompt each time, so reviews and summaries stay manual.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "1239475d7dd477fc89570ea7860a145f83745266",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "AI Scheduler does not call AI providers directly. It drives Claudian, Oh My Claudian or Copilot",
+   "plugin": "Claudian",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It drives Claudian, Oh My Claudian or Copilot — whichever you have configured",
+   "plugin": "Oh My Claudian",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supported versions: Claudian 2.x, Oh My Claudian 2.5.x, and Copilot 3.x and 4.x",
+   "plugin": "Copilot",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Have action items written as task checkboxes (- [ ] …, with dates in the Tasks plugin format",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Templater commands in it run when Templater is installed",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Claudian",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Oh My Claudian",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Copilot",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Microsoft account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Scheduler that runs AI tasks through Claudian, Oh My Claudian or Copilot on a cadence, on note changes or before calendar events.",
+ "tags": [
+  "ai-agents",
+  "scheduling",
+  "ics",
+  "claude",
+  "dataview",
+  "templater"
+ ],
+ "textHash": "9706c0fd0ed8e4ba24e937660f5c734f89f452db"
+}

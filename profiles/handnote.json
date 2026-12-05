@@ -1,0 +1,77 @@
+{
+ "also": [
+  "annotation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Write pressure-sensitive ink on notebook pages",
+  "Convert selected handwriting to editable text on device",
+  "Annotate PDF, Word, PowerPoint, Excel and Markdown files",
+  "Insert LaTeX formulas, links, text boxes and images",
+  "Use infinite whiteboards and manage pages"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "main.js is about 6.5 MB; Obsidian Sync Standard's 5 MB limit means installing on each device. No on-device math recognition; Office imports are re-laid out, not rendered by Microsoft Office.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "drawing",
+ "problem": "Obsidian has no built-in handwriting input or in-place annotation for documents and Markdown notes.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "523d8f5c36117549ceb836b0e9b0f184ee2798a6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Handwritten-math recognition is available through MyScript with your own keys",
+   "plugin": "MyScript",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AI providers (Settings → HandNote → AI): OpenAI, Anthropic, Google Gemini, DeepSeek, Alibaba Cloud Qwen",
+   "plugin": "OpenAI, Anthropic, Google Gemini, DeepSeek, Alibaba Cloud Qwen",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "MyScript",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI provider (OpenAI, Anthropic, Google Gemini, DeepSeek, Alibaba Cloud Qwen, or OpenAI-compatible)",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "MyScript or AI provider",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Handwriting plugin for Obsidian that writes with Apple Pencil, converts ink to text locally, and annotates documents and Markdown notes.",
+ "tags": [
+  "handwriting",
+  "pdf-annotation",
+  "docx",
+  "pptx",
+  "excel",
+  "whiteboard"
+ ],
+ "textHash": "7941eb1331990f896f0014545c41bcd78e4ce584"
+}

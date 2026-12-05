@@ -1,0 +1,60 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Match the sentence at the cursor against vault sentences by meaning",
+  "Show each match with one or more context sentences around it",
+  "Jump to the matched sentence or insert a link to its note",
+  "Add a footnote with the link and matching sentence for a selection",
+  "Build and incrementally update a local sentence index"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a version-history or undo tool; it surfaces semantically similar sentences from your existing notes.",
+ "extras": "Desktop only. The first run downloads a ~23 MB model from huggingface.co, the only network request. The index files in the plugin folder contain the text of indexed sentences, so they may be carried along by vault sync or backups.",
+ "intent": "alternative",
+ "intentEvidence": "Related-notes and smart-connections tools score whole notes. Deja Vu finds the one line that matters",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Notes you have already written are hard to resurface while writing, and keyword search or whole-note similarity tools miss the single related line buried in an unrelated note.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "02410aa3783ce1a92cc857d6d13672a5c17d113c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Related-notes and smart-connections tools score whole notes.",
+   "plugin": "Related-notes",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Related-notes and smart-connections tools score whole notes.",
+   "plugin": "smart-connections",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Panel that matches the sentence you are writing against sentences across your vault by meaning, using a local embedding model.",
+ "tags": [
+  "semantic-search",
+  "embeddings",
+  "local-first",
+  "privacy",
+  "zettelkasten"
+ ],
+ "textHash": "172ca5ed08f1d46f645689f3cf414590e6984437"
+}

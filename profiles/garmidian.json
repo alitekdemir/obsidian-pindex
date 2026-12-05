@@ -1,0 +1,77 @@
+{
+ "also": [
+  "data",
+  "charts"
+ ],
+ "audience": [
+  "athletes"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Fetch Garmin data with a Personal API key",
+  "Insert a ready-made Dashy dashboard into a note",
+  "Pick from eleven dashboard layouts in a wizard",
+  "Write one daily note per day with Garmin metrics as properties",
+  "Rebuild a dashboard in place as more history arrives"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Free with no locked features; needs Obsidian 1.13.0 or newer. Dashboards can also be built without a key from existing daily notes that already hold Garmin metrics. Mobile use is untested. The key is kept in Obsidian's secure storage and the plugin contacts only personal.connectapi.garmin.com.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Getting Garmin sleep, recovery and activity numbers into an Obsidian dashboard otherwise means learning a query language and assembling the blocks by hand.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "21321eb6da4a1a36443b07f0fba1c7a2cda09663",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Garmy draws its blocks with Dashy, so install Dashy the same way.",
+   "plugin": "Dashy",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If Garmin Health Sync or your own script writes metrics such as steps or sleep_score into daily notes",
+   "plugin": "Garmin Health Sync",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dashy",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Garmin Personal API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Garmin Connect account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Wizard that pulls Garmin health and training data with a Personal API key and inserts a ready-made Dashy dashboard into a note.",
+ "tags": [
+  "fitness",
+  "dashboard",
+  "api-key",
+  "statistics",
+  "goals"
+ ],
+ "textHash": "814d358afa53ae4d6e7a5cf2b719937458ea3701"
+}

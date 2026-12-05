@@ -1,0 +1,70 @@
+{
+ "also": [
+  "links",
+  "research"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Converts numeric footnotes into unique hex citation IDs",
+  "Logs each citation into a per-citation file with frontmatter for Bases and Dataview",
+  "Extracts citation metadata from a highlighted URL",
+  "Parses pasted Perplexity, Google AI and Claude citations into canonical footnotes",
+  "Promotes and enriches citations into canonical source records with captured files"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Footnotes view",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only and requires Obsidian 1.13 or later; part of the Content Farm plugin suite (Image Gin, Perplexed, Metafetch, Stenographer, Filestarter Kit); release assets are cryptographically attested.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Obsidian in reader mode and other content tools reorder citations into integer sequence by order of appearance, which makes unique identifiers inside citation delimiters usable across tools.",
+ "primary": "footnotes",
+ "problem": "Numeric footnote citations get renumbered by Obsidian and other tools, and pasted research output arrives in inconsistent citation formats with no vault-wide record of each source.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "33b3bdceb34671ac41166c4026c755d20be61cae",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "formatted citations from URLs use Jina.ai Reader API",
+   "plugin": "Jina.ai Reader API",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Automatically creates citation files in a dedicated folder for Dataview/Bases queries",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Jina.ai API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Citation manager that converts numeric footnotes into stable hex IDs, logs sources into per-citation files, and parses pasted LLM citations.",
+ "tags": [
+  "citations",
+  "dataview",
+  "perplexity",
+  "claude",
+  "llm"
+ ],
+ "textHash": "e7f489e13e9c3f44dabfcd35791ac0ef7db97a72"
+}

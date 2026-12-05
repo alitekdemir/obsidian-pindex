@@ -1,0 +1,57 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "defer off-screen Mermaid diagram rendering",
+  "render diagrams on scroll or click",
+  "adjust pre-render margin",
+  "open diagrams in fullscreen lightbox",
+  "sanitize SVG for XSS protection"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.15 or higher; Live Preview does not participate in lazy loading; conflicts with other Mermaid-modifying plugins such as Mermaid Next and Beauty Diagram.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian renders all Mermaid diagrams synchronously when a note opens, freezing the UI for seconds on notes with many diagrams.",
+ "profiledAt": "2026-12-02",
+ "provider": "Nvidia",
+ "readmeHash": "50a81e48a7c3a03ec9db2f528afe640a6974e1ce",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "借鉴了社区插件 Beauty Diagram 和 Beautiful Mermaid Renderer",
+   "plugin": "Beauty Diagram",
+   "type": "inspired"
+  },
+  {
+   "evidence": "借鉴了社区插件 Beauty Diagram 和 Beautiful Mermaid Renderer",
+   "plugin": "Beautiful Mermaid Renderer",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Mermaid diagram lazy renderer that defers off-screen flowchart rendering until scroll or click, speeding up diagram-heavy notes.",
+ "tags": [
+  "svg",
+  "dark-mode",
+  "reading-view",
+  "code-blocks"
+ ],
+ "textHash": "19e890a93a74cf782c412b2afb636ece7f8917f5"
+}

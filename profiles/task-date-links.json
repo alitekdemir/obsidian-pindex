@@ -1,0 +1,73 @@
+{
+ "also": [
+  "tasks",
+  "dates"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add daily note links when a task is completed",
+  "Back-fill done dates with preview and undo",
+  "Link week and month notes for each date (Pro)",
+  "Configure date format, link text and daily note folder"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: core features free; Pro ($29 once or $9/month via GitHub Sponsors) adds extra date types, week/month notes, folder rules and whole-vault back-fill. Free back-fill caps at 5,000 notes and 20,000 changed lines. A background What's-new tab promotes other NoteMods plugins and Zovo Chat; no network requests occur until GitHub sign-in and there is no telemetry. Operations are not atomic.",
+ "intent": "improve",
+ "intentEvidence": "Tasks writes plain text, such as ✅ 2026-10-10. This plugin adds the link.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "The Tasks plugin writes plain-text done dates but no links, so a daily note's backlinks cannot show which tasks were finished that day.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "fc7de086396289c346e2ca0e5b998097e4cfb7be",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Tasks writes plain text, such as ✅ 2026-10-10. This plugin adds the link.",
+   "plugin": "Tasks",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Plugin that adds a daily note link to each completed task using its done date, so daily note backlinks list finished tasks.",
+ "tags": [
+  "auto-linking",
+  "daily-notes",
+  "tasks-plugin",
+  "backlinks",
+  "wikilinks",
+  "date-format"
+ ],
+ "textHash": "579673a341df3b74a1871a30257865def5ea290c"
+}

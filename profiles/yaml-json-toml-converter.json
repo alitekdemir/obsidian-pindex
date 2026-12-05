@@ -1,0 +1,68 @@
+{
+ "also": [
+  "json"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Convert selected YAML, JSON, or TOML data",
+  "Preview output and block lossy conversions",
+  "Report parse errors with source locations",
+  "Validate JSON against a local schema (Pro)",
+  "Convert chosen code blocks into new files (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a full-document format converter; it only replaces selected YAML, JSON, or TOML data.",
+ "extras": "Core features are free; Pro requires GitHub Sponsors ($9/month or $29 once) and GitHub sign-in. Limits: 1,000,000 characters, 100 nesting levels, 50 blocks per batch. Some platforms and failure cases are untested.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "formats",
+ "problem": "Obsidian notes often contain small YAML, JSON, or TOML snippets that need conversion without rewriting the whole document or losing data.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "443e16d70d8a20e4d91fb10177ef86fb687ae739",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sign in uses the GitHub device flow.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.13.4 or later",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors sponsorship of theluckystrike",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Selected-data converter that transforms YAML, JSON, or TOML with a preview and loss checks.",
+ "tags": [
+  "yaml",
+  "code-blocks"
+ ],
+ "textHash": "32469cc7900baae991b0bf4589de9a3edbe8dfb0"
+}

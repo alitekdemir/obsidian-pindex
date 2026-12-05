@@ -1,0 +1,83 @@
+{
+ "also": [
+  "automation"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run local LLM agent crews as fixed pipelines",
+  "Validate model output against versioned schemas",
+  "Snapshot notes for one-click undo",
+  "Log runs to run.md and state.json",
+  "Schedule recurring crew runs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only. Live token streaming needs CORS enabled on the LLM server; otherwise it falls back to non-streaming. Crews that move notes require Obsidian's 'Automatically update internal links' setting on. The pre-write preview (review: true) is not built yet, so writing crews must set review: false. Full getting-started and troubleshooting guides are hosted on external documentation pages.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Running local LLMs against a vault is risky because weak models can invent file paths and make uncontrolled writes.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "91c639b39c9e17808a81f1d4387a2ea8aab40cba",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "powered by a local LLM model (LM Studio or Ollama)",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "powered by a local LLM model (LM Studio or Ollama)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If the LLM Endpoint Manager plugin is installed, the endpoint (and its API key and model) comes from there",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "reviews backlog TaskNotes, proposes metadata corrections on soft fields only",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "LM Studio or Ollama serving an OpenAI-compatible API",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible hosted provider for fallback endpoints",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Orchestrator-led runner for local LLM agent crews that execute schema-validated pipelines on the vault with snapshot undo.",
+ "tags": [
+  "local-llm",
+  "lm-studio",
+  "ollama",
+  "ai-agents",
+  "openai-compatible"
+ ],
+ "textHash": "572a499b7af209b3f70d536bc0e8d6b7ec0ee09c"
+}

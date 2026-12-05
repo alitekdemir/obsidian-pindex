@@ -1,0 +1,50 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Load neighboring notes while scrolling",
+  "Follow file explorer sort order",
+  "Edit notes in place",
+  "Toggle task checkboxes while reading",
+  "Resolve on-disk edit conflicts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Relies on Obsidian internal (non-public) APIs for reading sort order, the embedded editor, and open behavior, so an Obsidian update could break it; includes a self-test and copyable diagnostic report. Mobile support is new in 1.1.0 with an iOS fast-scroll caveat. Custom sorting plugins are not supported; with Vim mode on, Esc is left to Vim. Makes no network requests and collects no telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "navigation",
+ "problem": "Obsidian opens one note per tab, so reading a sequence of ordered notes like daily notes or draft chapters means constant clicking between them.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "6cb0ac9390be141a5b6b28c6bce15969ecfff40e",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Continuous-scroll reader that loads neighboring notes in file explorer order as one page and lets you edit any note in place.",
+ "tags": [
+  "reading-view",
+  "scrolling",
+  "file-explorer",
+  "inline-editing",
+  "live-preview"
+ ],
+ "textHash": "baef276fbac46904dc1fa30d3c6e1f7633e46d01"
+}

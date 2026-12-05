@@ -1,0 +1,105 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse recipe cards and lists",
+  "Scale servings and check ingredients",
+  "Run step-by-step cooking mode with timers",
+  "Build shopping lists and meal plans",
+  "Import recipes from links or AI"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.11.4 or later. Core features are free and work offline; optional Claude, GitHub Actions, and own-AI providers are paid or quota-limited and only run on user action. Social media imports can break when platforms change and their terms forbid automated collection. Beta versions are distributed via BRAT. No telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "Obsidian has no built-in way to browse, scale, and cook recipe notes with servings calculations, cooking timers, and shopping lists.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "575e24d61a41017f5765a7fcf7805552266eceda",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "adjustable with the Style Settings plugin",
+   "plugin": "Style Settings",
+   "type": "integrates"
+  },
+  {
+   "evidence": "if the community plugin Obsidian Git is installed, Better Cooking runs its pull command",
+   "plugin": "Obsidian Git",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Beta testers install it with BRAT and get beta versions automatically",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude (Anthropic): sends the link or text to your own scheduled task through Anthropic's API",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GitHub: starts a workflow in your own repository through the GitHub API",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider key (Anthropic or OpenAI-compatible)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Anthropic account (Claude)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Claude API, GitHub Actions, or own AI provider",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Obsidian Git",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Style Settings",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Recipe manager for Obsidian: card overview, servings calculator, step-by-step cooking mode with timers, shopping list, meal plan, and link or AI import.",
+ "tags": [
+  "recipes",
+  "timer",
+  "offline",
+  "ics"
+ ],
+ "textHash": "e2caadac6c1664dab7d63a2c9b3d525a56da3c73"
+}

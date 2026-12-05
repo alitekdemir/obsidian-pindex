@@ -1,0 +1,74 @@
+{
+ "also": [
+  "markdown",
+  "export"
+ ],
+ "audience": [
+  "Magic: The Gathering players"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Create card and deck primer notes from templates",
+  "Render decklists, sideboards, hands, combos, shared cards, and game logs",
+  "Insert card text, art, images, and set symbols as Markdown",
+  "Export primers to Moxfield",
+  "Show card hover previews and convert mana symbols"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates",
+   "Command palette"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not only card notes; it also creates deck primers and renders decklists, sideboards, combos, opening hands, shared cards, and game logs.",
+ "extras": "Card images are linked from Scryfall and not downloaded; only card names, set codes, and collector numbers are sent, with no telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Obsidian has no built-in way to write and render Magic: The Gathering primers, decklists, and related study blocks.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "11c95d24a00e8824c295ee81e288ea54473939cd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Copy a primer and paste it in the deck's Primer tab on Moxfield",
+   "plugin": "Moxfield",
+   "type": "integrates"
+  },
+  {
+   "evidence": "card data and images come from Scryfall",
+   "plugin": "Scryfall",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Scryfall",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Moxfield",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Markdown-based study-note plugin for Magic: The Gathering cards and decks, with decklists, sideboards, combos, opening hands, and game logs.",
+ "tags": [
+  "hover-preview",
+  "command-palette",
+  "card-view",
+  "statistics"
+ ],
+ "textHash": "7df7b7d9ee17cef778fe549b7cea4cdd633f3f09"
+}

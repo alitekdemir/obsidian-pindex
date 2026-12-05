@@ -1,0 +1,75 @@
+{
+ "also": [
+  "visualization",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync biometrics from Google Health, Fitbit, and Apple Health",
+  "Render health dashboard charts and KPI cards",
+  "Log workouts and nutrition to daily notes",
+  "Calculate custom metrics with spreadsheet formulas",
+  "Ingest watched-folder health JSON files"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an Android Health Connect SDK client; the free plugin uses Google Health Cloud REST API and local JSON imports.",
+ "extras": "Core plugin is free and open-source (MIT); a planned Tier 2 Android APK adds on-device Health Connect SDK access and home-screen widgets.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Users cannot natively import sleep, HRV, workout, and nutrition data from Google Health, Fitbit, or Apple Health into Obsidian daily notes or visualize it as a dashboard.",
+ "profiledAt": "2026-12-04",
+ "provider": "Nvidia",
+ "readmeHash": "dff5ca6416ebc702e81647059eb92d86cf0c85ed",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connects directly to the Google Health v4 REST API",
+   "plugin": "Google Health API",
+   "type": "integrates"
+  },
+  {
+   "evidence": "optional Meta Bind button registration",
+   "plugin": "Meta Bind",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Google Cloud OAuth client credentials",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google Health",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Health dashboard plugin that syncs sleep, HRV, workouts, and nutrition from Google Health, Fitbit, and Apple Health into Obsidian daily notes with charts and KPI cards.",
+ "tags": [
+  "oauth",
+  "daily-notes",
+  "privacy",
+  "local-first",
+  "nutrition",
+  "fitness",
+  "svg"
+ ],
+ "textHash": "9a95c717e17e91cfea5723dd131700e935d192ba"
+}

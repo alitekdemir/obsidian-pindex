@@ -1,0 +1,76 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create book notes from a Hardcover library",
+  "Sync reading status, ratings, dates, and progress",
+  "Import and optionally publish reviews",
+  "Apply custom Markdown or Templater note layouts",
+  "Link existing notes via hardcover_url or hardcover_id"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.11.5 or later and an internet connection. References external guides (customization, measurement, connection options). One vault links to one Hardcover account; use separate vaults for multiple accounts. No telemetry; credentials stored in Obsidian secret storage. General book details are cached for seven days.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in reading tracker, so book notes fall out of date relative to an external reading service.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "3d45025435a32f6f7832bb73bc7e8589a3d96be3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Keep your existing Obsidian book notes in sync with Hardcover.",
+   "plugin": "Hardcover",
+   "type": "integrates"
+  },
+  {
+   "evidence": "use your own Markdown template or an optional Templater template",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Hardcover",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Hardcover personal API token",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sync tool that pulls a Hardcover reading library into Obsidian, creating and updating book notes with status, ratings, progress, and reviews.",
+ "tags": [
+  "reading-tracker",
+  "reading",
+  "ebooks",
+  "cover-art",
+  "yaml",
+  "oauth"
+ ],
+ "textHash": "39f021a73038df56edda040830ca0d36539a09a4"
+}

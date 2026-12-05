@@ -1,0 +1,98 @@
+{
+ "also": [
+  "search",
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with cloud and local LLMs",
+  "Index vault for semantic search and RAG",
+  "Edit notes with inline AI actions and diff review",
+  "Run CLI agents and autonomous MCP workflows",
+  "Compare models and batch-process notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Canvas",
+   "Graph view",
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: core AI features are free with your own API keys or local LLMs; a one-time Pro license unlocks full-vault batch processing, 4-model comparison, and long-form voice. Local LLMs, CLI agents, MCP server, shell, local embeddings, and local Whisper are desktop-only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian lacks built-in AI chat, semantic search, and agent workflows, forcing users to combine separate tools for AI help and vault automation.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "6aa9f5d114f5c6ffd4f576313319aedf92c5cc05",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Run Claude Code, Antigravity, OpenCode, or Codex inside Obsidian",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Local (Desktop): Ollama, LM Studio, and local OpenAI-compatible servers",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "expose your vault to external AI apps like Claude Desktop and Cursor",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "expose your vault to external AI apps like Claude Desktop and Cursor",
+   "plugin": "Cursor",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Cloud AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code, Antigravity, OpenCode, or Codex",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Lumina Pro license",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "All-in-one AI assistant that adds multi-LLM chat, local RAG, inline editing, CLI agents, and MCP automation to Obsidian.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "rag",
+  "semantic-search",
+  "mcp",
+  "ai-agents",
+  "cli",
+  "local-llm"
+ ],
+ "textHash": "e2f80035f11ee7437e458af11a5d109b3b780131"
+}

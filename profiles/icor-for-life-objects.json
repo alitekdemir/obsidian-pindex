@@ -1,0 +1,65 @@
+{
+ "also": [
+  "templating",
+  "links"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create a typed note from its template with only the schema-required fields",
+  "Autocomplete @-mentions and typed links while writing",
+  "Edit properties through searchable option and link pickers",
+  "Change a note's type, moving it to that type's folder",
+  "List incoming and outgoing connections in a panel"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates",
+   "Properties view",
+   "Backlinks",
+   "Daily notes",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a graphics or 3D object tool; \"objects\" here are typed notes defined in a schema file.",
+ "extras": "Part of the ICOR for Life suite and built for the ICOR for Life vault (myicor.com); works without _System/schema.json using a built-in schema. Makes no network connection. By default it also moves stray files into type folders and copies AI skill files, both switchable in settings.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "properties",
+ "problem": "Notes in a vault have no enforced type, so templates, fields and links drift, and it is hard to see what a note connects to.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "959e612e0f77ec1ea19201f9df471b8bb4413e36",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A Habit shows its rhythm, its streak and the last day it was done, from the Planner's log.",
+   "plugin": "ICOR Planner",
+   "type": "integrates"
+  },
+  {
+   "evidence": "INKLINE's picker row, as in every Objects picker",
+   "plugin": "INKLINE",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Schema-driven system that creates typed notes from templates, links only to notes of the right type, and shows what each note connects to.",
+ "tags": [
+  "wikilinks",
+  "yaml",
+  "daily-notes",
+  "natural-language-dates",
+  "auto-linking"
+ ],
+ "textHash": "0f7d9120c91acebee9862bb6602f65d4f4698c8b"
+}

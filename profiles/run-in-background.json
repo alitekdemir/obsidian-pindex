@@ -1,0 +1,63 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Hide vault windows to the macOS menu bar or system tray",
+  "Keep vaults and Obsidian Sync running after window close or Quit",
+  "Restore hidden vaults from the Dock, taskbar, or tray menu",
+  "Customize tray icons and per-vault badges",
+  "Launch Obsidian at login, optionally hidden"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a background task or command runner; it only hides Obsidian's own vault windows in the menu bar or tray.",
+ "extras": "Desktop-only and requires Obsidian 1.7.2 or newer. Not yet in the community store: install via BRAT or manually from a GitHub release. Makes no internet requests; on sandboxed Linux packages it asks the XDG Background Portal for background and login-startup permission. Imports compatible settings from the original Tray plugin on first launch. The settings tab includes static links to the author's other tools, with no telemetry.",
+ "intent": "alternative",
+ "intentEvidence": "Run in Background is a maintained fork of dragonwocky/obsidian-tray, originally created by dragonwocky.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Closing a vault window ends the Obsidian process, so Obsidian Sync stops processing changes until Obsidian is started again.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "82fb1aa06459cf5a74461eb710371d0438d7823b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Run in Background is a maintained fork of dragonwocky/obsidian-tray, originally created by dragonwocky.",
+   "plugin": "dragonwocky/obsidian-tray",
+   "type": "fork"
+  },
+  {
+   "evidence": "Let Obsidian Sync continue working while vault windows are hidden.",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian Sync",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Desktop-only plugin that hides Obsidian windows in the macOS menu bar or system tray so vaults and Obsidian Sync keep running.",
+ "tags": [
+  "obsidian-sync",
+  "system-tray",
+  "macos",
+  "linux"
+ ],
+ "textHash": "70341783a21eecc32eba06cc290b7d8048d7b9a2"
+}

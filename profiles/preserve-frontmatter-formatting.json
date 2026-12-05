@@ -1,0 +1,62 @@
+{
+ "also": [
+  "formatting"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Rewrite only the changed property",
+  "Keep comments, quotes and blank lines",
+  "Keep indentation and inline lists",
+  "Skip writes when nothing changes",
+  "Patch processFrontMatter to cover other plugins"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No settings; enabling the plugin is the switch. Falls back to Obsidian's own rewrite for changes it cannot splice faithfully, such as YAML anchors and aliases. Replaces processFrontMatter rather than wrapping it, so a plugin that patched it before this one loaded is not called for Markdown files. Comment handling is not perfectly stable per the yaml library. Available in the official Community Plugins repository; beta releases install via BRAT.",
+ "intent": "improve",
+ "intentEvidence": "With this plugin enabled, a property change rewrites only the property that changed",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "properties",
+ "problem": "When any plugin edits a property, Obsidian rewrites the whole front matter block, dropping comments, quotes and blank lines and expanding inline lists.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "d6fd826c1e3883d0b475f030227e2c3f33adf543",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same goal as yaml-comments; adds: inline comments, quotes, blank lines, indentation and inline lists",
+   "plugin": "yaml-comments",
+   "type": "alternative"
+  },
+  {
+   "evidence": "switches that copy's formatting-preserving mode on for as long as it is enabled",
+   "plugin": "@mnaoumov/obsidian-lib",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Front matter preserver that keeps comments, quotes, blank lines, indentation and inline lists intact when any plugin edits a property.",
+ "tags": [
+  "yaml"
+ ],
+ "textHash": "5591d87142e68363acfcb4e58b191450074c1232"
+}

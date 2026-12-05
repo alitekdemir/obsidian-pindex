@@ -1,0 +1,71 @@
+{
+ "also": [
+  "git"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files to and from a private GitHub repository",
+  "Resolve three-way conflicts using file sizes, line counts and timestamps",
+  "Skip unmodified files through delta hashing of metadata timestamps",
+  "Transfer images, audio and video byte for byte",
+  "Report sync state in the status bar and a sync log"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a local Git client; it talks to GitHub's REST API directly and never runs Git on your machine.",
+ "extras": "Setup instructions, authentication modes and troubleshooting are in a separate USAGE.md; the token is kept in browser localStorage, files over 25 MB are skipped, and a custom API base URL is supported for GitHub Enterprise.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Keeping one vault consistent across desktop, iOS and Android without installing Git or setting up a separate sync service.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "c0330279b184ec8d025195ba8881a08bb220be8a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Upload, download, and commit vault files to a private GitHub repository",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "No local Git installation required.",
+   "plugin": "Git",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub Personal Access Token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Syncs a vault across desktop and mobile devices through a private GitHub repository using the GitHub REST API, with no local Git.",
+ "tags": [
+  "github",
+  "conflict-resolution",
+  "rest-api",
+  "ios",
+  "android"
+ ],
+ "textHash": "da6c3e508a9b898e7cfb5c8841e78aaa670c39a7"
+}

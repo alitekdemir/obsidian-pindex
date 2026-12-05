@@ -1,0 +1,68 @@
+{
+ "also": [
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Preview the CherryTree node tree and import warnings",
+  "Convert nodes into nested Markdown notes and folders",
+  "Convert node links to wikilinks and web links to Markdown links",
+  "Save embedded PNG images into the attachments folder",
+  "Add Pro frontmatter tags, creation dates, parent index notes and subtree selection"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: core import is free and local; Pro features need a GitHub Sponsors payment and a GitHub sign-in, after which the plugin queries GitHub for sponsorship status and can work offline for 14 days. The destination folder must not already exist, and a failed write can leave partial output. After updates the plugin opens a background What's new tab that suggests other NoteMods plugins and Zovo Chat.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "CherryTree keeps a whole document in one XML file, so its node tree, links and images cannot be used as separate notes inside an Obsidian vault.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "831cfef619843b3c06f34d077173850dc4f96140",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Move an unencrypted CherryTree XML document into an Obsidian vault.",
+   "plugin": "CherryTree",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "CherryTree",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "NoteMods Pro (GitHub Sponsors)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Importer that turns an unencrypted CherryTree XML (.ctd) document into nested Markdown notes with folders, links, tables, code and PNG images.",
+ "tags": [
+  "xml",
+  "migration",
+  "png",
+  "wikilinks"
+ ],
+ "textHash": "14f892bfeb2bd2bf362933a70174fe9d808a8876"
+}
