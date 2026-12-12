@@ -1,0 +1,64 @@
+{
+ "also": [
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Display iCloud calendars in month view",
+  "Display events in agenda view",
+  "Expand recurring events via CalDAV",
+  "Toggle per-calendar visibility",
+  "Show event details, locations, and links"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Password is stored through Obsidian SecretStorage; only the secret name is saved in data.json, and two-factor authentication must be enabled.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to view iCloud calendar events inside the vault.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "5067f1d5aab52d7bcc6614ad26e9402f99e7c9a8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It connects directly from Obsidian to Apple's CalDAV service; there is no intermediary service.",
+   "plugin": "iCloud Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Apple Account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "App-specific password",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Read-only iCloud Calendar viewer that displays CalDAV calendars in month or agenda views.",
+ "tags": [
+  "icloud",
+  "caldav",
+  "agenda",
+  "recurring-events",
+  "read-only"
+ ],
+ "textHash": "b1e1fe33b0450dda0ba124d2d4fa4577924261f8"
+}

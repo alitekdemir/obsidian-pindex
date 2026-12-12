@@ -1,0 +1,68 @@
+{
+ "also": [
+  "integrations",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse book notes as cover cards or a sortable table",
+  "Search, filter, and sort book notes",
+  "Fetch covers and metadata from WeRead and Douban",
+  "Create and complete book notes from a fixed template",
+  "Chart reading activity and preferences"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Templates",
+   "Page preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Metadata uses undocumented WeRead/Douban endpoints that may change or rate-limit; covers are remote by default; reading stats cannot reconstruct past activity.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Book notes in a vault lack a visual shelf and consistent cover and metadata fields.",
+ "profiledAt": "2026-12-01",
+ "provider": "Baidu",
+ "readmeHash": "18683ffd3e2dff5a538badc69d988d2e6d3e7b9b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Search WeRead by title and write the cover, author, publisher, description and rating into the note with one click.",
+   "plugin": "WeRead",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Optionally enrich the note from Douban with ISBN, page count, publication year and publisher.",
+   "plugin": "Douban",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.8.7 or newer",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Book-note shelf browser that shows covers, fetches WeRead/Douban metadata, creates templated notes, and charts reading activity.",
+ "tags": [
+  "cover-art",
+  "reading-tracker",
+  "heatmap",
+  "statistics"
+ ],
+ "textHash": "965cc6e53dd3cd30a16a15de8c3ef90dd3137d24"
+}

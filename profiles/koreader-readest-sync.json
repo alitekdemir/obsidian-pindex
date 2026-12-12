@@ -1,0 +1,76 @@
+{
+ "also": [
+  "import",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync selected Readest books and highlights",
+  "Write highlights to Markdown notes",
+  "Download book covers into the vault",
+  "Show reading statistics charts and heatmap",
+  "Merge Readest and Crosspoint highlights"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "No telemetry or analytics; session tokens are stored in Obsidian SecretStorage and vault notes are not sent to any service.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Readest books, highlights, and reading statistics are stored outside Obsidian and are not available as local notes.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "6c484c643b0fab4eee77739d8e38ecd5242b9479",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync selected Readest books and highlights into Obsidian, and view reading statistics from Readest and Crosspoint.",
+   "plugin": "Readest",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Three note sources: Readest, KOReader via Crosspoint, or merged results deduplicated by highlight text.",
+   "plugin": "KOReader",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A Crosspoint Sync account is optional and only needed if you choose Crosspoint or the combined statistics source.",
+   "plugin": "Crosspoint Sync",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Readest account",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Crosspoint Sync account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Sync plugin that imports selected Readest books and highlights into Obsidian notes and shows reading statistics from Readest and Crosspoint.",
+ "tags": [
+  "highlights",
+  "reading-tracker",
+  "statistics",
+  "heatmap",
+  "ebooks",
+  "one-way-sync"
+ ],
+ "textHash": "3277487713bdc0eb385fc983459774a617d3afd9"
+}

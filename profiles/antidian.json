@@ -1,0 +1,73 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with notes in sidebar",
+  "Review inline diff edits",
+  "Undo and redo agent changes",
+  "Run slash commands and skills",
+  "Connect MCP tool servers"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates",
+   "Slash commands"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Obsidian 1.7.2+); does not run on mobile. Sends prompts and notes read by the agent to Google through agy, with no telemetry of its own.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to chat with an AI agent that can read and edit vault notes with review and undo.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "0a5e57addd2d6f0e9cd9a26e4ee7a061c8931b75",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Antidian runs Google's official Antigravity CLI (agy) in the background.",
+   "plugin": "Antigravity CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Companion plugins such as Excalidraw MCP connect on their own",
+   "plugin": "Excalidraw MCP",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Antigravity CLI (agy)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "AI chat harness that connects Google's Antigravity agent to Obsidian notes for reviewable reading and editing.",
+ "tags": [
+  "antigravity",
+  "ai-chat",
+  "ai-agents",
+  "mcp",
+  "llm"
+ ],
+ "textHash": "96483471904dfde2d9ee61d2a9d3e40733858b75"
+}

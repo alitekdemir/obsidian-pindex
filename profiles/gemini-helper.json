@@ -1,0 +1,100 @@
+{
+ "also": [
+  "automation",
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with Google Gemini",
+  "Automate multi-step workflows",
+  "Search vault using RAG",
+  "Read and edit notes via AI tools",
+  "Connect MCP servers and agent skills"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Slash commands"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free plugin; Gemini API usage may incur charges, paid key required for image generation. Google Search grounding disables automatic chat saving. Encrypted files cannot be recovered if password is forgotten.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in Gemini chat, workflow automation, or semantic vault search.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "06dd546f4a4085f800ddfb34a28187f396ae49f6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Supply Gemini models, Chat, Base generation, text rewriting, and Workflow execution to the separate Dashboard Hub plugin",
+   "plugin": "Dashboard Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Use Gemini Helper's configured text models in shared multi-model conversations provided by Discussion Hub",
+   "plugin": "Discussion Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install speech-popup and a microphone button appears above the send button",
+   "plugin": "speech-popup",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Google Gemini API key",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Tavily API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Brave Search API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "speech-popup",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Dashboard Hub",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Discussion Hub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Gemini-powered AI assistant with chat, workflow automation, RAG search, MCP tools, and vault operations.",
+ "tags": [
+  "gemini",
+  "ai-chat",
+  "rag",
+  "mcp",
+  "semantic-search",
+  "agent-skills",
+  "web-search"
+ ],
+ "textHash": "20a2b266171b988dc2329dedfe8e9400215f476a"
+}

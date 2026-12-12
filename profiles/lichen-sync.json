@@ -1,0 +1,63 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add a wiki and map it to a vault folder",
+  "Pull wiki changes into Markdown files",
+  "Send local edits back to lichen.wiki",
+  "Sign in with a Bluesky or atproto handle",
+  "Keep conflicting versions in a conflicts folder"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a device-to-device vault sync service; it syncs notes with lichen.wiki wikis.",
+ "extras": "Public wikis sync without an account; the plugin collects no telemetry and lists every network endpoint it contacts. A companion CLI (lichen, in packages/cli) syncs a folder on disk with a wiki for scripts and agents.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Editing a Lichen wiki means working in the browser, with no way to keep its notes as local Markdown files inside a vault.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "17748b9dd5813d4677771189bd62813cc116dfd4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "a sync brings lichen.wiki's changes into your files and sends your edits back",
+   "plugin": "lichen.wiki",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "lichen.wiki",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Bluesky or atproto handle",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Two-way sync between lichen.wiki wikis and vault folders, storing each wiki note as a Markdown file named after its title.",
+ "tags": [
+  "bluesky",
+  "wiki",
+  "two-way-sync",
+  "conflict-resolution"
+ ],
+ "textHash": "a669413aacb60ec58a57e712d00ae6d9f2182912"
+}

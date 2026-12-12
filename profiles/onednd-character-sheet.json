@@ -1,0 +1,121 @@
+{
+ "also": [],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Render interactive D&D 2024 character sheets",
+  "Create characters with wizard or beginner quick-start",
+  "Import and refresh characters from D&D Beyond",
+  "Export character sheets to PDF",
+  "Track spells, inventory, actions and class resources"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Public release is limited to SRD content with 9 species, 12 classes and 339 spells; Meta Bind's JavaScript option must be enabled and Readable line length turned off or the sheet renders incompletely.",
+ "intent": "alternative",
+ "intentEvidence": "Built to replace Dataview-based character sheets",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "The author built it to replace Dataview-based character sheets that re-render slowly on every metadata change.",
+ "primary": "ttrpg",
+ "problem": "Dataview-based character sheets re-render on every metadata change, forcing a multi-second refresh when editing a single field.",
+ "profiledAt": "2026-12-10",
+ "provider": "Google",
+ "readmeHash": "e570c3f140415007dfa44c9c5364c43ed7cd796b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Built to replace Dataview-based character sheets",
+   "plugin": "Dataview",
+   "type": "replaces"
+  },
+  {
+   "evidence": "works through a hidden Meta Bind button on each tab",
+   "plugin": "Meta Bind",
+   "type": "integrates"
+  },
+  {
+   "evidence": "runs a small JavaScript snippet via JS Engine",
+   "plugin": "JS Engine",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Dice Roller (clickable roll buttons on Hit/Damage and Spell Attack/Save numbers",
+   "plugin": "Dice Roller",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Iconize, formerly Icon Folder (assigns an icon to every new character note",
+   "plugin": "Iconize",
+   "type": "integrates"
+  },
+  {
+   "evidence": "D&D Beyond character importer (Settings tab)",
+   "plugin": "D&D Beyond",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If the Atlas VTT plugin is installed, every character gets a hidden statblock copy",
+   "plugin": "Atlas VTT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "formatted for the Fantasy Statblocks plugin convention this vault's Monster tooling expects",
+   "plugin": "Fantasy Statblocks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Roll for Initiative shows this card in its statblock pane when you click a player character",
+   "plugin": "Roll for Initiative",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The compact template is based on the 5E (2024) character template from DnD Beyond Importer for Atlas by young-george (MIT).",
+   "plugin": "DnD Beyond Importer for Atlas",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Meta Bind",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "JS Engine",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Dice Roller",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Iconize",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Atlas VTT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Dungeons & Dragons 2024 character sheet that renders and manages automated sheets in Markdown notes.",
+ "tags": [
+  "dnd-5e",
+  "character-sheet"
+ ],
+ "textHash": "cbebe6577ba0126b38c52d87a8ff4cd3d94a567f"
+}

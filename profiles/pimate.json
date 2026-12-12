@@ -1,0 +1,93 @@
+{
+ "also": [
+  "integrations",
+  "code"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run Pi, Antigravity, or DSH agents in a side pane",
+  "Inspect and edit vault files via read, write, edit, grep, find, bash tools",
+  "Review color-coded inline diffs before applying",
+  "Branch sessions from earlier turns",
+  "Attach notes, folders, PDFs, and images as context"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only plugin that launches local agent CLIs (pi, agy, dsh) as child processes with no plugin-side cloud intermediary; DSH uses a loopback Web bridge and its own permission policy; GPL-3.0; UI in English or Simplified Chinese; installed via BRAT or manual release.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Standard chatbots only complete text; Obsidian lacks an agent that inspects vault files, runs tools, and keeps multi-turn task state.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "d8c810a1bc7e99713cd1ff6ae8c3f85679848ac8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Pi Coding Agent (pi) (Default): Full multi-provider support",
+   "plugin": "Pi Coding Agent",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Antigravity CLI (agy): Google's autonomous agent CLI.",
+   "plugin": "Google Antigravity CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "DeepSeek Harness (dsh): Connects to the local DSH CLI",
+   "plugin": "DeepSeek Harness",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Pi Coding Agent CLI (Node.js 18+)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google Antigravity CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "DeepSeek Harness CLI",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Model provider API key for Pi",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Google account for Antigravity OAuth",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Local AI agent that embeds Pi Coding Agent, Antigravity CLI, or DeepSeek Harness to inspect vault files, run tools, and review inline diffs.",
+ "tags": [
+  "ai-agents",
+  "antigravity",
+  "deepseek",
+  "gemini",
+  "claude",
+  "cli"
+ ],
+ "textHash": "a2f0833ef91f381910842cd306fe8fa588036fc0"
+}

@@ -1,0 +1,79 @@
+{
+ "also": [
+  "charts",
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Logs sets for strength, calisthenics, cardio and vitals",
+  "Schedules routines onto weekdays in a plan",
+  "Runs a daily workout with progression ladders",
+  "Charts progress and personal records from logged sets",
+  "Guides a timed cool-down with spoken cues"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Makes no network requests; Garmin activities and wellness figures are read from notes written by a separate script. Installable via BRAT until it is listed in the community directory. No support is promised.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "Workout logs kept outside Obsidian cannot be queried with the rest of the vault, and hand-written session notes give no targets, timers or charts.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "8e4305675c4463247d71d3bbf61ef5a6f37b37a6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Settings as pages, as in the Planner",
+   "plugin": "Planner",
+   "type": "inspired"
+  },
+  {
+   "evidence": "a missed-session backlog shared with the sibling Brewin plugins",
+   "plugin": "Brewin Habits",
+   "type": "integrates"
+  },
+  {
+   "evidence": "stays queryable by Dataview and readable without the plugin",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "are read alongside logged sessions, so the dashboard shows both",
+   "plugin": "Garmin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Garmin sync script",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Training tracker that keeps plans, routines, exercises and logged sets as notes, with a rest timer, progression ladders and progress charts.",
+ "tags": [
+  "fitness",
+  "streaks",
+  "statistics",
+  "dataview",
+  "dashboard",
+  "habit-tracking"
+ ],
+ "textHash": "e08c492a12feeb48878d3edcd0c66bd4268c22c4"
+}

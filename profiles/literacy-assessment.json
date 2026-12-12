@@ -1,0 +1,77 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "teachers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Organize projects, actions, and steps",
+  "Link materials to steps",
+  "Run AI transcription, OCR, and image descriptions",
+  "Generate action process records",
+  "Generate project, student, and term reports"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only (Obsidian 1.13.0+); detailed Chinese manual is external; organization server is a separate self-hosted deployment; back up vault before upgrading because v2.1.1 renames data folders.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "Teachers in project-based literacy learning have no structured way in Obsidian to collect classroom materials, organize evidence with AI, and produce parent-facing and internal growth reports.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "cf021289235edc41aa34f588eeb2b939939b6898",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "One DeepSeek API key is used for text, vision, OCR, and short-audio transcription.",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GetNote OpenAPI is optional and is used only for recorder/audio import.",
+   "plugin": "GetNote",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "DeepSeek API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "GetNote API Key and Client ID",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "organization server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Local-first workbench for literacy teaching that organizes project materials, uses AI to process evidence, and generates action and growth reports.",
+ "tags": [
+  "deepseek",
+  "api-key",
+  "transcription",
+  "vision-models",
+  "local-first",
+  "chinese"
+ ],
+ "textHash": "35964941f23647095ff59734171d4ff07cd50eb0"
+}

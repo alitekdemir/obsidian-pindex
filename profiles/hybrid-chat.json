@@ -1,0 +1,78 @@
+{
+ "also": [
+  "integrations",
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Query OHS MCP endpoints across vaults",
+  "Merge and rank retrieved notes",
+  "Generate cited answers with an OpenAI-compatible provider",
+  "Open citations at matching passages",
+  "Copy chats and source lists as Markdown"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only on Obsidian 1.13+; stores sessions and retrieved source text in plugin data.json, which may sync with vault configuration.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian offers no built-in way to ask questions across multiple vaults using existing Hybrid Search indexes and a chosen chat provider.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "4d393d7b5947287ff0b39fba1edb16c9d5850bab",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "provides federated, provider-neutral RAG chat over existing Obsidian Hybrid Search (OHS) services.",
+   "plugin": "Obsidian Hybrid Search (OHS)",
+   "type": "integrates"
+  },
+  {
+   "evidence": "for example a local LM Studio server",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Obsidian Hybrid Search (OHS)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible chat provider",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible provider API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Federated RAG chat client that queries multiple Obsidian Hybrid Search MCP endpoints and an OpenAI-compatible provider to answer questions with citations.",
+ "tags": [
+  "rag",
+  "mcp",
+  "llm",
+  "openai-compatible",
+  "semantic-search",
+  "lm-studio"
+ ],
+ "textHash": "9064357eda39ebf605ed3d7cf4b877b65fd83f91"
+}

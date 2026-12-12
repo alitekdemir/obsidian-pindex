@@ -1,0 +1,78 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Encrypt selected text inline",
+  "Encrypt entire notes",
+  "Decrypt GPG-encrypted text",
+  "Sign text when encrypting",
+  "Choose native GPG or OpenPGP.js backend"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "CLI mode is desktop-only; openpgpjs mode works on desktop and mobile but stores the private key in data.json (protected by its own passphrase) and does not support GnuPG post-quantum subkeys. Keychain passphrase storage requires Obsidian 1.11.4 or later. The GPG executable path is saved per device, not in data.json.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian stores notes as plain Markdown with no built-in encryption, so sensitive text cannot be protected.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "afe9360803d2fbab2a1a8102489174156f062cfd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "encryption is delegated to the native GPG executable installed on your system",
+   "plugin": "GPG",
+   "type": "integrates"
+  },
+  {
+   "evidence": "encryption is performed in-app by OpenPGP.js",
+   "plugin": "OpenPGP.js",
+   "type": "integrates"
+  },
+  {
+   "evidence": "security keys such as YubiKey",
+   "plugin": "YubiKey",
+   "type": "integrates"
+  },
+  {
+   "evidence": "- obsidian-inline-encrypter",
+   "plugin": "obsidian-inline-encrypter",
+   "type": "inspired"
+  },
+  {
+   "evidence": "- obsidian-gpgCrypt",
+   "plugin": "obsidian-gpgCrypt",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GPG (GnuPG)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "GPG encryption plugin that encrypts selected text or whole notes and decrypts them, using native GPG or the OpenPGP.js library.",
+ "tags": [
+  "encryption",
+  "secret-storage",
+  "password-protection",
+  "privacy"
+ ],
+ "textHash": "157b593521e28f3053f415f884acada00c4110b9"
+}

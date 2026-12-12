@@ -1,0 +1,65 @@
+{
+ "also": [
+  "integrations",
+  "collaboration"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "stub",
+ "capabilities": [
+  "Roll shared dice for the group",
+  "Run Rest actions on Statblock Forge characters",
+  "Host a session over LAN",
+  "Run online sessions via a Supabase project"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not just a dice roller; it also runs group Rests and hosts LAN or online sessions.",
+ "extras": "README is a title, one description line, and a pointer to Release Notes 0.3.0; usage details are not in the README. Online play needs the GM's own Supabase project (BYOS), while LAN hosting does not.",
+ "intent": "improve",
+ "intentEvidence": "Independent shared dice and Rest plugin for Statblock Forge characters",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Statblock Forge characters have no built-in way for a group to roll dice together and take Rests in either local or online play.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "1701624d5181ae873012582157431efc2c767e7e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Independent shared dice and Rest plugin for Statblock Forge characters",
+   "plugin": "Statblock Forge",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Statblock Forge",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Supabase (BYOS project)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 2,
+  "focus": 4
+ },
+ "summary": "Shared dice and Rest plugin for Statblock Forge characters, hosting sessions over LAN or online through the GM's Supabase project.",
+ "tags": [
+  "dice-roller",
+  "statblocks",
+  "supabase",
+  "self-hosted"
+ ],
+ "textHash": "b0ae0f179f07be62c17c2fe68039d34b7f8c1a52"
+}

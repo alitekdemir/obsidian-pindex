@@ -1,0 +1,74 @@
+{
+ "also": [
+  "dates"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Build timelines from dated notes",
+  "Explore dated notes and historical spans",
+  "Save selected timeline output",
+  "Parse dates and inclusive end dates",
+  "Discover tags"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Account and billing use Constance v2; new purchases use Paddle and USD. Error reports go to Datadog, while a local diagnostic buffer is separate. Requires Obsidian 1.5.0 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Dated notes are hard to view as a chronological timeline inside Obsidian.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "0468bb3c896d57e59632f92709a1f6cac3303e5b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Authentication, current offers, free allowance, purchased balance and payment confirmation use the Constance v2 service",
+   "plugin": "Constance",
+   "type": "integrates"
+  },
+  {
+   "evidence": "New purchases use Paddle and USD.",
+   "plugin": "Paddle",
+   "type": "integrates"
+  },
+  {
+   "evidence": "automatic startup and plugin error reports sent to Datadog",
+   "plugin": "Datadog",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Constance",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Paddle",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Plugin that builds interactive timelines from dated notes and saves the selected timeline output.",
+ "tags": [
+  "timeline",
+  "date-format",
+  "local-first",
+  "privacy",
+  "freemium"
+ ],
+ "textHash": "99e19876553624a0cdb297a80d3c7188c9dfb79b"
+}

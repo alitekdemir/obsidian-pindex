@@ -1,0 +1,80 @@
+{
+ "also": [
+  "ttrpg",
+  "import"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Import public D&D Beyond characters",
+  "Create Atlas VTT statblock notes",
+  "Sync imported characters with D&D Beyond",
+  "Embed D&D Beyond character sheet page",
+  "Include feature, trait, and spell descriptions"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Uses an unofficial D&D Beyond internal endpoint that is not officially documented or supported and could change or break without warning; plugin is read-only and only fetches public sheets.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Public D&D Beyond character sheets cannot be used directly as Atlas VTT statblocks in Obsidian without manual copying.",
+ "profiledAt": "2026-12-10",
+ "provider": "Meta",
+ "readmeHash": "772efb35661237a458b9a7423ebc7f5e7104d5fd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Import any public D&D Beyond character sheet into Obsidian as a ready to use statblock for Atlas VTT.",
+   "plugin": "D&D Beyond",
+   "type": "integrates"
+  },
+  {
+   "evidence": "This template is used to render the imported character sheet in Atlas VTT.",
+   "plugin": "Atlas VTT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The importer makes use of this plugin to default to 'Reader' view, showing the embedded D&D Beyond page.",
+   "plugin": "Force note view mode plugin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "D&D Beyond",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Atlas VTT",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Force note view mode plugin",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Importer that fetches public D&D Beyond characters and creates Atlas VTT statblock notes in Obsidian.",
+ "tags": [
+  "dnd-5e",
+  "character-sheet",
+  "statblocks"
+ ],
+ "textHash": "fb768195fd49a8d2f33a4354f632f3c85ea55106"
+}

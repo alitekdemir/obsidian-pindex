@@ -1,0 +1,78 @@
+{
+ "also": [],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Roll initiative for creatures and players",
+  "Advance turns and count rounds",
+  "Track HP, AC and conditions per combatant",
+  "Read stats from Fantasy Statblocks creature notes",
+  "Fire workspace events for other plugins"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Shows one static ad inside the tracker (the Players button), which can be turned off in settings; the plugin uses no network and collects nothing. A browser demo runs the plugin code over a sample note.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted the whole fight to live as plain text in the note so it syncs, survives restarts and still reads fine if the plugin is uninstalled.",
+ "primary": "ttrpg",
+ "problem": "Running a fight in Obsidian means juggling turn order, hit points and conditions by hand or in a separate app.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "163db060514c4723fa6797f6a9d411a51a5118b7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Quick Initiative reads the frontmatter that Fantasy Statblocks uses",
+   "plugin": "Fantasy Statblocks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With it installed, fights log themselves: when they start, each round, every hit",
+   "plugin": "Session Log",
+   "type": "integrates"
+  },
+  {
+   "evidence": "plan fights against the 5E XP budget, then start them in Quick Initiative",
+   "plugin": "Encounter Builder",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With DM Screen installed, the Players button in the tracker starts sharing",
+   "plugin": "DM Screen",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Fantasy Statblocks",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "DM Screen",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Initiative tracker that keeps a whole combat as plain text in a note, rolling initiative, advancing turns and tracking HP, AC and conditions.",
+ "tags": [
+  "initiative-tracker",
+  "dnd-5e",
+  "statblocks",
+  "dice-roller"
+ ],
+ "textHash": "3c3a48bd76eb8e7629f436e36480199c0a0497ed"
+}

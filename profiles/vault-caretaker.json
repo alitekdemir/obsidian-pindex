@@ -1,0 +1,85 @@
+{
+ "also": [
+  "properties",
+  "syntax"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Detect broken links and frontmatter errors live",
+  "Auto-repair heading and block reference moves",
+  "List vault problems in one view",
+  "Apply quick fixes and Fix all unambiguous",
+  "Check paths, attachments, HTML, plugins, and web addresses"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Outgoing links",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general vault maintenance tool; it only checks links, frontmatter, paths, attachments, and syntax.",
+ "extras": "Documentation is an interactive demo vault; settings import from Vault Problems and Consistent Attachments and Links.",
+ "intent": "alternative",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Broken links, unparseable frontmatter, and broken heading or block references go unnoticed until a user manually scans for them, and Obsidian offers no built-in quick fixes.",
+ "profiledAt": "2026-12-08",
+ "provider": "Nvidia",
+ "readmeHash": "aa8dd70a9db8e86574d3c6f721fe944ee44532c5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Consistent Attachments and Links",
+   "type": "alternative"
+  },
+  {
+   "evidence": null,
+   "plugin": "Broken Heading Links",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal as Link Doctor; adds the change that caused each break",
+   "plugin": "Link Doctor",
+   "type": "alternative"
+  },
+  {
+   "evidence": "With Advanced Metadata Cache installed, HTML tags that Obsidian's sanitizer changes or removes are listed too",
+   "plugin": "Advanced Metadata Cache",
+   "type": "integrates"
+  },
+  {
+   "evidence": "install the latest beta with BRAT",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Advanced Metadata Cache",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Link and frontmatter health monitor that detects broken links and syntax errors live, auto-repairs unambiguous breaks, and lists all vault problems with quick fixes.",
+ "tags": [
+  "broken-links",
+  "frontmatter",
+  "wikilinks",
+  "yaml",
+  "block-references",
+  "embeds"
+ ],
+ "textHash": "7e54aa86ab76d2500eabb594fdff9ace58545611"
+}

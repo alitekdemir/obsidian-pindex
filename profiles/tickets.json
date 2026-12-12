@@ -1,0 +1,75 @@
+{
+ "also": [
+  "project-management",
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Create tickets from selected text or checklist items",
+  "Convert existing notes into ticket files",
+  "Sync checkboxes with ticket status",
+  "List ready, in-progress and blocked tickets in the sidebar",
+  "Add dependencies and start tickets"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a connection to an outside issue tracker; tickets are plain Markdown files kept in a folder of the vault.",
+ "extras": "Works without tk installed; distributed as a beta through BRAT; the Bases Kanban board needs Obsidian 1.14 or later; a companion Claude Code skill plugin handles working through tickets.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Checklist items in notes carry no status, dependencies or link to a ticket file, so tracking work means leaving the note or duplicating it elsewhere.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "4afd92964e8da3958807cb5e97ad3bf3bd0b073e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "in the same format as the tk command-line tool, so you can work with them in Obsidian, in a terminal",
+   "plugin": "tk",
+   "type": "integrates"
+  },
+  {
+   "evidence": "see the companion plugin markhougaard/tickets-skill",
+   "plugin": "markhougaard/tickets-skill",
+   "type": "extends"
+  },
+  {
+   "evidence": "install the BRAT plugin, then use Add beta plugin with markhougaard/tickets",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "tk command-line tool",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Turns selected text, lines or checklist items into Markdown ticket files and keeps checkboxes in sync with ticket status.",
+ "tags": [
+  "checkboxes",
+  "action-items",
+  "kanban",
+  "cli",
+  "priorities"
+ ],
+ "textHash": "bf1ef5191bc9d3ae6955ad82b109c5c2fbc1ce44"
+}

@@ -1,0 +1,78 @@
+{
+ "also": [
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read Markdown notes, text PDFs and local HTML aloud",
+  "Navigate headings and PDF outlines to read sections",
+  "Highlight the current passage during playback",
+  "Export online-engine reading ranges as WAV files",
+  "Recognize scanned PDF and image text with optional OCR"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Current-release physical-device validation is pending; online speech is opt-in and may incur provider charges. The mobile edition is separate from the desktop edition.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian on phones and tablets has no built-in way to read notes, PDFs or local HTML aloud with document navigation and playback controls.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "bd3e96ab1b6060de65d49158c1adfb8d3120dbba",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Install and enable the HTML Reader community plugin to open .html or .htm files in the vault.",
+   "plugin": "HTML Reader",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It requires a selection and an enabled Editing Toolbar plugin.",
+   "plugin": "Editing Toolbar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "HTML Reader",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Editing Toolbar",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Online speech provider API key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Online speech provider",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Mobile text-to-speech reader that reads Markdown notes, text PDFs and local HTML aloud with outlines, passage highlighting and WAV export.",
+ "tags": [
+  "text-to-speech",
+  "highlights",
+  "byok",
+  "privacy"
+ ],
+ "textHash": "d047a9fbaf86b7cbb5bc6e19eb0d1fc1664a8759"
+}

@@ -1,0 +1,75 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Record probability forecasts",
+  "Benchmark forecasts against live market prices",
+  "Auto-resolve forecasts from market results",
+  "Track calibration and Brier scores",
+  "Export and import forecast history"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Read-only public market access with no accounts or API keys and no trading; not financial advice. Requires Obsidian 1.8.7 or later, and 1.10.3 or later for the Bases view.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "finance",
+ "problem": "Obsidian notes do not record the market price at forecast time, resolve forecasts automatically, or score calibration against the market.",
+ "profiledAt": "2026-12-08",
+ "provider": "Google",
+ "readmeHash": "f5adfbbe46d2bac59a78fd9c2b4018f98626e5f3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "benchmark each one against the live Kalshi, Polymarket or Manifold price",
+   "plugin": "Kalshi",
+   "type": "integrates"
+  },
+  {
+   "evidence": "paste kalshi:TICKER, polymarket:slug, manifold:slug, or a kalshi.com, polymarket.com or manifold.markets link",
+   "plugin": "Polymarket",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Manifold questions work like the other markets: yes/no questions",
+   "plugin": "Manifold",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Import forecasts from Fatebook or PredictionBook turns each question in an export file into a forecast note",
+   "plugin": "Fatebook",
+   "type": "integrates"
+  },
+  {
+   "evidence": "PredictionBook (retired in 2024; if you moved to Fatebook, use Fatebook's export instead)",
+   "plugin": "PredictionBook",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Forecast journal that records probability forecasts, benchmarks them against Kalshi, Polymarket and Manifold prices, and tracks calibration.",
+ "tags": [
+  "statistics",
+  "dashboard",
+  "journaling",
+  "rest-api",
+  "embeds"
+ ],
+ "textHash": "93fde280ea7aeefea70af76bd234904cd3adb013"
+}

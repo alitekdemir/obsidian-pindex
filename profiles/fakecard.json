@@ -1,0 +1,60 @@
+{
+ "also": [
+  "import",
+  "review"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate Q&A, cloze and image-occlusion cards from notes",
+  "Schedule reviews with FSRS and a daily queue",
+  "Browse, filter and edit cards in a table",
+  "Import Anki .apkg decks with their media",
+  "Show review statistics and exam countdown plans"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Cards, review logs and backups stay in a fakecard/ folder and the plugin makes no network requests; the clipboard is read only by import commands. Audio recordings and Anki-style learning steps are off by default. The settings tab switches between English and Chinese, and the second half of the README is in Chinese.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "flashcards",
+ "problem": "Notes cannot be reviewed with spaced repetition without copying content into another app or adding card markup to the notes themselves.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "02aaf80ff9d648e4d339292bfa537038c97b54a8",
+ "readmeSource": "README.md#English",
+ "relations": [
+  {
+   "evidence": "links to Browse and Review the way the True Recall dashboard does",
+   "plugin": "True Recall",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Anki import (.apkg): basic, cloze and image-occlusion notes plus their media",
+   "plugin": "Anki",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Spaced-repetition flashcard system that builds Q&A, cloze and image-occlusion cards from notes and keeps them as JSON in a separate folder.",
+ "tags": [
+  "spaced-repetition",
+  "fsrs",
+  "anki",
+  "cloze",
+  "image-occlusion",
+  "statistics"
+ ],
+ "textHash": "6f21a43430a5691e76aacafa909307afd6847ac6"
+}

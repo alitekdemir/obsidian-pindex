@@ -1,0 +1,65 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Move deleted files to Trash folder",
+  "Restore deleted notes and attachments",
+  "Import items from Obsidian trash",
+  "Automatically delete old trash items",
+  "Clear empty folders in Trash"
+ ],
+ "coreOverlap": {
+  "features": [
+   "File recovery",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a sync service; it stores deleted items in a Trash folder for your existing sync service to carry between devices.",
+ "extras": "Permanent deletion and emptying Trash cannot be undone and can propagate to other devices; the shared trash is not a backup and requires Obsidian 1.6.6 or later.",
+ "intent": "improve",
+ "intentEvidence": "Unlike Obsidian's hidden .trash folder, this folder can be included in ordinary file synchronization.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Obsidian's hidden .trash folder is local to one device, so deleted notes cannot be restored from another device after synchronization.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "54ab4d381780ea09ce95ce51d15caa379f622a95",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Synced Vault is an optional companion plugin for Dropbox synchronization.",
+   "plugin": "Synced Vault",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It works with Synced Vault or a compatible file-based sync service such as Remotely Save.",
+   "plugin": "Remotely Save",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "existing vault synchronization service",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Recoverable recycle bin that stores deleted notes and attachments in a visible Trash folder so they sync and can be restored on other devices.",
+ "tags": [
+  "trash",
+  "undo",
+  "local-first"
+ ],
+ "textHash": "fa59d9e24cb50d773d0d5992e538c0e740461256"
+}

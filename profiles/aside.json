@@ -1,0 +1,83 @@
+{
+ "also": [
+  "canvas",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Attach comments to Markdown selections",
+  "Add notes to Canvas cards and Excalidraw elements or groups",
+  "Preview comment links in notes and Canvas",
+  "Browse comments in an index and Thought Trail",
+  "Ask local AI agents for help"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Manual install by copying main.js, manifest.json, and styles.css into the plugin folder. Agents require desktop and a signed-in local agent CLI; @deepseek uses the model set in OpenCode CLI. Scripts can run and schedule local commands, with a warning to only run scripts you trust. Some setup detail lives in external docs (Context and connections, Agents and scripts).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "Obsidian has no built-in way to keep comments beside notes and selections without cluttering the main text.",
+ "profiledAt": "2026-11-30",
+ "provider": "Baidu",
+ "readmeHash": "0c3e4df6787cfb81d9aa1048244299f2ef3e0255",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "attach comments to Markdown selections, Canvas cards, and Excalidraw elements or groups",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For durable storage and sync across devices, use Aside with Obsidian Sync.",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "@deepseek uses the model selected in your configured OpenCode CLI.",
+   "plugin": "OpenCode CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "local agent CLI (codex, grok, kimi, claude, gemini, or deepseek)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenCode CLI",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Obsidian Sync",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Side-comment tool that attaches notes to Markdown selections, Canvas cards, and Excalidraw elements, with optional local AI agent help.",
+ "tags": [
+  "annotations",
+  "excalidraw",
+  "wikilinks",
+  "ai-agents",
+  "local-llm"
+ ],
+ "textHash": "e10ef40f24ec175e4074e073dfe761e272415b32"
+}

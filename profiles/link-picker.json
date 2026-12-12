@@ -1,0 +1,102 @@
+{
+ "also": [
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Navigate folders to pick a note",
+  "Insert link at cursor",
+  "Create named folder pickers",
+  "Preview highlighted note",
+  "Return link string via API"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Quick switcher",
+   "Command palette"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is an interactive demo vault available online, via command on desktop, or as a downloaded zip; beta versions install via BRAT.",
+ "intent": "alternative",
+ "intentEvidence": "Alternative interaction: command/script picker rather than inline completion",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Typing [[ searches the whole vault with fuzzy ranking, so finding a note in a known folder gives inconsistent results.",
+ "profiledAt": "2026-12-11",
+ "provider": "Google",
+ "readmeHash": "2a3794277283bb80dbd33a813af23a820352deee",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Different action: inserts links; navigates by folder",
+   "plugin": "Alias Quick Switcher",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps on picking; folder navigation with ..; fixed ranking; script returns a link string",
+   "plugin": "Another Quick Switcher",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative interaction: command/script picker rather than inline completion",
+   "plugin": "Auto Link Suggester",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative interaction: a command or script picker scoped to one folder rather than a reordered inline popup",
+   "plugin": "Easy Links",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Broader targets: any folder; desktop/mobile; leaves properties to the caller",
+   "plugin": "Journal Utils",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Narrower targets: whole notes; adds folder navigation, named rooted pickers and an API",
+   "plugin": "Linkr",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Lists by folder rather than by filters; folder navigation with ..; fixed ranking; script returns a link string",
+   "plugin": "Note Compass",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Scopes by folder rather than by note type; folder navigation; named pickers with prefix and suffix; script API",
+   "plugin": "Note Types",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Narrower targets: vault notes; inserts Obsidian links rather than filesystem paths",
+   "plugin": "Path Picker",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative interaction: command or script picker; ranking by match strength rather than by use",
+   "plugin": "Suggest Notes",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Folder-navigating link picker that inserts a link to a chosen note from a command or script.",
+ "tags": [
+  "wikilinks",
+  "auto-linking",
+  "folder-notes",
+  "folder-structure",
+  "aliases",
+  "command-palette"
+ ],
+ "textHash": "042a1b7679bdcbaf8c31e97359d6d38650dc98fe"
+}

@@ -1,0 +1,93 @@
+{
+ "also": [
+  "publishing",
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish notes to XWiki pages with attachments",
+  "Pull pages, import by URL, sync whole spaces",
+  "Show and reply to XWiki inline comments in notes",
+  "List local and incoming changes in a source control panel",
+  "Link published pages to OpenProject work packages"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not publish-only: it also imports pages by URL, syncs whole spaces back into the vault, and handles XWiki comments in both directions.",
+ "extras": "Requires Obsidian 1.13.0 or later; the XWiki and OpenProject setup checklists in docs/XWIKI_SETUP.md and docs/OPENPROJECT_SETUP.md are in Turkish; folder-note features work on the file explorer interface because it has no public API, and each can be turned off; OpenProject's wiki page link API is not in its published documentation and may change with upgrades; no telemetry; plain HTTP is allowed but warns.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no way to publish notes to an XWiki instance or bring XWiki pages back as Markdown, so both directions must be copied by hand.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "80ace90db3c8f8bd7189e751e7ac8eacf38c7b30",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Publish notes from your vault to XWiki and pull XWiki pages back into your vault as Markdown.",
+   "plugin": "XWiki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "published pages are linked to the work packages their notes link to, without duplicates",
+   "plugin": "OpenProject",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The layouts are the same as those of the Folder notes plugin by Lost Paul, so a vault organised with it keeps working",
+   "plugin": "Folder notes by Lost Paul",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "XWiki instance over HTTPS with the Markdown Syntax 1.2 extension",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "XWiki access token",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "XWiki account with view and edit rights on the spaces used",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenProject 17.6 or later with its XWiki integration",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenProject API token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Publisher that sends vault notes to XWiki as Markdown pages and pulls XWiki pages back into the vault, with comments and mentions.",
+ "tags": [
+  "two-way-sync",
+  "folder-notes",
+  "conflict-resolution",
+  "comments",
+  "annotations",
+  "secret-storage"
+ ],
+ "textHash": "fce75d17b397b5d2dc099e14294be0a0f4c63c34"
+}

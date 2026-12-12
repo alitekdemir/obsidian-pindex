@@ -1,0 +1,104 @@
+{
+ "also": [
+  "charts",
+  "csv"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Log workout sets",
+  "Display progress charts and tables",
+  "Run timers and guided sessions",
+  "Show dashboard with personal records",
+  "Import sets from Strong and Hevy"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Conflicts with Workout Block over workout-log blocks and workout_logs.csv; disable one plugin. Start new program archiving is a beta feature.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "Obsidian has no built-in way to log workout sets while training and review progress, personal records and trained muscles.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "29583a27e35936320d2aa3fe2b263cf389593f45",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Every set in one plain CSV file, readable from Dataview and Templater",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Every set in one plain CSV file, readable from Dataview and Templater",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Add the sets of a Strong or Hevy CSV export to the log",
+   "plugin": "Strong",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Add the sets of a Strong or Hevy CSV export to the log",
+   "plugin": "Hevy",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code can read your log with the plugin's own rules through the Workout Planner MCP server",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Strong",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Hevy",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Workout tracker that logs sets to a CSV file and shows tables, charts, timers, a dashboard and a muscle heat map in notes.",
+ "tags": [
+  "fitness",
+  "dataview",
+  "templater",
+  "dashboard",
+  "heatmap",
+  "timer",
+  "local-first"
+ ],
+ "textHash": "dd513663ff330df1e3827ad76a4ca2f85e63d3a3"
+}

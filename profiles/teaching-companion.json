@@ -1,0 +1,67 @@
+{
+ "also": [
+  "integrations",
+  "data"
+ ],
+ "audience": [
+  "teaching assistants",
+  "instructors"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Grade one submission or a whole folder against a rubric note with a local model",
+  "Attach verbatim evidence quotes with page or paragraph locations",
+  "Draft per-criterion student comments without score talk",
+  "Re-grade while keeping typed scores, notes and earlier comments",
+  "Rebuild a grade book with per-criterion averages, distribution and most-missed criteria"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general lesson-planning or classroom-management tool; it only grades submissions against rubric notes with a local model.",
+ "extras": "Part of the Companion suite of local-first plugins by Tony Peonio, MIT licensed, no accounts, API keys or telemetry; needs desktop Obsidian 1.7.2 or later for PDF reading; writes only under the grading folder plus ## Suggestions in a checked rubric note; default model fits a 12 GB GPU and a larger model grades more consistently; README states a 9B model misreads and over-rewards confident prose, and a submission longer than the context window minus one criterion is cut.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "Keeps student work local because \"No cloud model ever sees a student's name or words, which is the condition most institutions put on using AI in grading at all.\"",
+ "primary": "ai",
+ "problem": "Grading rubric-based submissions by hand is slow, and cloud AI graders would require sending student names and words off the machine.",
+ "profiledAt": "2026-12-01",
+ "provider": "Baidu",
+ "readmeHash": "6a8f8407dfa704ce5fe5751751152d5225e84c68",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Submissions are read from your vault and graded by a local model through Ollama",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama running locally",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama chat model (default qwen3.5:9b)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Rubric-based grading plugin that uses a local Ollama model to propose scores, verbatim evidence quotes and draft comments, plus a grade book.",
+ "tags": [
+  "ollama",
+  "local-llm",
+  "local-first",
+  "privacy"
+ ],
+ "textHash": "e7cf218fc80f8b9d699ed58c3738e2d3d9548ebe"
+}

@@ -1,0 +1,69 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Estimate calories and macros from meal photos",
+  "Look up packaged food barcodes",
+  "Write meal cards into daily notes",
+  "Log saved favorite foods in one tap",
+  "Chart calendar, heatmap and trend statistics"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "BYOK: the API key is stored locally in the vault and sent directly to the chosen provider; barcode lookups and the offline ingredient table work without a key. Also installable through BRAT, and the UI switches between English and Simplified Chinese.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Logging meals in Obsidian means manually looking up nutrition values and formatting every entry by hand.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "3aad21e99d587e066e766dfba18d12c9f43a2878",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Open Food Facts barcode lookup (Online, Free & Keyless) — scan or enter packaged food barcodes",
+   "plugin": "Open Food Facts",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Enable Write note properties under Files → Advanced storage & indexing if you query logs with Dataview",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "AI meal tracker that estimates calories and macros from photos, barcodes or typed entries and writes meal cards into daily Markdown notes.",
+ "tags": [
+  "nutrition",
+  "fitness",
+  "byok",
+  "vision-models",
+  "daily-notes",
+  "heatmap",
+  "dataview",
+  "ios"
+ ],
+ "textHash": "e3de2a0fb4ed59105c8060f53d15d146ed5c258d"
+}

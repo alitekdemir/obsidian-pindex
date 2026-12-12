@@ -1,0 +1,60 @@
+{
+ "also": [
+  "export",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Convert office documents to Markdown",
+  "Preview and edit HWPX documents",
+  "Export Markdown notes to HWPX",
+  "Batch convert and watch vault folders",
+  "Serve document tools to AI agents via MCP"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only. The optional OCR add-on is Windows x64 only, about 200 MB, must match the bundled engine version, and must be reinstalled after plugin updates.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Obsidian cannot natively open or convert Korean HWP/HWPX and other office documents into Markdown notes.",
+ "profiledAt": "2026-12-12",
+ "provider": "Nvidia",
+ "readmeHash": "72f63c5ad78ea7a21da71db92fedb9da672291b5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Verbex is currently the only agent host that implements agentinterop v1: EverydayMind/obsidian-verbex.",
+   "plugin": "EverydayMind/obsidian-verbex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "KorDoc Transform OCR add-on",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Document converter that turns Korean HWP, HWPX, HWPML, PDF, Office files into Markdown notes, previews and edits HWPX, and exports Markdown back to HWPX offline.",
+ "tags": [
+  "korean",
+  "mcp",
+  "local-first",
+  "batch-processing",
+  "frontmatter"
+ ],
+ "textHash": "24e0ed8bebe300e8eef4a11c4b576316dd8adf3d"
+}

@@ -1,0 +1,58 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Queue episodes for export after AI processing",
+  "Export documents and mindmaps from Podwise apps",
+  "Auto-sync newly created clips",
+  "Write Markdown files through the native Vault API",
+  "Deduplicate notes by podwise_id"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a podcast player or feed manager; it only pulls processed Podwise exports into the vault.",
+ "extras": "Pairs through a browser login or a one-time code; the sync token is stored locally in the plugin's data.json. The plugin only pulls queued exports and does not scan or upload existing vault notes.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Podwise summaries, transcripts, mindmaps and clips live on the Podwise service, so getting them into a vault meant manual copying or the OS share sheet.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "e85af46353a851cb29629047eba27106a6af2417",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Official plugin for Podwise.",
+   "plugin": "Podwise",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Podwise account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Official Podwise plugin that syncs podcast summaries, transcripts, mindmaps and clips into the vault as Markdown notes.",
+ "tags": [
+  "podcasts",
+  "transcription",
+  "summarization",
+  "mind-map"
+ ],
+ "textHash": "50e1ec10f74bc46fdb05c3f0487a1782867e8e07"
+}

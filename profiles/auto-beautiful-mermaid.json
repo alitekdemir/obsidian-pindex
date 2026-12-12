@@ -1,0 +1,55 @@
+{
+ "also": [
+  "charts"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Renders Mermaid blocks with beautiful-mermaid, bundled Mermaid.js, Pele, or the host engine",
+  "Switches renderer per diagram from a toolbar dropdown",
+  "Stacks several renderers to compare layouts",
+  "Falls back to a supported renderer when the preferred one lacks the diagram type",
+  "Opens diagrams in a pop-out viewer with pan and zoom"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an automatic diagram restyler; it switches between bundled renderers and Obsidian's built-in engine.",
+ "extras": "Bundles its renderers offline; conflicts with beautiful-mermaid-renderer, which must be disabled. Minimum Obsidian version 1.4.0.",
+ "intent": "improve",
+ "intentEvidence": "When the preferred renderer does not support a type, the plugin chooses System if available, then another supported renderer.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian renders Mermaid blocks only with its built-in engine, so there is no way to pick a different layout or compare how a diagram looks in other renderers.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "1dff1a2f5d05406c9cef5ac6f5702c72309eb461",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Beautiful | beautiful-mermaid 1.1.3 with colors from your Obsidian theme",
+   "plugin": "beautiful-mermaid",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Mermaid renderer that routes each diagram to beautiful-mermaid, bundled Mermaid.js, Pele, or Obsidian's built-in engine, with a per-diagram switcher.",
+ "tags": [
+  "mermaid",
+  "diagrams",
+  "code-blocks",
+  "live-preview",
+  "zoom"
+ ],
+ "textHash": "f40635d5d8eef84c57504c80a23f7fe90cb60cfa"
+}

@@ -1,0 +1,66 @@
+{
+ "also": [
+  "navigation",
+  "workspaces"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Lists open notes as vertical tabs in the sidebar",
+  "Switches, closes, reopens and pins tabs",
+  "Colours, renames and groups tabs",
+  "Filters tabs and searches open tabs",
+  "Saves and restores sets of open tabs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Page preview",
+   "Workspaces"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; requires Obsidian 1.13.0 or newer. Recently closed tabs are remembered only for the current session.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Obsidian's horizontal tab bar makes many open notes hard to scan and organise.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "2e5e079108bbef7e1076afe5d716db24437d8c53",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The tab list then sits under Notebook Navigator (or the file explorer) in the same sidebar",
+   "plugin": "Notebook Navigator",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Hold Cmd/Ctrl and hover to preview a note (uses the core Page preview plugin).",
+   "plugin": "Page preview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Page preview",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Sidebar list of open notes as vertical tabs, with colours, pinning, filtering, recently closed tabs and saved tab sets.",
+ "tags": [
+  "tabs",
+  "color-coding",
+  "drag-and-drop"
+ ],
+ "textHash": "5e61ba47d2b91fdce335b293c4c7baccb0ea2d68"
+}

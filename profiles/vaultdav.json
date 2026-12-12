@@ -1,0 +1,64 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Synchronize vault with Nextcloud via WebDAV",
+  "Sync notes and attachments across devices",
+  "Resolve concurrent edit conflicts",
+  "Test Nextcloud WebDAV connection",
+  "View sync log and history"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Sync excludes config-dir and hidden dot-files; iOS requires a CA-signed HTTPS certificate because self-signed certificates are blocked.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Vault content on desktop and mobile devices needs bidirectional synchronization with a Nextcloud server.",
+ "profiledAt": "2026-12-11",
+ "provider": "Google",
+ "readmeHash": "da4725b3cea5c674830af74029381d03f4a568e3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Bidirectional Nextcloud WebDAV sync for Obsidian on Desktop, Android, and iOS.",
+   "plugin": "Nextcloud",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Nextcloud",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Nextcloud app password",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Bidirectional Nextcloud WebDAV sync plugin that synchronizes vault notes and attachments with a Nextcloud server.",
+ "tags": [
+  "nextcloud",
+  "webdav",
+  "two-way-sync"
+ ],
+ "textHash": "3b04cf2c183049e47d5ff92d7815cd55363f7bb9"
+}

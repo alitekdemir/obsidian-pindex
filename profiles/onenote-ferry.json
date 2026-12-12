@@ -1,0 +1,76 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Convert OneNote notebooks into Markdown notes",
+  "Preserve highlights, links, attachments, printouts and handwriting",
+  "Import from OneDrive, a download, or a Windows export",
+  "Update notes with later OneNote changes",
+  "Report content that could not be converted"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (needs Obsidian 1.13+, not phones or tablets); developed and tested on macOS, with Windows and Linux unverified. Free and donation-supported. Password-protected sections and notebooks shared with you cannot be read, and the free page layout is not reproduced. Some documentation (requirements, building from source) lives in separate files, partly in Chinese.",
+ "intent": "alternative",
+ "intentEvidence": "OneNote Ferry is meant for the cases they leave open",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "Existing ways to move notes out of OneNote leave cases open, such as Mac users, large notebooks, preserving note details, and continuing to write in OneNote.",
+ "primary": "import",
+ "problem": "Obsidian has no built-in way to import OneNote notebooks, and existing converters depend on OneNote for Windows or Microsoft's rate-limited online interface, which is slow for large notebooks.",
+ "profiledAt": "2026-12-01",
+ "provider": "Baidu",
+ "readmeHash": "aaa0e84829cd88de06d7f4f4e405faf6aa3e3158",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Obsidian's official Importer fetches every page through Microsoft's online interface and is held to Microsoft's request limits",
+   "plugin": "Obsidian Importer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "want to keep the freeform canvas experience of your OneNote notes in Obsidian",
+   "plugin": "On2Od",
+   "type": "alternative"
+  },
+  {
+   "evidence": "OneNote Md Exporter or OneNote Ferry",
+   "plugin": "OneNote Md Exporter",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Joplin's OneNote converter, based on onenote.rs: reads the OneNote files",
+   "plugin": "Joplin's OneNote converter",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Microsoft account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Importer that converts OneNote notebooks to Markdown notes in Obsidian with highlights, links, attachments and handwriting intact, plus later updates.",
+ "tags": [
+  "onenote",
+  "onedrive",
+  "migration",
+  "handwriting",
+  "highlights"
+ ],
+ "textHash": "235745ce0569145eb6202cd8fde74de98fa37f5a"
+}

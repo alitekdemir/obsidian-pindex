@@ -1,0 +1,78 @@
+{
+ "also": [
+  "calendar",
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate multiple .ics calendar feeds",
+  "Map frontmatter date properties to events",
+  "Preserve stable event IDs across updates",
+  "Schedule or manually refresh exports",
+  "Add obsidian:// links and status-bar progress"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.4.10 or later; works on desktop and mobile. Publishing the feed requires hosting the .ics file, for example on GitHub Gist or another static host.",
+ "intent": "alternative",
+ "intentEvidence": "This project is a fork of the Obsidian sample plugin",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "The author needed a way to turn dated notes in Obsidian into subscribable calendars for their own workflow.",
+ "primary": "export",
+ "problem": "Notes with dates cannot be subscribed to as calendar feeds without manually creating and maintaining .ics files.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "cebdb0451fe223a165ec72381160f0fea191240f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This project is a fork of the Obsidian sample plugin",
+   "plugin": "Obsidian sample plugin",
+   "type": "fork"
+  },
+  {
+   "evidence": "subscribed to from Google Calendar, Apple Calendar, or Outlook",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "subscribed to from Google Calendar, Apple Calendar, or Outlook",
+   "plugin": "Apple Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "subscribed to from Google Calendar, Apple Calendar, or Outlook",
+   "plugin": "Outlook",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.4.10 or later",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "iCalendar feed exporter that turns frontmatter date properties into one or more .ics files for subscription in calendar apps.",
+ "tags": [
+  "ics",
+  "google-calendar",
+  "outlook",
+  "obsidian-uri",
+  "scheduling",
+  "github"
+ ],
+ "textHash": "98ea9eb81bd641c1393555b8476803284b93a0d2"
+}

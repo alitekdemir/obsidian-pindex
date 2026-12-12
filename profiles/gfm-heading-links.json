@@ -1,0 +1,56 @@
+{
+ "also": [
+  "navigation",
+  "autocomplete"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Resolve GFM kebab-case heading links on click",
+  "Resolve heading links in hover page previews",
+  "Insert GFM slugs from the heading autocomplete dropdown",
+  "Add configurable prefix and suffix affixes to autocomplete link text",
+  "Handle duplicate headings with collision suffixes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Page preview",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an export or Markdown conversion tool; it only changes how GFM-style heading links resolve inside Obsidian.",
+ "extras": "Requires Obsidian 1.0.0 or later; works on desktop and mobile. Duplicate-heading autocomplete relies on undocumented Obsidian internals and may lose collision suffixes if those change. Architecture, GFM spec comparisons and changelog are kept in separate documentation.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Obsidian's own heading slugs keep case and spaces, so links written in GitHub Flavored Markdown form point at nothing and fail to navigate.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "8dd95a00fbd418b7abfced92d2787827a62dae62",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Compatible with Better Markdown Links",
+   "plugin": "Better Markdown Links",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Resolves GFM-style kebab-case heading links (#my-heading) at runtime in Live Preview and Reading view, and inserts GFM slugs from heading autocomplete.",
+ "tags": [
+  "wikilinks",
+  "headings",
+  "live-preview",
+  "hover-preview"
+ ],
+ "textHash": "6e6578ad7f8f5439a68851834823c88e926a88ce"
+}

@@ -1,0 +1,85 @@
+{
+ "also": [
+  "images",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Arrange media grids",
+  "Resize layout blocks",
+  "Wrap text around media",
+  "Add captions and cross-references",
+  "Export PDF and PNG"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Callouts",
+   "Embeds",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not just an image resizer; it also builds text columns, captions, tables, and callout layouts.",
+ "extras": "Layout blocks must start at column 0; Reading View is read-only; text between media rows invalidates the block.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "editing",
+ "problem": "Obsidian has no native way to place media side by side and resize or wrap text around it.",
+ "profiledAt": "2026-12-06",
+ "provider": "Baidu",
+ "readmeHash": "823fed37e8c797fb5841fd9631f3ee2d9f1ea6eb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Originally inspired by Fall-Makito/visual-media-layout",
+   "plugin": "Fall-Makito/visual-media-layout",
+   "type": "inspired"
+  },
+  {
+   "evidence": "local Excalidraw drawings (requires the Excalidraw plugin)",
+   "plugin": "Excalidraw plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "PDF++ rectangle selections (requires the PDF++ plugin)",
+   "plugin": "PDF++ plugin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.5.0+",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Excalidraw",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "PDF++",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Layout-block editor that arranges and resizes images, videos, text, and embeds while storing plain Markdown in HTML comments.",
+ "tags": [
+  "embeds",
+  "png",
+  "mermaid",
+  "excalidraw",
+  "callouts"
+ ],
+ "textHash": "be7f5338fb8e2cdf5acbf1f1087d04307f1843ba"
+}

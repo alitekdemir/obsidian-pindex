@@ -1,0 +1,82 @@
+{
+ "also": [
+  "import",
+  "review"
+ ],
+ "audience": [
+  "futures-traders"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Import supported trade exports without duplicates",
+  "Add and correct trades manually",
+  "Capture and attach chart screenshots",
+  "Review trades with checklist and tags",
+  "Report P&L by period, strategy, session, symbol and day"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Only priced contracts can be imported; unsupported symbols are left out and named in the receipt. Phone and tablet layouts still need work, and the settings backup does not replace a separate vault backup.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "To keep trades, screenshots and reviews together in Obsidian so the trader can add context behind trades and later understand what happened.",
+ "primary": "finance",
+ "problem": "Futures trades, chart screenshots and post-trade reviews have no single place in Obsidian to import, store together and analyze by strategy, session, symbol and day.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "1191aaf000c190a822ca9daf37cb2b18c01056b9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Tradovate Orders and Fills, with Cash History when you have it available for matching recorded costs.",
+   "plugin": "Tradovate",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The TradeSea orders export, one checked export per import batch.",
+   "plugin": "TradeSea",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The TradingView Replay trade list.",
+   "plugin": "TradingView Replay",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Tradovate",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "TradeSea",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "TradingView",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Futures trading journal that imports trades, stores reviews and screenshots as Markdown, and reports P&L by period, strategy, session, symbol and day.",
+ "tags": [
+  "journaling",
+  "screenshots",
+  "local-first",
+  "statistics",
+  "duplicate-detection"
+ ],
+ "textHash": "e92ccc4a31da3606bf2f74ab8f3c34f9f09eda34"
+}

@@ -1,0 +1,91 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Switch between local CLI agents",
+  "Chat with agents using vault attachments",
+  "Approve live tool permissions",
+  "Inspect tool calls and reasoning",
+  "Track sessions and token costs"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Obsidian 1.5.0+); chat history is saved in plain text in data.json by default and will sync with synced vaults, and auto-approve and hosted OCR are off by default.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian provides no way to chat with local CLI agents, attach vault notes, or approve their tool calls from inside the vault.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "bd0cdd216109e127f2c94e4b6e6f464b053bb699",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "connects local AI CLI agents (Antigravity, OpenCode, Hermes Agent, and Pi) directly to your vault.",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  },
+  {
+   "evidence": "connects local AI CLI agents (Antigravity, OpenCode, Hermes Agent, and Pi) directly to your vault.",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "connects local AI CLI agents (Antigravity, OpenCode, Hermes Agent, and Pi) directly to your vault.",
+   "plugin": "Hermes Agent",
+   "type": "integrates"
+  },
+  {
+   "evidence": "connects local AI CLI agents (Antigravity, OpenCode, Hermes Agent, and Pi) directly to your vault.",
+   "plugin": "Pi",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Antigravity, OpenCode, Hermes Agent, or Pi CLI",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "sqlite3",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "anydoc",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Google AI Pro subscription",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Multi-agent AI chat interface that connects local CLI agents to the vault for chatting, attaching notes, and approving tool calls.",
+ "tags": [
+  "antigravity",
+  "opencode",
+  "ai-agents",
+  "ai-chat",
+  "cli"
+ ],
+ "textHash": "52f1fb6f5e62a82e50689e8ebf7a829f803d9762"
+}

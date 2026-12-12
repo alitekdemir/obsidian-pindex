@@ -1,0 +1,67 @@
+{
+ "also": [
+  "writing",
+  "sidebar"
+ ],
+ "audience": [
+  "screenwriters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "List incoming [[>target]] references from .fountain scripts to the active note",
+  "Show script path, line number, scene heading and nearby text per reference",
+  "Skip boneyard comment blocks and wikilinks that do not start with >",
+  "Rescan saved scripts on demand with Refresh",
+  "Export a reference report note for selected notes (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Fountain screenplay editor; it only reads saved .fountain files and lists the references they contain.",
+ "extras": "Core features are free; Pro (project folder filters, reference report export) needs a GitHub Sponsors payment of $29 once or $9/month and a signed-in GitHub account. Opening a script requires a separate plugin that provides a .fountain view. The README states the plugin was not tested on mobile, with a Fountain editor installed, or on very large vaults.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Backlinks and the graph do not include references written in Fountain scripts, so a character, location or prop note cannot show which scripts mention it.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "5ef13b79c2beea82b53f8204cce1d8dd35fe4c78",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "a plugin that adds a view for .fountain files",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "NoteMods Pro via GitHub Sponsors",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sidebar panel that lists lines in saved .fountain scripts referring to the active note, with scene headings and surrounding text.",
+ "tags": [
+  "screenwriting",
+  "backlinks",
+  "wikilinks",
+  "freemium"
+ ],
+ "textHash": "ca0b8a3ab16f63e1365d97604c2b45a702233005"
+}

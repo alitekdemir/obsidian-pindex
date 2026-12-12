@@ -1,0 +1,61 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Update wikilinks, embeds and property links after a heading is retyped",
+  "Show reference counts beside headings and block IDs",
+  "Undo the last link update",
+  "Report broken heading and block links with suggested fixes",
+  "Update Markdown links and block ID links"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a syncing tool; it rewrites links that point to a heading whose text was retyped.",
+ "extras": "Free version covers wikilinks and embeds; Markdown links, block ID links, change preview and the broken-link report need paid NoteMods Pro ($29 once or $9/mo). Requires Obsidian 1.13.4 or newer. Pro sign-in uses the GitHub device flow and stores the token in Obsidian's secret storage.",
+ "intent": "improve",
+ "intentEvidence": "Core rename commands use a dialog. Retyped headings leave broken links.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Obsidian's core rename commands go through a dialog, so headings retyped directly in the editor leave links pointing at the old text.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "72ddacf5f2a2c5a4c4a517e4bd1444bb433f89c7",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "NoteMods Pro via GitHub Sponsors",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Updates wikilinks, embeds and property links to a heading when its text is retyped in the editor, with reference counts and undo.",
+ "tags": [
+  "wikilinks",
+  "block-references",
+  "broken-links",
+  "rename",
+  "headings",
+  "undo"
+ ],
+ "textHash": "eaa058483f44324d798a0faed19e88b90ff0af35"
+}

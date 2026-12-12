@@ -1,0 +1,66 @@
+{
+ "also": [
+  "search",
+  "images"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read text from images using macOS text recognition",
+  "Search images by their text from the command palette",
+  "Copy an image's text from the file list menu",
+  "Write an optional index note listing each image's text",
+  "Re-read all images on demand"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Reading new images requires a Mac; the extracted text is stored in the vault so search also works on iPhone and iPad. No network use, telemetry, accounts or payments. Part of the Tahoe plugin family.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ocr",
+ "problem": "Obsidian search cannot see text inside images, so screenshots, slide photos and scanned pages are only findable by filename.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "abf177a0e5deac5392b421ebbdd69fd7622b66de",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With it on, Tahoe OCR searches Organize's index instead of reading every image twice",
+   "plugin": "Tahoe Organize",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "macOS",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Xcode command line tools",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "OCR plugin that reads text in vault images with macOS text recognition, so you can search images by their words and copy the text.",
+ "tags": [
+  "macos",
+  "screenshots",
+  "applescript",
+  "heic"
+ ],
+ "textHash": "b88345dfde512b04574e6f2f4f2635d06fb7bdf6"
+}

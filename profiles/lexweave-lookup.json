@@ -1,0 +1,102 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Look up word meaning in context",
+  "Translate phrases and passages",
+  "Provide IPA pronunciation and read-aloud",
+  "Answer questions about selected text",
+  "Save lookups to a review note"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Source code is not public; plugin is free but lookups require paid AI credit (at least $5), and API keys are stored in the vault's data.json and sync with the vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Reading English notes and PDFs in Obsidian gives no in-context meaning, translation or pronunciation for unfamiliar words and phrases.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "9f58078f7fa0e2febed53b37dd8461b7a162ea61",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "one of the OpenAI API (api.openai.com), the Claude API (api.anthropic.com) or the Gemini API (generativelanguage.googleapis.com)",
+   "plugin": "OpenAI API",
+   "type": "integrates"
+  },
+  {
+   "evidence": "one of the OpenAI API (api.openai.com), the Claude API (api.anthropic.com) or the Gemini API (generativelanguage.googleapis.com)",
+   "plugin": "Claude API",
+   "type": "integrates"
+  },
+  {
+   "evidence": "one of the OpenAI API (api.openai.com), the Claude API (api.anthropic.com) or the Gemini API (generativelanguage.googleapis.com)",
+   "plugin": "Gemini API",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cloud Translation API (translation.googleapis.com), only if you add its key: a passage to translate when your AI company is unavailable.",
+   "plugin": "Cloud Translation API",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cloud Text-to-Speech API (texttospeech.googleapis.com), only if you choose Google's voices and add its key: the text to read aloud",
+   "plugin": "Cloud Text-to-Speech API",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI, Anthropic (Claude) or Google (Gemini) API key",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "AI company account (OpenAI, Anthropic or Google)",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "AI company credit (at least $5)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Cloud Translation API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Cloud Text-to-Speech API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "AI-powered lookup tool that explains English words, phrases and passages in context with translation, IPA pronunciation and read-aloud.",
+ "tags": [
+  "translation",
+  "dictionary",
+  "pronunciation",
+  "language-learning",
+  "text-to-speech",
+  "openai",
+  "claude",
+  "gemini"
+ ],
+ "textHash": "408fe2590860265efd3bc8ba3d8e067b6e118049"
+}

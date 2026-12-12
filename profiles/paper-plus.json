@@ -1,0 +1,127 @@
+{
+ "also": [
+  "annotation",
+  "research"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Read PDFs with dark pages and search",
+  "Highlight, comment and draw ink on PDFs",
+  "Open citations in browser or reference list",
+  "Import papers into linked library notes",
+  "Generate AI summaries and concept notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Page preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only and tested on macOS; works offline except citation lookups, import and AI summaries, has no telemetry, and has no OCR for scanned PDFs.",
+ "intent": "improve",
+ "intentEvidence": "Paper+ opens PDFs in place of Obsidian's built-in viewer.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "Obsidian's built-in PDF viewer does not provide theme-aware pages, clickable citations to external papers, or vault-stored highlights and ink linked to a paper library.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "31693848dc881bd488a73416dc12e7d464d74264",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It looks the paper up on Semantic Scholar, arXiv and OpenAlex",
+   "plugin": "Semantic Scholar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Import paper takes an arXiv id or link",
+   "plugin": "arXiv",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It looks the paper up on Semantic Scholar, arXiv and OpenAlex",
+   "plugin": "OpenAlex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "to Semantic Scholar and Crossref",
+   "plugin": "Crossref",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A Google Scholar search, if nothing else matches",
+   "plugin": "Google Scholar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code, Codex (also the copy inside the ChatGPT app) or Antigravity's agy",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code, Codex (also the copy inside the ChatGPT app) or Antigravity's agy",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code, Codex (also the copy inside the ChatGPT app) or Antigravity's agy",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian desktop app",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Claude API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Semantic Scholar API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Antigravity",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "PDF reader for academic papers with theme-aware dark pages, highlights, ink, clickable citations, and a linked paper library with AI summaries.",
+ "tags": [
+  "pdf-annotation",
+  "arxiv",
+  "doi",
+  "semantic-scholar",
+  "openalex",
+  "citations",
+  "claude-code"
+ ],
+ "textHash": "308676d98462aff82b1f32867f7ec8f4b75c39f5"
+}

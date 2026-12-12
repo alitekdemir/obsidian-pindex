@@ -1,0 +1,72 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync shelves, books, chapters and pages both ways",
+  "Convert Obsidian links and embeds to BookStack links",
+  "Upload and download images and attachments",
+  "Sync tags between notes and BookStack pages",
+  "Resolve conflicts and propagate deletions safely"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No telemetry or third-party services; API token secret is stored in Obsidian secret storage and does not travel with Obsidian Sync, git or backups.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian notes and BookStack wiki pages are kept separately, so edits, structure, links and attachments must be copied manually between them.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "a15e9c0b378398c044bb4c2f53491e8e7191ba09",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connects only to the BookStack server you configure, with your API token",
+   "plugin": "BookStack",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "BookStack",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "BookStack account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "BookStack API token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Two-way sync plugin that mirrors BookStack shelves, books, chapters and pages as vault folders and notes.",
+ "tags": [
+  "two-way-sync",
+  "wiki",
+  "wikilinks",
+  "embeds",
+  "conflict-resolution",
+  "self-hosted"
+ ],
+ "textHash": "7c3818ddceca7498ce93dbcdf888e03c9169c875"
+}

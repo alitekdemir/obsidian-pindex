@@ -1,0 +1,90 @@
+{
+ "also": [
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Match each path segment against real names, note aliases and folder-note aliases",
+  "Explain each result with alias, property and link-text markers",
+  "Add an alias to the open note from a command or the file explorer menu",
+  "Find notes by frontmatter property terms written in core Search syntax",
+  "Exclude notes with -word filters in the query"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Quick switcher"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is a demo vault shipped with each release and readable on GitHub; beta versions install through BRAT; the plugin leaves Obsidian's own quick switcher and Ctrl+O untouched.",
+ "intent": "improve",
+ "intentEvidence": "this plugin extends that shape to the rest of the path rather than inventing a second one to learn",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Obsidian's quick switcher matches a query against the whole path or against a single alias, so a path that mixes folder aliases and note aliases finds nothing.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "f42fe16d90fb456c279348cfc89a52e27be25ecf",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin requires Advanced Metadata Cache: it loads nothing until that plugin is installed and enabled",
+   "plugin": "Advanced Metadata Cache",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If the Folder notes plugin is installed, its live configuration decides which note belongs to a folder",
+   "plugin": "Folder notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Different matching: aliases can represent folders and appear after folder segments",
+   "plugin": "Another Quick Switcher",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Narrower switcher focus: alias-aware matching in every path segment",
+   "plugin": "Quick Switcher++",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal for the file half: an alias may also stand for a folder, through its folder note",
+   "plugin": "the-switcher",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different target: file paths and aliases rather than document contents",
+   "plugin": "Omnisearch",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Advanced Metadata Cache",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Folder notes",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Quick switcher that matches each path segment against note names, aliases, folder-note aliases, titles and link texts.",
+ "tags": [
+  "aliases",
+  "folder-notes",
+  "fuzzy-search",
+  "wikilinks"
+ ],
+ "textHash": "68a2ca44a86f62356afcaf0708b0a8f6a1764fde"
+}

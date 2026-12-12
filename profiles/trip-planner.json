@@ -1,0 +1,83 @@
+{
+ "also": [
+  "project-management",
+  "templating"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Scaffold a folder per trip",
+  "Create a note for each trip day",
+  "Generate section notes for flights, hotels, transport and more",
+  "Browse and open trips from one dashboard",
+  "Write an AGENTS.md guardrail file for AI agents"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Screenshots are rendered from the plugin's dashboard code in a browser, not captured in Obsidian, so spacing and colors differ by theme. The AGENTS.md guardrails are advisory, not access control; the README recommends also setting deny rules in the agent's permission settings.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "folders",
+ "problem": "Obsidian has no built-in structure for travel notes, so setting up a folder with daily and section notes for each trip is manual work.",
+ "profiledAt": "2026-12-01",
+ "provider": "Baidu",
+ "readmeHash": "db1107797a0f785e44ba4d8759e4ffbb5e4bcddf",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Query them with Bases or Dataview if you like.",
+   "plugin": "Bases",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Query them with Bases or Dataview if you like.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AGENTS.md tells an AI agent (Claude Code, Codex and other tools that read it) how to fill each note",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AGENTS.md tells an AI agent (Claude Code, Codex and other tools that read it) how to fill each note",
+   "plugin": "Codex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code, Codex or similar AI agent",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Folder-per-trip planner that scaffolds daily notes and travel sections, lists trips on one dashboard, and writes an AI-agent guardrail file.",
+ "tags": [
+  "folder-structure",
+  "note-creation",
+  "daily-notes",
+  "dashboard",
+  "agent-skills"
+ ],
+ "textHash": "2e03fb49fa3b0a928be4ddef05c66c43c9257460"
+}

@@ -1,0 +1,70 @@
+{
+ "also": [
+  "files",
+  "properties"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Encrypt note bodies with a password",
+  "Encrypt selected frontmatter values",
+  "Run encryption commands on a note, selected text or files",
+  "Keep local recovery records and preferences",
+  "Manage a Constance account and credit balance"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an app-wide lock screen; it encrypts individual note bodies and chosen frontmatter values.",
+ "extras": "Requires Obsidian 1.5.0 or later. Encryption runs locally, but account, credit and payment handling go through the Constance v2 service and Paddle, and error reports are sent to Datadog. The README is mostly release notes and billing detail, with usage described only briefly.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Note text and sensitive frontmatter sit in the vault as plain Markdown that anyone with file access can read.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "275574019a0bd3e5273b985be3fb3d302f3a7842",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect your Constance account in plugin settings.",
+   "plugin": "Constance",
+   "type": "integrates"
+  },
+  {
+   "evidence": "New purchases use Paddle and USD.",
+   "plugin": "Paddle",
+   "type": "integrates"
+  },
+  {
+   "evidence": "automatic startup and plugin error reports sent to Datadog",
+   "plugin": "Datadog",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Constance",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 2,
+  "focus": 3
+ },
+ "summary": "Encrypts note bodies and selected frontmatter values locally with password-based authenticated encryption.",
+ "tags": [
+  "encryption",
+  "password-protection",
+  "privacy",
+  "local-first",
+  "secret-storage"
+ ],
+ "textHash": "d3d964f756fb378292c03800a0a71596648d0ec6"
+}

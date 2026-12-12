@@ -1,0 +1,68 @@
+{
+ "also": [],
+ "audience": [
+  "Bases users"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Save a Bases view checkpoint",
+  "Restore a saved view setup with preview",
+  "Undo the last checkpoint restore",
+  "Manage named checkpoints (Pro)",
+  "Compare a checkpoint with the current view (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free tier stores one checkpoint per view; Pro named checkpoints and compare require GitHub Sponsors ($9/month or $29 lifetime) and GitHub sign-in. Mobile and several OSes were not tested; the plugin sends no telemetry.",
+ "intent": "improve",
+ "intentEvidence": "Save a Bases view setup and restore it after temporary changes.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Changing a Bases view sort or filter overwrites the old setup, with no built-in way to restore it.",
+ "profiledAt": "2026-12-07",
+ "provider": "Baidu",
+ "readmeHash": "92326021794a1da4aa5d51c85a7598e2afe901df",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sign in uses the GitHub device flow.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors sponsorship of theluckystrike",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Bases view checkpoint manager that saves a .base view setup and restores it after temporary sort or filter changes.",
+ "tags": [
+  "yaml",
+  "undo",
+  "diff",
+  "github",
+  "freemium",
+  "secret-storage",
+  "command-palette"
+ ],
+ "textHash": "3e4205cf8c5f0910470fe91b5a3772a6787586cb"
+}

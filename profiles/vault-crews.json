@@ -1,0 +1,89 @@
+{
+ "also": [
+  "automation"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run deterministic LLM crews on vault notes",
+  "Validate LLM output against schemas and collected material",
+  "Snapshot notes before writes and undo runs",
+  "Write run logs and Bases dashboard",
+  "Schedule recurring crew runs by interval"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; live streaming needs CORS enabled on LM Studio or Ollama, otherwise falls back to non-streaming; detailed guides are linked outside the README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Free-form local LLM agents can invent paths, write unchecked changes, and leave no way to undo them without git.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "6b13a06f988916001aa4e7879554261a5de4c83a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "powered by a local LLM model (LM Studio or Ollama)",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "powered by a local LLM model (LM Studio or Ollama)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If the LLM Endpoint Manager plugin is installed, the endpoint (and its API key and model) comes from there",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "e.g. tasknotes.query over a folder, optionally with note content",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "LM Studio",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Local LLM agent teams that run deterministic collector-LLM-actions pipelines on vault notes with validated writes and snapshot undo.",
+ "tags": [
+  "ai-agents",
+  "local-llm",
+  "lm-studio",
+  "ollama",
+  "llm",
+  "openai-compatible"
+ ],
+ "textHash": "0bd9e6f97c0465b734f91b3bdc0887248dcff176"
+}

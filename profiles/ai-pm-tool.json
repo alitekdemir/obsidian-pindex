@@ -1,0 +1,83 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Parse requirement frontmatter into project overview",
+  "Track milestone progress and project status",
+  "Sync and commit SVN snapshots",
+  "Draft and send milestone emails",
+  "Generate requirement notes from descriptions"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; executes system svn CLI on user trigger with input validation; LLM output requires human confirmation before writing; no telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "Requirement notes in Obsidian provide no project overview, milestone tracking, SVN snapshot sync, or milestone email workflow without manual project-management work.",
+ "profiledAt": "2026-12-12",
+ "provider": "Meta",
+ "readmeHash": "a0fa6a2898972e31dc553ceeee21b470659ae999",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "calls the Templater plugin's API (only if you have it installed & enabled) to really execute your requirement template",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "calls the system svn command-line client via Node child_process.execFile",
+   "plugin": "svn",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "svn command-line client",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible LLM provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "SMTP server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Project management tool that turns requirement notes into an overview, tracks milestones, syncs SVN snapshots, and sends milestone emails with LLM drafts.",
+ "tags": [
+  "llm",
+  "openai-compatible",
+  "email",
+  "templater",
+  "milestones",
+  "secret-storage",
+  "cli"
+ ],
+ "textHash": "4a97f7943c783b2caae5fef6345c3ac65aae51e7"
+}

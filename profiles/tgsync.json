@@ -1,0 +1,67 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files through Telegram",
+  "Encrypt synced content end-to-end",
+  "Merge concurrent edits to notes",
+  "Restore deleted files and older versions",
+  "Manage vault member roles"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Alpha release; warns against using alongside Obsidian Sync on the same vault, requires backing up keys, and links to docs/USAGE.md and PROTOCOL.md for the full guide and protocol.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Users need a way to sync and share a vault across devices and people without a central server seeing plaintext content.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "ce69a5a69c9f6c7d18c2a1aa15b622d07e3dcea4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "End-to-end encrypted shared notes, synced through a private Telegram group.",
+   "plugin": "Telegram",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Telegram account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Telegram API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "End-to-end encrypted vault sync through a private Telegram group, with collaborative editing and merging of concurrent changes.",
+ "tags": [
+  "telegram",
+  "end-to-end-encryption",
+  "two-way-sync",
+  "crdt",
+  "version-history",
+  "privacy"
+ ],
+ "textHash": "cc2a2a68f0b41eb97724445940da86c523d3ae43"
+}

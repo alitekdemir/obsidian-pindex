@@ -1,0 +1,65 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files bidirectionally with a Nextcloud account",
+  "Detect changes by content hash and Nextcloud sync-token",
+  "Merge conflicting text edits or apply a per-file-type strategy",
+  "Restore past revisions from Nextcloud server version history",
+  "Compare a local file with its remote version and push or pull"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Nextcloud file browser; it syncs a vault that is already open in Obsidian and does not open a Nextcloud folder as a vault.",
+ "extras": "Requires Obsidian 1.13.0 or later; Nextcloud Hub 26 (server 33) or later is recommended. Other WebDAV servers can connect but are unsupported, and a plain WebDAV server falls back to core sync. Automatic sync is off by default on mobile, and large files are skipped there above a size limit.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to keep a vault in sync with a self-hosted Nextcloud server across desktop and mobile devices.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "b78058f0976b280531aa4ee81c32bbb6743351be",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Nextcloud server",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Nextcloud account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Nextcloud app password",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Bidirectional sync plugin that keeps an Obsidian vault and a Nextcloud account in step using hash-based change detection.",
+ "tags": [
+  "nextcloud",
+  "webdav",
+  "self-hosted",
+  "conflict-resolution",
+  "version-history"
+ ],
+ "textHash": "28bf7171693de8bf74bb493f55befb0d70f32ebf"
+}

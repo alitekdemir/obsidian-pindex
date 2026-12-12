@@ -1,0 +1,91 @@
+{
+ "also": [
+  "drawing"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Generate seeded town and region maps",
+  "Generate dungeon, ship and building maps",
+  "Generate outdoor battle maps",
+  "Create notes for numbered places",
+  "Save maps as pictures and for virtual tabletops"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Free core with $6 one-time Mapsmith Pro on itch for virtual tabletop saves; Roll20 walls and lights need a paid Roll20 plan. Also runs in browser with the same Pro key.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Obsidian has no built-in way to generate seeded TTRPG maps in a note and link numbered places to notes about them.",
+ "profiledAt": "2026-12-11",
+ "provider": "Google",
+ "readmeHash": "b01ae5605cfaa12b92b151a3be5cb1d872b915f2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Foundry reads it with the Universal Battlemap Importer module",
+   "plugin": "Foundry",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Save for Atlas VTT. It writes a collection (.atlas-collection.zip) that Atlas VTT opens",
+   "plugin": "Atlas VTT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Roll20 takes it from Create Page, Upload Background",
+   "plugin": "Roll20",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Its hex notes put a mapsmith block in each town and ruin",
+   "plugin": "Hexwright",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Mapsmith Pro",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Foundry",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Atlas VTT",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Roll20",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Seed-based map generator for TTRPG towns, regions, dungeons, ships and buildings drawn in notes with clickable numbered places.",
+ "tags": [
+  "maps",
+  "worldbuilding",
+  "note-creation",
+  "png",
+  "freemium"
+ ],
+ "textHash": "df73d2996a7c22bd7943a9a4f65f76cc5abe35f8"
+}

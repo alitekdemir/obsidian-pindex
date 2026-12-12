@@ -1,0 +1,80 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Stream turn order to players",
+  "Share battle maps with fog of war",
+  "Send handouts to player phones",
+  "Display clocks and dice rolls live",
+  "Generate sharing links and QR codes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a GM screen for the DM's eyes only; it streams game state to players' phones.",
+ "extras": "Costs $12 once on itch.io with a free one-hour trial without a key; uses a server run by the maker while sharing; key is stored in the plugin data folder; also from the maker: Mapsmith.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Game masters need to share live combat state, maps and handouts with players during tabletop sessions without asking players to install software or create accounts.",
+ "profiledAt": "2026-12-04",
+ "provider": "Nvidia",
+ "readmeHash": "36b99f2c39383620c0e48fdc13398a7809925c0b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Quick Initiative: the turn order, whose turn it is, the round, hit points and conditions.",
+   "plugin": "Quick Initiative",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Initiative Tracker: the same, from its tracker.",
+   "plugin": "Initiative Tracker",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Tabletop Clocks: every clock in the open note when you start, and each one as you tick it.",
+   "plugin": "Tabletop Clocks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Dice Tray: the rolls you click.",
+   "plugin": "Dice Tray",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Hexwright: the party's hex-crawl map, only the hexes they've seen, sent again after each day of travel",
+   "plugin": "Hexwright",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "DM Screen key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "TTRPG screen-sharing plugin that streams turn order, clocks, rolls, battle maps and handouts from Obsidian notes to players' phone browsers via a link or QR code.",
+ "tags": [
+  "qr-code",
+  "share-links",
+  "initiative-tracker",
+  "dice-roller"
+ ],
+ "textHash": "354eccf8981ba52ce0f1278e7bbaa04ccb2459a6"
+}

@@ -1,0 +1,94 @@
+{
+ "also": [
+  "templating",
+  "properties"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search AniList, OMDb and RAWG for media",
+  "Create notes from visual presets and body templates",
+  "Edit frontmatter in a themed metadata form",
+  "Sync AniList progress with per-field conflict review",
+  "Render banner and cover artwork blocks"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a 3D rendering engine (Babylon.js); it builds media-tracking notes from provider metadata.",
+ "extras": "Not yet in the community plugin directory; install via BRAT or manually. Books and manga are registered but marked coming soon. Interface available in English and Russian; API keys and the AniList token are stored locally in the plugin's data.json.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Tracking anime, films, series and games in Obsidian means copying provider metadata into notes by hand and updating AniList progress separately.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "f0a718fdddce4c0aaa78a772203ad4b05643399b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "AniList — search anime, fetch full details, import your personal list, and sync progress in both directions.",
+   "plugin": "AniList",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OMDb — search movies and series and pull the full IMDb-style payload (requires a free API key).",
+   "plugin": "OMDb",
+   "type": "integrates"
+  },
+  {
+   "evidence": "RAWG — search games and fetch cover, banner, platforms, developers, stores, ESRB, Metacritic and RAWG ratings",
+   "plugin": "RAWG",
+   "type": "integrates"
+  },
+  {
+   "evidence": "best-effort main story, main + extra and completionist times for games",
+   "plugin": "HowLongToBeat",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install and enable BRAT.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "AniList",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OMDb API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "RAWG API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Builds a media library of Markdown notes from AniList, OMDb and RAWG searches, with preset-driven frontmatter and two-way AniList progress sync.",
+ "tags": [
+  "movies",
+  "cover-art",
+  "banner",
+  "yaml",
+  "api-key",
+  "local-first"
+ ],
+ "textHash": "c2c22fdc94bc214b7b0e3509f214ef996a26fe1a"
+}

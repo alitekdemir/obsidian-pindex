@@ -1,0 +1,71 @@
+{
+ "also": [
+  "annotation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Move and resize existing PDF regions",
+  "Update source Markdown region links",
+  "Sync matching Canvas cards and Excalidraw crops",
+  "Update Excalidraw PDF crop, link and frame"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only with a Chinese interface; does not modify the original PDF file, create initial region links, or support remote PDFs.",
+ "intent": "improve",
+ "intentEvidence": "PDF++ by Ryota Ushio provides the region-link workflow this companion extends.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "Adjusting an existing PDF region in Obsidian requires drawing a new selection and inserting it again instead of moving or resizing the original link.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "6a7955c742c12a05a218a4740aa923ff3199a3ae",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "PDF++ by Ryota Ushio provides the region-link workflow this companion extends.",
+   "plugin": "PDF++",
+   "type": "extends"
+  },
+  {
+   "evidence": "Excalidraw for Obsidian provides drawing and PDF-crop integration.",
+   "plugin": "Excalidraw for Obsidian",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "PDF++",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Excalidraw",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Companion plugin for PDF++ that resizes and moves existing PDF regions and updates the source Markdown link and matching Canvas and Excalidraw crops.",
+ "tags": [
+  "pdf-annotation",
+  "excalidraw",
+  "wikilinks",
+  "drag-and-drop",
+  "chinese"
+ ],
+ "textHash": "ea995008330790e6390cbd7f5667eca1ffca0da0"
+}

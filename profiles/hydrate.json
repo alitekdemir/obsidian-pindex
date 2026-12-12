@@ -1,0 +1,114 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with vault notes for contextual answers",
+  "Search vault by meaning using embeddings",
+  "Generate outlines, summaries and new content",
+  "Expand selected text with AI",
+  "Run agent tasks with MCP tools"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only with no mobile support; free and open source with no Hydrate account, subscription or telemetry, and API keys and ChatGPT sign-in tokens are stored in the plugin's data.json.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to chat with notes, search by meaning, or generate content from vault material.",
+ "profiledAt": "2026-12-10",
+ "provider": "Meta",
+ "readmeHash": "c5bde1caa592b1ef29f2af0616046ab2cf6d82d7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Hydrate uses your own API key for OpenAI, Anthropic or Google.",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Hydrate uses your own API key for OpenAI, Anthropic or Google.",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Hydrate uses your own API key for OpenAI, Anthropic or Google.",
+   "plugin": "Google",
+   "type": "integrates"
+  },
+  {
+   "evidence": "You can use your ChatGPT plan instead of an OpenAI API key.",
+   "plugin": "ChatGPT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Use any server that speaks the OpenAI chat completions API, such as Ollama, LM Studio or OpenRouter.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Hydrate supports semantic search using local embeddings via LM Studio.",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Use any server that speaks the OpenAI chat completions API, such as Ollama, LM Studio or OpenRouter.",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "ChatGPT plan",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "LM Studio",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Cursor-like AI note agent with MCP support that chats with vault notes and searches by meaning.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "semantic-search",
+  "embeddings",
+  "mcp",
+  "byok",
+  "openai-compatible",
+  "lm-studio"
+ ],
+ "textHash": "c4c3db30b03f3866f2fbc9f0881c637d9e698358"
+}

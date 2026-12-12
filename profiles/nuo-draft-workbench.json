@@ -1,0 +1,88 @@
+{
+ "also": [
+  "publishing",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Preview notes for WeChat and X Articles",
+  "Apply layout presets and themes for WeChat",
+  "Review and polish text with AI tools",
+  "Push drafts to WeChat Official Accounts",
+  "Send drafts to X Articles via Chrome extension"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "X Articles delivery requires a separate Chrome extension and a local relay on 127.0.0.1:8765; the plugin makes network requests only on explicit actions and contains no analytics or telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "The author publishes to both WeChat Official Accounts and X Articles and built it after repeatedly facing broken formatting, missing images, and copy-paste problems when turning Obsidian notes into articles.",
+ "primary": "integrations",
+ "problem": "Turning an Obsidian note into a clean WeChat or X Article draft involves broken formatting, missing images, wide tables, and copy-paste editors.",
+ "profiledAt": "2026-12-11",
+ "provider": "Google",
+ "readmeHash": "988a6feddc5f93f54c7769dc419aebbda332f29e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "direct draft push & update",
+   "plugin": "WeChat Official Accounts",
+   "type": "integrates"
+  },
+  {
+   "evidence": "local relay + Chrome extension draft delivery",
+   "plugin": "X Articles",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Called only when you run AI Review, AI Polish, AI Layout",
+   "plugin": "OpenAI-Compatible AI API",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "WeChat Official Account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "WeChat AppID/AppSecret",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible AI API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Chrome extension",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Publishing workbench that previews Markdown notes and sends drafts to WeChat Official Accounts and X Articles with layout and AI editing tools.",
+ "tags": [
+  "wechat",
+  "twitter",
+  "openai-compatible",
+  "browser-extension",
+  "proofreading",
+  "typography"
+ ],
+ "textHash": "b56475b9d8413da223dab1f7dc336389746b9860"
+}

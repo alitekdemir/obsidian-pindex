@@ -1,0 +1,74 @@
+{
+ "also": [
+  "research"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Fetch Quran passages",
+  "Fetch Hadith passages",
+  "Insert Tafsir explanations",
+  "Preview fetched passages before inserting",
+  "Manage offline databases"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "README warns users to verify fetched Hadith and provider links, notes Hadith JSON Ibn Majah numbering is corrupted, and states online fetch limits can be exceeded by offline or cached results up to 500 per fetch.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to fetch Quran, Hadith, and Tafsir passages from selectable online or offline sources and insert them into a note.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "e6e15424a603662067f4cb05361f90fdb96f9a79",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Arabic Quran text and translations discovered from its edition catalog.",
+   "plugin": "Al Quran Cloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Arabic text and English translations listed by the provider adapter, including translation footnotes.",
+   "plugin": "Quran Unlocked",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Collections and translations from its edition catalog, with Arabic and translation editions retrieved separately.",
+   "plugin": "hadith-api",
+   "type": "integrates"
+  },
+  {
+   "evidence": "All 36 supported books with Arabic and English text.",
+   "plugin": "Hadith Unlocked",
+   "type": "integrates"
+  },
+  {
+   "evidence": "17 books from the newest published Sunnah.com snapshot with Arabic text",
+   "plugin": "Sunnah.com (December dataset)",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Quran and Hadith fetcher that inserts Quran, Tafsir, and Hadith passages from online providers or offline databases.",
+ "tags": [
+  "quran",
+  "arabic",
+  "scripture",
+  "translation",
+  "offline",
+  "multilingual"
+ ],
+ "textHash": "59db52d90a5d4a602fb05d78407faff695b976d1"
+}

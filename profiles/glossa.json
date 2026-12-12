@@ -1,0 +1,91 @@
+{
+ "also": [
+  "research"
+ ],
+ "audience": [
+  "academics",
+  "researchers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Chat about the active note, PDF or @-mentioned file",
+  "Link answers to cited pages and quoted passages",
+  "Propose and review file edits before writing",
+  "Run agent tasks with learned skills and sandboxed writes",
+  "Connect API endpoints or local coding CLIs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a glossary or language-learning tool; it is an AI chat sidebar for notes and PDFs.",
+ "extras": "Requires desktop Obsidian 1.12.0 or later. No account and no telemetry; chat history is saved as plain text in the vault, and the chosen provider may charge for requests. Automatic update checks contact GitHub at most once every 12 hours and can be disabled. Detailed guides live on an external documentation site.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to ask a model about the current note or PDF and get answers that link back to the cited page.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "0e5bf64c701242d64e019812c3bb101e2f71397c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "You can also use an installed Codex, Claude Code or Grok CLI with its existing login.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "You can also use an installed Codex, Claude Code or Grok CLI with its existing login.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "You can also use an installed Codex, Claude Code or Grok CLI with its existing login.",
+   "plugin": "Grok CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The 2.0.0 build adds text chat with Pi and OpenCode 2.",
+   "plugin": "OpenCode 2",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "API key for an OpenAI-compatible, Anthropic-compatible or local endpoint",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex, Claude Code or Grok CLI",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Model provider API",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "AI chat sidebar that answers questions about notes and PDFs with page citations and proposes file edits for review.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "rag",
+  "citations",
+  "mcp",
+  "codex",
+  "semantic-search"
+ ],
+ "textHash": "2864f31f946e4c02dca8b04e1fa7e7714a150a74"
+}

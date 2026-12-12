@@ -1,0 +1,67 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files with OneDrive in both directions",
+  "Resolve conflicts by last write, duplicate, or manual choice",
+  "Authenticate with device code flow on desktop and mobile",
+  "Optionally sync app settings, plugins, snippets, and bookmarks",
+  "Exclude files through hardcoded rules and a .syncIgnore file"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Pull-only mode is marked experimental. The author works on the OneDrive team but states the plugin is not an official Microsoft plugin. Upgrading from 1.0.x requires disconnecting and reconnecting. Tokens are kept in Obsidian's SecretStorage rather than data.json.",
+ "intent": "alternative",
+ "intentEvidence": "Why this over native OneDrive file sync?",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author built it as something he needed himself and wanted to share with others.",
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to keep a vault in step with OneDrive, and generic OneDrive file sync carries device-specific clutter and last-writer-wins conflicts.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "148af92fd1b389466866fe2af4938efbecef36b0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync your Obsidian vault with OneDrive.",
+   "plugin": "OneDrive",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Microsoft account (personal, work, or school)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Azure app registration client ID for work/school accounts",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Two-way sync between an Obsidian vault and OneDrive, with device-code sign-in, conflict handling, and optional syncing of settings and plugins.",
+ "tags": [
+  "onedrive",
+  "two-way-sync",
+  "conflict-resolution",
+  "oauth",
+  "ios",
+  "android"
+ ],
+ "textHash": "daf43ecbfa36dfc658e266aeea78a254ae3e5fb6"
+}

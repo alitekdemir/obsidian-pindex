@@ -1,0 +1,85 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync server folder mail into notes",
+  "Import .eml files into vault",
+  "Send mail and iMIP invitations via SMTP",
+  "Relink mail threads in notes",
+  "Extract attachments from mail notes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "TLS is required and OAuth providers are not supported; sync, sending and inbox need desktop, and the optional pseudonymizer plugin is not published yet.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Selected mail on a server has no way to become vault notes without manual copying, and reading it must not mark messages as read.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "1734c4902cd0f2fb302919bcab83d98514c052ef",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the plugin delivers iMIP calendar invitations on behalf of the sister plugin calendar-notes",
+   "plugin": "calendar-notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "create a TaskNotes task",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Mailstone can hand every new mail to a separate plugin, pseudonymizer, before the note is written",
+   "plugin": "pseudonymizer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "or by the Filename Sanitizer plugin if installed",
+   "plugin": "Filename Sanitizer",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "IMAP/SMTP account",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "pseudonymizer",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "IMAP sync that turns mail in a server allowlist folder into Markdown notes with .eml originals, and sends mail via SMTP.",
+ "tags": [
+  "email",
+  "inbox",
+  "threads",
+  "tasknotes",
+  "ics",
+  "cli"
+ ],
+ "textHash": "a13fdfe62d90cd16f227cc8f61a0c6a82fe42ec9"
+}

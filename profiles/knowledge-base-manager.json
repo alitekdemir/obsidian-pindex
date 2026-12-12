@@ -1,0 +1,66 @@
+{
+ "also": [
+  "folders",
+  "templating"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create and register library folders from templates",
+  "Stage, diff and commit changes per library",
+  "Browse commit history and compare two commits",
+  "Run general and template-specific library checks",
+  "Move or rename a library with a preview of affected links"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates",
+   "Search",
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a note-linking or knowledge-graph tool; it manages separate library folders with their own templates, checks and Git repositories.",
+ "extras": "Desktop only (Obsidian 1.15.1 or later); detailed guides are in Simplified Chinese; includes an offline CLI and 18 built-in templates; released under 0BSD.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "git",
+ "problem": "Keeping several projects in one vault mixes their Git history, templates and validation rules together.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "8866a6d134da27feb4bcbe092e91a6fe38a366ac",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Its Git interface includes code adapted from Obsidian Git 2.43.0 under the MIT license.",
+   "plugin": "Obsidian Git",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Sidebar manager for separate knowledge-base libraries in one vault, each with its own folder, templates, checks and Git history.",
+ "tags": [
+  "version-history",
+  "cli"
+ ],
+ "textHash": "9336e3e1f303ab2f4f944fa59e15446525e9138f"
+}

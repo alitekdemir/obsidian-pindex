@@ -1,0 +1,75 @@
+{
+ "also": [
+  "developers"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Install plugins from GitHub, Forgejo, Gitea, or raw URLs",
+  "Subscribe to JSON plugin catalogs",
+  "Adopt and track already installed plugins",
+  "Verify release asset checksums before writing",
+  "Store per-host access tokens in Obsidian's keychain"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "First install is manual; private GitHub sources are experimental; raw fallback only knows main and master; release notes are untrusted input.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "Not every plugin is in the Community Store, and the Store's GitHub dependency can make plugins uninstallable when an account is flagged.",
+ "primary": "utilities",
+ "problem": "Obsidian's Community Store does not cover private, self-hosted, or unreleased plugins, and depends on GitHub.",
+ "profiledAt": "2026-12-07",
+ "provider": "Baidu",
+ "readmeHash": "1aae11c7e5e0e8b83d61d4617d2641af60bb3ac9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "GitHub, Forgejo, Gitea, or a plain raw-file URL",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GitHub, Forgejo, Gitea, or a plain raw-file URL",
+   "plugin": "Forgejo",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GitHub, Forgejo, Gitea, or a plain raw-file URL",
+   "plugin": "Gitea",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "A git forge or raw-file URL host",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Per-host access token for private repositories",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Plugin installer and updater that installs Obsidian plugins from GitHub, Forgejo, Gitea, or raw URLs and subscribes to JSON catalogs.",
+ "tags": [
+  "plugin-management",
+  "github",
+  "gitea",
+  "self-hosted",
+  "cli",
+  "secret-storage"
+ ],
+ "textHash": "8e224b1fc352680a9a604a7ae4da58abcc5d2af9"
+}

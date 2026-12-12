@@ -1,0 +1,71 @@
+{
+ "also": [
+  "links"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Render a discussion card from a fenced code block",
+  "Show answer state and accepted answer text",
+  "Cache fetched text with its fetch time",
+  "Copy a Markdown brief of the card and answer",
+  "List several discussions with answer filters (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an in-vault comment or collaboration tool; it only displays GitHub Discussions fetched over the network.",
+ "extras": "Single card is free; the discussion-list block needs a GitHub Sponsors payment ($9/month or $29 once). Cached discussion text is written to the plugin data.json, which sync or backup tools may copy. README lists untested areas: live authenticated reads, private repositories, token expiry, the real payment and sign-in flow, GitHub Enterprise, Linux, Windows, Live Preview and mobile.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Reading a GitHub discussion means leaving Obsidian, so project notes and the discussions behind them sit in separate places.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "6815166f61417d495436b8d2a8c0b3ceb49c0a13",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "In Reading view, the plugin reads that discussion and draws a card with its title, body and answer state.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub Discussion read token",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors sponsorship (NoteMods Pro)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Renders a GitHub Discussion's title, body and answer state as a card inside a note from a fenced code block.",
+ "tags": [
+  "github",
+  "api-key",
+  "secret-storage",
+  "clipboard",
+  "freemium"
+ ],
+ "textHash": "3a0e9e619244de8973483db52a50d932c81aeb91"
+}

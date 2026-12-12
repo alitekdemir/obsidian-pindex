@@ -1,0 +1,96 @@
+{
+ "also": [
+  "import",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Play linked and local videos",
+  "Convert platform links to notes",
+  "Transcribe speech with local Whisper",
+  "Generate timestamped AI summaries",
+  "Sync Douyin and Bilibili favorites"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer",
+   "Embeds",
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; the local media service binds only to 127.0.0.1 with a per-session token, and visual-model frame reading can incur API costs.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "video",
+ "problem": "Obsidian has no built-in way to play linked or local videos in a side pane and turn platform links, subtitles or recordings into searchable timestamped notes.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "f4a63b3d81146e517003becec4a022c5bc280430",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "aidenlx/media-extended —— 媒体播放 + 时间戳笔记的产品形态",
+   "plugin": "aidenlx/media-extended",
+   "type": "inspired"
+  },
+  {
+   "evidence": "larryxu001/video-transcript-obsidian-fetch —— 字幕优先、无字幕再转写的取舍",
+   "plugin": "larryxu001/video-transcript-obsidian-fetch",
+   "type": "inspired"
+  },
+  {
+   "evidence": "vancoder4-cyber/anycontent-obsidian-importer —— 多平台链接统一成 Markdown 的思路",
+   "plugin": "vancoder4-cyber/anycontent-obsidian-importer",
+   "type": "inspired"
+  },
+  {
+   "evidence": "DiTingAI/obsidian-aiditing —— B站 时间戳跳转的写法",
+   "plugin": "DiTingAI/obsidian-aiditing",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python 3.9+ with faster-whisper and yt-dlp",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible model API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "magpie local gateway",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Bilibili or Douyin account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Video player that plays linked and local videos in a separate pane and converts web links into timestamped notes with transcription, AI summaries and OCR.",
+ "tags": [
+  "bilibili",
+  "whisper",
+  "transcription",
+  "timestamps",
+  "summarization",
+  "subtitles",
+  "youtube"
+ ],
+ "textHash": "48787da2e806edf8edf9e5ff2b570593beff7716"
+}

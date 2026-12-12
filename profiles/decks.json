@@ -1,0 +1,81 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Turn tagged notes into flashcards from headings, tables, clozes and image occlusions",
+  "Schedule reviews with FSRS-6 profiles and per-tag retention targets",
+  "Optimize FSRS weights from the user's own review history",
+  "Import Anki packages and migrate Spaced Repetition cards with their history",
+  "Run graded exam sessions and show review statistics"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a slideshow or presentation tool; a deck here is a set of flashcards.",
+ "extras": "AI features and the deck directory are optional and need a DecksMD account or your own API key; Decks Pro is free to try with a card limit, and the rest of the plugin is free. Full guides live on decksmd.app.",
+ "intent": "alternative",
+ "intentEvidence": "Decks was built as an alternative for users who want a different architectural approach",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Decks was built as an alternative for users who want a different architectural approach: purely structural Markdown (no special syntax) and conflict-free syncing via a local SQLite database.",
+ "primary": "flashcards",
+ "problem": "Reviewing notes as flashcards in Obsidian normally means writing special card syntax or maintaining a separate deck.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "1dc98ac32d82b5eeadae2d23b5156e05ee068f58",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Decks was built as an alternative for users who want a different architectural approach",
+   "plugin": "Spaced Repetition",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Import an Anki .apkg export in one click — your decks, cards, media, and review history come with you",
+   "plugin": "Anki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Decks you add in the DecksMD app appear here too, with the reviews done in the app",
+   "plugin": "DecksMD",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI, Anthropic, Google or OpenAI-compatible API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "DecksMD account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "DecksMD Pro",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Spaced-repetition flashcard plugin that turns tagged notes, tables, clozes, image occlusions and canvases into FSRS-scheduled cards.",
+ "tags": [
+  "spaced-repetition",
+  "fsrs",
+  "anki",
+  "cloze",
+  "image-occlusion"
+ ],
+ "textHash": "2ca43def754af42ac43b6d21f6ac0e04d33ce0c6"
+}

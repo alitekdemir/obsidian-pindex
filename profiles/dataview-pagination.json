@@ -1,0 +1,67 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Paginate Dataview tables and lists",
+  "Add page navigation and jump-to-page controls",
+  "Configure page size and control placement",
+  "Preserve place across view refreshes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is a demo vault shipped with each release and browsable on GitHub. Beta releases install via the BRAT plugin. The README compares it against Bases Paginator, Bases Plus, Bases Utilities and QueryDash, which page Bases rather than Dataview. TASK and CALENDAR queries and single-page results are left unchanged.",
+ "intent": "improve",
+ "intentEvidence": "Adds pagination to Dataview tables and lists, so a query with thousands of results stays fast and readable.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "tables",
+ "problem": "Dataview queries that return thousands of rows render as one long, slow, hard-to-read table or list.",
+ "profiledAt": "2026-12-06",
+ "provider": "Baidu",
+ "readmeHash": "0d42da03e95823914939311f99db48af1df317bf",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Adds pagination to Dataview tables and lists",
+   "plugin": "Dataview",
+   "type": "extends"
+  },
+  {
+   "evidence": "Same goal for existing Dataview queries; no rewrite needed",
+   "plugin": "Datacore",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Pagination add-on for Dataview that splits large TABLE, LIST, dv.table and dv.list results into pages with navigation controls.",
+ "tags": [
+  "dataview",
+  "pagination",
+  "lists",
+  "query-language"
+ ],
+ "textHash": "635e99710f5221367c8b1fc0a124a82faa238b03"
+}

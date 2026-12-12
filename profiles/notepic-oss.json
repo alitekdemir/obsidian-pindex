@@ -1,0 +1,70 @@
+{
+ "also": [
+  "integrations",
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Upload a note's images to Aliyun OSS",
+  "Compress images before upload",
+  "Rewrite image links to OSS URLs in place",
+  "Find and delete unreferenced local images across the vault",
+  "Download a linked image to a chosen local folder"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "The unused-image cleanup works without an OSS account, but the scan only sees references inside the vault. Plugin settings, including OSS access keys, are stored in plaintext in the vault's data.json; the README advises a dedicated RAM user with limited permissions and gitignoring that file. A companion NotePic CLI handles batch uploads.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "images",
+ "problem": "Images in notes stop loading once a note is shared or published, and unused local images pile up in the vault with no easy way to find them.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "b167ce40f956d4310391b51182c644194021f09e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Upload pictures from your notes to Aliyun OSS",
+   "plugin": "Aliyun OSS",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For batch uploads from multiple articles, use NotePic CLI.",
+   "plugin": "NotePic CLI",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Aliyun OSS bucket",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Aliyun OSS Access Key ID and Access Key Secret",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Image manager that uploads a note's images to Aliyun OSS, compresses them, rewrites the links in place, and finds unused vault images.",
+ "tags": [
+  "image-hosting",
+  "image-compression",
+  "webp",
+  "trash",
+  "cli"
+ ],
+ "textHash": "f5b3b7c075577efe62c260fc0ec89911785a0fea"
+}

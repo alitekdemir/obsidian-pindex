@@ -1,0 +1,77 @@
+{
+ "also": [
+  "project-management"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Embed a Kanban board file in any note",
+  "Limit and order lanes and hide checked cards",
+  "Check off cards and write the change back to the board file",
+  "Move and add cards on the board (Pro)",
+  "Group cards into swimlane rows by tag or field (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free version covers one board per embed with lane picking, hidden done cards, check-off and live update; moving cards, adding cards, multiple boards, card filters and swimlanes need Pro ($29 once or $9/month via GitHub Sponsors). After an update the plugin opens a What's new tab that suggests other NoteMods plugins and Zovo Chat; it can be turned off in settings.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "A Kanban board is only visible in its own file, so project and daily notes cannot show or check off its cards.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "d8113c5825f8e0320b5c32defa8c408eb3c4e830",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "When the board file changes, in the Kanban plugin or after a sync, the embeds of that board draw again.",
+   "plugin": "Kanban",
+   "type": "extends"
+  },
+  {
+   "evidence": "When the Tasks plugin is on, a card that you check gets the Tasks done date",
+   "plugin": "Tasks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "NoteMods Pro (GitHub Sponsors)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Embeds a Kanban board file inside any note, showing lanes side by side with live updates, lane picking and card check-off.",
+ "tags": [
+  "kanban",
+  "tasks-plugin",
+  "checkboxes",
+  "drag-and-drop",
+  "live-preview",
+  "freemium"
+ ],
+ "textHash": "442d97651c5a4818dd9f4431a54e4092699a8b9b"
+}

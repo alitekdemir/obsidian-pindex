@@ -1,0 +1,78 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Track money in plain-text Beancount files",
+  "Show net worth, spending, and budgets on a dashboard",
+  "Run live BQL queries inside notes",
+  "Import bank CSV statements as transactions",
+  "Edit .beancount files with syntax highlighting and autocompletion"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; requires local Python, Beancount, bean-query, and bean-price (optional); ledger files must live inside the vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "finance",
+ "problem": "Obsidian has no native way to track finances in Beancount plain-text files or run live Beancount queries inside notes.",
+ "profiledAt": "2026-12-08",
+ "provider": "Nvidia",
+ "readmeHash": "f5f5595f1cebbe2e39e324ff66f6adf5bbed7f5a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Built on Beancount.",
+   "plugin": "Beancount",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python 3.9+",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Beancount v3+",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "bean-query",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "bean-price",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "WSL",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Beancount dashboard tracking money in plain-text Beancount files inside Obsidian, with live BQL queries, transaction forms, budgets, and bank-statement import",
+ "tags": [
+  "python",
+  "local-first",
+  "plain-text",
+  "budgeting"
+ ],
+ "textHash": "00eb7250eaaa2c30bec1946fd3b5ef99fd64f9a8"
+}

@@ -1,0 +1,70 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import Plaud recordings as markdown notes",
+  "Download transcripts, summaries, and attachments",
+  "Auto-sync recordings on a schedule",
+  "Organize notes into dated subfolders",
+  "Rename recordings with optional Plaud title write-back"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Callouts"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Early alpha using an undocumented, reverse-engineered Plaud web API that can break when Plaud changes it; desktop only and requires Obsidian 1.13.1+; the session token is stored in Obsidian SecretStorage (not data.json) and there is no telemetry; issues tracked on GitHub, discussion on Discord.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Plaud.AI meeting recordings, transcripts, and AI summaries live outside the vault and cannot be brought into Obsidian as notes.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "c00ee6cb12a4bd793653dce30672980b3028b4dd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Import meeting recordings, AI summaries, transcripts, and attachments from Plaud.AI into your Obsidian vault",
+   "plugin": "Plaud.AI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "informed by prior community work, most directly rsteckler/applaud",
+   "plugin": "rsteckler/applaud",
+   "type": "inspired"
+  },
+  {
+   "evidence": "with cross-validation against JamesStuder/Plaud_API",
+   "plugin": "JamesStuder/Plaud_API",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Plaud.AI",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Importer that pulls meeting recordings, AI summaries, transcripts, and attachments from Plaud.AI into the vault as markdown notes.",
+ "tags": [
+  "transcription",
+  "meeting-notes",
+  "yaml"
+ ],
+ "textHash": "7fc55ea756a406ec49aa6b12891f66ba328ebddd"
+}

@@ -1,0 +1,77 @@
+{
+ "also": [
+  "publishing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish notes to Blygger Studio",
+  "Read followed blygs in Daily and reader",
+  "Quote and reply to blyg items",
+  "Save posts for later on Studio shelf",
+  "Preview changes before publishing"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Reader and several features are experimental and off by default; Studio token expires after 30 days and must be recreated.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "To keep vault files as the master copies while publishing, following Obsidian's file-over-app idea that writing should outlive any one app.",
+ "primary": "integrations",
+ "problem": "Obsidian notes cannot be published to a Blygger Studio or used to read and reply to followed blygs without leaving the vault.",
+ "profiledAt": "2026-12-10",
+ "provider": "Google",
+ "readmeHash": "46c4676c80f71aca9c378f94fe0906bc3003b1f3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "it sends your notes to a Studio that you own and have signed in to",
+   "plugin": "Blygger Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Only if you use the older GitHub mode.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Blygger Studio",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Blygger Studio access token",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Client for publishing vault notes to a self-hosted Blygger Studio and reading, quoting, and replying to followed blygs.",
+ "tags": [
+  "blog",
+  "self-hosted",
+  "rest-api",
+  "reading",
+  "quotes",
+  "threads"
+ ],
+ "textHash": "aeb7779b25a0e30f1a4e9d93a3475fcb15477e6a"
+}

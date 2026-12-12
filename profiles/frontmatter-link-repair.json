@@ -1,0 +1,59 @@
+{
+ "also": [
+  "links",
+  "formatting"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Preview unquoted wikilinks in selected frontmatter keys",
+  "Add double quotes around complete wikilink values",
+  "Detect repairable keys by scanning a folder",
+  "Save .bak restore copies before writing notes",
+  "Skip ambiguous YAML and report the reason"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a broken-link finder; it only adds double quotes around complete wikilinks in the frontmatter keys you select.",
+ "extras": "Core repair is free; saved presets and the Markdown repair report need a NoteMods Pro sponsorship through GitHub Sponsors. The preview shows up to 200 notes, and there is no undo button: you copy text back from the restore copy by hand.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "properties",
+ "problem": "Hand-written or imported notes can hold unquoted wikilinks in frontmatter that YAML reads incorrectly, and fixing them note by note across a vault is slow.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "82448c65364acfe09ca8d205904ef079dd73f43b",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors (NoteMods Pro)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Finds unquoted wikilinks in raw YAML frontmatter, previews the old and new line of each match, and adds double quotes after saving a restore copy.",
+ "tags": [
+  "wikilinks",
+  "yaml",
+  "batch-processing"
+ ],
+ "textHash": "f66dbc5c8ae54fb8d9751c615662c426ec108587"
+}

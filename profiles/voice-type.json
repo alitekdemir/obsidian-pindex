@@ -1,0 +1,67 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Dictate speech into the editor at the cursor",
+  "Transcribe local audio files, optionally over a time range",
+  "Record meeting audio while transcribing live",
+  "Save transcripts as Markdown notes with YAML frontmatter",
+  "Expose a JavaScript API for other plugins to add voice input"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Recognition engines and language models are downloaded on first use and cached in IndexedDB, so later transcription works offline; a public JavaScript API (version 3) lets other plugins attach microphones to inputs, open a dictation modal, transcribe files and listen to events.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted speech recognition to run privately on the user's own device, without cloud services, external transcription APIs, subscriptions or API keys.",
+ "primary": "audio",
+ "problem": "Getting speech into Obsidian normally means cloud transcription services, external APIs, subscriptions or API keys, so dictation is unavailable offline.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "413b1b592f3d21d4f85778507adba685f64afa7c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Avak supports advanced date metadata when working with the Persian Calendar plugin.",
+   "plugin": "Persian Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Microphone access",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Persian Calendar",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Offline speech-to-text plugin that dictates into notes, transcribes audio files, records meetings, and saves transcripts as Markdown files.",
+ "tags": [
+  "speech-to-text",
+  "transcription",
+  "offline",
+  "local-first",
+  "persian",
+  "voice-memos"
+ ],
+ "textHash": "042204808d98b96520c47f56828ad84d2db3ffa6"
+}

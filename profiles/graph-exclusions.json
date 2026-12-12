@@ -1,0 +1,45 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Hide notes from the global and local graph views",
+  "Create reusable exclusion rules with path, file or tag queries",
+  "Toggle each rule on or off",
+  "Autocomplete path:, file: and tag: operators",
+  "Share rules between the global graph and all local graphs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Hooks into Obsidian's internal graph renderer because the graph view has no public filtering API, so a future Obsidian update may break it; a warning is logged in the developer console if exclusions stop working. The plugin does not use the network or access files outside the vault.",
+ "intent": "improve",
+ "intentEvidence": "Graph Exclusions adds an Exclusions section inside the Filters panel of both the global graph and the local graph.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "graph",
+ "problem": "Hiding a folder, tag or group of files from the graph means rewriting the graph's search filter every time.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "b60bfb4edea59639954008a0bfa451d1ef1abbef",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Adds a toggleable Exclusions section to the graph view filters that hides notes by path, file name or tag.",
+ "tags": [
+  "local-graph"
+ ],
+ "textHash": "ef525cbb6c9b46c3b7e5f67453ba9efd8580537e"
+}

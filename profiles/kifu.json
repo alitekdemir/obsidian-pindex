@@ -1,0 +1,81 @@
+{
+ "also": [
+  "bases"
+ ],
+ "audience": [
+  "go-players"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Draw Go positions",
+  "Create numbered figures",
+  "Play interactive problems",
+  "Edit SGF files",
+  "Import games and problems"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Embeds",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13 or later; goes online only to fetch a requested game, problem, or SGF file, and optionally loads What's new animations from GitHub.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "drawing",
+ "problem": "Obsidian has no way to draw Go positions, numbered move sequences, or solvable problems in a note.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "8538338dbfb9bad323f7c569be96667a93ef0c59",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Import a game or puzzle from online-go.com",
+   "plugin": "OGS",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Import a problem from goproblems.com",
+   "plugin": "goproblems.com",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Import a joseki from Josekipedia",
+   "plugin": "Josekipedia",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Import a diagram from Sensei's Library",
+   "plugin": "Sensei's Library",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "goproblems.com API token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Go board renderer that draws print-style positions, numbered figures, and interactive problems from SGF in notes.",
+ "tags": [
+  "diagrams",
+  "svg",
+  "embeds",
+  "wikilinks",
+  "api-key",
+  "touch"
+ ],
+ "textHash": "98eefc2649974dfdb0bf586c7ea21364bbf62f4f"
+}

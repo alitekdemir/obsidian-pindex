@@ -1,0 +1,98 @@
+{
+ "also": [
+  "canvas",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Branch and reconnect AI chats",
+  "Inspect included context on canvas",
+  "Attach and summarize documents",
+  "Maintain tagged Markdown memory",
+  "Switch project-specific chats and memory"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; live providers may require accounts, credits, or API keys; PDF text extraction needs installed pdftotext or Python with pypdf; no telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to branch AI chats, inspect the exact request context, and keep reusable Markdown project memory.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "c374b3d373853abc08b3a9d8c6769d0ad6192089",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Upgrade from Dendrite 0.6.0",
+   "plugin": "Dendrite 0.6.0",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Runs your locally installed OpenAI Codex CLI and uses its existing sign-in.",
+   "plugin": "OpenAI Codex CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Uses OpenAI’s separate Sign in with ChatGPT preview",
+   "plugin": "ChatGPT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Extracting text from PDFs can run an already installed pdftotext or Python with pypdf.",
+   "plugin": "pdftotext",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI Codex CLI",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "ChatGPT account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Compatible API key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Provider subscription or credits",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "pdftotext or Python with pypdf",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Branching AI chat plugin that connects notes as context, builds Markdown project memory, and shows the context sent to the model.",
+ "tags": [
+  "ai-chat",
+  "codex",
+  "openai",
+  "chatgpt",
+  "summarization",
+  "docx"
+ ],
+ "textHash": "517af9050cd64c8200918941d403ede9a523105c"
+}

@@ -1,0 +1,65 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Compare vault files with WebDAV folder",
+  "Inspect content differences and conflicts",
+  "Merge independent line edits",
+  "Verify file bytes and shared content",
+  "Commit confirmed changes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only with no mobile support; uses Node.js filesystem APIs, stores verification cache in device-local IndexedDB outside the vault, and does not automatically delete original versions or checkpoints.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to compare vault content with a WebDAV folder by content, inspect conflicts, and merge independent edits without relying on modification times.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "46a9881cce252d188237474c5afe1a62eaeef101",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Compare notes and attachments in your Obsidian vault with a WebDAV folder by their content.",
+   "plugin": "WebDAV",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the project's MDSync development origins are documented in THIRD_PARTY_NOTICES.md",
+   "plugin": "MDSync",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "WebDAV",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "WebDAV sync tool that compares vault notes and attachments by content and merges conflicts with a line-level three-way merge.",
+ "tags": [
+  "webdav",
+  "two-way-sync",
+  "conflict-resolution",
+  "diff"
+ ],
+ "textHash": "f114e37f3f3ae2b3241137f13e0f899957d44e17"
+}

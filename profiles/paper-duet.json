@@ -1,0 +1,88 @@
+{
+ "also": [
+  "annotation",
+  "research"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Read a PDF in a two-column original and translation view",
+  "Highlight text and place text boxes in either PDF",
+  "Translate a full paper through an OpenAI-compatible model into a Chinese PDF",
+  "Sync or independently scroll, zoom and jump pages across both panes",
+  "Ask questions about the paper and selection through the Claudian plugin"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "macOS only; scanned PDFs without extractable text are not supported; full translation needs a terminal-installed Python/BabelDOC setup and may incur API charges; renamed from Paper Lens 0.2.0, whose settings, translations and annotations carry over.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "Obsidian has no built-in way to read and annotate research PDFs, and no way to view a Chinese translation next to the English original.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "ccfff7a67b8eef69627aa4c2f24e41f6ce2fa059",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "可配合独立的 Claudian 插件，基于当前论文和选区进行问答。",
+   "plugin": "Claudian",
+   "type": "integrates"
+  },
+  {
+   "evidence": "从本仓库手动安装的 Paper Lens 0.2.0 升级时，先保存批注、停用旧插件，再安装 Paper Duet。",
+   "plugin": "Paper Lens",
+   "type": "replaces"
+  },
+  {
+   "evidence": "全文翻译使用 PDFMathTranslate-next 2.9.0 / BabelDOC 0.6.2 在本地解析和排版 PDF",
+   "plugin": "PDFMathTranslate-next",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "macOS desktop Obsidian 1.12.7 or newer",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python environment with BabelDOC resources",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible model API key",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Claudian",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "macOS-only PDF reader that shows an English paper beside a machine-generated Chinese translation and lets you highlight and annotate both.",
+ "tags": [
+  "pdf-annotation",
+  "translation",
+  "highlights",
+  "chinese",
+  "macos",
+  "openai-compatible"
+ ],
+ "textHash": "8129d7162da88ca62ed6048777218f2f0f717856"
+}

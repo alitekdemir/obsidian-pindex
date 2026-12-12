@@ -1,0 +1,106 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "export notes with attachments",
+  "select linked notes in a dependency tree",
+  "rewrite links between exported files",
+  "export to folder, ZIP, EPUB or PDF",
+  "start export from note, folder or vault"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Full documentation is in a separate demo vault website; beta versions are installed via BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Exporting a single note leaves out its attachments and linked notes and breaks links to files outside the export.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "f1c91f02aecfa42cab13fb7315099d43084412b3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Overlapping formats (Markdown bundle, EPUB, PDF); adds: linked notes and attachments offered in a tree; no DOCX or HTML",
+   "plugin": "Document Exporter",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same EPUB output; different selection: notes reached through links, picked in a tree; also Markdown bundles and PDF",
+   "plugin": "EPUB Exporter",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same ZIP goal; per-file selection; mobile too",
+   "plugin": "Export Markdown ZIP",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same bundle goal; reviewed file tree with per-file choices; no depth setting",
+   "plugin": "Linked Note Exporter",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same bundle goal; preserves separate paths and offers per-file choices",
+   "plugin": "Obsidian Bundler",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same ZIP goal; preview and per-file selection before writing",
+   "plugin": "Share as ZIP",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different output: separate notes with attachments, or an EPUB or PDF; no merged Markdown or XML",
+   "plugin": "Smart Export",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Broader file collection: offers linked notes individually; EPUB and PDF instead of HTML",
+   "plugin": "markdown export",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Dataview and Tasks queries can travel as their rendered results.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Dataview and Tasks queries can travel as their rendered results.",
+   "plugin": "Tasks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Export tool that bundles a note with selected attachments and linked notes, rewriting links, to folder, ZIP, EPUB or PDF.",
+ "tags": [
+  "epub",
+  "zip",
+  "backlinks",
+  "embeds"
+ ],
+ "textHash": "c98688ae359c2c3f550ab649960844794d429027"
+}

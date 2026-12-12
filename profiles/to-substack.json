@@ -1,0 +1,68 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create Substack newsletter drafts from notes",
+  "Publish Substack Notes immediately",
+  "Map YAML properties to title, subtitle, image and caption",
+  "Resize and send vault images with the post",
+  "Mirror published Notes to Mastodon"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Unofficial plugin using Substack's undocumented API, which may change. Tables, PDFs, audio, video and embedded notes are unsupported. Automatic login is desktop-only; the mobile session-cookie workflow has not been validated. Credentials are kept in Obsidian's secret storage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Obsidian notes have no direct route to Substack, so writers must copy their text and images into Substack by hand.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "53b48efc5f38d77fbd0c95a54fb89ce4579933ef",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Publish an Obsidian note as a newsletter article or a Substack Note.",
+   "plugin": "Substack",
+   "type": "integrates"
+  },
+  {
+   "evidence": "each published Substack Note is also posted to Mastodon",
+   "plugin": "Mastodon",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Substack",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Mastodon",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Plugin that publishes Obsidian notes to Substack as newsletter drafts or Substack Notes, using YAML properties for title, subtitle, image and caption.",
+ "tags": [
+  "yaml",
+  "blog",
+  "translation",
+  "secret-storage"
+ ],
+ "textHash": "c41bc4f9b753c0755fa073f6e44022fbcc52c059"
+}

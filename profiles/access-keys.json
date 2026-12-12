@@ -1,0 +1,74 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show Alt+letter hints on controls in modals and menus",
+  "Activate buttons and toggles with Alt plus a letter",
+  "Reach dropdowns and fields in Settings and dialogs",
+  "Derive stable letters from each control's label",
+  "Open a demo vault explaining each feature"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Hotkeys"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an API key or credential manager; it assigns Alt+letter shortcuts to on-screen controls.",
+ "extras": "Documentation is a demo vault shipped with each release and browsable on GitHub; the plugin is not yet in the official Community Plugins repository, so beta installs go through BRAT.",
+ "intent": "alternative",
+ "intentEvidence": "Different approach: stable mnemonic letters from each label, no trigger key",
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "hotkeys",
+ "problem": "Controls in Obsidian dialogs, menus and Settings can only be reached with the mouse or by tabbing through every element.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "eb995db96a4d23d97dc73e5a8dccc8c44d8ab9b2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Different approach: stable mnemonic letters from each label, no trigger key",
+   "plugin": "Click Hint",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different approach: no modes or hint trigger; covers modal and settings controls",
+   "plugin": "Vim Layer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different approach: stable Alt letters per control rather than hints after a trigger",
+   "plugin": "Vimium",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Complements it: Vimflow leaves inputs, menus and dialogs to their normal keys",
+   "plugin": "Vimflow",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Keyboard layer that shows Alt+letter hints on buttons, toggles, dropdowns and fields in modals, menus and the workspace.",
+ "tags": [
+  "keyboard-navigation",
+  "accessibility",
+  "keyboard-layout"
+ ],
+ "textHash": "3dc696df6edcfef37ff2e6fd39a7a2f8070429d8"
+}

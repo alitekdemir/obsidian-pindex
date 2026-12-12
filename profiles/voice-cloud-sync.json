@@ -1,0 +1,65 @@
+{
+ "also": [
+  "audio"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Pair a vault with a Telegram bot using a one-time code",
+  "Fetch approved notes from the server and write them into vault folders",
+  "Route notes into existing folders and insert real wikilinks",
+  "Append to existing notes or create new files without overwriting",
+  "Optionally index note hashes for AI memory questions in Telegram"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general vault sync or backup tool; it only brings notes created in Telegram into the vault.",
+ "extras": "Optional AI memory is off by default; when enabled it uploads changed note chunks, encrypted at rest, and can be purged from settings or Telegram. The plugin sends folder and Markdown file paths to the server for routing suggestions.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Notes captured as voice messages, text or screenshots on a phone must otherwise be copied into the vault by hand, losing folder placement and links.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "337f00fcdfaaad641c175d0efca32a5e9527f28b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync AI-organized voice messages, text notes, and photos/screenshots from Telegram directly into the folders of your vault",
+   "plugin": "Telegram",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Telegram bot",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Voice Cloud server (self-hosted Cloudflare Worker or managed endpoint)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Plugin that pulls AI-organized voice, text and photo notes from a Telegram bot into vault folders through a paired server.",
+ "tags": [
+  "telegram",
+  "voice-memos",
+  "wikilinks",
+  "cloudflare-workers",
+  "rag",
+  "encryption"
+ ],
+ "textHash": "3d8a3be0d9428daf1e1e157e9053faa9ed1b1562"
+}

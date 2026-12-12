@@ -1,0 +1,55 @@
+{
+ "also": [
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render local HTML and CSS files as framed cards in Reading view and Live Preview",
+  "Set width and height per embed via the card toolbar or wiki-link size syntax",
+  "Open an embed in a resizable in-app viewer",
+  "Refresh, edit, or open the source file from the card",
+  "Style cards with custom border, radius, padding, and background"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an inline-HTML or remote-URL renderer; it only embeds local HTML files kept in the vault.",
+ "extras": "Desktop only and requires Obsidian 1.15.0 or later. JavaScript is off by default and must be approved per file; approved pages run in a sandboxed iframe, and cards show a placeholder when printing or exporting to PDF. Settings include an optional Agent Skill installer that writes a maintenance skill to .agents/skills and can add an instruction block to the vault's AGENTS.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "html",
+ "problem": "HTML files stored in a vault have no native way to display inside a note with their own styles, a controlled size, and isolation from the surrounding note.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "10f5f048d6f86e6437c1efdba9c65a5c103f199d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If Embed HTML is active, disable it and reopen the note.",
+   "plugin": "Embed HTML",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Renders HTML files from the vault as framed cards in notes, with isolated styles, a height cap, per-embed sizing, and a resizable expanded viewer.",
+ "tags": [
+  "embeds",
+  "reading-view",
+  "javascript",
+  "live-preview"
+ ],
+ "textHash": "bcc771d6b996dd813ad3f4b5a8ce0f036e0edbf7"
+}

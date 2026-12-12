@@ -1,0 +1,67 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Hide files with gitignore patterns",
+  "Exclude files from index, search, and graph",
+  "Explain which pattern hid a path",
+  "Switch between named exclusion profiles",
+  "Toggle exclusion per feature in soft mode"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Search",
+   "Backlinks",
+   "Graph view",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Warning: the plugin makes Obsidian behave as if ignored files do not exist, which may affect Obsidian Sync and Obsidian Publish.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Obsidian's built-in Excluded files setting only dims files instead of removing them from the Files pane, search, backlinks, and graph.",
+ "profiledAt": "2026-12-12",
+ "provider": "Nvidia",
+ "readmeHash": "fe229206001af0c9d4bd2cee92a6f3f55bc1db7f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same exclusion goal; keeps file names unchanged",
+   "plugin": "File Ignore",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same exclusion goal; uses gitignore syntax; no vault renaming",
+   "plugin": "Sieve",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same exclusion goal; removes files from the index too",
+   "plugin": "Ignore",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "File-exclusion plugin that hides vault files everywhere using gitignore patterns, with global and local rules, three modes, and right-click exclusion.",
+ "tags": [
+  "yaml",
+  "backlinks",
+  "context-menu"
+ ],
+ "textHash": "12b41043dc8ef867106330e3e9cba8f6379b8a4e"
+}

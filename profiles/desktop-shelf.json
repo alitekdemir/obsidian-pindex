@@ -1,0 +1,62 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Scan watched folders for PDFs",
+  "Extract ISBNs from PDF pages",
+  "Fetch metadata and covers by ISBN",
+  "Render shared bookshelf library view",
+  "Open external PDFs in Obsidian tabs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; requires Obsidian 1.14.2 or newer for native external-file support. Online lookup is disabled by default and, when enabled, sends ISBNs to Open Library and Google Books.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Author has many e-textbooks and wanted to study them in Obsidian without crowding vaults or copying files between vaults.",
+ "primary": "pdf",
+ "problem": "Textbooks stored in a vault crowd it with unrelated material, while copying them between vaults wastes storage because vaults are self-contained folders.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "a4d2b72ca7da70673cd63919a317c3938ca5f17b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Identified ISBNs get their metadata pulled from Open Library and cached locally for rendering.",
+   "plugin": "Open Library",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cover requests use the Google Books content endpoint with the ISBN and are cached locally",
+   "plugin": "Google Books",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Library plugin that syncs textbooks from local folders into a shared bookshelf view without copying PDFs into a vault.",
+ "tags": [
+  "ebooks",
+  "isbn",
+  "open-library",
+  "google-books",
+  "reading"
+ ],
+ "textHash": "4d97ffee2335a756fa1968f430f2030f3ec1cd64"
+}

@@ -1,0 +1,77 @@
+{
+ "also": [
+  "ai",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read notes and selections aloud with system voices",
+  "Export notes and selections as WAV files",
+  "Transcribe audio files in the vault to text",
+  "Create spoken-word audio files via Apple Shortcut"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Downloadable-voice WAV export is desktop-only and opt-in; on iOS/iPadOS 26+ transcription and spoken-word files use an Apple Shortcut. Full documentation is linked separately for setup and troubleshooting.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian notes cannot be read aloud or exported as audio files, and audio recordings in the vault cannot be transcribed locally.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "e810e066f839101f0a952407f0e5abddc5bd3abe",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "English (Piper, LJSpeech) or German (Piper, Thorsten)",
+   "plugin": "Piper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The companion program is audio-ui — speech recognition (Parakeet) running locally on Apple Silicon.",
+   "plugin": "audio-ui",
+   "type": "integrates"
+  },
+  {
+   "evidence": "an Apple Shortcut transcribes audio files and turns text into a spoken-word file",
+   "plugin": "Apple Shortcut",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "audio-ui",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Apple Shortcut",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Text-to-speech plugin that reads notes aloud with system voices, exports WAV files with downloadable Piper voices, and transcribes audio locally.",
+ "tags": [
+  "text-to-speech",
+  "transcription",
+  "speech-to-text",
+  "local-first",
+  "offline",
+  "privacy",
+  "apple-shortcuts",
+  "multilingual"
+ ],
+ "textHash": "ace570f717cdc29418d6c4c7b43dc1f1bdf3ed82"
+}

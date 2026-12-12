@@ -1,0 +1,74 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Filter work packages by project, assignee, status, type, and date",
+  "Map work-package details to note properties",
+  "Sync on demand, on startup, or on a schedule",
+  "Create or update notes and move stale notes to Trash",
+  "Read OpenProject through a personal API token"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a two-way sync; it only copies OpenProject work packages into Obsidian and never writes back.",
+ "extras": "One-way sync only (OpenProject → Obsidian); requires Obsidian 1.13.4 or newer; not officially associated with OpenProject; includes a preset for the unpublished NoteTasks plugin; AI tools assisted with code and documentation.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to bring OpenProject work packages into notes, so users must copy details manually.",
+ "profiledAt": "2026-12-06",
+ "provider": "Baidu",
+ "readmeHash": "172a13840c514e5cc3f662614221e18e25f2fd11",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "OpenProject Sync brings selected OpenProject work packages into your Obsidian vault as notes.",
+   "plugin": "OpenProject",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Use the “NoteTasks compatible” preset to use a mapping made for the (yet unpublished) NoteTasks plugin.",
+   "plugin": "NoteTasks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenProject",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "OpenProject account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenProject API token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "OpenProject Sync imports selected OpenProject work packages into Obsidian notes with configurable filters and property mappings.",
+ "tags": [
+  "one-way-sync",
+  "api-key",
+  "privacy"
+ ],
+ "textHash": "5dafceca359922aa27b96a3aa253593e0567e3bd"
+}

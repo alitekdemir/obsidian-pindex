@@ -1,0 +1,75 @@
+{
+ "also": [
+  "calendar",
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Mirror CalDAV events as notes",
+  "Mirror CardDAV contacts as notes",
+  "Mirror CalDAV tasks as notes",
+  "Write changes back via commands",
+  "Adopt existing notes by matching"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Server is source of truth; hand edits do not write back except via explicit confirmed commands, and deletions are never mirrored. Tested against Radicale; not yet verified live against mailbox.org or Nextcloud.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "CalDAV calendars and CardDAV address books on a server are not visible, linkable or queryable inside Obsidian.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "b7cb8a6322d79a3b5a7afe4a501a5dda4daf6fff",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "written the way TaskNotes expects it",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "tested end-to-end against Radicale",
+   "plugin": "Radicale",
+   "type": "integrates"
+  },
+  {
+   "evidence": "mailbox.org or Nextcloud are the intended targets",
+   "plugin": "Nextcloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "mailbox.org or Nextcloud are the intended targets",
+   "plugin": "mailbox.org",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "CalDAV/CardDAV server",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "CalDAV and CardDAV sync plugin that mirrors server events, tasks and contacts as Markdown notes with explicit-command writes back.",
+ "tags": [
+  "caldav",
+  "contacts",
+  "tasknotes",
+  "cli",
+  "nextcloud"
+ ],
+ "textHash": "a541db68fed9565b48c0117618f823d53dceae53"
+}

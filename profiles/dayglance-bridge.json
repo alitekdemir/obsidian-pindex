@@ -1,0 +1,83 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show dayGLANCE agenda in sidebar",
+  "Sync tasks between dayGLANCE and vault notes",
+  "Link notes to dayGLANCE projects and goals",
+  "Add selected text to dayGLANCE as task",
+  "Apply dayGLANCE changes to vault notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Sync",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires a self-hosted GLANCEvault server with no hosted option or author account; no telemetry, AES-256-GCM encryption, and mobile polling every 30 seconds instead of a persistent connection.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in dayGLANCE agenda view or two-way sync for tasks in daily notes, chosen folders, tags and project notes while dayGLANCE is closed.",
+ "profiledAt": "2026-12-10",
+ "provider": "Meta",
+ "readmeHash": "805215f78a786333e3e3f8a20d5360d98c2f14c8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connects an Obsidian vault to dayGLANCE, a privacy-first day planner.",
+   "plugin": "dayGLANCE",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A self-hosted GLANCEvault server, dayGLANCE's sync server, with dayGLANCE syncing to it.",
+   "plugin": "GLANCEvault",
+   "type": "integrates"
+  },
+  {
+   "evidence": "from your own template if you have one (Templater is supported).",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "up to date for Dataview queries.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "dayGLANCE",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "GLANCEvault",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Bridge plugin that shows a dayGLANCE agenda in the sidebar and syncs tasks between dayGLANCE and vault notes.",
+ "tags": [
+  "daily-notes",
+  "two-way-sync",
+  "agenda",
+  "encryption",
+  "obsidian-sync"
+ ],
+ "textHash": "184ccecb439ce53dcdc2fbe8d1d9b8367fce9626"
+}

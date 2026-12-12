@@ -1,0 +1,61 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Check a note with AssetFeed AI Detector",
+  "Check selected text with AssetFeed AI Detector",
+  "Show AI-written share and verdict",
+  "List paragraphs flagged as AI-written or unsure"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Checks are sent to AssetFeed; the API key is stored unencrypted in the vault data file; English only, at least 50 words; results are probabilistic; frontmatter is not sent.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to estimate whether English text was AI-written.",
+ "profiledAt": "2026-12-01",
+ "provider": "Baidu",
+ "readmeHash": "1c784604c97df51d2e2ce4b1e76c72db6b53f5a7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Checks the current note or the selected text with the AssetFeed AI Detector",
+   "plugin": "AssetFeed AI Detector",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AssetFeed",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "AssetFeed credits",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "AssetFeed AI detector integration that checks an English note or selection and reports AI-written share, verdict, and flagged paragraphs.",
+ "tags": [
+  "api-key",
+  "byok",
+  "english"
+ ],
+ "textHash": "700933fd16c3079f3a1a74525def5de8518ae3c5"
+}

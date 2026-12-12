@@ -1,0 +1,74 @@
+{
+ "also": [],
+ "audience": [
+  "self-hosters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes and binary attachments bidirectionally through a self-hosted server",
+  "Pair additional devices with short-lived single-use QR codes",
+  "Preserve concurrent edits as .conflict copies instead of overwriting",
+  "Encrypt notes, attachments and metadata end-to-end with hybrid post-quantum keys",
+  "Install, upgrade, back up and restore the server with guided scripts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires running your own Ubuntu VPS; mobile background sync is limited by OS app suspension, so sync runs in the foreground with WebSocket updates and 15-second polling; physical Android/iOS device QA is left to the user; legacy SYN1 vaults remain supported and can be upgraded to SYN2.",
+ "intent": "alternative",
+ "intentEvidence": "Obsidian Sync alternatives comparison",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Existing self-hosted sync setups often require configuring databases, reverse proxies, CORS rules, and complex client settings by hand; Synora hides that complexity behind a guided installer and QR pairing.",
+ "primary": "syncing",
+ "problem": "Self-hosted sync setups require configuring databases, reverse proxies, CORS rules and client settings by hand, and can silently overwrite conflicting edits.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "4f512ce75f7aeef80bba42a3ba734f9fb7791f42",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Obsidian Sync alternatives comparison",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Zero-config HTTPS via Cloudflare Tunnel",
+   "plugin": "Cloudflare Tunnel",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Backed by CouchDB 3.4 on a private Docker bridge network",
+   "plugin": "CouchDB",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Synora sync server on an Ubuntu VPS",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Self-hosted sync server and plugin that keeps Obsidian vaults in sync across desktop and mobile, with QR pairing and optional end-to-end encryption.",
+ "tags": [
+  "self-hosted",
+  "end-to-end-encryption",
+  "conflict-resolution",
+  "qr-code",
+  "couchdb",
+  "sqlite",
+  "cloudflare",
+  "docker"
+ ],
+ "textHash": "13a31baff258f329d101dcb1196131057350fd2e"
+}

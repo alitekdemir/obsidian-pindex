@@ -1,0 +1,76 @@
+{
+ "also": [
+  "canvas",
+  "drawing"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Lay out screens on device frames",
+  "Snap, measure and add overlay guides",
+  "Map how screens connect as a tree",
+  "Copy block references for an agent",
+  "Accept or revert agent changes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a writing or publishing tool; it lays out app screens as JSON files for a coding agent.",
+ "extras": "Works with no account and no server; only https image sources make network requests. Install via community plugins, BRAT (zelvet-velvet/vellum) or manual copy. Unsaved work stays in device storage until saved.",
+ "intent": "alternative",
+ "intentEvidence": "Claude artifacts and ChatGPT or Gemini canvas draw one too; Vellum is made for what comes after",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "Made for what comes after a mockup: changing it by hand, keeping it next to your code, and building it with your agent.",
+ "primary": "developers",
+ "problem": "App screen mockups normally live in a design app or a chat canvas, where hand edits are lost and the agent cannot read them back.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "1bf6a888e5a3aee89981073469e315f1839bf71b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claude artifacts and ChatGPT or Gemini canvas draw one too",
+   "plugin": "Claude artifacts",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Any agent that reads and writes files works (Claude Code, Codex, Cursor)",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Any agent that reads and writes files works (Claude Code, Codex, Cursor)",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Any agent that reads and writes files works (Claude Code, Codex, Cursor)",
+   "plugin": "Cursor",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "coding agent (Claude Code, Codex or Cursor)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Screen layout editor that designs app screens on device frames as per-screen JSON files a coding agent reads and builds from.",
+ "tags": [
+  "claude-code",
+  "codex",
+  "cursor",
+  "agent-skills"
+ ],
+ "textHash": "21a46c12dd68db96e5406212d6ad55fbc760e2af"
+}

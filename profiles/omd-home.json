@@ -1,0 +1,97 @@
+{
+ "also": [
+  "import",
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Capture URLs and files as Markdown",
+  "Review links and tags in Inbox",
+  "Ask vault questions with citations",
+  "Create Markdown and calendar events",
+  "Search vault and run commands"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Command palette",
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only and requires Obsidian desktop 1.11.4 or newer; the OMD backend, Python, Ollama models and EventKit helper are not bundled.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Obsidian has no built-in way to capture webpages and files as Markdown notes, review suggested links and tags, and plan the day from one dashboard.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "0178ed70063968a68efde773295375beceb1bbd0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The separately installed OMD engine handles Capture; local AI, cloud answers and Apple Calendar sync are optional.",
+   "plugin": "OMD",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OMD Home supports explicit answer-provider setup for local Ollama",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Apple Calendar integration needs macOS 14+ and a separately built EventKit helper.",
+   "plugin": "Apple Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OMD CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "EventKit helper",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI, Anthropic, or DeepSeek API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Ollama Cloud",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Local-first dashboard with calendar, Inbox, omnibox, and capture to Markdown notes via the separate OMD engine.",
+ "tags": [
+  "dashboard",
+  "inbox",
+  "local-first",
+  "ollama",
+  "deepseek",
+  "semantic-search",
+  "html-to-markdown",
+  "macos"
+ ],
+ "textHash": "9b2be8db7d405ef8a4e55eb0dab08361b8b80066"
+}

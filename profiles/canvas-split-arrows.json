@@ -1,0 +1,54 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Split double-headed arrows",
+  "Separate overlapping opposite arrows",
+  "Draw one-way arrows side by side"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only and requires Obsidian 1.15.1 or later; relies on undocumented Canvas internal interfaces, so a future Obsidian update could break side-by-side drawing, but .canvas files remain editable if the plugin is disabled.",
+ "intent": "improve",
+ "intentEvidence": "Split a double-headed arrow on an Obsidian Canvas (A ↔ B) into two one-way arrows",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Built while studying AI with Obsidian Canvas, where the author draws how ideas connect and often needs arrows in both directions.",
+ "primary": "canvas",
+ "problem": "Canvas draws a double-headed arrow as one edge and overlapping opposite arrows on the same line, so each direction cannot be selected, labeled, recolored, or deleted separately.",
+ "profiledAt": "2026-12-10",
+ "provider": "Google",
+ "readmeHash": "991354fe68f922c12d610c15387b529998158e27",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The core Canvas plugin must be enabled.",
+   "plugin": "Canvas",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Canvas",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Canvas plugin that splits double-headed or overlapping opposite arrows into two side-by-side one-way arrows editable separately.",
+ "tags": [
+  "whiteboard",
+  "diagrams"
+ ],
+ "textHash": "583c02e3dff634c82c221bd7d7f87514f18593ee"
+}

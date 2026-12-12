@@ -1,0 +1,60 @@
+{
+ "also": [
+  "editing",
+  "outlining"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "render DITA topics and maps",
+  "edit DITA XML source",
+  "navigate map outlines",
+  "filter content with DITAVAL and attribute values",
+  "preview DITA content in site and book views"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview",
+   "Outline",
+   "Page preview",
+   "Embeds",
+   "Math"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not just a viewer: it also edits DITA XML source and map files.",
+ "extras": "Desktop only; reads vault files through Node (fs), so it does not run on Obsidian mobile and needs a local filesystem vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "formats",
+ "problem": "Obsidian has no native way to render or edit DITA XML topics and maps, making DITA content hard to read, navigate, and author inside a vault.",
+ "profiledAt": "2026-12-01",
+ "provider": "Nvidia",
+ "readmeHash": "1b9f877cd69f73c6aa9c1a929501cdc1070a480d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Built on @dita-viewer/core, the same rendering engine as the VS Code DITA Viewer",
+   "plugin": "VS Code DITA Viewer",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "DITA viewer that reads, edits and previews .dita topics and .ditamap maps in Obsidian with theme-matched rendering, source editing, and conditional processing.",
+ "tags": [
+  "xml",
+  "live-preview",
+  "syntax-highlighting",
+  "line-numbers",
+  "vscode"
+ ],
+ "textHash": "27df27dc5a207b5c8f17f532487d7873b5b964f5"
+}

@@ -1,0 +1,69 @@
+{
+ "also": [
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search notes with fuzzy field-weighted ranking",
+  "Preview matches with highlighted context",
+  "Find similar notes and duplicate titles",
+  "Create notes from queries or unresolved links",
+  "Filter by tags paths properties and file types"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Quick switcher"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.5.7 or newer; Smart Connections is optional for semantic results; no network or language model is used.",
+ "intent": "alternative",
+ "intentEvidence": "Files only (Ctrl+F) switches to titles, aliases and paths, as a Quick Switcher replacement.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "The author built it after large-vault search missed notes, ranked poorly, and failed to prevent duplicate notes.",
+ "primary": "search",
+ "problem": "Obsidian's built-in search and Quick Switcher can be slow or poorly ranked in large vaults, making notes hard to find and duplicates easy to create.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "3930cd254893c98424d542e862ec1efa6bde72db",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Omnisearch for smarter search",
+   "plugin": "Omnisearch",
+   "type": "inspired"
+  },
+  {
+   "evidence": "If you have smart connections installed, we use the embeddings",
+   "plugin": "Smart Connections",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Smart Connections",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Fuzzy note finder for large vaults with ranked search, live preview, typo tolerance, and duplicate detection.",
+ "tags": [
+  "fuzzy-search",
+  "semantic-search",
+  "duplicate-detection",
+  "local-first",
+  "offline",
+  "wikilinks",
+  "note-creation"
+ ],
+ "textHash": "74ece98d502e8d4b6dd4d1000e8ee7a635ffc6de"
+}

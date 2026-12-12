@@ -1,0 +1,70 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Embed whole notes, line ranges, sections, XML tags, and data fields",
+  "Expand references with arguments, defaults, and variables",
+  "Preview and copy expanded prompt blocks",
+  "Create read-only expanded sibling notes",
+  "Import and export packages as ZIP or JSON"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Development version guide; privacy details in PRIVACY.md; Apache 2.0.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "templating",
+ "problem": "Reusing the same instructions across prompts requires manual copying and keeping duplicated text in sync.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "3e733aa980c6d1a7ae331fbe211661399cb9e808",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Import the downloaded .mp.prompt.json file using Import → Local file in My Prompt.",
+   "plugin": "My Prompt",
+   "type": "integrates"
+  },
+  {
+   "evidence": "open Sync & backup → Backup → Import… in Prolly.",
+   "plugin": "Prolly",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "My Prompt",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Prolly",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Prompt fragment assembler that expands note, section, block, tag, and data references into copyable prompt text.",
+ "tags": [
+  "prompts",
+  "embeds",
+  "yaml"
+ ],
+ "textHash": "d52716e63d125dee4aeca02ba72dd0825b250471"
+}

@@ -1,0 +1,81 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Translate selected text",
+  "Translate whole notes to copies",
+  "Show translations in reading view",
+  "Batch translate folders",
+  "Check glossary consistency and stale translations"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "AI API keys are stored locally in data.json and will sync if the vault uses Obsidian Sync or iCloud; reading-view translations are memory-only and cannot be selected or copied.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Obsidian has no built-in way to translate selected text or whole notes while keeping the original visible for comparison.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "1dfd773da6f8678a7528c7fb609d746752595b2f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "默认用 Google 翻译，装好即用",
+   "plugin": "Google",
+   "type": "integrates"
+  },
+  {
+   "evidence": "（OpenAI、DeepSeek、通义、Moonshot、 OpenRouter、本地 Ollama 等）",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "（OpenAI、DeepSeek、通义、Moonshot、 OpenRouter、本地 Ollama 等）",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "（OpenAI、DeepSeek、通义、Moonshot、 OpenRouter、本地 Ollama 等）",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "（OpenAI、DeepSeek、通义、Moonshot、 OpenRouter、本地 Ollama 等）",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Translation plugin that translates selections and whole notes with Google or a user-supplied AI model, inserting bilingual copies.",
+ "tags": [
+  "translation",
+  "google-translate",
+  "byok",
+  "openai",
+  "deepseek",
+  "ollama",
+  "openrouter"
+ ],
+ "textHash": "26cc67e64ec45d0a77d7778f7db7eabf45f1edeb"
+}

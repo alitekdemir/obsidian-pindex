@@ -1,0 +1,94 @@
+{
+ "also": [
+  "attachments",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Name and compress pasted images",
+  "Upload images to image hosting",
+  "Browse local and hosted images",
+  "Convert Wiki image references to Markdown",
+  "Rename, reorganize, and clean up orphan images"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Wiki to Markdown conversion is one-way; remote deletion is irreversible and may incur provider charges; custom HTTP hosting is upload-only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "images",
+ "problem": "Obsidian lacks built-in tools to name, compress, upload, browse, reorganize, and clean up images from paste through hosting and reference updates.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "beee56ebea421fb1d5b530b61e7c27bf2a4ed65d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Supports Aliyun OSS, Qiniu Cloud, S3 compatible storage, public GitHub repositories, and custom HTTP endpoints",
+   "plugin": "Aliyun OSS",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supports Aliyun OSS, Qiniu Cloud, S3 compatible storage, public GitHub repositories, and custom HTTP endpoints",
+   "plugin": "Qiniu Cloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supports Aliyun OSS, Qiniu Cloud, S3 compatible storage, public GitHub repositories, and custom HTTP endpoints",
+   "plugin": "S3 compatible storage",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supports Aliyun OSS, Qiniu Cloud, S3 compatible storage, public GitHub repositories, and custom HTTP endpoints",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Aliyun OSS",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Qiniu Cloud",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "S3 compatible storage",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Image manager that handles paste naming, compression, hosting upload, browsing, renaming, and orphan cleanup for local and remote images.",
+ "tags": [
+  "image-hosting",
+  "image-compression",
+  "image-viewer",
+  "s3",
+  "github",
+  "drag-and-drop"
+ ],
+ "textHash": "4f63d9ea74431da9bee2c8c66de12e7d0c5683e7"
+}

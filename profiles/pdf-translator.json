@@ -1,0 +1,65 @@
+{
+ "also": [
+  "languages",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Translate selected PDF text inline",
+  "Stitch broken PDF selections",
+  "Save translations to Markdown notes",
+  "Manage glossary term pairs",
+  "Search translation history"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Not yet in the community plugin list; install from a release or via BRAT. Google free endpoint is unofficial and may be rate-limited.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "Selecting text in PDFs broken by formulas, figures, tables, or page breaks makes it hard to translate a full passage and save it with a link to its page.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "2dc40673fc1ccb059f81545f6bdba88d248fcf30",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "DeepSeek / any OpenAI-compatible endpoint (automatic, or fixed), with Google free translation as a no-key fallback.",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "DeepSeek / any OpenAI-compatible endpoint (automatic, or fixed), with Google free translation as a no-key fallback.",
+   "plugin": "Google free translation",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "DeepSeek/OpenAI-compatible API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "PDF translation tool that translates selected PDF text inline, stitches broken selections, and saves results to Markdown notes.",
+ "tags": [
+  "translation",
+  "deepseek",
+  "openai-compatible",
+  "llm",
+  "google-translate"
+ ],
+ "textHash": "d0333a977fd3a00a57aa85cd4a2dae9b0ad99be8"
+}

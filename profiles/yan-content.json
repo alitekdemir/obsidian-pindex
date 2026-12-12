@@ -1,0 +1,78 @@
+{
+ "also": [
+  "integrations",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Convert Markdown into WeChat and Feishu drafts",
+  "Export multi-page image cards",
+  "Create multi-platform drafts through a local browser bridge",
+  "Upload images and attachments",
+  "Apply layout themes and AI suggestions"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; multi-platform drafts need the WechatSync extension and a local bridge on 127.0.0.1:9527; final publishing is manual.",
+ "intent": "improve",
+ "intentEvidence": "Built on the open-source obsidian-wechat-converter and extended with multi-platform drafting, image cards and a local bridge.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Obsidian notes are not directly publish-ready for WeChat, Feishu, and multiple social platforms, and image cards require extra layout work.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "b575b219fe87cddb776fee87c04299fee6f2645a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Built on the open-source obsidian-wechat-converter and extended with multi-platform drafting, image cards and a local bridge.",
+   "plugin": "obsidian-wechat-converter",
+   "type": "extends"
+  },
+  {
+   "evidence": "local WebSocket bridge to the open-source WechatSync browser extension",
+   "plugin": "WechatSync",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "WechatSync browser extension",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "WeChat Official Account",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Feishu custom app",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Markdown-to-publishing tool that creates WeChat, Feishu, and multi-platform drafts, plus multi-page image cards via a local browser bridge.",
+ "tags": [
+  "wechat",
+  "feishu",
+  "zhihu",
+  "bilibili",
+  "xiaohongshu",
+  "mcp",
+  "local-server",
+  "browser-extension"
+ ],
+ "textHash": "ea0926ef6ab01075105e4f05f174702e0cb73634"
+}

@@ -1,0 +1,82 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Compare vault and GitLab changes",
+  "Push vault changes to GitLab",
+  "Pull GitLab changes to vault",
+  "Resolve sync conflicts manually",
+  "Exclude files from a sync"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general sync laboratory; it only syncs an Obsidian vault with a GitLab repository.",
+ "extras": "Releases include signed GitHub build attestations so users can verify the build source.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Keeping an Obsidian vault in sync with GitLab requires git or manual transfers, with no built-in review step before changes are applied.",
+ "profiledAt": "2026-12-12",
+ "provider": "Nvidia",
+ "readmeHash": "1b4c6b5055c038a15c000c88eb4e2754383edfc2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "install it with BRAT, a plugin for installing plugins straight from GitHub.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It talks to GitLab's API directly, so there's no git to install",
+   "plugin": "GitLab",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GitLab",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitLab account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitLab personal access token",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "A vault-to-GitLab sync tool that reviews changes and pushes or pulls notes as a single commit without installing git.",
+ "tags": [
+  "gitlab",
+  "api-key",
+  "local-first",
+  "offline",
+  "secret-storage",
+  "token-usage"
+ ],
+ "textHash": "52f41bbea68f925bb49faa660e53ed35974af413"
+}

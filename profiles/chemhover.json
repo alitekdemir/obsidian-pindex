@@ -1,0 +1,62 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Display chemical structure previews on hover",
+  "Show compound details such as formula and molecular weight",
+  "Resolve chemical names using PubChem, Wikidata, and Wikipedia",
+  "Render structures locally with RDKit when images are unavailable",
+  "Cache chemical data for offline use"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Page preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Manual installation from GitHub releases; RDKit WebAssembly is embedded in main.js, so no separate wasm file is needed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "science",
+ "problem": "Obsidian lacks built-in previews for chemical structures and compound details when reading chemical names in notes.",
+ "profiledAt": "2026-12-08",
+ "provider": "Nvidia",
+ "readmeHash": "f492173392b44054b9b1dabc97f044f8f0ef3ddf",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "ChemHover uses PubChem to resolve chemical names and spelling suggestions",
+   "plugin": "PubChem",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ChemHover checks Wikidata for a matching compound",
+   "plugin": "Wikidata",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It prefers structure images from Wikipedia",
+   "plugin": "Wikipedia",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Chemical hover preview plugin that displays structures and compound details when hovering over marked chemical names in Obsidian notes.",
+ "tags": [
+  "wikipedia",
+  "hover-preview",
+  "offline",
+  "command-palette"
+ ],
+ "textHash": "dca2f7a08ba2dba8060a8bf4c9614a2beeaf20db"
+}

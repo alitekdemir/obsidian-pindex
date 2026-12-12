@@ -1,0 +1,110 @@
+{
+ "also": [
+  "calendar",
+  "project-management"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Manage pieces and project desks",
+  "Plan daily work in Daydesk",
+  "Track deadlines on calendar",
+  "Ingest folders and source PDFs",
+  "Link Massline items to pages"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Backup, desk scripts and Word export are desktop-only; data.json sync conflicts can lose recent state if both devices write between syncs. CORE is the home build of the same code under a different plugin id.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Writers have no single desk for pieces, project deadlines, daily tasks and source files, and on Android files cannot be dropped directly into the vault.",
+ "profiledAt": "2026-12-10",
+ "provider": "Google",
+ "readmeHash": "f2e431ff08a0f90db59a81faf38c09484543ccc6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "CORE (plugin id core) is the home build of the same plugin",
+   "plugin": "CORE",
+   "type": "fork"
+  },
+  {
+   "evidence": "Works with the Massline plugin.",
+   "plugin": "Massline",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Plan the day in Claude now sends only today's list",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google Calendar beside each deadline opens Google Calendar with it filled in",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Backup to Google Drive",
+   "plugin": "Google Drive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Export to Word (Pandoc)",
+   "plugin": "Pandoc",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Massline",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Google Drive",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Google Calendar",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Pandoc",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 2
+ },
+ "summary": "Writing desk plugin managing pieces, desks, Massline, calendar, projects, and daily planning on desktop and Android.",
+ "tags": [
+  "android",
+  "claude",
+  "due-dates",
+  "google-calendar",
+  "google-drive",
+  "natural-language-dates",
+  "pandoc"
+ ],
+ "textHash": "5305327797e4b739d41a733b0387a8c0272f80f5"
+}

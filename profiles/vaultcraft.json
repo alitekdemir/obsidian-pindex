@@ -1,0 +1,105 @@
+{
+ "also": [
+  "flashcards",
+  "integrations"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Build linked study vaults from slides and papers",
+  "Create atomic concept notes with hover definitions",
+  "Generate lecture notes, diagrams and comparison tables",
+  "Link notes with a map note",
+  "Run builds via Claude Code, Codex or API key"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only and tested on macOS only; builds use the user's paid subscription or API credits, stop at 2,000,000 tokens, and the safety model is not a sandbox for untrusted source files.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to turn slides, lecture notes and papers into a linked set of study notes.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "2185017a10b8fd9ddf3d2f3301d845153727333f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claude Code or Codex installed and signed in on your computer.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Codex: runs the codex CLI the same way.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "An API key from Anthropic or an OpenAI-compatible provider.",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI for Codex or an OpenAI key",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Anthropic, OpenAI, OpenRouter and localhost are built in",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "for OpenAI, OpenRouter, Ollama and custom endpoints you type the model id yourself",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic or OpenAI-compatible API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "poppler",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "AI study-vault builder that turns slides, notes and papers into linked concept notes, diagrams and a map note inside Obsidian.",
+ "tags": [
+  "claude-code",
+  "codex",
+  "api-key",
+  "byok",
+  "openai-compatible",
+  "openrouter",
+  "llm",
+  "cli"
+ ],
+ "textHash": "87180efeeb66862e6fca4f7cc69223d0b3a0c79e"
+}

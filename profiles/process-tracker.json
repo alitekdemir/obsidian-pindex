@@ -1,0 +1,88 @@
+{
+ "also": [
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Display habit tracks in a day table",
+  "Create entry notes from checked cells",
+  "Preview and edit entries on hover",
+  "Show due recurring tracks",
+  "Render a daily checklist view"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Page preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Journal records cannot run Templater commands, and two records with the same date heading preview only the first record.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Obsidian has no built-in table for tracking habits and projects by day with an editable note behind each checked day.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "7f5ebc6938a7cda332bff255809c5cecadf0bfea",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the track option needs the Dataview community plugin",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "that needs Templater with \"Trigger Templater on new file creation\" enabled",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "or from Periodic Notes when you keep your daily notes there",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "come from the core Daily notes plugin",
+   "plugin": "Daily notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The preview is drawn by the core Page preview plugin",
+   "plugin": "Page preview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Habit and progress tracker that shows tracks as rows and days as columns, with each checked day linked to an editable entry note.",
+ "tags": [
+  "habit-tracking",
+  "daily-notes",
+  "dataview",
+  "templater",
+  "recurring-tasks",
+  "journaling"
+ ],
+ "textHash": "eaf42090356ab18c61972ee44da826a59ae41ae5"
+}

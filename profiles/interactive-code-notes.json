@@ -1,0 +1,68 @@
+{
+ "also": [
+  "annotation",
+  "links"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Read source files in a read-only viewer",
+  "Annotate selected line ranges with observations",
+  "Link annotations to Markdown notes in both directions",
+  "Copy Markdown links to a line range",
+  "Search across registered source projects"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a code runner or editor; source files open read-only and the plugin only links line ranges to notes.",
+ "extras": "Ships a companion AI skill that can be installed independently of the plugin. Annotations store the excerpt and surrounding lines to relocate them after edits, but file moves and renames need manual follow-up. Interface follows the Obsidian language (Simplified Chinese or English).",
+ "intent": "alternative",
+ "intentEvidence": "To upgrade from the Code Study prototype, disable it, enable Interactive Code Notes",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "code",
+ "problem": "Explanations written in notes have no direct pointer to the source lines they describe, so code and documentation drift apart.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "389cd153814fe231cb85f06eec24ed4dc7625df4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "To upgrade from the Code Study prototype, disable it, enable Interactive Code Notes",
+   "plugin": "Code Study",
+   "type": "replaces"
+  },
+  {
+   "evidence": "To use it with Codex, copy the entire skill folder into ~/.codex/skills/",
+   "plugin": "Codex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Read-only source code reader that links selected line ranges to Markdown notes in both directions.",
+ "tags": [
+  "annotations",
+  "cross-references",
+  "line-numbers",
+  "wikilinks",
+  "codex",
+  "agent-skills"
+ ],
+ "textHash": "6b2c1647a750ba7377cc66cc444c684ec51ba0d1"
+}

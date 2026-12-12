@@ -1,0 +1,61 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files bidirectionally with a OneDrive folder",
+  "Preview planned uploads, downloads and deletions without changing files",
+  "Resolve conflicts with keep-both copies or timestamp-based rules",
+  "Upload large files through chunked Graph upload sessions",
+  "Sign in with OAuth 2.0 device code flow"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Ships with a pre-configured public Microsoft Graph client ID so no Azure app registration is needed; a custom Azure client ID can be used instead. OAuth tokens are stored in the plugin's data.json and excluded from sync, and a local-only .nomedia file is created on Android by default.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to keep a vault in step with a OneDrive folder, and mobile devices lack the Node.js modules most sync plugins rely on.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "e088a99f2a73bd2a2438d6fb7e8a94ece38e3135",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Microsoft account (personal or work/school)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "OneDrive",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Two-way sync between an Obsidian vault and a Microsoft OneDrive folder, using QuickXorHash comparison and OAuth device-code sign-in.",
+ "tags": [
+  "onedrive",
+  "two-way-sync",
+  "conflict-resolution",
+  "oauth",
+  "ios",
+  "android"
+ ],
+ "textHash": "c397c84211dcd5c738213b66a59069588ba3a3ed"
+}

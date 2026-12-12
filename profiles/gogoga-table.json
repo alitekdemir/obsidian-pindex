@@ -1,0 +1,73 @@
+{
+ "also": [
+  "markdown"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "edit Markdown table cells",
+  "resize and reorder rows and columns",
+  "color and merge cells",
+  "sort rows and calculate columns",
+  "paste tables from spreadsheets"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Settings that Markdown cannot express are stored in an HTML comment below each table; structural edits are slow on tables with tens of thousands of cells, and encrypted columns cannot be recovered if the master password is forgotten.",
+ "intent": "improve",
+ "intentEvidence": "Enhance Markdown tables (on by default): turn off to go back to Obsidian's own tables.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "tables",
+ "problem": "Obsidian's native Markdown tables are hard to edit and style like a spreadsheet, with no cell coloring, column resizing, or drag reordering.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "6caf52aaa59f191eb3e42e5cfa88dedb96071ba9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Paste a table copied from Excel, Numbers, Google Sheets, Feishu or a web page into a note",
+   "plugin": "Excel",
+   "type": "integrates"
+  },
+  {
+   "evidence": "copy one out and it keeps its colors and widths in Word or Feishu",
+   "plugin": "Feishu",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the same format as Meld Encrypt's inline encryption, so either can decrypt it",
+   "plugin": "Meld Encrypt",
+   "type": "integrates"
+  },
+  {
+   "evidence": "global search or Omnisearch jumps into a table, the match in the cell gets an outline",
+   "plugin": "Omnisearch",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Notion-style Markdown table editor that adds cell editing, column resizing, coloring, sorting, and formulas while keeping files as plain Markdown tables.",
+ "tags": [
+  "spreadsheet",
+  "excel",
+  "feishu",
+  "notion",
+  "drag-and-drop",
+  "clipboard",
+  "sorting",
+  "encryption"
+ ],
+ "textHash": "0a31f97169a62138d5bd3fe8065b6159d4fafe92"
+}

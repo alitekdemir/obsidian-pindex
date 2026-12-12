@@ -1,0 +1,73 @@
+{
+ "also": [
+  "appearance",
+  "theming"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read @settings blocks from themes, snippets and plugin styles",
+  "Render collapsible settings sections with live updates",
+  "Import saved values from Style Settings data",
+  "Skip broken blocks and invalid values safely",
+  "Copy active overrides as a standalone CSS snippet"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Themes and CSS snippets"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a CSS file editor; it reads @settings blocks and applies values without writing to a CSS file.",
+ "extras": "Core features are free; Pro requires GitHub Sponsors ($9/month or $29 once). The plugin applies nothing while Style Settings, Style Manager or Style Tuner is enabled.",
+ "intent": "alternative",
+ "intentEvidence": "disable Style Settings if both are installed",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "css",
+ "problem": "Obsidian has no native settings panel for theme and snippet CSS @settings blocks, so users cannot adjust those values without a plugin.",
+ "profiledAt": "2026-12-07",
+ "provider": "Baidu",
+ "readmeHash": "4dbb52c8292fcc496dcbd2a00e1b940548d957fd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Switch from Style Settings",
+   "plugin": "Style Settings",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Sign in uses the GitHub device flow.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors sponsorship of theluckystrike",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Settings panel that reads theme and snippet CSS @settings blocks in Style Settings format and applies live adjustments.",
+ "tags": [
+  "style-settings",
+  "yaml",
+  "github",
+  "freemium",
+  "offline",
+  "privacy"
+ ],
+ "textHash": "0d49b913fcae69ecc7b1d45e9f50f41b458cde9e"
+}

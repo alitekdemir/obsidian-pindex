@@ -1,0 +1,63 @@
+{
+ "also": [
+  "review",
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add quote-anchored comments to a selection or a whole note",
+  "Propose replacement text as edit suggestions and accept or decline them",
+  "Reply, edit, resolve, reopen and re-anchor threads in a sidebar",
+  "Highlight commented passages in the editor and jump to their threads",
+  "Copy threads as Markdown or export them to a review note"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Page preview",
+   "Command palette",
+   "Hotkeys"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not live co-editing; threads live inside the note file and are shared only when the file is.",
+ "extras": "Comment bodies are rendered with Obsidian's Markdown renderer and the plugin adds no separate post-render HTML sanitizer; skill export is available in the desktop app only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Inline comment markers break plain-text workflows: they show up in exports, confuse other tools, and make diffs noisy.",
+ "primary": "annotation",
+ "problem": "Obsidian has no built-in way to leave review comments pinned to a passage without putting inline markers into the prose.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "9be3b31055ef29a59d6fe9317abda89b6e8fab3a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Export for Claude Code (writes ~/.claude/skills/obsidian-tandem-comments/)",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Export for Codex (writes ~/.agents/skills/obsidian-tandem-comments/)",
+   "plugin": "Codex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Quote-anchored comment and edit-suggestion threads stored in a JSON block at the end of a note, reviewed in a sidebar.",
+ "tags": [
+  "annotations",
+  "comments",
+  "claude-code",
+  "codex",
+  "agent-skills"
+ ],
+ "textHash": "b516f9c49693317960b9cbf05db732d86c6876b7"
+}

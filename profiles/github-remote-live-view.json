@@ -1,0 +1,67 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Browse repository file trees in a side panel",
+  "Render remote Markdown with resolved relative links and images",
+  "Poll a branch for new commits and mark changed files",
+  "Map vault folders to repository paths and jump between them",
+  "Edit and commit files to read-write repositories"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Outline",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Public repositories can be browsed without a token within GitHub's unauthenticated rate limit; the token is kept in Obsidian's secret storage (Obsidian 1.11.4 or later) rather than in data.json, and up to 20 uncommitted drafts are stored in the plugin's data.json.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Reading a repository's Markdown on GitHub loses Obsidian's rendering, outline and link handling, while cloning it copies files into the vault.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "769e1a77f51635ab10c854020dce804f42f7df07",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Browse a GitHub repository inside your vault without cloning it",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub fine-grained personal access token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Side panel that browses a GitHub repository without cloning it, with rendered Markdown, an outline, live commit polling and optional editing and committing.",
+ "tags": [
+  "github",
+  "api-key",
+  "reading-view"
+ ],
+ "textHash": "e72eaa2975bd603073f138fcd70b88cc69b81d04"
+}

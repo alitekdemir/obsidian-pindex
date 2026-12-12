@@ -1,0 +1,80 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Wallabag articles into notes",
+  "Sync tags, authors and annotations",
+  "Apply note and file-name templates",
+  "Filter articles by status and tags",
+  "Archive, star, tag or delete articles in Wallabag"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Credentials are stored in the plugin settings file in the vault; README warns not to sync that file to untrusted places. Export as PDF is not supported yet.",
+ "intent": "alternative",
+ "intentEvidence": "Written from scratch as a maintained replacement for the archived community plugin.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Written from scratch as a maintained replacement for the archived community plugin.",
+ "primary": "integrations",
+ "problem": "Articles saved in Wallabag are not available as editable Markdown notes in Obsidian, and their tags and annotations stay outside the vault.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "ca19b2483f088f7b4679fd6bdd311c2b182af15c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync the articles you save in Wallabag (self-hosted or app.wallabag.it) into Obsidian notes",
+   "plugin": "Wallabag",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you used huseyz/obsidian-wallabag or its quantumgardener fork (both archived): install Wallabag Sync from Community plugins",
+   "plugin": "huseyz/obsidian-wallabag",
+   "type": "replaces"
+  },
+  {
+   "evidence": "If you used huseyz/obsidian-wallabag or its quantumgardener fork (both archived): install Wallabag Sync from Community plugins",
+   "plugin": "quantumgardener fork",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Wallabag server",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Wallabag API client ID and secret",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Wallabag account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Wallabag sync plugin that imports articles, tags, authors and annotations from a Wallabag server into Obsidian notes.",
+ "tags": [
+  "articles",
+  "annotations",
+  "highlights",
+  "read-later",
+  "self-hosted",
+  "html-to-markdown"
+ ],
+ "textHash": "e84d52118c7c34e11a1157e82e86438da90eabd8"
+}

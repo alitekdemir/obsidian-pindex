@@ -1,0 +1,98 @@
+{
+ "also": [
+  "import",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync spreadsheet training plans",
+  "Create calendars, workout logs, and goal notes",
+  "Import watch and calendar activities",
+  "Show training volume and activity charts",
+  "Sync weekly reviews and plan recaps"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Obsidian 1.11.4 or later, no mobile); Garmin integration is experimental and uses unofficial endpoints, and detailed guides are hosted at sports.trainvent.com/docs.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Training plans in spreadsheets, calendars, and watch apps stay disconnected from Obsidian notes for goals, progress, and weekly reflections.",
+ "profiledAt": "2026-12-11",
+ "provider": "Google",
+ "readmeHash": "b15a21adab83400505c5052a27829303b67a7972",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Garmin: connect under Sources → Smartwatch → Garmin to import recorded activities.",
+   "plugin": "Garmin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google Health (Fitbit, Pixel Watch): connect under Sources → Smartwatch → Google Health with your Google account.",
+   "plugin": "Google Health",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Upload the completed file to Nextcloud or another service with an HTTPS download link.",
+   "plugin": "Nextcloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Calendar: select ICS calendar under Sources → Schedule for a Google Calendar, Nextcloud, or other ICS training feed.",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Optional: use Calcrow for everyday Daily-sheet edits.",
+   "plugin": "Calcrow",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Garmin",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Nextcloud",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "LibreOffice Calc",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Training dashboard that syncs spreadsheet plans into calendars, workout logs, and goal notes, with optional Garmin and calendar imports.",
+ "tags": [
+  "fitness",
+  "spreadsheet",
+  "heatmap",
+  "nextcloud",
+  "google-calendar",
+  "ics",
+  "goals",
+  "statistics"
+ ],
+ "textHash": "cb2e447c89ca66c4fceddec6574deb0a0cd01666"
+}

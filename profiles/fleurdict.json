@@ -1,0 +1,81 @@
+{
+ "also": [
+  "flashcards",
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Look up words in notes and PDFs",
+  "Get AI explanations and translations",
+  "Collect words with context in a vocabulary notebook",
+  "Sync vocabulary with Eudic",
+  "Review words with SM-2 flashcards"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Supports DeepSeek, Qwen, GLM, and SiliconFlow; stores keys in the system keychain by default; no telemetry; for personal learning only, not commercial use.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Obsidian has no built-in English dictionary, vocabulary notebook, or flashcard review for reading notes and PDFs.",
+ "profiledAt": "2026-12-07",
+ "provider": "Baidu",
+ "readmeHash": "cf4e4b2cc78343e87991eaccd804edb330fbfde3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Eudic sync: Bidirectional sync with Eudic dictionary",
+   "plugin": "Eudic dictionary",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Online lookup | dict.youdao.com (Youdao) | The word or phrase you look up",
+   "plugin": "Youdao",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Fallback lookup | api.dictionaryapi.dev (Free Dictionary)",
+   "plugin": "Free Dictionary API",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AI translation & explanation | The AI provider you configure (DeepSeek by default)",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key (DeepSeek by default)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Eudic OpenAPI token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "English dictionary plugin for Obsidian with word lookup, AI explanations, vocabulary notebook, and spaced repetition review.",
+ "tags": [
+  "english",
+  "dictionary",
+  "language-learning",
+  "vocabulary",
+  "spaced-repetition",
+  "sm-2"
+ ],
+ "textHash": "bc17bda940468d0c2bcb016f190848735f830cdd"
+}

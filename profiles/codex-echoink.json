@@ -1,0 +1,101 @@
+{
+ "also": [
+  "research"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with vault notes",
+  "Get cited answers from sources",
+  "Organize sources into a knowledge base",
+  "Browse and edit long-term memory",
+  "Generate notes, Canvas layouts, and drawings from sources"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Search",
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium Free, PRO, and Max tiers gate PDF reading, @Agent in notes, Finance, the MCP server, and cloud sync; mobile is in beta and the plugin file exceeds the Obsidian Sync Standard 5 MB per-file limit.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian notes cannot be queried for cited answers, organized into a knowledge base by agents, or used as editable long-term memory.",
+ "profiledAt": "2026-12-10",
+ "provider": "Meta",
+ "readmeHash": "8b19472e20910aad1380e72804929273b3de4236",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "drawings require Excalidraw 2.29 or later enabled and a model supporting tool calls",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "optional MinerU enhanced parsing",
+   "plugin": "MinerU",
+   "type": "integrates"
+  },
+  {
+   "evidence": "choose Tavily or DeepSeek, with separate service charges",
+   "plugin": "Tavily",
+   "type": "integrates"
+  },
+  {
+   "evidence": "web search (Tavily or DeepSeek, off by default)",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Add an API key for OpenAI or a compatible provider",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible model API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "EchoInk account",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Excalidraw",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "EchoInk PRO or Max",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 1
+ },
+ "summary": "AI agent plugin that chats with vault notes, cites sources, organizes knowledge, and keeps editable long-term memory.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "llm",
+  "openai-compatible",
+  "api-key",
+  "mcp",
+  "citations",
+  "excalidraw"
+ ],
+ "textHash": "087c2be5bcc1e76e78e54e26c317d75e6f4c1f71"
+}

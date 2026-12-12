@@ -1,0 +1,62 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Review an open draft for missing evidence",
+  "Suggest edits that can be applied",
+  "Challenge claims with counterarguments",
+  "Connect arguments to other vault notes",
+  "Search linked notes for supporting context"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a statistics or analytics dashboard; it uses a configured AI provider to review writing.",
+ "extras": "Requires Obsidian 1.13.0+ on desktop. A development build under obsidian-insights should be disabled first, and its data.json copied to the writing-insights folder to keep settings. API keys are stored in the vault's plugin data, so keep it private when sharing or syncing. Custom endpoints receive requests and credentials. Node.js 22.13+ and Bun are only for development.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Getting a second opinion on a draft's evidence, arguments, and structure while writing, without leaving the Obsidian editor.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "154690f4343cce7bd2dc4813c882de94b8239cec",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "LLM provider",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "LLM provider",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "LLM provider generation",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "AI writing sidebar that reviews an open draft to suggest edits, counterarguments, and connections to other vault notes.",
+ "tags": [
+  "llm",
+  "byok",
+  "proofreading",
+  "api-key"
+ ],
+ "textHash": "2dddc7fc1918c31c64baad7c44b65879ca2f785c"
+}

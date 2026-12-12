@@ -1,0 +1,56 @@
+{
+ "also": [
+  "properties"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Find broken links to missing notes",
+  "Repair broken links in bulk",
+  "Add missing link texts to aliases properties",
+  "Ignore and restore broken link suggestions",
+  "Register broken link providers for other plugins"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Outgoing links",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general link fixer; it does not cover missing sections, blocks, attachments, or files in hidden folders.",
+ "extras": "Requires Obsidian 1.13.0 or later. No undo button; revert repairs with Obsidian undo or the File recovery core plugin. No network or telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Links typed before a note exists stay broken after the note is created under a different name, and renaming does not fix them.",
+ "profiledAt": "2026-12-07",
+ "provider": "Nvidia",
+ "readmeHash": "556e0349c1c68e35f5de43d0390b1809a47ab9a5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Strakes TTRPG uses this for its {@spell …}, {@creature …} and {@condition …} links.",
+   "plugin": "Strakes TTRPG",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Finds broken links to missing notes and repairs them in bulk, then adds missing link texts to notes' aliases properties.",
+ "tags": [
+  "aliases",
+  "backlinks",
+  "broken-links",
+  "wikilinks"
+ ],
+ "textHash": "953d1a34e49ae15c8d0bc8c16547818591aea313"
+}

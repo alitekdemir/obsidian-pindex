@@ -1,0 +1,66 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Commit vault changes",
+  "Squash unpushed commits",
+  "Pull and push to GitHub",
+  "Auto-sync on timer or focus loss",
+  "Sign in to GitHub with token or OAuth"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "GitHub token is stored unencrypted in the vault's plugin data; use a fine-grained token scoped to one repository.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "git",
+ "problem": "Obsidian on mobile has no Node runtime or shell, so vault Git operations cannot run there with a shelled-out git.",
+ "profiledAt": "2026-12-08",
+ "provider": "Meta",
+ "readmeHash": "e64a78301518f890ab598edaaa70f2566ce9993e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Commit, squash, pull and push your vault to GitHub from desktop, iOS or Android.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub fine-grained token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Git client for Obsidian that commits, squashes, pulls and pushes a vault to GitHub on desktop and mobile without a shell.",
+ "tags": [
+  "github",
+  "oauth",
+  "android",
+  "ios",
+  "two-way-sync"
+ ],
+ "textHash": "9ecc13f2d547a2bb755a5f46a71c40c87da42191"
+}

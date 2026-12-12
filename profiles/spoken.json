@@ -1,0 +1,63 @@
+{
+ "also": [
+  "editing",
+  "links"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Record speech and insert cleaned text at the cursor",
+  "Spell custom names and terms from a terms note",
+  "Turn spoken names into wiki-links from a link phrases note",
+  "Switch between As I said it, Clean and Rewrite styles",
+  "Fall back to a simpler verbatim transcription when the main pass fails"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not text-to-speech; it records your voice and inserts the transcription into the note.",
+ "extras": "The API key is stored in plain text in the plugin's settings file inside the vault, so anything syncing .obsidian carries it; recordings go only to Google's Gemini API and stay in memory until Insert or Discard. iPhone/iPad support and in-Obsidian haptics are listed as untested.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Typing is slow on phone and desktop, and general dictation tools misspell the names and terms a vault relies on.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "74ca5c7e4f9fc50a271ec49f4ac503baf4bc2020",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It runs on your own Gemini API key, with no account",
+   "plugin": "Gemini",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Gemini API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Dictation plugin that records speech and inserts cleaned text at the cursor via Gemini, with custom term spelling and automatic wiki-links.",
+ "tags": [
+  "speech-to-text",
+  "transcription",
+  "gemini",
+  "api-key",
+  "wikilinks",
+  "auto-linking"
+ ],
+ "textHash": "3e6b23d0d8958493fc20515b0789b564e0e785ff"
+}

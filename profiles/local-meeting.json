@@ -1,0 +1,84 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Record microphone and system audio locally",
+  "Transcribe speech on-device with word timestamps",
+  "Diarize speakers optionally after meeting",
+  "Insert live transcript into active note",
+  "Summarize meetings and save calendar events"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Apple Silicon Mac on macOS 15 or later only; requires separate companion runtime installer and about 4.5 GB disk space, with recordings and models stored outside the vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian has no built-in local speech-to-text for meetings with speaker labels that keeps audio on the Mac.",
+ "profiledAt": "2026-12-08",
+ "provider": "Google",
+ "readmeHash": "06febb2f90fe7e44c9dd95692907663b62606c1d",
+ "readmeSource": "README.en.md",
+ "relations": [
+  {
+   "evidence": "Optionally connect your ChatGPT account to generate structured summaries",
+   "plugin": "ChatGPT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "save confirmed events to macOS Calendar via EventKit",
+   "plugin": "macOS Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Local Meeting Support companion runtime",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Hugging Face Read token",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "ChatGPT account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "macOS Calendar",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Local meeting recorder that transcribes Korean and multilingual speech on-device and optionally diarizes speakers and summarizes meetings.",
+ "tags": [
+  "korean",
+  "macos",
+  "meeting-notes",
+  "speaker-diarization",
+  "speech-to-text",
+  "transcription",
+  "local-first",
+  "summarization"
+ ],
+ "textHash": "d627f172457bd52b53f95b92bc9e0403dc4f6d4e"
+}

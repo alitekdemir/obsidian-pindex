@@ -1,0 +1,73 @@
+{
+ "also": [
+  "dates"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show countdown to nearest deadline",
+  "Calculate required daily pace",
+  "List steps with latest start days",
+  "Track waiting-on-others steps",
+  "Plan today's work across deadlines"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Read-only and offline: never changes a task, makes no network requests, and stores only settings; ships AI agent skills for Claude Code and Codex.",
+ "intent": "improve",
+ "intentEvidence": "Countdown view for Bases. In any .base, switch the view to Countdown.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "TaskNotes due dates do not show whether remaining steps fit before the deadline at the available daily pace.",
+ "profiledAt": "2026-12-12",
+ "provider": "Meta",
+ "readmeHash": "5ff27c97ff4d5d4543c74570510ee393e15ec1f7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The sidebar, status bar, note blocks and plans use the TaskNotes runtime API (apiVersion 1)",
+   "plugin": "TaskNotes",
+   "type": "extends"
+  },
+  {
+   "evidence": "Countdown view for Bases. In any .base, switch the view to Countdown.",
+   "plugin": "Bases",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Countdown display for TaskNotes deadlines that shows steps left, required pace, latest start times, and waiting steps.",
+ "tags": [
+  "countdown",
+  "due-dates",
+  "tasknotes",
+  "subtasks",
+  "daily-notes",
+  "scheduling"
+ ],
+ "textHash": "27476cd1411cc680e3e8f6adda41935e5b7afa52"
+}

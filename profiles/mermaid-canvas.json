@@ -1,0 +1,78 @@
+{
+ "also": [
+  "markdown"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render Mermaid blocks as interactive canvases",
+  "Zoom and pan diagrams",
+  "Edit diagrams visually or in code",
+  "Import screenshots as Mermaid diagrams",
+  "Export diagrams as PNG or SVG"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an Obsidian Canvas board; it renders Mermaid code blocks in an interactive viewport.",
+ "extras": "No external network requests are made unless an external screenshot without embedded Mermaid metadata is imported, and images are sent only to the configured endpoint.",
+ "intent": "improve",
+ "intentEvidence": "turns every mermaid code block into a fast, interactive canvas",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian renders Mermaid code blocks as static diagrams without zoom, pan, visual editing, or export controls.",
+ "profiledAt": "2026-12-10",
+ "provider": "Google",
+ "readmeHash": "874110c6bee97004276fced41c762ff9d38c4513",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "using your own OpenAI-compatible API, local Ollama (private, no API key), Google Gemini, or Anthropic Claude",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "using your own OpenAI-compatible API, local Ollama (private, no API key), Google Gemini, or Anthropic Claude",
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "using your own OpenAI-compatible API, local Ollama (private, no API key), Google Gemini, or Anthropic Claude",
+   "plugin": "Anthropic Claude",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Vision AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Mermaid diagram editor that renders code blocks as interactive canvases with zoom, pan, visual editing, image import, and PNG/SVG export.",
+ "tags": [
+  "mermaid",
+  "diagrams",
+  "png",
+  "svg",
+  "screenshots",
+  "fullscreen",
+  "zoom"
+ ],
+ "textHash": "ee4c0f64ba7e16cc6b9073f063d695c0f5fb7ad1"
+}

@@ -1,0 +1,67 @@
+{
+ "also": [
+  "theming",
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Grows context and button menus out of the pressed element",
+  "Fades menu items in as a short cascade",
+  "Ignores pointer input while a menu is still expanding",
+  "Slides the selection highlight from the old item to the new one",
+  "Stretches the highlight further for longer distances"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Draws nothing itself; the look comes from the theme, and with another theme it has no visible effect. Setting Motion speed to 0 turns the animations off. The README also includes a Russian version.",
+ "intent": "improve",
+ "intentEvidence": "Companion plugin for the Minimal You theme for Obsidian.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted to add motion that CSS alone can't do, because it needs to know where something came from.",
+ "primary": "appearance",
+ "problem": "CSS alone cannot animate elements based on where they came from, so theme menus and selection highlights change without motion.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "de75b4d8347def65a2864b0e5dc8cd4dcff0ea3b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Companion plugin for the Minimal You theme for Obsidian.",
+   "plugin": "Minimal You",
+   "type": "extends"
+  },
+  {
+   "evidence": "Speed follows the theme's Motion speed setting (Style Settings → Minimal You)",
+   "plugin": "Style Settings",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Minimal You theme",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Style Settings",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Companion plugin for the Minimal You theme that grows menus out of the pressed button and slides the selection highlight between items.",
+ "tags": [
+  "animation",
+  "style-settings"
+ ],
+ "textHash": "b17c4083dd22d0f4fa246377ee8542be2606afd0"
+}

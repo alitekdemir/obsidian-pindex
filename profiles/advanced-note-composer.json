@@ -1,0 +1,82 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "merge notes, folders and selections",
+  "split notes by headings",
+  "extract selections and headings into notes",
+  "move text between notes",
+  "bulk rename and reorder notes and folders"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Note composer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is an interactive demo vault available online, via a desktop command, or as a downloadable zip; beta versions are offered via BRAT.",
+ "intent": "improve",
+ "intentEvidence": "Merges, splits and extracts notes, folders and selections without breaking a single link, as the core Note composer does not.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "editing",
+ "problem": "The core Note composer cannot merge, split or extract notes, folders and selections without breaking links.",
+ "profiledAt": "2026-12-12",
+ "provider": "Meta",
+ "readmeHash": "69b56b5a9e2ab8f323b1fdfb576a090f4d215efa",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Overlaps on folder merging; subfolders become headings; the result stays a vault note",
+   "plugin": "Advanced Merger",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Broader merge scope: folders, property merge strategies and attachments",
+   "plugin": "Merge Notes",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Broader editing scope: also merges, swaps and moves notes, folders and selections",
+   "plugin": "Note Refactor",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps on splitting by heading; also a recursive folder tree; merges back one note at a time",
+   "plugin": "Split by Heading",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps on moving text under a picked heading",
+   "plugin": "Text Mover",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Extension of the core Note composer that merges, splits, extracts, moves and bulk-renames notes, folders and selections while updating links.",
+ "tags": [
+  "headings",
+  "block-references",
+  "rename",
+  "find-and-replace",
+  "folder-structure",
+  "batch-processing"
+ ],
+ "textHash": "3ae36ddc7d388945cbd899094463ba93ef90afcc"
+}

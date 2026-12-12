@@ -1,0 +1,71 @@
+{
+ "also": [
+  "editing",
+  "utilities"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Capture new-card text",
+  "List drafts with board context",
+  "Copy recovered text",
+  "Dismiss saved records",
+  "Search and limit drafts with Pro"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a Kanban board or note vault; it only captures and recovers text from Kanban's new-card form.",
+ "extras": "Core capture is free; Pro versions, search, and retention require GitHub Sponsors and sign-in. Drafts are stored unencrypted in plugin data.json; the plugin does not insert cards or modify board files.",
+ "intent": "improve",
+ "intentEvidence": "This companion needs the Kanban community plugin. The integration uses its released form classes.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Closing Kanban's new-card form with Escape or an outside click can lose text that was never saved to a card.",
+ "profiledAt": "2026-12-07",
+ "provider": "Baidu",
+ "readmeHash": "0f4105da559d01498e442cbb970842772ba5278f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This companion needs the Kanban community plugin.",
+   "plugin": "Kanban",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Kanban",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Companion plugin that captures text from Kanban's new-card form and keeps it in a recovery list for copying after cancellation.",
+ "tags": [
+  "kanban",
+  "drafts",
+  "clipboard",
+  "local-first",
+  "freemium",
+  "github"
+ ],
+ "textHash": "bcd0f2356197eefeb5870e58bc2f4fd0de588515"
+}

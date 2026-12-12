@@ -1,0 +1,72 @@
+{
+ "also": [
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render GLB, glTF, STL and other 3D files inline",
+  "Orbit, zoom and pan a model in the viewport",
+  "Save a camera angle into the code block",
+  "Move and scale glTF nodes in edit mode",
+  "Describe a model in words to generate it"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Model by prompt is optional and sends the prompt (and, for a change, the current model parts) to Anthropic when a Claude entry is used. Draco-compressed files cannot be read; Meshopt-compressed ones can. Browsers cap simultaneous WebGL contexts, so older inline views become still images beyond a configurable limit. Command line commands require Obsidian 1.12.2 or newer.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Generated 3D output usually lives next to the note that discusses it, but you have to leave Obsidian to look at it; the plugin keeps it in place.",
+ "primary": "visualization",
+ "problem": "3D output such as CAD exports, scans or floor plans sits next to the note that discusses it, but has to be opened outside Obsidian to be looked at.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "3cf616ac7708d1277d10f02c2d29c5946507276e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "a Claude entry of the LLM Endpoint Manager",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": "",
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.15.1 or newer",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible language model endpoint",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Renders 3D model files and inline 3D code blocks inside notes, with orbit, zoom and pan controls.",
+ "tags": [
+  "3d",
+  "code-blocks",
+  "llm",
+  "openai-compatible",
+  "claude"
+ ],
+ "textHash": "21e2322495408216f5332df15091f06b6704b3c2"
+}

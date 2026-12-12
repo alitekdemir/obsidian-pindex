@@ -1,0 +1,83 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Publish notes via Micropub",
+  "Convert citation links to formatted citations",
+  "Upload images with posts",
+  "Manage drafts, updates, and withdrawals",
+  "Create posts from template"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only and requires Obsidian 1.13 or later; token is stored in Obsidian's keychain, not the settings file.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Copying a note to a blog leaves citation links as bracketed text, internal links broken, and private comments exposed.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "5eafed73ada8377ec49e8e4bcd237a450c4d436c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Works well with Paper Trail, which turns your Zotero library into a reading queue",
+   "plugin": "Paper Trail",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Due Credit exports a note to Word, PDF, Markdown or LaTeX with pandoc",
+   "plugin": "Due Credit",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Take the Floor presents a note as slides, with your speaker notes on your own screen.",
+   "plugin": "Take the Floor",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "pandoc",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Micropub site",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Micropub publishing plugin that sends Obsidian notes to a website with links converted to formatted citations and a reference list.",
+ "tags": [
+  "citations",
+  "zotero",
+  "pandoc",
+  "blog",
+  "bibtex"
+ ],
+ "textHash": "7b367b7e78e0cae9e47b2987c4b37448fc378a92"
+}

@@ -1,0 +1,84 @@
+{
+ "also": [
+  "import",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import HWP/HWPX/PDF/DOCX/XLSX as Markdown",
+  "Export notes to HWPX, DOCX, HTML and PDF",
+  "Compare two document versions",
+  "Fill HWPX forms from note properties",
+  "Preview HWP and HWPX files in Obsidian"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only (Obsidian 1.8.9+); runs offline with no external setup by default, scanned PDFs are not OCRed, and password-protected PDFs cannot be imported.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "formats",
+ "problem": "Obsidian stores knowledge as Markdown, but Korean institutions often require editable HWP/HWPX documents that Markdown notes cannot produce or import directly.",
+ "profiledAt": "2026-12-09",
+ "provider": "Google",
+ "readmeHash": "a8747773caa33f3e035f8101308c8109ebecad36",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "be sent to the active CMDS Eagle cloud provider",
+   "plugin": "CMDS Eagle",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Pandoc turns LaTeX equations into Word equation objects",
+   "plugin": "Pandoc",
+   "type": "integrates"
+  },
+  {
+   "evidence": "it asks Microsoft Word for a PDF of the generated DOCX",
+   "plugin": "Microsoft Word",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Pandoc",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Microsoft Word",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "R2 fallback API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Desktop plugin that imports HWP, HWPX, PDF, DOCX and XLSX files as Markdown and exports notes to HWPX, DOCX, HTML and PDF via templates.",
+ "tags": [
+  "korean",
+  "docx",
+  "html-to-markdown",
+  "pandoc",
+  "mermaid",
+  "offline",
+  "cjk"
+ ],
+ "textHash": "e46e19984703aab359cd0726a16351d37619dd2e"
+}

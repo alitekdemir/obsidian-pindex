@@ -1,0 +1,65 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [
+  "home cooks"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Render recipes as ingredient-and-step tables",
+  "Edit cells with keyboard, drag and toolbar controls",
+  "Insert empty or sample recipes from the command palette",
+  "Show an ingredient's path to the final step on hover or tap",
+  "Export tables to PDF"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a recipe manager or meal planner; it only displays and edits recipes in a tabular notation.",
+ "extras": "Recipes in embeds, canvas cards and hover previews are read-only; links inside a recipe open and preview but are not listed in backlinks or the graph and are not updated on rename.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tables",
+ "problem": "Plain recipe lists don't show which ingredients each step combines, and Obsidian has no built-in way to write or edit a tabular recipe.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "78b77d1196139b5f4dbc502fada3f784036f1909",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "shows recipes in the tabular recipe notation from Cooking for Engineers",
+   "plugin": "Cooking for Engineers",
+   "type": "inspired"
+  },
+  {
+   "evidence": "With BRAT, for beta versions: install the BRAT plugin",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Renders and edits recipes as Cooking for Engineers-style tables inside notes, stored as plain-text code blocks.",
+ "tags": [
+  "recipes",
+  "drag-and-drop",
+  "inline-editing",
+  "touch"
+ ],
+ "textHash": "ddce7be7fd588c9bfe26bffc1f77d9050f91862c"
+}

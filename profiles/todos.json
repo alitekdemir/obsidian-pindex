@@ -1,0 +1,62 @@
+{
+ "also": [
+  "sidebar",
+  "outlining"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "List the current note's tasks in a sidebar tab",
+  "Filter tasks by incomplete, completed or all",
+  "Jump to a task's line on click",
+  "Show parent heading breadcrumbs or a full outline tree",
+  "Fold and unfold outline sections"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Outline",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a vault-wide task manager; it only lists the tasks of the note you are currently reading.",
+ "extras": "Runs fully locally with no network requests or telemetry; settings and first-seen task timestamps are stored in .obsidian/plugins/todos/data.json. Interface follows the Obsidian app language, with English and Chinese built in.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Long notes accumulate tasks across many sections, so the author wanted a lightweight per-note checklist in the right sidebar instead of scrolling or heavy vault-wide queries.",
+ "primary": "tasks",
+ "problem": "Tasks scattered across sections of a long note are hard to review without scrolling the whole file or building vault-wide queries.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "e8e5c88f2c6ef9b36e35925fff3d4d96bc2c09c2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If the line already has a date (➕ YYYY-MM-DD from Tasks or created:: YYYY-MM-DD from Dataview)",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "created:: YYYY-MM-DD from Dataview), that date is shown",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Sidebar panel that lists the current note's Markdown tasks in order, with status filters, a count badge and click-to-jump navigation.",
+ "tags": [
+  "checkboxes",
+  "action-items",
+  "headings",
+  "folding",
+  "local-first"
+ ],
+ "textHash": "0357c5bad47587dc21608c80098e0e958a0383e9"
+}

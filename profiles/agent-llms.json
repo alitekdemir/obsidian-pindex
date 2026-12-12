@@ -1,0 +1,109 @@
+{
+ "also": [
+  "search",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with AI in sidebar",
+  "Search vault with Graph RAG",
+  "Generate Second Brain wiki notes",
+  "Clip and summarize web pages",
+  "Connect MCP servers"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Bases",
+   "Backlinks",
+   "Outgoing links",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "MCP server execution is desktop-only; Second Brain layer is off by default; requires Obsidian 1.13.2 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in AI chat, semantic vault search, or automated note organization and synthesis.",
+ "profiledAt": "2026-12-10",
+ "provider": "Google",
+ "readmeHash": "1df238959533405217bdb4db0deb90f1c1e79d5b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Switch between AWS Bedrock (Claude), Google Gemini, OpenAI, and Ollama from settings",
+   "plugin": "AWS Bedrock",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Switch between AWS Bedrock (Claude), Google Gemini, OpenAI, and Ollama from settings",
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Switch between AWS Bedrock (Claude), Google Gemini, OpenAI, and Ollama from settings",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Switch between AWS Bedrock (Claude), Google Gemini, OpenAI, and Ollama from settings",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Model Context Protocol servers",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Google Gemini API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AWS Bedrock API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama server",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "MCP servers",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Agentic LLM sidebar with chat, Graph RAG vault search, Second Brain notes, web clipper, and MCP integration across four backends.",
+ "tags": [
+  "ai-chat",
+  "ai-agents",
+  "rag",
+  "semantic-search",
+  "mcp",
+  "openai",
+  "gemini",
+  "ollama"
+ ],
+ "textHash": "a2e9e1175a96bf43949ae754e4b70733e756a621"
+}

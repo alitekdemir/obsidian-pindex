@@ -1,0 +1,115 @@
+{
+ "also": [
+  "sidebar",
+  "bases"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Register folders as object types",
+  "Display sidebar navigator with type pages",
+  "Show Home dashboard and new-tab search",
+  "Manage tasks and calendar views",
+  "Add Bases view tabs to bases"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Daily notes",
+   "Search",
+   "Properties view",
+   "Bookmarks",
+   "Templates",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Works on mobile with touch-sized rows and one pane at a time. Home weather uses open-meteo.com with no account or key; no other network requests. The plugin reaches into Obsidian internals and undoes changes when disabled. A demo vault is included.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "Inspired by object-based note apps.",
+ "primary": "folders",
+ "problem": "Obsidian lacks built-in object-type pages, folder boards, and a unified dashboard for folder-based notes without requiring frontmatter.",
+ "profiledAt": "2026-12-08",
+ "provider": "Nvidia",
+ "readmeHash": "0154970d22d5859b425c7d27e71586d305008b5c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Extended Base",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Folder notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Iconize",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The core Bases plugin should be enabled for type pages, boards and view tabs",
+   "plugin": "Bases",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Iconize",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Folder notes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Extended Base",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Folder-based object-type manager that adds a sidebar navigator, type pages, Home dashboard, new-tab search, and Bases view tabs to Obsidian.",
+ "tags": [
+  "breadcrumbs",
+  "weather"
+ ],
+ "textHash": "c30f2d1b2afdb9379eeeef4f81f6b1d5cf14406e"
+}

@@ -1,0 +1,119 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Summarize video links into notes",
+  "Create timestamped transcripts",
+  "Extract key points and claims",
+  "Search transcripts across videos",
+  "Generate flashcards from videos"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only on Obsidian 1.11.4+; step-by-step backend setup is in INSTALL.md, and the Windows start-script flow is not tested with the macOS flow.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "video",
+ "problem": "Obsidian cannot turn watched videos into summaries and transcripts without manual transcription and note-taking.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "ab138496ad174d92c351a251b9f43df6ebdf49f4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "n8n with yt-dlp and ffmpeg in Docker on your own computer",
+   "plugin": "n8n",
+   "type": "integrates"
+  },
+  {
+   "evidence": "DeepSeek deepseek-flash by default, or any OpenAI-compatible model",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "SiliconFlow SenseVoiceSmall, used only for videos without subtitles",
+   "plugin": "SiliconFlow",
+   "type": "integrates"
+  },
+  {
+   "evidence": "agy (Antigravity) also watches the picture at 720p",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  },
+  {
+   "evidence": "No backend needed for YouTube.",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Bilibili: uploader subtitles, then Bilibili AI subtitles; danmaku are never used",
+   "plugin": "Bilibili",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Copy the whole folder into ~/.claude/skills/ for Claude Code or ~/.codex/skills/ for Codex.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Copy the whole folder into ~/.claude/skills/ for Claude Code or ~/.codex/skills/ for Codex.",
+   "plugin": "Codex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Docker Desktop or OrbStack",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Summary model API key",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "SiliconFlow API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Antigravity",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Bilibili account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Video summarizer that turns video links, recordings and transcripts into notes with summary, timestamped transcript and key points via self-run backend.",
+ "tags": [
+  "youtube",
+  "bilibili",
+  "summarization",
+  "transcription",
+  "speech-to-text",
+  "deepseek",
+  "docker"
+ ],
+ "textHash": "a74248ea953dbee2f0f0c665fe32785067cb5de0"
+}

@@ -1,0 +1,79 @@
+{
+ "also": [
+  "files",
+  "ocr"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Convert local documents to Markdown",
+  "Inspect document composition and page coverage",
+  "Extract partial text from mixed PDFs",
+  "Hand off OCR-needed originals",
+  "Organize originals and copy photo metadata"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires an isolated Python environment and matching desktop plugin bundle; legacy CLI use can contact paid providers and incur charges.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Mixed or scanned documents cannot be fully converted to Markdown, so users need a way to separate clean conversions from originals that require OCR.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "f6582f05bec28a877388914d07a61f2a3a5d423a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The original obsidian-markitdown project by Ethan Troy is credited under the MIT license.",
+   "plugin": "obsidian-markitdown",
+   "type": "inspired"
+  },
+  {
+   "evidence": "If ExifTool is available, copy selected fields.",
+   "plugin": "ExifTool",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python environment",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "markitdown-gc 0.3.12 or newer",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "ExifTool",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "MDFLOW_API_KEY",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Desktop plugin that converts local documents to Markdown and flags originals needing external OCR, with inspection and handoff tools.",
+ "tags": [
+  "exif",
+  "python",
+  "cli",
+  "zip"
+ ],
+ "textHash": "e75985077404b724ad528e572fee27687311d7c7"
+}

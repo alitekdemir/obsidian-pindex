@@ -1,0 +1,65 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read notes aloud with local or online TTS",
+  "Highlight spoken words and auto-scroll to them",
+  "Filter frontmatter, code, tables and other markup from speech",
+  "Resume reading from a saved position in the note",
+  "Generate MP3 audio files for a note or a folder"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a reading-view or note-viewing tool; it reads note text aloud with text-to-speech.",
+ "extras": "Online mode sends note text to Microsoft's servers over a WebSocket; local mode uses the browser Web Speech API, which is unavailable on some platforms including some Android devices. Audio file generation requires the online provider. The README notes the plugin may not yet be listed in the community plugin store.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian has no built-in way to listen to a note, so long notes and clipped articles can only be read on screen.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "1fc581bd3bb500e99e3b3ba33d10a49eb7d63c83",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Transform your notes (or articles via Obsidian Web Clipper) into an immersive audio experience",
+   "plugin": "Obsidian Web Clipper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "online (Azure Cognitive Services) or local (Web Speech API) TTS providers",
+   "plugin": "Azure Cognitive Services",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Azure Cognitive Services",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Text-to-speech reader that reads notes aloud with word-by-word highlighting, using local browser voices or Azure online voices.",
+ "tags": [
+  "text-to-speech",
+  "highlights",
+  "accessibility",
+  "reading",
+  "reading-progress",
+  "offline"
+ ],
+ "textHash": "18c313784c8af5fa512dde9f595159acb54bb076"
+}

@@ -1,0 +1,68 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create card and deck primers",
+  "Render MTG decklists and sideboard changes",
+  "Log opening hands and games",
+  "Insert mana symbols and card images",
+  "Export primers to Moxfield"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates",
+   "Command palette",
+   "Properties view",
+   "Page preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not just card primers; it also manages deck primers, decklists, sideboard changes, opening hands, combos, and game logs.",
+ "extras": "Only card names, set codes and collector numbers are sent to Scryfall; notes are never uploaded and there is no telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Obsidian has no built-in way to author Magic: The Gathering deck primers, decklists, combos, sideboard plans, and game logs as readable Markdown notes.",
+ "profiledAt": "2026-12-12",
+ "provider": "Nvidia",
+ "readmeHash": "56a019d40afca0890a768124477152b951e8453b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the card data and images come from Scryfall",
+   "plugin": "Scryfall",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Copy a primer and paste it in the deck's Primer tab on Moxfield",
+   "plugin": "Moxfield",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Scryfall",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Moxfield",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Magic: The Gathering deck and card primer manager that stores study notes as Markdown with Scryfall data and in-note blocks.",
+ "tags": [
+  "templates"
+ ],
+ "textHash": "176a1a05e1cba7bd0cdd075ae2472a1765b0f0d0"
+}

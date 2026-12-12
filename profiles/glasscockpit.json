@@ -1,0 +1,100 @@
+{
+ "also": [
+  "developers",
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run Claude Code and Codex in terminal tabs",
+  "Start custom commands and shells",
+  "Display usage, tasks and vault status",
+  "Resume sessions from handoff notes",
+  "Send completion and question alerts"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "macOS and Windows desktop only (Obsidian 1.13+); downloads a node-pty binary after installation; warns that skipping permission prompts runs Claude with --dangerously-skip-permissions.",
+ "intent": "alternative",
+ "intentEvidence": "Glasscockpit was inspired by the Agentic OS plugin from skaile.de and is an independent rebuild with its own code.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to run Claude Code, Codex or custom commands in terminal tabs or to monitor their usage and session state.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "5814ee271d4dd078ce6cea6a2878cd36e6c516b4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Glasscockpit was inspired by the Agentic OS plugin from skaile.de and is an independent rebuild with its own code.",
+   "plugin": "Agentic OS plugin",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Glasscockpit runs Claude Code, Codex, and custom commands in terminal tabs inside your Obsidian vault.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Glasscockpit runs Claude Code, Codex, and custom commands in terminal tabs inside your Obsidian vault.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Mark the tab or receive a sound, banner, or Telegram message when Claude finishes or asks a question.",
+   "plugin": "Telegram",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GitHub search (api.github.com/search/repositories) for the Research card, without a token.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "jq",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Telegram bot token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Terminal tabs for Claude Code, Codex and custom commands with a dashboard for usage, tasks, vault status and GitHub searches.",
+ "tags": [
+  "claude-code",
+  "codex",
+  "ai-agents",
+  "terminal",
+  "cli",
+  "token-usage",
+  "github",
+  "telegram"
+ ],
+ "textHash": "683f38df9099ea6b6c0d35b7b8ff9b8ba6b609fb"
+}

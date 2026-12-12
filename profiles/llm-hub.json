@@ -1,0 +1,96 @@
+{
+ "also": [
+  "automation",
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with multiple LLM providers",
+  "Let AI read and edit vault notes",
+  "Build multi-step workflows with a node editor",
+  "Search vault notes semantically with RAG",
+  "Generate images and search the web"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Slash commands"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; Discord, Dashboard Hub, and Discussion Hub features require separate plugins, and cloud API use may incur charges.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to chat with multiple LLM providers, search notes semantically, or automate multi-step vault tasks.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "002cb4e14f858497deeb7f88fb3f45ef5755bf92",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Dashboard functionality is provided by the separate Dashboard Hub plugin.",
+   "plugin": "Dashboard Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AI Discussion is provided by the separate Discussion Hub plugin.",
+   "plugin": "Discussion Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Discord integration has been separated from LLM Hub into the LLM Connect Hub Obsidian plugin.",
+   "plugin": "LLM Connect Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install speech-popup and a microphone button appears above the send button.",
+   "plugin": "speech-popup",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Gemini, OpenAI, Anthropic, OpenRouter, or Grok API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Local LLM server (Ollama, LM Studio, vLLM, AnythingLLM, or OpenCode)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Antigravity CLI, Claude Code, or Codex CLI",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Tavily or Brave Search API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Multi-provider AI assistant with chat, vault tools, workflow automation, and local semantic search (RAG).",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "rag",
+  "semantic-search",
+  "mcp",
+  "local-llm",
+  "openai",
+  "gemini"
+ ],
+ "textHash": "6c76991cee3da782e154536589f961894f77f81f"
+}

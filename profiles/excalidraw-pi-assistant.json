@@ -1,0 +1,72 @@
+{
+ "also": [
+  "ai",
+  "drawing"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with local Pi agent",
+  "Create and change editable Excalidraw diagrams",
+  "Import generated Excalidraw files into canvas",
+  "Resume Pi sessions for current canvas",
+  "Inspect Pi thinking and tool calls"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Beta desktop-only release tested on macOS; Pi setup and troubleshooting are in INSTALL.md, and Pi runs locally with user permissions and can change files.",
+ "intent": "improve",
+ "intentEvidence": "Import supported Excalidraw files generated during the current request into the open canvas.",
+ "lifecycle": "experimental",
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Excalidraw canvases in Obsidian have no integrated way to ask a local Pi agent to create or change diagrams while keeping the canvas visible.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "0f2314036c1b4800fa1678f00ad964d43df4000c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A floating local-Pi chat panel inside an Obsidian Excalidraw canvas.",
+   "plugin": "Excalidraw",
+   "type": "extends"
+  },
+  {
+   "evidence": "Chat with your own local Pi, using its existing models, authentication, tools, extensions, and Skills.",
+   "plugin": "Pi",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Excalidraw",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Pi",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Floating Pi chat panel inside Excalidraw canvas that creates and edits editable diagrams via a local Pi agent.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "diagrams",
+  "agent-skills",
+  "llm"
+ ],
+ "textHash": "890e366bd98ee77cdde83f9bb289ff1f946b7b68"
+}

@@ -1,0 +1,100 @@
+{
+ "also": [
+  "integrations",
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with cloud or local LLMs in a note",
+  "Reference other notes via wiki links as context",
+  "Create and apply AI agent personas",
+  "Run approved tool calls to search vault and web",
+  "Switch among multiple AI providers and models"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.11.4 or newer for secure credential storage. Cloud providers charge per use; Ollama and LM Studio are free and run locally. Beta versions are available through the BRAT plugin, and SECURITY.md documents the data model.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to chat with an AI using your own notes as context without leaving the vault.",
+ "profiledAt": "2026-12-07",
+ "provider": "Baidu",
+ "readmeHash": "8c12233d40aa70699183ccfc287c254591b809ea",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Paste your key (OpenAI, Anthropic, or OpenRouter)",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Paste your key (OpenAI, Anthropic, or OpenRouter)",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenRouter | Access to ALL models | Pay per use",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Gemini | Google's models | Pay per use",
+   "plugin": "Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama and LM Studio run AI locally on your machine.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama and LM Studio run AI locally on your machine.",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "API key from a supported provider (OpenAI, Anthropic, Gemini, OpenRouter, Z.AI)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "AI chat plugin that converses with cloud or local LLMs inside notes and pulls in linked notes via wiki links for context.",
+ "tags": [
+  "ai-chat",
+  "ollama",
+  "lm-studio",
+  "openai",
+  "anthropic",
+  "openrouter",
+  "local-llm",
+  "tool-calling"
+ ],
+ "textHash": "fc429e167d3c52181c6ae9d7b65ce5ad11b56927"
+}

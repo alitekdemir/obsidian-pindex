@@ -1,0 +1,92 @@
+{
+ "also": [
+  "research",
+  "pdf"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Zotero library to Bases",
+  "Read and annotate PDFs",
+  "Run OCR and extract figures",
+  "Search papers semantically locally",
+  "Expose library via MCP tools"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free local core with optional BYOK cloud keys stored in OS Keyring; requires Obsidian Desktop 1.11.4+ and auto-installs a Rust daemon and isolated Python runtime; licensed CC BY-NC-SA 4.0.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Built to fix fragile Zotero sync, PDF-trapped highlights, keyword-only recall, and hallucinated citations in literature reading.",
+ "primary": "integrations",
+ "problem": "Papers, PDF highlights, and Zotero metadata are scattered across folders and trapped in PDFs, making literature hard to search, verify, and reuse while writing.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "49edc2a20faceecc0c269a4e69fe7d70a5a59e4b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connects directly to zotero.sqlite via read-only online backup snapshots",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "PaperForge integrates paperforge_ocr through a thin adapter",
+   "plugin": "PaperForge-ocr",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cloud Layout OCR: PaddleOCR API feeds PaperForge-ocr for full-text structuring",
+   "plugin": "PaddleOCR",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "PaddleOCR",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "EasyScholar",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Zotero literature workbench that syncs a library into Obsidian Bases, reads and annotates PDFs, runs OCR, and provides local semantic search and MCP tools.",
+ "tags": [
+  "zotero",
+  "pdf-annotation",
+  "semantic-search",
+  "mcp",
+  "ai-agents",
+  "embeddings",
+  "local-first"
+ ],
+ "textHash": "d46f6ec32c5658299df4db829d2d0f0321769d82"
+}

@@ -1,0 +1,62 @@
+{
+ "also": [
+  "charts",
+  "tables"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse tables and rows",
+  "Run SQL queries",
+  "Chart results as dashboards",
+  "Sort and filter rows"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Beta software that works best with the free ICOR for Life folder; without it some features may not work as described. Makes no network connection and reads databases read-only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "The author wanted to query large datasets in the vault in place rather than dragging the data out into Markdown.",
+ "primary": "data",
+ "problem": "Large datasets such as health archives or analytics logs do not belong in Markdown notes and are hard to query in place.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "ed1fa613f099b65555f4b036d9313e864c185e79",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "ICOR SQLite Viewer is part of the ICOR for Life suite",
+   "plugin": "ICOR for Life",
+   "type": "integrates"
+  },
+  {
+   "evidence": "starts the sqlite3 tool once per query (through Node's child_process)",
+   "plugin": "sqlite3",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "sqlite3",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Read-only SQLite viewer that browses tables, runs SQL queries, and charts results as saved dashboards in the vault.",
+ "tags": [
+  "sqlite",
+  "sql",
+  "dashboard"
+ ],
+ "textHash": "086d6e5ba610763f07f738fa4eabfabffbacfd10"
+}

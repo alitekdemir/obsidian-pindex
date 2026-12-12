@@ -1,0 +1,63 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate SVGs from text descriptions",
+  "Refine SVG elements in accept-or-reject rounds",
+  "Edit SVG attributes by hand in the preview",
+  "Export SVGs as PNG, JPG or PDF",
+  "Sanitize and repair imported SVG files"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general vector graphics editor; it generates SVGs from text prompts and refines them through accepted model rounds.",
+ "extras": "No API keys of its own; uses a local or OpenAI-compatible language model endpoint. Command line export requires Obsidian's CLI to be enabled.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "images",
+ "problem": "Users cannot create or refine exact, editable SVG drawings from natural language descriptions inside Obsidian without external tools.",
+ "profiledAt": "2026-12-12",
+ "provider": "Nvidia",
+ "readmeHash": "b148022236139fbfabae4a5877c71016b69576f9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Endpoint, model and request settings (from LLM Endpoint Manager, if installed).",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible language model endpoint",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "SVG generator that creates editable SVGs from text descriptions and refines them in rounds with a local or OpenAI-compatible language model.",
+ "tags": [
+  "openai",
+  "openai-compatible",
+  "local-llm",
+  "embeds"
+ ],
+ "textHash": "83e20294001f9ac258788f64696fed6ac6ae8b77"
+}

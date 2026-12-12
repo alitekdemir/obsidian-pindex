@@ -1,0 +1,66 @@
+{
+ "also": [
+  "links"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search notes by meaning or exact words",
+  "List notes closest in meaning to the active note",
+  "Start and restart a local tephro-server process",
+  "Show server state in the status bar",
+  "Index the vault into a hidden .tephro folder"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Windows, macOS, Linux). The plugin never downloads or updates programs; the user installs tephro-server separately. First start downloads a ~30 MB embedding model from Hugging Face unless a local model folder is set. The plugin only reads notes and never creates, changes or deletes them.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Obsidian's built-in search matches literal words, so notes you only remember by topic are hard to find.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "aa5d4d02328dfb5e51289c69fdf495225677a4da",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "tephro-server downloads the free minishlab/potion-base-8M embedding model (about 30 MB) from huggingface.co",
+   "plugin": "Hugging Face",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With the BRAT plugin you can instead add spiffelight/tephro-obsidian as a beta plugin.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "tephro-server",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Local semantic search plugin that finds notes by meaning or exact words and lists notes related to the active note.",
+ "tags": [
+  "semantic-search",
+  "embeddings",
+  "local-first",
+  "offline",
+  "privacy"
+ ],
+ "textHash": "1476a698c58a3c432d882931a1d43845c58015c9"
+}

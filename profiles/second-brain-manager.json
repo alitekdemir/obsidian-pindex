@@ -1,0 +1,81 @@
+{
+ "also": [
+  "calendar",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Build morning briefings from vault tasks",
+  "Show tasks in calendar views",
+  "Chat with AI assistant about notes",
+  "Apply AI actions to note text",
+  "Award coins and trophies for finished tasks"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Full user guide is in GUIDE.md; author notes much code was written with AI tools and is reviewed and tested daily.",
+ "intent": "improve",
+ "intentEvidence": "The plugin reads and writes the Tasks format",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Built for the author's own vault, with much of the code written with AI tools and reviewed and tested daily.",
+ "primary": "tasks",
+ "problem": "Vault tasks are scattered across notes with no built-in daily plan, calendar view, or energy-based prioritization.",
+ "profiledAt": "2026-12-11",
+ "provider": "Google",
+ "readmeHash": "840f58ccdfed5bdcf72949c8c09712d9b3218908",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin reads and writes the Tasks format",
+   "plugin": "Tasks plugin",
+   "type": "extends"
+  },
+  {
+   "evidence": "optionally, your Google Calendar events",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Gemini, OpenAI, OpenRouter, or Infomaniak API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google Calendar",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Task manager that builds morning briefings and a task calendar from vault tasks, with an AI assistant and optional rewards.",
+ "tags": [
+  "tasks-plugin",
+  "google-calendar",
+  "ai-chat",
+  "eisenhower-matrix",
+  "gamification",
+  "daily-notes",
+  "whisper",
+  "dataview"
+ ],
+ "textHash": "c57216ca9ff944f760ab2985ab6697e929942154"
+}

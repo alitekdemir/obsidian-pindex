@@ -1,0 +1,99 @@
+{
+ "also": [
+  "ai",
+  "research"
+ ],
+ "audience": [
+  "academics",
+  "researchers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Extract entities and relationships from notes",
+  "Resolve and merge duplicate entities",
+  "Explore and search the knowledge graph",
+  "Review and correct relationships",
+  "Convert PDFs and import literature projects"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Backlinks",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general graph-drawing tool; it builds a knowledge graph by LLM extraction from notes.",
+ "extras": "Provider API calls cost money; local servers and agent access can avoid API keys. Agent access is off by default.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To meet researchers' needs by adding a lightweight ontology model on top of Obsidian's note links.",
+ "primary": "graph",
+ "problem": "Obsidian links connect notes but do not expose the entities and relationships inside them, making knowledge extraction and graph-based search difficult.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "9555593aaacdde52ee5360e1f52e7702989ee72c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "inspired by KGGen [3]",
+   "plugin": "KGGen",
+   "type": "inspired"
+  },
+  {
+   "evidence": "combines the simplicity of LightRAG with KGGen's hybrid resolution approach",
+   "plugin": "LightRAG",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Search follows HippoRAG [6] in ranking by Personalized PageRank over the graph.",
+   "plugin": "HippoRAG",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Bring a med-lit-mcp literature review (articles, wiki pages and its knowledge graph) into your vault",
+   "plugin": "med-lit-mcp",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect ChatGPT Desktop with one click.",
+   "plugin": "ChatGPT Desktop",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "LLM provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or OpenAI-compatible local server",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code, Claude Desktop, ChatGPT Desktop, or Codex",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "LLM-powered knowledge graph builder that extracts entities and relationships from notes, with graph search, review, and literature lookup.",
+ "tags": [
+  "knowledge-graph",
+  "llm",
+  "rag",
+  "semantic-search",
+  "mcp",
+  "literature-notes",
+  "openalex"
+ ],
+ "textHash": "aaf32c9e38c8db10c079a35431214405a4bfaca1"
+}

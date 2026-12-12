@@ -1,0 +1,71 @@
+{
+ "also": [
+  "finance"
+ ],
+ "audience": [
+  "business-analysts"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Search companies by name or CVR number",
+  "Insert company properties and a key-figures block into a note",
+  "Refresh a note's company data in place",
+  "Render a live company card from a code block",
+  "Open the company page on delemin"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free keys have a monthly call quota; Pro and Team look-ups draw credits (2 per company look-up, 5 per search). Financial strength needs Pro or Team. The API key is stored in the plugin's data.json inside the vault, and on phones and tablets it is the only sign-in method.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Company figures, owners and management from the Danish registers must be looked up and copied into notes by hand, and those copies go stale.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "7623c7a35a4778cf68fde963ae0fe82be1f82ff1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The data comes from delemin through deleminAPI and deleminMCP",
+   "plugin": "delemin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "delemin account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "deleminAPI key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "delemin Pro or Team plan",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Fetches Danish company data from the CVR register and annual reports and writes key figures, financial strength, management and owners into notes.",
+ "tags": [
+  "api-key",
+  "oauth",
+  "privacy"
+ ],
+ "textHash": "012abf114ccdd1ce8c3159743dca006551e9e0f8"
+}

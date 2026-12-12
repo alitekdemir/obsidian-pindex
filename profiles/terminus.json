@@ -1,0 +1,86 @@
+{
+ "also": [
+  "ai",
+  "developers"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run interactive PTY terminal sessions",
+  "Review Claude Code changes with word-level diffs",
+  "Accept, reject, or undo pending file changes",
+  "Explain failed commands and suggest fixes",
+  "Manage multiple Claude sessions in groups and inbox"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Web viewer",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "macOS/Linux only (Windows unsupported); edits land on disk immediately for later review; agent control, agent browser, and session logs are off by default.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no real terminal that tracks Claude Code edits, command failures, and sessions needing attention in one place.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "641fac0d26f559546012d70b6bc03203ad8948bb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A real terminal inside Obsidian that never lets you lose the thread on what Claude Code just did.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Vault Publisher offers its site preview this way",
+   "plugin": "Vault Publisher",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code (claude CLI)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python 3.9+",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "git",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Claude Code auth token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Real terminal with shell integration and Claude Code multi-agent review, including word-level diffs, undo, and backlink warnings.",
+ "tags": [
+  "terminal",
+  "claude-code",
+  "ai-agents",
+  "diff",
+  "backlinks"
+ ],
+ "textHash": "bc54adbf8d5b51ca29dd805a088e51f1f4133f9c"
+}

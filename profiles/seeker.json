@@ -1,0 +1,56 @@
+{
+ "also": [
+  "ocr"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search vault with hybrid semantic and keyword ranking",
+  "Find similar notes for the current note",
+  "Index text in images with OCR",
+  "Filter results by tag, folder, property and date",
+  "Index Canvas boards and Bases files"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Downloads the embedding model from Hugging Face and runtime from jsDelivr on first index, then works offline; OCR runs on desktop only and some documentation is in external guides.",
+ "intent": "alternative",
+ "intentEvidence": "Seeker is a fork of Obsidian-Seek by Ryan Manor",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "The fork was started to add Canvas and image OCR support and to flag clearly when indexing is not using the GPU.",
+ "primary": "search",
+ "problem": "Obsidian keyword search misses notes when exact words are forgotten, especially in large vaults.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "0d74028096acf38f91e42927284a2c9d2884e728",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Seeker is a fork of Obsidian-Seek by Ryan Manor",
+   "plugin": "Obsidian-Seek",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Hybrid semantic and keyword search plugin that indexes notes, Canvas boards, Bases and image text on-device for vault-wide retrieval.",
+ "tags": [
+  "semantic-search",
+  "embeddings",
+  "tesseract",
+  "local-first",
+  "multilingual",
+  "hugging-face"
+ ],
+ "textHash": "2617570cc50b5819e76e07cb3480494a62d9f804"
+}

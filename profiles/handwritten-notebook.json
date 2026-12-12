@@ -1,0 +1,70 @@
+{
+ "also": [
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Draw handwritten notes",
+  "Import and annotate PDFs",
+  "Export notes to PDF",
+  "Create circuit diagrams and 3D solids",
+  "Manage multi-page notebooks with sections"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Notes are stored as .hnote files with hidden data folders rather than Markdown; the project was vibe-coded with Claude Code and may have bugs and rough edges.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "The author built it because they wanted handwritten notes alongside regular Markdown notes and were frustrated with existing tools.",
+ "primary": "drawing",
+ "problem": "Obsidian has no built-in handwriting layer, so users cannot draw or write by hand alongside their Markdown notes.",
+ "profiledAt": "2026-12-12",
+ "provider": "Nvidia",
+ "readmeHash": "7fd3eba8de09db1d403289aa2e68b9925f693b02",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "starts the Snipping Tool and inserts the capture.",
+   "plugin": "Windows Snipping Tool",
+   "type": "integrates"
+  },
+  {
+   "evidence": "turns .hnote notes into vector PDFs on any computer.",
+   "plugin": "Python",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Windows Snipping Tool",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Handwriting plugin that lets users draw and write on notebook-style pages with unlimited pages, shapes, PDF import, and PDF export.",
+ "tags": [
+  "pdf-annotation",
+  "stylus",
+  "touch",
+  "version-history",
+  "diagrams",
+  "3d"
+ ],
+ "textHash": "11a55b9904942c25af2f14a2dd927dc659eb2c01"
+}

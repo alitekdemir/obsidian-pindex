@@ -1,0 +1,81 @@
+{
+ "also": [
+  "data",
+  "status-bar"
+ ],
+ "audience": [
+  "neurodivergent users"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Awards XP for ticked checkboxes, habits and weekly reviews in daily notes",
+  "Tracks levels and streaks with monthly freeze tokens",
+  "Drops deterministic loot rewards on level-up",
+  "Reveals lore fragments per level from switchable packs",
+  "Shows status in a sidebar panel and an embeddable code block"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Optional companion chat is off by default and makes no network connection until enabled; API keys are stored in Obsidian's keychain. Ships read-only CLI commands, JSON export/import, and English/German UI. The gothic-cyberpunk CSS is kept as a separate doc, not bundled.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author found most note-app gamification built for neurotypical brains and made this one for ADHD and autism, with freeze tokens, a linear-ququadratic curve and escalating features off by default.",
+ "primary": "tasks",
+ "problem": "Gamification plugins usually rely on hard streaks, exponential XP curves and nagging notifications, which punish missed days and don't suit ADHD or autistic users.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "38ae1368999bcdaf4ced64bdd4849230ead5f8b8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If TaskNotes is installed and configured differently, Kuro offers to adopt its configuration with one click.",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you have the LLM Endpoint Manager plugin installed, the chat takes its endpoints and model from there instead",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "it is meant for a local server such as LM Studio ( or Ollama (",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible LLM endpoint (e.g. LM Studio or Ollama)",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Gamification layer that turns daily-note checkboxes, habits and weekly reviews into XP, levels, freeze-token streaks, deterministic loot and lore.",
+ "tags": [
+  "gamification",
+  "habit-tracking",
+  "streaks",
+  "daily-notes",
+  "pomodoro",
+  "tasknotes"
+ ],
+ "textHash": "c8c28fd1081c8d33f4d23ac5eb07362a74343967"
+}

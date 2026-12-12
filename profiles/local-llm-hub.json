@@ -1,0 +1,121 @@
+{
+ "also": [
+  "automation",
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with local LLMs",
+  "Index vault for local RAG search",
+  "Create and execute AI workflows",
+  "Connect MCP servers and agent skills",
+  "Let models use vault tools"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Slash commands",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Detailed references are in separate OKF docs; Ollama diagnostic capture, when enabled, saves full prompts and tool results locally.",
+ "intent": "alternative",
+ "intentEvidence": "This plugin is the local-only sibling of obsidian-gemini-helper.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Built for work environments where cloud APIs are blocked, as a local-only sibling of Gemini Helper with the same workflow engine.",
+ "primary": "ai",
+ "problem": "Cloud AI APIs are blocked by security policies or unacceptable for private vault data, leaving no local AI automation in Obsidian.",
+ "profiledAt": "2026-12-09",
+ "provider": "Google",
+ "readmeHash": "36dd98454ead576333a31d62be8b171ae8fa3c54",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin is the local-only sibling of obsidian-gemini-helper.",
+   "plugin": "Gemini Helper",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Ollama, LM Studio, vLLM, or AnythingLLM — your data never leaves your machine.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama, LM Studio, vLLM, or AnythingLLM — your data never leaves your machine.",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama, LM Studio, vLLM, or AnythingLLM — your data never leaves your machine.",
+   "plugin": "vLLM",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama, LM Studio, vLLM, or AnythingLLM — your data never leaves your machine.",
+   "plugin": "AnythingLLM",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Dashboard functionality is provided by the separate Dashboard Hub plugin.",
+   "plugin": "Dashboard Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Local LLM Hub automatically registers its configured text models with Discussion Hub.",
+   "plugin": "Discussion Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install speech-popup and a microphone button appears above the send button.",
+   "plugin": "speech-popup",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "LM Studio",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "vLLM",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "AnythingLLM",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "speech-popup",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Local LLM chat hub that connects Ollama, LM Studio, vLLM and AnythingLLM with RAG, MCP, agent skills and workflow automation.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "local-llm",
+  "ollama",
+  "lm-studio",
+  "rag",
+  "mcp",
+  "agent-skills"
+ ],
+ "textHash": "d944ada10d4bcab929a6642673c3b06ca4991710"
+}

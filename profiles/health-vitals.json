@@ -1,0 +1,74 @@
+{
+ "also": [
+  "import",
+  "charts"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import Apple Health Export.zip and Export.xml",
+  "Display health metrics in dashboard charts and tables",
+  "Embed health charts and tables in notes",
+  "Export value tables as Markdown or CSV",
+  "Write daily health values to note properties"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only (isDesktopOnly: true), no network calls, stores health-cache.json in plugin directory; full documentation linked externally for getting started and troubleshooting.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Because multi-gigabyte Apple Health exports crash ordinary XML parsers that load everything into memory, the plugin streams the file and stores only compact daily aggregates.",
+ "primary": "integrations",
+ "problem": "Apple Health exports are several gigabytes, crash ordinary XML parsers, and cannot be searched or visualized inside Obsidian.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "b25a26099c9a9703f3ac1483194b411d2442d392",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "reads Apple Health exports and makes the data searchable and visualizable inside your vault",
+   "plugin": "Apple Health",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The note's folder and name come from the core Daily notes plugin",
+   "plugin": "Daily notes",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Apple Health",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Daily notes",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Apple Health export importer that streams Export.zip/XML and shows daily aggregates in dashboard charts and tables.",
+ "tags": [
+  "fitness",
+  "dashboard",
+  "xml",
+  "zip",
+  "privacy",
+  "local-first",
+  "cli"
+ ],
+ "textHash": "f24ae145e46a196794314e9855ca2b3432270181"
+}

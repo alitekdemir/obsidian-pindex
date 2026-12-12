@@ -1,0 +1,78 @@
+{
+ "also": [
+  "syncing",
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Manage commits from a source control panel",
+  "Browse commit graph and per-file history",
+  "Switch and create branches",
+  "Review side-by-side or inline diffs",
+  "Run an embedded terminal session"
+ ],
+ "coreOverlap": {
+  "features": [
+   "File recovery",
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not only a history viewer; it is a full Git client with source control, branch management, diffs, and an embedded terminal.",
+ "extras": "Desktop only; Git cannot run on mobile. Requires Obsidian 1.7.2 or later. Includes a full embedded terminal (multiple sessions, find, startup script) as a side feature beyond Git. Nothing leaves the machine unless the user presses push.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "git",
+ "problem": "Obsidian has no built-in version control, so tracking changes, undoing mistakes, and keeping backups normally requires using Git in a terminal.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "dbaeee9bba31d69422e5c618c5eea7a3920abf95",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "its copy on GitHub, GitLab or a server of your own",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "its copy on GitHub, GitLab or a server of your own",
+   "plugin": "GitLab",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python 3",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Git remote host (GitHub, GitLab, or server)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Git version control for the vault via a source control panel, interactive commit graph, branch switcher, and diff viewer, with no terminal required.",
+ "tags": [
+  "version-history",
+  "github",
+  "gitlab",
+  "diff",
+  "terminal"
+ ],
+ "textHash": "9d8382c1e9506c4df42beda63dd60b585f2223c7"
+}

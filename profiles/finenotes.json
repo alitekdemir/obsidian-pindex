@@ -1,0 +1,114 @@
+{
+ "also": [
+  "annotation",
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Write with any stylus on fixed-size pages",
+  "Snap hand-drawn shapes and annotate PDFs",
+  "Recognize handwriting on-device with Grape",
+  "Record audio and transcribe on-device",
+  "Export notebooks and pages as PDF"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder",
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free and fully offline with no account or telemetry; requires Obsidian 1.13+ and a stylus (also works with mouse, trackpad, or finger). On-device models (Grape, Whisper, PaddleOCR, Bergamot, Dostoyev) are one-time GitHub downloads. Do not run InkedMark in the same vault; both open .ink.md files. Tested most on iPad; Android and Linux have had less testing.",
+ "intent": "alternative",
+ "intentEvidence": "The purpose of this plugin is to be a complete alternative to those note-taking apps.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "The author was tired of paid App Store note apps like Goodnotes and Notability and Apple Notes' poor performance, disliked companies holding notes in their cloud, and struggled to sync between a Windows PC and Apple devices.",
+ "primary": "drawing",
+ "problem": "Obsidian has no built-in handwriting, so stylus users must leave for paid note apps that lock notes in their own clouds.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "cbc5b9021a122b2bca53d8c7cb366b3a4645f479",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Handwriting notebooks for any stylus, inspired by Goodnotes",
+   "plugin": "Goodnotes",
+   "type": "alternative"
+  },
+  {
+   "evidence": "the paid note-taking apps on the App Store, such as Goodnotes and Notability",
+   "plugin": "Notability",
+   "type": "alternative"
+  },
+  {
+   "evidence": "the bad performance of Apple Notes as an alternative",
+   "plugin": "Apple Notes",
+   "type": "alternative"
+  },
+  {
+   "evidence": "FineNotes began as a fork of InkedMark by Pascal Crausaz",
+   "plugin": "InkedMark",
+   "type": "fork"
+  },
+  {
+   "evidence": "Coming from GoodObsidian? Your settings carry over the first time FineNotes starts.",
+   "plugin": "GoodObsidian",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Tools for lined paper, after Stylus Labs Write",
+   "plugin": "Stylus Labs Write",
+   "type": "inspired"
+  },
+  {
+   "evidence": "OpenAI (GPT)",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Anthropic (Claude)",
+   "plugin": "Anthropic (Claude)",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google (Gemini)",
+   "plugin": "Google (Gemini)",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenRouter",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a Custom endpoint such as Ollama",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI service (Anthropic, OpenAI, Google, OpenRouter, or custom endpoint)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Handwriting notebook plugin for any stylus: paginated pages, paper templates, shape snapping, PDF annotation, and on-device handwriting recognition.",
+ "tags": [
+  "handwriting",
+  "stylus",
+  "pdf-annotation",
+  "whisper",
+  "offline",
+  "local-first"
+ ],
+ "textHash": "d20594da5a7840d6f81ee9b334799c5940456a07"
+}

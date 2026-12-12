@@ -1,0 +1,69 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Answer backlink lookups from live index",
+  "Speed up link suggestions",
+  "Find notes by title property",
+  "Provide metadata indexes to other plugins",
+  "Index tags, external links and blocks"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Quick switcher"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is an external interactive demo vault available as a website, downloadable zip, or desktop command; beta versions are offered via BRAT.",
+ "intent": "alternative",
+ "intentEvidence": "Supersedes Backlink Cache: includes its backlink index",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Obsidian scans every note on every backlink and link-suggestion call, so those lookups slow down as the vault grows.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "684beeddb62fcd80113724796055f44ff1a67823",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Supersedes Backlink Cache: includes its backlink index",
+   "plugin": "Backlink Cache",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Same suggestion goal; keeps core suggester/order; indexed lookup instead of vault walks",
+   "plugin": "Boost Link Suggestions",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative index access: in-memory core calls and plugin API; no export file",
+   "plugin": "Vault Map",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Metadata index plugin that answers backlink and link-suggestion lookups from a live index instead of scanning every note.",
+ "tags": [
+  "backlinks",
+  "wikilinks",
+  "aliases",
+  "external-links",
+  "unlinked-mentions",
+  "headings"
+ ],
+ "textHash": "4c53ddb29679c968926e1f5bc80e02b87d4cdea4"
+}

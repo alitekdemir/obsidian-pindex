@@ -1,0 +1,63 @@
+{
+ "also": [
+  "vim"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show hybrid line numbers",
+  "Show relative line numbers",
+  "Show absolute line numbers",
+  "Count folded sections as one line",
+  "Select lines by clicking numbers"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Vim mode"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Disable Relative Line Numbers before enabling this plugin, or two number columns appear.",
+ "intent": "alternative",
+ "intentEvidence": "This plugin does the same job as Relative Line Numbers",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "editing",
+ "problem": "Obsidian's built-in line numbers are absolute only and do not support Vim-style relative jumps or folded sections counting as one line.",
+ "profiledAt": "2026-12-01",
+ "provider": "Nvidia",
+ "readmeHash": "a3dc416a6e9ee7f786af0b62ae06852483cb8a08",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin does the same job as Relative Line Numbers, which has not had a release since 2023.",
+   "plugin": "Relative Line Numbers",
+   "type": "alternative"
+  },
+  {
+   "evidence": "put in a vimrc (for example with the Vimrc Support plugin)",
+   "plugin": "Vimrc Support plugin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Vim key bindings",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Line-number column that shows hybrid, relative, or absolute numbers where folded sections count as one line for Vim-style jumps.",
+ "tags": [
+  "folding",
+  "keyboard-navigation"
+ ],
+ "textHash": "5b6abceec14469eb587d3c60553cc8c6cebd151b"
+}

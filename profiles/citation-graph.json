@@ -1,0 +1,111 @@
+{
+ "also": [
+  "research",
+  "integrations"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Build citation canvases from Zotero collections or tags",
+  "Add papers by DOI, arXiv ID, or links",
+  "Expand references and citing works with filters",
+  "Group papers by tags and track reading status",
+  "Download PDFs and generate LLM summaries"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; requires Obsidian 1.13.0 or later. No telemetry; the plugin is free, but LLM summaries and recommendations bill your account. PDFs are stored in the vault, so exclude the download folder from git or Obsidian Sync.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "graph",
+ "problem": "Obsidian has no built-in way to visualize a paper's citation network or keep a literature canvas in sync with Zotero.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "396763b77132dbd01ddafeb3606818a54cfabe3a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Build a canvas from a Zotero collection or tag",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A free Semantic Scholar API key",
+   "plugin": "Semantic Scholar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install Claude Code and sign in once",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Semantic Scholar, OpenAlex, Crossref and arXiv for paper data",
+   "plugin": "OpenAlex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Semantic Scholar",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic, OpenAI, or Google Gemini API",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "LLM provider or Claude subscription",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "zotero.org",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Zotero API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Citation graph builder that turns literature into Obsidian canvases, imports Zotero collections, and expands references via Semantic Scholar.",
+ "tags": [
+  "zotero",
+  "semantic-scholar",
+  "citations",
+  "literature-notes",
+  "arxiv",
+  "doi",
+  "llm"
+ ],
+ "textHash": "6f6f4beb38f67fa1f872c84f23f423cd4586172f"
+}

@@ -1,0 +1,67 @@
+{
+ "also": [
+  "integrations",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes, attachments, and settings across devices via OneDrive",
+  "Offer two-way and one-way sync modes",
+  "Merge non-overlapping edits and flag conflicts for review",
+  "Migrate from a OneDrive folder, Remotely Save, or iCloud",
+  "Restore deleted or discarded files from a recycle bin"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free and open source under the MIT License. OneDrive is the only supported backend (no WebDAV, S3, or Google Drive) and there is no end-to-end encryption; cloud copies are plain files in the user's own OneDrive app folder. Requires Obsidian 1.13.4 or later. The vault must stay in a plain local folder and must not be managed by another sync tool or placed inside a cloud-synced folder; each device needs separate setup and the same vault name. Not a real-time collaboration service, and sync is not a substitute for an independent backup.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Keeping the same vault identical on every device otherwise means manual copying or running a second sync program alongside Obsidian, which can conflict and damage files.",
+ "profiledAt": "2026-12-07",
+ "provider": "Baidu",
+ "readmeHash": "338a4decf9eb7564571a7c8170501c8ebb6b2788",
+ "readmeSource": "README-en.md",
+ "relations": [
+  {
+   "evidence": "The plugin connects to your OneDrive account directly",
+   "plugin": "OneDrive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If this vault previously synced with Remotely Save, the first sync will ask whether to adopt the old repository",
+   "plugin": "Remotely Save",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Microsoft account with OneDrive storage",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "OneDrive-based sync plugin that keeps a vault's notes, attachments, and selected settings in sync across computer, phone, and tablet.",
+ "tags": [
+  "onedrive",
+  "two-way-sync",
+  "one-way-sync",
+  "conflict-resolution",
+  "migration"
+ ],
+ "textHash": "9a0ecd2cdd2279c476f69de89f0afde19b550fc2"
+}

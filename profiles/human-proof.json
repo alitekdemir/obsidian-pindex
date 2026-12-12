@@ -1,0 +1,64 @@
+{
+ "also": [
+  "automation",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Track selected notes and folders",
+  "Record insertions, deletions, moves, and undo actions",
+  "Replay writing sessions step by step",
+  "Analyze draft length and typing cadence",
+  "Timestamp and verify milestones via OpenTimestamps"
+ ],
+ "coreOverlap": {
+  "features": [
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a proofreading or human-verification tool; it records writing history and timestamps drafts on Bitcoin.",
+ "extras": "The journal keeps erased formulations in .humanproof/ and may be more sensitive than the published note; recording works offline, but timestamping requires a connection.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Obsidian keeps no record of how a draft evolved, so authors cannot replay revisions or show that an earlier version existed.",
+ "profiledAt": "2026-12-07",
+ "provider": "Baidu",
+ "readmeHash": "e4df414a660c357908580e9792be19e067d54034",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "OpenTimestamps la combine avec celles d’autres documents",
+   "plugin": "OpenTimestamps",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenTimestamps",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Writing-process tracker that records edits to selected notes, replays sessions, and timestamps milestones on Bitcoin.",
+ "tags": [
+  "provenance",
+  "version-history",
+  "timestamps",
+  "drafts",
+  "local-first",
+  "offline",
+  "privacy"
+ ],
+ "textHash": "4cb0199278259dcbaefe96d6961d324db4a50a9a"
+}

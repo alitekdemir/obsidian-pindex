@@ -1,0 +1,77 @@
+{
+ "also": [
+  "import",
+  "integrations"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Create reading notes from arXiv or IEEE Xplore links and DOIs",
+  "Save the paper PDF and main figure next to the note",
+  "Fill author affiliations from OpenAlex, Crossref, or arXiv HTML",
+  "Translate abstracts and generate AI overviews through an OpenAI-compatible provider",
+  "Apply a custom Markdown template to new paper notes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Basic imports work without an API key; translation and AI overviews send the abstract or extracted PDF text to the chosen provider and may incur charges. Limits are 20 MB per figure and 80 MB per PDF. A Chinese usage guide is linked.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "research",
+ "problem": "Bringing a paper into Obsidian means copying abstracts, downloading PDFs and figures, and building a reading note by hand.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "f0e95e585d17d2db925d896e0bc91e652caa3c80",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Turn an arXiv link, an IEEE Xplore link, or a DOI into a reading note",
+   "plugin": "arXiv",
+   "type": "integrates"
+  },
+  {
+   "evidence": "falls back to OpenAlex for missing abstracts and open-access PDF links",
+   "plugin": "OpenAlex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "populated automatically from OpenAlex, Crossref, or arXiv HTML",
+   "plugin": "Crossref",
+   "type": "integrates"
+  },
+  {
+   "evidence": "look up an open copy through Semantic Scholar",
+   "plugin": "Semantic Scholar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible provider API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Imports arXiv, IEEE Xplore, or DOI papers into a reading note with abstract, PDF, main figure, and a fill-in reading outline.",
+ "tags": [
+  "arxiv",
+  "doi",
+  "literature-notes",
+  "translation",
+  "semantic-scholar"
+ ],
+ "textHash": "dca42ec5df410f077ba896aa74cc01e14bbb4f87"
+}

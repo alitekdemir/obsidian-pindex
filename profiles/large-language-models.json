@@ -1,0 +1,87 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with cloud and local LLMs",
+  "Open chat in sidebar, tab, modal, or floating popup",
+  "Store provider API keys in Obsidian secret storage",
+  "Run built-in MCP server for vault access",
+  "Switch among OpenAI, Anthropic, Google, Mistral, GPT4All, and Ollama models"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "MCP server is desktop-only, disabled by default, binds to 127.0.0.1, and requires a bearer token; cloud API keys are stored in Obsidian secret storage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to chat with cloud or local large language models from inside the vault.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "ca461c5282b107e47f7a365bef756b9afea7880b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "so Claude Desktop, or any other MCP-compatible client, can read and write this vault directly",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "locally via GPT4All and Ollama",
+   "plugin": "GPT4All",
+   "type": "integrates"
+  },
+  {
+   "evidence": "locally via GPT4All and Ollama",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "cloud model provider",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "GPT4All",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Desktop",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "LLM access plugin that connects Obsidian to cloud and local models through chat views and an optional MCP server.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "openai",
+  "claude",
+  "gemini",
+  "mistral",
+  "ollama",
+  "mcp"
+ ],
+ "textHash": "b186adeb91c7bd15b7adc5b7ca05ed03b849270a"
+}

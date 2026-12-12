@@ -1,0 +1,84 @@
+{
+ "also": [
+  "calendar",
+  "properties"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Parse English and Spanish date phrases",
+  "Insert date-note links while typing",
+  "Manage daily through yearly note settings",
+  "Write dates to note properties by command",
+  "Show a date-note calendar with dots and agenda"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a navigation or wayfinding tool; it parses date phrases and manages date notes and a calendar.",
+ "extras": "Includes a Spanish README and a public API for Templater; times of day and languages beyond English and Spanish are not yet supported.",
+ "intent": "alternative",
+ "intentEvidence": "Date Compass replaces the Periodic Notes plugin.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "dates",
+ "problem": "Obsidian lacks a consistent way to type natural-language dates and keep daily, weekly, monthly, quarterly, and yearly note settings aligned.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "25137e07058c4c1f74086d769995ad785d73af4f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Date Compass replaces the Periodic Notes plugin.",
+   "plugin": "Periodic Notes",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Other plugins and Templater scripts reach Date Compass through app.plugins.plugins[\"date-compass\"].api.",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The layout comes from Liam Cain's Calendar plugin (MIT)",
+   "plugin": "Liam Cain's Calendar plugin",
+   "type": "inspired"
+  },
+  {
+   "evidence": "the compact look follows the Minimal theme's styling of it.",
+   "plugin": "Minimal theme",
+   "type": "inspired"
+  },
+  {
+   "evidence": "The filter works like the note filters of Note Compass and of Bases:",
+   "plugin": "Note Compass",
+   "type": "inspired"
+  },
+  {
+   "evidence": "The filter works like the note filters of Note Compass and of Bases:",
+   "plugin": "Bases",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Natural-language date parser that turns English and Spanish phrases into links to daily, weekly, monthly, quarterly, and yearly notes.",
+ "tags": [
+  "natural-language-dates",
+  "date-format",
+  "periodic-notes",
+  "daily-notes",
+  "templater",
+  "wikilinks",
+  "multilingual"
+ ],
+ "textHash": "9feb53a40f039536a41ee5995c29b5270e204552"
+}

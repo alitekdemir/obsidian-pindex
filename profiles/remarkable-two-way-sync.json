@@ -1,0 +1,65 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes to a reMarkable tablet",
+  "Import tablet notebooks as Markdown",
+  "Sync highlights both ways",
+  "Import handwriting as SVG images",
+  "Mirror folders between vault and tablet"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only and early release 0.1.5; PDFs and EPUBs are ignored, handwriting notebooks are pulled but never pushed, and the device token grants full read and write access to the reMarkable account.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian notes cannot be edited on a reMarkable tablet, and notes written on the tablet do not return to Obsidian as Markdown.",
+ "profiledAt": "2026-12-10",
+ "provider": "Google",
+ "readmeHash": "a32945721f04a886b3fb4e211fd84a73bc616a0b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Two-way sync between an Obsidian vault and a reMarkable tablet, over the official reMarkable cloud.",
+   "plugin": "reMarkable cloud",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "reMarkable account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "reMarkable tablet",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Two-way sync plugin that syncs Obsidian notes with a reMarkable tablet over the official reMarkable cloud.",
+ "tags": [
+  "two-way-sync",
+  "handwriting",
+  "svg",
+  "highlights"
+ ],
+ "textHash": "6314d47cafed909f7fef508bb9b06665e85612e1"
+}

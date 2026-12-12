@@ -1,0 +1,70 @@
+{
+ "also": [
+  "files",
+  "folders"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Write tags and ratings into image metadata",
+  "Browse folders and filter photo thumbnails",
+  "Apply basic edits and export resized copies",
+  "Detect duplicate and similar photos",
+  "Recognize faces and run semantic image search"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop beta; metadata writing is off by default; Python and ExifTool must be installed manually; concurrent writes from multiple machines are unsupported; embedded-write backups can use substantial disk space; optional advanced tools download packages and models.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "To keep photo organization portable and owned by the user instead of locked inside one program's proprietary database.",
+ "primary": "images",
+ "problem": "Obsidian lacks a built-in photo library workflow, so organizing local images usually means leaving the vault for a separate app.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "8d926f79ef13db0cb8c04340a12c558657922949",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Requires Obsidian desktop, Python 3.10 or newer, and ExifTool.",
+   "plugin": "ExifTool",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python 3.10 or newer",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "ExifTool",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Local photo library manager that writes tags and ratings into image metadata, browses folders, edits photos, and exports collections.",
+ "tags": [
+  "exif",
+  "local-first",
+  "image-viewer",
+  "duplicate-detection",
+  "semantic-search",
+  "vision-models",
+  "jpeg",
+  "webp"
+ ],
+ "textHash": "12655c61ada7470c91b2080de9e242caba383a6f"
+}

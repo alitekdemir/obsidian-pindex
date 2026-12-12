@@ -1,0 +1,87 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish vault as static website",
+  "Render Dataview, Bases and Mermaid through Obsidian",
+  "Publish HTML prototypes as-is",
+  "Add review comments and edit tools to previews",
+  "Encrypt published site with password"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Obsidian 1.7.2 or later) because rendering requires a running Obsidian, so no GitHub Actions or server rebuild is possible; password locking encrypts files with a shared secret, not access control.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Dataview, Bases and Mermaid output exists only inside a running Obsidian, so external Markdown converters must reimplement them or drop them.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "28b36408d78a908138402b9d12b4a4fb8f266e0d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Dataview, Datacore, Bases and Mermaid output exists only inside a running Obsidian.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the view type appears in Bases' own view picker as Static view (Vault Publisher).",
+   "plugin": "Bases",
+   "type": "extends"
+  },
+  {
+   "evidence": "Dataview, Datacore, Bases and Mermaid output exists only inside a running Obsidian.",
+   "plugin": "Mermaid",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin commits the built site through the Git Data API and points GitHub Pages at the branch.",
+   "plugin": "GitHub Pages",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Terminus is a terminal plugin for Obsidian with a browser of its own",
+   "plugin": "Terminus",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Terminus",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Static site publisher that renders vault notes through Obsidian itself so Dataview, Bases and Mermaid output survives in published HTML.",
+ "tags": [
+  "static-site",
+  "github-pages",
+  "dataview",
+  "mermaid",
+  "comments",
+  "encryption"
+ ],
+ "textHash": "7038a506aa2c8035fbcbe7a98b97e5bc39d132bc"
+}

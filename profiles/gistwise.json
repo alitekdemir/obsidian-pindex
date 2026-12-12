@@ -1,0 +1,74 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "rank search results by relevance",
+  "find notes, sections and blocks",
+  "explain why each result matches",
+  "tolerate typos and wrong keyboard layouts",
+  "run local semantic search"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a summarization or AI-gist tool; it is a local search plugin for notes, sections and blocks.",
+ "extras": "Optional semantic search downloads a 111 MB thematic or 165 MB contextual model from Hugging Face and runs it locally; AI agent support requires Node.js 20.16+.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Obsidian's built-in search does not rank results by relevance, search inside blocks, tolerate typos, explain matches, or support multilingual word forms and semantic search.",
+ "profiledAt": "2026-12-07",
+ "provider": "Nvidia",
+ "readmeHash": "17a3a08e0b1aba0e77e68b6a71ccf3007670098c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Choose Add to CLAUDE.md (Claude Code)",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Add to AGENTS.md (Codex, Cursor and other agents)",
+   "plugin": "Cursor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "downloads it once from Hugging Face",
+   "plugin": "Hugging Face",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Ranked search plugin that finds notes, sections or blocks by keyword or meaning, explains each match, and supports typos, word forms and query syntax.",
+ "tags": [
+  "semantic-search",
+  "fuzzy-search",
+  "multilingual",
+  "local-first",
+  "privacy",
+  "mcp",
+  "claude-code",
+  "hugging-face"
+ ],
+ "textHash": "5ad525eefa2a4bac4116077b3fe59ed700b45ed1"
+}

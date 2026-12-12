@@ -1,0 +1,81 @@
+{
+ "also": [
+  "links",
+  "data"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Define typed signed edges",
+  "Declare typed nodes and schemas",
+  "Query notes with openCypher",
+  "Render graph and table results",
+  "Explore neighbors in graph view"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Outgoing links"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Full documentation is at typedgraph.org/docs.html; the CLI, GitHub Action and headless sidecar are separate packages described in the README.",
+ "intent": "improve",
+ "intentEvidence": "type:: [[Target]] {props} works like Graph Link Types, so your existing lines keep working.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "graph",
+ "problem": "Obsidian links show that two notes are related but not how they are related or with what properties.",
+ "profiledAt": "2026-12-10",
+ "provider": "Meta",
+ "readmeHash": "a08636c96c3852baaddc967baaab68ecaf376558",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "type:: [[Target]] {props} works like Graph Link Types, so your existing lines keep working.",
+   "plugin": "Graph Link Types",
+   "type": "extends"
+  },
+  {
+   "evidence": "@typedgraph/cli is a standalone command line, a drop-in replacement for lat.md",
+   "plugin": "lat.md",
+   "type": "replaces"
+  },
+  {
+   "evidence": "local vector search (Ollama)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "LadybugDB",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Typed property graph over notes with signed labeled edges, openCypher queries, and graph views.",
+ "tags": [
+  "knowledge-graph",
+  "mcp",
+  "rag",
+  "wikilinks",
+  "cli",
+  "ollama"
+ ],
+ "textHash": "2a768babe893764c7b5f58a5f5aaa9a792f285e2"
+}

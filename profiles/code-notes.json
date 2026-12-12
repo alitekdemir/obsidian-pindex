@@ -1,0 +1,76 @@
+{
+ "also": [
+  "developers",
+  "code"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Link notes to files, symbols and lines",
+  "Show hover cards with symbol details, tests and last change",
+  "List repo files with note counts in a side panel",
+  "Generate module notes and codemap comparison notes",
+  "Draw folder code maps and UML class diagrams"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Page preview",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a snippet manager; it links notes to files and symbols in a repository kept outside the vault.",
+ "extras": "Desktop only; reads .claude/codemap.json in repo folders outside the vault but writes nothing outside it and uses no network; the map shows at most 40 boxes per folder.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author made it for personal use, vibe-coded with contexture.",
+ "primary": "links",
+ "problem": "Notes about a codebase cannot point at a specific file, class or function, so they drift from the code they describe.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "5a5a0687e912c1b5bd476eb9a267b6cddf505e01",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It reads the codemap that contexture's /update-codemap writes into a repo",
+   "plugin": "contexture",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Click to open it in your editor at that line (VS Code by default, any editor with a link scheme works)",
+   "plugin": "VS Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "contexture",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "VS Code",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Note-to-code linker that reads contexture codemaps to add hover cards, a per-file notes panel and a code map.",
+ "tags": [
+  "hover-preview",
+  "broken-links",
+  "cross-references",
+  "diagrams",
+  "vscode",
+  "backlinks"
+ ],
+ "textHash": "e0ca0da7074cb8b782d65e2598ab09c7c197be10"
+}

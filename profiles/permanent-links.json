@@ -1,0 +1,96 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Assign permanent keys to notes and attachments",
+  "Copy permanent links to files, headings and blocks",
+  "Open moved files by key",
+  "Forward old links to a new vault"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Note composer",
+   "Quick switcher"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is an interactive demo vault available online, as a downloadable zip, or via a desktop command; beta versions are offered via BRAT.",
+ "intent": "alternative",
+ "intentEvidence": "Same goal for links to notes: adds attachments; an index instead of a scan",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Obsidian updates internal links when a note moves, but external obsidian://open links in bookmarks, emails and other vaults break because they name a path.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "c80cb55848e700cf98f12986bc8365bc83373b4a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Covers part of it: writes ids, but opens nothing by them; keys a file only when asked; keys attachments too",
+   "plugin": "Abbrlink",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Covers part of it: writes ids, but opens nothing by them; keys a file only when asked; keys attachments too",
+   "plugin": "Add an ID to the front matter",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal for links to notes: adds attachments; an index instead of a scan",
+   "plugin": "Advanced URI",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Covers part of it: its block URL names the file by its path, so it breaks when the file moves",
+   "plugin": "Copy Link",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different approach: its link names the file by its path, so it breaks when the file moves",
+   "plugin": "Microsoft-Compatible Link",
+   "type": "alternative"
+  },
+  {
+   "evidence": null,
+   "plugin": "Note UID Generator",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal for links to notes: adds key generation; attachments; an index instead of a scan; deleted-file records; duplicate repair",
+   "plugin": "Notes UID",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal for links to notes: adds attachments; an index instead of a scan; several keys per file; deleted-file records",
+   "plugin": "Vault Permalink Kit",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Redirector you host",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Permanent link plugin that assigns keys to notes and attachments and opens them by key after moves or renames.",
+ "tags": [
+  "obsidian-uri",
+  "external-links",
+  "broken-links",
+  "block-references",
+  "aliases"
+ ],
+ "textHash": "1c2dbba96106ddffa6c31659597fc92a700a3047"
+}

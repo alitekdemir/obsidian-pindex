@@ -1,0 +1,80 @@
+{
+ "also": [
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Turn notes into personal apps",
+  "Add board, calendar, timeline, chart, and number views to Bases",
+  "Import and reconcile CSV, JSON, and ICS data",
+  "Run apps in an isolated sandbox with permissions",
+  "Share kinds through an ntfy relay"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Properties view",
+   "Embeds",
+   "Command palette",
+   "Hotkeys"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "gizmod is an optional Node 20+ background script; no AI, no telemetry, MIT license; requires Obsidian 1.11.4 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Users must install many separate plugins to build trackers, boards, and calendars instead of keeping everything as plain Markdown notes.",
+ "profiledAt": "2026-12-07",
+ "provider": "Nvidia",
+ "readmeHash": "5088e902592393485c97ebc5e3789a1aec219907",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Adds board, calendar, timeline, chart, and number views",
+   "plugin": "Obsidian Bases",
+   "type": "extends"
+  },
+  {
+   "evidence": "trigger apps from Apple Shortcuts / Raycast / Alfred",
+   "plugin": "Apple Shortcuts",
+   "type": "integrates"
+  },
+  {
+   "evidence": "through an ntfy server (public or self-hosted)",
+   "plugin": "ntfy",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "gizmod",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "ntfy",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Turns Obsidian notes into personal apps with buttons, forms, charts, and Bases views using plain Markdown frontmatter.",
+ "tags": [
+  "ics",
+  "ntfy",
+  "apple-shortcuts",
+  "local-first",
+  "end-to-end-encryption"
+ ],
+ "textHash": "a5d09ae33e5c6e4aa8a2c00678045b4e24fa84ef"
+}

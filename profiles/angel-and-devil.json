@@ -1,0 +1,75 @@
+{
+ "also": [
+  "audio"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate angel and devil banter about a note or a text selection",
+  "Step through, skip, regenerate and save the banter as a quote block",
+  "Send one reply to the banter and get an answer from both characters",
+  "Keep memory memos and impressions as ordinary notes in a vault folder",
+  "Read the banter aloud with two Gemini TTS voices"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Memory and read aloud are off by default to limit Gemini spend; the API key is stored in SecretStorage, and note text is sent to Google when a banter starts.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Getting playful, critical feedback on a note otherwise means copying it into a separate chat app or AI service.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "75f6cfca4a7c4d47c19d53137b1d9b5a14e69fa4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "data is sent to the Google Gemini API (generativelanguage.googleapis.com) using your own API key",
+   "plugin": "Google Gemini API",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install and enable BRAT.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Gemini API key",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Gemini API billing (especially TTS)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Obsidian plugin where an angel and a devil character read the current note and banter about it, using the user's own Gemini API key.",
+ "tags": [
+  "gemini",
+  "text-to-speech",
+  "api-key",
+  "ai-chat"
+ ],
+ "textHash": "ff9c0983d5d0a0589e36a4bfb6595bbf6ab5a4a1"
+}

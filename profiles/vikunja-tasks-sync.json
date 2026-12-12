@@ -1,0 +1,65 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "sync Markdown checklists with Vikunja",
+  "reconcile offline edits across both sides",
+  "pull remote Vikunja tasks into Markdown notes",
+  "add Obsidian backlinks to Vikunja task descriptions",
+  "create tasks from the Command Palette"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Installed via GitHub Releases or BRAT; requires Vikunja 0.24+.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "To bring TickTickSync-style tag and hidden-ID task synchronization to self-hosted Vikunja.",
+ "primary": "integrations",
+ "problem": "Users cannot keep Obsidian checklist tasks and a self-hosted Vikunja task list in sync without manually copying entries between them.",
+ "profiledAt": "2026-12-07",
+ "provider": "Nvidia",
+ "readmeHash": "bcba6f17acbfbdbb061c6de08e4c042c4c789af8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "built around a lightweight tag & hidden-ID workflow inspired by TickTickSync.",
+   "plugin": "TickTickSync",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Vikunja",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Vikunja API Token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Task synchronizer that bidirectionally syncs Obsidian Markdown checklists with a self-hosted Vikunja server using tags and hidden IDs.",
+ "tags": [
+  "self-hosted",
+  "api-key",
+  "tasks-plugin",
+  "command-palette"
+ ],
+ "textHash": "d5c0bef2db81c39fe80835e3f22fbc99b942eb2b"
+}

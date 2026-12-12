@@ -1,0 +1,94 @@
+{
+ "also": [
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Display daily notes in one scrolling timeline",
+  "Search text across all daily notes",
+  "Jump to a specific date",
+  "Show note properties and linked mentions",
+  "Highlight current day in Calendar plugin"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Search",
+   "Properties view",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Read-only stream that never edits notes; requires Obsidian 1.14.4 or later, with no telemetry or account.",
+ "intent": "improve",
+ "intentEvidence": "You'll need daily notes set up already: Obsidian's core Daily notes plugin",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "dates",
+ "problem": "Daily notes are separate files, so reading across days requires opening each note one by one.",
+ "profiledAt": "2026-12-11",
+ "provider": "Google",
+ "readmeHash": "d44d1d891a5d36861f43ac0d7a672fd44057deb4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If you use Periodic Notes with its daily notes turned on, the stream uses Periodic Notes' folder and format instead.",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With the Calendar plugin open, the day you're reading is highlighted as you scroll",
+   "plugin": "Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Templates made with the core Templates plugin or with Templater are recognized when empty notes are hidden.",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Dataview tables and Bases are shown the way Obsidian shows them, reshaped on a phone or tablet as above.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "To edit notes in a feed, try a plugin such as Daily Notes Editor.",
+   "plugin": "Daily Notes Editor",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Daily notes",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Periodic Notes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Calendar",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Read-only journal timeline that shows daily notes in one continuous scrolling stream, newest first, with search and jump-to-date.",
+ "tags": [
+  "daily-notes",
+  "journaling",
+  "periodic-notes",
+  "reading-view",
+  "scrolling"
+ ],
+ "textHash": "9eb01ad61616a8cb5c9d3af99b3afd52f3d8790d"
+}

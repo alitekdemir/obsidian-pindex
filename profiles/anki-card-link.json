@@ -1,0 +1,99 @@
+{
+ "also": [
+  "flashcards",
+  "publishing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Basic, Cloze, and choice cards to Anki",
+  "Open Anki searches by note ID, card ID, or text",
+  "Navigate from Anki cards back to Obsidian source notes",
+  "Publish notes one-way to Feishu and Youdao Cloud Note",
+  "Mask card answers during reading review"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "External linked guides cover complete setup, Feishu publishing, and Youdao publishing; README warns not to share data.json containing Feishu credentials and to back up Anki before importing note types.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian notes have no built-in way to create Anki cards from Markdown or to navigate from an Anki card back to its source note.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "d1e94af3b3c6c68508b475fd9e44b4f1be6ef434",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "portable Obsidian-to-Anki search links, desktop Markdown-to-Anki synchronization, and plugin-owned Anki-to-Obsidian source navigation",
+   "plugin": "Anki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Desktop synchronization and Anki search opening require Anki Desktop and AnkiConnect, add-on code 2055492159",
+   "plugin": "AnkiConnect",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The command Sync current note to Feishu publishes the active editor content to a Feishu Docx document",
+   "plugin": "Feishu",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The command Sync current note to Youdao Cloud Note creates or updates a published copy",
+   "plugin": "Youdao Cloud Note",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Anki Desktop",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "AnkiConnect",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "AnkiDroid",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "AnkiMobile",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Feishu app credentials",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Youdao Cloud Note account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Obsidian-to-Anki sync plugin that creates Basic, Cloze, and choice cards from Markdown and links back to source notes.",
+ "tags": [
+  "anki",
+  "cloze",
+  "feishu",
+  "youdao"
+ ],
+ "textHash": "814528675ff4920b64ebfc85c7426bf2b8492ced"
+}

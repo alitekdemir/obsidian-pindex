@@ -1,0 +1,82 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files with Google Drive",
+  "Preview push and pull changes with diffs",
+  "Resolve file conflicts by version",
+  "Manage Drive trash and conflict backups",
+  "Exclude files and folders from sync"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Full pull deletes local files not present on Drive; on first launch the plugin imports settings from GemiHub and moves GemiHub/ to KiokuFlow/.",
+ "intent": "alternative",
+ "intentEvidence": "The repository/package name is now obsidian-kiokuflow, and the Obsidian plugin ID is kiokuflow (previously gemihub).",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Vault files need to stay in sync with a kiokuflow workspace on Google Drive without losing changes made on either side.",
+ "profiledAt": "2026-12-09",
+ "provider": "Google",
+ "readmeHash": "00352308fc82ed6d9fd4eb322c21425db1f92362",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync vault files with your kiokuflow workspace on Google Drive.",
+   "plugin": "kiokuflow",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin transfers files and sync metadata directly between your vault and Google Drive.",
+   "plugin": "Google Drive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The repository/package name is now obsidian-kiokuflow, and the Obsidian plugin ID is kiokuflow (previously gemihub).",
+   "plugin": "GemiHub",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "kiokuflow account",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "kiokuflow Migration Tool token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Google Drive sync plugin that bidirectionally syncs vault files via kiokuflow, with diff preview and conflict resolution.",
+ "tags": [
+  "google-drive",
+  "two-way-sync",
+  "conflict-resolution",
+  "diff",
+  "encryption",
+  "secret-storage"
+ ],
+ "textHash": "1734aa3dc18016854e185933a34bb5eee97de106"
+}

@@ -1,0 +1,64 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "search notes by meaning",
+  "answer questions from notes",
+  "list related notes",
+  "index note sections locally",
+  "filter results with quoted words"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "The index is stored in IndexedDB on each device and is not part of the vault or synced; only Markdown notes are indexed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Obsidian's normal search requires exact words, so it cannot find notes by meaning or answer questions from note content without sending data to a cloud service.",
+ "profiledAt": "2026-12-07",
+ "provider": "Nvidia",
+ "readmeHash": "258f640cf7e7b732da517528f77157199576106a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It runs on models in your own Ollama, so your notes are not sent to a cloud service.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Semantic search plugin that finds Obsidian notes by meaning using local Ollama models and answers questions from note content.",
+ "tags": [
+  "ollama",
+  "local-llm",
+  "semantic-search",
+  "embeddings",
+  "rag",
+  "local-first",
+  "offline",
+  "privacy"
+ ],
+ "textHash": "2695b267aef668b4846859c9bc0f6de562ffbef1"
+}

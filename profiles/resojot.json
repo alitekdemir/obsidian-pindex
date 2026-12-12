@@ -1,0 +1,78 @@
+{
+ "also": [
+  "ai",
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Record microphone and computer audio",
+  "Transcribe recordings with configurable ASR services",
+  "Polish transcripts and extract todos with LLM services",
+  "Generate Mermaid diagrams from transcripts",
+  "Import audio files and Bilibili links"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Closed source; many features (long recordings, live transcription and translation, speaker labeling, dictation, local FunASR, todo collection) require a paid license key obtained by searching RedNote for 焦应行. The CLI feature is marked as testing and its contract may change. No client-side telemetry; cloud transcription and polish send audio or text to the configured provider.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian's built-in recorder saves audio but leaves the spoken content as an unsearchable file, with no transcription or cleanup.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "1922e8cadaec89831fa72e21bf5f3c1fa6402ad2",
+ "readmeSource": "README-en.md",
+ "relations": [
+  {
+   "evidence": "Write recordings into the current day's note already created by Daily Notes, Periodic Notes, Journals",
+   "plugin": "Daily Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Codex, Claude Code, and other external agents can call Resojot through the official Obsidian CLI",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Transcription or polish provider API key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Resojot license key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "yt-dlp",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Audio recorder and transcription tool that turns recordings into Markdown notes with polished text, todos, and Mermaid diagrams.",
+ "tags": [
+  "transcription",
+  "speech-to-text",
+  "mermaid",
+  "bilibili",
+  "llm",
+  "yt-dlp"
+ ],
+ "textHash": "1845a07d0340efec24bb1ce3b718305e09852888"
+}

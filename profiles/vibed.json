@@ -1,0 +1,102 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Browse agent sessions",
+  "Embed session dashboards in notes",
+  "Stream OpenCode v2 chat live",
+  "Send prompts and interrupt runs",
+  "Attach notes and tags to sessions"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; accesses agent history files outside the vault, spawns sqlite3/zstd locally, and refuses transcripts over 128 MB.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Agent sessions from OpenCode, Claude Code, Codex and Cursor live outside Obsidian, with no in-vault way to browse, monitor or continue them.",
+ "profiledAt": "2026-12-08",
+ "provider": "Meta",
+ "readmeHash": "43247b0c1d76bbd55563ac3a593ee1908eb35adf",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Browse your OpenCode v2 sessions directly in Obsidian",
+   "plugin": "OpenCode v2",
+   "type": "integrates"
+  },
+  {
+   "evidence": "you can add read-only connectors for OpenCode v1, Claude Code, Codex CLI, and Cursor Agent histories",
+   "plugin": "OpenCode v1",
+   "type": "integrates"
+  },
+  {
+   "evidence": "you can add read-only connectors for OpenCode v1, Claude Code, Codex CLI, and Cursor Agent histories",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "you can add read-only connectors for OpenCode v1, Claude Code, Codex CLI, and Cursor Agent histories",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "you can add read-only connectors for OpenCode v1, Claude Code, Codex CLI, and Cursor Agent histories",
+   "plugin": "Cursor Agent",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Also exposes an API (globalThis.vibed) for e.g. Datacore JSX consumers",
+   "plugin": "Datacore",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenCode v2",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Cursor Agent",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Agent-session browser that lists OpenCode, Claude Code, Codex and Cursor sessions in a view or note dashboards, with live chat for OpenCode v2.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "claude-code",
+  "codex",
+  "cursor",
+  "opencode"
+ ],
+ "textHash": "fea1880979d8fa46e2f8a32d8726e2e5806ab060"
+}

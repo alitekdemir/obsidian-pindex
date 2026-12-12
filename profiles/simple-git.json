@@ -1,0 +1,66 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Pull updates from remote repository",
+  "Stage and commit changes",
+  "Push commits to remote",
+  "Create and push branches",
+  "Switch branches from status bar"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; does not run on Obsidian Mobile because it shells out to a local git executable.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "git",
+ "problem": "Running Git pull, commit, push, and branch operations requires leaving Obsidian and using an external Git tool.",
+ "profiledAt": "2026-12-10",
+ "provider": "Google",
+ "readmeHash": "c32ff108a3cb07177f44bca7aca102e9c93affca",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin shells out to your local git (and optionally git-lfs) executable",
+   "plugin": "git",
+   "type": "integrates"
+  },
+  {
+   "evidence": "On startup the plugin detects git-lfs and configures the LFS filters automatically.",
+   "plugin": "git-lfs",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "git",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "git-lfs",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Lightweight Git client that adds status-bar actions to pull, commit, push, and create or switch branches in the vault.",
+ "tags": [
+  "version-history",
+  "two-way-sync",
+  "toolbar"
+ ],
+ "tagsBy": "meta/muse-ember-1.1:free",
+ "textHash": "f57163bdd81d49fc31f69aefe48122476bf0e1ca"
+}

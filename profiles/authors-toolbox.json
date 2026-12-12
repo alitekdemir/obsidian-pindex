@@ -1,0 +1,98 @@
+{
+ "also": [
+  "export",
+  "formatting"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Track writing statistics",
+  "Reorder chapters and scenes",
+  "Check English and Spanish grammar",
+  "Export manuscripts to Word, PDF, EPUB",
+  "Compare note drafts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Word count",
+   "Outline",
+   "Spellcheck",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.7.2 or later; works offline except the LanguageTool grammar check; no Node.js or Electron APIs; detailed feature guide is on the plugin wiki; drafts live in .authors-toolbox/drafts and may be skipped by Obsidian Sync unless a visible folder is chosen.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Obsidian lacks built-in tools for fiction and screenplay writing, such as grammar checking, manuscript export, revision drafts, and specialized formatting for scripts and poems.",
+ "profiledAt": "2026-12-02",
+ "provider": "Nvidia",
+ "readmeHash": "d028c6397c3941fe50f05e58c95b1cd755f106bb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "adds an on-demand check powered by LanguageTool",
+   "plugin": "LanguageTool",
+   "type": "integrates"
+  },
+  {
+   "evidence": "install from this repository with the BRAT plugin",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Post a story or poem on Substack without fixing it by hand after pasting",
+   "plugin": "Substack",
+   "type": "integrates"
+  },
+  {
+   "evidence": "tracked changes that can be accepted or rejected in Word, Pages, Google Docs or LibreOffice",
+   "plugin": "Word, Pages, Google Docs, LibreOffice",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Export as .fountain, for Final Draft, Fade In, Highland, WriterSolo or Beat.",
+   "plugin": "Final Draft, Fade In, Highland, WriterSolo, Beat",
+   "type": "integrates"
+  },
+  {
+   "evidence": "EPUB 3 (validated with EPUBCheck)",
+   "plugin": "EPUBCheck",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "LanguageTool Premium API key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "LanguageTool Premium",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 3
+ },
+ "summary": "A writing panel for fiction and screenplays that tracks stats, outlines, style, grammar, export, habits, and revision drafts.",
+ "tags": [
+  "fiction",
+  "screenwriting",
+  "poetry",
+  "spanish",
+  "english",
+  "fountain",
+  "habit-tracking",
+  "spellcheck"
+ ],
+ "textHash": "62e3076fbe57c22d420386f6e0b1d28201fb0f9e"
+}

@@ -1,0 +1,69 @@
+{
+ "also": [
+  "annotation",
+  "sidebar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Anchor highlighted text without editing the Markdown file",
+  "Stream AI explanations in a draggable, resizable popover",
+  "Run multi-turn sidebar Q&A with note context",
+  "Copy and quote answer text into follow-up questions",
+  "Configure Antigravity CLI, Gemini, or OpenAI-compatible backends"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general note-to-note linking tool; the inline pins are saved Q&A markers stored outside the Markdown files.",
+ "extras": "Desktop only; requires Obsidian 1.13.0 or later. Not yet in the community directory; install via BRAT or manually. No telemetry; threads and anchor fingerprints stay in the plugin's data.json inside the vault, and note content is sent only to the configured backend when an explanation is triggered.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to ask an AI about a specific passage while keeping the note file free of injected markup.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "37dc8553d80d0bd25fd0f01590f361ee2600f6c0",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Google Antigravity CLI (agy)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Gemini API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API key and base URL",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Note-annotation plugin that sends highlighted text plus full-note context to an AI backend and shows streaming answers in a draggable popover or sidebar chat.",
+ "tags": [
+  "ai-chat",
+  "annotations",
+  "antigravity",
+  "gemini",
+  "openai-compatible",
+  "ollama",
+  "deepseek",
+  "openrouter"
+ ],
+ "textHash": "d6d4e33f732fbb7c7808c7384129b9d782dad046"
+}

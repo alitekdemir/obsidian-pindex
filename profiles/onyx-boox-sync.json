@@ -1,0 +1,83 @@
+{
+ "also": [
+  "integrations",
+  "annotation"
+ ],
+ "audience": [
+  "academics",
+  "researchers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Watch folders for Boox exports",
+  "Import reading-note highlights into per-book notes",
+  "Reconstruct handwriting PDFs as lossless SVG",
+  "Copy annotated PDFs with page-linked highlight notes",
+  "Transcribe handwriting with cloud or local vision models"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Watching folders outside the vault is desktop-only; on mobile it imports from a watched vault subfolder, file menu or command. Handwriting transcription is off by default and needs your own key or local endpoint. UI and generated notes are available in English and German.",
+ "intent": "alternative",
+ "intentEvidence": "a modernized, rewritten take on the parsing logic in Akos Balasko's Onyx Boox Annotation & Highlight Extractor",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author found the Boox export flow tedious: export to local storage, rename .txt to .md, move it into the vault, then trigger an extractor by hand.",
+ "primary": "import",
+ "problem": "Boox exports have to be renamed, moved into the vault and run through an extractor by hand before they become usable notes.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "5ebea6a2651b99229e3bc462d7cdc15eefacdaaa",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "a modernized, rewritten take on the parsing logic in Akos Balasko's Onyx Boox Annotation & Highlight Extractor",
+   "plugin": "Onyx Boox Annotation & Highlight Extractor",
+   "type": "inspired"
+  },
+  {
+   "evidence": "it delegates to the companion PDF2MACMD plugin, which manages the signed native binary for you",
+   "plugin": "PDF2MACMD",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Onyx Boox device exports",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "PDF2MACMD",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic or OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "LM Studio or Ollama server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Folder watcher that turns Onyx Boox highlight exports, handwriting PDFs and annotated PDFs into vault notes, SVG drawings and page-linked highlights.",
+ "tags": [
+  "annotations",
+  "highlights",
+  "handwriting",
+  "transcription",
+  "svg"
+ ],
+ "textHash": "e9d598f09c6cd67923797a3c56cbca5b8542555b"
+}

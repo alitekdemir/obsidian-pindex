@@ -1,0 +1,70 @@
+{
+ "also": [
+  "templating"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show ICS calendar events in sidebar",
+  "Create meeting notes from events",
+  "Expand recurring events by day",
+  "Resolve attendees to wikilinks",
+  "Filter events by title keywords"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Not in the community plugin directory yet; install via BRAT or manual build/download. ICS feed URLs are read credentials stored in Obsidian secret storage and must be added on each device.",
+ "intent": "improve",
+ "intentEvidence": "The core Obsidian Templates plugin's placeholders work in meeting templates.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Obsidian has no sidebar view of today's calendar events that creates a pre-filled meeting note on click.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "c841ffdabf888618e147bd0105b19104cee2ae35",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin then runs a second pass for event-specific placeholders that pull from the calendar event you clicked:",
+   "plugin": "Templates",
+   "type": "extends"
+  },
+  {
+   "evidence": "Pulls events from one or more ICS calendar URLs (Google Calendar, Apple Calendar, Outlook, Fastmail, etc.)",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "ICS feed URL from calendar provider",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Templates",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Sidebar calendar plugin that shows ICS events for a day and creates pre-filled meeting notes on click.",
+ "tags": [
+  "ics",
+  "google-calendar",
+  "meeting-notes",
+  "wikilinks"
+ ],
+ "textHash": "ff74a53e4bb0a43f24b1a40d43cca7efcecf93fe"
+}

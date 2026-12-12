@@ -1,0 +1,81 @@
+{
+ "also": [
+  "code",
+  "developers"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Draw C4-style structure diagrams",
+  "Draw sequence and data-flow diagrams",
+  "Edit models by clicking diagrams",
+  "Generate STRIDE threat reports",
+  "Highlight threat model syntax"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Needs Obsidian 1.15 or later and makes no network requests. Full language reference is in docs/language.md, with companion web app, CLI toolkit and AI skills.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Threat models written as text in notes have no diagrams or structured STRIDE report in Obsidian.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "e4ed5b890ab9a30cdeae41128b3e3b60e9326a3f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "diagrams are drawn by Obsidian's own Mermaid renderer, Pele, so it needs Obsidian 1.15 or later",
+   "plugin": "Mermaid",
+   "type": "integrates"
+  },
+  {
+   "evidence": "so Obsidian's Bases or Dataview can list all your threat models and what state they are in",
+   "plugin": "Bases",
+   "type": "integrates"
+  },
+  {
+   "evidence": "so Obsidian's Bases or Dataview can list all your threat models and what state they are in",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "covers installing them in Claude Code",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node 22 or later",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Threat modelling language that draws C4-style structure, sequence and data-flow diagrams from code blocks, with a STRIDE threat report.",
+ "tags": [
+  "diagrams",
+  "mermaid",
+  "code-blocks",
+  "syntax-highlighting",
+  "cli",
+  "claude-code",
+  "local-first"
+ ],
+ "textHash": "cf84cabbd45e9035077a4a4c57175c64293aa1b5"
+}

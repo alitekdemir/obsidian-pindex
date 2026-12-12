@@ -1,0 +1,66 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Memos to daily notes",
+  "Push notes to Memos",
+  "Upload and download attachments",
+  "Update marked sync blocks non-destructively",
+  "Manage multiple Memos accounts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.8.7 or later; supports Memos 26.x (/api/*) and legacy 0.x (/api/v1/*) APIs per account, with primary and fallback server URLs.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Self-hosted Memos entries are not available as local daily notes in Obsidian, and notes written in Obsidian cannot be pushed back to Memos with attachments.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "fe091ab49860296ef6047f83b22dece7a136c4f7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "syncs your self-hosted Memos into your vault as daily notes",
+   "plugin": "Memos",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Memos",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Memos Personal Access Token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Memos sync plugin that pulls self-hosted Memos into daily notes and pushes notes back, including attachments, without overwriting user-written text.",
+ "tags": [
+  "memos",
+  "daily-notes",
+  "self-hosted",
+  "two-way-sync",
+  "rest-api"
+ ],
+ "textHash": "0d4c7d775f771f4be01987df057870b9146198eb"
+}

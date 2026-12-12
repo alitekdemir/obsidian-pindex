@@ -1,0 +1,94 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse and search recipe notes",
+  "Scale ingredients by servings",
+  "Cook step-by-step with timers",
+  "Import recipes from links and text",
+  "Build shopping lists and meal plans"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Experimental price comparison is off by default; detailed user and developer guides are separate, and optional Claude, GitHub and own-AI processors can incur costs.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Recipe notes in Obsidian are plain Markdown without a browsable overview, servings scaling, guided cooking, or structured import.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "151941c14744fbae88958c7685c43080547f77d6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Better Cooking (default, adjustable with the Style Settings plugin)",
+   "plugin": "Style Settings",
+   "type": "integrates"
+  },
+  {
+   "evidence": "if the community plugin Obsidian Git is installed, Better Cooking runs its pull command",
+   "plugin": "Obsidian Git",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude (Anthropic): sends the link or text to your own scheduled task",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GitHub: starts a workflow in your own repository through the GitHub API",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "own AI provider",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Anthropic account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub token",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Obsidian Git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Recipe manager that browses, searches and cooks recipe notes with servings calculator, step-by-step mode, timers and link import.",
+ "tags": [
+  "recipes",
+  "timer",
+  "calculator",
+  "claude",
+  "github",
+  "openai-compatible",
+  "offline",
+  "multilingual"
+ ],
+ "textHash": "cffe8a420cf63731e85b57b8581e1a139d50669c"
+}

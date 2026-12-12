@@ -1,0 +1,116 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Runs initiative order from a plain-text code block or the sidebar",
+  "Reads HP, AC and initiative from statblocks and frontmatter",
+  "Writes damage, healing, conditions and death saves to character sheets",
+  "Groups identical creatures into armies with a shared HP pool",
+  "Syncs turns, HP and conditions with an open Atlas VTT map"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a dice roller; it tracks initiative order and combat state, though its rolls can be routed through another plugin's dice tray.",
+ "extras": "Companion plugins are recommended but not required; the players' window on Atlas maps is marked experimental; the README points to a full guide and API documentation outside itself.",
+ "intent": "alternative",
+ "intentEvidence": "If you only need a light, fast tracker, use Quick Initiative.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author built it as a separate plugin on Quick Initiative's base to add live character sheets, encounter cards, game systems and VTT sync.",
+ "primary": "ttrpg",
+ "problem": "Combat in Obsidian is split between statblocks, character sheets and a turn order, so HP, conditions and death saves have to be tracked by hand in several places.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "1482c98bd32535f465486a5ed682b49a5284fbed",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Roll for Initiative is built on Quick Initiative by walkertbrown (Bananafest Destiny).",
+   "plugin": "Quick Initiative",
+   "type": "extends"
+  },
+  {
+   "evidence": null,
+   "plugin": "Initiative Tracker",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Initiative Tracker Plus by Mike (msweat254), a community fork of Initiative Tracker, inspired the encounter card's behaviour.",
+   "plugin": "Initiative Tracker Plus",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Fantasy Statblocks by Jeremy Valentine renders the statblock pane and supplies the bestiary.",
+   "plugin": "Fantasy Statblocks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Atlas VTT by Fabian Urbanek is the battle-map plugin the live sync talks to.",
+   "plugin": "Atlas VTT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "One DnD Character Sheet and Edgerunner Character Sheet are companion plugins by the same author as this one.",
+   "plugin": "One DnD Character Sheet",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Edgerunner Character Sheet | Live Cyberpunk RED player sheets",
+   "plugin": "Edgerunner Character Sheet",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Show the fight to your players on a second screen with TTRPG Tools – Player Screen by Jareika.",
+   "plugin": "TTRPG Tools: Player Screen",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Fantasy Statblocks",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "One DnD Character Sheet",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Edgerunner Character Sheet",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Atlas VTT",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "TTRPG Tools: Player Screen",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Initiative tracker that keeps a fight as plain text in a note, reading stats from statblocks and syncing HP and conditions with character sheets.",
+ "tags": [
+  "dnd-5e",
+  "statblocks",
+  "character-sheet",
+  "dice-roller",
+  "plain-text"
+ ],
+ "textHash": "5be445df6c9c868b36b475e770237af4ba9d2aa4"
+}

@@ -1,0 +1,71 @@
+{
+ "also": [
+  "autocomplete",
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Suggest inline Markdown continuations",
+  "Accept suggestions with Tab or mobile check mark",
+  "Switch between OpenRouter and Groq providers",
+  "Toggle autocomplete from command or status bar",
+  "Exclude private folders from prompts"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13.2 or newer. main.js is not committed, so manual installation requires building it. OpenRouter can forward note text to an underlying model host; retention depends on provider and account settings. No telemetry; plugin data stores only the secret id.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in inline AI completion, so finishing a thought means switching to an external AI tool.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "0f717f5856b995f0217987447c14ff18bb76ee8e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "in the same spirit as GitHub Copilot in VS Code",
+   "plugin": "GitHub Copilot",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Providers: OpenRouter (default) and Groq.",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Providers: OpenRouter (default) and Groq.",
+   "plugin": "Groq",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenRouter or Groq API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Inline AI ghost-text completion for Markdown notes, accepting suggestions with Tab or a mobile check mark.",
+ "tags": [
+  "ghost-text",
+  "inline-editing",
+  "openrouter",
+  "groq",
+  "llm",
+  "api-key"
+ ],
+ "textHash": "cc2b35f0f21ee71ed6e1ec5b64f1b1e94b29eb28"
+}

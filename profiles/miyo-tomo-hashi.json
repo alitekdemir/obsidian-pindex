@@ -1,0 +1,79 @@
+{
+ "also": [
+  "ai",
+  "automation"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with Tomo in Obsidian",
+  "Stream editor context to Tomo",
+  "Execute instruction files with preview",
+  "Repair failed instruction actions"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not the Tomo agent itself; it connects to a running Tomo container and executes its instructions, with no AI component of its own.",
+ "extras": "Desktop-only (macOS primary, Linux experimental, Windows user-contributed); optional hooks run vault .cjs files with full plugin privilege after a disclosure modal; detailed documentation is in separate linked documents.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "To automate applying Tomo's reviewed vault changes locally with preview and safe, idempotent re-runs.",
+ "primary": "integrations",
+ "problem": "Tomo's generated vault changes require manual review and application in Obsidian, with no live chat or editor context inside the vault.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "7a159a56c7a1b148eefacdfc8cf6898b1f13483a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The session you talk to from Hashi's chat view",
+   "plugin": "MiYo Tomo",
+   "type": "integrates"
+  },
+  {
+   "evidence": "gives Claude Code in your Tomo container live ambient context",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "MiYo Tomo",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Docker",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "MiYo Kado",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Bridge plugin that connects Obsidian to a Tomo Claude Code container for chat, editor context, and previewed instruction execution.",
+ "tags": [
+  "claude-code",
+  "claude",
+  "ai-chat",
+  "ai-agents",
+  "docker",
+  "terminal"
+ ],
+ "textHash": "f19f31f4628aae461ec62037157d06e7cdbe8a1a"
+}

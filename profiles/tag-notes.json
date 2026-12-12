@@ -1,0 +1,76 @@
+{
+ "also": [
+  "links",
+  "sidebar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Tag a note by linking tag notes in a keywords property",
+  "Declare tag parents in a broader property",
+  "Browse a tag tree with direct and descendant counts",
+  "Convert existing #tags into tag notes after a preview",
+  "List notes tagged with a tag or its descendants"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Tags view",
+   "Properties view",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an auto-tagging or tag-adding helper: it makes each tag a note and tags notes by linking those notes.",
+ "extras": "Documentation is an interactive demo vault shipped with each release and browsable on GitHub; beta builds install via BRAT. The plugin publishes a read-only API (contract version 1.0.0) for other plugins and scripts.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "A note has none of the problems of a bare #tag, but tagging with links to notes loses hierarchy, the Tags pane and suggestions while typing.",
+ "primary": "tags",
+ "problem": "A #tag is a bare string that cannot carry a description, aliases or properties, and renaming one means a search-and-replace across the vault.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "cd32c775f0341d228932292026227078598f05a2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The per-level collapse and expand are adapted from the Tags-pane menu of Tag Wrangler (ISC)",
+   "plugin": "Tag Wrangler",
+   "type": "inspired"
+  },
+  {
+   "evidence": "drag and drop from Link Structure (MIT)",
+   "plugin": "Link Structure",
+   "type": "inspired"
+  },
+  {
+   "evidence": "The menu item is adapted from the Promote action of Unified Tag Links (MIT)",
+   "plugin": "Unified Tag Links",
+   "type": "inspired"
+  },
+  {
+   "evidence": "The check is adapted from the dictionary check of Tag Ontology (MIT)",
+   "plugin": "Tag Ontology",
+   "type": "inspired"
+  },
+  {
+   "evidence": "The handle comes from the @mnaoumov/obsidian-lib plugin registry",
+   "plugin": "@mnaoumov/obsidian-lib",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Makes each tag a note: notes are tagged by linking tag notes in a property, with a broader-link hierarchy, a counted tag tree and a #tag converter.",
+ "tags": [
+  "nested-tags",
+  "wikilinks",
+  "migration"
+ ],
+ "textHash": "930bcd8dde3d1a5ae622d7d5968f4f714e87b851"
+}

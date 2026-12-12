@@ -1,0 +1,128 @@
+{
+ "also": [
+  "developers",
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run AI coding agents in terminal",
+  "Launch agents with quick commands",
+  "Share instructions across agents",
+  "Let agents control Obsidian via CLI",
+  "Select shells and starting folders"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Command palette",
+   "Hotkeys"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only on Obsidian 1.13.1 or later; downloads node-pty on first terminal use after permission and verifies its SHA-256 checksum; permission-skipping commands let agents run without prompts.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no terminal for running AI coding agents next to notes, and each agent needs its own instruction files in the vault.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "76bd60ab6ae21734816eabb7c07e4514ca617153",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Run AI coding agents — Claude Code, Codex CLI, opencode, Antigravity CLI or any other command-line tool",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Run AI coding agents — Claude Code, Codex CLI, opencode, Antigravity CLI or any other command-line tool",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Run AI coding agents — Claude Code, Codex CLI, opencode, Antigravity CLI or any other command-line tool",
+   "plugin": "opencode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Run AI coding agents — Claude Code, Codex CLI, opencode, Antigravity CLI or any other command-line tool",
+   "plugin": "Antigravity CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "with cloud or local models through Ollama",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Agents can drive the Obsidian window through the official Obsidian CLI:",
+   "plugin": "Obsidian CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "when the Dataview plugin is enabled, Dataview queries",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "opencode",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Antigravity CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Obsidian CLI",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Terminal plugin that runs AI coding agents like Claude Code, Codex and opencode inside Obsidian with shared vault instructions.",
+ "tags": [
+  "ai-agents",
+  "claude-code",
+  "codex",
+  "opencode",
+  "antigravity",
+  "ollama",
+  "terminal",
+  "cli"
+ ],
+ "textHash": "d819e045163b53852fabde598c469f149adc3541"
+}

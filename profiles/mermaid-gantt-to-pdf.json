@@ -1,0 +1,59 @@
+{
+ "also": [
+  "pdf",
+  "charts"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export Mermaid Gantt charts to PDF",
+  "Detect changes in source Markdown files",
+  "Manually export via command palette",
+  "Configure Gantt source and PDF output locations"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Automatic export requires the configured Gantt note to be open in Reading view.",
+ "intent": "improve",
+ "intentEvidence": "Automatically exports rendered Mermaid Gantt charts to PDF.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Rendered Mermaid Gantt charts in DataviewJS blocks are not automatically exported to PDF when underlying Markdown files change.",
+ "profiledAt": "2026-12-11",
+ "provider": "Google",
+ "readmeHash": "62621f5aee973ac078d64f417f2a14a47231f3bd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A Mermaid Gantt chart rendered inside a DataviewJS block.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Exporter that automatically exports rendered Mermaid Gantt charts to PDF when source files change.",
+ "tags": [
+  "mermaid",
+  "gantt",
+  "dataview"
+ ],
+ "textHash": "bb29e6fadf7ad22c7e6d7c5ddbd242f00ffccc4e"
+}

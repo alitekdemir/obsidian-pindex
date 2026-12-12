@@ -1,0 +1,82 @@
+{
+ "also": [
+  "ttrpg",
+  "writing"
+ ],
+ "audience": [
+  "worldbuilders"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Create and edit world elements as Markdown notes",
+  "Sync elements with onlyworlds.com",
+  "Download and upload whole worlds",
+  "Generate Bases files and relationship canvases",
+  "Import and export OnlyWorlds folders"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Bases",
+   "Canvas",
+   "Graph view",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Local-only worlds work without an account and send nothing; sync needs onlyworlds.com. Account token, API key and PIN are stored in Obsidian's secret store on supported versions.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Worldbuilding data on onlyworlds.com is separate from Obsidian's linked notes, properties and graph.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "60c51985c602337274d88b43fe1c03dfa1b256e9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "keeps an OnlyWorlds world as notes in your vault, one note per element, and syncs it with onlyworlds.com",
+   "plugin": "OnlyWorlds",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Into the vault, or on desktop into any folder, such as your Atlas folder.",
+   "plugin": "Atlas",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "onlyworlds.com",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "onlyworlds.com account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OnlyWorlds world key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Worldbuilding toolset that stores an OnlyWorlds world as one Markdown note per element and syncs it with onlyworlds.com.",
+ "tags": [
+  "worldbuilding",
+  "wikilinks",
+  "two-way-sync",
+  "local-first"
+ ],
+ "textHash": "a26da25b0a6817a98fa2c3d9dd593d7c0dec4394"
+}

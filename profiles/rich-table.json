@@ -1,0 +1,74 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render spreadsheet-like tables in fenced code blocks",
+  "Merge and split cells and edit typed columns",
+  "Sort, filter, and add summary rows",
+  "Export tables to .xlsx and edit external workbooks",
+  "Show table rows as Kanban or calendar views"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Obsidian-only fenced code block; not rendered in standard Markdown editors. Includes a Claude Code skill and a Node CLI editor. External .xlsx editing has known gaps: no concurrency control, formula cells show only last-saved values, and some formatting is not carried over.",
+ "intent": "alternative",
+ "intentEvidence": "A detailed comparison against Obsidian's native Markdown tables and several community table plugins",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tables",
+ "problem": "Obsidian's native Markdown tables cannot merge cells, type columns, sort or filter rows, or hold multi-sheet workbooks.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "17023458a9506cc02757500ddec3846a34459a61",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "When the Rich Search plugin is installed, opening a hit in an .xlsx file goes to its sheet and cell",
+   "plugin": "Rich Search",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A table can show the tasks that a Tasks plugin style query finds across your vault",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A skill is included for AI coding agents such as Claude Code",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Rich Search",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Spreadsheet-like tables in fenced code blocks with merged cells, typed columns, formulas, sorting, filtering, summary rows, sheets, and Kanban/calendar views.",
+ "tags": [
+  "spreadsheet",
+  "xlsx",
+  "excel",
+  "kanban",
+  "sorting"
+ ],
+ "textHash": "c040eaf033b179ca0f99de3a0556f327650d7260"
+}

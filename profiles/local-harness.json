@@ -1,0 +1,69 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "search and read vault notes",
+  "edit notes through diff previews",
+  "create, move and trash notes",
+  "resume interrupted tasks from checkpoints",
+  "record memory for agent tasks"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Files",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a local-model runner; the agent runs in Obsidian but inference uses a configured external API endpoint.",
+ "extras": "Sensitive files and .obsidian/ are refused; deletions go to trash. Design docs are in Chinese and install is via BRAT while awaiting the community catalog.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Built to let a model read and write the whole vault from Obsidian on a phone, avoiding standalone app vault-access problems on Android.",
+ "primary": "ai",
+ "problem": "On mobile, using an AI model requires copy-pasting text into a chat box instead of letting the model read and write the vault directly.",
+ "profiledAt": "2026-12-10",
+ "provider": "Google",
+ "readmeHash": "e7b363a180beae69295d2d0baf7126de78bd3bd6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "works with DeepSeek, Kimi, and other direct endpoints",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "works with DeepSeek, Kimi, and other direct endpoints",
+   "plugin": "Kimi",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Local AI agent that runs in Obsidian, searches and edits vault notes with tools, and shows a diff for every write.",
+ "tags": [
+  "ai-agents",
+  "llm",
+  "openai-compatible",
+  "deepseek",
+  "kimi",
+  "android",
+  "tool-calling",
+  "api-key"
+ ],
+ "textHash": "3be26b7ff8e7d26602ca16d98bfb83746848d5b4"
+}

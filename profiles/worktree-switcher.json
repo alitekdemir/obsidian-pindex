@@ -1,0 +1,66 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "switch notes and file tree between Git worktrees",
+  "inspect changed files and diffs",
+  "preview Markdown inside worktrees",
+  "recover open text buffers when a worktree is deleted",
+  "carry open tabs across worktree switches"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Uses private Obsidian desktop adapter and metadata APIs; same-window switching compatibility is not guaranteed with future Obsidian versions.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "git",
+ "problem": "Obsidian cannot switch between multiple Git worktrees in the same window while preserving tabs, diffs, and Markdown previews.",
+ "profiledAt": "2026-12-12",
+ "provider": "Nvidia",
+ "readmeHash": "3d4c35579724f898abf78736434b7016b33cfbf9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "use BRAT to add rohitgirdhar/obsidian-worktree-switcher, select Latest version",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Git worktree switcher that changes Obsidian's notes and file tree between worktrees in the same window, with diffs and Markdown previews.",
+ "tags": [
+  "diff",
+  "read-only",
+  "local-first",
+  "command-palette",
+  "ribbon"
+ ],
+ "textHash": "f4f5ad453f4c6b4a700f5e47b68ee7ef9f227bbb"
+}

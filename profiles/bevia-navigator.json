@@ -1,0 +1,85 @@
+{
+ "also": [
+  "ai",
+  "graph"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Connect notes into a linked World map",
+  "Write linked Bevia notes with sources",
+  "Chat with the vault in the sidebar",
+  "Check selected text against the World",
+  "Show color-lens graph views"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only and does nothing without the free proprietary Bevia app; the app writes only to its Bevia/ folder and sends a daily usage-count report with a random install id.",
+ "intent": "improve",
+ "intentEvidence": "one-click color lenses for Obsidian's graph",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Vault notes lack visible connections showing agreement, change, and source, and AI answers lack citations to the user's own notes.",
+ "profiledAt": "2026-12-09",
+ "provider": "Google",
+ "readmeHash": "05cb965c238748cba11c2b2f534258399d3b4181",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The free Bevia app on the same computer (Mac or Windows).",
+   "plugin": "Bevia app",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Either a model on your own computer (for example through Ollama or LM Studio)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Either a model on your own computer (for example through Ollama or LM Studio)",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Bevia app",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Claude, ChatGPT or Gemini API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Obsidian plugin that connects notes via a companion app, writes linked map notes, and provides cited AI chat over the vault.",
+ "tags": [
+  "ai-chat",
+  "knowledge-graph",
+  "lm-studio",
+  "mcp",
+  "ollama",
+  "wikilinks",
+  "local-first",
+  "privacy"
+ ],
+ "textHash": "e756900360e29cb872a5562772d10f585a94720b"
+}

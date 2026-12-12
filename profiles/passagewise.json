@@ -1,0 +1,76 @@
+{
+ "also": [
+  "annotation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import ebook highlights into per-book notes",
+  "Skip already-imported highlights on re-import",
+  "Preserve existing note text and edits",
+  "Read Kindle, Kobo, KOReader, Moon+ Reader exports",
+  "Link to single highlights via block IDs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: Kindle imports are free; Kobo, KOReader, and Moon+ Reader imports need a one-time US$12 Pro license via Polar (not sold in Japan). Import never uses the network; only license activation contacts Polar (api.polar.sh). No telemetry. Mobile checked only via Obsidian's desktop mobile emulation, and no testing against physical devices; fixtures are synthetic.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Copying ebook highlights into Obsidian by hand is slow and risks duplicates or overwriting text you have already written.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "03dcad6248064d0048b24f09f34d1203fb17eb99",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Compatible with Kindle, Kobo, KOReader, and Moon+ Reader export files.",
+   "plugin": "Kindle",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Compatible with Kindle, Kobo, KOReader, and Moon+ Reader export files.",
+   "plugin": "Kobo",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Compatible with Kindle, Kobo, KOReader, and Moon+ Reader export files.",
+   "plugin": "KOReader",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Compatible with Kindle, Kobo, KOReader, and Moon+ Reader export files.",
+   "plugin": "Moon+ Reader",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Passagewise Pro license via Polar",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Importer that brings ebook highlights into one note per book, skipping duplicates and preserving your own text; reads Kindle, Kobo, KOReader, Moon+ Reader exports.",
+ "tags": [
+  "kindle",
+  "kobo",
+  "highlights",
+  "ebooks",
+  "annotations"
+ ],
+ "textHash": "d1745173e0a6a6c6039a5005eb014ec040a30496"
+}

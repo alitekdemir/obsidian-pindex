@@ -1,0 +1,102 @@
+{
+ "also": [
+  "ai",
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Index Markdown vaults",
+  "Verify line-level citations",
+  "Search notes and tables",
+  "Flag stale wiki summaries",
+  "Expose local MCP server"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Graph view",
+   "Backlinks",
+   "Outgoing links"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Formerly Course Wiki (plugin ID course-wiki preserved); local MCP server is desktop-only and loopback-only, read-only by default with writes requiring opt-in.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "AI answers from Obsidian notes can be unverifiable, tables can break, and edited sources can leave summaries stale without warning.",
+ "profiledAt": "2026-12-10",
+ "provider": "Meta",
+ "readmeHash": "d49cd69cd14e66dc390cc9ff4fecff6f86f618fc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "exposes the same local index over Model Context Protocol (MCP) to Claude Code, Cursor, Codex",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "exposes the same local index over Model Context Protocol (MCP) to Claude Code, Cursor, Codex",
+   "plugin": "Cursor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "exposes the same local index over Model Context Protocol (MCP) to Claude Code, Cursor, Codex",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "to Claude Code, Cursor, Codex, Google Antigravity, T3 Code, and Claude Desktop",
+   "plugin": "Google Antigravity",
+   "type": "integrates"
+  },
+  {
+   "evidence": "to Claude Code, Cursor, Codex, Google Antigravity, T3 Code, and Claude Desktop",
+   "plugin": "T3 Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "to Claude Code, Cursor, Codex, Google Antigravity, T3 Code, and Claude Desktop",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Independent TypeScript implementation inspired by the Apache-2.0 project jonex-wiki",
+   "plugin": "jonex-wiki",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 20+",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Local MCP server and search tool that indexes Markdown vaults and verifies line-level citations and tables for AI assistants.",
+ "tags": [
+  "mcp",
+  "claude-code",
+  "codex",
+  "antigravity",
+  "citations",
+  "local-first",
+  "byok"
+ ],
+ "textHash": "aa72ded079fd13b8caa4e8be8c5f29fa05c0fce9"
+}

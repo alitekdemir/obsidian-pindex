@@ -1,0 +1,79 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export notes to EPUB via Pandoc",
+  "Rasterize Mermaid and SVG diagrams to PNG",
+  "Export canvases and embedded notes to EPUB",
+  "Convert EPUB to MOBI for Kindle USB sync",
+  "Resize and dither embedded images for Kindle"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Mermaid",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; diagrams that fail to render are left as code blocks.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Obsidian has no EPUB export, and Mermaid diagrams and other SVGs do not render on e-readers like Kindle.",
+ "profiledAt": "2026-12-09",
+ "provider": "Google",
+ "readmeHash": "90c3c5640ea45127ab8bfdb2bced52d700142558",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "exports notes and canvases to EPUB and syncs them to Kindle over USB via Pandoc and Calibre",
+   "plugin": "Pandoc",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Kindle export converts the book to a dual-format MOBI with Calibre",
+   "plugin": "Calibre",
+   "type": "integrates"
+  },
+  {
+   "evidence": "syncs them to Kindle over USB via Pandoc and Calibre",
+   "plugin": "Kindle",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Pandoc",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Calibre",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "EPUB exporter that converts notes and canvases via Pandoc, rasterizes Mermaid and SVG diagrams to PNG, and copies MOBI to Kindle over USB via Calibre.",
+ "tags": [
+  "epub",
+  "ebooks",
+  "kindle",
+  "pandoc",
+  "mermaid",
+  "svg"
+ ],
+ "textHash": "3911bb88343f7aa18868de1291b78569491cd03e"
+}

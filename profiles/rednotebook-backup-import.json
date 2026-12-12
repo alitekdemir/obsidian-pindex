@@ -1,0 +1,71 @@
+{
+ "also": [
+  "formats"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Preview dates, conflicts and markup reports from a backup ZIP",
+  "Create one YYYY-MM-DD note per day with text and categories",
+  "Convert basic txt2tags markup to Markdown",
+  "Copy month source files into the import folder",
+  "Merge imported days into a section of existing daily notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a backup tool for the vault; it only reads RedNotebook backup ZIPs and writes notes from them.",
+ "extras": "Core import is free; category mapping rules and the daily-note section merge need a NoteMods Pro sponsorship ($29 once or $9/month). After updates the plugin opens a What's new tab that suggests other NoteMods plugins. Mobile devices and backups made by RedNotebook itself were not tested.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "A RedNotebook journal lives in monthly YAML files, so moving it into Obsidian by hand means rebuilding each day's text and categories as separate notes.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "e4502151d790ca1784f67b062b4d565d5b3f2f3d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Move a local RedNotebook journal into dated Markdown notes.",
+   "plugin": "RedNotebook",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "RedNotebook",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "NoteMods Pro via GitHub Sponsors",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Importer that turns a RedNotebook backup ZIP into one dated Markdown note per day, keeping categories and converting basic txt2tags markup.",
+ "tags": [
+  "migration",
+  "zip",
+  "yaml",
+  "daily-notes",
+  "journaling"
+ ],
+ "textHash": "a178a940c1ee83b2f12aa08bbe791ac34dfc1eb9"
+}

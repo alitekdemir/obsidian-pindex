@@ -1,0 +1,70 @@
+{
+ "also": [
+  "commands"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Trigger allowlisted vault commands from macro decks",
+  "Route triggers to the focused Obsidian window only",
+  "Manage per-vault command allowlists and aliases",
+  "Export and import allowlist configurations between vaults",
+  "Show live bridge connection status in status bar"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Command palette",
+   "Hotkeys"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, local and offline, with no vault file access.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Built to avoid hotkey failures with CJK input methods, REST API port conflicts and broad file access, and URI schemes that require a hardcoded vault name.",
+ "primary": "integrations",
+ "problem": "Hotkeys, local REST APIs, and URI schemes fail or risk wrong-vault triggers when driving Obsidian from a physical macro pad.",
+ "profiledAt": "2026-12-12",
+ "provider": "Meta",
+ "readmeHash": "72020a1139ba722e9d6abe3f28b78675fcb8c3ca",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "physical macro decks (such as MiraBox StreamDock, Elgato Stream Deck, Loupedeck",
+   "plugin": "MiraBox StreamDock",
+   "type": "integrates"
+  },
+  {
+   "evidence": "physical macro decks (such as MiraBox StreamDock, Elgato Stream Deck, Loupedeck",
+   "plugin": "Elgato Stream Deck",
+   "type": "integrates"
+  },
+  {
+   "evidence": "physical macro decks (such as MiraBox StreamDock, Elgato Stream Deck, Loupedeck",
+   "plugin": "Loupedeck",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Local desktop deck bridge for MiraBox StreamDock, Elgato Stream Deck, or Loupedeck",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Desktop bridge that triggers per-vault allowlisted commands from hardware macro decks in the focused window only.",
+ "tags": [
+  "command-palette",
+  "multi-vault",
+  "offline"
+ ],
+ "textHash": "577cbd399753c5cc1fbf3882b656caac20492d57"
+}

@@ -1,0 +1,113 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Keep persistent memory of user facts",
+  "Find notes by meaning using embeddings",
+  "Chat with local or cloud AI models",
+  "Read, create, edit, move and delete notes",
+  "Limit AI access by folder and permission"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Memory is stored outside the vault in the plugin folder and is never trimmed; API keys are stored in data.json, which README warns not to commit publicly.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian chat has no persistent memory of the user, meaning-based note retrieval, or folder-scoped limits on AI note access.",
+ "profiledAt": "2026-12-12",
+ "provider": "Meta",
+ "readmeHash": "e49693c39eb0349f1f298c135a8ecc424a7bbde4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Usual ones: Ollama LM Studio llama.cpp Unsloth and other servers work the same way.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Usual ones: Ollama LM Studio llama.cpp Unsloth and other servers work the same way.",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Usual ones: Ollama LM Studio llama.cpp Unsloth and other servers work the same way.",
+   "plugin": "llama.cpp",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cloud provider: choose OpenAI, Claude, Gemini, OpenRouter, DeepSeek, Mistral or xAI, then paste your API key.",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cloud provider: choose OpenAI, Claude, Gemini, OpenRouter, DeepSeek, Mistral or xAI, then paste your API key.",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cloud provider: choose OpenAI, Claude, Gemini, OpenRouter, DeepSeek, Mistral or xAI, then paste your API key.",
+   "plugin": "Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cloud provider: choose OpenAI, Claude, Gemini, OpenRouter, DeepSeek, Mistral or xAI, then paste your API key.",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cloud provider: choose OpenAI, Claude, Gemini, OpenRouter, DeepSeek, Mistral or xAI, then paste your API key.",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cloud provider: choose OpenAI, Claude, Gemini, OpenRouter, DeepSeek, Mistral or xAI, then paste your API key.",
+   "plugin": "Mistral",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cloud provider: choose OpenAI, Claude, Gemini, OpenRouter, DeepSeek, Mistral or xAI, then paste your API key.",
+   "plugin": "xAI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Local AI server such as Ollama, LM Studio or llama.cpp",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI, Claude, Gemini, OpenRouter, DeepSeek, Mistral or xAI API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "AI chat sidebar with persistent memory, semantic note search, and scoped vault read and edit tools.",
+ "tags": [
+  "ai-chat",
+  "semantic-search",
+  "embeddings",
+  "ollama",
+  "local-llm",
+  "openai-compatible",
+  "rag"
+ ],
+ "textHash": "b9e49eb3566d93968f06d35c3e4eb6b4b841f88b"
+}

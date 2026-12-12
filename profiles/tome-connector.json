@@ -1,0 +1,91 @@
+{
+ "also": [
+  "ttrpg"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Send statblocks and encounters to Tome",
+  "Send maps and props to Tome",
+  "Sync player characters to Tome",
+  "Compile folders into PDF references",
+  "Import folders as Storybook adventures"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Folder-to-PDF reference is desktop-only and always renders in light theme; oversized cover art is silently omitted if image downscaling is turned off, and connector 1.1.0 requires a Tome server from 11 September 2026 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian notes holding statblocks, maps, encounters, props and characters cannot be used in a Tome server or its reference library without sending them there.",
+ "profiledAt": "2026-12-10",
+ "provider": "Meta",
+ "readmeHash": "9b834b26a5833a82e106f426f60afa5f621a4990",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "sends selected note content to a Tome server",
+   "plugin": "Tome",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Fantasy Statblocks statblock YAML blocks",
+   "plugin": "Fantasy Statblocks",
+   "type": "extends"
+  },
+  {
+   "evidence": "Encounter encounter YAML blocks",
+   "plugin": "Encounter",
+   "type": "extends"
+  },
+  {
+   "evidence": "Map View zoommap and Leaflet leaflet YAML blocks",
+   "plugin": "Map View",
+   "type": "extends"
+  },
+  {
+   "evidence": "except a Leaflet block, whose id is Leaflet's own map name",
+   "plugin": "Leaflet",
+   "type": "extends"
+  },
+  {
+   "evidence": "Prop prop YAML blocks",
+   "plugin": "Prop",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Tome server",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Tome API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Obsidian connector that sends statblocks, maps, props, encounters and characters to a Tome server and compiles folders into PDF references.",
+ "tags": [
+  "dnd-5e",
+  "statblocks",
+  "api-key",
+  "secret-storage",
+  "image-compression"
+ ],
+ "textHash": "d4c4a6b31b0e93649cb2e60f35b1c59195bc142f"
+}

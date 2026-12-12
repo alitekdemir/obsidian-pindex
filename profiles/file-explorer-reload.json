@@ -1,0 +1,57 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Rebuild the whole File Explorer pane from disk",
+  "Reload a single folder or a folder with its subfolders",
+  "Re-read files whose size or modification time changed on disk",
+  "Report added, removed and re-read items in a notice",
+  "Hide the header reload button and the folder menu items in settings"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is a demo vault shipped with each release and browsable on GitHub; beta builds install through BRAT.",
+ "intent": "improve",
+ "intentEvidence": "Reload File Explorer rebuilds the whole pane from disk, from the Command Palette or the reload button",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The usual remedy, Reload app without saving, discards the whole session and is slow on a large vault.",
+ "primary": "files",
+ "problem": "Files changed outside Obsidian leave the File Explorer listing deleted files, missing new ones, and showing stale note text, and the only fix is reloading the whole app.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "f1be31bcbf918305317998e419aa21b28b5495b7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same goal, other trigger: reloads only on request, but any folder or the whole vault",
+   "plugin": "Auto Refresh Explorer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps it: with it installed, the pane already keeps up on a local disk",
+   "plugin": "External Rename Handler",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Commands and folder-menu actions that rebuild Obsidian's File Explorer from disk for the whole vault, one folder, or a folder tree.",
+ "tags": [
+  "file-explorer",
+  "symlinks"
+ ],
+ "textHash": "aadd1f62e72075c1c56feec6643c42018847f356"
+}

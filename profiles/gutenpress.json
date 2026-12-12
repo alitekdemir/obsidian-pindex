@@ -1,0 +1,75 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export notes with pandoc",
+  "Preview and edit pandoc command",
+  "Translate Obsidian syntax with Lua filter",
+  "Save per-note export settings",
+  "Stream pandoc output to live log"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; runs external programs directly without a shell, refuses pipes and redirects, and itself makes no network requests.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Built for people who do not want a black box between their manuscript and the final file.",
+ "primary": "export",
+ "problem": "Pandoc understands only part of Obsidian Markdown, and opaque export hides parameters and errors until pandoc fails.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "c1e7df1926a31ccbc72ee798ede5b006315f8202",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Export Obsidian notes with pandoc: PDF, Word, ODT, HTML, LaTeX or Markdown.",
+   "plugin": "pandoc",
+   "type": "integrates"
+  },
+  {
+   "evidence": "pandoc-crossref for @fig:, @tbl: and @sec: references.",
+   "plugin": "pandoc-crossref",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "pandoc",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "PDF engine such as tectonic, TeX Live, MacTeX or MiKTeX",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "pandoc-crossref",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Pandoc export dialog that shows every parameter and exact command, with live log and editable Lua filter for Obsidian syntax.",
+ "tags": [
+  "pandoc",
+  "citations",
+  "academic-writing",
+  "manuscript",
+  "wikilinks",
+  "embeds"
+ ],
+ "textHash": "3c5f4b59b18d3ab2c752353d16448319b4031701"
+}

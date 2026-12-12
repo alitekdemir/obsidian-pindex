@@ -1,0 +1,69 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render dgmo code blocks as diagrams",
+  "Insert diagrams with chart picker",
+  "Edit diagram source in place",
+  "Fetch live-linked diagrams from the web",
+  "Open diagrams in the online editor"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Live links are the only network feature; they fetch from api.diagrammo.app, cache the last copy locally for offline use, and discard it if the author unshares the diagram. Full language reference is at diagrammo.app/reference.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "charts",
+ "problem": "Exported diagram images in notes are not searchable, diffable, or easy to keep up to date.",
+ "profiledAt": "2026-12-11",
+ "provider": "Google",
+ "readmeHash": "a2fdd168c03f582f997e941a0d4b19c9d1287578",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin renders the exact same DGMO that powers the Diagrammo desktop app",
+   "plugin": "Diagrammo desktop app",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the plugin requests that diagram's current source from api.diagrammo.app, the Diagrammo Cloud API",
+   "plugin": "Diagrammo Cloud API",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Diagrammo desktop app",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Diagram renderer that turns dgmo code blocks into 50+ chart types inline in notes, including flowcharts, gantt charts, maps, and live countdowns.",
+ "tags": [
+  "diagrams",
+  "plain-text",
+  "gantt",
+  "countdown",
+  "clock",
+  "maps",
+  "genealogy",
+  "mind-map"
+ ],
+ "textHash": "d9d2e203addb7eb35ceb53016d23c356e2f6dcfa"
+}

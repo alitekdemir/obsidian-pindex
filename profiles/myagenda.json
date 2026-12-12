@@ -1,0 +1,72 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "View and edit events in day, week and month views",
+  "Sync events two-way with iCloud and CalDAV",
+  "Subscribe to read-only ICS feeds",
+  "Inject the day's events into daily notes",
+  "Skip or restore individual injected events"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a task manager; it is a calendar for events, though it can copy them into daily notes as tasks.",
+ "extras": "Bilingual Chinese/English README. Account settings stay in the local data.json; sync metadata is kept in .myagenda/journal.json inside the agenda folder. Requires Obsidian 1.7.2 or later. Local-only mode works without any account.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Obsidian has no built-in calendar for viewing or editing events, and no way to keep those events in step with an external calendar service.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "72b56d4684d6d8ca713f66747f72b014eaefc102",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "sync with iCloud or CalDAV, subscribe to ICS feeds",
+   "plugin": "iCloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "sync with iCloud or CalDAV, subscribe to ICS feeds",
+   "plugin": "CalDAV",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "iCloud",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "CalDAV account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Calendar with day, week and month views that syncs events two-way with iCloud or CalDAV, reads ICS feeds and injects the day's events into daily notes.",
+ "tags": [
+  "caldav",
+  "icloud",
+  "ics",
+  "daily-notes",
+  "recurring-events",
+  "reminders"
+ ],
+ "textHash": "a8dd8dce5f1ed7021d54b90b7d4af0fb4741e059"
+}

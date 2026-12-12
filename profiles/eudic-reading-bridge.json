@@ -1,0 +1,68 @@
+{
+ "also": [
+  "integrations",
+  "annotation"
+ ],
+ "audience": [
+  "language-learners"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Highlight vocabulary matches in Reading view",
+  "Show a short definition under each highlighted word",
+  "Sync a personal Eudic vocabulary group with an authorization code",
+  "Switch between offline exam word lists (CET-4, CET-6, Gaokao, Kaoyan, TOEFL, IELTS)",
+  "Open selected text in the Eudic app through commands"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "README is in Chinese. Requires macOS and Obsidian 1.11.4 or newer; installed from GitHub Releases rather than the community directory. Offline word lists are derived from ECDICT data, and note text is matched locally.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Readers who study vocabulary cannot see which words in a note are on their study list without leaving the note to look them up.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "e35eeb0e29ab6f83cdde81c6201d1ec72e8b0c21",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "同步生词本时，插件向欧路官方 API 请求选定分组的词条和释义",
+   "plugin": "Eudic",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Eudic app on macOS",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Eudic account authorization code",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Highlights words from a Eudic vocabulary group or offline exam word lists in Reading view, showing a short definition under each match.",
+ "tags": [
+  "vocabulary",
+  "language-learning",
+  "highlights",
+  "dictionary",
+  "macos",
+  "translation"
+ ],
+ "textHash": "8aaaa1dca8f4f3c4a873345871015d2ecb2acf31"
+}

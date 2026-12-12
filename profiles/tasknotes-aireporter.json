@@ -1,0 +1,73 @@
+{
+ "also": [
+  "tasks",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Filter TaskNotes tasks by date range, title keyword, tag, context or manual pick",
+  "Fill report templates with task placeholders",
+  "Generate reports through OpenAI- or Anthropic-compatible models",
+  "Save each report as a new note in a chosen folder",
+  "Keep API keys in Obsidian SecretStorage"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.12.2 or newer. API keys are stored in Obsidian's SecretStorage and only the secret's name is kept in plugin data; task data goes only to the configured endpoint and no telemetry is collected. Interface language and report language are set separately (English/Chinese).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "TaskNotes stores tasks but gives no way to turn a chosen set of them into a written report note.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "dc22daa9cfa14d862d6d1df6bf80b77b0ece2ad2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The TaskNotes plugin enabled. This plugin reads tasks through TaskNotes' runtime API",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "built-in presets for OpenAI, DeepSeek, Qwen, Kimi, MiniMax, and Anthropic",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI- or Anthropic-compatible model provider API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Generates AI-written report notes from selected TaskNotes tasks, using reusable templates and an OpenAI- or Anthropic-compatible model.",
+ "tags": [
+  "tasknotes",
+  "openai-compatible",
+  "llm",
+  "byok",
+  "api-key",
+  "secret-storage",
+  "deepseek",
+  "qwen"
+ ],
+ "textHash": "9f0c8585b83640cbc7571ce4e8bc5fe876e7c9a9"
+}

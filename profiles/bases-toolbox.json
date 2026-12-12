@@ -1,0 +1,83 @@
+{
+ "also": [
+  "properties",
+  "csv"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Bulk edit base results and vault properties",
+  "Find and replace property values with history",
+  "Fix property formats and type mismatches",
+  "Import and export CSV data",
+  "Manage Bases views, columns, filters, and kanban"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Runs entirely locally with no network access; live refresh is desktop-only and limited to 5,000 files per check; CSV export produces multiple files, not a ZIP.",
+ "intent": "improve",
+ "intentEvidence": "Bases Toolbox adds tools for the properties behind Obsidian Bases.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Bases provides limited tools for editing, auditing, and bulk-managing note properties across a vault.",
+ "profiledAt": "2026-12-01",
+ "provider": "Baidu",
+ "readmeHash": "fc5419d4c1471a9e33f8a02ff769c935f04571da",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Bases Toolbox can open a grid with it",
+   "plugin": "GridSense",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Reviewing its code later inspired several history refinements here",
+   "plugin": "Mass Editor",
+   "type": "inspired"
+  },
+  {
+   "evidence": "our conditional formatting instead colors whole rows by explicit rules",
+   "plugin": "Colored Bases Properties",
+   "type": "alternative"
+  },
+  {
+   "evidence": "our merge adds frontmatter awareness: list union + per-conflict picker",
+   "plugin": "Merge Notes",
+   "type": "alternative"
+  },
+  {
+   "evidence": "opens it in the Stashpad view instead of the plain editor",
+   "plugin": "Stashpad",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "GridSense",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Property and Bases management toolkit with bulk edits, vault-wide find/replace, format fixes, CSV import/export, and undo history.",
+ "tags": [
+  "find-and-replace",
+  "bulk-processing",
+  "kanban",
+  "yaml",
+  "dataview"
+ ],
+ "textHash": "4c7adfcece25e67903b36ac4c06faffffd19ade6"
+}

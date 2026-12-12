@@ -1,0 +1,71 @@
+{
+ "also": [
+  "editing",
+  "code"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Open .json and .jsonc files in a tree or source view",
+  "Edit values, keys and structure in tree mode",
+  "Preserve comments and formatting in .jsonc files",
+  "Render JSON code blocks and embedded JSON files as collapsible trees",
+  "Repair invalid JSON with a configured language model"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Registers itself as the editor for the .json extension, so it conflicts with other plugins that claim .json (JSON Viewer, JSON Collapsible, Data Files Editor); the file view is then disabled but code-block rendering keeps working. LLM repair sends nothing until Repair is pressed, and secrets in the block are replaced by placeholders first.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built for personal use, released because it might be useful to others.",
+ "primary": "json",
+ "problem": "Obsidian cannot open or edit .json files, and JSON code blocks in notes appear as plain, hard-to-read text.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "c3b69e945fc04d0c3a84b6c5d33a976422da8cd6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With the LLM Endpoint Manager plugin installed, the endpoint, its API key and the model come from there",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible LLM endpoint (LM Studio, Ollama, hosted provider)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "LLM provider API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Viewer and tree editor for .json and .jsonc files with a Tree/Source toggle that also renders JSON code blocks in notes as collapsible trees.",
+ "tags": [
+  "code-blocks",
+  "syntax-highlighting",
+  "undo",
+  "drag-and-drop",
+  "keyboard-navigation",
+  "comments",
+  "llm"
+ ],
+ "textHash": "1d68cb0520ad5d9e72cb0dc57dff744ca9ed8404"
+}

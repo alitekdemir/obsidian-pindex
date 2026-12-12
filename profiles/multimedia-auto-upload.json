@@ -1,0 +1,63 @@
+{
+ "also": [
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Upload audio and video files to PicList",
+  "Insert cloud links into notes",
+  "Intercept paste and drop events",
+  "Show upload placeholders during transfer",
+  "Fall back to local embeds on failure"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; communicates with a local PicList instance on 127.0.0.1 via Electron APIs.",
+ "intent": "improve",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to upload pasted or dropped audio and video files to an external host and insert remote links.",
+ "profiledAt": "2026-12-08",
+ "provider": "Nvidia",
+ "readmeHash": "dcf7e58e41c77845815f4bce771bf577122d9f3d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "PicList",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The event handling, placeholder replacement and webUtils.getPathForFile approach were inspired by obsidian-image-auto-upload-plugin (MIT).",
+   "plugin": "obsidian-image-auto-upload-plugin",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "PicList",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Audio and video uploader that sends pasted or dropped media files to a local PicList instance and inserts cloud links into notes.",
+ "tags": [
+  "drag-and-drop",
+  "local-first"
+ ],
+ "textHash": "8e3f8a888b4033569e2b6c8002b8fdf9c4a3897d"
+}

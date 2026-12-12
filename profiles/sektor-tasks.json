@@ -1,0 +1,61 @@
+{
+ "also": [
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Group tasks by configurable sector tags",
+  "Capture and edit tasks in one Markdown file",
+  "Run daily, weekly and monthly reviews",
+  "Plan appointments and milestones by quarter",
+  "Show iCal calendar events alongside tasks"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Setup is in a separate INSTALL.md; the optional calendars module is the only network part and stores secret iCal addresses in data.json; README says the Tasks plugin is not needed since 1.5.0 despite the manifest saying it is required.",
+ "intent": "alternative",
+ "intentEvidence": "The Tasks plugin is no longer needed since 1.5.0",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "To keep tasks as plain, readable lines in one Markdown file in Tasks emoji syntax, as a single source of truth readable with or without the plugin.",
+ "primary": "tasks",
+ "problem": "Many task plugins use their own data format, so tasks are not plain readable lines in a single Markdown file that can be edited by hand.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "04abc37caf740a92a4b93cc241eaddfeb8f1344b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The Tasks plugin is no longer needed since 1.5.0",
+   "plugin": "Tasks plugin",
+   "type": "replaces"
+  },
+  {
+   "evidence": "for Google Calendar: the calendar's settings → Secret address in iCal format",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Task board and year planner that groups tasks by configurable time-sector tags in a single Markdown file.",
+ "tags": [
+  "tasks-plugin",
+  "ics",
+  "google-calendar",
+  "time-blocking",
+  "recurring-tasks",
+  "weekly-review"
+ ],
+ "textHash": "c14f51a2337e48a6963429c415e2d65cdbf5df0b"
+}

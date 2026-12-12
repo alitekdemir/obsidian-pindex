@@ -1,0 +1,80 @@
+{
+ "also": [
+  "integrations",
+  "charts"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show live stock quotes",
+  "Insert interactive price charts",
+  "Build watchlists from note tickers",
+  "Track portfolio holdings and gains",
+  "Set price alerts"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Uses Yahoo Finance's unofficial endpoint, which may change or rate-limit; quotes may be delayed, alerts only run while Obsidian is open, and earnings dates only work for US companies filing 8-K reports. No API key or account is needed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "finance",
+ "problem": "Obsidian notes have no built-in way to see live stock prices or track holdings without leaving the note.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "009c0715013ef85fa167b2758efbd6e9979fd233",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Live stock and crypto prices from Yahoo Finance, right in your notes.",
+   "plugin": "Yahoo Finance",
+   "type": "integrates"
+  },
+  {
+   "evidence": "SEC EDGAR (efts.sec.gov, data.sec.gov): only for earnings blocks, to find the company's earnings report dates in its public filings.",
+   "plugin": "SEC EDGAR",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Nasdaq (api.nasdaq.com): for earnings blocks and earnings alerts, for the next expected earnings date.",
+   "plugin": "Nasdaq",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Yahoo Finance",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "SEC EDGAR",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Nasdaq",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Stock and crypto price tracker that shows live Yahoo Finance quotes, charts, watchlists, portfolio and alerts in notes.",
+ "tags": [
+  "dashboard",
+  "notifications",
+  "reminders",
+  "widgets",
+  "rest-api"
+ ],
+ "textHash": "3a665d7de64b887336cedb7e6d4c00a7c8ed8793"
+}

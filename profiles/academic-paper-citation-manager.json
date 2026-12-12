@@ -1,0 +1,99 @@
+{
+ "also": [
+  "ai",
+  "writing"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Search PubMed and add papers",
+  "Generate LLM summaries for references",
+  "Insert CSL citations with @ autocomplete",
+  "Build journal-style bibliographies",
+  "Search and chat with the reference library"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Graph view",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Obsidian 1.11.4+); full user guide and MCP guide are external; .docx export needs Pandoc and open-access PDF lookup needs a contact email in settings.",
+ "intent": "alternative",
+ "intentEvidence": "a Zotero / EndNote replacement inside Obsidian",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "research",
+ "problem": "Obsidian has no built-in reference library for collecting papers, summarizing them, and citing them in journal styles without an external app.",
+ "profiledAt": "2026-12-10",
+ "provider": "Google",
+ "readmeHash": "e2824084c8c299305788d8b9193be1ab5652babe",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "a Zotero / EndNote replacement inside Obsidian",
+   "plugin": "Zotero",
+   "type": "replaces"
+  },
+  {
+   "evidence": "a Zotero / EndNote replacement inside Obsidian",
+   "plugin": "EndNote",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Claude Code / Codex via MCP (desktop): let an external AI search the live library",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code / Codex via MCP (desktop): let an external AI search the live library",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "manuwright is a companion project by the same author",
+   "plugin": "manuwright",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenRouter or OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Pandoc",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code or Codex CLI",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Citation manager that stores references as Markdown notes with CSL-JSON, searches PubMed, and generates AI summaries and journal-style citations.",
+ "tags": [
+  "citations",
+  "bibtex",
+  "zotero",
+  "arxiv",
+  "semantic-search",
+  "mcp",
+  "llm",
+  "academic-writing"
+ ],
+ "textHash": "0723255954d4437fb3d9794801014f66eefb602c"
+}

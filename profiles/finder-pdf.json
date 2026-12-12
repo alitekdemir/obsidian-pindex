@@ -1,0 +1,55 @@
+{
+ "also": [
+  "integrations",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export .md and .markdown files to PDF from a Finder Quick Action",
+  "Render with the target vault's theme, snippets, plugins and PDF export settings",
+  "Save numbered copies beside the source without overwriting existing PDFs",
+  "Install, update and remove the Quick Action from the plugin settings tab",
+  "Hide Obsidian's window on cold start and keep it running in the background"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a PDF reader or Finder search tool; it adds a Finder Quick Action that exports Markdown files to PDF.",
+ "extras": "macOS only; relies on Obsidian internal desktop APIs, so future Obsidian updates should be retested. Makes no network requests and includes no telemetry. Python 3 is needed only for the optional command-line Quick Action generator.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Obsidian's PDF export only works on notes inside an open vault, so Markdown files stored elsewhere on disk cannot be rendered with the vault's theme and export settings.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "a05f8be09b1a757091c612ee73a0747c940f058d",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "macOS",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python 3",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "macOS Finder Quick Action that exports Markdown files, including ones outside the vault, to PDF with Obsidian's native renderer.",
+ "tags": [
+  "macos"
+ ],
+ "textHash": "180b3950a7f7d9cfc8c08e5c6a0d5886455717dc"
+}

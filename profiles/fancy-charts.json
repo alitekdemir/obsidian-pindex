@@ -1,0 +1,65 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert charts through a builder modal with live preview",
+  "Render eight chart types from Markdown tables",
+  "Edit existing chart blocks in the modal",
+  "Accept raw ECharts options for full control",
+  "Generate chart blocks with an AI skill"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Full block schema is documented in docs/schema.md; an optional skill teaches supported AI coding agents the block format. The README invites feature requests via issues.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author missed a modern chart plugin with self-contained blocks for visualizing data in Obsidian that also fit an AI workflow.",
+ "primary": "charts",
+ "problem": "Obsidian has no built-in charting, and chart data kept in plugin-specific formats is hard to read or edit without the plugin.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "512f3c10ccd2669a6032446eed956c145edaf5e5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "pass a raw ECharts option object for full control over every chart property",
+   "plugin": "ECharts",
+   "type": "integrates"
+  },
+  {
+   "evidence": "you can install the Fancy Charts skill and ask it to generate chart blocks for you",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Agentic AI coding tool (Claude Code, Kiro, Codex, Pi)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Renders interactive charts from fenced code blocks whose data is a plain Markdown table, with a modal builder and ECharts passthrough.",
+ "tags": [
+  "code-blocks",
+  "yaml",
+  "heatmap",
+  "ai-agents",
+  "agent-skills",
+  "claude-code"
+ ],
+ "textHash": "ca232c43d5e110bfeaf364b52458f123f02aa022"
+}

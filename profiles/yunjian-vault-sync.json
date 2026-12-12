@@ -1,0 +1,86 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files bidirectionally to S3-compatible storage",
+  "Preview sync changes before execution",
+  "Schedule automatic sync at set intervals",
+  "Resolve conflicts with local or cloud backups",
+  "Exclude directories and file types from sync"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.11.4 or higher; credentials are stored in Obsidian local secret storage and files are stored unencrypted in the bucket with original filenames.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Vault notes and attachments need bidirectional synchronization across devices through an S3-compatible bucket that preserves original filenames and contents for direct viewing in the bucket.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "ff9a6f2b35bdd67ffb38e21b6e24604644447b2a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "AWS 通常可留空 Endpoint",
+   "plugin": "AWS S3",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cloudflare R2 可填",
+   "plugin": "Cloudflare R2",
+   "type": "integrates"
+  },
+  {
+   "evidence": "MinIO 填 S3 API 地址和实际 Region",
+   "plugin": "MinIO",
+   "type": "integrates"
+  },
+  {
+   "evidence": "使用阿里云 OSS 官方 Endpoint 时",
+   "plugin": "阿里云 OSS",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "S3-compatible object storage",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "S3 Access Key ID and Secret Access Key",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Cloud storage provider account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "S3 sync tool that bidirectionally syncs vault notes and attachments to S3-compatible object storage with preview, scheduled sync, and conflict handling.",
+ "tags": [
+  "s3",
+  "two-way-sync",
+  "cloudflare",
+  "conflict-resolution",
+  "scheduling"
+ ],
+ "textHash": "03944ac9c1a9420b517096d1d23a6406bdc32717"
+}

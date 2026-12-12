@@ -1,0 +1,84 @@
+{
+ "also": [
+  "research",
+  "writing"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Create cloze and short-answer cards from selected note text",
+  "Schedule reviews with FSRS-7 by note, source or custom range",
+  "Search the vault for excerpts matching a manuscript sentence",
+  "Insert excerpts and citations next to a paragraph",
+  "Export share cards as PNG images"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a clipboard or paste utility; it builds spaced-repetition cards from excerpts and traces evidence back to sources.",
+ "extras": "Interface is in Simplified Chinese and requires Obsidian Desktop 1.15.1 or later. AI help is off by default; keys are kept in the Obsidian keychain. Review state lives in review-state.json with a .bak backup, and cards are stored as Markdown code blocks in notes.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "flashcards",
+ "problem": "Excerpts collected while reading are hard to recall later, and there is no quick way to check which stored source supports a sentence in a draft.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "9390f00b99d1db226bc34fdd7e9c1d18a5edb376",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "漫读可把文献摘录送进加工池",
+   "plugin": "漫读",
+   "type": "integrates"
+  },
+  {
+   "evidence": "研贴可把网页和聊天摘录送入加工池",
+   "plugin": "研贴",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "漫读 (macOS)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "研贴 (macOS)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Cloud AI provider (OpenAI, Anthropic, Google, DeepSeek)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Spaced-repetition study tool that turns note excerpts into cloze and short-answer cards and traces manuscript sentences back to their sources.",
+ "tags": [
+  "spaced-repetition",
+  "fsrs",
+  "cloze",
+  "citations",
+  "academic-writing",
+  "chinese",
+  "ollama"
+ ],
+ "textHash": "006e78ce41c378417233ada50175e8400a639d05"
+}

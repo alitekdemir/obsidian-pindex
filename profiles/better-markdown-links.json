@@ -1,0 +1,81 @@
+{
+ "also": [
+  "formatting"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Write angle-bracket relative links",
+  "Convert existing links in bulk",
+  "Demote embeds to plain links",
+  "Resolve links by GitHub heading anchors",
+  "Use title property as link text"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Outgoing links",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is an interactive demo vault available online or as a download; formerly named Better Markdown Links, with settings and hotkeys unchanged.",
+ "intent": "improve",
+ "intentEvidence": "Every link Obsidian generates takes it, including one picked from the [[ autocomplete.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Obsidian writes %20-encoded paths and relative paths without ./ that other editors misread, and existing links cannot be converted in bulk.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "cfb83418fd3cc7b59951b271712179fe7bd37221",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Alternative alias handling: explicit rewrite to a unique target",
+   "plugin": "Alias Linker",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative path policy: one style for all links, including Markdown",
+   "plugin": "Better Relative Wikilinks",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Broader conversion: selections/folders, angle brackets, leading ./ and automatic save-time conversion",
+   "plugin": "Link Converter",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative space handling: angle-bracketed paths; spaces preserved",
+   "plugin": "Markdown Link Space Encoder",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal for angle brackets; adds the other path and link styles, selection, folder and vault scopes",
+   "plugin": "Pointificate Links",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Broader conversion scope: a selection, note, folder or vault to one style",
+   "plugin": "Wikilinks to MDLinks",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Link formatter that writes angle-bracket relative Markdown links and converts existing links in bulk.",
+ "tags": [
+  "wikilinks",
+  "relative-paths",
+  "headings",
+  "aliases",
+  "github"
+ ],
+ "textHash": "31c2d8119894f5b7215953dc2f5141514f1dc3ae"
+}

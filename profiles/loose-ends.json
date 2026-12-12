@@ -1,0 +1,65 @@
+{
+ "also": [
+  "templating"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create notes from templates",
+  "Add unfiled tag automatically",
+  "Prompt for missing axis tags",
+  "List unfiled notes in inbox block",
+  "File notes from inbox rows"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13.1 or later; runs offline, writes only answer tags and the unfiled tag in the notes folder, and excludes the template folder.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Built to avoid sorting notes at capture time and after the author's old setup let any domain/ tag, including nested tags and typos, count as filed.",
+ "primary": "tags",
+ "problem": "Deciding folders and tags while capturing a thought interrupts writing, and notes left unsorted pile up and are never filed.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "c14d3c0091d8943cfd0b5f1bacdddd34942d8800",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Works well with Tag Along, which shows your tags as a folder tree.",
+   "plugin": "Tag Along",
+   "type": "integrates"
+  },
+  {
+   "evidence": "or with Templater or QuickAdd gets the unfiled tag too",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "or with Templater or QuickAdd gets the unfiled tag too",
+   "plugin": "QuickAdd",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Tagging workflow that lets you write notes now, marks unfiled notes with an inbox tag, and prompts for required tags later.",
+ "tags": [
+  "auto-tagging",
+  "inbox",
+  "nested-tags",
+  "templater"
+ ],
+ "textHash": "9f4dc7e6b05eb6fc5082b63a38932ee69ff2d071"
+}

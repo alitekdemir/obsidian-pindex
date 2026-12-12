@@ -1,0 +1,60 @@
+{
+ "also": [
+  "pdf",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Highlight PDF text in five colors",
+  "Collect quotes into a Markdown note beside the PDF",
+  "Group quotes into sections and subsections with tags",
+  "Link each quote to its PDF page",
+  "Translate selected words or phrases with Google"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Automatic word translation is enabled on first install and sends the selected text to translate.googleapis.com; it can be turned off in settings. Highlight positions and text are stored as JSON files in Sistema/Marcações de PDF/Dados inside the vault, which must be synced along with the PDF and note to read marks on another device. Scanned PDFs need a text layer such as OCR.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "Passages marked in a PDF stay inside the file, with no collected, ordered note of the quotes where comments can be written.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "bb32551ddb8d46be219e01296d2a13ca59b84c36",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Ao tocar em Traduzir, o plugin consulta o Google com o texto da seleção",
+   "plugin": "Google Translate",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Google Translate",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "PDF highlighter that marks passages in five colors and builds a linked, sectioned Markdown note of the quotes beside each PDF.",
+ "tags": [
+  "pdf-annotation",
+  "highlights",
+  "annotations",
+  "translation",
+  "google-translate"
+ ],
+ "textHash": "9f12f7ab91d1db6419000bc89bebd9a582e0b5b1"
+}

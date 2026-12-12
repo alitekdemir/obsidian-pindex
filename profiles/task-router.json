@@ -1,0 +1,67 @@
+{
+ "also": [
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Move tagged tasks to target note",
+  "Leave link stub in source note",
+  "Add backlink and block id to moved task",
+  "Preview and log moves",
+  "Undo last move"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Starts in preview mode with nothing moving until it is switched off; runs locally on desktop and mobile; developer details are in AGENTS.md, docs/spec.md and docs/architecture.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Author needed tasks created in meeting notes to move to a specific note that collects them.",
+ "primary": "tasks",
+ "problem": "Tasks written in meeting notes belong in a specific collecting note, but Obsidian does not move them there automatically.",
+ "profiledAt": "2026-12-08",
+ "provider": "Google",
+ "readmeHash": "287b5612b687edea3ac4647853364a6c5bbb2fcd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Works on desktop and mobile, and with the Tasks plugin (it isn't needed).",
+   "plugin": "Tasks plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "gets a created date if it has none (Tasks emoji ➕ or Dataview [created:: ])",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Tasks plugin",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Task router that moves tagged tasks to a target note under a Tasks heading, leaving a link stub and a backlink.",
+ "tags": [
+  "tasks-plugin",
+  "dataview",
+  "checkboxes",
+  "block-references",
+  "backlinks",
+  "local-first"
+ ],
+ "textHash": "322d6942e8c257f9b8bfff92352993ec3defc6f5"
+}

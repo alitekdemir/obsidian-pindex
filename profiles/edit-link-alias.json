@@ -1,0 +1,78 @@
+{
+ "also": [
+  "editing",
+  "properties"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Edit a link's display text in a pop-up",
+  "Edit target URL and alias together in one two-field pop-up",
+  "Suggest notes and headings for internal link targets",
+  "Alt + click a link to open the editor in any view",
+  "Edit links in frontmatter properties and in Bases"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not only the alias: it also edits a link's target URL, and covers external links and links in properties.",
+ "extras": "Documentation is a separate demo vault that ships with each release and can be opened with a command on desktop; beta versions install through BRAT.",
+ "intent": "alternative",
+ "intentEvidence": "Same goal, different UI: a pop-up for the alias and the target",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Changing what a link says means hand-editing raw link text to find the | or the brackets, and Reading view offers no way to do it without switching modes.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "86cbb713de3afc27a76c068cc537ce544e54074f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same goal, different UI: a pop-up for the alias and the target",
+   "plugin": "Better Link Clicker",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal: pop-up link editing; opens on Alt + click, so plain click still navigates",
+   "plugin": "Better Links",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Covers part of it: link editing only, for every link kind",
+   "plugin": "F2 Quick Rename",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal, different UI: a pop-up instead of selecting raw text",
+   "plugin": "MM Clean Links",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Covers part of it: also wikilinks, properties and Reading view",
+   "plugin": "Smart Links and Tags",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Pop-up editor for a link's display text and target, covering wikilinks, Markdown links, external links and links in properties.",
+ "tags": [
+  "wikilinks",
+  "external-links",
+  "command-palette"
+ ],
+ "textHash": "f798e2d5530827242b619117ab3032b76719c5e6"
+}

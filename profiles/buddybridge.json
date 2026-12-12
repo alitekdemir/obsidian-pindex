@@ -1,0 +1,79 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with a local CodeBuddy CLI in a sidebar panel",
+  "Stream replies with collapsible thinking blocks and tool-call cards",
+  "Inject the current note path and optional vault path as context",
+  "Keep multiple conversations and restore them after restart",
+  "Auto-detect CodeBuddy and Node.js paths on Windows and macOS"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Windows and macOS; Linux untested) and requires Obsidian 1.7.2+. README is bilingual English/Chinese. A one-click authorization button writes the vault path into ~/.codebuddy/settings.json, and settings plus chat history can be exported and imported as versioned JSON.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to chat with a local CodeBuddy CLI assistant, so getting vault-aware AI help means leaving the app.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "27f36ae94fc2c56279a82ff532540009eadcdf90",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect Obsidian to the local WorkBuddy / CodeBuddy CLI",
+   "plugin": "WorkBuddy",
+   "type": "integrates"
+  },
+  {
+   "evidence": "BuddyBridge needs a CodeBuddy CLI that can sign in independently.",
+   "plugin": "CodeBuddy CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "CodeBuddy CLI (@tencent-ai/codebuddy-code)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Tencent Cloud account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "WorkBuddy desktop",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Side-panel AI chat that drives a locally installed WorkBuddy/CodeBuddy CLI, with streaming replies, tool-call cards and saved conversations.",
+ "tags": [
+  "ai-chat",
+  "cli",
+  "llm",
+  "tool-calling",
+  "local-first"
+ ],
+ "textHash": "7bd33bd33122118f9d1700ad7b972721a385726a"
+}

@@ -1,0 +1,74 @@
+{
+ "also": [
+  "integrations",
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with Gemini in a sidebar",
+  "Read and edit vault files",
+  "Create and reorganize notes and Canvas boards",
+  "Snapshot and rollback file changes per turn",
+  "Attach active file, selection, and images as context"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; spawns the local agy binary, sends prompts and referenced files to Google Gemini, and can modify vault files directly in Edit and Auto modes.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to chat with Gemini in a sidebar and have it read or edit vault files without manual API key setup.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "a2cdb5df347fc93f8ffe70bffbc94009ea1135a5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "powered by your local Antigravity CLI (agy)",
+   "plugin": "Antigravity CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Prompts, selected text, and referenced vault files are sent to Google Gemini services",
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Antigravity CLI (agy)",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Google Gemini",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Gemini sidebar chat agent that reads and edits Markdown, Canvas, and binary files in the vault via the local Antigravity CLI.",
+ "tags": [
+  "antigravity",
+  "gemini",
+  "ai-chat",
+  "ai-agents",
+  "cli",
+  "llm"
+ ],
+ "textHash": "3fcd9e697b2287b3e38450bb085dde87fd5e3d50"
+}

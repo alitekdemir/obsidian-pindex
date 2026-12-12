@@ -1,0 +1,66 @@
+{
+ "also": [
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Embed paperless-ngx PDFs inline",
+  "Insert documents via search modal",
+  "Open .paperless files in full pane",
+  "Cache PDFs locally for offline reading",
+  "Synchronize stub filenames with server titles"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Full documentation is linked externally; rendering relies on Obsidian's undocumented embedRegistry and the API token is stored in Obsidian's keychain on each device.",
+ "intent": "improve",
+ "intentEvidence": "using Obsidian's own PDF viewer (scrollable, zoomable, no bundled renderer)",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Built to embed documents with an API token instead of public share links that expose tax records, contracts, or medical paperwork to anyone with the URL.",
+ "primary": "integrations",
+ "problem": "Paperless-ngx public share links expose documents to anyone with the URL and leave the link in plain text in the note and vault git history.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "3d2bb5d5d78e3b50b6aa3fb04d95ee42d1a40b64",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Embed documents from your paperless-ngx instance directly in your notes",
+   "plugin": "paperless-ngx",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "paperless-ngx",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "paperless-ngx API token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Paperless Storage embeds PDFs from a paperless-ngx instance in notes via .paperless stub files fetched with an API token.",
+ "tags": [
+  "embeds",
+  "api-key",
+  "offline",
+  "privacy",
+  "rest-api"
+ ],
+ "textHash": "5d2ad787b082615748453d39c78238e77a321719"
+}

@@ -1,0 +1,63 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Download approved documents",
+  "Check library permissions",
+  "Verify local document fingerprint",
+  "Sync changed files"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Interface is in Simplified Chinese; no server is bundled, HTTP use is warned against because it does not encrypt credentials, and downloaded files remain after access is lost.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Approved enterprise documents are not available offline in Obsidian, and local copies cannot be checked against the server's approved version.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "51deaaeb8f15e0490816c357c2dd4fcc17e829cc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The independently implemented client uses the SimpleSync server protocol.",
+   "plugin": "SimpleSync",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Compatible knowledge-base server",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Knowledge-base server account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Enterprise knowledge base sync client that downloads approved documents for offline use and verifies local copies against the server.",
+ "tags": [
+  "one-way-sync",
+  "offline",
+  "chinese"
+ ],
+ "textHash": "72e654a881026cdf6c4e7b2e6d1eafe3121882d0"
+}

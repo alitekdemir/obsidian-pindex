@@ -1,0 +1,85 @@
+{
+ "also": [
+  "dates",
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Capture one-line entries into today's daily note",
+  "Auto-link mentions of people, companies and topics",
+  "Add tasks with parsed due dates",
+  "Triage an inbox note into dated entries",
+  "Build people dossiers from vault mentions"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Backlinks",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a backlink viewer or graph tool; it inserts links into notes as you capture text.",
+ "extras": "Ships as a Python CLI, an MCP server and an Obsidian plugin sharing the same linking rules; the tool itself makes no network calls and needs no account.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Capturing a quick thought into Obsidian means opening the app, finding the right note and typing link brackets by hand.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "0e43216489cc9acef3932018d14369e0ee47bbd8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If you use Periodic Notes, its daily settings win over the core plugin's, as they do in Obsidian.",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Tasks are copied without their checkbox, so they don't show up twice in the Tasks plugin.",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A date phrase in it becomes a Tasks due date (or Dataview [due:: ], see configuration)",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "an MCP server so Claude can file notes and research people for you",
+   "plugin": "Claude",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Command-line and Obsidian capture tool that files one-line entries into daily notes with links to existing people, company and topic notes.",
+ "tags": [
+  "auto-linking",
+  "wikilinks",
+  "daily-notes",
+  "cli",
+  "mcp",
+  "claude"
+ ],
+ "textHash": "73013a0a27b294ed6d4bbf7afae200f15432e896"
+}

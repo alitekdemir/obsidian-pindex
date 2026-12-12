@@ -1,0 +1,72 @@
+{
+ "also": [
+  "tables"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add Auto row height to Bases table views",
+  "Toggle Auto row height from a command or hotkey",
+  "Limit column wrapping to 1, 2, 3 or 5 lines",
+  "Resize rows when late content such as images renders",
+  "Cap rows for large tables with maxRows"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Settings are saved per view as rowHeight: auto and cellLines, which Obsidian reads as Short and ignores without the plugin, so bases stay valid. A demo vault ships with each release and can be opened with a desktop-only command.",
+ "intent": "improve",
+ "intentEvidence": "this plugin keeps the core table view, its editing and its keyboard model",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Bases tables give every row a single fixed height, so Short cuts long values off mid-sentence and Tall wastes space on short rows.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "3cdff1bb14e07f6d7afab4d0c6aa3c14139b11fc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same goal as, for a different view: card views only; this plugin sizes table rows",
+   "plugin": "Bases Card Wrap",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal as: it wraps within the fixed Medium, Tall or Extra tall height, so every row stays the same height",
+   "plugin": "Bases Wrap Text",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal as: a replacement view; this plugin keeps the core table view",
+   "plugin": "Extended Base",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Covers part of: its row height comes with a whole workspace restyle",
+   "plugin": "Nebula Focus",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Adds an Auto row height option to Bases table views so each row grows to fit its tallest cell and long text wraps.",
+ "tags": [
+  "keyboard-navigation"
+ ],
+ "textHash": "989eed78ced88a3dd70e57e8e48fa7c27fb89d58"
+}

@@ -1,0 +1,84 @@
+{
+ "also": [
+  "collaboration",
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes and attachments across devices",
+  "Share notes and folders with contacts for live editing or read-only access",
+  "Merge concurrent edits letter by letter with CRDTs, offline too",
+  "Browse note history, a trash and a Time Machine restore view",
+  "Back up the vault to a self-hosted restic repository on a schedule"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a graph or network-visualization tool; it syncs vault files and shares notes between people.",
+ "extras": "README warns the plugin is still being tested and that critical bugs cannot be ruled out, so a manual vault backup is mandatory. Code and security audits were done by AI, not a human security expert. Server and backup setup details are in docs/SERVER.md and docs/BACKUP.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian's built-in sync and sharing do not merge simultaneous edits from several devices and people, so users end up with conflict copies or overwritten text.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "026da3c62e099642b2ffda80ce513acb70941e41",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "hands it to restic, which encrypts it again into a repository",
+   "plugin": "restic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "through rclone Google Drive, OneDrive, Dropbox, Nextcloud and most others",
+   "plugin": "rclone",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Docker",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Mycel sync server",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Mycel server account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Mycel backup server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Self-hosted, end-to-end encrypted sync and live collaboration plugin that merges note edits with CRDTs and adds version history and backups.",
+ "tags": [
+  "crdt",
+  "end-to-end-encryption",
+  "self-hosted",
+  "docker",
+  "version-history",
+  "conflict-resolution"
+ ],
+ "textHash": "456f290f492850d53d1631feb5e32110ee4c5e99"
+}

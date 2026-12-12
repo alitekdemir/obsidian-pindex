@@ -1,0 +1,55 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [
+  "self-hosters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Encrypt vault archives end-to-end with a shared password",
+  "Upload resumable chunked snapshots to a self-hosted Go server",
+  "Throttle upload bandwidth with configurable client-side pacing",
+  "Prune old snapshots beyond a retention limit",
+  "Exclude the plugin's own password files and noise files from archives"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (isDesktopOnly). The shared password is stored in the plugin's data.json inside the vault, though that file is excluded from backups. Server binaries are distributed via GitHub Releases; MIT licensed, no telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "backup",
+ "problem": "Obsidian has no built-in way to send encrypted, resumable whole-vault backups to a server you control.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "9ffe5df6c1bc70c858038d1ec9c31eb93aadf40e",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Self-hosted Go backup server",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Desktop-only plugin that encrypts vault archives and uploads resumable, rate-limited snapshots to a self-hosted Go server.",
+ "tags": [
+  "end-to-end-encryption",
+  "self-hosted",
+  "encryption",
+  "password-protection",
+  "local-server"
+ ],
+ "textHash": "bfa2272f81ea90b131c954cc9c4c2162af8b274f"
+}

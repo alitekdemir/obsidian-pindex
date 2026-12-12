@@ -1,0 +1,64 @@
+{
+ "also": [
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Copy Markdown links to marked table rows",
+  "Open notes at marked rows",
+  "List marked rows in the current note",
+  "Search vault notes for marked rows (Pro)",
+  "Remove unused row anchors (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free core features; Pro needs GitHub Sponsors ($29 once or $9/month) for vault search, reading-view row links, and anchor cleanup. The parser excludes tables without outer pipes, HTML tables, and generated tables; copied links require the same vault name and file path.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Obsidian lacks a precise way to link to and reopen a specific data row in a Markdown table.",
+ "profiledAt": "2026-12-07",
+ "provider": "Baidu",
+ "readmeHash": "e3dc9383fce30c2e2c04e0a4edca489156787355",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sign in uses the GitHub device flow.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Markdown table row linker that inserts anchor comments, copies row links, and opens notes at the marked row.",
+ "tags": [
+  "obsidian-uri",
+  "wikilinks",
+  "clipboard"
+ ],
+ "textHash": "bd4525a775c561fb57129b3728bc070c5d147510"
+}

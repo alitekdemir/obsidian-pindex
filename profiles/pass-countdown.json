@@ -1,0 +1,68 @@
+{
+ "also": [
+  "calendar",
+  "bases"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Track remaining uses on multi-use passes",
+  "Show time left before each pass expires",
+  "Calculate latest start time for the next pass",
+  "Send in-app and .ics calendar reminders",
+  "Render pass countdown in notes and Bases views"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a password manager; 'pass' means a prepaid multi-use ticket or bundle.",
+ "extras": "One pass type per vault; free and MIT-licensed; makes no network requests.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "Started to track a Japanese mobile data bundle with 52 seven-day uses expiring on a set date, then generalized to any similar prepaid pass.",
+ "primary": "dates",
+ "problem": "Obsidian has no built-in way to track remaining uses, expiry deadlines, and pacing for prepaid multi-use passes like gym visits or data bundles.",
+ "profiledAt": "2026-12-12",
+ "provider": "Nvidia",
+ "readmeHash": "c5583a033091d4dcafc7b3c32024a8ad68c6ca95",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the data.json of the older tracker it grew out of (povo-7day-tracker), if that exists",
+   "plugin": "povo-7day-tracker",
+   "type": "inspired"
+  },
+  {
+   "evidence": "alerts before it ends (12 h, 1 h and at the end by default) for Apple Calendar, Google Calendar or Outlook.",
+   "plugin": "Apple Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Copy the folder into ~/.claude/skills/ for Claude Code or ~/.codex/skills/ for Codex.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Pass tracker that counts down multi-use passes with deadlines, showing uses left, time remaining, latest start times, and reminders.",
+ "tags": [
+  "ics",
+  "japanese",
+  "reminders",
+  "local-first",
+  "offline",
+  "currency",
+  "yaml"
+ ],
+ "textHash": "d341f969886cadb4a85bc9911f515d52822c62a6"
+}

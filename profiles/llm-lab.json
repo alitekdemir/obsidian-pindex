@@ -1,0 +1,62 @@
+{
+ "also": [
+  "developers"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Record local LLM calls to JSONL traces",
+  "Rate recorded calls as good or poor",
+  "Mask tokens and personal data patterns",
+  "Exclude folders and features from recording",
+  "Pause, rotate, and delete recordings"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an LLM client; it only records calls made by other plugins and never calls a model itself.",
+ "extras": "Records nothing without a calling sibling plugin; masking is pattern-only and does not remove names or addresses, and trace files in the vault plugin folder follow the user's existing sync and backup setup.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Built to record local LLM calls so good answers can be rated and turned into evaluation or fine-tuning material.",
+ "primary": "ai",
+ "problem": "Plugins that call local LLMs keep no record of how those calls perform, so good answers cannot be rated or reused for evaluation or fine-tuning.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "a9d2c4b709f14b292a99b66f16a0fb4a438baf0b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The first consumer is vault-rag.",
+   "plugin": "vault-rag",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "vault-rag",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Recorder that logs local LLM calls made by other plugins to JSONL traces inside the vault for rating.",
+ "tags": [
+  "llm",
+  "local-llm",
+  "activity-log",
+  "privacy",
+  "redaction",
+  "cli"
+ ],
+ "textHash": "4c03c3340559c6c7bba476012c42c74fb6b8895f"
+}

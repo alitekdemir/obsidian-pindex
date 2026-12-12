@@ -1,0 +1,58 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Scan .base files for the old property key",
+  "Preview each change as a diff",
+  "Apply checked files with restore copies",
+  "Save and load named rename maps (Pro)",
+  "Restore prior changes from a journal (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a note frontmatter editor; it only rewrites property references inside .base files and leaves note properties unchanged.",
+ "extras": "Freemium: the free version handles one key pair with no file limit; Pro ($29 lifetime or $9/mo via GitHub Sponsors) adds named rename maps and a change journal with guarded restore. Rewriting uses Obsidian's YAML writer, so YAML comments and original layout are not kept (only the restore copy preserves them). Reads .base files only, not Base code blocks in Markdown. Requires Obsidian 1.13.4+. Not tested on mobile or tablet, very large vaults, or with sync services; sends no data until GitHub sign-in and has no telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Renaming a property leaves stale references in .base files, and Obsidian does not notify plugins of the rename, so the fixes must be made by hand.",
+ "profiledAt": "2026-12-07",
+ "provider": "Baidu",
+ "readmeHash": "99c14f75f238783e4e9496ea581300715a6668dc",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Command-driven tool that rewrites property references in .base files after a property rename, with diff preview and restore copies.",
+ "tags": [
+  "find-and-replace",
+  "rename",
+  "yaml",
+  "batch-processing",
+  "diff"
+ ],
+ "textHash": "f7bd042320ccfd567e62b7f185c41f86957aa275"
+}

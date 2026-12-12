@@ -1,0 +1,52 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Set line width per note, per device and globally",
+  "Choose widths in pixels, percent of the pane or rem",
+  "Scale widths per device for phone and desktop",
+  "Recompute theme variables derived from --line-width",
+  "Apply widths to editor, reading view and PDF export"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Themes and CSS snippets"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not text wrapping or line-break formatting; it only sets the width of the editor text column.",
+ "extras": "Not yet in the community plugin catalog, so it must be installed manually from release files. Requires Obsidian 1.13.1 or newer for the declarative settings API. No network requests, telemetry or accounts; per-device values are kept in local storage and are not synced.",
+ "intent": "improve",
+ "intentEvidence": "Obsidian ships a single \"Readable line length\" toggle; themes such as Minimal hard-code their own width.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "appearance",
+ "problem": "Obsidian offers only a single readable-line-length toggle and themes hard-code their own width, so a note cannot carry its own width or differ between phone and desktop.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "54e7ca83140a8dee2b7e6d485af53c7fa65af2d0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "recomputes the variables Minimal and other themes derive from --line-width",
+   "plugin": "Minimal",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Panel and slider that set the editor and reading-view line width per note, per device and globally, in px, percent or rem.",
+ "tags": [
+  "typography",
+  "readability"
+ ],
+ "textHash": "5ce796e03dbd26b3d1b6141dcffde41cf884c5b4"
+}

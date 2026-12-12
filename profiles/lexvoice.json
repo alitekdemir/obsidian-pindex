@@ -1,0 +1,83 @@
+{
+ "also": [
+  "ai",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Record microphone and system audio",
+  "Transcribe live or after the meeting",
+  "Generate notes from templates with a mind-map overview",
+  "Extract people, todos, learning cards and hotwords into Markdown",
+  "Export HTML reports, PDF reports and email drafts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Closed-source proprietary license since 2.2.0; no ads, analytics or plugin server, and recordings and notes stay in the vault. Detailed instructions live in an external user manual and PRIVACY.md. Requires Obsidian 1.10.0 or later; system audio, streaming live transcription and PDF reports are desktop-only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Recording a meeting and turning it into structured notes means juggling a separate recorder, a transcription service and a note app.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "41d9797a6d770f65b92f335b421b0268c143a5e9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The HTML slide-deck feature in earlier versions was inspired by alchaincyf/huashu-design",
+   "plugin": "alchaincyf/huashu-design",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Speech-to-text service, cloud API or local",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key for your transcription and AI services",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "AI service such as Ollama, LM Studio or a cloud provider",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Virtual audio device for system audio on macOS or Linux",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Account with a model provider",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Meeting recorder that captures audio in Obsidian, transcribes it live or afterwards, and turns it into AI-organized notes with a mind-map overview.",
+ "tags": [
+  "transcription",
+  "speech-to-text",
+  "meeting-notes",
+  "summarization",
+  "byok",
+  "deepseek"
+ ],
+ "textHash": "b8645fb052b719efbab23b294c56698c0871e9dc"
+}

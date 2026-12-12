@@ -1,0 +1,73 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Find notes by meaning",
+  "Index selected folders",
+  "Store index outside vault",
+  "Search selected text",
+  "Show related notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Windows, macOS, Linux); index and models live outside the vault and are never synced between devices.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Keyword search cannot surface notes that match a query by meaning rather than by exact words.",
+ "profiledAt": "2026-12-08",
+ "provider": "Nvidia",
+ "readmeHash": "26b7d77cd1149cf89f1d2432f2b6574b6a8be8e9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "For the Ollama provider: Ollama installed and running.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For the OpenAI-compatible provider: an API endpoint and, usually, an API key.",
+   "plugin": "OpenAI-compatible API",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Semantic search plugin that finds notes and paragraphs by meaning using a local embedding model and stores its index outside the vault.",
+ "tags": [
+  "embeddings",
+  "local-llm",
+  "ollama",
+  "openai",
+  "hugging-face",
+  "japanese",
+  "local-first"
+ ],
+ "textHash": "ebc4ec7cfced507f23f8dbaef89a3ac03ff90f98"
+}

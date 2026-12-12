@@ -1,0 +1,71 @@
+{
+ "also": [
+  "languages"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Build sentence-timed lessons from scripts or recordings",
+  "Align sentences to audio on a waveform",
+  "Practice dictation with word-level correction",
+  "Transcribe spoken answers with local Whisper",
+  "Ask streaming questions to a learning assistant"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a note-taking plugin; it does not write to notes and stores lessons in a separate folder.",
+ "extras": "Developer documentation is in separate files (docs/DEVELOPING.md, AGENTS.md, Pilot trial guide); deleting a lesson is irreversible and simultaneous practice on two devices may overwrite progress.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian offers no built-in way to turn English scripts or recordings into sentence-timed lessons for intensive listening and dictation practice.",
+ "profiledAt": "2026-12-10",
+ "provider": "Meta",
+ "readmeHash": "7674854b3e1ed3d04c1349d2062950f62ba1fe17",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "默认是 DeepSeek，也可以换成任意 OpenAI 兼容服务",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Whisper 和 Kokoro 可以现在下载",
+   "plugin": "Whisper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Whisper 和 Kokoro 可以现在下载",
+   "plugin": "Kokoro",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "DeepSeek or OpenAI-compatible API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "English-learning app that builds sentence-timed audio lessons from scripts or recordings and practices them with dictation and word-level correction.",
+ "tags": [
+  "english",
+  "language-learning",
+  "whisper",
+  "deepseek",
+  "openai-compatible",
+  "speech-to-text",
+  "text-to-speech"
+ ],
+ "textHash": "ad98a485789cfe17ff38c4a37bc7bb14dcd9f445"
+}

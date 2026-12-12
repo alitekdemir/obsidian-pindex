@@ -1,0 +1,63 @@
+{
+ "also": [
+  "appearance",
+  "syntax"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Applies built-in or custom color themes to code blocks",
+  "Adds headers with filenames, language names and icons",
+  "Highlights lines and text with named colors",
+  "Folds code blocks and groups consecutive blocks into tabs",
+  "Renders terminal prompts and parses raw CLI output"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Custom SVGs and custom PrismJS language rules are configured through JSON files placed in the plugin folder; grouped code blocks are ungrouped when printing to PDF.",
+ "intent": "improve",
+ "intentEvidence": "The syntax highlighting wasn't the same in editing and reading mode, because Obsidian uses two different engines.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "code",
+ "problem": "Code blocks in Obsidian look different in editing and reading mode and give little control over their appearance, headers, line numbers or folding.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "ac5d95c4d0531744ff6f99e43fb5c71169754591",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin also works with Admonitions in editing mode and reading mode as well.",
+   "plugin": "Admonition",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The Plugin is compatible with Admonition and Execute Code plugins.",
+   "plugin": "Execute Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Plugin that restyles code blocks in editing and reading mode with themes, headers, line numbers, folding and highlighting.",
+ "tags": [
+  "code-blocks",
+  "syntax-highlighting",
+  "color-coding",
+  "folding",
+  "terminal"
+ ],
+ "textHash": "74c1b234b4ae90cb2d870ab1d159789fca76fa19"
+}

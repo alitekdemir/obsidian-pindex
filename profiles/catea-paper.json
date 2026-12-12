@@ -1,0 +1,89 @@
+{
+ "also": [
+  "appearance",
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Run a sidebar AI agent over vault files",
+  "Search, draft, edit, and organize notes in multi-step workflows",
+  "Carry project context through local memory, personas, and Skills",
+  "Connect external tools through MCP servers",
+  "Write a daily diary in a persona's voice"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only: requires Obsidian 1.8.0 or newer, mobile is not supported. Hosted Pro subscriptions are not currently offered in the plugin UI, so BYOK is the working path. The daily diary and Catea Lite local inference features are in the working source and not yet in a published release. GPL-3.0, no telemetry; Bash is disabled by default, and an optional static GitHub star prompt can be turned off. Older versions created full-vault copies under .catea/snapshots; current code removes that directory on startup.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "The author states the ambition to make Obsidian the world's most elegant workspace, a calmer place to think with an agent to move ideas forward.",
+ "primary": "ai",
+ "problem": "Obsidian has no built-in agent that can carry out multi-step work across vault files, and its default editor offers no calmer, paper-like writing surface.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "b313fa0b37b5c5e3b0704d5ab9c966229ec16e9d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Built on open-source work including CatUI, ANNO, and Tabler Icons.",
+   "plugin": "CatUI",
+   "type": "extends"
+  },
+  {
+   "evidence": "Built on open-source work including CatUI, ANNO, and Tabler Icons.",
+   "plugin": "ANNO",
+   "type": "extends"
+  },
+  {
+   "evidence": "Built on open-source work including CatUI, ANNO, and Tabler Icons.",
+   "plugin": "Tabler Icons",
+   "type": "extends"
+  },
+  {
+   "evidence": "Web search and page reading use Exa, Jina, or DuckDuckGo.",
+   "plugin": "Exa",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Web search and page reading use Exa, Jina, or DuckDuckGo.",
+   "plugin": "Jina",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Web search and page reading use Exa, Jina, or DuckDuckGo.",
+   "plugin": "DuckDuckGo",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI- or Anthropic-compatible model API key or OpenRouter configuration",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Agent plugin that adds a paper-style editor and a sidebar AI agent for researching, drafting, and editing vault notes.",
+ "tags": [
+  "ai-agents",
+  "agent-skills",
+  "mcp",
+  "byok",
+  "local-llm",
+  "journaling"
+ ],
+ "textHash": "c55837ed5bdcd606b9988eeb399f78cc927ad809"
+}

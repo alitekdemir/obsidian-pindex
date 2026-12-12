@@ -1,0 +1,90 @@
+{
+ "also": [
+  "flashcards",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate Anki notes from a whole note or a highlighted selection",
+  "Review and tick the generated cards to keep",
+  "Export selected cards to a chosen Anki deck via AnkiConnect",
+  "Choose which Anki note types and AI models may be used",
+  "Tag new cards and suggest a deck from the note's folder"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only. API keys are stored in Obsidian's Keychain per computer and do not sync. AI usage is billed by the provider separately from a ChatGPT or Claude chat subscription. Detailed guides for providers, note types, decks and tags live outside the README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted to retain what they read and watch and to add spaced repetition to their existing Obsidian vaults without changing how they write notes.",
+ "primary": "integrations",
+ "problem": "Getting notes into Anki usually means rewriting them as question-and-answer pairs, and the author found existing Obsidian-to-Anki plugins not automated enough.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "ce79c8cd70c159f3e7852402732c7a866ade4235",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Anki, installed on your computer and open while you use the plugin.",
+   "plugin": "Anki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AnkiConnect, an Anki add-on that lets Obsidian talk to Anki.",
+   "plugin": "AnkiConnect",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Turn your Obsidian notes into Anki flashcards with AI (OpenAI or Claude).",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Under AI providers, choose OpenAI or Claude, paste your API key and click Save key.",
+   "plugin": "Claude",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Anki",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "AnkiConnect",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI or Claude API key",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "OpenAI or Claude API usage",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "AI-assisted flashcard generator that turns a note or a text selection into Anki cards for review and export through AnkiConnect.",
+ "tags": [
+  "anki",
+  "spaced-repetition",
+  "openai",
+  "claude",
+  "byok"
+ ],
+ "textHash": "15aa463a8414957b8d9fc7220d638e40740deb8b"
+}

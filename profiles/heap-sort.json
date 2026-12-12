@@ -1,0 +1,61 @@
+{
+ "also": [
+  "folders"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Move attachments into folders mirroring linking notes",
+  "Preview and edit planned file moves",
+  "Sort newly linked attachments automatically",
+  "Undo last sort",
+  "Restore deleted or earlier files from git history"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a sorting algorithm; it sorts attachment files into folders by the notes that link them.",
+ "extras": "History is desktop-only, skips files over 100 MB by default, and its first snapshot reads the whole vault, which can download cloud-streamed files; no network calls or telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "attachments",
+ "problem": "Attachments pile up in one folder with no structure matching the notes that use them.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "927f16822071c1ec9616f4a4f868667befa9708c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Turn on Keep history to save versions of the vault with git:",
+   "plugin": "git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Attachment organizer that moves files into folders mirroring the notes that link them, with a preview plan and links updated on move.",
+ "tags": [
+  "folder-structure",
+  "drag-and-drop",
+  "embeds",
+  "version-history",
+  "undo"
+ ],
+ "textHash": "26816eedf48cbb37dc5c2c6c9b4cb1b4c994948f"
+}

@@ -1,0 +1,79 @@
+{
+ "also": [
+  "utilities",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Runs focus, short-break and long-break sessions with animated day-to-night themes",
+  "Links a session to a Tasks-plugin task and adds pomodoro counts and focus time to its line",
+  "Writes a daily log of sessions in Dataview fields",
+  "Tracks a daily focus goal in the status bar or timer panel",
+  "Plays lofi YouTube links from the timer panel"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Version 0.7.4 is marked beta. The pomodoro count and focus-time features edit task files and are also beta. Lofi music is desktop-only and is the only network use; logs, timers and sounds stay local.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Focus sessions are awkward to time against tasks and to record, since nothing in the vault tracks them or keeps a log for review.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "00d8b35c6ead2d4fb7d4da8918bc289fe383cb46",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the task picker reads its format",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "reads the daily log; the Log tables buttons give code for it",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "YouTube",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Pomodoro timer with animated day-to-night themes that links sessions to Tasks-plugin tasks and writes a Dataview-readable daily log.",
+ "tags": [
+  "pomodoro",
+  "timer",
+  "time-tracking",
+  "tasks-plugin",
+  "dataview",
+  "focus-mode",
+  "youtube"
+ ],
+ "textHash": "bd6b09f03a3a089eb80de8ad2c441345b314af73"
+}

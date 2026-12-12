@@ -1,0 +1,72 @@
+{
+ "also": [
+  "calendar",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Log habits from a dashboard or an embedded note logger",
+  "Define build, avoidance and metric habits with targets and categories",
+  "Review streaks, consistency and volume in analytics reports",
+  "Import activity from HTTP APIs and companion health data",
+  "Sync habit logs between desktop and Android over local Wi-Fi"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Optional API integrations contact only the services you configure; no hosted backend or telemetry. Peer sync uses encrypted RPC but has not undergone an independent cryptographic assessment, and the host is desktop-only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Obsidian has no built-in way to log daily habit entries, set targets and review streaks and consistency over time.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "03978f6ecc87a7fb30f03a68eb052ac8d438a376",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Export a staging file from Temperance Companion into your vault folder, then run Import companion data",
+   "plugin": "Temperance Companion",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the optional Monkeytype ApeKey and peer-sync pairing secrets use Obsidian Secret Storage",
+   "plugin": "Monkeytype",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Temperance Companion",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Credentials for automated API endpoints",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Habit tracker that stores daily entries in Markdown notes and adds a dashboard, calendar, analytics, API imports and local device sync.",
+ "tags": [
+  "habit-tracking",
+  "streaks",
+  "dashboard",
+  "heatmap",
+  "android"
+ ],
+ "textHash": "aa5f38400bf7d945255a71e0c81a472bfed27c46"
+}

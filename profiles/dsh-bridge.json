@@ -1,0 +1,63 @@
+{
+ "also": [
+  "integrations",
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with a local DSH agent in a sidebar",
+  "Apply inline edits after a word-level diff preview",
+  "Show tool-call cards, approvals and questions in the panel",
+  "Insert vault files and folders into prompts with @mentions",
+  "Find DSH's port and reconnect automatically"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Slash commands"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a sync or proxy tool; it is a chat client that needs a locally running DSH instance to talk to.",
+ "extras": "Desktop only (Obsidian 1.7.2+); reads the DSH signing secret from ~/.dsh/.credentials.yaml outside the vault, read-only, to authenticate. dsh web mode is not separately end-to-end tested. UI strings can be overridden with a JSON file at the vault root.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted a native client that speaks DSH's own RPC and event stream and renders everything with Obsidian's own UI, instead of wrapping a web UI or shelling out to a CLI.",
+ "primary": "ai",
+ "problem": "Bridging Obsidian to a local agent usually means wrapping a web UI or shelling out to a CLI, which loses Obsidian's own UI and puts approvals in another window.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "892119495bfa31bae8be31d856b8e21cb1b0f725",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Embed your locally running DeepSeek Harness (DSH) into Obsidian as an AI collaborator",
+   "plugin": "DeepSeek Harness (DSH)",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "DeepSeek Harness (DSH)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Native Obsidian client for a locally running DeepSeek Harness agent: streamed chat, inline edits with diffs, and approvals.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "deepseek",
+  "local-llm",
+  "inline-editing",
+  "diff"
+ ],
+ "textHash": "7427d667b119fa132ef27eb91deb93151c9adf4b"
+}

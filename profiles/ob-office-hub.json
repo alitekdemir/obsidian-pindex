@@ -1,0 +1,86 @@
+{
+ "also": [
+  "interface",
+  "templating"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open searchable office panel from ribbon",
+  "Create notes from 10 templates",
+  "Clip web pages and clipboard links",
+  "Insert code snippets and clean code",
+  "Convert Canvas files to outline notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Templates",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Manual installation by copying main.js, manifest.json and styles.css; full source and templates for the four plugins are in the obsidian-office-toolkit repository.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Template creation, web clipping, and code tools are spread across separate companion plugins with no single sidebar or context-menu entry point.",
+ "profiledAt": "2026-12-08",
+ "provider": "Google",
+ "readmeHash": "57bba77b516ec00be70e54efda232baa45a327eb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The panel buttons call commands from three companion plugins (Fixed Templates, Code Assist, Page Clipper).",
+   "plugin": "Fixed Templates",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The panel buttons call commands from three companion plugins (Fixed Templates, Code Assist, Page Clipper).",
+   "plugin": "Code Assist",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The panel buttons call commands from three companion plugins (Fixed Templates, Code Assist, Page Clipper).",
+   "plugin": "Page Clipper",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Fixed Templates",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Code Assist",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Page Clipper",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 3
+ },
+ "summary": "Sidebar panel plugin that provides one-click access to templated note creation, web clipping, code snippets, and Canvas-to-outline conversion.",
+ "tags": [
+  "launcher",
+  "ribbon",
+  "context-menu",
+  "clipboard",
+  "code-blocks",
+  "note-creation",
+  "web-clipper"
+ ],
+ "textHash": "fce47809e587ff30b43f8abaddca4fdc007d5601"
+}

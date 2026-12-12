@@ -1,0 +1,90 @@
+{
+ "also": [
+  "flashcards",
+  "audio"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Look up words in an offline bilingual dictionary",
+  "Translate selected text and long passages",
+  "Review vocabulary with spaced-repetition cloze cards",
+  "Practice CET-4/CET-6 listening with past papers",
+  "Export vocabulary to PDF, DOCX, PPTX, and Anki TSV"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Format converter"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free and open-source (MIT), offline-first with zero telemetry; bundled dictionaries work offline, while optional exam packs and local AI are opt-in downloads; vocabulary data stays in the vault's data.json.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Obsidian has no built-in dictionary, vocabulary review, or language-exam study tools, so learners must switch to separate apps.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "4b6a14ac04a5bff6e2f0b1c9f6cc3ea206631243",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connects to local Ollama, LM Studio, or OpenAI-compatible endpoints for streaming sentence translation",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connects to local Ollama, LM Studio, or OpenAI-compatible endpoints for streaming sentence translation",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "export to PDF, Word (.docx), PPTX/slides, and Anki TSV",
+   "plugin": "Anki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "macOS 桌面端支持调用「有道桌面」「Easydict」或系统词典及本地 Vision OCR",
+   "plugin": "Easydict",
+   "type": "integrates"
+  },
+  {
+   "evidence": "macOS 桌面端支持调用「有道桌面」「Easydict」或系统词典及本地 Vision OCR",
+   "plugin": "Youdao Desktop",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "LM Studio",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Offline-first English vocabulary and CET exam-prep plugin with dictionary lookup, selection translation, spaced-repetition cards, and listening practice.",
+ "tags": [
+  "spaced-repetition",
+  "cloze",
+  "english",
+  "vocabulary",
+  "exam-prep",
+  "ollama",
+  "anki"
+ ],
+ "textHash": "28e0995b6c686abffff061b47e643cfdb74913fc"
+}

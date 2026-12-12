@@ -1,0 +1,84 @@
+{
+ "also": [
+  "ai",
+  "formatting"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Turn plain-language instructions into a regex, replacement and explanation",
+  "Preview every match with before/after text and per-match checkboxes",
+  "Apply checked matches through the editor with one-step undo",
+  "Refine rules over follow-up rounds and save them to a library",
+  "Run vault-wide replacements with snapshots and a per-file restore dialog"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a vault-hygiene toolkit despite the alchemy name; it only turns a plain-language instruction into a reviewed regex replacement.",
+ "extras": "Full documentation lives on a separate Diátaxis-structured site; the command-line commands are read-only and cannot apply a rule; a pattern that passes the timing probe but is slow on a whole note can block the app.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Writing regex for search and replace by hand is error-prone, and there is no way to check each match before the change is written.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "a66c46e6db14ed4efb99fbcede745a305da978ac",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With the LLM Endpoint Manager plugin installed, endpoints and keys come from there",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "An OpenAI-compatible local server (e.g. LM Studio or Ollama) with a chat-capable model loaded",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "An OpenAI-compatible local server (e.g. LM Studio or Ollama) with a chat-capable model loaded",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible local server (LM Studio or Ollama)",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key for hosted endpoints",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Panel that turns a plain-language instruction into a regex search-and-replace, with per-match review before anything is written.",
+ "tags": [
+  "regex",
+  "find-and-replace",
+  "llm",
+  "local-llm",
+  "ollama",
+  "lm-studio",
+  "claude"
+ ],
+ "textHash": "a1162ae37eda7b1de8251eb3ac59ef72d74f315f"
+}

@@ -1,0 +1,70 @@
+{
+ "also": [
+  "languages",
+  "writing"
+ ],
+ "audience": [
+  "researchers",
+  "technical authors"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Proofread spelling and grammar",
+  "Translate full documents, selections, or paragraphs",
+  "Mask Obsidian syntax tokens before LLM processing",
+  "Produce 1:1 bilingual paragraph alignment",
+  "Strip timestamps from video transcripts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Spellcheck"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Obsidian 1.7.2+). Built exclusively for FreeLLMAPI despite the manifest citing generic OpenAI-compatible proxy support. Full manuals and technical guides live in /docs and the GitHub Wiki.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Sending notes to an LLM for translation or proofreading can corrupt Obsidian-specific syntax such as WikiLinks, tags, LaTeX, and callouts.",
+ "profiledAt": "2026-12-07",
+ "provider": "Baidu",
+ "readmeHash": "9b149d5df7dc5b28224f891ccd3dcbe2563554fe",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Built exclusively for FreeLLMAPI (87 free providers, 1,313 endpoints, ~10.1B tokens/month)",
+   "plugin": "FreeLLMAPI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Antigravity-Style Dynamic Workflow: A clean, borderless streaming interface",
+   "plugin": "Antigravity",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "FreeLLMAPI",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "AI pair-assistant that proofreads and translates Markdown, masking Obsidian syntax like WikiLinks, tags, and callouts before LLM processing.",
+ "tags": [
+  "translation",
+  "proofreading",
+  "wikilinks",
+  "callouts",
+  "openai-compatible"
+ ],
+ "textHash": "bfb72d0b7d26903ed9e33760de2e78ac554b6361"
+}

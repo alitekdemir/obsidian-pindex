@@ -1,0 +1,78 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Collect RSS and Atom feeds",
+  "Screen papers in five baskets",
+  "Prioritize screening queue with TF-IDF model",
+  "Translate paper titles",
+  "Import OPML feed lists"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; requires Obsidian 1.13.0+ and bundled Node.js 22.16+ with node:sqlite. Title translation via Google uses an unofficial web API and is not for formal citation; further documentation is linked externally.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "To reduce repetitive triage of new papers when more arrive than can be inspected immediately.",
+ "primary": "research",
+ "problem": "Academic papers from multiple RSS feeds arrive scattered and exceed what can be inspected immediately, making first-pass screening repetitive.",
+ "profiledAt": "2026-12-08",
+ "provider": "Meta",
+ "readmeHash": "edc7af9826d84edb9447943a56bcd34c5730d7a0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Choose Google web translation (default) or an OpenAI-compatible LLM under Title translation.",
+   "plugin": "Google web translation",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Optionally review only pending papers with a user-configured OpenAI-compatible LLM.",
+   "plugin": "OpenAI-compatible LLM",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Google web translation",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible LLM service",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible LLM API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Desktop RSS reader that collects academic feeds into a local SQLite queue for screening, prioritization, and title translation.",
+ "tags": [
+  "rss",
+  "opml",
+  "sqlite",
+  "translation",
+  "google-translate",
+  "openai-compatible",
+  "llm"
+ ],
+ "textHash": "9e6311439c34275e4a70ca3266fe7722d0424938"
+}

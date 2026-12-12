@@ -1,0 +1,81 @@
+{
+ "also": [
+  "visualization",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Draw tension curve per paragraph",
+  "Score paragraphs from 1 to 5",
+  "Summarize note shape and weakest paragraph",
+  "Jump to paragraph from curve point",
+  "Analyze current section only"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; requires Obsidian 1.13.2 or newer. Writes analysis snapshots and logs to .storycraft/ in the vault; non-Instant engines receive paragraph text.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Obsidian gives writers no visual view of how tension rises and falls across paragraphs or which paragraph most needs work.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "04a0484e3a9d300641ac96e13d20dfe69227d8ae",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claude Code installed and signed in on this computer",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama and a model, for example ollama pull qwen3.5:9b (7.6 GB)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Your own Anthropic API key",
+   "plugin": "Anthropic API",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Tension-curve analyzer that scores each paragraph 1–5 in a side panel, summarizes the note, and jumps to a paragraph when its point is clicked.",
+ "tags": [
+  "claude-code",
+  "ollama",
+  "llm",
+  "chinese",
+  "summarization",
+  "api-key"
+ ],
+ "textHash": "327a5a363234d05cec719408c8ac45d8b09fd8d0"
+}

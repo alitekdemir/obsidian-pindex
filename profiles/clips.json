@@ -1,0 +1,104 @@
+{
+ "also": [
+  "search",
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Surface clips fitting current note",
+  "Insert clips into notes",
+  "Count clip uses across vault",
+  "Search clips by words and meaning",
+  "Resurface forgotten clips"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Embeds",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "AI is optional and off by default; meaning search downloads a 15 MB model from Hugging Face. The plugin does not change clip notes except adding a block id for embeds.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "Saved highlights are scattered across notes and are hard to find and reuse when writing a related note.",
+ "profiledAt": "2026-12-12",
+ "provider": "Meta",
+ "readmeHash": "c726733ab9bac56e591e95ab1b94eb6123258e07",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It works with the clips from ObsiTube, ObsiRead, ObsiLearn, Obsi Bible, Readest, the Obsidian Web Clipper",
+   "plugin": "ObsiTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It works with the clips from ObsiTube, ObsiRead, ObsiLearn, Obsi Bible, Readest, the Obsidian Web Clipper",
+   "plugin": "ObsiRead",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It works with the clips from ObsiTube, ObsiRead, ObsiLearn, Obsi Bible, Readest, the Obsidian Web Clipper",
+   "plugin": "ObsiLearn",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It works with the clips from ObsiTube, ObsiRead, ObsiLearn, Obsi Bible, Readest, the Obsidian Web Clipper",
+   "plugin": "Obsi Bible",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It works with the clips from ObsiTube, ObsiRead, ObsiLearn, Obsi Bible, Readest, the Obsidian Web Clipper",
+   "plugin": "Readest",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It works with the clips from ObsiTube, ObsiRead, ObsiLearn, Obsi Bible, Readest, the Obsidian Web Clipper",
+   "plugin": "Obsidian Web Clipper",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Vimrc Support",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI service API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "LM Studio",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Highlight manager that finds saved clips fitting the current note, tracks uses, and resurfaces forgotten clips.",
+ "tags": [
+  "highlights",
+  "semantic-search",
+  "hugging-face",
+  "local-llm",
+  "web-clipper"
+ ],
+ "textHash": "f610f383b85693c6f9df9b5441fdcddefb1f7626"
+}

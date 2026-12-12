@@ -1,0 +1,70 @@
+{
+ "also": [
+  "pdf",
+  "images"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Extract text from vault images",
+  "Extract text from PDF pages",
+  "Send results to a note or clipboard",
+  "Batch process a folder and its subfolders"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: a free allowance plus purchased credits billed through Paddle in USD; buying is disabled if current pricing cannot be verified. Requires a Constance account. On Windows, error reports sent to Datadog may include file paths or content from failed operations.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ocr",
+ "problem": "Obsidian cannot read text inside handwritten images or PDF pages, so that content stays unsearchable.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "f9c4a45a860966567e3284c6e2de8d49544ab326",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect your Constance account in plugin settings.",
+   "plugin": "Constance",
+   "type": "integrates"
+  },
+  {
+   "evidence": "New purchases use Paddle and USD.",
+   "plugin": "Paddle",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the plugin sends startup and plugin error reports to Datadog",
+   "plugin": "Datadog",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Constance",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Constance credits",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "OCR plugin that transcribes handwritten text from vault images and PDF pages into Markdown, a note, or the clipboard using GPT-5 mini.",
+ "tags": [
+  "handwriting"
+ ],
+ "textHash": "ecb6fd7a14475fe0e6491348296c0dabf535ca7f"
+}

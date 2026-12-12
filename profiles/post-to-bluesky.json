@@ -1,0 +1,63 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "post notes to Bluesky",
+  "attach images to posts",
+  "keep post history notes",
+  "manage draft notes",
+  "insert emoji into posts"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "App password is stored in the Obsidian keychain and does not sync between devices.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian lacks a native way to publish notes or text directly to Bluesky.",
+ "profiledAt": "2026-12-08",
+ "provider": "Nvidia",
+ "readmeHash": "4a89ebc7ef0a0f48bf62a7a45eb9e04ecfed53ae",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Post to Bluesky from Obsidian",
+   "plugin": "Bluesky",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Obsidian Bases integration (save posts and hashtags)",
+   "plugin": "Obsidian Bases",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Bluesky",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Bluesky app password",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Bluesky poster that sends notes or selected text to Bluesky with drafts, history, images, and emoji.",
+ "tags": [
+  "bluesky"
+ ],
+ "textHash": "0149fc276eb4d92a48f8daa89433338b783f5c2c"
+}

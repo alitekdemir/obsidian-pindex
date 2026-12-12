@@ -1,0 +1,88 @@
+{
+ "also": [
+  "ai",
+  "drawing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert handwriting blocks inline in notes",
+  "Insert drawing blocks with pan and zoom",
+  "Convert ink to Markdown text, lists, tables and math",
+  "Store ink blocks as SVG files with transcripts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Built-in reader needs a one-time ~11 MB model download and iPadOS 16.4+ or up-to-date Android System WebView; API keys are stored in data.json and sync with the vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ocr",
+ "problem": "Obsidian has no built-in way to write by hand inline in a note and convert the ink to editable Markdown text.",
+ "profiledAt": "2026-12-10",
+ "provider": "Meta",
+ "readmeHash": "89a82f61bd9e570eface38b0854e0bf94dc46dd3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claude Code with its tools turned off, Codex in its read-only sandbox",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Codex in its read-only sandbox (it can look at files but not change them or reach the network)",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "any OpenAI-compatible local server (Ollama, LM Studio, vLLM)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "any OpenAI-compatible local server (Ollama, LM Studio, vLLM)",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Cloud AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code or Codex CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama, LM Studio or vLLM",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Handwriting tool that lets you write and draw inline in notes and converts ink to Markdown with on-device OCR or AI models.",
+ "tags": [
+  "handwriting",
+  "stylus",
+  "offline",
+  "local-llm",
+  "claude",
+  "openai",
+  "gemini"
+ ],
+ "textHash": "fbbe7ee99c2cab6702287b997bbeb2fff82362ba"
+}

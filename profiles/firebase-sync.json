@@ -1,0 +1,70 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault notes across devices through a user-owned Firebase project",
+  "Encrypt the stored Firebase config locally with a password",
+  "Isolate each user's data with Firestore security rules",
+  "Create timestamped conflict copies for concurrent edits",
+  "Sync small attachments as base64 in Firestore"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "README warns the plugin is experimental and provided as-is, and tells users to keep independent backups. Setup requires creating a Firebase project, enabling Email/Password sign-in and Firestore, and publishing the bundled firestore.rules.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Users who want their notes synced through their own Firebase project have no built-in way to do it, and need per-user isolation plus handling for concurrent edits.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "bbb52fbb0f618aeb15e81d9e7643d497f0a275d4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "using your own Firebase project (Firebase Authentication + Cloud Firestore)",
+   "plugin": "Firebase Authentication",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Syncs Markdown & text notes cleanly in Cloud Firestore without needing Firebase Storage",
+   "plugin": "Cloud Firestore",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Firebase project",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Firebase Email/Password account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Syncs a vault across desktop and mobile through the user's own Firebase project, with per-user Firestore rules and timestamped conflict copies.",
+ "tags": [
+  "byok",
+  "encryption",
+  "conflict-resolution",
+  "api-key"
+ ],
+ "textHash": "fc5692db2e5ffd822ffc742f66dae02660244423"
+}

@@ -1,0 +1,88 @@
+{
+ "also": [
+  "integrations",
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with xAI or OpenAI-compatible models",
+  "Read, search and follow links in vault notes",
+  "Preview and accept note edits, moves and new files",
+  "Run vault commands and web searches under permission rules",
+  "Define skills as Markdown notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Daily notes",
+   "Canvas",
+   "Bases",
+   "Bookmarks",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only. Each turn, the open-tab card and tool results are sent to the chosen server; sign-in tokens and API keys are stored in the vault's data.json. Image generation on xAI is billed before you accept the preview. Undo does not cover moves, trashed files, or saves to closed notes.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in assistant to answer questions about a vault or to make note changes that you review before they are written.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "67c3cefbb365cfe8d27d8874ebaa6545929aa947",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It talks to xAI (Grok) or any OpenAI-compatible server",
+   "plugin": "xAI (Grok)",
+   "type": "integrates"
+  },
+  {
+   "evidence": "any OpenAI-compatible server, such as LM Studio",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you have Excalidraw or Templater enabled, it can use them too.",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you have Excalidraw or Templater enabled, it can use them too.",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "xAI account or OpenAI-compatible server",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "xAI console API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "AI assistant that keeps each chat as a Markdown note and can read, search and edit vault notes after you accept a preview.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "openai-compatible",
+  "tool-calling",
+  "agent-skills",
+  "lm-studio"
+ ],
+ "textHash": "4fa4f7755ad62de32fd7a0516a4f8782c271b53c"
+}
