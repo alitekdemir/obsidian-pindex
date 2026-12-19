@@ -1,0 +1,76 @@
+{
+ "also": [
+  "review",
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Capture notes into daily notes",
+  "Convert records into linked tasks",
+  "Schedule tasks across dates",
+  "Run daily and weekly reviews",
+  "Annotate vault passages non-invasively"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Local-first by default with no accounts or telemetry; plugin state lives in data.json, view-state.json, and history.json. Migrates from the legacy obsidian-home plugin.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Daily journal entries and cross-day tasks are scattered across separate notes and plugins, making it hard to keep entries linked to tasks and review work across days.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "5dd60a3976c6b87d64eaa156ffd0b3a625ae26b4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the plugin ID changed from obsidian-home to daily-workbench",
+   "plugin": "obsidian-home",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Supports common Tasks recurrence syntax such as 🔁 every week",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Daily Workbench automatically detects your daily note folder and filename format",
+   "plugin": "Daily Notes",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian Desktop",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Dual-pane workspace that captures notes into daily notes, converts them to linked tasks, and supports weekly review.",
+ "tags": [
+  "daily-notes",
+  "tasks-plugin",
+  "weekly-review",
+  "kanban",
+  "subtasks",
+  "recurring-tasks",
+  "local-first",
+  "backlinks"
+ ],
+ "textHash": "045771a939fbfec67d721c420e99c602102262d1"
+}

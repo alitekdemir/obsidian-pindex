@@ -1,0 +1,79 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "look up statutory provisions",
+  "cite legal articles",
+  "verify statutory citations",
+  "search legislation text",
+  "serve Claude through local MCP server"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Command palette",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Embeds an 11 MB legislation base in readable text; desktop-only; no network access or telemetry; MIT license; law text is public domain.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "Legal article text should be copied from a verified base instead of written from memory.",
+ "primary": "data",
+ "problem": "Obsidian has no built-in, verifiable source of Brazilian statutory text for deterministic lookup, citation, and word-for-word verification of legal provisions.",
+ "profiledAt": "2026-12-08",
+ "provider": "Nvidia",
+ "readmeHash": "159eb86d552bf302be5d9bdc44d7e17236700f59",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "É o irmão do Projurista MCP, que faz o mesmo com súmulas e precedentes qualificados.",
+   "plugin": "Projurista MCP",
+   "type": "inspired"
+  },
+  {
+   "evidence": null,
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Desktop",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Embeds Brazilian statutes as literal text for deterministic lookup, citation, and verification in notes and via a local MCP server for Claude.",
+ "tags": [
+  "claude",
+  "claude-code",
+  "mcp",
+  "local-server",
+  "citations",
+  "local-first",
+  "offline"
+ ],
+ "textHash": "640f94da83a2eb8b0aada10516b0d9ce7bb61eb2"
+}

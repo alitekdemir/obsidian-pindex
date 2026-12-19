@@ -1,0 +1,72 @@
+{
+ "also": [
+  "tasks",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Schedule finish-to-start task dependencies",
+  "Enforce hard deadlines by backward scheduling children",
+  "Roll up parent duration and due date from children",
+  "Display projects on a Gantt timeline",
+  "Assign and retain project colors across views"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a standalone project manager; it only calculates dates and colors for TaskNotes projects.",
+ "extras": "Google Calendar syncing is delegated to TaskNotes, which keeps the OAuth credentials and calendar settings. The plugin deliberately does not remove a dependency when a task stops being a subtask.",
+ "intent": "improve",
+ "intentEvidence": "Tasknotes-PM is an Obsidian companion plugin for TaskNotes.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "TaskNotes stores tasks and their relationships but does not compute project schedules, roll up parent dates, or display a timeline.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "4975bcf81e79cb09b1e9e67f4366cfe94b3b4f79",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Tasknotes-PM is an Obsidian companion plugin for TaskNotes.",
+   "plugin": "TaskNotes",
+   "type": "extends"
+  },
+  {
+   "evidence": "it asks the installed TaskNotes plugin to run TaskNotes' own local Google Calendar sync",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Companion to TaskNotes that schedules project hierarchies with finish-to-start dependencies, enforces deadlines, and shows a Gantt timeline.",
+ "tags": [
+  "tasknotes",
+  "tasks-plugin",
+  "gantt",
+  "scheduling",
+  "due-dates",
+  "timeline",
+  "google-calendar"
+ ],
+ "textHash": "004c2f13164ee66591dd9a9b14fba74e6ac6bf0d"
+}

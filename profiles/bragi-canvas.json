@@ -1,0 +1,92 @@
+{
+ "also": [
+  "canvas"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate images, video, text, speech, music, and sound effects from canvas nodes",
+  "Use incoming canvas edges as prompts and references",
+  "Write generated output back to canvas as connected nodes",
+  "Import and export .bragi workflow packages",
+  "Expose canvases through a local MCP server"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only because it uses Obsidian desktop APIs and local file operations; requires Obsidian UI language set to English or English (GB). Provider credentials are stored in Obsidian's local plugin settings. A built-in Bragi Relay service may temporarily host reference files for providers that need public URLs.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian Canvas has no native way to run AI models on selected nodes and write generated media back as connected canvas nodes.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "f4da619fd045a8af39b6e5c7e554f6e1edc95e28",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Install the BRAT plugin.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The action requires a configured ElevenLabs provider",
+   "plugin": "ElevenLabs",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Under Audio → Music, Mureka Music supports prompt-to-song",
+   "plugin": "Mureka",
+   "type": "integrates"
+  },
+  {
+   "evidence": "upload temporary copies of selected reference files to the built-in Bragi Relay service",
+   "plugin": "Bragi Relay",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian desktop app",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI provider key",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Node-based AI generation workspace that turns Obsidian Canvas into a pipeline for images, video, text, and audio using canvas nodes as prompts.",
+ "tags": [
+  "mcp",
+  "llm",
+  "openai",
+  "anthropic",
+  "gemini",
+  "elevenlabs"
+ ],
+ "textHash": "91cd172ac2519deb19aad1bf628b528f36afa19e"
+}

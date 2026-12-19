@@ -1,0 +1,91 @@
+{
+ "also": [
+  "audio",
+  "pdf"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Record synchronized audio with handwriting",
+  "Annotate PDFs with ink and highlighters",
+  "Recognize offline handwriting and math",
+  "Import notebooks from other apps",
+  "Link handwritten pages to Obsidian wikilinks"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder",
+   "Backlinks",
+   "Graph view",
+   "Search",
+   "Templates",
+   "Embeds",
+   "Math",
+   "Outgoing links"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a standalone notes app; it is an Obsidian plugin that stores handwritten notebooks as files inside the vault.",
+ "extras": "Free/libre and local-first with no mandatory account or telemetry; optional speech-to-text needs a local whisper.cpp/faster-whisper server; development used AI assistance.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "The author used Noteshelf and OneNote for lectures and Obsidian for knowledge, and wanted to combine them in one plugin.",
+ "primary": "drawing",
+ "problem": "Obsidian has no built-in handwritten notebook with stylus input, PDF annotation, and synchronized audio, pushing users to proprietary apps.",
+ "profiledAt": "2026-12-12",
+ "provider": "Nvidia",
+ "readmeHash": "984eaea8c6dc498334d341fc21f57c2d0b5ab7c0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Noteshelf",
+   "type": "inspired"
+  },
+  {
+   "evidence": null,
+   "plugin": "Notability",
+   "type": "inspired"
+  },
+  {
+   "evidence": null,
+   "plugin": "OneNote",
+   "type": "inspired"
+  },
+  {
+   "evidence": "deep Obsidian integration.",
+   "plugin": "Obsidian",
+   "type": "integrates"
+  },
+  {
+   "evidence": "connects to a local whisper.cpp or faster-whisper server.",
+   "plugin": "whisper.cpp",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "whisper.cpp or faster-whisper server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Handwritten notebook plugin with stylus input, PDF annotation, synchronized audio, offline handwriting recognition, and Obsidian vault integration.",
+ "tags": [
+  "stylus",
+  "pdf-annotation",
+  "offline",
+  "local-first",
+  "wikilinks"
+ ],
+ "textHash": "9cbc9a728863c941e421a963d0f1af591047d796"
+}

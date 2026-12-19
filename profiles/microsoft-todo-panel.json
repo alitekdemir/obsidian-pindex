@@ -1,0 +1,66 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "List Microsoft To Do tasks in sidebar",
+  "Insert tasks into notes by dragging",
+  "Mark tasks already present in active note",
+  "Search tasks by title, notes, list and due date",
+  "Open tasks in Microsoft To Do on the web"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Read-only access that never creates, changes or completes tasks in Microsoft To Do; requires a self-created Microsoft Entra app registration, and some organisations block device-code sign-in.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Microsoft To Do tasks cannot be dragged into Obsidian notes, and there is no way to see which To Do tasks a note already contains.",
+ "profiledAt": "2026-12-10",
+ "provider": "Google",
+ "readmeHash": "ea8907b8438d42b7784888cba6ce4336fbd7c5a5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A sidebar in Obsidian that lists your Microsoft To Do tasks.",
+   "plugin": "Microsoft To Do",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Microsoft account with Microsoft To Do",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Microsoft Entra app registration client ID",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Sidebar panel that lists Microsoft To Do tasks, inserts them into notes as Markdown tasks, and marks tasks already in the active note.",
+ "tags": [
+  "drag-and-drop",
+  "due-dates",
+  "read-only",
+  "daily-notes"
+ ],
+ "textHash": "892fe88505f088e749b703af39df5db01ae46b0a"
+}

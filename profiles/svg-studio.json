@@ -1,0 +1,73 @@
+{
+ "also": [
+  "images"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate SVGs from text descriptions",
+  "Refine SVG elements in rounds",
+  "Edit SVG attributes by hand",
+  "Export SVGs as PNG, JPG or PDF",
+  "Sanitize and repair SVG files"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "The plugin stores no API keys; users must supply their own model endpoint. A command-line interface is available for status, checks, export and metadata tasks.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian lacks a built-in way to generate or edit SVGs from natural language using AI models.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "67137a8216a6c59342243507aea7ec6c31342e41",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Endpoint, model and request settings (from LLM Endpoint Manager, if installed).",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Inkscape",
+   "type": "integrates"
+  },
+  {
+   "evidence": "obsidian-shell run turns such an answer into exit code 20.",
+   "plugin": "obsidian-shell",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible language model endpoint",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "AI-powered SVG generator that creates editable vector graphics from text descriptions and refines them in rounds with local or OpenAI-compatible models.",
+ "tags": [
+  "openai",
+  "openai-compatible",
+  "local-llm",
+  "diagrams"
+ ],
+ "textHash": "ba573918407c9b12e8d0e0cda782f06ed4b8b9e2"
+}

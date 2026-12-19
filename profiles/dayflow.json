@@ -1,0 +1,80 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read Dayflow chunks.sqlite read-only",
+  "Write daily, weekly, and yearly notes",
+  "Generate inline SVG charts and heatmaps",
+  "Install Bases dashboards",
+  "Enrich timeline with ActivityWatch data"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a generic daily workflow tool; it imports activity data from the Dayflow.app macOS tracker.",
+ "extras": "Desktop-only and macOS-only because Dayflow.app is macOS-only; reads chunks.sqlite read-only with no network calls by default, and is installed via BRAT or manually.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Dayflow activity data stays outside Obsidian, so daily and weekly activity cannot be reviewed or queried inside the vault.",
+ "profiledAt": "2026-12-09",
+ "provider": "Google",
+ "readmeHash": "3a986e7137f16b62182e247b2c8042b4ed775ae7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin reads Dayflow's chunks.sqlite read-only",
+   "plugin": "Dayflow",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Flip a toggle to query your local ActivityWatch",
+   "plugin": "ActivityWatch",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Uses Periodic Notes when its daily notes are enabled",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Dayflow",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "ActivityWatch",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Dayflow importer that reads Dayflow activity data read-only and writes daily, weekly, and yearly notes with SVG charts and Bases dashboards.",
+ "tags": [
+  "activity-log",
+  "daily-notes",
+  "heatmap",
+  "time-tracking",
+  "sqlite",
+  "macos",
+  "dashboard",
+  "svg"
+ ],
+ "textHash": "997fe9a1f7bc5bff2d2648ee839f57a8637b439a"
+}

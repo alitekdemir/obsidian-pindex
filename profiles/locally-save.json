@@ -1,0 +1,61 @@
+{
+ "also": [
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export a full vault snapshot as a single .lsave bundle",
+  "Compute change bundles from a chosen baseline snapshot",
+  "Apply bundles as a strict sync, moving replaced and deleted files to a trash folder",
+  "Verify payload checksum, generation and baseline fingerprint before writing",
+  "Push and pull bundles through an optional git worktree"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a local backup tool; it transfers vault snapshots and change bundles between machines through a folder or USB drive.",
+ "extras": "Interface is in Chinese; the full guide is in README.zh-CN.md. Desktop only, requires Obsidian 1.7+. No telemetry, account or server; shell commands run only in optional features (git, SSH setup, .lsave file association on Windows).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Moving a vault between machines without network access or a sync service means manual copying, with no reliable way to tell whether the two sides match.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "2e5054e5325dd32f75e4206869fa854bcee509f6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the bundle folder itself can be a git worktree",
+   "plugin": "git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Desktop-only plugin that moves a vault between machines by writing full snapshots and change bundles to a folder and applying them on the other side.",
+ "tags": [
+  "one-way-sync",
+  "two-way-sync",
+  "local-first",
+  "offline",
+  "diff"
+ ],
+ "textHash": "4f6690c2f9d69a40a17a480b2e3b6fe7a53d0528"
+}

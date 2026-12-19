@@ -1,0 +1,85 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Rewrite text style with local LLM",
+  "Adjust four communication style dials",
+  "Save and apply style presets",
+  "Replace selection or note with result",
+  "Tune text via API or command line"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Local by design with nothing leaving the machine by default; full guides are linked in external documentation.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian offers no way to rewrite text in a different communication style while keeping the same information.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "ecadd0b2166fa070c1428d7d03633a3500bfe59f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Any OpenAI-compatible server: LM Studio, Ollama, MLX.",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Any OpenAI-compatible server: LM Studio, Ollama, MLX.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Any OpenAI-compatible server: LM Studio, Ollama, MLX.",
+   "plugin": "MLX",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Every call is also reported to LLM Lab if that plugin is installed.",
+   "plugin": "LLM Lab",
+   "type": "integrates"
+  },
+  {
+   "evidence": "tune with Claude through the LLM Endpoint Manager; your text goes to Anthropic.",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible local server (LM Studio, Ollama, or MLX)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key for a hosted provider endpoint",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Style interpreter that rewrites selected text with a local LLM using four dials for directness, context, social nuance, and literalness.",
+ "tags": [
+  "local-llm",
+  "llm",
+  "lm-studio",
+  "ollama",
+  "openai-compatible",
+  "accessibility"
+ ],
+ "textHash": "64db00be03bc85aca9dc89590114d70d43207ce7"
+}

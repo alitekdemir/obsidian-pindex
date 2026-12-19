@@ -1,0 +1,72 @@
+{
+ "also": [
+  "git",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Pull latest files from GitHub at startup and on resume",
+  "Push vault changes with a button or Ctrl/Cmd+S",
+  "Compare files by Git blob SHA to transfer only changes",
+  "Save conflicting versions as separate conflict files",
+  "Optionally sync themes, snippets, and plugin settings"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "UI is Japanese only; the branch is fixed to main; files are limited to 100 MB; token and plugin state are stored locally and excluded from sync.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian users on desktop and iPhone lack a simple way to keep a vault in sync through GitHub without installing a git client.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "92c591b5ec1070753fab79bcf3727bd8271c650a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "GitHub のトークンを1つ設定するだけで、PC と iPhone の vault を同期する",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GitHub",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Fine-grained personal access token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "GitHub-based vault sync plugin that pulls and pushes notes using one access token, with conflict copies and optional settings sync.",
+ "tags": [
+  "github",
+  "ios",
+  "android",
+  "conflict-resolution",
+  "api-key"
+ ],
+ "textHash": "bb7ba8bab70c3b339f1a5009d36fa38962e6464f"
+}

@@ -1,0 +1,121 @@
+{
+ "also": [
+  "bases",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Draw print-style Go boards: positions, corners, numbered figures",
+  "Build interactive Go problems with saved answer lines and correct/incorrect verdicts",
+  "Edit boards with stones, marks, labels, arrows, highlights, and territory counting",
+  "Read, embed, and edit SGF files inline or as vault files",
+  "Import games and problems from OGS, goproblems.com, Sensei's Library, and Josekipedia"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "First public release (v1.0.0); needs Obsidian 1.13+. Offline by default: online only for imported or embedded games and problems; the What's new window loads animations from GitHub and can be turned off. Non-English UI is AI-translated and may contain mistakes.",
+ "intent": "improve",
+ "intentEvidence": "A base can show its notes as Kifu boards: choose it in the base's view menu",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "drawing",
+ "problem": "Obsidian cannot show Go boards, game records, or tsumego problems in notes.",
+ "profiledAt": "2026-12-19",
+ "provider": "PrimeIntellect",
+ "readmeHash": "eb0a9afe3eab1742a1387abc8540b0a9b568ee58",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Run Kifu: Import a game or puzzle from online-go.com",
+   "plugin": "OGS",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Run Kifu: Import a problem from goproblems.com",
+   "plugin": "goproblems.com",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Kifu: Import a joseki from Josekipedia",
+   "plugin": "Josekipedia",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Kifu: Import a diagram from Sensei's Library",
+   "plugin": "Sensei's Library",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the game's SGF file from the game archive",
+   "plugin": "KGS",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the game page",
+   "plugin": "Dragon Go Server",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the page its \"share\" button makes",
+   "plugin": "Fox (野狐)",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the game record page",
+   "plugin": "GoQuest",
+   "type": "integrates"
+  },
+  {
+   "evidence": "an SGF file it offers",
+   "plugin": "Pandanet",
+   "type": "integrates"
+  },
+  {
+   "evidence": "an OGS game it shows",
+   "plugin": "Stone.gs",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Bruno Bouzy's dilations and erosions, as GNU Go uses them",
+   "plugin": "GNU Go",
+   "type": "inspired"
+  },
+  {
+   "evidence": "right-click a folder in the file explorer (or in Notebook Navigator) and choose New SGF",
+   "plugin": "Notebook Navigator",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "goproblems.com API token",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "goproblems.com",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Go (baduk, weiqi) board plugin that draws print-style diagrams, numbered figures, interactive problems, and SGF games in notes, with a Base view.",
+ "tags": [
+  "diagrams",
+  "svg",
+  "embeds",
+  "multilingual"
+ ],
+ "textHash": "bdf55cda768b9782d53bc1155824845f5b676392"
+}

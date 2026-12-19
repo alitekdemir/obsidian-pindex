@@ -1,0 +1,67 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "post tweets to X",
+  "post threads to X",
+  "link multiple X accounts",
+  "auto-split long text into threads",
+  "delete recently posted tweets"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13.4 or newer; credentials live in Obsidian Secret Storage and scheduling needs a self-hosted scheduler.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian lacks a native way to post notes or text selections directly to X (Twitter).",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "95dd129b8a3fbbf18a92ea42aad90b15e84a1b17",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Post tweets and threads to X (Twitter) directly from your notes.",
+   "plugin": "X (Twitter)",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "X (Twitter)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "X API credentials",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "X paid plan for tweets over 280 characters",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "X (Twitter) client that posts single tweets and threads from Obsidian notes using linked X accounts.",
+ "tags": [
+  "twitter",
+  "api-key",
+  "oauth",
+  "secret-storage",
+  "scheduling"
+ ],
+ "textHash": "575f69012b0e3330f00f687c685afe864c9f91a6"
+}

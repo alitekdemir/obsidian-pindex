@@ -1,0 +1,71 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "sync vault with git repository",
+  "merge text changes from both sides",
+  "compare changes since last sync",
+  "revert files to last sync",
+  "resolve files changed on both sides"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Warns to try on a copy of a vault first; tested mainly on emulated Android, not on a real phone or iOS; requires a git server speaking protocol v2 with SHA-1.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "git",
+ "problem": "Syncing a vault with a git repository on a phone is hard without a git program and without holding large files in memory.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "65b2fa72dc29550527d1368189a15c7b16df5076",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It needs a repository on a git host that it can reach over HTTPS, such as GitHub.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GitHub and GitLab take it under any name.",
+   "plugin": "GitLab",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "git host account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "repository token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Git sync plugin that syncs a vault with a remote repository in small batches over HTTPS without a local git program.",
+ "tags": [
+  "github",
+  "gitlab",
+  "two-way-sync",
+  "android",
+  "diff"
+ ],
+ "textHash": "286a12fe842e23dba337122a650655b6ff396f8f"
+}

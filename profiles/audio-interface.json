@@ -1,0 +1,74 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read notes and selections aloud",
+  "Export notes as WAV files",
+  "Transcribe audio files into text",
+  "Create spoken-word files via Apple Shortcut"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Voice download and transcription are off by default and require explicit opt-in; separate linked documentation covers Apple Shortcut setup and troubleshooting.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian has no built-in way to read notes aloud, export them as audio files, or transcribe audio files without using cloud services.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "9b2d8cb70a013904ab241a92afd46e2e3ef14d44",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Export as WAV with a downloadable voice — English (Piper, LJSpeech) or German (Piper, Thorsten)",
+   "plugin": "Piper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The companion program is audio-ui — speech recognition (Parakeet) running locally on Apple Silicon.",
+   "plugin": "audio-ui",
+   "type": "integrates"
+  },
+  {
+   "evidence": "on iOS/iPadOS, an Apple Shortcut transcribes audio files and turns text into a spoken-word file",
+   "plugin": "Apple Shortcut",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "audio-ui",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Apple Shortcut",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Audio plugin that reads notes aloud, exports them as WAV with local Piper voices, and transcribes audio files locally.",
+ "tags": [
+  "text-to-speech",
+  "transcription",
+  "speech-to-text",
+  "local-first",
+  "apple-shortcuts",
+  "ios"
+ ],
+ "textHash": "2183e585bc37b0c10440b6d1e7cce6a830cf3710"
+}

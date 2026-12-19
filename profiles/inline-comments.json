@@ -1,0 +1,82 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Highlight passages and attach inline comments",
+  "Align comment cards with their passages in the sidebar",
+  "Mention Claude Code or Codex sessions to get replies",
+  "Accept or decline suggested text replacements",
+  "Track unread replies and resolve threads"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Comments are stored as one line of CriticMarkup-style text next to the passage, with no database or sidecar files. The plugin never talks to the network; letters and replies are local files in the vault. Session discovery, the hook and starting a new session are desktop-only; the UI is available in English and Chinese.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "Obsidian has no way to attach a comment to a specific passage of a note, and no way to hand that passage to an AI coding session and get a reply written back in place.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "9e05539f8fded6af277f6c26194d6a6b833966e2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Type @ in a comment to pick a running Claude Code / Codex session on your machine",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Type @ in a comment to pick a running Claude Code / Codex session on your machine",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Codex and Gemini CLI answer in the background, each comment resuming the same session",
+   "plugin": "Gemini CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Gemini CLI",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Inline comment system that stores highlights and threaded comments as plain text in Markdown and can @ an AI coding session to write a reply.",
+ "tags": [
+  "annotations",
+  "comments",
+  "criticmarkup",
+  "claude-code",
+  "codex",
+  "ai-agents",
+  "highlights",
+  "plain-text"
+ ],
+ "textHash": "ac61f37741647b09047d8edac6f8df33239f374c"
+}

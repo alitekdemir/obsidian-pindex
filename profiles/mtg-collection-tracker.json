@@ -1,0 +1,74 @@
+{
+ "also": [
+  "finance",
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Track physical card collection",
+  "Manage decks and wantlists",
+  "Show card prices and price history",
+  "Import and export CSV and text decklists",
+  "Recognize cards from photos"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Card recognition from photos is a beta feature processed on-device; its artwork index is about 10.6 MB and the plugin file grows to about 6 MB, above Obsidian Sync Standard's 5 MB limit. Prices are third-party indications and can be out of date.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Obsidian has no built-in way to track physical Magic: The Gathering cards, decks, wantlists and their prices.",
+ "profiledAt": "2026-12-09",
+ "provider": "Google",
+ "readmeHash": "86516b1b0f64040b8919f0b04d2409999e98195d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "with card data and prices from Scryfall",
+   "plugin": "Scryfall",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A daily price history built from MTGJSON",
+   "plugin": "MTGJSON",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the data can be kept in a folder of a private GitHub repository of your own",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Card Kingdom's public pricelist",
+   "plugin": "Card Kingdom",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "GitHub access token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Magic: The Gathering collection tracker for physical cards, decks and wantlists, with Scryfall data and prices.",
+ "tags": [
+  "inventory",
+  "tesseract",
+  "currency",
+  "statistics"
+ ],
+ "textHash": "d18c2cd3e8572663a41d72e880acdca8c6a538d4"
+}

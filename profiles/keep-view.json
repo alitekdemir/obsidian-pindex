@@ -1,0 +1,70 @@
+{
+ "also": [
+  "tags",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse notes in card view",
+  "Filter by tags, folders, dates, and text",
+  "Select notes in bulk",
+  "Edit tags and move notes",
+  "Export matching note paths"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Tags view",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Search cache stores compressed, unencrypted note text in device-local IndexedDB outside vault sync and is not cleared by uninstalling; previews may load external resources, and moves and deletes are outside undo history.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Obsidian has no card view for browsing notes by combined tag, folder, date, and text filters and acting on matches in bulk.",
+ "profiledAt": "2026-12-15",
+ "provider": "Google",
+ "readmeHash": "33613e861a6945575ae228c54e6d17e5b8979662",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Browse, filter, and organize notes in a Google Keep-style card view.",
+   "plugin": "Google Keep",
+   "type": "inspired"
+  },
+  {
+   "evidence": "first import Markdown notes with Obsidian's Importer.",
+   "plugin": "Obsidian's Importer",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Obsidian's Importer",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Card view explorer that browses, filters, and organizes vault notes with Boolean tag queries, folders, dates, and full-text search.",
+ "tags": [
+  "card-view",
+  "google-keep",
+  "nested-tags",
+  "batch-processing",
+  "multi-select",
+  "file-explorer"
+ ],
+ "textHash": "0d8cd4d8c9ac5688be0bd83aca549e92dfefc990"
+}

@@ -1,0 +1,73 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "sync vault files in real time",
+  "encrypt content and file names",
+  "run a self-hosted sync server",
+  "expose vault to AI agents over MCP",
+  "queue edits made offline"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "MIT licensed and free; requires a self-hosted Java server (Docker) with no hosted service. Cryptography lacks an independent audit.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian lacks a built-in self-hosted, end-to-end-encrypted real-time sync that also exposes vaults to AI agents via MCP.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "1fc3ddc3116baa840e83a625c722d7194d43e7b5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claude Code, Codex, Antigravity, Duq, Hermes or any other agent that speaks MCP can read",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenClaw, Claude Code, Codex, Antigravity, Duq, Hermes or any other agent that speaks MCP",
+   "plugin": "OpenClaw",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Docker",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Self-hosted real-time vault sync with end-to-end encryption and MCP access for AI agents.",
+ "tags": [
+  "end-to-end-encryption",
+  "self-hosted",
+  "mcp",
+  "claude-code",
+  "codex",
+  "offline",
+  "ai-agents"
+ ],
+ "textHash": "49314739ebba74a197e7a79cb8c59a3d16a75236"
+}

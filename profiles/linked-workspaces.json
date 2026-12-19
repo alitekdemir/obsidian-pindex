@@ -1,0 +1,76 @@
+{
+ "also": [
+  "files",
+  "workspaces"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Link outside folders into the vault as symlinks",
+  "Switch between named sets of links",
+  "Watch, check and repair links on startup and every five minutes",
+  "Record linked folder paths in CLAUDE.md, AGENTS.md and Claude Code settings",
+  "Block deleting linked files and folders from Obsidian"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Workspaces",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a saved-layout workspace switcher; it links folders from outside the vault into it as symlinks.",
+ "extras": "macOS desktop only. The AI agent sync writes a marked section into CLAUDE.md and AGENTS.md and edits .claude/settings.local.json, leaving other content untouched.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "folders",
+ "problem": "Folders kept in OneDrive, iCloud or project directories cannot be used in Obsidian without moving or copying them into the vault.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "191d06066484c5697649eb7ab6bbae15ccc7eb4f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Named workspaces for Obsidian, like VS Code's multi-folder workspaces.",
+   "plugin": "VS Code",
+   "type": "inspired"
+  },
+  {
+   "evidence": "added to permissions.additionalDirectories in .claude/settings.local.json, so Claude Code can read and search them directly",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "macOS",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Named workspace manager that symlinks folders from outside the vault into it, keeps the links fresh and updates AI agent config files.",
+ "tags": [
+  "symlinks",
+  "macos",
+  "claude-code",
+  "ai-agents",
+  "onedrive",
+  "icloud"
+ ],
+ "textHash": "81c4eb8c9ffe719646b54a756add2b46ce644f00"
+}

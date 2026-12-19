@@ -1,0 +1,94 @@
+{
+ "also": [
+  "writing",
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Write journal entries in Obsidian",
+  "Generate multi-perspective AI analyses",
+  "Continue reflective chats from analyses",
+  "Draft and consolidate goals and milestones",
+  "Sync goals and milestones to Full Calendar"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Note composer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a deletion or file-cleanup tool; it is an AI journaling and self-reflection plugin.",
+ "extras": "Not a medical device; API key stored locally; local Ollama mode is desktop-only; optional ACE-Step requires about 10 GB disk space.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "The author built it to explore whether theories of self and subjectivity could function as a form of theoretical therapy.",
+ "primary": "ai",
+ "problem": "Obsidian does not provide a built-in way to journal and analyze entries through many AI perspectives.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "eb9db5d2e7d2d3e110dbcc3945d19abf03f16275",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "optionally sync goals and milestones into the Full Calendar plugin",
+   "plugin": "Full Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI mode sends context to OpenAI",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Local Ollama mode sends context only to the configured local endpoint",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The Deleometer can use the free, open-source ACE-Step 1.5 engine",
+   "plugin": "ACE-Step 1.5",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "ACE-Step 1.5",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Full Calendar",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "AI journaling plugin that analyzes entries through many perspectives, generates goals, and supports reflective chat.",
+ "tags": [
+  "ai-chat",
+  "journaling",
+  "openai",
+  "ollama",
+  "goals",
+  "milestones",
+  "local-llm"
+ ],
+ "textHash": "2b4d8ed8417533269eb2cca27f850ac63f060b51"
+}

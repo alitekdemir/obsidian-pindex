@@ -1,0 +1,58 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Expose vault through MCP tools",
+  "Enforce default-deny permissions",
+  "Audit allowed and denied requests",
+  "Manage per-key API access scopes",
+  "Search and traverse note links"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Part of the MiYo multi-repo ecosystem; cross-repo contracts are governed by MiYo Kokoro. Requires Obsidian 1.14 or newer.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "Most AI integrations give assistants full vault access, so Kado was built around a default-deny model with per-key scopes and audit logging to restore user control.",
+ "primary": "integrations",
+ "problem": "Most AI integrations expose the entire vault with full read/write, leaving no way to restrict what an assistant can read, write, or delete.",
+ "profiledAt": "2026-12-12",
+ "provider": "Nvidia",
+ "readmeHash": "f18a2d5517e5484871716bdc9203d17f5c6910a1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "exposes the MCP tool surface that companion tools such as MiYo Tomo consume",
+   "plugin": "MiYo Tomo",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "MiYo Kokoro",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Security-first MCP gateway that gives AI assistants controlled, granular vault access through eight tools with default-deny permissions and audit logging.",
+ "tags": [
+  "api-key",
+  "ai-agents",
+  "activity-log",
+  "local-first",
+  "llm"
+ ],
+ "textHash": "00fdd4141c815ad66bbbbab9a70fa3a6674af777"
+}

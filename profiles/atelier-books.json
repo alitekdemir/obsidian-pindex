@@ -1,0 +1,67 @@
+{
+ "also": [
+  "ocr",
+  "canvas"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show books as a reorderable cover bookshelf",
+  "Edit book metadata, table of contents and excerpt cards",
+  "Scan pages with Gemini OCR and insert passages",
+  "Graph book covers, tags and excerpt nodes",
+  "Insert excerpts onto a Canvas"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a book-writing or publishing tool; it organizes reading notes and excerpts for books you read.",
+ "extras": "Not yet in the community plugin list; the README gives BRAT as a pre-release install route while it is under review. OCR sends page images to the Gemini API only when the user supplies a key and starts a scan; ISBN lookup contacts openBD, NDL Search, Google Books, Open Library, Hanmoto and Kinokuniya.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "research",
+ "problem": "Obsidian has no built-in way to keep one folder per book with a cover bookshelf, excerpt cards and scanned pages tied to that book.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "9ea23c38579cec593b57386d54dbacea22bdfb4b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Books whose folders are shared via Relay automatically display a shared badge",
+   "plugin": "Relay",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Gemini API key",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Relay",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Reading-notes plugin that keeps one folder per book, with a cover bookshelf, excerpt cards, page OCR, a cover graph and Canvas export.",
+ "tags": [
+  "gemini",
+  "isbn",
+  "reading",
+  "annotations"
+ ],
+ "textHash": "da3e8fee367d126fec37c9ca740c862f1c9097ea"
+}

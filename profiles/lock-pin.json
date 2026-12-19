@@ -1,0 +1,59 @@
+{
+ "also": [
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Lock and unlock tabs",
+  "Block closing locked tabs",
+  "Prevent replacing locked tabs",
+  "Jump to existing locked notes",
+  "Remember locked files between sessions"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a file encryption or access-control tool; it only locks tabs against closing or replacement.",
+ "extras": "Requires Obsidian desktop 1.9.14 or later; mobile is unsupported. Lock state is stored by file path, so renamed or deleted files may need to be locked again. Compatibility may be affected by future Obsidian releases or other tab-management plugins.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Obsidian tabs can be accidentally closed or replaced when opening other notes, disrupting access to important notes.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "43a4137859c188df79fac4fcad0dc1ef2ee397ea",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Kanban support requires the separate Kanban plugin.",
+   "plugin": "Kanban",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Kanban",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Tab-locking plugin that protects important tabs from closing or replacement and jumps to existing locked notes.",
+ "tags": [
+  "tabs",
+  "context-menu",
+  "command-palette",
+  "kanban",
+  "localization"
+ ],
+ "textHash": "528a06d30711ef6d2f16bfd5f4b2969f1805c001"
+}

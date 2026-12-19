@@ -1,0 +1,61 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes across devices",
+  "Mirror vault one-way",
+  "Restore note history",
+  "Merge offline edits",
+  "Preview attachments in cloud"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "The README warns the published plugin is edited by an LLM coding agent and may frustrate users who distrust LLM programming; it requires a modified Fast Note Sync Service server.",
+ "intent": "alternative",
+ "intentEvidence": "This version adds one-way upload/download functionality",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Keeping an Obsidian vault in sync across multiple devices requires a separate sync server and manual file handling.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "27367e55b5bc4ef2590d85771cb73e6bccb864bd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Requires a standalone server: Fast Note Sync Service",
+   "plugin": "Fast Note Sync Service",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Fast Note Sync Service",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Real-time vault sync plugin that mirrors notes across devices using a standalone Fast Note Sync Service server.",
+ "tags": [
+  "one-way-sync",
+  "rest-api",
+  "mcp",
+  "offline",
+  "version-history"
+ ],
+ "textHash": "b7d71b5fab7841636c9db1cfaec6f55ba9eb2561"
+}

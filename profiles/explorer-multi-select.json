@@ -1,0 +1,81 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Select files and folders with checkboxes",
+  "Toggle rows with keyboard shortcuts",
+  "Select items by extension, glob, property, or filter",
+  "Delete multiple items with one confirmation",
+  "Open selected files in new tabs or windows"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a separate file-explorer view; it adds selection features to Obsidian's core File explorer.",
+ "extras": "Documentation is an interactive demo vault; beta versions install via BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Obsidian's core File explorer lacks touch-friendly checkboxes, efficient keyboard selection, rule-based selection, and a single confirmation for batch deletion.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "d5208befd56082c818d9930206df5f18d6c0f9aa",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same selection goal in its own view; keeps the core File explorer",
+   "plugin": "Column Explorer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same selection goal in its own drawer; works in the core File explorer",
+   "plugin": "Drawer Explorer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different surface: selects inside the core File explorer instead of a list of its own",
+   "plugin": "File Commander",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same selection goal in its own view; keeps the core File explorer",
+   "plugin": "Notebook Navigator",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps in the core File explorer on toggle, clear and delete",
+   "plugin": "Sidebar Keyboard Navigation",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same selection goal in its own view; works in the core File explorer",
+   "plugin": "Yazi Explorer",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "File-explorer plugin that adds checkboxes, keyboard selection, rule-based selection, and batch delete to Obsidian's core File explorer.",
+ "tags": [
+  "file-explorer",
+  "checkboxes",
+  "batch-processing",
+  "glob-patterns",
+  "touch",
+  "keyboard-navigation"
+ ],
+ "textHash": "7ffe1da2b6adad75970be969fcfaf963ee4bcb83"
+}

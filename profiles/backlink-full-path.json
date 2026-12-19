@@ -1,0 +1,82 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show full paths for backlinks in the Backlinks pane",
+  "Add parent folders only where names collide, one at a time until they differ",
+  "Configure path display settings by stored key",
+  "Open a bundled demo vault from a command"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is a separate demo vault rather than the README; a copy ships with each release and can be opened with a desktop-only command. Beta versions install through BRAT.",
+ "intent": "improve",
+ "intentEvidence": "Full paths in the Backlinks pane, so notes sharing a name are distinguishable — shown side by side with Obsidian's default.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Notes with the same name kept in several project folders showed as identical rows, with no way to tell which was which without opening each one.",
+ "primary": "links",
+ "problem": "The Backlinks pane lists notes by name only, so same-named notes kept in different folders appear as identical rows.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "c9575d41aa662b0d5491fd2544710453a0c55d99",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same path-context goal; labels each row with its path instead of grouping rows",
+   "plugin": "Backlinks Enhanced",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same path-context goal; keeps the core Backlinks pane and adds paths to its rows",
+   "plugin": "Hierarchical Backlinks",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same disambiguation goal; targets the Backlinks pane instead of the graph",
+   "plugin": "Context Titles",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Covers part of it: a property as the shown name; adds the folder path, roots, trimming and folder-note names",
+   "plugin": "Front Matter Title",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same path-display goal; targets the Backlinks pane instead of tabs",
+   "plugin": "Tab File Path",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same disambiguation goal; targets the Backlinks pane instead of tabs",
+   "plugin": "Unique Tab Labels",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Shows each backlink's full path in the Backlinks pane so notes that share a name can be told apart.",
+ "tags": [
+  "backlinks",
+  "relative-paths"
+ ],
+ "textHash": "0bdd95d497b917b48f707426c5e46e660d36df79"
+}

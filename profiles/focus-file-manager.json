@@ -1,0 +1,80 @@
+{
+ "also": [
+  "automation",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Manage files and folders in multiple layouts",
+  "Create named focus zones with file shortcuts",
+  "Batch rename, create, edit, merge, and split files",
+  "Run move, copy, and backup automation rules",
+  "Connect external paths such as WebDAV, NAS, and network drives"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Tags view",
+   "Properties view",
+   "Templates",
+   "Search",
+   "Bookmarks",
+   "Vim mode",
+   "Hotkeys"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No telemetry or fees; only WebDAV and AI background removal connect to the network. The mobile version is experimental, and some features use Obsidian internals that may change between versions. Batch operations modify files directly, so backing up the vault is recommended.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Obsidian's built-in file explorer lacks batch operations, focus zones, external path access, and flexible multi-pane layouts for managing many vault files.",
+ "profiledAt": "2026-12-12",
+ "provider": "Nvidia",
+ "readmeHash": "cb2754a8560b9d8e79d190aed179b56642209023",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Obsidian's Bookmarks core plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Templater syntax can be run",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian desktop app",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "File manager plugin that adds focus zones, batch operations, automation, external paths, and multiple layouts to manage vault files.",
+ "tags": [
+  "batch-processing",
+  "file-explorer",
+  "folder-structure",
+  "yaml",
+  "webdav",
+  "nas"
+ ],
+ "textHash": "d901c1cde34caded760faec2189c936ac857938d"
+}

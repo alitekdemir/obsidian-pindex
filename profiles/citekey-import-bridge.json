@@ -1,0 +1,87 @@
+{
+ "also": [
+  "links"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Receive citekeys from Zotero",
+  "Run Zotero Integration imports",
+  "Open imported literature notes",
+  "Save note links in Zotero items",
+  "Open linked notes from Zotero context menu"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Calls Zotero Integration's runImport(), which is not a formally stable public API and may need compatibility fixes after updates.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Users must leave Zotero, open Obsidian's command palette, run Zotero Integration, and search again for the paper they were just viewing.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "780a7b44adc3c2745f345cbcb8aaf75124bbb329",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Citekey Import Bridge calls Zotero Integration's runImport().",
+   "plugin": "Zotero Integration",
+   "type": "integrates"
+  },
+  {
+   "evidence": "install Better BibTeX. It gives every item a unique citekey",
+   "plugin": "Better BibTeX for Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The project has two small plugins that work together",
+   "plugin": "Zotero Citekey Bridge",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Right-click a paper in Zotero, and Obsidian creates a literature note",
+   "plugin": "Zotero",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Zotero Integration",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Better BibTeX for Zotero",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Obsidian plugin that receives citekeys from Zotero, runs Zotero Integration imports, and opens the created literature note.",
+ "tags": [
+  "zotero",
+  "bibtex",
+  "literature-notes",
+  "citations"
+ ],
+ "textHash": "14fa344e090a23e904b16909c93801dc781504e1"
+}

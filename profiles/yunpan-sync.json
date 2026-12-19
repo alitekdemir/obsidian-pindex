@@ -1,0 +1,66 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "sync vault files with 360AI Cloud Disk",
+  "detect changed files incrementally",
+  "resolve concurrent edit conflicts",
+  "resume interrupted large-file transfers",
+  "filter sync paths by name or wildcard"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not the official Obsidian Sync service; it only synchronizes with 360AI Cloud Disk.",
+ "extras": "Not the official Obsidian Sync service and not endorsed by Obsidian; cloud data is governed by 360AI Cloud Disk terms. Requires Obsidian 1.11.4+; manual installation places files in the vault plugin folder, and the community installer may report no appropriate version.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian lacks built-in two-way synchronization with 360AI Cloud Disk, leaving users without a way to keep vaults consistent across devices on that service.",
+ "profiledAt": "2026-12-08",
+ "provider": "Nvidia",
+ "readmeHash": "90e814277af4f35f76984cbcee5e775d2ade635f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "360AI Cloud Disk",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "360AI Cloud Disk",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "360AI Cloud Disk account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Two-way sync plugin that mirrors an Obsidian vault with 360AI Cloud Disk using incremental transfers and conflict handling.",
+ "tags": [
+  "two-way-sync",
+  "oauth",
+  "conflict-resolution",
+  "ios",
+  "android"
+ ],
+ "textHash": "6df4073aa10d6d86dc3e285ecd2a1b673aab8f16"
+}

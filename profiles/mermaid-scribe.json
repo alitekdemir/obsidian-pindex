@@ -1,0 +1,63 @@
+{
+ "also": [
+  "editing",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Edit .mmd files with live preview",
+  "Highlight mermaid blocks in notes",
+  "Complete mermaid keywords and symbols",
+  "Show mermaid parse diagnostics",
+  "Export diagrams as SVG or PNG"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; diagnostics and export depend on Obsidian's window.mermaid and degrade if it is removed; only one plugin should own .mmd/.mermaid extensions at a time.",
+ "intent": "improve",
+ "intentEvidence": "upgrades ```mermaid code blocks in Markdown notes with highlighting, completion and inline diagnostics.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "code",
+ "problem": "Obsidian renders Mermaid but offers no dedicated editor for .mmd files or completion and diagnostics inside mermaid code blocks.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "66df8023af30de291cf70f98c114e2f8ee959eb1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "keep takeover enabled in either this plugin or the other one — not both.",
+   "plugin": "Mermaid View",
+   "type": "alternative"
+  },
+  {
+   "evidence": "The plugin uses the Mermaid implementation Obsidian exposes to plugins (window.mermaid) for diagnostics, exports and the optional frontmatter theme",
+   "plugin": "Mermaid",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Mermaid editor for .mmd files and code blocks with live preview, highlighting, completion, diagnostics, and SVG/PNG export.",
+ "tags": [
+  "mermaid",
+  "code-blocks",
+  "syntax-highlighting",
+  "live-preview",
+  "diagrams",
+  "color-picker",
+  "embeds"
+ ],
+ "textHash": "54cf2c51a9ab5825a458b04ea86ed627a029f6ac"
+}

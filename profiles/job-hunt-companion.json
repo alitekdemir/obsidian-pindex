@@ -1,0 +1,70 @@
+{
+ "also": [
+  "ai",
+  "data"
+ ],
+ "audience": [
+  "job seekers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Parse a pasted job posting into a structured note",
+  "Track application status with a dated timeline",
+  "Build a board of due-soon and stale applications",
+  "Match resume bullets to posting requirements with a local model",
+  "Draft likely interview questions with what each one checks"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free and MIT licensed, with no accounts, API keys or telemetry; without Ollama only the regex pass, board, status workflow and calendar export work. Sections the user has edited are kept under an \"earlier, kept\" heading, but a section with no stored fingerprint can be partly overwritten.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "Job seekers keep applications in scattered notes or spreadsheets, with no structured posting note, status history, or view of deadlines and applications that have gone quiet.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "7b13ebf86cb3bb9c9fedf53e1aba90adce5c3580",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "let a local model (via Ollama) point out which of your resume bullets answer which requirement",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "properties you can query with Dataview or Bases",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Job application tracker that turns a pasted posting into a structured note, status timeline and board, plus local-model resume and interview prep.",
+ "tags": [
+  "ollama",
+  "local-llm",
+  "ics",
+  "dataview",
+  "privacy"
+ ],
+ "textHash": "68bba3c4b21a1eeed931f1bad66d340c139dba86"
+}

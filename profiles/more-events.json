@@ -1,0 +1,55 @@
+{
+ "also": [],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Publish workspace events",
+  "Expose plugin lifecycle events",
+  "Announce context menu openings",
+  "Broadcast file and canvas changes",
+  "Provide typed event contract"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is an interactive demo vault; beta versions installable via BRAT; debug messages hidden by default.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "developers",
+ "problem": "Obsidian's public API does not expose named, typed workspace events for plugin lifecycle, context menus, files, canvas, tasks, commands, Sync, and mobile keyboard, forcing plugins to patch internals individually.",
+ "profiledAt": "2026-12-12",
+ "provider": "Nvidia",
+ "readmeHash": "ab259669203e50a43b970936d980eb0c0b49e961",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Covers part of Advanced Canvas: only its canvas events",
+   "plugin": "Advanced Canvas",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps Vault Automation's property-change events",
+   "plugin": "Vault Automation",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Event publisher that exposes named, typed Obsidian workspace events so other plugins can subscribe without patching internals.",
+ "tags": [
+  "plugin-management",
+  "context-menu"
+ ],
+ "textHash": "a54a7adf9a8d4ff84a7cd74048d42157116bc1da"
+}

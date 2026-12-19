@@ -1,0 +1,79 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "List inline checkbox tasks as rows in Bases",
+  "Filter, sort and group tasks by task or note fields",
+  "Tick, edit and add tasks in place",
+  "Show tasks as a board, calendar or Gantt-style timeline",
+  "Color tasks by due date, priority or note property"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not only a task timeline; it also lists tasks as a table, board and calendar in Obsidian Bases.",
+ "extras": "Free, no account, works entirely offline; requires Obsidian 1.13+ with the Bases core plugin enabled.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Obsidian Bases shows notes, not individual tasks, so checkbox tasks scattered across notes cannot be filtered, sorted or edited together.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "4198eceeff334ea1a5cfab1945c44de43603b338",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Tasklines adds a view to Bases with one row per checkbox task",
+   "plugin": "Bases",
+   "type": "extends"
+  },
+  {
+   "evidence": "Tasklines reads and writes Tasks plugin emoji and Dataview fields",
+   "plugin": "Tasks plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Tasks plugin",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Tasklines adds a Bases view that lists inline checkbox tasks as rows across table, board, calendar and timeline layouts.",
+ "tags": [
+  "tasks-plugin",
+  "dataview",
+  "inline-fields",
+  "gantt",
+  "checkboxes",
+  "recurring-tasks",
+  "due-dates"
+ ],
+ "textHash": "a799b900daf6ef0e8146f03721b840c11aa77f9d"
+}

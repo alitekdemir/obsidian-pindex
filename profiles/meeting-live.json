@@ -1,0 +1,104 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Record meetings locally",
+  "Transcribe speech in real time",
+  "Generate stage summaries",
+  "Create meeting minutes",
+  "Convert recordings to notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, developed and tested on macOS with Windows and Linux supported in code but untested, requires Obsidian 1.11.4 or later; plugin is free but cloud services need own accounts and mostly charge.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian notes cannot record a live meeting, transcribe speech in real time, and keep summaries linked to the transcript in the same note.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "f1e91136d90f761d0e7c53bcd0e17be3712f379d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "one Volcengine key gives you live transcription and recorded files",
+   "plugin": "Volcengine",
+   "type": "integrates"
+  },
+  {
+   "evidence": "one DeepSeek key gives you the language model",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Deepgram. Model nova-3; the language follows Recognition language",
+   "plugin": "Deepgram",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AssemblyAI. Live model universal-3-5-pro (Mandarin and Japanese among its languages, hotwords, optional speaker labels)",
+   "plugin": "AssemblyAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI and Groq files. whisper-1 (OpenAI) and whisper-large-v3 (Groq) are the defaults",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "add Local (sherpa-onnx) for live transcription",
+   "plugin": "sherpa-onnx",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Speech recognition service API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Language model API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "sherpa-onnx",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "whisper.cpp",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Live meeting workspace embedded in notes that records locally, transcribes in real time, and generates AI summaries and meeting notes.",
+ "tags": [
+  "speech-to-text",
+  "transcription",
+  "meeting-notes",
+  "summarization",
+  "api-key",
+  "deepgram",
+  "openai",
+  "whisper"
+ ],
+ "textHash": "0c6616f99860d7b3ac35d9ab1718ec5ea2923180"
+}

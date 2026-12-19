@@ -1,0 +1,65 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Push vault files and folders to IMA",
+  "Pull IMA notes and knowledge bases into vault",
+  "Check sync differences between vault and IMA",
+  "List duplicate and cleanup items in IMA",
+  "Run scheduled automatic sync"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only and not affiliated with Tencent or IMA. The IMA write API has no update or delete, so changed files are versioned or moved to a recycle-bin folder, and signed download links expire after about 8 hours.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to sync vault files and folders with IMA knowledge bases or personal notes, or to pull IMA content back into the vault.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "8216180e80f7d3b4351c395a6cfa2876e722018e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "推送到 IMA 知识库或个人笔记",
+   "plugin": "IMA",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "IMA",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "IMA Client ID / API Key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Bidirectional sync plugin that pushes vault files and folders to IMA knowledge bases or personal notes and pulls IMA content back into the vault.",
+ "tags": [
+  "two-way-sync",
+  "api-key",
+  "scheduling",
+  "duplicate-detection"
+ ],
+ "textHash": "d1776ade35928192bf2cca89d3ae79c3a16ee6c5"
+}

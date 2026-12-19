@@ -1,0 +1,83 @@
+{
+ "also": [
+  "project-management"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Render fenced ticket blocks as issue cards",
+  "Cache issue fields with a fetch time",
+  "Refresh a card from the server",
+  "Copy a one-line Markdown ticket reference",
+  "Refresh a saved list of issue URLs on a schedule"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general issue tracker or editor; it only displays GitHub Enterprise issues as read-only cards.",
+ "extras": "Core features are free; server profiles, scheduled saved-list refresh and the local project list require a GitHub Sponsors payment of $9/month or $29 once. Cached issue text is stored in the vault's data.json and can sync with the vault; tokens use Obsidian SecretStorage. Requires Obsidian 1.13.4 or later. Public GitHub issues, pull-request merge status and Markdown body rendering are out of scope.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "So an engineer can keep a release plan next to the tickets that explain it.",
+ "primary": "integrations",
+ "problem": "Private GitHub Enterprise tickets referenced in a note cannot be read without leaving Obsidian, and copying their details by hand goes stale.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "ad3f5e8c2960eb030b4917577fee2c4a760b14f4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It uses the REST API of the HTTPS Enterprise Server you select.",
+   "plugin": "GitHub Enterprise Server",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GitHub Enterprise Server",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub Enterprise Server account with access to the issues",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub read token",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "NoteMods Pro via GitHub Sponsors",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account that sponsors the author",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Renders fenced ticket blocks into cards showing a GitHub Enterprise issue's title, state, labels, author and body, with a local cache.",
+ "tags": [
+  "github",
+  "issue-tracking",
+  "api-key",
+  "secret-storage",
+  "offline",
+  "code-blocks",
+  "freemium"
+ ],
+ "textHash": "43efcc7f7f2ad19f70bf146907609cc98e71bad2"
+}

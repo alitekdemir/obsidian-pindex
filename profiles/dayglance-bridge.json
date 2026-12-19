@@ -1,0 +1,90 @@
+{
+ "also": [
+  "tasks",
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show dayGLANCE agenda in sidebar",
+  "Sync tasks with daily notes",
+  "Sync tasks from chosen folders and tags",
+  "Link notes to dayGLANCE projects and goals",
+  "Add selected text to dayGLANCE as task"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists",
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires a self-hosted GLANCEvault server with dayGLANCE syncing to it; there is no hosted GLANCEvault or account with the plugin author.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "dayGLANCE folder access alone cannot show its agenda inside Obsidian or keep tasks in daily, folder, and project notes in step while dayGLANCE is closed.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "a2c83c32b2990389e31833565dbdfbdfccb61b27",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connects an Obsidian vault to dayGLANCE, a privacy-first day planner.",
+   "plugin": "dayGLANCE",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A self-hosted GLANCEvault server, dayGLANCE's sync server, with dayGLANCE syncing to it.",
+   "plugin": "GLANCEvault",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Templater is supported",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the others receive the result through Obsidian Sync.",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "dayGLANCE",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "GLANCEvault",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Bridge that shows a dayGLANCE agenda in the sidebar and syncs tasks between dayGLANCE and daily, folder, and project notes.",
+ "tags": [
+  "agenda",
+  "daily-notes",
+  "obsidian-sync",
+  "two-way-sync",
+  "encryption",
+  "templater"
+ ],
+ "textHash": "7427c1231b06bf4c0f82f624cfbe80d0eedd0e57"
+}

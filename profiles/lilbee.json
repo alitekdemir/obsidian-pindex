@@ -1,0 +1,78 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Index vault files for search",
+  "Answer questions with citations",
+  "Crawl websites into vault",
+  "Download and manage local models",
+  "Generate wiki pages from indexed notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Downloads a local server and models totaling several GB on first use; runs outside the vault and needs 8 GB RAM minimum, with GPU recommended. Full reference is in an external Usage Guide.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian cannot search PDFs, code, ebooks and scans in a vault or answer questions from them with citations to the source line.",
+ "profiledAt": "2026-12-11",
+ "provider": "Google",
+ "readmeHash": "83c299a10b837ecdefa4817387e44f6003a2edfc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Already on Ollama or LM Studio? Keep them.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If your models already live in Ollama or LM Studio, point lilbee at the running server.",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install a coding-agent plugin like Claudian alongside lilbee and pair them in one click from a first-use prompt.",
+   "plugin": "Claudian",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Browse a built-in model catalog straight from Hugging Face Hub, then pull one with a click and run it locally.",
+   "plugin": "Hugging Face Hub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "API key for cloud models",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Local AI search engine and LLM manager that indexes a vault, answers with citations, crawls websites, and manages local models.",
+ "tags": [
+  "rag",
+  "local-llm",
+  "semantic-search",
+  "ai-chat",
+  "ollama",
+  "lm-studio",
+  "hugging-face"
+ ],
+ "textHash": "6968992d03839214ff50cc651da0bd0d80e68983"
+}

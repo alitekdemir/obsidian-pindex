@@ -1,0 +1,50 @@
+{
+ "also": [
+  "formats"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Decode HEIC and HEIF files locally with bundled WebAssembly libheif",
+  "Open HEIC files in a zoom and pan image view",
+  "Render HEIC note embeds in reading view and Live Preview",
+  "Convert HEIC files to PNG or JPEG",
+  "Cache decoded images in memory and on disk"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (isDesktopOnly is true); libheif and libde265 are inlined as base64 WASM in a single main.js, with no network requests or telemetry; a corrupt file shows an inline error without breaking the session; if another plugin also registers the heic extension, whichever loads last wins.",
+ "intent": "improve",
+ "intentEvidence": "Obsidian's built-in image view ties its zoom/pan to its own <img> loading path, which HEIC cannot satisfy.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "images",
+ "problem": "Obsidian opens .heic files as blank tabs and renders ![[photo.heic]] as a dead file card because Chromium ships no HEVC/HEIF decoder.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "f8d172bcf82d12b84c4b5fa01b1ce229a9a35891",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "HEIC/HEIF image viewer that decodes photos locally with bundled WebAssembly libheif, adding zoom, pan, note embeds, and PNG conversion.",
+ "tags": [
+  "heic",
+  "image-viewer",
+  "png",
+  "jpeg",
+  "offline",
+  "local-first"
+ ],
+ "textHash": "ab8ff02fde20a2bd86bbfacb127b6652aa308e1b"
+}

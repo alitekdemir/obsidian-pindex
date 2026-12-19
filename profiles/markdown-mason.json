@@ -1,0 +1,54 @@
+{
+ "also": [
+  "markdown",
+  "developers"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Cascade headings relative to the cursor position",
+  "Convert inline citations into footnotes, renumber and deduplicate them, and file them under Resources",
+  "Apply a 9-step cleanup recipe to pasted text as one undo step",
+  "Run the 13-step recipe on a selection or whole note",
+  "Install, import, bind to commands and hotkeys, and disable scripts individually"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only because it uses Node's fs module to store and run scripts as real files in the plugin folder; scripts are unsandboxed JavaScript with full plugin permissions, gated by a per-version disclosure and a per-script kill-switch. No default hotkeys are registered. Full walkthrough, script authoring and troubleshooting live in separate docs files.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "formatting",
+ "problem": "Text pasted from an LLM answer or web source arrives with heading levels that do not match the target note and citation numbers that restart at [1] and collide with existing footnotes.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "22fb4f8329553053956df9ed3c70915895a8eee5",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Obsidian 1.13.1 or newer, desktop only",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Markdown reshaper that fits pasted or whole-note text to a note's structure via heading cascade and footnote renumbering, plus a consent-gated script library.",
+ "tags": [
+  "clipboard",
+  "headings",
+  "javascript",
+  "lists",
+  "text-styling"
+ ],
+ "textHash": "d870622a348d7fcf3986abf1c3bec81380cd67fc"
+}

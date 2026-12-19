@@ -1,0 +1,70 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Lichen wiki notes to a vault folder",
+  "Upload vault edits to Lichen",
+  "Create a new Lichen wiki",
+  "Store conflicting edits in a conflicts folder",
+  "Sync private wikis after login"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Collects no telemetry and contacts only the hosts listed under Network use; a companion CLI in packages/cli is mentioned.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian vaults have no built-in way to read, edit, and sync Lichen wiki notes as local markdown files.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "1dbd623c03a92c577643b2bfa34c0d7310cc0c16",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Edit your Lichen wikis from Obsidian.",
+   "plugin": "Lichen",
+   "type": "integrates"
+  },
+  {
+   "evidence": "log in with the handle of your atmosphere account, such as Bluesky",
+   "plugin": "Bluesky",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Lichen",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "atmosphere account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Sync plugin that keeps Lichen wiki notes and vault markdown files in sync in both directions.",
+ "tags": [
+  "wiki",
+  "two-way-sync",
+  "bluesky",
+  "conflict-resolution"
+ ],
+ "textHash": "5f89b612f2f1d9dbe1b52b38babc6f54aaf8a40e"
+}

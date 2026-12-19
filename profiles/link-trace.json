@@ -1,0 +1,69 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export notes as ZIP files",
+  "Publish notes to Aliyun OSS or Tencent COS",
+  "Track page visits and reading progress",
+  "Copy shareable URLs to clipboard",
+  "Generate self-contained HTML pages"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a vault link analyzer; it publishes notes as web pages and tracks visitor statistics.",
+ "extras": "MIT license; requires Obsidian desktop 1.13.0+; analytics sends data to stats.viii.me and cannot confirm individual readers.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Obsidian notes are hard to share with people who do not have Obsidian, and there is no built-in way to track whether shared pages are opened or read.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "b7c50c8ec9aaee494c8c710ee3488acc1fa7873b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "upgrading from GoatCounter",
+   "plugin": "GoatCounter",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Choose Aliyun OSS or Tencent COS under Settings → Link Trace → Publish route.",
+   "plugin": "Aliyun OSS or Tencent COS",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Aliyun OSS or Tencent COS",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Aliyun OSS or Tencent COS account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Link Trace exports Obsidian notes as shareable web pages or ZIP files and tracks page visits with analytics.",
+ "tags": [
+  "zip",
+  "reading-progress",
+  "privacy"
+ ],
+ "textHash": "bf590ca6b9f0aaccfdd124baf228b7ae68e3cf30"
+}

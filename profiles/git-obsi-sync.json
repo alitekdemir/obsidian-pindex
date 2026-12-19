@@ -1,0 +1,66 @@
+{
+ "also": [
+  "git",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault across devices via GitHub",
+  "Auto-commit and push file changes",
+  "Download and merge remote changes",
+  "Resolve same-line edit conflicts",
+  "Create private repository per vault"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "README warns against using it together with Obsidian Sync, as they may conflict.",
+ "intent": "alternative",
+ "intentEvidence": "It's designed to replace, not complement, Obsidian Sync.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Users need their vault kept in step across desktop and mobile devices without paying for a sync subscription.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "73ea9081c2c8bf1551a1a1c0478877e77b5c8423",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync your Obsidian vault across every device using your own free private GitHub repo.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It's designed to replace, not complement, Obsidian Sync.",
+   "plugin": "Obsidian Sync",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Git sync plugin that syncs a vault across devices via a private GitHub repository using isomorphic-git.",
+ "tags": [
+  "github",
+  "two-way-sync",
+  "offline",
+  "version-history"
+ ],
+ "textHash": "fa38fc30e9738243cbce8e6c263e843c0a1c9aaf"
+}

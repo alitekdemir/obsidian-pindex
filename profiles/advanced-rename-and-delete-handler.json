@@ -1,0 +1,83 @@
+{
+ "also": [
+  "files",
+  "links"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Move attachments and folders with renamed notes",
+  "Update links and HTML, Bases and property paths on rename",
+  "Delete attachments and empty folders after note deletion",
+  "Preserve and reassign shared attachments",
+  "Sweep empty folders across the vault"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "All behaviors are off by default; detailed guides are in an external interactive demo vault, and the plugin stands aside while an older plugin carrying its own rename/delete copy is enabled.",
+ "intent": "improve",
+ "intentEvidence": "Obsidian updates the links pointing at a renamed note and stops there.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "attachments",
+ "problem": "Obsidian updates links on rename but does not move attachments, update HTML, Bases or property paths, or clean up attachments and empty folders after deletion.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "11255ac379da91aa287f98474517cb589476cb53",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same lifecycle goal; arbitrary existing layouts; shared attachments; include/exclude paths",
+   "plugin": "Attachment Manager",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Broader lifecycle scope: deletions too",
+   "plugin": "Consistent Attachments",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same lifecycle goal; any attachment layout rather than one folder per note; no paste capture",
+   "plugin": "Note Attachment Folder",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlapping Bases paths, plus links, attachments and HTML paths in notes; no undo history of its own",
+   "plugin": "Base Path Updater",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlapping property paths, plus HTML and Bases paths, attachments and deletions; no inline code or log",
+   "plugin": "Plain Path Relink",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative grouping: derives attachments from links and configured folders",
+   "plugin": "File Bundles (my plugin)",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Rename and delete handler that moves attachments and folders with notes, updates links and paths, and cleans up files left by deletions.",
+ "tags": [
+  "rename",
+  "broken-links",
+  "folder-structure",
+  "relative-paths",
+  "wikilinks",
+  "excalidraw"
+ ],
+ "textHash": "4db088ee3c55a683fa0fbc985764d1703c1de4a4"
+}

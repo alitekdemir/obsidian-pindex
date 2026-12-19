@@ -1,0 +1,68 @@
+{
+ "also": [
+  "formatting",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Converts Markdown into Slack, Discord, WhatsApp and Microsoft Teams syntax",
+  "Copies raw Markdown of a note or selection",
+  "Aligns Markdown tables into monospace code blocks",
+  "Protects inline and block LaTeX math from conversion",
+  "Adds copy commands to ribbon, mobile toolbar, context menu and file menu"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a file-format converter; it rewrites Markdown text into chat apps' clipboard formats.",
+ "extras": "Includes a technical write-up of Slack's internal clipboard format and manual test suites; Teams mobile support is limited (no real lists or tables, and copying a selection may copy the whole note on iOS).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Markdown pasted into chat apps keeps syntax those apps do not render, so headings, tables, task lists and math come out broken or misaligned.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "8b64af81d4a819880542d3180b13168b43ca04da",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "converts selected Markdown text or active notes into Slack, Discord, WhatsApp, and Microsoft Teams formats",
+   "plugin": "Slack",
+   "type": "integrates"
+  },
+  {
+   "evidence": "converts selected Markdown text or active notes into Slack, Discord, WhatsApp, and Microsoft Teams formats",
+   "plugin": "Discord",
+   "type": "integrates"
+  },
+  {
+   "evidence": "converts selected Markdown text or active notes into Slack, Discord, WhatsApp, and Microsoft Teams formats",
+   "plugin": "WhatsApp",
+   "type": "integrates"
+  },
+  {
+   "evidence": "converts selected Markdown text or active notes into Slack, Discord, WhatsApp, and Microsoft Teams formats",
+   "plugin": "Microsoft Teams",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Converts a selection or whole note from Markdown into Slack, Discord, WhatsApp or Microsoft Teams formatting, or copies raw Markdown.",
+ "tags": [
+  "slack",
+  "discord",
+  "clipboard",
+  "cjk"
+ ],
+ "textHash": "0caeddc720d47c1bd26365d336c0eb2508b27202"
+}

@@ -1,0 +1,79 @@
+{
+ "also": [
+  "calendar",
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Mirror CalDAV events and tasks as notes",
+  "Mirror CardDAV contacts as notes",
+  "Sync task notes with the server",
+  "Create and change events and contacts by command",
+  "Adopt existing notes by matching server entries"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Server stays source of truth with no bidirectional merge and no mirrored deletions; writes require explicit confirmed commands. Not yet verified live against mailbox.org or Nextcloud, tested against Radicale; full API and troubleshooting docs are in separate files.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Calendars, tasks and contacts on a CalDAV/CardDAV server are not linkable or queryable inside Obsidian and not part of the vault.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "6f7a0693115d9e4e623a8f3afdf7ff0296a3fcdb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "reads the status names out of this vault's own TaskNotes installation",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "tested against Radicale",
+   "plugin": "Radicale",
+   "type": "integrates"
+  },
+  {
+   "evidence": "mailbox.org or Nextcloud are the intended targets",
+   "plugin": "Nextcloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "mailbox.org or Nextcloud are the intended targets",
+   "plugin": "mailbox.org",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "CalDAV/CardDAV server",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "CalDAV and CardDAV sync plugin that mirrors server events, tasks and contacts as Markdown notes with explicit commands for writing back.",
+ "tags": [
+  "caldav",
+  "contacts",
+  "nextcloud",
+  "tasknotes"
+ ],
+ "textHash": "e1c8d6334db669796d318e7e07e74532651444fc"
+}

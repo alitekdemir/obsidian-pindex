@@ -1,0 +1,103 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Log media on month calendar days",
+  "Add titles from online search",
+  "Show cover art and entry details",
+  "Track rewatches and rereads by date",
+  "Summarize month in review statistics"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Stores all entries in one JSON file (default Media/media-cache.json) with a once-per-session .bak.json backup; saving is disabled if the file is unreadable or invalid JSON.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Obsidian has no built-in calendar for logging media consumed each day without creating a separate note per item.",
+ "profiledAt": "2026-12-10",
+ "provider": "Meta",
+ "readmeHash": "1b512edace4eadb2e28604b4406db71a8d9c8d06",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Movies and TV | TMDb | Yes. Free API key or read token at themoviedb.org/settings/api",
+   "plugin": "TMDb",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Games | IGDB (portrait covers) or RAWG",
+   "plugin": "IGDB",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Games | IGDB (portrait covers) or RAWG",
+   "plugin": "RAWG",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Anime | AniList | No",
+   "plugin": "AniList",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Books and comics | Open Library, Google Books | Optional Google Books key, which avoids \"rate limited\" errors",
+   "plugin": "Open Library",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Books and comics | Open Library, Google Books | Optional Google Books key, which avoids \"rate limited\" errors",
+   "plugin": "Google Books",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Podcasts | Apple Podcasts | No",
+   "plugin": "Apple Podcasts",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "TMDb API key or read token",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "IGDB Twitch Client ID and Secret",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "RAWG API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Books API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Month calendar that logs comics, manga, books, movies, TV, anime, games and podcasts by day with cover art and details from online sources.",
+ "tags": [
+  "cover-art",
+  "movies",
+  "podcasts",
+  "tmdb",
+  "api-key",
+  "reading-tracker"
+ ],
+ "textHash": "7beb228b7a8824e8018a1eecd1be5c7615134495"
+}

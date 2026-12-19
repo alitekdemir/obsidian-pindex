@@ -1,0 +1,113 @@
+{
+ "also": [
+  "ai",
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Capture encrypted journal notes",
+  "Show daily brief and meetings",
+  "Answer Myu questions with buttons",
+  "Chat about notes and people",
+  "Save canvases and conversations to vault"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free during beta; requires an askMyu account and network access to myu.askmyu.com; no offline or self-hosted mode. Meeting notes are server-readable; journal notes are encrypted.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to capture journal notes into an external encrypted assistant and see its daily brief and meeting prep beside notes.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "5b729623e74ebab469e4720a5c5fb0ef391ef5ba",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "connects your vault to askMyu",
+   "plugin": "askMyu",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Obsidian's Bases and the Dataview plugin can read.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google and Microsoft accounts, Slack and Zulip, all from settings.",
+   "plugin": "Google",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google and Microsoft accounts, Slack and Zulip, all from settings.",
+   "plugin": "Microsoft",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google and Microsoft accounts, Slack and Zulip, all from settings.",
+   "plugin": "Slack",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google and Microsoft accounts, Slack and Zulip, all from settings.",
+   "plugin": "Zulip",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a LinkedIn profile to confirm",
+   "plugin": "LinkedIn",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "askMyu",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Microsoft",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Slack",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Zulip",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Obsidian client for askMyu that captures encrypted journal notes, shows daily briefs and meetings, and chats with Myu beside notes.",
+ "tags": [
+  "journaling",
+  "meeting-notes",
+  "encryption",
+  "ai-chat",
+  "linkedin"
+ ],
+ "textHash": "0a633887cd40d640548f8880d108a32b2fffa7c6"
+}

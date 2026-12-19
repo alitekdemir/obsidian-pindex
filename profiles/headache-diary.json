@@ -1,0 +1,69 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Log daily pain, medication, and triggers",
+  "Store each day as a Markdown note",
+  "Show monthly and yearly patterns on a dashboard",
+  "Export diary data for doctor visits",
+  "Record preventive medication changes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Private with no network access or telemetry; phone layout last tested at version 0.1.1.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "Obsidian lacks a private, structured way to log daily headache symptoms, medication, and triggers and view long-term patterns.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "b9df75f8f194a9cf20a8acbc5ebe91d4166fe18a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The entries use the format of Bubble Vault.",
+   "plugin": "Bubble Vault",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The overview base needs Obsidian 1.9.10 or later with the core plugin Bases turned on",
+   "plugin": "Bases",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bubble Vault",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Headache and migraine diary that logs each day as a plain Markdown note with pain levels, medication, triggers, and a dashboard for patterns.",
+ "tags": [
+  "habit-tracking",
+  "bubble-vault",
+  "daily-notes",
+  "local-first"
+ ],
+ "textHash": "2f301d3807be31d2592a2ade0951cc5e9b9959da"
+}

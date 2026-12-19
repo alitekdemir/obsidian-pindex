@@ -1,0 +1,93 @@
+{
+ "also": [
+  "languages"
+ ],
+ "audience": [
+  "japanese-speakers-learning-english"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Look up word meanings",
+  "Detect duplicate words",
+  "Show CEFR difficulty levels",
+  "Review words as FSRS flashcards",
+  "Organize words into decks"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Freemium model: one deck is free, decks 2 and later require a paid Pro license key that is not yet on sale, and meanings are currently in Japanese only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "flashcards",
+ "problem": "Obsidian has no built-in vocabulary notebook or spaced-repetition review for learning English words.",
+ "profiledAt": "2026-12-09",
+ "provider": "Google",
+ "readmeHash": "cbca637686300b077817181c855f0661fabae3e4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "meanings by part of speech from Wiktionary, plus English definitions, examples and pronunciation from the Free Dictionary API",
+   "plugin": "Wiktionary",
+   "type": "integrates"
+  },
+  {
+   "evidence": "meanings by part of speech from Wiktionary, plus English definitions, examples and pronunciation from the Free Dictionary API",
+   "plugin": "Free Dictionary API",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Datamuse API | While you type in the add-word box, if Online suggestions is on",
+   "plugin": "Datamuse API",
+   "type": "integrates"
+  },
+  {
+   "evidence": "with your own API key (Gemini, OpenAI, DeepSeek, Groq, OpenRouter, a local Ollama, or any OpenAI-compatible server)",
+   "plugin": "Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "with your own API key (Gemini, OpenAI, DeepSeek, Groq, OpenRouter, a local Ollama, or any OpenAI-compatible server)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Gemini, OpenAI, DeepSeek, Groq, or OpenRouter API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Datamuse API key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Vocabit Pro license key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "English vocabulary notebook that looks up meanings, detects duplicates, shows CEFR levels, and reviews words as FSRS flashcards.",
+ "tags": [
+  "fsrs",
+  "spaced-repetition",
+  "vocabulary",
+  "english",
+  "japanese",
+  "dictionary",
+  "wiktionary"
+ ],
+ "textHash": "ff247fb9aa5cd3b446793becbba1e03338c2690a"
+}

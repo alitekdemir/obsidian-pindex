@@ -1,0 +1,75 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "synchronise vaults between devices",
+  "merge edits from multiple devices",
+  "encrypt vault contents per vault",
+  "restore earlier file versions",
+  "add devices with QR code"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "No hosted service is offered; the .obsidian folder is not synchronised, files over 100 MB by default stay on device, and encryption cannot be enabled after vault creation.",
+ "intent": "alternative",
+ "intentEvidence": "Red Sync is a self-hosted alternative to a sync subscription.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian users have no built-in way to synchronise vaults between their own devices through a server they host themselves without a sync subscription.",
+ "profiledAt": "2026-12-11",
+ "provider": "Google",
+ "readmeHash": "b4aabf825331e7aebd306a73911dfcca02d540aa",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Red Sync is a self-hosted alternative to a sync subscription.",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Cloudflare R2 keeps every file and a snapshot of each vault",
+   "plugin": "Cloudflare R2",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Red Sync server",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Docker",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Cloudflare R2 API token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Self-hosted sync service that synchronises a vault between devices through a user-hosted server with optional end-to-end encryption.",
+ "tags": [
+  "self-hosted",
+  "end-to-end-encryption",
+  "two-way-sync",
+  "version-history",
+  "cloudflare",
+  "docker"
+ ],
+ "textHash": "c9403b6b1ba3cdaa614c9dbbfe3efeb993581b91"
+}

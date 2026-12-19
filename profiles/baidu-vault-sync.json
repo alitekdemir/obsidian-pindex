@@ -1,0 +1,66 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes and attachments via Baidu Netdisk",
+  "Store version history in Netdisk",
+  "Create local conflict copies",
+  "Propagate deletions to local trash",
+  "Transfer credentials via encrypted QR code"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "No end-to-end encryption; file contents and paths upload over HTTPS, credentials are stored without additional encryption, and version files accumulate in Netdisk quota. Settings UI is in Chinese.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Users who store files in Baidu Netdisk have no way to sync a local vault to a cloud vault there.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "d86fdca5bdc1cee292b59b356a8effb416c26435",
+ "readmeSource": "README.md#English",
+ "relations": [
+  {
+   "evidence": "Connect each local vault to an independent cloud vault under one Baidu Netdisk account and application.",
+   "plugin": "Baidu Netdisk",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Baidu account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Baidu developer application credentials",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Baidu Netdisk sync plugin that connects each local vault to an independent cloud vault with polling, version history and conflict copies.",
+ "tags": [
+  "oauth",
+  "two-way-sync",
+  "version-history",
+  "trash",
+  "chinese"
+ ],
+ "textHash": "340faba8688ecf5840ed6024fed6ea3697701aef"
+}

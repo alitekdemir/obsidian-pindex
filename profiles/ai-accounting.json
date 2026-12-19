@@ -1,0 +1,135 @@
+{
+ "also": [
+  "ai",
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read receipt photos and notes",
+  "Draft and review ledger entries",
+  "Import bank statements from CSV",
+  "Track budgets, refunds and transfers",
+  "Export ledger to CSV"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free and MIT-licensed with no account; API keys stay in Obsidian's Keychain and are not synced, inbox folders send files to the configured AI service immediately, and Obsidian 1.13 or later is required.",
+ "intent": "improve",
+ "intentEvidence": "Ledger view for Bases.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "finance",
+ "problem": "Recording expenses from receipt photos, notes and bank statements requires manual transcription, categorisation and currency conversion to build a monthly ledger.",
+ "profiledAt": "2026-12-12",
+ "provider": "Meta",
+ "readmeHash": "d4ae91c4808f8a0fe5d77d431958d9c80664973a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Ledger view for Bases.",
+   "plugin": "Bases",
+   "type": "extends"
+  },
+  {
+   "evidence": "Claude Code, Codex and Gemini through Antigravity (agy) on this computer can read note text and file statement rows.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code, Codex and Gemini through Antigravity (agy) on this computer can read note text and file statement rows.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code, Codex and Gemini through Antigravity (agy) on this computer can read note text and file statement rows.",
+   "plugin": "Antigravity (agy)",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Providers: OpenAI, Anthropic and Gemini first, then DeepSeek, OpenRouter, Qwen, Kimi, Zhipu GLM, SiliconFlow, Ollama, LM Studio",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Providers: OpenAI, Anthropic and Gemini first, then DeepSeek, OpenRouter, Qwen, Kimi, Zhipu GLM, SiliconFlow, Ollama, LM Studio",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Providers: OpenAI, Anthropic and Gemini first, then DeepSeek, OpenRouter, Qwen, Kimi, Zhipu GLM, SiliconFlow, Ollama, LM Studio",
+   "plugin": "Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Providers: OpenAI, Anthropic and Gemini first, then DeepSeek, OpenRouter, Qwen, Kimi, Zhipu GLM, SiliconFlow, Ollama, LM Studio",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Providers: OpenAI, Anthropic and Gemini first, then DeepSeek, OpenRouter, Qwen, Kimi, Zhipu GLM, SiliconFlow, Ollama, LM Studio",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Providers: OpenAI, Anthropic and Gemini first, then DeepSeek, OpenRouter, Qwen, Kimi, Zhipu GLM, SiliconFlow, Ollama, LM Studio",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Providers: OpenAI, Anthropic and Gemini first, then DeepSeek, OpenRouter, Qwen, Kimi, Zhipu GLM, SiliconFlow, Ollama, LM Studio",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Exchange rates | Free, from frankfurter.app, cached in the plugin folder",
+   "plugin": "frankfurter.app",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Antigravity (agy)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Multi-currency Markdown ledger that turns receipt photos and notes into reviewed entries, with budgets, charts and CSV export.",
+ "tags": [
+  "budgeting",
+  "currency",
+  "api-key",
+  "openai",
+  "claude-code",
+  "codex",
+  "antigravity",
+  "vision-models"
+ ],
+ "textHash": "4ca8b4f4f8bc09afab0915f516a030d27b497725"
+}

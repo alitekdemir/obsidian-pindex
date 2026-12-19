@@ -1,0 +1,77 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Find related notes by similarity",
+  "Search vault semantically by meaning",
+  "Answer questions grounded in retrieved notes",
+  "Reformat selected text with LLM transforms",
+  "Suggest wikilinks for notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Distributed through its own catalog via AnySource Sideloader, not Obsidian's community directory; full guides live in docs/ elsewhere, and the Plugin API v1 is described as experimental.",
+ "intent": "improve",
+ "intentEvidence": "Semantic search — find notes by meaning, not just keywords.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Obsidian search matches keywords rather than meaning, making it hard to find related notes or ask what the vault knows about a topic.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "bcf3ec3f273fa4a62aa91f658f9d1a3c14c4c5e8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If the LLM Lab plugin is installed, Vault Retrieval reports its LLM calls to it",
+   "plugin": "LLM Lab",
+   "type": "integrates"
+  },
+  {
+   "evidence": "use your index from Claude Code & other agents, desktop only",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible embedding endpoint (e.g. Ollama)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible LLM endpoint (e.g. LM Studio)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Hosted provider API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Local semantic retrieval plugin that finds related notes, searches by meaning, and provides grounded chat over a vault embedding index.",
+ "tags": [
+  "semantic-search",
+  "embeddings",
+  "rag",
+  "local-llm",
+  "offline",
+  "mcp"
+ ],
+ "textHash": "5e6ef334b4132d293b9bec91d0ef0db413918402"
+}

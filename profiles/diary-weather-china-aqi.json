@@ -1,0 +1,63 @@
+{
+ "also": [
+  "integrations",
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Fill weather and AQI frontmatter fields in the current note",
+  "Batch-fill missing fields across a diary folder after a read-only preview",
+  "Search a built-in mainland China province/city/county index by name, pinyin or alias",
+  "Compute AQI with HJ 633-2026 or HJ 633-2012 according to the note date",
+  "Customize property names and weather/AQI output templates"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a weather app or forecast viewer; it only writes weather and AQI values into note frontmatter.",
+ "extras": "Settings and command names are in Chinese. AQI values are model estimates from Open-Meteo/CAMS, not official monitoring-station readings, and are only available from 2016-01-01. Open-Meteo's free public endpoints are for non-commercial use.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "properties",
+ "problem": "Weather and air-quality lines in daily notes are easy to leave blank, and filling them by hand means looking up data and formatting it consistently.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "7097d6185d11cb7ef735bcbd78cac3351731ec37",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Data comes from Open-Meteo, AQI is calculated with the Chinese national standards",
+   "plugin": "Open-Meteo",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Open-Meteo",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Fills weather and China-standard AQI values into diary note frontmatter from Open-Meteo, with batch fill, templates and optional auto-fill.",
+ "tags": [
+  "weather",
+  "daily-notes",
+  "yaml",
+  "chinese",
+  "batch-processing"
+ ],
+ "textHash": "e90d53ac10bcc2d5f4e534c9f7516f22dd1599f9"
+}

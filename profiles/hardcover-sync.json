@@ -1,0 +1,80 @@
+{
+ "also": [
+  "properties"
+ ],
+ "audience": [
+  "book readers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Sync book notes with Hardcover",
+  "Import reading status, ratings, dates, and progress",
+  "Import and publish book reviews",
+  "Generate a reading-list overview",
+  "Customize note layout and metadata"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.11.5 or later; a vault links to one Hardcover account; back up before first import into a vault with existing book notes.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Book notes in Obsidian drift out of date when reading status, ratings, dates, progress, and reviews change on Hardcover.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "9c1edca2c8c1c617dbf5ee791aea8d63636d7173",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Keep your existing Obsidian book notes in sync with Hardcover.",
+   "plugin": "Hardcover",
+   "type": "integrates"
+  },
+  {
+   "evidence": "use your own Markdown template or an optional Templater template.",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Hardcover",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "personal API token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Obsidian plugin that syncs book notes with a Hardcover library, importing reading status, ratings, dates, progress, and reviews.",
+ "tags": [
+  "reading-tracker",
+  "reading-progress",
+  "note-creation",
+  "yaml",
+  "templater",
+  "api-key"
+ ],
+ "textHash": "c84ea36a5e5eb569c958bdfac4cb7c163d17ab25"
+}

@@ -1,0 +1,76 @@
+{
+ "also": [
+  "ai",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync the vault to a hosted memory over Git",
+  "Expose the memory to AI clients over MCP",
+  "Choose or create the memory a vault syncs into",
+  "Flag notes that cannot be merged in a conflicts note",
+  "Show sync status and actions in the status bar"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, with mobile planned. Each account includes up to 100 MB of storage; notes are kept in an EU-hosted per-tenant git repo and the memory token is stored in Obsidian's encrypted storage. No network requests are made until the user connects or syncs.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted to stop copying notes into every chatbot by making the vault one shared memory that every AI reads and writes.",
+ "primary": "syncing",
+ "problem": "Notes must be copied into each AI chatbot separately, so the same context does not follow the user across apps.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "db4184fda8def2ff955f74591c801ea7584093a3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claude / ChatGPT / Cursor read and write the same notes",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude / ChatGPT / Cursor read and write the same notes",
+   "plugin": "ChatGPT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude / ChatGPT / Cursor read and write the same notes",
+   "plugin": "Cursor",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Agentage account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "memory token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Two-way Git sync between an Obsidian vault and a hosted Agentage memory that AI clients read and write over MCP.",
+ "tags": [
+  "mcp",
+  "ai-agents",
+  "claude",
+  "cursor"
+ ],
+ "textHash": "1c760433d862111cf02a4697278594a36ecf4e5a"
+}

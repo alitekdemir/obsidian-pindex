@@ -1,0 +1,67 @@
+{
+ "also": [
+  "review"
+ ],
+ "audience": [
+  "students"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Write basic, reversed, cloze, image-occlusion and type-in cards in Markdown",
+  "Schedule reviews with the FSRS-5 algorithm",
+  "Review decks from a folder-based dashboard with daily limits",
+  "Filter study sessions by tag, card state or card limit",
+  "Export, import and sync review data through CouchDB"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a math or theorem tool; it is a spaced repetition flashcard plugin.",
+ "extras": "Local-first with no telemetry; sync is opt-in and the CouchDB password is stored unencrypted in data.json. Review data lives in the plugin's data.json, with an IndexedDB copy when PouchDB is enabled.",
+ "intent": "alternative",
+ "intentEvidence": "Lemma vs Anki",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Most spaced repetition tools require leaving your knowledge base, exporting notes, and managing a secondary database.",
+ "primary": "flashcards",
+ "problem": "Spaced repetition usually means leaving the vault, exporting notes and keeping a separate card database.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "e277748d4e39a78758cc88fc48f8c8c02d82943d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Lemma vs Anki",
+   "plugin": "Anki",
+   "type": "alternative"
+  },
+  {
+   "evidence": "optional sync through your own CouchDB or Cloudant instance",
+   "plugin": "CouchDB",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "CouchDB",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "FSRS-based spaced repetition plugin that turns tagged Markdown notes into flashcard decks with dashboard review, statistics and optional CouchDB sync.",
+ "tags": [
+  "fsrs",
+  "spaced-repetition",
+  "cloze",
+  "image-occlusion",
+  "couchdb",
+  "anki"
+ ],
+ "textHash": "8ea54426141b932aed6e32ac71d79481ffeb6d03"
+}

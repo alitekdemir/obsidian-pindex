@@ -1,0 +1,83 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Display notes in eight database views",
+  "Edit frontmatter properties inline",
+  "Create records from forms, sources, and templates",
+  "Compute formulas, relations, and rollups",
+  "Filter, sort, group, and summarize records"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Properties view",
+   "Page preview",
+   "Templates",
+   "Embeds",
+   "Search"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Runs locally with no external transmission of vault content; databases are Markdown files with db_view: true and embedded views are read-only by default.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Editing properties across many Markdown notes requires opening each note, with no single editable database view over the same files.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "8b9dc776016d76143050ce52bcee34bd7fed6a4b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Internal links reuse the core Page preview plugin and honor your modifier-key settings.",
+   "plugin": "Page preview",
+   "type": "extends"
+  },
+  {
+   "evidence": "Record templates | Markdown, Obsidian Templates, or Templater files",
+   "plugin": "Obsidian Templates",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Record templates | Markdown, Obsidian Templates, or Templater files",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Page preview",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Local-first database plugin that shows Markdown notes as editable table, board, gallery, list, chart, calendar, timeline, and form views.",
+ "tags": [
+  "local-first",
+  "inline-editing",
+  "spreadsheet",
+  "gallery",
+  "timeline",
+  "wikilinks",
+  "drag-and-drop"
+ ],
+ "textHash": "b84b13ad579eb2fb8da756630f27fe0b8ffff9a0"
+}

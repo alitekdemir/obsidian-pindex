@@ -1,0 +1,67 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "sync notes and attachments between vaults",
+  "review incoming changes before import",
+  "verify downloaded ZIP packages",
+  "maintain an index-only note catalog",
+  "insert multiple file attachments into notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a relay server or cloud sync service; it prepares ZIPs locally and leaves transfers to the user.",
+ "extras": "Free to use with voluntary sponsorship via Aifadian; no Vault Relay account, relay server, Baidu API key, or paid Baidu membership required. Requires Obsidian 1.5.0 or later. Upgrading from vault-relay-v4 requires migrating settings before enabling.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Users need to move notes and attachments between Obsidian vaults on different devices while reviewing incoming changes before they are written.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "314ed390020383a183e6be30dc4d3a538dea6622",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The upload and download controls open Baidu Netdisk (pan.baidu.com) in your browser.",
+   "plugin": "Baidu Netdisk",
+   "type": "integrates"
+  },
+  {
+   "evidence": "upgrading from the original vault-relay-v4 ID",
+   "plugin": "vault-relay-v4",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Baidu Netdisk",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 3
+ },
+ "summary": "Vault sync tool that transfers notes and attachments between Obsidian vaults using incremental ZIP packages and reviews changes before import.",
+ "tags": [
+  "zip",
+  "encryption",
+  "local-first",
+  "offline",
+  "headings",
+  "chinese"
+ ],
+ "textHash": "e27cd0f76fa879c74cd387c01ab92ace5f73dc84"
+}

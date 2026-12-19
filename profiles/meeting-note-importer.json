@@ -1,0 +1,63 @@
+{
+ "also": [
+  "calendar",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create notes from .ics files",
+  "Capture meetings dragged from Outlook for Mac",
+  "Enter meeting details manually",
+  "Fill notes from a custom template",
+  "Skip meetings that already have a note"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an importer of existing meeting notes from other note apps; it generates new notes from calendar invites or manual entry.",
+ "extras": "Desktop-oriented: drag-and-drop and the direct Outlook integration rely on desktop APIs, and mobile behaviour is stated as untested. Adding a UI language requires editing the i18n JSON files and rebuilding with npm run build.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Obsidian has no built-in way to turn a calendar invite into a note, so meeting details have to be retyped by hand.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "cab54233cd8c562e767a0dea179c45477d4bc8c7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Drag a meeting directly from Outlook for Mac — no file export needed",
+   "plugin": "Outlook",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Outlook for Mac",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Meeting note generator that creates structured notes from .ics calendar files, Outlook drag-and-drop, or manual entry, using configurable templates.",
+ "tags": [
+  "ics",
+  "outlook",
+  "meeting-notes",
+  "note-creation",
+  "drag-and-drop",
+  "localization"
+ ],
+ "textHash": "f44e9688c241de7ba21cbf1cfa9b425c4c719f5d"
+}

@@ -1,0 +1,79 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Pair devices with QR codes",
+  "Selectively sync notes and folders",
+  "Transfer notes one-time between devices",
+  "Encrypt requests and file bodies",
+  "Back up overwritten content before syncing"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Public beta; host must remain awake with Obsidian open on the same private LAN, .obsidian is excluded, files over 20 MB are skipped by default, and the HTTP port must not be exposed to the public internet.",
+ "intent": "alternative",
+ "intentEvidence": "Using it as a free Obsidian Sync alternative",
+ "lifecycle": "experimental",
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Users have no built-in way to selectively sync notes between their own devices on a trusted local network without a cloud server or subscription.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "12387d1955be279e71b7578abca91f32658a0b94",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Using it as a free Obsidian Sync alternative",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "LAN Vault Sync, MIT: desktop-host/mobile-client topology and Obsidian protocol QR pairing.",
+   "plugin": "LAN Vault Sync",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Vault Bridge, MIT: cross-platform bundle and mobile distribution lessons.",
+   "plugin": "Vault Bridge",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Peer Share, MIT: mobile transfer and pairing concepts.",
+   "plugin": "Peer Share",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Self-hosted LiveSync: encrypted setup URIs and conflict-handling concepts.",
+   "plugin": "Self-hosted LiveSync",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Obsidian Decentralized, GPL-3.0: WebRTC and application-layer encryption were studied; no GPL source code was copied.",
+   "plugin": "Obsidian Decentralized",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "LAN sync plugin that selectively transfers and syncs notes between paired devices over a trusted local network with encrypted payloads.",
+ "tags": [
+  "qr-code",
+  "encryption",
+  "local-first",
+  "two-way-sync",
+  "one-way-sync",
+  "ios"
+ ],
+ "textHash": "875b20d03238e08914fc25b721005d874a3efe4e"
+}

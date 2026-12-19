@@ -1,0 +1,91 @@
+{
+ "also": [
+  "properties",
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Detect broken links live",
+  "Repair heading and block links automatically",
+  "List vault problems with quick fixes",
+  "Check frontmatter and Markdown syntax",
+  "Check paths, attachments and web addresses"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Outgoing links",
+   "Properties view",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is in an external interactive demo vault; beta versions are offered via BRAT.",
+ "intent": "alternative",
+ "intentEvidence": "Same goal as Broken Heading Links for headings and blocks; live instead of on demand",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Broken links, embeds, and invalid frontmatter are not reported when they break, so problems accumulate unnoticed across the vault.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "463248d96b905c8de5a18f12f6aca15b2a2d81ff",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Coming from Vault Problems or Consistent Attachments and Links? Your settings carry over: see Moving from other plugins.",
+   "plugin": "Vault Problems",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Covers every category of its consistency report live (broken links, path compatibility, misplaced attachments)",
+   "plugin": "Consistent Attachments and Links",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Same goal as Broken Heading Links for headings and blocks; live instead of on demand",
+   "plugin": "Broken Heading Links",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal as Broken Link Cleaner; live instead of on demand",
+   "plugin": "Broken Link Cleaner",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal as Broken Links; adds headings, blocks, embeds, properties and reference links",
+   "plugin": "Broken Links",
+   "type": "alternative"
+  },
+  {
+   "evidence": "With Advanced Metadata Cache installed, HTML tags that Obsidian's sanitizer changes or removes are listed too",
+   "plugin": "Advanced Metadata Cache",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Advanced Metadata Cache",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Live vault checker that finds broken links, embeds, properties and syntax errors as they occur and offers quick fixes and automatic repairs.",
+ "tags": [
+  "broken-links",
+  "wikilinks",
+  "embeds",
+  "headings",
+  "block-references",
+  "vault-health",
+  "yaml"
+ ],
+ "textHash": "d2d286c31e6e905b068e1e4cd689bf7ce1eae73a"
+}

@@ -1,0 +1,93 @@
+{
+ "also": [
+  "writing",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Cast three-coin Yijing readings",
+  "Show hexagrams and changing lines",
+  "Save readings as Markdown notes",
+  "Interpret readings with a local LLM",
+  "Generate meditation images locally"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Properties view",
+   "Callouts",
+   "Embeds",
+   "Command palette"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.15.1+; optional AI and image features stay off until configured; API keys are stored in Obsidian's keychain.",
+ "intent": "alternative",
+ "intentEvidence": "Native Obsidian re-implementation of the oracle core from the Yijing web/app project.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "The author wanted a focused Obsidian plugin where the vault is the oracle journal, not a port of the whole Yijing web/app project.",
+ "primary": "thinking",
+ "problem": "Obsidian has no built-in way to cast I Ching readings and keep them as searchable, linkable notes.",
+ "profiledAt": "2026-12-06",
+ "provider": "Baidu",
+ "readmeHash": "07d38a345d0c42abfd013d9337e53ae97c259330",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "generate one image per reading from the hexagram's curated motif, through the Local Image Generator plugin.",
+   "plugin": "Local Image Generator",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With the LLM Endpoint Manager installed, the endpoints and keys come from there instead.",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Native Obsidian re-implementation of the oracle core from the Yijing web/app project.",
+   "plugin": "Yijing web/app project",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Local Image Generator",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible local server",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Yijing oracle plugin that casts three-coin I Ching readings, shows hexagrams, and saves each reading as a Markdown note.",
+ "tags": [
+  "local-first",
+  "offline",
+  "local-llm",
+  "ollama",
+  "lm-studio",
+  "note-creation",
+  "journaling"
+ ],
+ "textHash": "1e412df2b4c38b1389829bac61c828d69f8c6848"
+}

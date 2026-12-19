@@ -1,0 +1,79 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Deploy bundled Python backend",
+  "Sync Zoom My Notes into vault",
+  "Save notes as Markdown with frontmatter",
+  "Schedule background sync jobs",
+  "Run interactive Zoom login"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; uses Zoom's internal undocumented My Notes API endpoints that could change, with a legacy page-scraper fallback; detailed design in docs/ARCHITECTURE.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Zoom My Notes summaries and speaker-attributed transcripts are not available as Markdown notes in the vault.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "4af334f973e1ce26236c271631c57068de765d8e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "sync Zoom AI Companion / My Notes (summaries, participants, tags and speaker-attributed transcripts) into your vault",
+   "plugin": "Zoom AI Companion / My Notes",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Zoom account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Microsoft Edge",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google Chrome",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Chromium",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Desktop plugin that deploys a Python backend to sync Zoom My Notes summaries and transcripts into vault Markdown notes.",
+ "tags": [
+  "zoom",
+  "transcription",
+  "meeting-notes",
+  "one-way-sync",
+  "python"
+ ],
+ "textHash": "d157b5572cdbb6815428e5ec4e761bfbd6580888"
+}

@@ -1,0 +1,74 @@
+{
+ "also": [
+  "search",
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search Bible verses by reference",
+  "Search Bible verse text by phrase",
+  "Insert Korean and English verses side by side",
+  "Insert verses using configurable templates"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Command palette",
+   "Search",
+   "Callouts"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Verse text is fetched on demand from external sites and held in memory only; phrase search downloads about 11 MB once per session, and inserted passages can include a source line crediting the translation and site.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "research",
+ "problem": "Obsidian has no built-in way to search Korean or English Bible verses by reference or phrase and insert them into a note.",
+ "profiledAt": "2026-12-09",
+ "provider": "Google",
+ "readmeHash": "bed6c96a499837b1a609fe266e17d745c4cb539c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the plugin downloads the 개역한글 (KRV) or KJV/ESV text from bolls.life once per session and searches it fuzzily",
+   "plugin": "bolls.life",
+   "type": "integrates"
+  },
+  {
+   "evidence": "개역개정 (GAE), 개역한글 (KRV), 새번역 (NIR) | www.bskorea.or.kr (Korean Bible Society)",
+   "plugin": "www.bskorea.or.kr",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "bolls.life",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "www.bskorea.or.kr",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Bible verse search tool that finds Korean and English passages by reference or phrase and inserts them with a configurable template.",
+ "tags": [
+  "bible",
+  "scripture",
+  "korean",
+  "english",
+  "multilingual",
+  "fuzzy-search"
+ ],
+ "textHash": "7eb03cf0ddb51b031766268b88c77b054c995b2b"
+}

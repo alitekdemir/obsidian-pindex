@@ -1,0 +1,74 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Turn Markdown notes into flashcards",
+  "Schedule reviews with FSRS",
+  "Run timed exams",
+  "Generate cards with AI",
+  "Import and export Anki decks"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Stores cards, schedules, review logs and exams as plain files in the vault; works offline except for optional AI and Anki sync.",
+ "intent": "alternative",
+ "intentEvidence": "Coming from Spaced Repetition? Disable it and enable Flashcard Studio.",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "flashcards",
+ "problem": "Obsidian has no built-in spaced-repetition flashcard system, so users must leave their notes to review them in apps like Anki.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "23fbadc34dbfb41b51a6163831c557e81125dd57",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Coming from Spaced Repetition? Disable it and enable Flashcard Studio.",
+   "plugin": "Spaced Repetition",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Import .apkg and text files with their media and decks, and export back to Anki.",
+   "plugin": "Anki",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Anki with AnkiConnect",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Flashcard Studio turns Markdown notes into spaced-repetition flashcards with FSRS scheduling, exams, image occlusion, and AI card generation.",
+ "tags": [
+  "fsrs",
+  "anki",
+  "spaced-repetition",
+  "image-occlusion",
+  "text-to-speech"
+ ],
+ "textHash": "ecd992216c18d7923a47d214c404be20f303e69d"
+}

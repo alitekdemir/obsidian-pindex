@@ -1,0 +1,84 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "read vault notes",
+  "search vault text and properties",
+  "edit vault notes via tool calls",
+  "chat with bring-your-own models",
+  "connect remote MCP servers"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is hosted at tardigrde.github.io/obsidian-agentic-chat; by design it has no shell, no stdio MCP, and no semantic search.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no native agent that can read, search, and edit the vault through approved, visible tool calls on desktop and mobile.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "3be0ab95c8011911f0562fa55e311856053b4099",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Bring your own model: OpenRouter, Ollama, or an OpenAI-compatible gateway.",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Bring your own model: OpenRouter, Ollama, or an OpenAI-compatible gateway.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Built on the pi packages by Mario Zechner (@earendil-works/pi-agent-core, @earendil-works/pi-ai), MIT.",
+   "plugin": "@earendil-works/pi-agent-core",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Vault tool, path-safety, exact-edit, search, and JSONL session patterns were adapted from lhr0909/pi-obsidian by Simon Liang (MIT / 0BSD).",
+   "plugin": "lhr0909/pi-obsidian",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenRouter API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Agentic AI chat in the sidebar that reads, searches, and edits the vault through visible tool calls using a bring-your-own model.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "llm",
+  "openrouter",
+  "ollama",
+  "mcp",
+  "byok",
+  "local-llm"
+ ],
+ "textHash": "cb9069ea82706f6341cf1ebcf3f888d4839097d8"
+}

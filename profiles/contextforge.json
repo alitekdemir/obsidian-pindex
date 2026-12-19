@@ -1,0 +1,92 @@
+{
+ "also": [
+  "search",
+  "export"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Search Markdown notes and return exact excerpts with citations",
+  "Fit selected context to a token budget and context preset",
+  "Export cited context as Markdown with change receipts",
+  "Serve context to MCP clients such as Codex and Claude Code",
+  "Run optional offline semantic and hybrid search"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a tokenizer or text-compression tool; it selects and exports cited note excerpts within a token budget.",
+ "extras": "Indexes and model assets are kept outside the vault under ~/.contextforge/; the MCP companion is installed by a separate installer, not by the plugin. Settings in data.json can contain paths and exclusion patterns, and connection backups may hold client credentials.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "AI coding agents need relevant project context from a vault without pasting whole notes or blowing past a token budget.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "ff539498f5fc86d9f47e5caee584cbad64e861c6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect for Codex, Claude Code, Claude Desktop or Cursor.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Use claude mcp get token-saver to check the connection.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "merges only its entry into the Claude Desktop and Cursor user settings",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "merge this entry into the project's .cursor/mcp.json or your user MCP configuration",
+   "plugin": "Cursor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "downloads and verifies about 35 MB of pinned BGE-small assets from Hugging Face",
+   "plugin": "Hugging Face",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js 22.20 or newer with npm",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "MCP client (Codex, Claude Code, Claude Desktop, Cursor)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Local-first retrieval engine that finds cited Markdown excerpts for AI agents within a token budget, with optional offline semantic search.",
+ "tags": [
+  "mcp",
+  "ai-agents",
+  "semantic-search",
+  "token-usage",
+  "citations",
+  "claude-code",
+  "codex",
+  "embeddings"
+ ],
+ "textHash": "2951f97983883d7fc6b6065a4e4c0794bde511f2"
+}

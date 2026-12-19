@@ -1,0 +1,84 @@
+{
+ "also": [
+  "sidebar",
+  "editing"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Author declarative JSON modules",
+  "Render modules inside notes",
+  "Bind modules to frontmatter properties",
+  "Call declared HTTPS APIs",
+  "Run opt-in sandboxed scripts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an AI chat plugin; it renders declarative JSON modules authored by an external Agent.",
+ "extras": "API secrets are stored in the plugin data file unencrypted; avoid syncing it to untrusted locations. Mobile, callouts, and Bases rendering are unverified. There is no in-plugin AI chat interface.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Obsidian has no native runtime for agent-authored mini-apps inside notes that bind to frontmatter properties and call declared HTTPS APIs without separate plugins.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "0cb342db968288c3662475723c707da74030bd90",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "for example Claude Code or Codex",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "for example Claude Code or Codex",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "calls Open-Meteo without an API key",
+   "plugin": "Open-Meteo",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian desktop",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code or Codex",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "HTTPS API returning JSON",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Agent Widgets runs declarative JSON modules inside Obsidian notes, binding them to frontmatter properties and declared HTTPS APIs.",
+ "tags": [
+  "ai-agents",
+  "claude-code",
+  "codex",
+  "yaml",
+  "drag-and-drop"
+ ],
+ "textHash": "11adc41b060eda7cb8c2625c541ed76a50949ce5"
+}

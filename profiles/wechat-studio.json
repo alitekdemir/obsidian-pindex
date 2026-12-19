@@ -1,0 +1,79 @@
+{
+ "also": [
+  "integrations",
+  "formatting"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Preview notes in 15 editorial styles",
+  "Copy rich text to WeChat editor",
+  "Push drafts to WeChat Draft Box",
+  "Upload and compress note images",
+  "Export Colophon proof slip as PNG"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish",
+   "Format converter"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Obsidian 1.11.4+); secrets stored in Obsidian secretStorage and stripped from data.json; embedded notes are skipped with a panel notice.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Obsidian notes do not render as styled articles in the WeChat Official Account editor, and images and drafts must be handled manually.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "74b1dd2bd9efc1d1d6cae2c24da6284667020fce",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Push directly to your WeChat Official Account Draft Box",
+   "plugin": "WeChat Official Account",
+   "type": "integrates"
+  },
+  {
+   "evidence": "with optional Cloudinary upload & Feishu temporary image transfer",
+   "plugin": "Cloudinary",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Feishu temporary image transfer",
+   "plugin": "Feishu",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "WeChat Official Account AppID and AppSecret",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Cloudinary API secret",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "WeChat Official Account formatter that previews notes in 15 editorial styles, copies rich text, and pushes drafts with image upload.",
+ "tags": [
+  "wechat",
+  "clipboard",
+  "image-hosting",
+  "image-compression",
+  "feishu",
+  "drafts"
+ ],
+ "textHash": "1f4beeeb4951621e032dd6849563a0683b0f8326"
+}

@@ -1,0 +1,61 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes and attachments to a private S3-compatible bucket",
+  "Record operations in a replayable journal",
+  "Preserve and restore note version history",
+  "Support empty folders and a readable bucket-root copy",
+  "Report sync history and request counts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "full"
+ },
+ "disambiguation": "Not a journaling or daily-notes plugin; \"journal\" refers to its internal operation log.",
+ "extras": "Desktop-only and requires Obsidian 1.11.4 or later. Not end-to-end encrypted; the storage provider can read contents. The bucket copy and history are not independent backups. Credentials are kept in Obsidian Secret Storage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian lacks a built-in way to sync a vault to a user-controlled S3-compatible bucket while keeping recoverable note history.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "363631cc25ac8366bb9f6539403b9df2470d6470",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "S3-compatible storage provider",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "S3 access key ID and secret access key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Desktop-only sync plugin that mirrors a vault to a private S3-compatible bucket using an operation journal and version history.",
+ "tags": [
+  "s3",
+  "cloudflare",
+  "version-history",
+  "conflict-resolution",
+  "secret-storage"
+ ],
+ "textHash": "05b7c45c4278a925df5a990b91b8a63c4a6eda39"
+}

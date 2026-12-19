@@ -1,0 +1,66 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Score candidate tags against notes",
+  "Apply tags to individual notes",
+  "Apply tags to batches of notes",
+  "Review tag suggestions before applying",
+  "Undo recent tag additions"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Tags view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires paid credits with the chosen AI provider; Jev via TypeSafe is the default model. An optional Node CLI lets agents review or apply tags outside Obsidian.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "tags",
+ "problem": "Manually tagging notes one by one creates inconsistent labels and a bloated vocabulary, and Obsidian lacks a built-in way to score existing tags across many notes at once.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "f4686eb5eccec46e44008da2aa1f2194ec9fb63f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Jev via TypeSafe is the default model.",
+   "plugin": "TypeSafe",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenRouter routes requests to a hosting provider.",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "TypeSafe, OpenRouter, OpenAI, or Gemini API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "AI tag matcher that scores and applies existing or provided vault tags to notes one at a time or in bulk using decision models.",
+ "tags": [
+  "llm",
+  "openai",
+  "gemini",
+  "openrouter",
+  "batch-processing"
+ ],
+ "textHash": "f69e5b0b024fef23d18b342cc16fee65e35ceec9"
+}

@@ -1,0 +1,74 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export notes with pandoc",
+  "Preview and edit pandoc command",
+  "Translate Obsidian syntax with Lua filter",
+  "Save per-note export settings in frontmatter",
+  "Process citations with bibliography and CSL style"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; starts pandoc and PDF engine directly without a shell, refuses pipes and other programs, and makes no network requests itself.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Built for people who do not want a black box between their manuscript and the final file.",
+ "primary": "export",
+ "problem": "Pandoc does not understand Obsidian wikilinks, embeds, comments and callouts, and its command and parameters are normally hidden.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "5bbe77bfee34ecf4bbaef475439a7ccee399a5e3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Export Obsidian notes with pandoc: PDF, Word, ODT, HTML, LaTeX or Markdown.",
+   "plugin": "pandoc",
+   "type": "integrates"
+  },
+  {
+   "evidence": "pandoc-crossref for @fig:, @tbl: and @sec: references.",
+   "plugin": "pandoc-crossref",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "pandoc",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "pandoc-crossref",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "PDF engine (tectonic, TeX Live, MacTeX or MiKTeX)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Pandoc export dialog that shows every parameter and exact command, with live log and editable Lua filter for Obsidian syntax.",
+ "tags": [
+  "pandoc",
+  "citations",
+  "docx",
+  "wikilinks",
+  "embeds",
+  "callouts",
+  "crossref"
+ ],
+ "textHash": "d1d1a395dde2832d2e99b49f5c03dbcd49a46e9e"
+}

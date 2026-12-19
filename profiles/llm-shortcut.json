@@ -1,0 +1,73 @@
+{
+ "also": [
+  "commands",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Turn Markdown prompt files into commands",
+  "Run prompts against the active note through an OpenAI-compatible provider",
+  "Stream responses into the editor at the cursor or selection",
+  "Show responses in a Markdown popup instead of editing the note",
+  "Limit the context characters sent around the selection"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Command palette"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a hotkey manager; it turns prompt files into command palette commands.",
+ "extras": "API keys are saved in plain text in the plugin's data.json; by default the entire active note is sent to the provider even when only one paragraph is selected.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author found copy-pasting reused prompts tedious and wanted prompts kept as plain Markdown files in the vault and run like native commands.",
+ "primary": "ai",
+ "problem": "Reusing the same prompts means repeated copy-pasting, with no way to run saved prompts as native Obsidian commands.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "daa8c0042f23af2422eac77de751caa3e37e0665",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Use your own OpenAI-compatible providers (OpenAI, OpenRouter, and others with compatible endpoints)",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenRouter setup example",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible provider",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Provider API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Maps a folder of Markdown prompt files to command palette commands that run prompts against the active note via an OpenAI-compatible provider.",
+ "tags": [
+  "llm",
+  "prompts",
+  "openai",
+  "openrouter",
+  "openai-compatible",
+  "byok"
+ ],
+ "textHash": "f207565031dbd93d064cbd6e0d3f5a110f4c5e1e"
+}

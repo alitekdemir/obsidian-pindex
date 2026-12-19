@@ -1,0 +1,90 @@
+{
+ "also": [
+  "editing",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Zoom and pan Mermaid diagrams",
+  "Edit diagrams visually or in code",
+  "Switch diagram themes",
+  "Export diagrams as PNG and SVG",
+  "Import diagrams from images"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an Obsidian Canvas plugin; it enhances Mermaid blocks inline in notes.",
+ "extras": "Privacy note states no external requests are made on its own; images are sent only to a user-configured Vision endpoint when importing an external screenshot, and its own PNG/SVG exports embed source for offline restore.",
+ "intent": "improve",
+ "intentEvidence": "turns every mermaid code block into a fast, interactive canvas",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Mermaid code blocks in Obsidian are static and require manual code editing to change, zoom, or export diagrams.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "c98386cf5010dade2633a0ddd0645b5218e516a2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "OpenAI-compatible API (OpenAI, OpenRouter, SiliconFlow / Qwen-VL, custom proxies)",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI-compatible API (OpenAI, OpenRouter, SiliconFlow / Qwen-VL, custom proxies)",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama (Local, private) — runs 100% locally (e.g. qwen2.5vl:latest) with no API key required",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google Gemini (gemini-2.5-flash, etc.)",
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Anthropic Claude (claude-sonnet-4-20250514, etc.)",
+   "plugin": "Anthropic Claude",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Vision AI API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Mermaid diagram editor that turns code blocks into zoomable canvases with visual editing, themes, and PNG/SVG export.",
+ "tags": [
+  "mermaid",
+  "diagrams",
+  "png",
+  "svg",
+  "zoom",
+  "fullscreen",
+  "byok",
+  "vision-models"
+ ],
+ "textHash": "e5685ed6de4db5a827d3089f3a9d956ff4d6b9fb"
+}

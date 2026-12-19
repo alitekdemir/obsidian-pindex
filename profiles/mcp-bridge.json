@@ -1,0 +1,104 @@
+{
+ "also": [
+  "ai",
+  "data"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Expose vault files to MCP clients",
+  "Query Dataview with DQL",
+  "Count LLM tokens in notes",
+  "Run Graph-RAG semantic search",
+  "Read, write, rename, and delete vault files"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Files",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only plugin; previously named obsidian-opencode-mcp-plugin; Bearer tokens stored outside the vault in ~/.config/obsidian-mcp/tokens.json.",
+ "intent": "alternative",
+ "intentEvidence": "Forked and expanded from iansinnott/obsidian-claude-code-mcp",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no native way for LLM agents and MCP clients to read, edit, or query vault notes programmatically.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "b051ed09cb7c914d515f41f749e0b4401943c2f1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Forked and expanded from iansinnott/obsidian-claude-code-mcp (0BSD license).",
+   "plugin": "iansinnott/obsidian-claude-code-mcp",
+   "type": "fork"
+  },
+  {
+   "evidence": "Dataview — required for query_dataview",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Vector Search (vector-search) + running Ollama — required for vault_semantic_search",
+   "plugin": "Vector Search",
+   "type": "integrates"
+  },
+  {
+   "evidence": "for Claude Code, Claude Desktop, Cursor, Codex, OpenCode, Antigravity, and any standard MCP client",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Vector Search",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "MCP client",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "MCP server plugin that exposes Obsidian vault files, metadata, backlinks, Dataview, Graph-RAG, and token counting to LLM clients.",
+ "tags": [
+  "mcp",
+  "claude-code",
+  "codex",
+  "opencode",
+  "dataview",
+  "ollama",
+  "rag",
+  "semantic-search"
+ ],
+ "textHash": "6f11d2c239c305fa969ae7833f9a39a186f5ad4f"
+}

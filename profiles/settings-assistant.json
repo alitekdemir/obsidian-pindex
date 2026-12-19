@@ -1,0 +1,76 @@
+{
+ "also": [
+  "syncing",
+  "backup"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Apply reviewed settings profiles",
+  "Compare settings changes in a diff",
+  "Redact secrets from profiles and chat",
+  "Restore settings from snapshots",
+  "Draft profiles with a local-LLM chat"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Hotkeys"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Version 1 writes only other plugins' data.json and hotkeys.json; CLI commands never apply or restore settings; full documentation is in linked pages including docs/API.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Settings in JSON files are easy to change incorrectly by hand and hard to undo.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "5f56c9b0004aecfe5e35772bf3017d0a9530833f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Lessons learned from Config Sync (MIT, xooooooooox/obsidian-config-sync) informed several edge cases.",
+   "plugin": "Config Sync",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Endpoints come from the LLM Endpoint Manager if it is installed, otherwise from a local list in the settings.",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible local server",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Settings manager that changes app and plugin settings via reviewed profiles or local-LLM chat, with secret redaction, diffs, and snapshots.",
+ "tags": [
+  "local-llm",
+  "openai-compatible",
+  "diff",
+  "cli",
+  "secret-storage",
+  "ollama",
+  "lm-studio"
+ ],
+ "textHash": "2fb281f4f26db6ef3d1a0a5119609c217a2bd2b9"
+}

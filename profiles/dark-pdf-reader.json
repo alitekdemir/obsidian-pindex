@@ -1,0 +1,51 @@
+{
+ "also": [
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "detect scanned pages",
+  "apply dark filter to scan pages",
+  "cache page classifications per document",
+  "preload and classify nearby pages",
+  "override page classification manually"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a standalone PDF reader; it only adds dark filtering to scanned pages inside Obsidian's built-in PDF viewer.",
+ "extras": "Desktop only; accesses Obsidian's internal PDF.js viewer, which may break with future updates.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "appearance",
+ "problem": "Obsidian's built-in PDF dark mode inverts text pages but leaves scanned pages bright white, causing glare in dark environments.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "31a589c141ac850bfbd1c8ddfba9de40fd5320e8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "PDF dark-mode plugin that detects scanned pages and applies a dark filter only to those pages while leaving text pages to Obsidian's built-in dark mode.",
+ "tags": [
+  "dark-mode",
+  "offline",
+  "privacy"
+ ],
+ "textHash": "fd97f185c9fcf064b8b7cc8f253779a1a569bc99"
+}

@@ -1,0 +1,77 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run timed mock exams from Markdown sets",
+  "Grade multiple-choice answers instantly",
+  "Copy prompts for agent grading of free text",
+  "Repeat missed or unpracticed questions",
+  "Validate exam sets with fix prompts"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Local-only with no network, accounts, or API keys; mobile use is untested; formerly MD Study Engine with unchanged plugin ID.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "flashcards",
+ "problem": "Obsidian has no built-in way to turn notes into timed mock exams with spoiler-free answering, grading, and targeted repetition of missed questions.",
+ "profiledAt": "2026-12-16",
+ "provider": "Google",
+ "readmeHash": "b00b9eb56cd76453b37fd3011348e024861f66a2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Your own AI agent (Claude Code, Codex, Cursor, …) writes the exam sets as plain Markdown",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Your own AI agent (Claude Code, Codex, Cursor, …) writes the exam sets as plain Markdown",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Your own AI agent (Claude Code, Codex, Cursor, …) writes the exam sets as plain Markdown",
+   "plugin": "Cursor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a prompt turns a set into an Anki import file",
+   "plugin": "Anki",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "AI agent (Claude Code, Codex, Cursor)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Mock exam plugin that turns lecture notes into Markdown exam sets graded by an external AI agent, with timed practice and repeat-mistakes review.",
+ "tags": [
+  "exam-prep",
+  "ai-agents",
+  "claude-code",
+  "codex",
+  "prompts",
+  "anki"
+ ],
+ "textHash": "d5df4b159245d3d3b1b1745ad5309c558c99c992"
+}

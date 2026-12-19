@@ -1,0 +1,66 @@
+{
+ "also": [
+  "editing",
+  "collaboration"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Track suggested edits with CriticMarkup",
+  "Anchor comment threads to text selections",
+  "Comment on code blocks without altering code",
+  "Enforce editing modes via frontmatter",
+  "Review all suggestions vault-wide with filters"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Beta fork; README warns to use it in a test or backed-up vault first. Attribute-block metadata (0.14) requires all collaborators on Inkling 0.13 or later, and Commentator cannot read it. Frontmatter-enforced modes are not hard technical enforcement and suit high-trust teams only.",
+ "intent": "alternative",
+ "intentEvidence": "This is a fork of Commentator.",
+ "lifecycle": "experimental",
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "To support collaborative editing and self-review with tracked changes, and to fix data-safety bugs found in Commentator.",
+ "primary": "annotation",
+ "problem": "Obsidian has no built-in way to propose tracked changes or leave anchored comments when reviewing or co-editing notes.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "ab0630a4e4793f0d0e0e334ab9c2e16f13334018",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is a fork of Commentator.",
+   "plugin": "Commentator",
+   "type": "fork"
+  },
+  {
+   "evidence": "collaborative editing (with tools like Relay)",
+   "plugin": "Relay",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Relay",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "CriticMarkup editor for Obsidian that tracks suggested edits, anchors comment threads to text selections, and supports a reviewer-only comment mode.",
+ "tags": [
+  "criticmarkup",
+  "comments",
+  "annotations",
+  "code-blocks"
+ ],
+ "textHash": "0a41e4a82f02aa2c43d6aab3b5031b6f80bd8907"
+}

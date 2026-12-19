@@ -1,0 +1,78 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Play 54 Vim missions framed as story transmissions",
+  "Materialize missions as throwaway notes edited with Vim mode",
+  "Track line progress, time and keystrokes in a HUD",
+  "Award XP, levels and per-mission best scores",
+  "Answer Vim questions through an optional LLM chat"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Vim mode"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an AI Vim engine or a Vim-mode replacement; it is a game that has you edit real notes with Obsidian's own Vim mode.",
+ "extras": "The optional CIPHER uplink is labelled experimental. Documentation, troubleshooting and security notes live on an external docs site. The command-line commands are read-only and never start, reset or submit a mission.",
+ "intent": "improve",
+ "intentEvidence": "Missions materialize as throwaway notes you edit with Obsidian's own Vim mode",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted players to learn Vim almost by accident, with the story as the hook.",
+ "primary": "vim",
+ "problem": "Practising Vim keybindings is dry and detached from real editing, with no in-editor exercise loop that gives feedback and tracks progress.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "77200c08b403b2b9a865daf676464dbb69fca7d3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If the LLM Endpoint Manager plugin is installed, the endpoints (and their keys) come from it instead",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "CIPHER then sends its questions to Anthropic's API instead of a local model",
+   "plugin": "Claude",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible LLM endpoint (LM Studio, Ollama, OpenRouter)",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key for endpoints that require one",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Cyberpunk spy-thriller game that teaches Vim through 54 missions you fix in real Obsidian notes using Vim mode.",
+ "tags": [
+  "keyboard-navigation",
+  "gamification",
+  "llm",
+  "ollama",
+  "claude"
+ ],
+ "textHash": "c7eaf2ceec5f78ee04332c88d80e63a3a9b90f71"
+}

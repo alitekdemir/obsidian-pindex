@@ -1,0 +1,136 @@
+{
+ "also": [
+  "search",
+  "ocr"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with notes and cite passages",
+  "Search vault semantically and by keyword",
+  "Convert documents to Markdown with OCR",
+  "Search web alongside vault notes",
+  "Connect external AI tools via MCP"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Format converter",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium with paid Pro lifetime license for up to three devices; API usage is billed separately by providers, and cloud providers receive prompts, selected context, indexed text, page images, or search queries depending on the feature.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Finding relevant passages across a vault by meaning and verifying AI answers against sources are difficult in Obsidian alone.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "d420b90543575a4fcddb6f5f158798e8c3450aad",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "You can also connect a compatible local endpoint such as Ollama.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For scanned pages, local PaddleOCR downloads its models on first use.",
+   "plugin": "PaddleOCR",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For Claude, Codex, Cursor or another MCP client",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For Claude, Codex, Cursor or another MCP client",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For Claude, Codex, Cursor or another MCP client",
+   "plugin": "Cursor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supported services include Tavily, Perplexity, Brave Search, Exa, SerpApi, You.com and DeepSeek.",
+   "plugin": "Tavily",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supported services include Tavily, Perplexity, Brave Search, Exa, SerpApi, You.com and DeepSeek.",
+   "plugin": "Perplexity",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supported services include Tavily, Perplexity, Brave Search, Exa, SerpApi, You.com and DeepSeek.",
+   "plugin": "Brave Search",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supported services include Tavily, Perplexity, Brave Search, Exa, SerpApi, You.com and DeepSeek.",
+   "plugin": "Exa",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supported services include Tavily, Perplexity, Brave Search, Exa, SerpApi, You.com and DeepSeek.",
+   "plugin": "SerpApi",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supported services include Tavily, Perplexity, Brave Search, Exa, SerpApi, You.com and DeepSeek.",
+   "plugin": "You.com",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supported services include Tavily, Perplexity, Brave Search, Exa, SerpApi, You.com and DeepSeek.",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Web search provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "MCP client such as Claude, Codex, or Cursor",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "AI chat plugin that searches notes semantically, answers with citations, converts documents, and connects external tools via MCP.",
+ "tags": [
+  "ai-chat",
+  "semantic-search",
+  "mcp",
+  "citations",
+  "ollama",
+  "claude",
+  "codex"
+ ],
+ "textHash": "e98b15773cf9f34247fe292cfd413d926f15a27a"
+}

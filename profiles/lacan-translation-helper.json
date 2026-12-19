@@ -1,0 +1,104 @@
+{
+ "also": [
+  "ai",
+  "syncing"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Read aligned bilingual seminar segments",
+  "Edit translations, comments, and notes per segment",
+  "Create chapter notes and translation skeletons",
+  "Sync seminar texts, attachments, and knowledge entries",
+  "Look up French terms and get AI segment interpretation"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Search",
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; seminar features require a vault in the translation project format, and AI text may leave the device via the selected CLI model service despite the local read-only Agent.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Obsidian has no built-in way to read aligned French and Chinese seminar segments, track translation progress, or look up French terms in context.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "ecaa3c71bd912533a7a7647df3323f86dee2e840",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "支持 Codex CLI、Claude Code、DeepSeek Harness",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "支持 Codex CLI、Claude Code、DeepSeek Harness",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "支持 Codex CLI、Claude Code、DeepSeek Harness",
+   "plugin": "DeepSeek Harness",
+   "type": "integrates"
+  },
+  {
+   "evidence": "只有读取、更新欧路生词本时才需要 欧路 API 授权码",
+   "plugin": "欧路生词本",
+   "type": "integrates"
+  },
+  {
+   "evidence": "从 KotobaRin 的 WordPress 同域文库接口同步",
+   "plugin": "WordPress",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Codex CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "DeepSeek Harness",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "欧路 API 授权码",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Desktop plugin for reading Lacan seminars with bilingual French-Chinese text, segment notes, translation tools, and read-only AI interpretation.",
+ "tags": [
+  "chinese",
+  "translation",
+  "dictionary",
+  "text-to-speech",
+  "claude-code",
+  "codex",
+  "deepseek",
+  "ai-chat"
+ ],
+ "textHash": "645bfafd94485843416bd468817f73874428f7f6"
+}

@@ -1,0 +1,94 @@
+{
+ "also": [
+  "developers",
+  "export"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run fenced code blocks in place and show output under the block",
+  "Debug Python with breakpoints, stepping and a variables view",
+  "Keep one Python or MATLAB session per note so variables carry over",
+  "Render plots, animations and rich output such as DataFrames and Plotly charts",
+  "Export notes as .ipynb, .py or .m files and import notebooks and scripts"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Python on iPhone and iPad is beta and was tested only in Obsidian's mobile mode on a Mac; Windows and Linux support is partly untested. It runs programs with your user account's permissions, and uses the network only for Pyodide downloads, pip installs and Claude error explanations.",
+ "intent": "alternative",
+ "intentEvidence": "Execute Code and Tahoe Run do the same core job",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "code",
+ "problem": "Notes can hold code but Obsidian cannot execute it, so results, plots and variable values have to be produced elsewhere and pasted back.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "54c30c85ea83ed5404a6b39a9dba0f0579b25736",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Execute Code and Tahoe Run do the same core job",
+   "plugin": "Execute Code",
+   "type": "alternative"
+  },
+  {
+   "evidence": "export a note as a .ipynb notebook (with its outputs and plots)",
+   "plugin": "Jupyter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "MATLAB runs in a session of your own MATLAB",
+   "plugin": "MATLAB",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Python and MATLAB blocks get suggestions from the running session",
+   "plugin": "Tahoe Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "MATLAB",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Runs fenced code blocks in place with live output: a Python kernel with debugger and variables view, MATLAB sessions, and about 25 other languages.",
+ "tags": [
+  "python",
+  "code-blocks",
+  "notebook",
+  "javascript",
+  "ios",
+  "ollama",
+  "claude"
+ ],
+ "textHash": "eee83325a99db337d5ee2adc68600e2388619f7d"
+}

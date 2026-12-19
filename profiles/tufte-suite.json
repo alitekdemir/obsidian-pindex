@@ -1,0 +1,94 @@
+{
+ "also": [
+  "writing",
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render footnotes and callouts as margin sidenotes",
+  "Compose captioned figures, image rows and quilts",
+  "Apply inline typography shorthands",
+  "Format backlink snippets and add a Roam-style sidebar layout",
+  "Pin and icon explorer files and add a Progress property bar"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Properties view",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a theme: it renders structure for the Tufte theme, which supplies the typography.",
+ "extras": "Sidenotes and Figures stay dormant unless the Tufte theme is active; the other five modules do not check the theme. The four standalone plugins must be disabled first, and the Suite shows a notice if one is still enabled.",
+ "intent": "alternative",
+ "intentEvidence": "This replaces the four separate plugins (Tufte Sidenotes, Tufte Figures, Tufte Inline, Tufte Backlinks).",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "formatting",
+ "problem": "Getting the Tufte theme's sidenotes, figures, inline typography and backlinks meant installing and maintaining four separate plugins.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "1d71c04ab82aea1a1529c563c8a243b5a1f7041b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This replaces the four separate plugins (Tufte Sidenotes, Tufte Figures, Tufte Inline, Tufte Backlinks).",
+   "plugin": "Tufte Sidenotes",
+   "type": "replaces"
+  },
+  {
+   "evidence": "This replaces the four separate plugins (Tufte Sidenotes, Tufte Figures, Tufte Inline, Tufte Backlinks).",
+   "plugin": "Tufte Figures",
+   "type": "replaces"
+  },
+  {
+   "evidence": "This replaces the four separate plugins (Tufte Sidenotes, Tufte Figures, Tufte Inline, Tufte Backlinks).",
+   "plugin": "Tufte Inline",
+   "type": "replaces"
+  },
+  {
+   "evidence": "This replaces the four separate plugins (Tufte Sidenotes, Tufte Figures, Tufte Inline, Tufte Backlinks).",
+   "plugin": "Tufte Backlinks",
+   "type": "replaces"
+  },
+  {
+   "evidence": "a button in the module's settings imports the pins and icons of the File Explorer++ and Iconize plugins",
+   "plugin": "File Explorer++",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a button in the module's settings imports the pins and icons of the File Explorer++ and Iconize plugins",
+   "plugin": "Iconize",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A layout after Roam Research: the main area holds at most a main panel and one sidebar panel",
+   "plugin": "Roam Research",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Tufte theme",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Seven-module bundle for the Tufte theme: margin sidenotes, figures, inline typography, rendered backlinks, Roam-style sidebar, explorer pins, progress bars.",
+ "tags": [
+  "callouts",
+  "typography",
+  "backlinks",
+  "file-explorer",
+  "progress-bar"
+ ],
+ "textHash": "fb6ff813bf8a81a2362a48d6972e02a4f51a0399"
+}

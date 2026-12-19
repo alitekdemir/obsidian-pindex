@@ -1,0 +1,81 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "log trades as Markdown notes",
+  "track prop-firm challenges and drawdown",
+  "sync trades with supported brokers",
+  "import trade files from broker exports",
+  "analyze trades with AI via MCP"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general journaling tool; it is specifically a trading journal for Obsidian.",
+ "extras": "Proprietary license with reviewable source; Pro subscription unlocks broker imports, sync, and higher MCP limits.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "finance",
+ "problem": "Traders have no native way in Obsidian to log trades as Markdown notes, sync with brokers, track prop-firm challenges, and analyze journals with AI.",
+ "profiledAt": "2026-12-04",
+ "provider": "Nvidia",
+ "readmeHash": "14424527598219b68d50d41162cf2dfb9cbd96b5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Every trade is a Markdown note in your vault, so Dataview and Bases can read it.",
+   "plugin": "Dataview and Bases",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Claude, ChatGPT, Codex, Hermes, Grok Bot",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Journalit account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Journalit Pro",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "MCP-compatible AI app",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "supported broker",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Trading journal plugin that stores trades as Markdown notes in Obsidian and supports broker sync, prop-challenge tracking, and AI analysis via MCP.",
+ "tags": [
+  "mcp",
+  "claude",
+  "local-first",
+  "dashboard",
+  "widgets",
+  "freemium",
+  "account"
+ ],
+ "textHash": "8a235c3bc6408e12b799b0fb04ba9966ddbd07f2"
+}

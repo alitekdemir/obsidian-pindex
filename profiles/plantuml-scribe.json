@@ -1,0 +1,86 @@
+{
+ "also": [
+  "editing",
+  "markdown"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Edit .puml files in a split CodeMirror editor with live preview",
+  "Render PlantUML code blocks in Markdown reading view and Live Preview",
+  "Offer completion, hover definitions, and inline diagnostics for PlantUML",
+  "Export diagrams as SVG or PNG",
+  "Resolve local !include files and the C4 standard library offline"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (isDesktopOnly); bundled engine adds about 4.9 MB to main.js. Coexistence warning: only one plugin should own the .puml/.plantuml/.pu extensions at a time. README also available in Simplified Chinese (中文说明).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian has no local way to edit .puml files or render PlantUML diagrams in notes; PlantUML normally needs Java or a server.",
+ "profiledAt": "2026-12-19",
+ "provider": "PrimeIntellect",
+ "readmeHash": "2ab0625d78f30aeaeee01921d7470f03a959526f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "PlantUML and @plantuml/core (MIT, © Arnaud Roques) — the diagram engine bundled into main.js",
+   "plugin": "PlantUML",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Viz.js (MIT, © Michael Daines) — Graphviz layout, bundled into main.js",
+   "plugin": "Viz.js",
+   "type": "integrates"
+  },
+  {
+   "evidence": "C4-PlantUML (MIT, © Ricardo Niepel, kirchsth and contributors) — C4 standard library data (stdlib/c4.json, v2.14.0)",
+   "plugin": "C4-PlantUML",
+   "type": "integrates"
+  },
+  {
+   "evidence": "CodeMirror 6 (MIT) — editor framework, provided by Obsidian at runtime (not bundled).",
+   "plugin": "CodeMirror 6",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Obsidian Sample Plugin (ISC, © Dynalist Inc.) — build scaffold this project started from.",
+   "plugin": "Obsidian Sample Plugin",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "hosted C4 stdlib data source (stdlib/c4.json with jsDelivr mirror)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Split editor with live preview for .puml files, plus rendering, completion, highlighting and diagnostics for PlantUML code blocks in Markdown notes.",
+ "tags": [
+  "diagrams",
+  "graphviz",
+  "code-blocks",
+  "syntax-highlighting",
+  "offline",
+  "embeds"
+ ],
+ "textHash": "e4163ad527a17ed732a02fa755fabb7d4ff6be39"
+}

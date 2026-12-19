@@ -1,0 +1,87 @@
+{
+ "also": [
+  "tasks",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Plan tasks on a calendar",
+  "Link tasks to Markdown notes",
+  "Sync tasks with Dida365, CalDAV, or WebDAV",
+  "Manage subtasks and checklists",
+  "View tasks in Month, Week, Day, Agenda, and Today"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Works offline without an account or server; the Android app is a debug-signed test build with pending physical device tests.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Obsidian has no built-in calendar for scheduling tasks and linking them to notes with optional two-way sync to external services.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "febd3a6fb3f4b51668f9d427c5f0d2ecf7c6eaa2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The KotaraCal 0.10.0 plugin connects directly to your Dida365 account",
+   "plugin": "Dida365",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Enter the same HTTPS task calendar URL, username and app password",
+   "plugin": "CalDAV",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Enter the same dedicated HTTPS folder URL, username and app password",
+   "plugin": "WebDAV",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Dida365 API token",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Dida365 account",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "CalDAV or WebDAV account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "KotaraCal Android app",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Calendar task planner that links tasks to Markdown notes and optionally syncs with Dida365, CalDAV, or WebDAV.",
+ "tags": [
+  "caldav",
+  "webdav",
+  "two-way-sync",
+  "local-first",
+  "android",
+  "checkboxes",
+  "subtasks"
+ ],
+ "textHash": "1f35031c206a82cafdfafe9d6a3745d7e653063c"
+}

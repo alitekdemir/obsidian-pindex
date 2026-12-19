@@ -1,0 +1,68 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Hold plugin and theme updates",
+  "Verify build attestations",
+  "Review changelogs and diffs",
+  "Gate Obsidian update buttons",
+  "Enforce minimum release age"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Blocks plugin and theme updates on mobile by default; the GitHub token is stored per device and does not sync. Wraps private Obsidian methods and warns if they change.",
+ "intent": "improve",
+ "intentEvidence": "It gates Obsidian's own Update and Update all buttons, for plugins and for themes.",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian installs the newest community plugin or theme release immediately on Update, giving new code full vault access with no age gate, attestation check, or review step.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "e79771336ac83a7d807ff156473c9cae8f817d23",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It gates Obsidian's own Update and Update all buttons, for plugins and for themes.",
+   "plugin": "Obsidian",
+   "type": "extends"
+  },
+  {
+   "evidence": null,
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "verifies GitHub's artifact attestations with Sigstore",
+   "plugin": "Sigstore",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "GitHub token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Holds community plugin and theme updates until they are old enough, verifies build attestations, and reviews changes before installing.",
+ "tags": [
+  "github",
+  "api-key",
+  "plugin-management",
+  "secret-storage"
+ ],
+ "textHash": "a0573b73a99ee1778c50aa57c2d4fdccc85d3c0c"
+}

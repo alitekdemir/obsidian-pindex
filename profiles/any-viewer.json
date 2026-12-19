@@ -1,0 +1,72 @@
+{
+ "also": [
+  "formats"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Preview Office documents inline",
+  "Preview HTML, CSV and text files",
+  "Insert local files into notes",
+  "Show file cards for unsupported types",
+  "Convert docx files to Markdown"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free MIT-licensed with no network access or telemetry; HTML embeds use a sandboxed iframe, iWork preview is off by default, and docx-to-Markdown conversion is desktop-only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Obsidian does not natively render Word, Excel, PowerPoint, HTML, CSV and similar files inside notes.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "f74d06dc805ca3a1bb638c849aa8084b9ba7f9f5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "with Style Settings installed, fine-tune density, file icon colors and shapes",
+   "plugin": "Style Settings",
+   "type": "integrates"
+  },
+  {
+   "evidence": "HTML sandbox approach adapted from mnaoumov/obsidian-embed-html",
+   "plugin": "mnaoumov/obsidian-embed-html",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Compared to WASM-based viewers (e.g. styled-ms-office-viewer), docx/pptx fidelity is lower",
+   "plugin": "styled-ms-office-viewer",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Style Settings",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "File viewer that inserts and previews Word, Excel, PowerPoint, HTML, CSV and other files inline in notes, with file cards for unsupported types.",
+ "tags": [
+  "docx",
+  "excel",
+  "pptx",
+  "embeds",
+  "file-extensions",
+  "spreadsheet"
+ ],
+ "textHash": "f9420b66419f06bf7b7b8c1c1a9fe8d383199239"
+}

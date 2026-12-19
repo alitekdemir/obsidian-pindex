@@ -1,0 +1,52 @@
+{
+ "also": [
+  "latex",
+  "editing"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Control Live Preview math modes",
+  "Guard non-math $ patterns",
+  "Preview LaTeX on hover or cursor",
+  "Apply note, folder, tag, and Glob rules",
+  "Escape non-math $ in notes and copies"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview",
+   "Math"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Uses Obsidian's internal HyperMD math:false integration, so future Obsidian updates may affect behavior; affects Live Preview only and makes no network requests.",
+ "intent": "improve",
+ "intentEvidence": "Disable or control dollar-delimited LaTeX (MathJax) previews ($...$ and $$...$$) in Live Preview",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "math",
+ "problem": "In Obsidian's default Live Preview, unescaped $ characters such as prices, shell variables, or localization specifiers can trigger unintended math parsing that merges lines and breaks tables.",
+ "profiledAt": "2026-12-10",
+ "provider": "Meta",
+ "readmeHash": "eb6e668a3607d9c14b6824b8241d6af904d67d35",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Live Preview math control that disables dollar-delimited LaTeX rendering by note, folder, tag, or vault default, with Smart Math Guard for non-math $.",
+ "tags": [
+  "live-preview",
+  "glob-patterns",
+  "hover-preview",
+  "nested-tags"
+ ],
+ "textHash": "52a89f1d252104636232d8da1f187c1c2bc61e1d"
+}

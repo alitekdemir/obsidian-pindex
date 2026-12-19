@@ -1,0 +1,63 @@
+{
+ "also": [
+  "ai",
+  "sidebar"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Embed the DSH web GUI in a sidebar tab",
+  "Register the vault as a DSH workspace",
+  "Send note selections to the active session",
+  "Discover and refresh the launch token from the server log",
+  "Install a companion DSH component after consent"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not Obsidian note embeds; it embeds the external DeepSeek Harness web GUI in a sidebar tab.",
+ "extras": "Desktop only (Electron/Node APIs). First enable asks consent to write a companion component under ~/.dsh/profiles/web/; uninstalling the Obsidian plugin leaves that component in place. Default token log path is macOS-specific and must be changed on Windows/Linux. File click preview needs the optional dsh-obsidian-embed-bridge package.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "DeepSeek Harness runs as a separate local web GUI, so its agent cannot work on vault files from inside Obsidian.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "18534cc1086b90b0b3fe29ba53962be0a6a269fd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Embed your running DeepSeek Harness Web GUI in an Obsidian sidebar tab",
+   "plugin": "DeepSeek Harness",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "DeepSeek Harness with its dsh web server running",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sidebar embed of the DeepSeek Harness Web GUI that registers the vault as the agent's workspace and sends note selections into chat.",
+ "tags": [
+  "deepseek",
+  "ai-agents",
+  "webview",
+  "local-server"
+ ],
+ "textHash": "f0a993b3aad15c59f7aa1b5952d4b35c1d69b934"
+}

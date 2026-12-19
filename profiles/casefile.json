@@ -1,0 +1,74 @@
+{
+ "also": [
+  "project-management"
+ ],
+ "audience": [
+  "soc-analysts"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Track SOC cases on kanban boards",
+  "Monitor SLA countdowns and breaches",
+  "Handle IOCs with defanging and reputation checks",
+  "Analyze phishing emails and attachments offline",
+  "Generate case reports and shift handover notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Warns that any other plugin reading the same pm-project/pm-task frontmatter must stay disabled while Responder is enabled, because both would write the same files; install details are in INSTALL.md and API keys are stored only on the device.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Built for a solo SOC analyst's daily shift to triage fast, keep an honest audit trail, and hand over cleanly.",
+ "primary": "tasks",
+ "problem": "Obsidian has no native way to track SOC cases with severity, SLA timers, indicators, and an append-only audit trail in plain vault files.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "61b337ea7cb5f915d020270ac1a621f13b6e63f4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Works alongside SOC Toolkit: descriptions are plain notes, so its defang and IP-reputation commands work inside them.",
+   "plugin": "SOC Toolkit",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "VirusTotal",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AbuseIPDB",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "auth.abuse.ch",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "SOC case and incident tracking plugin with kanban boards, SLA timers, IOC handling, reports, and shift handover in Markdown files.",
+ "tags": [
+  "kanban",
+  "timeline",
+  "gantt",
+  "offline",
+  "api-key",
+  "activity-log"
+ ],
+ "textHash": "2315baebcb3c28711370e87c191a8e77898ff186"
+}

@@ -1,0 +1,75 @@
+{
+ "also": [
+  "writing",
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Transform selected text in place with AI",
+  "Write content at the cursor position",
+  "Fill AI placeholder comments across a document",
+  "Highlight prose issues in a review pane",
+  "Score vault writing quality in a dashboard"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Word count"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free and open source (AGPL-3.0) with all core features usable on your own API keys; Smart Revision requires a paid one-year Supernova license, which does not include hosted AI credits. Writing analysis and the prose linter are English-only. No AI proxy or telemetry; requests go directly to the configured provider.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "AI writing tools usually generate text in a separate chat window, so they cannot edit exactly at a selection or cursor, and they give no local view of prose quality.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "ed3ae1d9a4461ce2d587e6f9b05ed5e544c5e3e8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Smart fill pairs naturally with the Templater plugin.",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Claude, OpenAI, or Gemini API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or an OpenAI-compatible endpoint",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Supernova license",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "AI writing editor that transforms selected text in place, writes at the cursor, fills AI placeholders, and runs local prose and readability checks.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "byok",
+  "ollama",
+  "openai",
+  "claude",
+  "readability",
+  "proofreading"
+ ],
+ "textHash": "ec2e29089f9c8194c7b40a49c77afd0bb8f7d8f2"
+}

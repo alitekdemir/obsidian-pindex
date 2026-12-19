@@ -1,0 +1,79 @@
+{
+ "also": [
+  "backup",
+  "collaboration"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files across desktop and mobile",
+  "Encrypt file contents and file names with a passphrase",
+  "Merge non-overlapping edits and write conflict copies",
+  "Keep replaced file versions on the server for 30 days",
+  "Share a vault with invited people"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No free plan: a paid plan or a one-time 7-day trial is required, and sync stops accepting new data when quota is exceeded. Version history is server-side only, with no in-app restore screen yet. The plugin is MIT-licensed but the server implementation is closed-source; a self-hosting guide is planned and the Server URL can point at a compatible API instance.",
+ "intent": "alternative",
+ "intentEvidence": "at a lower price per GB than the official Sync",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built to offer a lower price per GB than the official Obsidian Sync and a payment route for people who cannot pay for that service by card.",
+ "primary": "syncing",
+ "problem": "Syncing a vault across devices otherwise means running a server, storage bucket or Git repo yourself, or paying for the official Sync in ways some users cannot.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "508c2948d8c0a30ae862e876778e5edcc282b945",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "at a lower price per GB than the official Sync",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Syncthing, Remotely Save and Self-hosted LiveSync all work",
+   "plugin": "Syncthing",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Obsyncian account",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Obsyncian plan (Lite, Standard or Plus)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Telegram",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Managed, end-to-end encrypted sync and backup service for a vault, with storage included and desktop and mobile clients.",
+ "tags": [
+  "end-to-end-encryption",
+  "obsidian-sync",
+  "conflict-resolution",
+  "version-history",
+  "cloudflare",
+  "android",
+  "ios"
+ ],
+ "textHash": "6d595b1238efcfa2a6799b8f7ed89c9e7478b6fc"
+}

@@ -1,0 +1,70 @@
+{
+ "also": [
+  "git",
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Clone GitLab and GitHub wikis into the vault",
+  "Show file change status in File Explorer",
+  "Sync edits with one-click commit, pull, and push",
+  "Manage multiple repositories from settings"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; requires Obsidian 1.13.0+ and Git on PATH. Runs the local git program without a shell, so plugin review shows a shell-execution warning. Users of 1.0.0 who embedded a token in the URL should revoke it, since it was stored in plain text; the plugin ID changed to git-wiki-sync.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to edit GitLab or GitHub wiki documentation from the vault and sync it back to the server.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "61a3268c83c459b56f5a27aebbf283d681e6c941",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect one or more GitLab or GitHub repositories from plugin settings.",
+   "plugin": "GitLab",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect one or more GitLab or GitHub repositories from plugin settings.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub or GitLab with write access",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Plugin that clones GitLab and GitHub wikis into your vault, shows file change status, and syncs edits back via git.",
+ "tags": [
+  "gitlab",
+  "github",
+  "wiki"
+ ],
+ "textHash": "395703353a9c49f30e733ecdf016d2416c5b4249"
+}

@@ -1,0 +1,55 @@
+{
+ "also": [
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Rename files with invalid names",
+  "Update links after renaming",
+  "Log every rename",
+  "Review proposed renames",
+  "Provide name-checking API"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Makes no network requests; automatic renaming requires the Obsidian setting Automatically update internal links; detailed guides are linked externally.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Files created by scripts and other tools can have names that Obsidian Sync on phones refuses or that break links.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "7a55bd897d62a3a94930cb0564b97b532e479b2f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "fall back to the same default rules without it, through safeFileName in obsidian-kit",
+   "plugin": "obsidian-kit",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Filename sanitizer that renames files with invalid names, updates links, logs changes, and provides a name-checking API for other plugins.",
+ "tags": [
+  "filenames",
+  "rename",
+  "obsidian-sync",
+  "broken-links",
+  "cli"
+ ],
+ "textHash": "5753b276bfe7101e68e4a2c31a64accf228ef69f"
+}

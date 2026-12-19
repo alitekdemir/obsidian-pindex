@@ -1,0 +1,77 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "sync vault files with Google Drive",
+  "detect conflicts and preserve both versions",
+  "move deleted files to trash",
+  "resume interrupted syncs",
+  "sync Obsidian settings and plugins"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free and open source; the separate paid GSync Teams add-on is required for Shared Drives; do not double-sync with Google Drive for Desktop on the same folder.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "To sync notes already stored in Google Drive across desktop and mobile without requiring an empty vault or a third-party server.",
+ "primary": "integrations",
+ "problem": "Users with notes already in Google Drive need two-way sync across desktop and mobile without an empty-vault requirement or a middleman server.",
+ "profiledAt": "2026-12-12",
+ "provider": "Nvidia",
+ "readmeHash": "09ac89e02e352280b03bfd83b72804d32d23b8b3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Two-way sync between an Obsidian vault and a folder in Google Drive, using the Google Drive API directly.",
+   "plugin": "Google Drive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GSync Teams is a separate plugin that works together with GSync.",
+   "plugin": "GSync Teams",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google Cloud",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "GSync Teams",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Two-way sync between an Obsidian vault and a Google Drive folder using the Google Drive API directly.",
+ "tags": [
+  "google-drive",
+  "oauth",
+  "two-way-sync",
+  "trash",
+  "android",
+  "ios"
+ ],
+ "textHash": "fb368f4d90c04a04a1f1a94d6f3bad45500ff7a6"
+}

@@ -1,0 +1,77 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Schedule daily note tasks on a calendar",
+  "Drag tasks between days and time slots",
+  "View schedules in day, week, and month layouts",
+  "Edit task details and nested checklist items",
+  "Save schedule changes to Markdown files"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a time tracker; it schedules daily note tasks on a calendar.",
+ "extras": "Tasks remain in Markdown if the plugin is removed; data.json stores settings only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Daily note checkboxes have no built-in calendar view for scheduling tasks by time or dragging them between dates.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "cb96efa8e5720875fe9883a9a4d72bddfc843f46",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Day Planner can share timed entries when both plugins use the same notes and heading.",
+   "plugin": "Day Planner",
+   "type": "integrates"
+  },
+  {
+   "evidence": "TaskTime leaves recurrence and completion-date automation to Tasks.",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The interface takes inspiration from Day Planner Enhanced.",
+   "plugin": "Day Planner Enhanced",
+   "type": "inspired"
+  },
+  {
+   "evidence": "use your existing Periodic Notes or Journals setup.",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "use your existing Periodic Notes or Journals setup.",
+   "plugin": "Journals",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Calendar planner that turns daily note checkboxes into scheduled tasks across day, week, and month views.",
+ "tags": [
+  "daily-notes",
+  "periodic-notes",
+  "journals",
+  "drag-and-drop",
+  "tasks-plugin",
+  "scheduling"
+ ],
+ "textHash": "533ada30433077a71f1a40ec6c420c19832bb025"
+}

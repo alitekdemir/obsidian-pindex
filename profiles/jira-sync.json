@@ -1,0 +1,83 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "sync Jira issues with Obsidian notes",
+  "map Jira fields to note properties",
+  "submit Jira worklogs in batches",
+  "transition Jira issue statuses",
+  "run Kanban boards in Obsidian Bases"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Kanban boards require Obsidian Bases; minimum Obsidian version is 1.10.1, with compatibility unverified. Documentation is available in English and Russian.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian users must leave the app to view, edit, or update Jira issues and worklogs.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "ecfdd741668041d3dbb01fb30379305647bbf803",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Requires Obsidian Bases.",
+   "plugin": "Obsidian Bases",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supports Timekeep and Super Simple Time Tracker formats",
+   "plugin": "Timekeep",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supports Timekeep and Super Simple Time Tracker formats",
+   "plugin": "Super Simple Time Tracker",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Jira",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Jira authentication token or credentials",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Obsidian Bases",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Two-way Jira synchronization plugin that fetches, edits, and pushes Jira issues from Obsidian notes with field mapping and time tracking.",
+ "tags": [
+  "jira",
+  "two-way-sync",
+  "time-tracking",
+  "kanban",
+  "javascript",
+  "api-key",
+  "issue-tracking"
+ ],
+ "textHash": "1757ad533d6cb4f573bc51b612ae4b716ee4552f"
+}

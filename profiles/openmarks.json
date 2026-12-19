@@ -1,0 +1,61 @@
+{
+ "also": [
+  "search",
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Store bookmarks as Markdown notes in the vault",
+  "Search titles, URLs, domains, descriptions, collections, tags and notes",
+  "Organize bookmarks into nested collections and built-in views",
+  "Import and export bookmarks in HTML, JSON, CSV and Markdown formats",
+  "Cache favicons locally and refresh them in the background"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bookmarks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No account, telemetry or remote database; the HTML parser is bundled. Favicon requests contact bookmarked sites and may disclose the user's IP address, and the README states this release does not claim complete SSRF protection. Webpage preview downloads are disabled. Browser capture uses a bookmarklet, requires a desktop filesystem vault, and is untested on mobile.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian has no built-in way to collect, organize and search web bookmarks, and browser bookmark managers keep that data outside the vault.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "4adc0e9cb5f70fc04d7f1b6aeb60d0c3432fc7f6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Create a bookmark in Brave and paste the copied text into its URL field.",
+   "plugin": "Brave",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Brave",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Local-first bookmark manager that stores bookmarks as ordinary Markdown notes, with search, collections, import/export and favicon caching.",
+ "tags": [
+  "bookmarks",
+  "local-first",
+  "favicon",
+  "privacy"
+ ],
+ "textHash": "e8b95fa4e69935739ca9dc7e36787c0350a288d3"
+}

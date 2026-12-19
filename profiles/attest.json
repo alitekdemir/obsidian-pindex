@@ -1,0 +1,88 @@
+{
+ "also": [
+  "research"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Ask questions across selected vault folders",
+  "Open cited note, heading, PDF page, or URL",
+  "Search web sources optionally",
+  "Run Deep Research with editable plan",
+  "Save answers as new or appended notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No OCR for scanned PDFs without a text layer; mobile requires a cloud provider; tool-enabled models may create, update, or delete notes.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Finding the note or page that holds an answer requires manual searching, and answers lack links to their sources.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "53902a4861a732889e23148fc0253f4e3d785659",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "use a local model through Ollama or LM Studio, or connect a cloud API.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "use a local model through Ollama or LM Studio, or connect a cloud API.",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "optionally search the web through DuckDuckGo or another configured source.",
+   "plugin": "DuckDuckGo",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Anthropic provides chat only, so vault search needs a separate embedding provider.",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "LM Studio",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Cloud AI provider API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "AI research assistant that answers questions from vault notes and web sources with citations to the exact source.",
+ "tags": [
+  "ai-chat",
+  "rag",
+  "embeddings",
+  "semantic-search",
+  "ollama",
+  "lm-studio",
+  "web-search"
+ ],
+ "textHash": "f3bbefa4a8bce017231a12524e4dfa58044d74a7"
+}

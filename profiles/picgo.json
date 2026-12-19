@@ -1,0 +1,87 @@
+{
+ "also": [
+  "attachments",
+  "publishing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "upload images to PicGo services",
+  "publish notes to PicGo Pages",
+  "withdraw pages from PicGo Pages",
+  "convert notes to PicGo-compatible Markdown",
+  "rehost remote images in notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish",
+   "Embeds",
+   "Outgoing links",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not the PicGo desktop app itself; it is an Obsidian client that uploads images and publishes notes through PicGo services.",
+ "extras": "Some features and higher limits require a paid PicGo Cloud plan; single files are limited to 100 MiB.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian lacks built-in integration with PicGo image hosting and PicGo Pages, so users must upload images and publish notes manually.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "385c3393b1fbd6dd3c7e906955a5c79e98c291ed",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "images go to the image host configured in the PicGo desktop app",
+   "plugin": "PicGo app",
+   "type": "integrates"
+  },
+  {
+   "evidence": "images go to your PicGo Cloud album and pages are published with the account you sign in to",
+   "plugin": "PicGo Cloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "images are uploaded by the picgo command line with its configuration file",
+   "plugin": "PicGo-Core",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For Web Clipper, enable remote rehosting and the clipping watcher.",
+   "plugin": "Web Clipper",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "PicGo Cloud account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "PicGo app",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "PicGo-Core",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Image uploader and page publisher that sends Obsidian notes and media to PicGo Cloud, the PicGo app, or PicGo-Core.",
+ "tags": [
+  "image-hosting",
+  "web-clipper"
+ ],
+ "textHash": "886d2b58709be34a5d2161cd5512e4e53d6fcd43"
+}

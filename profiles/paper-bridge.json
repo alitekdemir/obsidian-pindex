@@ -1,0 +1,73 @@
+{
+ "also": [
+  "integrations",
+  "annotation"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Import papers from arXiv, IEEE Xplore, or DOI",
+  "Annotate passages in local PDFs",
+  "Save comments as Markdown notes",
+  "Filter annotations across papers by color and tag",
+  "Translate abstracts and generate AI overviews"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Tags view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Reading and tagging text-based local PDFs works offline; AI translation, overviews, and PDF affiliation extraction require an API key. Annotations are stored in paper.pdf.annotations.md next to the PDF.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "research",
+ "problem": "Researchers importing papers into Obsidian lack a built-in way to save structured reading notes, annotate local PDFs, and retrieve highlights across multiple papers by color or tag.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "da243616f2496deb7bfe91dfcf6482f6a47375c8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "standalone Annotator",
+   "type": "alternative"
+  },
+  {
+   "evidence": "populated automatically from OpenAlex, Crossref, or arXiv HTML",
+   "plugin": "OpenAlex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Imports papers from arXiv, IEEE Xplore, or DOI and annotates local PDFs, saving comments as Markdown notes searchable by tag and color across papers.",
+ "tags": [
+  "arxiv",
+  "doi",
+  "pdf-annotation",
+  "semantic-scholar",
+  "openalex",
+  "crossref",
+  "literature-notes",
+  "color-coding"
+ ],
+ "textHash": "0c60a3fb25c5f94932565952a5a9f301b050b57d"
+}

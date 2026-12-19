@@ -1,0 +1,77 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Approve agent writes",
+  "Roll back snapshots",
+  "Trace change timeline",
+  "Audit write activity",
+  "Export audit bundles"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; client setup, snapshots, and uninstall use Node's filesystem. Not a sandbox: an agent with direct filesystem access can still edit notes.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Agent writes into an Obsidian vault leave no durable, reviewable record: chat diffs vanish on restart, miss shell changes, and cannot be rolled back or traced after the fact.",
+ "profiledAt": "2026-12-12",
+ "provider": "Nvidia",
+ "readmeHash": "617030d95999e9b634f61a0efb84f61a1dd5bd39",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Permission tiers and a session diff — its own docs call it a review aid, not a complete audit",
+   "plugin": "Copilot for Obsidian",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Auth and optimistic locking, but no approval queue, diff, rollback, or provenance",
+   "plugin": "mcp-obsidian",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Coding agents (Codex, Claude Code, Cursor, …) read it automatically and will then write through MCP",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "AI agent client (e.g., Claude Code, Cursor, OpenCode)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Bearer token for local Agent API",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Local AI write-audit layer that lets users approve, roll back, and trace agent edits to Obsidian vaults via diffs, snapshots, and a change timeline.",
+ "tags": [
+  "ai-agents",
+  "mcp",
+  "local-first",
+  "ollama",
+  "privacy",
+  "offline"
+ ],
+ "textHash": "aa6fa1c5d6b61b0e342163cc62bf266176673f9d"
+}

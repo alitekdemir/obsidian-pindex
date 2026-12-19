@@ -1,0 +1,94 @@
+{
+ "also": [
+  "import",
+  "canvas"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Weread highlights, thoughts, reviews, and metadata into Markdown notes.",
+  "Browse and filter a Weread bookshelf with book details.",
+  "Review cached notes by date with calendar and on-this-day groups.",
+  "Favorite personal highlights and arrange them in a Canvas.",
+  "Generate PNG quote cards with templates and fonts."
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.7.2 or newer. Sync regenerates book note bodies and is one-way; keep personal notes separate. Some features need API Key, others Cookie; favorites use Canvas and survive cache/logout.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "The README states it is an unofficial plugin for organizing reading records accessible from the author's own account, without providing book text downloads.",
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to import and browse Tencent Weread reading records, highlights, and annotations.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "db1727e497e8b973a978904c4ba0f00695ea7c30",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "把微信读书的划线、想法和书评同步到 Obsidian",
+   "plugin": "微信读书",
+   "type": "integrates"
+  },
+  {
+   "evidence": "收藏画布需要启用 Obsidian 内置的 Canvas 插件",
+   "plugin": "Canvas",
+   "type": "integrates"
+  },
+  {
+   "evidence": "使用 Periodic Notes 时，应填写与其一致的格式",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Obsidian",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "微信读书账号",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "微信读书 API Key 或 Cookie",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Canvas",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "微信读书 App",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Weread plugin that syncs Tencent Weread highlights, thoughts, and reviews into Obsidian and adds bookshelf, review, favorites, and reading stats views.",
+ "tags": [
+  "wechat",
+  "highlights",
+  "annotations",
+  "daily-notes",
+  "statistics",
+  "heatmap"
+ ],
+ "textHash": "808512bb2f08dfdb4e2a92148434cd64124d86f5"
+}

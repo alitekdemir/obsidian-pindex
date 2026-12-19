@@ -1,0 +1,72 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Check Meta Bind field declarations",
+  "Read stored and computed field values",
+  "List silently ignored field problems",
+  "Describe button actions and effects",
+  "Validate Meta Bind syntax in chat answers"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Read-only by design: it never edits notes, mounts fields, runs JavaScript, or presses buttons; note changes go through Verbex's Diff approval. No network access and no settings of its own. Verbex 0.3.2 and earlier could write to the open note when chat answers rendered Meta Bind fields; 0.3.3 and later render them as plain text.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Meta Bind silently ignores many malformed fields, so an AI agent cannot reliably read or validate a note's fields without Meta Bind's own parser.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "bdafe8e860ab04d375cfdea14597dc77fb4c4d22",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Verbex 0.2.0 or later (the first Verbex release that hosts Bridges",
+   "plugin": "Verbex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The Bridge calls Meta Bind's parsers (inputFieldParser, viewFieldParser, jsViewFieldParser, buttonParser)",
+   "plugin": "Meta Bind",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the agent passes the numbers from render_base to build_chart",
+   "plugin": "Chart Hands",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Verbex",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Meta Bind",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Provider bridge that lets the Verbex AI agent check and read Meta Bind fields using Meta Bind's own parser without editing notes or pressing buttons.",
+ "tags": [
+  "ai-agents",
+  "tool-calling",
+  "agent-skills"
+ ],
+ "textHash": "3bf3af64483bd801bc1f4d2f22e5df2ea1ec4ffd"
+}

@@ -1,0 +1,57 @@
+{
+ "also": [
+  "graph",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search local Markdown notes",
+  "Replay search results over time",
+  "Trace incoming and outgoing links",
+  "Save excerpts with source links",
+  "Export notes and neighbors to Canvas"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Backlinks",
+   "Search",
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not just a graph visualizer; it searches notes, replays results over time, and traces backlinks to sources.",
+ "extras": "Free and open source; works offline without an API key, database, or other plugins. Optional Vault Curate integration passes search terms to a separate plugin’s local WASM backend.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Users cannot easily see when search results appeared over time or trace a topic back to its source note.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "4b6dd68f0e8a702e5ce4f87fc25990b034fdb4e8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Enabling Vault Curate passes search terms to that separate plugin’s local WASM backend.",
+   "plugin": "Vault Curate",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Graph search plugin that replays matching notes over time and traces links back to their source.",
+ "tags": [
+  "backlinks",
+  "knowledge-graph",
+  "local-first"
+ ],
+ "textHash": "b9cf4567c9117551bd6969e4e993864557e226cf"
+}

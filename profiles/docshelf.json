@@ -1,0 +1,86 @@
+{
+ "also": [
+  "html",
+  "markdown"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Browse external Markdown and HTML documents",
+  "Edit registered files in place",
+  "Copy links to exact source lines",
+  "Search local documents",
+  "Register project files and folders"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No telemetry or account is required; the web app never edits originals, Windows is not yet verified, and detailed setup, security, and troubleshooting are in linked guides.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Project notes and agent-generated reports spread across repositories are hard to find, so DocShelf gathers chosen documents into one shelf for reading and line-specific discussion with an agent.",
+ "primary": "files",
+ "problem": "Project documents spread across repositories are hard to find and read together in Obsidian without copying them into the vault.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "f920467746a5979116147853c9412bae7b69e56d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A Claude Code hook does this after every edit Claude makes",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "similar to GitHub permalink, to easily discuss the exact content with the agent",
+   "plugin": "GitHub",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.13.7 or later",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 24 or newer",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "External document shelf that browses and edits registered Markdown and HTML files outside the vault and shares source-line links.",
+ "tags": [
+  "file-explorer",
+  "obsidian-uri",
+  "share-links",
+  "ai-agents",
+  "local-server",
+  "reading-view"
+ ],
+ "textHash": "90a58f80594af5bc455999dd85b933f478a8fbee"
+}

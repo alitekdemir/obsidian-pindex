@@ -1,0 +1,60 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Paint terrain tiles on hex and square grids",
+  "Draw roads and rivers in overlay layers",
+  "Apply fog of war to map hexes",
+  "Scale tiles per hex or across all tiles",
+  "Undo and redo tile edits"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Despite the name, it also supports square grids, roads, rivers and fog of war.",
+ "extras": "Not in Obsidian's Community plugins browser yet; install via BRAT or GitHub release. Desktop only (Windows, macOS, Linux), no phones or tablets. Ships no tile, road, river or fog art. Makes no network requests. Stores settings in its own data.json and does not modify scene files.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian's Atlas VTT plugin has no native tool for painting 2.5D terrain tiles, roads, rivers or fog on scene grids.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "491aba217d27d0de9c75ce9d18633295750dd3b1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The Atlas VTT plugin, with a scene that has a hex or square grid.",
+   "plugin": "Atlas VTT plugin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Atlas VTT plugin",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Terrain tile painter that places 2.5D hex and square tiles, roads, rivers and fog on Atlas VTT scenes inside Obsidian.",
+ "tags": [
+  "local-first",
+  "offline",
+  "png",
+  "webp",
+  "jpeg",
+  "undo",
+  "command-palette",
+  "ribbon"
+ ],
+ "textHash": "a76f2bcb927fe515bc065f1aa3b2f65eb4478801"
+}

@@ -1,0 +1,95 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Indexes tasks from every note into one table",
+  "Filters, sorts and groups tasks by status, priority, dates, tags, note, folder and level",
+  "Edits status, priority, dates, titles, tags and inline fields in place",
+  "Saves views with filters, sorting, grouping and column layout",
+  "Moves tasks to daily notes and adds comments to tasks"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Works offline and makes no network requests; only the ChatGPT and Claude desktop actions pass the task line and note path to those apps. Settings and views are stored in data.json, migrated from an SQLite file used up to version 0.5.0. Requires Obsidian 1.13 or later.",
+ "intent": "improve",
+ "intentEvidence": "shows the tasks from every note in your vault in one table, in the style of Obsidian Bases",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Tasks are scattered across notes, so seeing, filtering and editing them together otherwise needs a query language or a separate app.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "58fd448baebb6750fc629b64b311c33f2a616c62",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Obsidian Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Reads the Obsidian Tasks emoji format (📅 2026-11-02, ⏫) and the Dataview format",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Views save as you change them, like Bases.",
+   "plugin": "Obsidian Bases",
+   "type": "extends"
+  },
+  {
+   "evidence": "open a new chat in the ChatGPT desktop app",
+   "plugin": "ChatGPT Desktop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a new Claude Code session in the Claude desktop app",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Obsidian Tasks",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "ChatGPT Desktop",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Desktop",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Table view of tasks from all notes, with saved views, filters, sorting, grouping, inline field columns and in-place editing.",
+ "tags": [
+  "tasks-plugin",
+  "dataview",
+  "daily-notes",
+  "recurring-tasks",
+  "due-dates",
+  "comments",
+  "claude",
+  "codex"
+ ],
+ "textHash": "70c5627d11f8e6e0eec5935d4f522bb3155a5500"
+}

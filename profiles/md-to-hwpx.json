@@ -1,0 +1,68 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export Markdown notes to HWPX documents",
+  "Apply template-based formatting to exports",
+  "Inspect HWPX template markers",
+  "Expose export tools to AI agent plugins",
+  "Capture Mermaid and SVG blocks as images"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; uses Node.js file system access and works without network, telemetry, or an account. Hangul or another HWPX viewer is needed to open output.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Obsidian cannot export notes to Hangul HWPX documents with template-controlled formatting.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "63ce7d371a61741ab6ca4db80025427802bbdacd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The converter is derived from pypandoc-hwpx (MIT)",
+   "plugin": "pypandoc-hwpx",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Verbex is currently the only agent host that implements agentinterop v1",
+   "plugin": "Verbex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Hangul (Hancom Office) or HWPX viewer",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Verbex",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Markdown exporter that converts Obsidian notes to Hangul HWPX documents using editable .hwpx templates and offers an MCP-like API for AI agents.",
+ "tags": [
+  "korean",
+  "local-first",
+  "ai-agents",
+  "callouts"
+ ],
+ "textHash": "39693a17d6f1a99cd2f7d098f20dc7a5637e6c15"
+}

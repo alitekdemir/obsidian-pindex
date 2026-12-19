@@ -1,0 +1,78 @@
+{
+ "also": [
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Turn Markdown notes into slide decks",
+  "Preview slides in a side panel",
+  "Export slides to PDF",
+  "Export slides to PNG series",
+  "Check slide readability and overflow"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Slides"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Full layout, theming, getting started and troubleshooting guides are in external documentation linked from the README; mobile PDF export uses the share sheet and a hidden folder.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Markdown notes presented as slides can inherit the vault theme, overflow without warning, and lack direct PDF or PNG export at a fixed slide size.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "23e16f34ba4782aa35e9c00fd68dc4d1716a84b8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Requires the local-image-generator plugin (desktop only).",
+   "plugin": "local-image-generator",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If the LLM Endpoint Manager plugin is installed, the endpoints (and their keys) come from it instead",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "local-image-generator",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible LLM endpoint",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Slide deck plugin that turns Markdown notes into themed slides and exports them to PDF or PNG series with readability checks.",
+ "tags": [
+  "slides",
+  "png",
+  "mermaid",
+  "callouts",
+  "readability",
+  "live-preview",
+  "cli"
+ ],
+ "textHash": "ca7cf1f2c4b08bd2d89a60a5f9488719527ba8d9"
+}

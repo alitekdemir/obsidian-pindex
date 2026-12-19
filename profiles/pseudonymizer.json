@@ -1,0 +1,64 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Replace personal data with stable placeholders",
+  "Encrypt the mapping table in the vault",
+  "Show plain text in reading view and Live Preview",
+  "Review new findings before writing",
+  "Manage persons, exceptions, devices, and keys"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "The plugin makes no network requests. The encryption key lives in Obsidian's secret storage, never in a file. A recovery code is required to unlock the table on additional devices.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Agents with file access, sync services, Git remotes, and backups see notes as plain files, exposing names, addresses, phone numbers, and similar personal data.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "0946e276b425d3b7bcb087de26868e2bb2769cfc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the plugin uses the shared building blocks of the kit and no scheme of its own",
+   "plugin": "obsidian-kit",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Obsidian Sync",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Replaces personal data in notes with stable placeholders, keeps the mapping encrypted in the vault, and shows plain text while reading.",
+ "tags": [
+  "local-first",
+  "secret-storage",
+  "command-palette",
+  "live-preview",
+  "source-mode",
+  "regex",
+  "yaml"
+ ],
+ "textHash": "b27d7b8bd00a32fa81d8bdaf3856727bb6bcb699"
+}

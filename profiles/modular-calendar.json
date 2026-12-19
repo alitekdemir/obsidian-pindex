@@ -1,0 +1,91 @@
+{
+ "also": [
+  "tasks",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Display day, week, month and year calendar views",
+  "Show lunar dates, solar terms, holidays and badges",
+  "Create and open periodic notes",
+  "Manage tasks and recurring custom items",
+  "Link Google Calendar events, tasks and birthdays"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free with no telemetry; desktop-tested on Windows, mobile untested; linked Google calendars use non-public Obsidian interfaces and are not yet verified at length with real accounts.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Obsidian users need a single customizable calendar that combines lunar dates, solar terms, holidays, periodic notes, tasks and recurring items.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "466dfbf4bae1bde3fa65512c038faf4731ac462a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Templater syntax is processed too when Templater is installed",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Integration with the Tasks plugin (optional)",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Linked calendars (Google Calendar)",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Cloud OAuth client ID and secret",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Calendar plugin for Obsidian with day, week, month and year views, lunar dates, solar terms, holidays, periodic notes, tasks and recurring items.",
+ "tags": [
+  "lunar-calendar",
+  "periodic-notes",
+  "tasks-plugin",
+  "templater",
+  "google-calendar",
+  "recurring-tasks",
+  "multilingual"
+ ],
+ "textHash": "ac4fa7d031e8d3b73a5d4a9bbba8bf93e79b5498"
+}

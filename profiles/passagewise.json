@@ -1,0 +1,76 @@
+{
+ "also": [
+  "annotation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import highlights from Kindle, Kobo, KOReader, and Moon+ Reader export files",
+  "Create one note per book with a stable block ID on each highlight",
+  "Re-import adding only new highlights without rewriting existing text",
+  "Customize note file name, frontmatter, and highlight layout via templates",
+  "Merge duplicate entries and keep user-added headings and comments in place"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: Kindle imports are free; Kobo, KOReader and Moon+ Reader imports need a one-time US$12 Passagewise Pro license (not sold in Japan). Imports never use the network and there is no telemetry; deleted highlights are re-added on the next import because deletions are not remembered.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Obsidian has no built-in way to pull e-reader highlights into notes, and re-importing an export file normally duplicates highlights or overwrites text you wrote yourself.",
+ "profiledAt": "2026-12-17",
+ "provider": "Decart",
+ "readmeHash": "59829053f8def25e0d55ed20bb95071d6fcda71e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Compatible with Kindle, Kobo, KOReader, and Moon+ Reader export files.",
+   "plugin": "Kindle",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a Kobo KoboReader.sqlite database",
+   "plugin": "Kobo",
+   "type": "integrates"
+  },
+  {
+   "evidence": "KOReader metadata.*.lua sidecars and KOReader JSON exports",
+   "plugin": "KOReader",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Moon+ Reader .mrexpt and shared .txt",
+   "plugin": "Moon+ Reader",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Passagewise Pro license (US$12 one-time via Polar)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Highlight importer that turns Kindle, Kobo, KOReader, and Moon+ Reader export files into one note per book, adding only new highlights on re-import.",
+ "tags": [
+  "kindle",
+  "kobo",
+  "highlights",
+  "ebooks",
+  "annotations",
+  "block-references",
+  "freemium"
+ ],
+ "textHash": "e27e9b8125b399cd795c1604f3489e0557785911"
+}

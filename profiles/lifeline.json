@@ -1,0 +1,70 @@
+{
+ "also": [
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Back up YouTube subscriptions to Markdown notes",
+  "Back up playlists and Watch Later list",
+  "Back up liked videos and liked music",
+  "Sync YouTube library on a schedule",
+  "Show dashboard and poster views in notes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Full documentation lives on the wiki. Desktop-only, requires Obsidian 1.14.0 or newer, and syncs only while Obsidian is open; an optional Windows runner is separate from the community plugin release.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Author built it because YouTube accounts get banned and playlists get emptied, while the vault is local and under the user's control.",
+ "primary": "integrations",
+ "problem": "YouTube accounts can be terminated and playlists emptied, leaving no local copy in the vault.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "044a1c4c2978d4803e361da753ece1cf9fc14ac8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "turns your YouTube subscriptions, playlists, and watch-later list into a local Markdown archive",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Every entry is a Dataview inline field, so you can query it, sort it, or read it as plain text.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google OAuth client ID and secret",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Desktop plugin that backs up YouTube subscriptions, playlists, and Watch Later list to Markdown notes in the vault.",
+ "tags": [
+  "youtube",
+  "playlists",
+  "dataview",
+  "oauth",
+  "archiving",
+  "inline-fields"
+ ],
+ "textHash": "8aa509a30ffb3a44ed1a974e811ff34017bab64c"
+}

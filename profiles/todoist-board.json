@@ -1,0 +1,67 @@
+{
+ "also": [
+  "tasks",
+  "sidebar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Display Todoist tasks in a sidebar board",
+  "Embed filtered task lists in notes with code blocks",
+  "Add, edit, complete, delete, schedule and move tasks",
+  "Link Obsidian notes from task titles and descriptions",
+  "Sync task changes both ways with Todoist"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.8.7 or newer; tokens are migrated to Obsidian Secret Storage when available. Wikilinks are saved to Todoist as obsidian:// links containing the current vault name, so the same vault name must be used on other devices. Cached tasks are shown when Todoist is unreachable.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Todoist tasks live outside the vault, so reviewing and updating them means leaving Obsidian for another app.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "4e04e396b9b9d066ae0d92e492509ec2b1ff8ee2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "displays Todoist tasks as interactive boards in the sidebar or directly inside notes",
+   "plugin": "Todoist",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Todoist",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Todoist personal API token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sidebar and inline boards that show, filter and edit Todoist tasks, with two-way sync and links back to notes.",
+ "tags": [
+  "todoist",
+  "tasks-plugin",
+  "two-way-sync",
+  "wikilinks",
+  "api-key"
+ ],
+ "textHash": "1477136c5b575e17ad8f0273d1726ca8be02e6ab"
+}

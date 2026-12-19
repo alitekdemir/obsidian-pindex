@@ -1,0 +1,55 @@
+{
+ "also": [
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Commit vault changes every five minutes",
+  "Commit changes on demand",
+  "Show last commit time in status bar",
+  "Skip rounds during Git operations"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, tested on Linux, needs Obsidian 1.15.1 or later, and is manually installed outside the community plugin list; no network access, telemetry, push/pull, or history/diff view.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "git",
+ "problem": "Vault changes in a Git repository are not committed automatically, so history does not grow while writing unless you remember to commit.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "1f4ec457f104a34b39b41f618dcaebdf3fa908c5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin runs the git program on your computer in the vault folder",
+   "plugin": "Git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Git auto-commit plugin that commits vault changes every five minutes and on demand, without pushing or pulling.",
+ "tags": [
+  "autosave",
+  "version-history"
+ ],
+ "textHash": "c07a29484797447268d228430df0d82a86c1edd5"
+}

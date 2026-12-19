@@ -1,0 +1,99 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Publish notes via Micropub",
+  "Convert citation links to formatted references",
+  "Upload embedded images with alt text",
+  "Update, withdraw, or restore posts",
+  "Create posts from a template"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Obsidian 1.13+); runs only the installed pandoc locally and stores the site token in Obsidian's keychain.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Copying a note to a blog leaves citation links as bracketed text, internal links broken, and private comments exposed.",
+ "profiledAt": "2026-12-15",
+ "provider": "Google",
+ "readmeHash": "221d07b16fd7b8d32bdedf01a049bbf15c98a2da",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Paper Trail turns your Zotero library into a reading queue, with a note for each paper.",
+   "plugin": "Paper Trail",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Due Credit exports a note to Word, PDF or Markdown with pandoc, and turns your links into real citations.",
+   "plugin": "Due Credit",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Take the Floor presents a note as slides, with your speaker notes on your own screen.",
+   "plugin": "Take the Floor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "export a .bib file from Zotero with Better BibTeX's auto-export turned on",
+   "plugin": "Zotero",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "pandoc",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Micropub site",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Micropub token",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Better BibTeX",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Micropub publishing plugin that sends Obsidian notes to a website with links converted to formatted citations and a reference list.",
+ "tags": [
+  "blog",
+  "citations",
+  "bibtex",
+  "pandoc",
+  "zotero",
+  "drafts"
+ ],
+ "textHash": "aba6003a140f8b0833270780bde4b7e6c0291fb0"
+}

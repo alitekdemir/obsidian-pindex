@@ -1,0 +1,65 @@
+{
+ "also": [
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Embed paperless-ngx PDFs in notes",
+  "Insert document embeds via search modal",
+  "Open .paperless files in full pane",
+  "Synchronize stub filenames with server titles",
+  "Cache downloaded PDFs locally for offline reading"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Clearing the cache deletes every PDF in the cache folder, including PDFs added by the user; full documentation is linked outside the README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "To avoid unauthenticated public share links that would expose tax records, contracts, and medical paperwork in notes and git history.",
+ "primary": "integrations",
+ "problem": "Public paperless-ngx share links have no login, expose documents to anyone with the URL, and leave the link in plain text in notes and git history.",
+ "profiledAt": "2026-12-16",
+ "provider": "Google",
+ "readmeHash": "a1b254b059b580562875ac418b16f0999793fd11",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "fetched from paperless-ngx using your API token",
+   "plugin": "paperless-ngx",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "paperless-ngx",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "paperless-ngx API token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Paperless Storage plugin that embeds PDFs from a paperless-ngx instance in notes via authenticated .paperless stub files.",
+ "tags": [
+  "embeds",
+  "api-key",
+  "offline",
+  "file-extensions"
+ ],
+ "textHash": "7f2000013398a98c135abe810a12b23eb7e3c972"
+}

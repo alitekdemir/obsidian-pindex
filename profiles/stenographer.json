@@ -1,0 +1,75 @@
+{
+ "also": [
+  "video",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Transcribe video and podcast links into timestamped notes",
+  "Import meeting transcripts from text, VTT, SRT, or Zoom files",
+  "Embed playable video and audio players in notes",
+  "Write video and podcast metadata to YAML frontmatter",
+  "Configure property names, languages, and transcription modes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Keys are stored as plain text in data.json; Supadata and AssemblyAI have free tiers with paid heavier use; Apple Podcasts episodes must be among the latest 200; meeting transcripts stay local; players load from external sites.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "To make spoken material searchable, linkable, and quotable inside a text-based vault instead of leaving it as an unopened URL.",
+ "primary": "audio",
+ "problem": "Spoken content in videos, podcasts, and meetings is invisible to text-based notes and cannot be searched, linked, or quoted without scrubbing a timeline.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "ea93c656e292b9d4e9658e3361a5138caea75774",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A Supadata key is the one to add first",
+   "plugin": "Supadata",
+   "type": "integrates"
+  },
+  {
+   "evidence": "An AssemblyAI key is optional and adds speaker labels",
+   "plugin": "AssemblyAI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Supadata or AssemblyAI",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Supadata or AssemblyAI",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Transcription plugin that turns videos, podcasts, and meeting transcripts into timestamped, speaker-aware notes with metadata and embedded players.",
+ "tags": [
+  "transcription",
+  "speech-to-text",
+  "speaker-diarization",
+  "youtube",
+  "apple-podcasts",
+  "spotify",
+  "soundcloud",
+  "zoom"
+ ],
+ "textHash": "8042a24df20c07be73999fb492ac2d3098fc292f"
+}

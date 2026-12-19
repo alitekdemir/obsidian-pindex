@@ -1,0 +1,72 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render filtered OpenTodo task lists in opentodo code blocks",
+  "Create tasks with quick-add syntax from a block input",
+  "Edit, reschedule, relabel and delete tasks from a context menu",
+  "Build filter blocks with a visual block builder",
+  "Sync tasks in real time over SSE with polling fallback"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general shortcode or template engine; it only renders and edits OpenTodo task blocks.",
+ "extras": "Requires Obsidian 1.13.2 or later; filters and quick-add accept both English and French keywords.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author uses OpenTodo for tasks and Obsidian for notes and wanted a plugin that bridges the two.",
+ "primary": "integrations",
+ "problem": "OpenTodo tasks and Obsidian notes live in separate apps, so users cannot see or act on their task list while writing notes.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "c287381a4ba3c222e29db5c0f405b3f1053a254c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "embed an opentodo block in any note to display a filtered task list",
+   "plugin": "OpenTodo",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin works with Obsidian's Templates core plugin.",
+   "plugin": "Templates",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenTodo",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenTodo API token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Embeds OpenTodo task lists in notes through opentodo code blocks with filter queries, inline editing and quick task creation.",
+ "tags": [
+  "code-blocks",
+  "quick-capture",
+  "natural-language-dates",
+  "daily-notes",
+  "api-key",
+  "multilingual"
+ ],
+ "textHash": "686323c6b01efb419ebc464eacb74c7cbc560b66"
+}

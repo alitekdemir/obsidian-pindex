@@ -1,0 +1,122 @@
+{
+ "also": [
+  "integrations",
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "search and read notes",
+  "create and edit notes with review",
+  "manage bots and personas",
+  "annotate text inline",
+  "generate notes from templates"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Templates",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "UNcore Source Available License: source visible but not open source; commercial use, modification, and redistribution require written permission. run_command and the WeChat connection are desktop-only.",
+ "intent": "alternative",
+ "intentEvidence": "The default workspace moves from UNagent to UNbot",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no native AI assistant that can search vault notes and edit files while requiring user approval before changes are applied.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "5c8442ab3adb2a615241b30c8f272fca5ccb0d28",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "UNreader",
+   "type": "integrates"
+  },
+  {
+   "evidence": "UNmemos management now includes permanent deletion by exact memo ID",
+   "plugin": "UNmemos",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Give UNbot a Knap template, JSON or CSV records",
+   "plugin": "Knap",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For Codex or Claude Code on the same computer",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For Codex or Claude Code on the same computer",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The optional WeChat connection is configured under Settings",
+   "plugin": "WeChat",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The default workspace moves from UNagent to UNbot",
+   "plugin": "UNagent",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "model provider API key",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "model provider account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "WeChat",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "UNreader",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "UNmemos",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "AI assistant that searches, reads, and edits Obsidian notes with user-controlled change review.",
+ "tags": [
+  "openai",
+  "anthropic",
+  "mcp",
+  "wechat",
+  "codex",
+  "claude-code",
+  "local-llm",
+  "embeddings"
+ ],
+ "textHash": "e0bf737dadb9d314dfbbe2cbb99759c3ff5d0ceb"
+}

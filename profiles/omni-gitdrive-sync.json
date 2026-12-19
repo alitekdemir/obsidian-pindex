@@ -1,0 +1,81 @@
+{
+ "also": [
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes to Google Drive",
+  "Sync plugins, themes, and settings",
+  "Encrypt files with AES-256-GCM",
+  "Commit and push vault to Git remote",
+  "Maintain .gitignore automatically"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Open-source (MIT) with zero telemetry; requires manual Google Cloud Console OAuth client setup.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian lacks native cross-platform sync for notes, plugins, themes, and settings to personal cloud storage with encryption and Git backup.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "769ebeae8a0412039481a03c6a346231da58238f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Direct sync to your own Google Drive via atomic multipart/related uploads",
+   "plugin": "Google Drive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "add your private GitHub/GitLab remote (git remote add origin <url>)",
+   "plugin": "GitHub/GitLab",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google Drive",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "GitHub/GitLab remote",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Syncs Obsidian notes, plugins, themes, and settings to Google Drive with optional E2EE and automatic desktop Git backup.",
+ "tags": [
+  "google-drive",
+  "encryption",
+  "end-to-end-encryption",
+  "oauth",
+  "privacy"
+ ],
+ "textHash": "300d9fc63184444881a9c80c35ede439cee9e61e"
+}

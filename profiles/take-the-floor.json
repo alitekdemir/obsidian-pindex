@@ -1,0 +1,95 @@
+{
+ "also": [
+  "markdown",
+  "pdf"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Present note as slides",
+  "Show full citations on slides",
+  "Keep speaker notes separate",
+  "Preview slides in tab",
+  "Export slides to PDF"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Slides"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, requires Obsidian 1.13+ and pandoc 3.6.4+; speaker notes are stripped before slides or PDF are made, and shell execution for pandoc and niri is disclosed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Talks written in Obsidian must be retyped in another program for slides, losing link citations and requiring a manual reference list.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "87a5e6fb494c57109f04d648d672cb79a2670ab9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Works well with Due Credit, which exports a note to Word, PDF or Markdown with the same citations",
+   "plugin": "Due Credit",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Paper Trail, which turns your Zotero library into a reading queue, with a note for each paper",
+   "plugin": "Paper Trail",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Loose Ends makes new notes from note templates",
+   "plugin": "Loose Ends",
+   "type": "integrates"
+  },
+  {
+   "evidence": "In the Open publishes a note as a post on your own website, if your site takes Micropub",
+   "plugin": "In the Open",
+   "type": "integrates"
+  },
+  {
+   "evidence": "export a .bib file from Zotero with Better BibTeX, a plugin for Zotero",
+   "plugin": "Better BibTeX",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "pandoc",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Better BibTeX",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Slideshow presenter that turns a note into slides with citations at the foot of each slide and speaker notes on a separate screen.",
+ "tags": [
+  "slides",
+  "citations",
+  "zotero",
+  "bibtex",
+  "pandoc",
+  "academic-writing"
+ ],
+ "textHash": "637e38e243d8d79f50dd131442c2a6d5762e02ec"
+}

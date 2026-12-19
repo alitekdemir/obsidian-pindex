@@ -1,0 +1,54 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "time checklist items",
+  "record step durations",
+  "pause and resume timers",
+  "write timing run notes",
+  "rank steps by duration"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Pomodoro timer or billable-hours tool; it times steps in repeatable checklists to find bottlenecks.",
+ "extras": "Desktop only; no session persistence if Obsidian closes or crashes, though already-written timing notes are kept.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Obsidian checklists do not show how long each step of a recurring process takes or which step is slowest.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "73fcd3491cfc1ccb5e5e523e1a1f98ddc2dfda09",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Each run note has frontmatter properties that Dataview can query directly, with no DataviewJS needed:",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Checklist timer that records time per checklist item and writes run summaries with slowest steps first.",
+ "tags": [
+  "timer",
+  "time-tracking",
+  "dataview",
+  "checkboxes"
+ ],
+ "textHash": "15510ce248c4b1a5b4e3142c5550113f3867f1aa"
+}

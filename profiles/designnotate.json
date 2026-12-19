@@ -1,0 +1,68 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Group design questions into topics with YAML tags",
+  "Make questions and choices conditional on other answers across topics",
+  "Keep previous answers and revision history when designs change",
+  "Edit questions directly inside design documents",
+  "Give external assistants structured context, conflict diagnostics, and read-only change previews"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an image or mockup annotator; it structures design decisions as Markdown questions with conditional dependencies and revision history.",
+ "extras": "UI labels are currently Spanish; the CLI has no create, edit, accept, or repair commands; there are no cross-note transactions; history is not tamper-proof, so use version control for full-content auditing.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "Obsidian notes offer no structure for design decisions: conditional dependencies between answers, revision history, and safe read-only access for external AI assistants all have to be managed by hand.",
+ "profiledAt": "2026-12-19",
+ "provider": "PrimeIntellect",
+ "readmeHash": "da26b58dc4e977cb7b3b1b9d322852da38c97ed2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "YAML is the source of truth; Dataview supplies queries, indexing, and events.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 22 or later",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Markdown forms for design decisions with conditional questions, dependency tracking, revision history, and read-only CLI tools for external AI assistants.",
+ "tags": [
+  "dataview",
+  "cli",
+  "ai-agents",
+  "version-history",
+  "yaml",
+  "conflict-resolution",
+  "spanish"
+ ],
+ "textHash": "a625d84a35a350f95e1a8e03fb59f64de53eed22"
+}

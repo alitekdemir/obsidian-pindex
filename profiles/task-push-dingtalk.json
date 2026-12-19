@@ -1,0 +1,59 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Summarize tasks on a schedule",
+  "Push digests to DingTalk group bots",
+  "Send private messages via enterprise app robot",
+  "Detect task owners from tags and mentions",
+  "Customize message templates with placeholders"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; scheduled delivery requires Obsidian to be running. Credentials are stored in plaintext in data.json.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to automatically summarize tasks and send them to DingTalk contacts or groups on a schedule.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "fd5b2f6e199859b8cee8faa19c2bcd2ac9663c57",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Obsidian Tasks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "DingTalk",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Scheduled task digest that pushes Obsidian tasks to DingTalk group bots or enterprise app private messages by owner.",
+ "tags": [
+  "scheduling",
+  "read-only",
+  "local-first"
+ ],
+ "textHash": "f273fa2b2c371f1459b5a702f22cc457158991e5"
+}

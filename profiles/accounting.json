@@ -1,0 +1,80 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Record double-entry transactions",
+  "View financial reports",
+  "Import bank CSV statements",
+  "Export freee CSV",
+  "Close fiscal year ledgers"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Google Sheets export is available only in the KiokuFlow edition, and native iOS and Android testing is still pending.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "finance",
+ "problem": "Obsidian has no built-in way to keep double-entry books in plain-text Beancount files and view income, expense and net worth reports in the vault.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "20de0474dab5f846a73d8d234ef996fd5fad466e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "LLM Hub (desktop): configure and verify an API model.",
+   "plugin": "LLM Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Gemini Helper (desktop and mobile): enter your Gemini API key.",
+   "plugin": "Gemini Helper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Export freee CSV writes postings in the ledger's default currency for the fiscal year to a CSV beside the ledger.",
+   "plugin": "freee",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "LLM Hub",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Gemini Helper",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Gemini API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Beancount accounting plugin that records double-entry transactions and shows balance sheet, income statement and other reports from plain-text ledgers.",
+ "tags": [
+  "budgeting",
+  "currency",
+  "dashboard",
+  "gemini",
+  "japanese",
+  "llm",
+  "offline",
+  "plain-text"
+ ],
+ "textHash": "49a67a085bab8a8df13bc4d5ca782f5144027d74"
+}

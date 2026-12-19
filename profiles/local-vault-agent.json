@@ -1,0 +1,109 @@
+{
+ "also": [
+  "search",
+  "editing"
+ ],
+ "audience": [
+  "students",
+  "researchers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Searches notes by meaning and keywords",
+  "Answers questions with paragraph citations",
+  "Compiles topic notes from source notes",
+  "Edits notes only after diff approval",
+  "Runs vault checks and scheduled jobs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Publishes benchmark results and large-vault measurements; offers a BRAT beta channel and an API for other plugins.",
+ "intent": "alternative",
+ "intentEvidence": "How it compares, as fairly as I can put it",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built for students and researchers who want local-first AI work, diff-approved changes and published benchmark numbers.",
+ "primary": "ai",
+ "problem": "Cloud AI assistants send notes off-device and may change them without review, so this keeps models local and gates every write behind a diff.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "384f8a69667bae9e8c26ae14607c9540dbd30223",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Copilot with a frontier model will answer harder questions than a 9B model on your GPU",
+   "plugin": "Copilot for Obsidian",
+   "type": "alternative"
+  },
+  {
+   "evidence": "If what you want is \"show me notes related to this one\" while you write, that is exactly Smart Connections.",
+   "plugin": "Smart Connections",
+   "type": "alternative"
+  },
+  {
+   "evidence": "If you want prompt templates that fill in frontmatter and generate drafts, that is Text Generator.",
+   "plugin": "Text Generator",
+   "type": "alternative"
+  },
+  {
+   "evidence": "When Lecture Companion is installed and enabled, the agent reads its records through its API",
+   "plugin": "Lecture Companion",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The chat model, the embeddings and the vision model run on your machine through Ollama",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "tool-calling chat model",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "embedding model",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "vision model",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Lecture Companion",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Local AI agent that searches, reads and edits vault notes through Ollama, with diff approval and cited answers.",
+ "tags": [
+  "ollama",
+  "local-llm",
+  "ai-agents",
+  "semantic-search",
+  "rag",
+  "citations",
+  "diff",
+  "local-first"
+ ],
+ "textHash": "4a8f36c8c62ae732b46aace3c929c68d2d716840"
+}

@@ -1,0 +1,82 @@
+{
+ "also": [
+  "links",
+  "properties"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Convert #tags to tag notes",
+  "Assign tags by linking tag notes",
+  "Show tag tree with direct and subtree counts",
+  "List notes tagged with a tag or descendants",
+  "Check for redundant tags"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Tags view",
+   "Properties view",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is an external interactive demo vault, available online, by command on desktop, or as a downloaded zip; beta versions are offered via BRAT.",
+ "intent": "improve",
+ "intentEvidence": "A sidebar view like the core Tags pane, built from the tag notes",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "tags",
+ "problem": "Obsidian #tags are plain labels that cannot carry descriptions, aliases, properties, or a note-based hierarchy.",
+ "profiledAt": "2026-12-13",
+ "provider": "Google",
+ "readmeHash": "6f096513ec47175e9bfc5d10cbe388dec69f4325",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Overlaps on hierarchy: types are declared per view and not about tags",
+   "plugin": "Bases Structure",
+   "type": "alternative"
+  },
+  {
+   "evidence": "works beside it, with broader declared as an up field",
+   "plugin": "Breadcrumbs",
+   "type": "integrates"
+  },
+  {
+   "evidence": "its drag and drop, Ctrl to add a parent, is ported to the tag tree",
+   "plugin": "Link Structure",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Same goal of a tag hierarchy: the hierarchy lives in the tag notes' own broader links, not in a plugin",
+   "plugin": "Tag Ontology",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Inverse direction: its tag page describes a #tag that stays the source of truth; here the note is the tag",
+   "plugin": "Tag Wrangler",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal of joining notes and tags: keeps the #tag as the source and derives the links",
+   "plugin": "Unified Tag Links",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Tag system that makes each tag a note linked from other notes, with a hierarchy, counts, and conversion from #tags.",
+ "tags": [
+  "nested-tags",
+  "wikilinks",
+  "aliases",
+  "migration"
+ ],
+ "textHash": "a55ceb998888e90eb8e5824248abf122f7333622"
+}

@@ -1,0 +1,60 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Copy note link",
+  "Copy note text",
+  "Duplicate note",
+  "Open matching Base"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Makes no network requests and collects nothing; it writes to the clipboard only on copy actions and never reads the clipboard.",
+ "intent": "improve",
+ "intentEvidence": "add rules that read: if the note has these tags or properties, open this Base and this view.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "The author built it to make pointing an AI assistant at a note and returning to the right Base a single click each.",
+ "primary": "bases",
+ "problem": "Working with an AI assistant requires manually copying a note link, path, or text, then finding the right Base to return to.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "84a97366ab30ca5c94449ef36702981467de96a7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Opening a Base requires the Bases core plugin.",
+   "plugin": "Bases",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Note header buttons that copy a note link or text, duplicate the note, and open the Base matching its tags and properties.",
+ "tags": [
+  "clipboard",
+  "ai-agents",
+  "command-palette",
+  "note-creation"
+ ],
+ "textHash": "959ff697f1610be7d57575436e14e5f831922353"
+}

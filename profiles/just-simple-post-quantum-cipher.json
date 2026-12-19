@@ -1,0 +1,50 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create encrypted .md_ notes",
+  "Unlock and edit encrypted notes",
+  "Lock notes manually or automatically",
+  "Migrate legacy v1 notes to v2",
+  "Save encrypted recovery copies"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Despite the name, current v2 notes do not use ML-KEM key encapsulation; they use Argon2id and AES-256-GCM with a per-note passphrase.",
+ "extras": "Early preview with independent security review pending; author advises testing with fictitious data and using a dedicated vault, and warns that forgetting the passphrase loses access.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Author built it to make it easier for Obsidian users to keep a few private notes encrypted on disk.",
+ "primary": "utilities",
+ "problem": "Ordinary Markdown notes stay readable on disk, in backups and sync history, so sensitive notes need encryption at rest with a separate passphrase per file.",
+ "profiledAt": "2026-12-10",
+ "provider": "Google",
+ "readmeHash": "52a865148188983d556bf402814a16ad61d0a644",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Encrypted note editor that creates .md_ files locked with a per-note passphrase and saves edits encrypted on disk.",
+ "tags": [
+  "encryption",
+  "password-protection",
+  "privacy",
+  "offline",
+  "secret-storage"
+ ],
+ "textHash": "7e1bba27e0aaba64c6a68d441704170992caadf0"
+}

@@ -1,0 +1,73 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Pair with a WeChat Mini Program using a code",
+  "Pull pending article links on demand",
+  "Convert articles into Markdown notes with frontmatter",
+  "Download images locally and rewrite their links",
+  "Sort notes into folders by account or keyword rules"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a vault-sync tool; it pulls queued article links on demand and writes Markdown notes into a vault.",
+ "extras": "Service applies a daily sync quota that paid plans or invite codes raise; the plugin keeps working on the free quota. Not yet listed in the community directory, so it is installed manually from release files or via BRAT. On mobile the target-vault selector is disabled.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Articles saved in WeChat are awkward to keep in Obsidian with their text, images and folder organization intact.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "2418b5f595dca8540bf34bf316117c4a1682e590",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Built on the Obsidian sample plugin (0BSD, Dynalist Inc.)",
+   "plugin": "Obsidian sample plugin",
+   "type": "inspired"
+  },
+  {
+   "evidence": "claim that code in the WeChat Mini Program SyncBridge-同步助手",
+   "plugin": "SyncBridge-同步助手",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "WeChat Mini Program SyncBridge-同步助手",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "WeChat account",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "SyncBridge service paid plan",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Plugin that pulls article links queued in a WeChat Mini Program and archives them as Markdown notes with locally downloaded images.",
+ "tags": [
+  "wechat",
+  "web-clipper",
+  "folder-structure",
+  "local-first"
+ ],
+ "textHash": "e31fd12b1eff61f840aa7247b04bd5737edcaa5d"
+}

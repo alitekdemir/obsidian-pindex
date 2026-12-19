@@ -1,0 +1,62 @@
+{
+ "also": [
+  "review"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Turn headings, tables, lists and callouts into flashcard decks",
+  "Review cards with taps and swipes on mobile",
+  "Schedule reviews using FSRS",
+  "Import history from the Spaced Repetition plugin",
+  "Keep notes unchanged by storing progress in a Flashy folder"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Flashy calls no AI model and sends nothing anywhere; review logs live in a Flashy folder and sync without conflicts.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "flashcards",
+ "problem": "Obsidian lacks a way to review existing notes as flashcards without adding card syntax or scheduling metadata to those notes.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "15af9c1a6f7258e8989699c00c7193f5c867e7e1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Flashy leaves the plugin's <!--SR:...--> comments alone, so both plugins can run on the same notes.",
+   "plugin": "Spaced Repetition",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Question:::Answer makes two, one each way (the format Quiz Generator writes).",
+   "plugin": "Quiz Generator",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Each deck gets a note with its numbers as properties, ready for Bases.",
+   "plugin": "Bases",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Flashcard reviewer that turns headings, tables, lists and callouts into decks on your phone with FSRS scheduling and leaves notes untouched.",
+ "tags": [
+  "fsrs",
+  "spaced-repetition",
+  "callouts",
+  "dataview"
+ ],
+ "textHash": "b414aa728abe5b9e029586bc83f13056f969a74e"
+}

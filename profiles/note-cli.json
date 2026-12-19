@@ -1,0 +1,141 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Run AI actions on selected text",
+  "Save chat conversations as notes",
+  "Connect to AI providers and gateways",
+  "Organize vault notes with tags and links",
+  "Maintain long-term chat memory"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Command palette",
+   "Slash commands",
+   "Task lists",
+   "Callouts",
+   "Embeds",
+   "Mermaid",
+   "Math",
+   "Properties view",
+   "Tags view",
+   "Outgoing links",
+   "Footnotes view",
+   "Format converter",
+   "Word count",
+   "Hotkeys"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Formerly Claude Note CLI; the plugin ID note-cli is unchanged, so settings, hotkeys and saved API keys carry over.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in AI actions or automatic chat-to-note logging, so users must leave the vault for AI help and lose conversation history.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "1179a3304bbc3e41b1bcf959cae640edfd8f4800",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Runs the Claude Code and Codex programs you installed and signed in to",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Runs the Claude Code and Codex programs you installed and signed in to",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Choose the provider OpenRouter",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "with Ollama or LM Studio",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "with Ollama or LM Studio",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The Dataview format ([due:: 2026-12-10]) can be chosen instead.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "tasks can also be written as notes and listed in Bases",
+   "plugin": "Bases",
+   "type": "integrates"
+  },
+  {
+   "evidence": "whisper.cpp can also be chosen.",
+   "plugin": "whisper.cpp",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "LM Studio",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenRouter or API gateway",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Claude Code or Codex",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "AI assistant that runs dozens of right-click actions on notes and saves chats as Markdown, using Claude Code, Codex, API gateways, or local LLMs.",
+ "tags": [
+  "llm",
+  "local-llm",
+  "claude",
+  "codex",
+  "openrouter",
+  "speech-to-text",
+  "translation"
+ ],
+ "textHash": "f5db552878e4ca93eda382eb3dde1b367eccac36"
+}

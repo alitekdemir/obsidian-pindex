@@ -1,0 +1,77 @@
+{
+ "also": [
+  "canvas"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Display original text and explanation cards side by side",
+  "Look up English words in an offline ECDICT dictionary",
+  "Analyze hard sentences and phrases with an LLM",
+  "Store vocabulary cards in an Obsidian Canvas",
+  "Filter and sort articles in a card-based reading library"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a dictionary or a flashcard app; it is an English reading assistant with side-by-side explanation cards.",
+ "extras": "Offline ECDICT dictionary (~17 MB) downloads automatically on first launch; analysis results are cached under .readlens/ in the vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "Built after a session with MarginNote, with the core idea that Chinese never intrudes on the original text.",
+ "primary": "languages",
+ "problem": "English learners reading in Obsidian have no built-in side-by-side view for text and explanations, offline word lookup, LLM sentence analysis, or a Canvas vocabulary notebook.",
+ "profiledAt": "2026-12-12",
+ "provider": "Nvidia",
+ "readmeHash": "3cff7292cd65739ce27a7083f1e089b3a9f61c0f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Built after a session with MarginNote.",
+   "plugin": "MarginNote",
+   "type": "inspired"
+  },
+  {
+   "evidence": "The notebook pushed to Anki as notes",
+   "plugin": "Anki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "LLM via any OpenAI-compatible endpoint (DeepSeek, Ollama, …)",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "LLM via any OpenAI-compatible endpoint (DeepSeek, Ollama, …)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible LLM API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "English reading assistant with two-column text and explanation cards, offline ECDICT lookups, LLM sentence analysis, and a Canvas vocabulary notebook.",
+ "tags": [
+  "english",
+  "dictionary",
+  "llm",
+  "vocabulary",
+  "reading",
+  "offline"
+ ],
+ "textHash": "f4d05738c84ba173beb7e384b5ac235597e0e5fe"
+}

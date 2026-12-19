@@ -1,0 +1,68 @@
+{
+ "also": [
+  "pdf",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Carry handwriting from an original PDF onto a revised PDF",
+  "Match pages automatically across both drafts, including reordered pages",
+  "Review notes on changed pages and pick their destination",
+  "Save a new draft with the carried matches",
+  "Link a Weft device API key"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a PDF version-history or diff tool; it moves handwriting annotations from an older PDF onto a newer one.",
+ "extras": "Comparing and saving upload the selected PDF to a Weft relay; each PDF is limited to 32 MiB and 650 pages, and Obsidian 1.11.4+ is required.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "Handwritten notes on an older PDF are stranded there when a revised version of the document arrives, so they have to be redone by hand.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "31c7723b639776dd3101e318a4f46e2d7966283d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Comparing and saving sends the selected PDF to your relay.",
+   "plugin": "Weft",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Carry editable reMarkable handwriting into a revised PDF from your Obsidian vault.",
+   "plugin": "reMarkable",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Weft relay with the revision API and personal-key access",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Weft device API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Carries reMarkable handwriting from an original PDF onto a revised PDF in the vault, matching pages automatically even after reordering.",
+ "tags": [
+  "pdf-annotation",
+  "handwriting",
+  "annotations"
+ ],
+ "textHash": "2ee4c73d082206c8b2337c49bc04163827b0c837"
+}

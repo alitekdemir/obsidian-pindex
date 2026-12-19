@@ -1,0 +1,56 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Drag column edges to resize tables",
+  "Persist column widths per table",
+  "Restore widths in reading view and Live Preview",
+  "Set minimum and maximum column widths"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Last column cannot be resized directly; merged cells are not supported, and tables with identical text in the same note share saved widths.",
+ "intent": "alternative",
+ "intentEvidence": "widths stored in a hidden comment inside a code block",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "The author built it to allow dragging to resize columns while keeping notes as standard Markdown pipe tables with nothing embedded in the file.",
+ "primary": "tables",
+ "problem": "Obsidian Markdown tables have no draggable column edges to set persistent visual widths in reading view or Live Preview.",
+ "profiledAt": "2026-12-10",
+ "provider": "Meta",
+ "readmeHash": "df4a34095b9d10209ef5f5716fac415d1e497738",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "requires a table code block",
+   "plugin": "Better Tables",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Advanced Tables is a great complement: it focuses on table editing and navigation, while this plugin handles visual column widths.",
+   "plugin": "Advanced Tables",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Table column resizer that lets users drag column edges to resize Markdown tables in reading view and Live Preview.",
+ "tags": [
+  "drag-and-drop",
+  "live-preview",
+  "reading-view",
+  "touch"
+ ],
+ "textHash": "12155f995ff15a57fbbf5f57b69bc298ec4b33e1"
+}

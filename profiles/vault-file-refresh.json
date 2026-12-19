@@ -1,0 +1,53 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Recursively poll vault files",
+  "Reconcile new files from disk",
+  "Update changed open files",
+  "Run on-demand vault refresh"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; uses internal vault.adapter.reconcileFile() API and polls every 8 seconds, with interval changed by editing main.js.",
+ "intent": "alternative",
+ "intentEvidence": "The community Auto Refresh plugin addresses a related issue but requires explicitly listing each folder",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Files added or changed outside Obsidian do not appear in the file explorer or open tabs until Obsidian is restarted or the file is reopened, especially on Flatpak, network drives, and some Linux setups.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "c18360db6f3614ec5e0d57eeb5a4fbdc5de7c7a6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The community Auto Refresh plugin addresses a related issue but requires explicitly listing each folder",
+   "plugin": "Auto Refresh",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Background poller that recursively scans the vault every 8 seconds and reconciles new or externally changed files without restarting Obsidian.",
+ "tags": [
+  "linux",
+  "nas",
+  "file-explorer",
+  "folder-structure"
+ ],
+ "textHash": "ff7a9a28ca49087195c0b72eec92d9faf08edd13"
+}

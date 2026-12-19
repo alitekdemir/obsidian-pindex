@@ -1,0 +1,80 @@
+{
+ "also": [
+  "git",
+  "collaboration"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Synchronize Markdown notes through Git",
+  "Store attachments in S3-compatible storage",
+  "Resolve conflicts with three-way editor",
+  "Synchronize shared plugin files and state",
+  "Provide Kanban and mindmap views"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "AI-developed per disclosure; tc1. config string is not encrypted and must be treated as a password; destructive remote test-reset requires confirmation.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Small teams have no built-in way to keep a shared Markdown vault, its attachments, and plugin configuration in sync with history and conflict handling.",
+ "profiledAt": "2026-12-09",
+ "provider": "Google",
+ "readmeHash": "4e38fcd9cefcf24b640314012fca51be4d429774",
+ "readmeSource": "README_EN.md",
+ "relations": [
+  {
+   "evidence": "synchronizes Markdown notes and shared plugin configuration through Git",
+   "plugin": "Git",
+   "type": "integrates"
+  },
+  {
+   "evidence": "stores attachments in S3-compatible object storage",
+   "plugin": "S3-compatible object storage",
+   "type": "integrates"
+  },
+  {
+   "evidence": "built-in Markdown Kanban view is inspired by and compatible with the Markdown board format and workflow of obsidian-kanban",
+   "plugin": "obsidian-kanban",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "standard Git Smart HTTP repository",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "private S3-compatible bucket",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Team synchronization plugin that syncs Markdown notes via Git, attachments via S3, and shared plugin configuration.",
+ "tags": [
+  "s3",
+  "two-way-sync",
+  "version-history",
+  "kanban",
+  "mind-map",
+  "mcp",
+  "web-clipper",
+  "plugin-management"
+ ],
+ "textHash": "84373387031786415153f4b0df79a380a1d9054c"
+}

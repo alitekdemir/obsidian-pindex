@@ -1,0 +1,87 @@
+{
+ "also": [
+  "backup"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Export notes as one HTML file",
+  "Export notes as folder archive",
+  "Preserve original images and attachments",
+  "Add search, graph and tags to archive",
+  "Verify archive with SHA-256 checksums"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish",
+   "Graph view",
+   "Tags view",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; no network or accounts; archive pages are sanitised with a Content-Security-Policy; Windows file opener must be installed only from the plugin, not from an archive sent by someone else.",
+ "intent": "alternative",
+ "intentEvidence": "Why not Webpage HTML Export",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Lab journal notes cannot be opened in a browser without Obsidian or internet, and whole-site HTML export can hang on journals with many photos.",
+ "profiledAt": "2026-12-13",
+ "provider": "Google",
+ "readmeHash": "d239727688f446d899e8a605f2e9b40273b182c4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "That plugin builds the whole site in memory and can inline every image as base64,",
+   "plugin": "Webpage HTML Export",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Dataview tables, callouts (all expanded), task checkboxes, Meta Bind field values, charts (canvas → PNG)",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Meta Bind field values",
+   "plugin": "Meta Bind",
+   "type": "integrates"
+  },
+  {
+   "evidence": "pop-ups of plugins that render the line (e.g. Reminder) it becomes a Back up journal button.",
+   "plugin": "Reminder",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "ChemDraw",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "MestReNova",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "HTML archive exporter that freezes lab journal notes into one file or folder with original images, search, graph, tags and checksums.",
+ "tags": [
+  "archiving",
+  "chemistry",
+  "offline",
+  "journaling",
+  "dataview",
+  "windows"
+ ],
+ "textHash": "72a02c4d977d09b4bb158d25ef086c6db3152986"
+}

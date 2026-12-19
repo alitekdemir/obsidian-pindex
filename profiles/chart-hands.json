@@ -1,0 +1,74 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "render Plotly charts from code blocks",
+  "fit chart width to note and PDF page",
+  "provide read-only agent tools for chart building and checking",
+  "trace chart numbers to vault data sources",
+  "validate plotly blocks against Plotly schema"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Fork of obsidian-plotly updated to Plotly.js 4 and D3 7; Plotly and D3 are bundled, and agent tools are read-only.",
+ "intent": "alternative",
+ "intentEvidence": "It is a fork of obsidian-plotly by Dmitriy Shulha (MIT)",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "charts",
+ "problem": "Obsidian cannot render Plotly charts from code blocks, and agents have no read-only tools to build, check, and trace chart data against vault sources.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "6c5413d4b8d259f4b97ae252a3fdd60f93387d07",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It is a fork of obsidian-plotly by Dmitriy Shulha (MIT)",
+   "plugin": "obsidian-plotly",
+   "type": "fork"
+  },
+  {
+   "evidence": "Paired with Verbex, an AI agent for Obsidian",
+   "plugin": "Verbex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "This needs the Dataview plugin with Enable JavaScript queries turned on in its settings.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Verbex",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Plotly chart renderer that draws interactive charts from code blocks and gives LLM agents read-only tools to build, check, and trace them.",
+ "tags": [
+  "javascript",
+  "yaml",
+  "korean",
+  "llm",
+  "ai-agents"
+ ],
+ "textHash": "e656a87e1eafbfb7c50d567d97fd1ae0321fbe7e"
+}

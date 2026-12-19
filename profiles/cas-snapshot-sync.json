@@ -1,0 +1,84 @@
+{
+ "also": [
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault snapshots to S3 or WebDAV",
+  "Encrypt data with AES-256-GCM",
+  "Merge local and cloud changes",
+  "Archive conflicts and restore snapshots",
+  "Export and import configuration"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Encryption is on by default and losing the passphrase makes cloud data unrecoverable; do not mix encrypted and unencrypted modes on the same remote path.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Users need to sync a vault across devices to their own S3 or WebDAV storage without losing content when files conflict or are deleted.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "2faf8163ace8de48271798b730a42889c8374677",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Architectural ideas are inspired by SiYuan Note's open-source sync library siyuan-note/dejavu.",
+   "plugin": "SiYuan Note",
+   "type": "inspired"
+  },
+  {
+   "evidence": "supporting S3-compatible storage (Cloudflare R2, MinIO, Backblaze B2, Aliyun OSS, etc.) and WebDAV, with optional end-to-end encryption (AES-256-GCM)",
+   "plugin": "Cloudflare R2",
+   "type": "integrates"
+  },
+  {
+   "evidence": "supporting S3-compatible storage (Cloudflare R2, MinIO, Backblaze B2, Aliyun OSS, etc.) and WebDAV, with optional end-to-end encryption (AES-256-GCM)",
+   "plugin": "MinIO",
+   "type": "integrates"
+  },
+  {
+   "evidence": "supporting S3-compatible storage (Cloudflare R2, MinIO, Backblaze B2, Aliyun OSS, etc.) and WebDAV, with optional end-to-end encryption (AES-256-GCM)",
+   "plugin": "Backblaze B2",
+   "type": "integrates"
+  },
+  {
+   "evidence": "supporting S3-compatible storage (Cloudflare R2, MinIO, Backblaze B2, Aliyun OSS, etc.) and WebDAV, with optional end-to-end encryption (AES-256-GCM)",
+   "plugin": "Aliyun OSS",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "S3-compatible storage or WebDAV account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Content-addressed snapshot sync plugin for Obsidian that syncs vault files to S3-compatible storage or WebDAV with optional encryption.",
+ "tags": [
+  "s3",
+  "webdav",
+  "end-to-end-encryption",
+  "conflict-resolution",
+  "version-history",
+  "zip",
+  "cloudflare",
+  "self-hosted"
+ ],
+ "textHash": "20095ef614caedb4eb1bb336fff57795c78cd6e8"
+}

@@ -1,0 +1,58 @@
+{
+ "also": [
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Request local commits through Obsidian Git",
+  "Request full commit-and-sync through Obsidian Git",
+  "Save active Markdown view on app background or exit",
+  "Run boot-time Git sync after Obsidian layout loads",
+  "Provide haptic feedback for floating button taps and holds"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a separate Git engine or synchronization service; it delegates Git operations to Obsidian Git.",
+ "extras": "Tested only on one Android device with Obsidian 1.15.1 and Obsidian Git 2.44.0; desktop quit handling is untested. It accesses Obsidian Git's internal interfaces, which may change between releases.",
+ "intent": "improve",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "commands",
+ "problem": "Mobile timer-based syncs often miss short writing sessions or get interrupted by process termination before changes are committed or pushed.",
+ "profiledAt": "2026-12-05",
+ "provider": "Nvidia",
+ "readmeHash": "09c75e2952ff4e89c3b2824a8b18c8a2be92dc0b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "GitSync Companion delegates Git operations to Obsidian Git; it is not a separate Git engine or synchronization service.",
+   "plugin": "Obsidian Git",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Obsidian Git",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Floating button companion that triggers local commits and full syncs through Obsidian Git, with boot and background sync options.",
+ "tags": [
+  "android",
+  "local-first",
+  "offline",
+  "touch"
+ ],
+ "textHash": "41e5e68295bd4b6f3e7274c78e7e9cbb8c988e87"
+}

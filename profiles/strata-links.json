@@ -1,0 +1,65 @@
+{
+ "also": [
+  "properties",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Maintain tables of people, projects, accounts and custom types",
+  "Turn recognized names into badges in notes",
+  "Write linked items into note properties",
+  "Map items and notes in an item graph",
+  "Detect and merge duplicate items"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a wikilink or backlink manager; it recognizes names from its own item tables and only adds properties to notes.",
+ "extras": "Desktop only. Items, settings and graph layout are stored in the plugin's data.json rather than as notes; the only network call is to a local Ollama instance.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Naming a person or project in a note creates no structure unless you type wikilinks or keep a stub note for every item.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "321437dbac67bcde8458cd014b1a5c5939e99cf1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Install Ollama, then pick a model in Welcome & setup",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Plugin that keeps tables of people, projects and accounts, shows their names in notes as badges, and records them in note properties.",
+ "tags": [
+  "auto-linking",
+  "badges",
+  "duplicate-detection",
+  "aliases",
+  "knowledge-graph",
+  "ollama",
+  "local-llm"
+ ],
+ "textHash": "3d2b06f2da6698238c501d10f723991bad7c3825"
+}

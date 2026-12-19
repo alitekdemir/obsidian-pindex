@@ -1,0 +1,63 @@
+{
+ "also": [
+  "dates"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert today's briefing at the cursor",
+  "Add the briefing to today's daily note",
+  "Create today's daily note if it is missing",
+  "Add the briefing automatically when Obsidian starts",
+  "Set API key, daily notes folder and heading"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Each briefing uses 4 of the plan's daily requests (entry plan: 50 a day, 5 a minute). A newly created daily note is empty because Daily notes templates are not applied; the briefing is appended to existing notes. Running the daily-note command twice does not duplicate the briefing.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to pull a daily world and markets briefing into a note.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "ee147500b05b8b55f574e6f2eaeb5c7f2a5a7705",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With Daily notes on, its folder and date format are used.",
+   "plugin": "Daily notes",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Lumantir API key (lum_...)",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Lumantir plan",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Daily world-briefing inserter that adds a risk score, hottest conflicts, markets, what to watch and a track record to today's daily note.",
+ "tags": [
+  "daily-notes",
+  "api-key"
+ ],
+ "textHash": "c19762c3627d6a504a20716385d8904ef95b061b"
+}

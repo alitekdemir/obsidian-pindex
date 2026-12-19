@@ -1,0 +1,77 @@
+{
+ "also": [
+  "search",
+  "export"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Search reactions by drawn structure",
+  "Export reactions as ORD datasets",
+  "Prepare PubChem deposition files",
+  "Index .cdx and .cdxml files locally"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, requires Obsidian 1.14 or later; runs locally with bundled RDKit.js and no network; ChemDraw files must be in the folder set in settings; distributed as part of Chemistry Lab Notebook vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Written for Chemistry Lab Notebook for Obsidian, a vault for organic-chemistry lab notebooks.",
+ "primary": "science",
+ "problem": "Obsidian cannot search reaction files by chemical structure or export them as ORD datasets or PubChem deposition files.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "d1dfdf1ee9c34cdd8760eee06c0d8832e56fb980",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Reactio Draw plugin for drawing the query",
+   "plugin": "Reactio Draw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Dataview for the exports from a Dataview table",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "reactions are saved as .cdx or .cdxml files (Reactio Draw, ChemDraw)",
+   "plugin": "ChemDraw",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Reactio Draw",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Local search and export tool for .cdx/.cdxml reaction files that finds reactions by drawn structure and prepares ORD and PubChem files.",
+ "tags": [
+  "chemistry",
+  "doi",
+  "local-first",
+  "offline"
+ ],
+ "textHash": "de0bbcf8e40120c6c05d7495f25401e782a76de7"
+}

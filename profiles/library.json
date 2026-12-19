@@ -1,0 +1,131 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create media notes from search",
+  "Fill notes with covers and metadata",
+  "Track episode and chapter progress",
+  "Sync lists with external services",
+  "Show gallery, statistics and canvas views"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Bases",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Some connectors are desktop-only and imports run once a day on desktop; Nintendo sign-in passes through a third-party signing service, and fuller details are in the wiki.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian notes do not by themselves track media titles, covers, ratings, episode progress, or lists held in external services.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "e8c997fdca19d6036e1d4a8def51bbd952eb17dd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "AniList: anime and manga lists, progress and scores; changes go back with the Push command",
+   "plugin": "AniList",
+   "type": "integrates"
+  },
+  {
+   "evidence": "MyAnimeList: anime and manga lists, progress and scores; changes go back on save",
+   "plugin": "MyAnimeList",
+   "type": "integrates"
+  },
+  {
+   "evidence": "IMDb: ratings, episode ratings and watchlist; scores and new watchlist titles go back",
+   "plugin": "IMDb",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Netflix: viewing history and thumbs, anime into the anime category",
+   "plugin": "Netflix",
+   "type": "integrates"
+  },
+  {
+   "evidence": "YouTube: one note per video, in the Video category, with the time you spent",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Trakt: watch history, ratings and watchlist; scores, ticked and unticked episodes and new watchlist titles go back",
+   "plugin": "Trakt",
+   "type": "integrates"
+  },
+  {
+   "evidence": "PlayStation: played games, playtime and trophies",
+   "plugin": "PlayStation",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Steam: library, playtime and achievements",
+   "plugin": "Steam",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "AniList",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "IMDb",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Trakt",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Steam",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OMDb",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "TMDB",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Numista",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Media tracker that creates Markdown notes for movies, books, games and more, fills them from search, and syncs lists with external services.",
+ "tags": [
+  "movies",
+  "tmdb",
+  "steam",
+  "youtube",
+  "open-library",
+  "api-key",
+  "two-way-sync",
+  "gallery"
+ ],
+ "textHash": "3a4eb3428b3181449883737ac70e68a75d936ce5"
+}

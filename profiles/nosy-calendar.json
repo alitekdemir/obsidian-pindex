@@ -1,0 +1,73 @@
+{
+ "also": [
+  "bases"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Display notes in day, week, month and year calendar views",
+  "Reschedule notes by dragging events or resizing date ranges",
+  "Map several calendar roles with separate date properties, labels and edge colors",
+  "Roll overdue dates forward for display without rewriting them",
+  "Open or create daily notes from calendar date links"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Manual installation from GitHub release assets only. Author tested on Windows desktop; native mobile and popout behavior not separately confirmed. Recurrence and event creation from calendar slots are not implemented, and derived formula/file date mappings are display-only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Bases can filter and list notes by date properties but gives no calendar view for seeing scheduled notes across days or moving them.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "1dd835d389cfc3a8a7e01c1a53db84933808767d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This calendar is based on FullCalendar Standard.",
+   "plugin": "FullCalendar Standard",
+   "type": "extends"
+  },
+  {
+   "evidence": "Extensive appearance controls through the optional community Style Settings plugin.",
+   "plugin": "Style Settings",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Style Settings",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Calendar layout for Obsidian Bases that shows notes by their date properties, with drag-to-reschedule, multiple roles and overdue rolling.",
+ "tags": [
+  "daily-notes",
+  "drag-and-drop",
+  "week-numbers",
+  "date-format",
+  "scheduling",
+  "style-settings"
+ ],
+ "textHash": "3540af0ff366fb97bdeda1b3f8104b463289c0b3"
+}

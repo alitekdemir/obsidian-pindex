@@ -1,0 +1,72 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "sync vault files across devices",
+  "sign in to OneDrive",
+  "choose two-way or one-way sync mode",
+  "recover deleted files from recycle bin",
+  "migrate from other sync methods"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No end-to-end encryption; cloud copies are plain files stored in OneDrive.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Users need to keep an Obsidian vault consistent across multiple devices without relying on a separate sync app or mixing conflicting sync tools.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "da4f84bf034af38fb595da995739ee5be16e4a48",
+ "readmeSource": "README-en.md",
+ "relations": [
+  {
+   "evidence": "sign in to OneDrive and sync",
+   "plugin": "OneDrive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Migrate: the old repository is adopted wholesale into EasySync's cloud folder",
+   "plugin": "Remotely Save",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OneDrive",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "OneDrive",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "File sync tool that keeps an Obsidian vault in sync across devices using OneDrive.",
+ "tags": [
+  "onedrive",
+  "two-way-sync",
+  "version-history",
+  "scheduling",
+  "notifications",
+  "privacy"
+ ],
+ "textHash": "e7f2ebfd4d5815335b27210aa66758584352b8f6"
+}

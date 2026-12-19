@@ -1,0 +1,64 @@
+{
+ "also": [
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Append unique 🆔 IDs to edited task lines",
+  "Filter ID generation by required tag, included and excluded folders, and completion status",
+  "Bulk-generate missing IDs in one file or the whole vault after a confirmation preview",
+  "List duplicate task IDs with file path and line number",
+  "Set ID length and choose the generation trigger"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a task manager; it only appends 🆔 identifier fields to existing task lines.",
+ "extras": "Not yet in the community plugin directory; install manually or via BRAT. Morgen compatibility has not been verified with an integration test. The settings tab links to a Ko-fi page.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Markdown tasks have no stable identifier, so external tools such as Morgen cannot reliably track a task across edits.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "59c427ede9c278603629a31d7a1aadf49862b69e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The IDs use the same 🆔 identifier format as the Obsidian Tasks plugin.",
+   "plugin": "Tasks",
+   "type": "extends"
+  },
+  {
+   "evidence": "In Morgen's Obsidian integration, turn off automatic ID assignment, so only this plugin writes IDs.",
+   "plugin": "Morgen",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Morgen",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Adds unique Tasks-style 🆔 IDs to Markdown task lines, with tag and folder filters, bulk generation and duplicate checks.",
+ "tags": [
+  "tasks-plugin",
+  "batch-processing",
+  "duplicate-detection"
+ ],
+ "textHash": "32796d095e239de0972e114622c405886d8d65c3"
+}

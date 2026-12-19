@@ -1,0 +1,66 @@
+{
+ "also": [],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Preserve long stack traces across callbacks and await",
+  "Open DevTools on desktop and mobile",
+  "Toggle plugin debug messages and app-wide debug switches",
+  "Prevent task timeouts while paused at breakpoints",
+  "Measure plugin load times and record freezes and memory use"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is an interactive demo vault available online and as a download; beta versions are installed via BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "developers",
+ "problem": "Errors thrown in callbacks lose their scheduling frames, mobile has no console, and debug messages, timeouts, freezes, and slow startups are hard to inspect.",
+ "profiledAt": "2026-12-12",
+ "provider": "Meta",
+ "readmeHash": "1660322ae75e9339d6e7d7d7271a8120f8c9eb95",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Different scope; does not open DevTools by itself; adds mobile DevTools through eruda",
+   "plugin": "Auto DevTools",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative mobile DevTools through eruda; long stacks, debug namespaces, switches and task timeouts",
+   "plugin": "vConsole",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Ported into this plugin, which adds the evaluation and onload split",
+   "plugin": "Startup Metrics Logger",
+   "type": "replaces"
+  },
+  {
+   "evidence": "adds mobile DevTools through eruda",
+   "plugin": "eruda",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Debugging toolkit that preserves long stack traces across callbacks and await, and adds DevTools, debug toggles, and startup and freeze monitoring.",
+ "tags": [
+  "javascript",
+  "plugin-management",
+  "notifications"
+ ],
+ "textHash": "50e94bda4016d9d7a69744a1a370b08fee459081"
+}

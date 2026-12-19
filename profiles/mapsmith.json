@@ -1,0 +1,84 @@
+{
+ "also": [
+  "integrations",
+  "export"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Generate seeded TTRPG maps",
+  "Draw towns, regions, dungeons, ships and buildings",
+  "Link numbered places to new notes",
+  "Export maps as PNG or VTT files",
+  "Print maps as table mats"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Free core plugin; Pro is a one-time $6 itch purchase that also works in the browser version. Maps are drawn locally and no account is required.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Obsidian lacks seeded, clickable TTRPG maps with linked place notes inside campaign vaults.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "18ceb4ecab09739f37ec5ddae007706bc5036301",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Its hex notes put a mapsmith block in each town and ruin",
+   "plugin": "Hexwright",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It writes a collection (.atlas-collection.zip) that Atlas VTT opens",
+   "plugin": "Atlas VTT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Foundry reads it with the Universal Battlemap Importer module",
+   "plugin": "Foundry",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Roll20 takes it from Create Page, Upload Background",
+   "plugin": "Roll20",
+   "type": "integrates"
+  },
+  {
+   "evidence": "opens Zazzle's page for the mat in your browser",
+   "plugin": "Zazzle",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Mapsmith Pro",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Map generator that draws seeded TTRPG towns, regions, dungeons, ships and building interiors inside Obsidian notes.",
+ "tags": [
+  "worldbuilding",
+  "png",
+  "zip",
+  "freemium",
+  "local-first",
+  "offline",
+  "privacy"
+ ],
+ "textHash": "8fb1610c0c067387950f17ae6721449b7c351e86"
+}

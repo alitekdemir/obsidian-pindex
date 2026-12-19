@@ -1,0 +1,68 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Evaluate expressions ending in = inline as you type",
+  "Carry variables and user-defined functions down the note",
+  "Convert units, currencies, percentages and dates",
+  "Read numbers from note properties as variables",
+  "Total answers with @total and write answers into the note"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a LaTeX or math-typesetting plugin; it evaluates arithmetic typed on ordinary note lines.",
+ "extras": "Plain-English questions need the companion Tahoe Intelligence plugin, which is Mac only. Works offline with no telemetry, accounts or payments; answers are computed by math.js.",
+ "intent": "alternative",
+ "intentEvidence": "The main difference is where the maths lives",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "math",
+ "problem": "Obsidian has no built-in way to do arithmetic in ordinary note text, so calculations need code blocks or an outside calculator.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "52c16c69e0f075ba60baa30f50a2f45292e9c57c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Numerals and Tahoe Math both use math.js, and both work on phones and tablets.",
+   "plugin": "Numerals",
+   "type": "alternative"
+  },
+  {
+   "evidence": "With the companion plugin Tahoe Intelligence (Mac only), you can also type questions like",
+   "plugin": "Tahoe Intelligence",
+   "type": "integrates"
+  },
+  {
+   "evidence": "when a calculation outgrows a line, a Python block in the same note picks up from there",
+   "plugin": "Tahoe Run",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Tahoe Intelligence",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Inline calculator that evaluates expressions ending in = as you type, with variables, functions, units, currency and dates.",
+ "tags": [
+  "calculator",
+  "unit-conversion",
+  "currency",
+  "inline-editing"
+ ],
+ "textHash": "70880b3130de4464fae365b1a4f48e7f525ba43f"
+}

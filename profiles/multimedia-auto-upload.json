@@ -1,0 +1,78 @@
+{
+ "also": [
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Upload pasted or dropped audio and video files",
+  "Insert cloud links into notes",
+  "Rotate and crop cloud-stored images",
+  "List unreferenced bucket objects for deletion"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a replacement for Image Auto Upload; it is a companion plugin for audio and video uploads.",
+ "extras": "PicList backend is desktop-only because it uses 127.0.0.1; S3 and OSS credentials are stored as plain text in data.json.",
+ "intent": "improve",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "The author built it to add audio and video support to the PicList workflow as a companion to Image Auto Upload.",
+ "primary": "integrations",
+ "problem": "Obsidian saves pasted or dropped media locally instead of uploading audio and video to cloud storage and inserting remote links.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "5545d2db43ed49612ba566a1ea6924f34fbb2350",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Upload audio, video, and images to a local PicList instance by pasting or dropping files into the editor",
+   "plugin": "PicList",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The event handling, placeholder replacement and webUtils.getPathForFile approach were inspired by obsidian-image-auto-upload-plugin (MIT).",
+   "plugin": "obsidian-image-auto-upload-plugin",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "PicList",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "S3-compatible storage credentials",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Alibaba Cloud OSS AccessKey",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Upload plugin that sends pasted or dropped audio, video, and images to PicList, S3, or Alibaba OSS and inserts cloud links.",
+ "tags": [
+  "image-hosting",
+  "s3",
+  "cloudflare",
+  "drag-and-drop",
+  "clipboard",
+  "local-server",
+  "context-menu"
+ ],
+ "textHash": "89a2d3dbaa081b09df6ec24055e62a1167531b2f"
+}

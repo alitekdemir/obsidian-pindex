@@ -1,0 +1,73 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse drives and folders in sidebar",
+  "Compress and extract archives",
+  "Batch rename files",
+  "Convert Office files and merge PDFs",
+  "Copy files to multi-clipboard"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Windows only; some WPS features require WPS Pro, and moving files to Recycle Bin warns on drives without a reliable Recycle Bin.",
+ "intent": "improve",
+ "intentEvidence": "A file explorer right inside your Obsidian sidebar.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Obsidian does not let users browse all Windows drives and folders or manage files outside the vault without leaving the app.",
+ "profiledAt": "2026-12-15",
+ "provider": "Google",
+ "readmeHash": "4e7246955263bd32ff2987719ec1f0ddbc9cc86c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "WPS Office Integration (requires WPS Office; some features require WPS Pro)",
+   "plugin": "WPS Office",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Uses 7-Zip when available (better compatibility & compression), falls back to Windows tar / PowerShell",
+   "plugin": "7-Zip",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "WPS Office",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "7-Zip",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 3
+ },
+ "summary": "Windows file explorer embedded in Obsidian sidebar for browsing drives, compressing archives, batch renaming, and WPS Office tasks.",
+ "tags": [
+  "file-explorer",
+  "windows",
+  "zip",
+  "clipboard",
+  "regex",
+  "rename",
+  "drag-and-drop"
+ ],
+ "textHash": "5c226e43629531a3e0eb7f0b9ae53d896b12b92a"
+}

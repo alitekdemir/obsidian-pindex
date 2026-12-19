@@ -1,0 +1,72 @@
+{
+ "also": [
+  "interface",
+  "folders"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Centralize vault appearance switches",
+  "Customize ribbon layout and icons",
+  "Set folder colours, icons and labels",
+  "Control status bar and Outline depth",
+  "Hide formatting marks in Live Preview"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Outline",
+   "Live Preview",
+   "Themes and CSS snippets",
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Beta release; breaking updates warn and back up before changing notes. Works best with the ICOR for Life folder, reads _System/schema.json without writing it, and runs HTML pages in a sandbox with no network connection of its own.",
+ "intent": "improve",
+ "intentEvidence": "all the switches in one settings page instead of scattered across five",
+ "lifecycle": "experimental",
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "appearance",
+ "problem": "Obsidian's appearance controls are scattered across app and theme settings, making it hard to find the switch for what the vault shows or hides.",
+ "profiledAt": "2026-12-10",
+ "provider": "Google",
+ "readmeHash": "a9fb00beed9f57f7b36ccf2c3aacfe4485fbcb43",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The theme draws the chrome and the folders; this plugin owns the settings the theme reads.",
+   "plugin": "ICOR for Life - INKLINE theme",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you use the Style Settings plugin, it owns the same five chrome switches and this plugin steps aside",
+   "plugin": "Style Settings plugin",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "ICOR for Life - INKLINE theme",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Appearance settings plugin that centralizes vault chrome switches, ribbon layout, and folder colours, icons and labels by ICOR stage.",
+ "tags": [
+  "ribbon",
+  "color-coding",
+  "color-picker",
+  "folder-structure",
+  "file-explorer",
+  "live-preview",
+  "webview"
+ ],
+ "textHash": "53ddaa96c691f6ab877b4e528bd03e69f90830e1"
+}

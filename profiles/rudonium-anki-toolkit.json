@@ -1,0 +1,68 @@
+{
+ "also": [
+  "flashcards",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Write cards in single-line, marked-block or heading formats",
+  "Preview an export and choose files and destination decks",
+  "Sync linked fields in either direction with Anki",
+  "Audit a deck for missing links, duplicate first fields and duplicate IDs",
+  "Back up a vault and transfer Markdown files and attachments as ZIP"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Backups, ZIP transfer and image optimization use Node's filesystem API, so they are desktop-only. Development and issue tracking are on GitFlic; GitHub only mirrors the source and hosts releases. GPL-3.0-only, no telemetry and no Rudonium account.",
+ "intent": "alternative",
+ "intentEvidence": "Rudonium is based on Obsidian_to_Anki 3.6.0, by Pseudonium and the upstream contributors.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Flashcards written in Markdown drift out of sync with their Anki notes, and missing links, duplicate IDs and conflicts are hard to find.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "861c87e17d7f4fa71ec2cce545e7b8cea3201b10",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Rudonium is based on Obsidian_to_Anki 3.6.0, by Pseudonium and the upstream contributors.",
+   "plugin": "Obsidian_to_Anki",
+   "type": "fork"
+  },
+  {
+   "evidence": "Rudonium sends card fields, tags, deck names and linked media to the configured AnkiConnect endpoint.",
+   "plugin": "AnkiConnect",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Anki (desktop)",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "AnkiConnect",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Toolkit that exports Markdown-written flashcards to Anki, syncs linked fields both ways, and audits decks for broken links and conflicts.",
+ "tags": [
+  "anki",
+  "spaced-repetition",
+  "migration"
+ ],
+ "textHash": "314a0f45b7cc36b2970513ed1def0f78a82cbab7"
+}

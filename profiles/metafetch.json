@@ -1,0 +1,155 @@
+{
+ "also": [
+  "integrations",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Fetch page metadata into frontmatter",
+  "Fill book reference details",
+  "Populate social links from folder profiles",
+  "Fill fields from model or data APIs",
+  "Capture website screenshots"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13 or newer; desktop only. API keys are stored in Obsidian's keychain; some providers offer free tiers.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "The author manages site-wide content in Obsidian and uses note frontmatter as cards on their site.",
+ "primary": "properties",
+ "problem": "Obsidian notes lack structured source metadata such as titles, images, descriptions, publishers, and social links.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "6bff8cfb2ca2c414918aeb0287454a1684c47e92",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Use it with no API key, or through OpenGraph.io or Microlink.",
+   "plugin": "OpenGraph.io",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Same fields, through the Microlink API.",
+   "plugin": "Microlink",
+   "type": "integrates"
+  },
+  {
+   "evidence": "from: [direct, firecrawl] falls back to Firecrawl when a site refuses a plain fetch",
+   "plugin": "Firecrawl",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Fetch via Fireround writes a company's rounds under ## Fundraising History",
+   "plugin": "Fireround",
+   "type": "integrates"
+  },
+  {
+   "evidence": "looks a book up on Open Library by title and first author",
+   "plugin": "Open Library",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Open Library and Goodreads links come from a real catalogue",
+   "plugin": "Goodreads",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google Books joins in once you add a key.",
+   "plugin": "Google Books",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude, OpenAI, TrustedRouter, a local LM Studio, or any API you describe",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude, OpenAI, TrustedRouter, a local LM Studio, or any API you describe",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "LM Studio, Ollama, OpenRouter, Groq: set the base URL",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "LM Studio, Ollama, OpenRouter, Groq: set the base URL",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "LM Studio, Ollama, OpenRouter, Groq: set the base URL",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "LM Studio, Ollama, OpenRouter, Groq: set the base URL",
+   "plugin": "Groq",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Writes a recipe for Google's Gemini API into zz-cf-lib/recipes/",
+   "plugin": "Gemini API",
+   "type": "integrates"
+  },
+  {
+   "evidence": "One key for hundreds of models, through an attested gateway",
+   "plugin": "TrustedRouter",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenGraph.io",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Microlink",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Firecrawl",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Cloud (Books API)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Claude / OpenAI / TrustedRouter / OpenAI-compatible model provider",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Frontmatter metadata fetcher that pulls page, book, social, and model/API data into note properties.",
+ "tags": [
+  "open-library",
+  "google-books",
+  "isbn",
+  "screenshots",
+  "link-previews",
+  "api-key",
+  "yaml",
+  "favicon"
+ ],
+ "textHash": "311f92eff9ec9d16a11edd691db05de668f27159"
+}

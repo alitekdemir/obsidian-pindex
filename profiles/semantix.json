@@ -1,0 +1,60 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Surface related notes while writing",
+  "Surface unexpected notes across topics",
+  "Scan paragraphs or whole notes",
+  "Filter results with context chips",
+  "Run local embedding and reranking models"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general-purpose vector DB or knowledge graph; it only retrieves Obsidian Markdown notes.",
+ "extras": "Desktop Obsidian only; requires a local Python sidecar engine and downloads model weights.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Obsidian has no built-in semantic search to surface related or unexpected notes while you write.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "602056eaee93450c0a0f29295eb06e09430ecef1",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python 3.11+",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "uv",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Local-first semantic retrieval plugin that surfaces related and unexpected notes from your vault as you write.",
+ "tags": [
+  "local-first",
+  "local-llm",
+  "semantic-search",
+  "embeddings",
+  "python"
+ ],
+ "textHash": "4e34433873c5991566e235af30f8e630ba269cc6"
+}

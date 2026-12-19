@@ -1,0 +1,81 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search titles, headings, and content",
+  "Rank fuzzy matches by tier and frecency",
+  "Detect similar notes to prevent duplicates",
+  "Index frontmatter properties and file paths",
+  "Search text inside images and PDFs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Quick switcher"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not limited to 10,000 notes; it works for small vaults too, despite the name.",
+ "extras": "OCR text is stored as plain text in the plugin folder and may not sync via Obsidian Sync.",
+ "intent": "improve",
+ "intentEvidence": "I integrated Quick Search, Omnisearch and Smart Connections into one Plugin.",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "The author integrated Quick Switcher, Omnisearch, and Smart Connections into one fast, fuzzy finder with title-first ranking and duplicate-guard similar notes.",
+ "primary": "search",
+ "problem": "Obsidian's native search is slow and unranked on large vaults, so finding the right note or avoiding duplicates becomes difficult.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "fe8f94c3548cbeff6263cc7165c0b1f6ee6979ad",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "I integrated Quick Search, Omnisearch and Smart Connections into one Plugin.",
+   "plugin": "Omnisearch",
+   "type": "integrates"
+  },
+  {
+   "evidence": "plus Smart Connections embeddings when that plugin is installed.",
+   "plugin": "Smart Connections",
+   "type": "integrates"
+  },
+  {
+   "evidence": "based on fzf/Telescope from Neovim for preview style and fuzzy search",
+   "plugin": "fzf/Telescope",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Questions rather than notes, or feeding an AI agent: QMD next to whichever in-Obsidian search you use.",
+   "plugin": "QMD",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Smart Connections",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Tesseract",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "A fast fuzzy search engine for large Obsidian vaults that ranks titles, headings, and content with typo tolerance and Smart Connections integration.",
+ "tags": [
+  "fuzzy-search",
+  "semantic-search",
+  "tesseract",
+  "duplicate-detection"
+ ],
+ "textHash": "2a965a7a7fcd219123820e35cdd585bba29f92d6"
+}

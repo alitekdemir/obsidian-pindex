@@ -1,0 +1,76 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Download Google Keep notes and attachments",
+  "Review planned sync changes before execution",
+  "Upload Obsidian notes to Google Keep",
+  "Run scheduled background syncs",
+  "Track syncs in a dated activity log"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium supporter features include upload and experimental two-way sync; two-way sync requires a backup acknowledgment, and sync sends the Google Keep token and note data to the KeepSydian server.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Author built it because they use Google Keep for quick capture and Obsidian for everything else.",
+ "primary": "integrations",
+ "problem": "Obsidian's one-time Google Takeout import does not keep Google Keep notes in sync for ongoing use in both apps.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "92dc9bfb637ae8e5f2d82d6c47bee35132701977",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect Obsidian to Google Keep & sync on demand or set and forget.",
+   "plugin": "Google Keep",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The server uses Keep-It-Markdown ↗ to connect to Google Keep",
+   "plugin": "Keep-It-Markdown",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google Keep",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Keep token",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "KeepSydian supporter subscription",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Google Keep sync plugin that downloads Keep notes into Obsidian with reviewable plans and optional two-way upload.",
+ "tags": [
+  "google-keep",
+  "one-way-sync",
+  "two-way-sync",
+  "conflict-resolution",
+  "activity-log"
+ ],
+ "textHash": "41bb9f5dbabbc792b3346974ea9361cf810f7d92"
+}

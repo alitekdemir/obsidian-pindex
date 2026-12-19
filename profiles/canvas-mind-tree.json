@@ -1,0 +1,73 @@
+{
+ "also": [
+  "thinking",
+  "outlining"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add child and sibling cards from the keyboard",
+  "Arrange a tree so its cards do not overlap",
+  "Move selection to parent, child or sibling cards",
+  "Collapse and expand branches without changing the canvas file",
+  "Place new cards in free space using the parent colour"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a separate mind-map view or graph plugin; it arranges ordinary canvas cards and edges in a standard canvas file.",
+ "extras": "Freemium: core workflow and 11 of 17 commands are free; six Pro features (balanced and radial layouts, outline export, tree from a note, depth colours, branch move) need a GitHub Sponsors sponsorship of theluckystrike at $9/month or $29 once, which also covers 300+ NoteMods plugins. No default hotkeys are set; every action is a command. Collapse state is stored in plugin data, not the canvas file. Known limits: an added card needs two undos, and the radial layout can overlap cards when a card has 10 or more children. The plugin uses undocumented Canvas internals, so an Obsidian update can make commands show a notice and do nothing. Free features make no network requests; Pro sign-in uses the GitHub device flow with read:user scope and a token kept in Obsidian secret storage. Community support is in Zovo Chat on Telegram.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "canvas",
+ "problem": "Obsidian's Canvas offers no keyboard way to grow a hierarchy, so building a mind map means dragging cards and edges by hand and keeping branches from overlapping.",
+ "profiledAt": "2026-12-07",
+ "provider": "Baidu",
+ "readmeHash": "ff27dc2d4f5170855139a9fbad37ddbe2dc4c188",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "One payment turns on Pro in every NoteMods plugin.",
+   "plugin": "NoteMods Pro",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GitHub handles the payment.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "NoteMods Pro via GitHub Sponsors sponsorship of theluckystrike",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Canvas mind-mapping plugin that adds child and sibling cards with Tab and Enter and tidies branches into a non-overlapping tree layout.",
+ "tags": [
+  "mind-map",
+  "keyboard-navigation",
+  "command-palette",
+  "color-coding",
+  "freemium",
+  "github"
+ ],
+ "textHash": "4e840b2e5ed179b7b5b5c11d160fe17fa07610d0"
+}

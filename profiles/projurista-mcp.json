@@ -1,0 +1,93 @@
+{
+ "also": [
+  "ai",
+  "search"
+ ],
+ "audience": [
+  "lawyers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Runs a local MCP server inside Obsidian",
+  "Connects Claude Desktop and Claude Code to the vault",
+  "Exposes read tools for notes, folders, tags, links and text search",
+  "Adds optional write tools for creating, editing, moving and trashing notes",
+  "Checks súmula and precedent citations against bundled official texts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Files",
+   "Backlinks",
+   "Tags view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a legal research suite on its own: the main job is bridging the vault to Claude, and the Brazilian court texts are optional built-in tools.",
+ "extras": "Bundles the official súmula and precedent texts inside main.js (about 9 MB), so the legal tools use neither the network nor the vault; tool names and descriptions are in Brazilian Portuguese; standalone .mjs files for the legal tools require Node.js 18+; no telemetry, account or payment; MIT licensed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built by Projurista for people applying artificial intelligence to law, though the README says it works with any vault.",
+ "primary": "integrations",
+ "problem": "Wiring Claude to an Obsidian vault normally means installing Node.js, dealing with certificates and editing JSON config by hand, and language models misquote súmulas and court precedents.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "12443064551baacf53c089d5b64f6fd612210161",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Conecte o Claude Desktop e o Claude Code ao seu cofre do Obsidian com um clique",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code: clique em \"Copiar comando do Claude Code\" e cole no terminal.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "o Projurista MCP detecta o Smart Connections e passa a oferecer buscar_semantica ao Claude",
+   "plugin": "Smart Connections",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Desktop",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Smart Connections",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 18 or newer",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Local MCP server that lets Claude Desktop and Claude Code read and edit vault notes, with bundled Brazilian court súmula and precedent checks.",
+ "tags": [
+  "mcp",
+  "claude",
+  "claude-code",
+  "local-server",
+  "citations",
+  "semantic-search"
+ ],
+ "textHash": "850d2ccf361ab5b70cb1f94cb1bca220c0f03dd4"
+}

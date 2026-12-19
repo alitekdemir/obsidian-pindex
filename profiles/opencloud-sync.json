@@ -1,0 +1,71 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Synchronize notes and attachments with OpenCloud",
+  "Detect remote changes with SSE and polling",
+  "Apply extension and regex file rules",
+  "Resolve local and remote conflicts",
+  "Show sync status in Files explorer"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.12.7+ and an OpenCloud server with folder ETag propagation; use a copied vault and dedicated remote folder first, run one sync tool per vault, and keep independent backups because there is no end-to-end encryption.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to selectively synchronize a vault with a self-hosted OpenCloud server.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "1c52ba612b257bd8df8ce44ca48c805f3220fdaa",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "An Obsidian-only plugin for fast, selective synchronization with your own OpenCloud server.",
+   "plugin": "OpenCloud",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenCloud server",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "OpenCloud account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenCloud app token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "OpenCloud sync plugin that synchronizes vault files with a self-hosted OpenCloud server using folder ETags and file rules.",
+ "tags": [
+  "webdav",
+  "nas",
+  "two-way-sync",
+  "conflict-resolution",
+  "file-explorer"
+ ],
+ "textHash": "2e0707df26f6f42aa4f27fb19ff773a5c695b297"
+}

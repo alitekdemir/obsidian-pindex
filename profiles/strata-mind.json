@@ -1,0 +1,73 @@
+{
+ "also": [
+  "canvas",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate mind maps from notes",
+  "Sync maps as notes change",
+  "Edit nodes, branches and connections",
+  "Export maps to Canvas and Markdown outlines",
+  "Link Strata Links people, projects and accounts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Sends note text only to the Ollama address in settings, with no telemetry or account; on mobile Ollama must run on a computer on the same network.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "thinking",
+ "problem": "Obsidian notes have no built-in way to become editable mind maps that stay in sync as the note changes.",
+ "profiledAt": "2026-12-08",
+ "provider": "Meta",
+ "readmeHash": "0af420c9358ebd1dd95313101d6004935631d727",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Strata Mind reads a note with a local model through Ollama and turns it into a clean, Figma-style mind map.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If the Strata Links plugin is installed, Strata Mind uses its tables (people, projects, accounts and your own tables):",
+   "plugin": "Strata Links",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Strata Links",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Mind map generator that turns notes into editable maps using a local Ollama model, synced with the note.",
+ "tags": [
+  "mind-map",
+  "ollama",
+  "local-llm",
+  "offline",
+  "privacy",
+  "summarization"
+ ],
+ "textHash": "493295e5ab0c6a58abe40e54b3159c5904eaafcb"
+}

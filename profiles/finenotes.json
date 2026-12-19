@@ -1,0 +1,89 @@
+{
+ "also": [
+  "writing",
+  "annotation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create paginated stylus notebooks",
+  "Recognize handwriting on device",
+  "Annotate PDF pages with ink",
+  "Snap drawn shapes to clean forms",
+  "Record audio linked to writing"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Do not run InkedMark in the same vault, as both open .ink.md files; on-device models are separate downloads and AI features are optional with own key.",
+ "intent": "alternative",
+ "intentEvidence": "The purpose of this plugin is to be a complete alternative to those note-taking apps.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Author was tired of paid note-taking apps like Goodnotes and Notability, poor Apple Notes performance, cloud lock-in, and sync problems between Windows and Apple devices.",
+ "primary": "drawing",
+ "problem": "Obsidian has no paginated handwriting notebooks with stylus ink kept as plain files in the vault.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "71f0d9d0175c6eb9feafcdcb1ea82b5dfe884bb9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Handwriting notebooks for any stylus, inspired by Goodnotes",
+   "plugin": "Goodnotes",
+   "type": "inspired"
+  },
+  {
+   "evidence": "FineNotes began as a fork of InkedMark by Pascal Crausaz",
+   "plugin": "InkedMark",
+   "type": "fork"
+  },
+  {
+   "evidence": "such as Goodnotes and Notability, combined with the bad performance of Apple Notes as an alternative",
+   "plugin": "Notability",
+   "type": "alternative"
+  },
+  {
+   "evidence": "bad performance of Apple Notes as an alternative",
+   "plugin": "Apple Notes",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Tools for lined paper, after Stylus Labs Write",
+   "plugin": "Stylus Labs Write",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Stylus such as Apple Pencil, Android tablet pen, or pen tablet",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI service API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Handwriting notebook plugin that creates paginated notebooks with stylus ink, paper templates, PDF annotation, and on-device handwriting recognition.",
+ "tags": [
+  "handwriting",
+  "stylus",
+  "pdf-annotation",
+  "offline",
+  "local-first",
+  "transcription"
+ ],
+ "textHash": "b60c4ea6ae943056cb7c80680940253559ad0ae9"
+}

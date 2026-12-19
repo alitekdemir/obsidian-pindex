@@ -1,0 +1,80 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Translate selected text with AI",
+  "Explain selected text with AI",
+  "Summarize selected text with AI",
+  "Read selected text aloud",
+  "Translate clipboard and screenshot images"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a text-selection manager; it runs AI actions on text you select.",
+ "extras": "Built-in mode works with no external binaries; the Windows companion and Sherpa-ONNX TTS must be manually installed and are never auto-downloaded or updated.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in floating toolbar for AI-powered translation, explanation, summarization, prompt optimization, or read-aloud on selected text.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "5ebcc2ed97f342f9e9834dc010227168d49980cd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "optional user-installed Windows companion (selection-helper.exe)",
+   "plugin": "selection-helper.exe",
+   "type": "integrates"
+  },
+  {
+   "evidence": "user-managed local Sherpa-ONNX TTS",
+   "plugin": "k2-fsa/sherpa-onnx",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "OpenAI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible or Anthropic API key",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "selection-helper.exe",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "k2-fsa/sherpa-onnx",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Floating selection toolbar that translates, explains, summarizes, optimizes prompts, and reads selected text aloud using AI endpoints.",
+ "tags": [
+  "openai",
+  "translation",
+  "text-to-speech",
+  "summarization",
+  "screenshots",
+  "clipboard"
+ ],
+ "textHash": "7cfae4a0bfc82b91be58e638b9ee84701f221026"
+}

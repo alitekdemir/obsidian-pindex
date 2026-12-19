@@ -1,0 +1,54 @@
+{
+ "also": [
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Move completed task trees to Done heading",
+  "Preserve heading path for archived tasks",
+  "Move finished sub-tasks under copied parent",
+  "Preview moves with dry-run command"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Automatic processing only applies to notes with done-task: true in frontmatter; the manual command works without it, and numbered-list tasks and tasks in blockquotes or callouts are not handled.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Completed tasks remain in active lists and clutter notes after they are ticked.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "9e7ba752506dca2b43f9a28c6b2ad2cf0c617ed6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Plays well with Tasks. It waits for Tasks to stamp its ✅ 2026-12-07 done date, and keeps it.",
+   "plugin": "Tasks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Task archiver that moves completed tasks with subtasks and heading context under a Done heading in opted-in notes.",
+ "tags": [
+  "tasks-plugin",
+  "checkboxes",
+  "subtasks",
+  "headings",
+  "archiving"
+ ],
+ "textHash": "39d68afb40fe89c82d52aeaa30b6f771eebcf4b0"
+}

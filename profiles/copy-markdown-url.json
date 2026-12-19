@@ -1,0 +1,57 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Copy links to notes",
+  "Copy links to headings",
+  "Copy links to named blocks",
+  "Copy rich HTTPS links",
+  "Configure link prefix"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Outline",
+   "Command palette",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Direct Outline integration relies on Obsidian 1.15.1 internal row data and may need updating if that view changes; HTTPS links expose targets to hosts and paste services and provide no encryption.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Obsidian lacks a built-in way to copy direct Markdown or rich HTTPS links to specific headings, named blocks, or notes for use inside and outside the vault.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "929fa1194f29a3154eef653e04cdf608117c46dc",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "static HTTPS host",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Link copier that copies Markdown or rich HTTPS links to notes, headings, and named blocks from Obsidian.",
+ "tags": [
+  "context-menu",
+  "block-references",
+  "headings",
+  "clipboard",
+  "obsidian-uri",
+  "local-first",
+  "google-calendar"
+ ],
+ "textHash": "77572ff318dfc724b589bc8d01909c02c9edfbb8"
+}

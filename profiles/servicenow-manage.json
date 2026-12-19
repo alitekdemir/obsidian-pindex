@@ -1,0 +1,92 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create CR, SR, and incident ticket notes",
+  "Refresh ServiceNow status and work notes",
+  "Manage work logs and To-Do dashboards",
+  "Import meeting notes and Drive documents",
+  "Connect Jira and Confluence workspaces"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Obsidian 1.11.5 or later; mobile not supported). Independent project not affiliated with ServiceNow or Obsidian. Many details are in separate patch notes and PRIVACY.md/SECURITY.md files.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to create, refresh, and track ServiceNow tickets, work notes, and related documents in the vault.",
+ "profiledAt": "2026-12-15",
+ "provider": "Google",
+ "readmeHash": "6dfd6822798c7421974d314df631fed88cd3a868",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Refresh ticket metadata and work notes from ServiceNow.",
+   "plugin": "ServiceNow",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect Jira and Confluence optionally, automatically refresh linked Jira work with ServiceNow tickets",
+   "plugin": "Jira",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Settings now offers an optional Jira · Confluence connection, disabled by default.",
+   "plugin": "Confluence",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google Drive integration is optional.",
+   "plugin": "Google Drive",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "ServiceNow account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "ServiceNow Bearer Token",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Atlassian account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "ServiceNow ticket manager that creates ticket notes, syncs work notes and status, and provides task dashboards inside Obsidian.",
+ "tags": [
+  "jira",
+  "confluence",
+  "google-drive",
+  "translation",
+  "dashboard",
+  "meeting-notes"
+ ],
+ "textHash": "1f7f1cfe13b63192d637155f9b7b30ee45080d4a"
+}

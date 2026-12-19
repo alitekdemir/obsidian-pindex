@@ -1,0 +1,78 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "teachers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Organize projects, actions, and steps",
+  "Link classroom materials to steps",
+  "Run AI transcription, OCR, and image descriptions",
+  "Generate action process records",
+  "Generate project, student, and term reports"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only and requires Obsidian 1.13.0+; back up the vault before upgrading because existing folders are renamed on first load; the organization server for public submission is a separate self-hosted deployment, not part of the plugin bundle.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "Teachers in project-based learning need to collect scattered classroom photos, worksheets, recordings, and observations in a vault and turn them into parent-facing and internal reports.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "76c0a9f5bcd630f698a4421160ff662d6301fe95",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "One DeepSeek API key is used for text, vision, OCR, and short-audio transcription.",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GetNote OpenAPI is optional and is used only for recorder/audio import.",
+   "plugin": "GetNote",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "DeepSeek API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "GetNote API Key and Client ID",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "organization server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Local-first literacy teaching workbench that organizes project materials with AI and generates action, project, and term reports.",
+ "tags": [
+  "deepseek",
+  "transcription",
+  "vision-models",
+  "local-first",
+  "api-key"
+ ],
+ "textHash": "a9ac080df37eb55934efbf40be47bfd62f588014"
+}

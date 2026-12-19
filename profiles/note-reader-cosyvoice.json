@@ -1,0 +1,101 @@
+{
+ "also": [
+  "pdf",
+  "export"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Read notes, PDFs, HTML and web pages aloud",
+  "Highlight the current passage",
+  "Navigate chapters in the mini outline",
+  "Export readings as audio files"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer",
+   "Outline"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Online engines send text to the selected provider and may incur charges; OpenAI Realtime is experimental, and the optional OCR helper is validated only on Windows x64.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian has no built-in way to listen to notes, PDFs or web pages with synchronized highlighting and playback controls.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "9463cf4d373d059182d60c0811fee86153fad36f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Install and enable the Copilot community plugin in Obsidian to create and save conversations.",
+   "plugin": "Copilot",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Local HTML's original-page controls require HTML Reader; web pages use Obsidian Web viewer.",
+   "plugin": "HTML Reader",
+   "type": "integrates"
+  },
+  {
+   "evidence": "separately install and enable the optional Editing Toolbar community plugin.",
+   "plugin": "Editing Toolbar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "HTML Reader",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Copilot",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Editing Toolbar",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "edge-tts",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Local CosyVoice runtime",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Speech service API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Text-to-speech reader that reads notes, PDFs, HTML and web pages aloud with highlighting, outline navigation and audio export.",
+ "tags": [
+  "text-to-speech",
+  "reading",
+  "accessibility",
+  "openai",
+  "openrouter",
+  "elevenlabs",
+  "byok"
+ ],
+ "textHash": "2830370e10c073f806de9b99f1bbb1dec1c4fd6d"
+}

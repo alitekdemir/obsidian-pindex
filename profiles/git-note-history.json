@@ -1,0 +1,61 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse note history",
+  "Compare note versions",
+  "Restore paragraphs or whole notes",
+  "Resolve Git merge conflicts",
+  "Search old content"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a Git client or backup tool; it only reads history and never commits, pushes, or pulls.",
+ "extras": "Desktop only; lab tools are off by default; the plugin never commits, pushes, or pulls.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "git",
+ "problem": "Obsidian has no built-in way to browse a note's Git history or restore earlier versions of a note or paragraph.",
+ "profiledAt": "2026-12-12",
+ "provider": "Nvidia",
+ "readmeHash": "9831bf9819723989b2cf7465f47d6bae738e3bf6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Obsidian Git can commit your vault on a schedule.",
+   "plugin": "Obsidian Git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Obsidian Git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Read-only Git history viewer that compares note versions and restores paragraphs or whole notes with undo.",
+ "tags": [
+  "local-first",
+  "command-palette"
+ ],
+ "textHash": "f18c16e5b7cbd63c8a876e9aaeb37b1e2d424a2f"
+}

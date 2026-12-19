@@ -1,0 +1,80 @@
+{
+ "also": [
+  "tags"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Preview frontmatter changes",
+  "Apply bulk property updates",
+  "Roll back property changes",
+  "Preserve note bodies and YAML values",
+  "Send selected input to AI services"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general AI chat tool; it mainly applies bulk frontmatter and property changes.",
+ "extras": "Requires Obsidian 1.5.0 or later; billing uses Constance and Paddle, and error reports may include file paths or content.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "properties",
+ "problem": "Applying frontmatter or property changes across many notes can be hard to preview and reverse safely.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "1e689c0cea064dbf282037077436607d7bbf6a5b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect your Constance account in plugin settings.",
+   "plugin": "Constance",
+   "type": "integrates"
+  },
+  {
+   "evidence": "New purchases use Paddle and USD.",
+   "plugin": "Paddle",
+   "type": "integrates"
+  },
+  {
+   "evidence": "plugin error reports sent to Datadog",
+   "plugin": "Datadog",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Constance",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Paddle",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "existing AI service",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Bulk frontmatter and property editor that previews, applies, and rolls back changes to selected notes offline.",
+ "tags": [
+  "yaml",
+  "batch-processing",
+  "undo",
+  "offline"
+ ],
+ "textHash": "c94e20975aaec18ee9ed2956974d076cb6545aae"
+}

@@ -1,0 +1,72 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert translations below selected text",
+  "Create safe whole-note translation copies",
+  "Batch translate folders with cost preflight",
+  "Enforce glossary terms in translations",
+  "Detect stale translated copies"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Open source (MIT plugin, MPL-2.0 core); same engine ships as a browser extension for Chrome/Firefox/Edge; reading-view translations are in-memory only and cannot be selected or copied; data.json may sync via Obsidian Sync/iCloud.",
+ "intent": "alternative",
+ "intentEvidence": "Interlinear is reading-only and has no glossary",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Users must translate foreign-language notes without losing originals, breaking Markdown structure, or managing glossaries and batches manually.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "e98a5f437407a5ebbdf8d9a49b3e601a6e6ccb61",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Interlinear is reading-only and has no glossary",
+   "plugin": "Interlinear",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Translate 等头部插件已停更于 2024",
+   "plugin": "Translate",
+   "type": "alternative"
+  },
+  {
+   "evidence": "the immersive plugin's SDK/login path keeps breaking",
+   "plugin": "沉浸式翻译插件",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Bilingual translator that inserts translations below selected text, creates safe whole-note copies, batches folders, and supports Google or BYOK AI providers.",
+ "tags": [
+  "translation",
+  "google-translate",
+  "openai",
+  "deepseek",
+  "ollama",
+  "glossary",
+  "batch-processing",
+  "local-first"
+ ],
+ "textHash": "8f86581d1dd5b5e97e518f3913efc69599a1dc90"
+}

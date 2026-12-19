@@ -1,0 +1,60 @@
+{
+ "also": [
+  "properties"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Set last edited property",
+  "Add versioned history rows",
+  "Track approval steps",
+  "List recent changes across notes",
+  "Skip folders and small edits"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Approval workflow is optional; no data leaves the device.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "You change a note, but its date and history table stay old, so you cannot trust them.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "20f81544e16359f91de332e8c667ecfa671a612c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Template folders set in Obsidian or Templater are skipped.",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Linter writes the same property, this plugin leaves that property to it.",
+   "plugin": "Linter",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Sets a note's last edited property and appends versioned history rows whenever a note is edited.",
+ "tags": [
+  "version-history",
+  "daily-notes",
+  "local-first",
+  "offline",
+  "checkboxes"
+ ],
+ "textHash": "ee022aefa3007a8837f52bd5e8b3f39a214f8747"
+}

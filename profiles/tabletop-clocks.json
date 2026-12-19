@@ -1,0 +1,72 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Draw segmented progress clocks from text",
+  "Tick and clear clock segments",
+  "Race two clocks side by side",
+  "Run counters and stopwatches",
+  "Emit workspace events for other plugins"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Free; optional paid DM Screen sharing. Shows one static in-note ad (Players button) and a fixed paid-toolkit link in settings; no network use.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Obsidian has no built-in way to render tabletop progress clocks, counters and stopwatches from note text while keeping their state in the note.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "0d9ac4c790278051a9743d3dbc3b91d3e6cb71e5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Session Log listens for clock changes, so with both installed every tick lands in your session note's log",
+   "plugin": "Session Log",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With DM Screen installed, the Players button under the clocks starts sharing",
+   "plugin": "DM Screen",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "DM Screen",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Session Log",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Tabletop game plugin that draws segmented progress clocks, counters and stopwatches from plain text in a note.",
+ "tags": [
+  "clock",
+  "countdown",
+  "timer",
+  "plain-text",
+  "wikilinks",
+  "progress-bar"
+ ],
+ "textHash": "f8388bf96e8fa2e6575ad9e12c4009101e1390b6"
+}

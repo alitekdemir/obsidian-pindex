@@ -1,0 +1,97 @@
+{
+ "also": [
+  "integrations",
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with local LLMs",
+  "Run local RAG over vault notes",
+  "Build and run AI workflow automations",
+  "Encrypt sensitive notes locally",
+  "Track AI-made edits with diff view"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Slash commands",
+   "Search",
+   "Hotkeys"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Diagnostic request capture can save full prompts and secrets; review files before sharing. Agent plugins are commit-pinned and installed from GitHub URLs.",
+ "intent": "alternative",
+ "intentEvidence": "This plugin is the local-only sibling of obsidian-gemini-helper.",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "To give users blocked from cloud APIs by security policies a local, private alternative to Gemini Helper with the same workflow engine and UX.",
+ "primary": "ai",
+ "problem": "Company security policies block cloud AI APIs, leaving users without private, local AI note automation in Obsidian.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "36263f2b20ed01955ddd998effbc1bf42ad76c32",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin is the local-only sibling of obsidian-gemini-helper.",
+   "plugin": "obsidian-gemini-helper",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Dashboard functionality is provided by the separate Dashboard Hub plugin.",
+   "plugin": "Dashboard Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "When both plugins are enabled, Local LLM Hub automatically registers its configured text models with Discussion Hub.",
+   "plugin": "Discussion Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install speech-popup and a microphone button appears above the send button.",
+   "plugin": "speech-popup",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama, LM Studio, vLLM, or AnythingLLM",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Dashboard Hub",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Discussion Hub",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "speech-popup",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Local AI chat and workflow automation hub that connects Obsidian to Ollama, LM Studio, vLLM, or AnythingLLM with RAG, encryption, and agent skills.",
+ "tags": [
+  "ollama",
+  "lm-studio",
+  "local-llm",
+  "rag",
+  "mcp",
+  "ai-chat",
+  "ai-agents",
+  "encryption"
+ ],
+ "textHash": "27923ea48eb3683a50c6fab63c9d16a1aa882c4d"
+}

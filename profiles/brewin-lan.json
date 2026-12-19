@@ -1,0 +1,67 @@
+{
+ "also": [
+  "data",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Map devices and VLANs as notes",
+  "Draw topology diagram from notes",
+  "Check addresses, cabling and routing",
+  "Calculate PoE and power budgets",
+  "Export dnsmasq and hosts config"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Search",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a live network scanner or manager; it documents networks from notes and never touches the network.",
+ "extras": "Never touches the network; imports read only pasted text, and IPv6 is excluded from the address map and checks.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Home networks documented as notes have no diagram, address plan, or consistency checks for devices, VLANs, ports, and routing.",
+ "profiledAt": "2026-12-12",
+ "provider": "Meta",
+ "readmeHash": "df8f5f834941b579a65423cb9cd40e14ce028099",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Export: dnsmasq reservations and host-record lines, /etc/hosts, a Markdown table, CSV and a cable schedule.",
+   "plugin": "dnsmasq",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Import: DHCP leases (dnsmasq, ISC dhcpd), nmap output, or a router's client table.",
+   "plugin": "ISC dhcpd",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Import: DHCP leases (dnsmasq, ISC dhcpd), nmap output, or a router's client table.",
+   "plugin": "nmap",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Network documentation tool that maps devices and VLANs as notes, draws topology diagrams, checks addresses and cabling, and exports DHCP/DNS config.",
+ "tags": [
+  "diagrams",
+  "calculator",
+  "svg",
+  "png"
+ ],
+ "textHash": "2f4245fd1f2d8c63f305f81491dcd735c76766a2"
+}

@@ -1,0 +1,50 @@
+{
+ "also": [
+  "markdown"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render reading view with Live Preview",
+  "Hide Markdown syntax while reading",
+  "Toggle task checkboxes in read-only mode",
+  "Open links and tags with single click",
+  "Sync native reading UI controls"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a live-feed or RSS reader; it renders Obsidian's reading view using Live Preview.",
+ "extras": null,
+ "intent": "improve",
+ "intentEvidence": "keeps you inside the exact same Live Preview renderer when switching to reading mode",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Live Preview and Reading view use separate rendering pipelines, so tables, callouts, line spacing, and plugin widgets can look different when switching modes.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "842b0f67ba25dd9c39e05750cf47aa91e785a486",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Reading-view renderer that uses Obsidian's Live Preview engine to show Markdown without syntax and prevent layout shifts.",
+ "tags": [
+  "live-preview",
+  "read-only",
+  "reading-view",
+  "wikilinks",
+  "checkboxes"
+ ],
+ "textHash": "f0b922981a0801d5aca58dbb7e26a7a94af9cbf3"
+}

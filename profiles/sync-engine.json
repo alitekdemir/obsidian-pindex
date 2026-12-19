@@ -1,0 +1,79 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files to S3, WebDAV, Google Drive or Dropbox",
+  "Encrypt files client-side before upload",
+  "Set per-path sync strategies with ordered glob rules",
+  "Resolve conflicts with selectable strategies",
+  "Trigger syncs on startup, interval, focus or save"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free and open source under MIT; backends, translations and optional features are installed separately from a module management page, and full documentation, module SDK and benchmarks live at sync.consensia.cc.",
+ "intent": "alternative",
+ "intentEvidence": "Sync Engine fits the gap: you want to choose your own storage",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted users to choose their own storage, keep the plugin small by not bundling unused features, and get syncing no slower than a self-hosted server.",
+ "primary": "syncing",
+ "problem": "Existing sync options are paid or stalled, need a self-hosted server, or route notes through infrastructure the user does not control.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "25be918fa19b67e637204e6b79121aab8ac5b8e3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Remotely Save supports many backends (S3, Dropbox, OneDrive, WebDAV). But is optionally paid, development paused",
+   "plugin": "Remotely Save",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Self-hosted LiveSync and Fast Note Sync offer real-time, server-based sync.",
+   "plugin": "Self-hosted LiveSync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Self-hosted LiveSync and Fast Note Sync offer real-time, server-based sync.",
+   "plugin": "Fast Note Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Relay is a managed relay service. Convenient, but your notes pass through infrastructure you don't control.",
+   "plugin": "Relay",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Cloud storage account (S3, WebDAV, Google Drive or Dropbox)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Vault sync plugin that syncs notes to S3, WebDAV, Google Drive or Dropbox, with encryption, glob-based rules and conflict strategies.",
+ "tags": [
+  "webdav",
+  "s3",
+  "google-drive",
+  "dropbox",
+  "encryption",
+  "conflict-resolution",
+  "glob-patterns",
+  "cli"
+ ],
+ "textHash": "7495c83ff6a4f530e0cc79ee92ae61e6fb785d76"
+}

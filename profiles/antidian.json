@@ -1,0 +1,85 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with notes in sidebar",
+  "Review agent edits inline",
+  "Undo and redo agent changes",
+  "Edit selected text inline",
+  "Run agent slash commands and skills"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Slash commands",
+   "Command palette",
+   "Daily notes",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Obsidian 1.7.2+); downloads the Antigravity CLI binary if missing and warns before trusting vault hooks or agent plugins that run commands.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to chat with an AI agent that can read and edit vault notes with reviewable, undoable changes.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "2c27ba9cfdeaaf1cf9ec6099529b5c89c47ce02d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Antidian runs Google's official Antigravity CLI (agy) in the background.",
+   "plugin": "Antigravity CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Companion plugins such as Excalidraw MCP connect on their own",
+   "plugin": "Excalidraw MCP",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Other plugins (QuickAdd, Templater, your own scripts) can send prompts and run commands through app.plugins.plugins.antidian.api.",
+   "plugin": "QuickAdd",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Other plugins (QuickAdd, Templater, your own scripts) can send prompts and run commands through app.plugins.plugins.antidian.api.",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Antigravity CLI (agy)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "AI chat harness that runs Google's Antigravity CLI in Obsidian to read, edit, and review changes to vault notes.",
+ "tags": [
+  "antigravity",
+  "ai-agents",
+  "ai-chat",
+  "mcp",
+  "agent-skills",
+  "inline-editing"
+ ],
+ "textHash": "42673aca840c67ff20e1113af700017635bf68a2"
+}

@@ -1,0 +1,72 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "expose vault tools over Streamable HTTP",
+  "read and write vault files",
+  "search vault content",
+  "serve local HTTPS MCP endpoint",
+  "provide stdio filesystem fallback"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Local-only on 127.0.0.1 with self-signed HTTPS certificate; 5 MB request body cap; optional Bun stdio fallback via npm package.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in interface for MCP clients to read and write vault files over Streamable HTTP.",
+ "profiledAt": "2026-12-08",
+ "provider": "Nvidia",
+ "readmeHash": "09a1c1612a3c1d7e8bc42528e4022ccf76319ba5",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian Desktop",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "MCP client",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "npm",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Local MCP bridge that exposes eight Obsidian vault tools over Streamable HTTP with optional stdio fallback.",
+ "tags": [
+  "mcp",
+  "offline",
+  "rest-api",
+  "cli"
+ ],
+ "textHash": "978837da8346333eaffb6729643f192b4f6cdd8e"
+}

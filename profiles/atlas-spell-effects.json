@@ -1,0 +1,83 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Cast animated spell areas on Atlas maps",
+  "Add walls, light and darkness to maps",
+  "Roll attacks, saves and damage",
+  "Add buttons to Atlas statblocks",
+  "Play JB2A and BLFX spell animations"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Relies on Atlas internals, so an Atlas update can break it until updated; JB2A and BLFX animations download from GitHub on first use. Fan-made and unofficial, not endorsed by Atlas VTT, JB2A or Boss Loot.",
+ "intent": "improve",
+ "intentEvidence": "Spells on the map as Atlas's own areas, so players see them in the player view and on Atlas Online.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Atlas VTT maps in Obsidian have no animated spell areas, walls, light and darkness, or automated attack, save and damage rolling from statblocks.",
+ "profiledAt": "2026-12-16",
+ "provider": "Google",
+ "readmeHash": "5ad5d1d64803a81c8c43548ebab095c6fb4f170f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Spells on the map as Atlas's own areas, so players see them in the player view and on Atlas Online.",
+   "plugin": "Atlas VTT",
+   "type": "extends"
+  },
+  {
+   "evidence": "Animations from JB2A's and Boss Loot's (BLFX) free packs, picked for you, for attacks too.",
+   "plugin": "JB2A",
+   "type": "integrates"
+  },
+  {
+   "evidence": "BLFX, then JB2A | Boss Loot's where they have one (100: Fireball, rays, breaths, heals, weapons…), JB2A's for the rest.",
+   "plugin": "Boss Loot",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Combat+ finds your spells through Obsidian Bases: every note a Base shows is a spell.",
+   "plugin": "Bases",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Atlas VTT",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Animated spell effects for Atlas VTT maps with areas, walls, light, darkness, and D&D 5e rolling from statblocks.",
+ "tags": [
+  "animation",
+  "dnd-5e",
+  "dice-roller",
+  "maps",
+  "statblocks"
+ ],
+ "textHash": "d40677e759e967d662403d65ce509df882c578f9"
+}

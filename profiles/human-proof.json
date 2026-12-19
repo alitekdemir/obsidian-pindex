@@ -1,0 +1,66 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "track note edits",
+  "replay writing sessions",
+  "analyze typing cadence",
+  "timestamp milestones on Bitcoin",
+  "export and verify proofs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a proofreading tool or proof of identity; it records edits and timestamps them on Bitcoin.",
+ "extras": "Journal in .humanproof/ retains deleted text, which can be more sensitive than published text; exported proof files also contain deleted sentences and note paths from manifests.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Published notes show no record of revisions, so authors cannot replay edits or prove an earlier draft existed at a given time.",
+ "profiledAt": "2026-12-15",
+ "provider": "Google",
+ "readmeHash": "bcb91399cb0c0bf1eff15107a79e75760ca0e03e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "OpenTimestamps la combine avec celles d’autres documents et inscrit le résultat commun dans une transaction Bitcoin.",
+   "plugin": "OpenTimestamps",
+   "type": "integrates"
+  },
+  {
+   "evidence": "faire dater des étapes de ce travail par le réseau Bitcoin.",
+   "plugin": "Bitcoin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenTimestamps",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Writing journal that records edits to tracked notes and timestamps milestones on Bitcoin for replay and verification.",
+ "tags": [
+  "provenance",
+  "timestamps",
+  "version-history",
+  "drafts",
+  "timeline"
+ ],
+ "textHash": "073432f5d755d74c2042be76dc715e273622ce76"
+}

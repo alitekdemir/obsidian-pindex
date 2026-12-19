@@ -1,0 +1,89 @@
+{
+ "also": [
+  "data",
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Log habits manually in daily notes",
+  "Import activity from web APIs",
+  "Import Health Connect metrics from Android companion",
+  "Review habit calendar and analytics",
+  "Sync habit logs between phone and desktop"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Peer sync uses a temporary desktop host on a trusted local network, has not had an independent cryptographic assessment, and transfers only Habit Logs files; manual logging works offline with no hosted backend or telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Habit logs, imported activity, and health metrics have no single Markdown history in Obsidian to review and edit.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "2df5eaac22ca6b08d7a548e911d6ff52b8283b9c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Health Connect metrics from the optional Android companion",
+   "plugin": "Health Connect",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Export a staging file from Temperance Companion into your vault folder",
+   "plugin": "Temperance Companion",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GitHub contributions in one dashboard",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the optional Monkeytype ApeKey and peer-sync pairing secrets use Obsidian Secret Storage",
+   "plugin": "Monkeytype",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Temperance Companion",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Health Connect",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Monkeytype ApeKey",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Habit tracker that logs manual entries, API imports, and Health Connect metrics in Markdown daily notes.",
+ "tags": [
+  "habit-tracking",
+  "daily-notes",
+  "streaks",
+  "statistics",
+  "android",
+  "rest-api",
+  "local-first"
+ ],
+ "textHash": "42a25796081a66ebc56061c0c7f306ab091b22fd"
+}

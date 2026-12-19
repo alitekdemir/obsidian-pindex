@@ -1,0 +1,99 @@
+{
+ "also": [
+  "search",
+  "automation"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Search agent sessions across Claude Code, Codex and OpenCode",
+  "Monitor running agents on live cards",
+  "Resume sessions in Obsidian terminal tabs",
+  "Track token usage and estimated cost by agent",
+  "Send messages between agents with Agent Mail"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general AI chat plugin; it controls external coding agent sessions inside Obsidian.",
+ "extras": "macOS 12+ only; uses a local catalog server at 127.0.0.1:8787 with no telemetry, ads or Atlas account; MIT licensed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Agent work in Claude Code, Codex and OpenCode is scattered across terminals and hard to search, monitor or resume after a restart.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "299d032c593212e9e28fc2a30fd5084129e309c4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Watch running Claude Code, Codex and OpenCode agents on live cards",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Watch running Claude Code, Codex and OpenCode agents on live cards",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Watch running Claude Code, Codex and OpenCode agents on live cards",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Antigravity (agy) supports search, agent settings, new tabs and Resume.",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "python3",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenCode",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Antigravity",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Agent session manager that searches, watches and resumes Claude Code, Codex and OpenCode sessions from live cards and terminal tabs in Obsidian.",
+ "tags": [
+  "claude-code",
+  "codex",
+  "opencode",
+  "antigravity",
+  "macos",
+  "local-first",
+  "python"
+ ],
+ "textHash": "2a742b4f60bc808dd56feeefbbed36957d435e0a"
+}

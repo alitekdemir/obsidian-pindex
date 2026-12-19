@@ -1,0 +1,114 @@
+{
+ "also": [
+  "integrations",
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Answer questions from vault notes",
+  "Propose file edits as diffs for approval",
+  "Restore previous states from checkpoints",
+  "Build Plotly charts from vault data",
+  "Suggest inline note links while typing"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Daily notes",
+   "Templates",
+   "Bookmarks",
+   "Canvas",
+   "Note composer",
+   "Search",
+   "Graph view",
+   "Backlinks",
+   "Outline",
+   "Word count"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; companion plugins are optional and must be approved in Verbex settings before their tools are visible to the agent.",
+ "intent": "alternative",
+ "intentEvidence": "Verbex began as a fork of Smart Composer (MIT, Heesu Suh) and was redeveloped from there.",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian lacks an AI agent that can read vault notes and data, propose edits as reviewable diffs, and let users restore previous states through checkpoints.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "576ab8a4388a67c8c6a571459238694e8d98418c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Verbex began as a fork of Smart Composer (MIT, Heesu Suh) and was redeveloped from there.",
+   "plugin": "Smart Composer",
+   "type": "fork"
+  },
+  {
+   "evidence": "Chart Hands | CSV analysis and Plotly charts in notes",
+   "plugin": "Chart Hands",
+   "type": "integrates"
+  },
+  {
+   "evidence": "HWP Hands | Opening and editing Hangul HWP/HWPX documents",
+   "plugin": "HWP Hands",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Obsidian Connectors",
+   "type": "integrates"
+  },
+  {
+   "evidence": "MCP servers are supported too.",
+   "plugin": "MCP servers",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Model provider (OpenAI, Anthropic, Google Gemini, OpenRouter, Ollama, LM Studio, or OpenAI-compatible)",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Chart Hands",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "HWP Hands",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "HWPX Exporter",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "KorDoc Transform",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "AI agent that answers from your vault and proposes file edits as diffs for approval, with checkpoints to restore changes.",
+ "tags": [
+  "ai-agents",
+  "llm",
+  "version-history",
+  "diff",
+  "korean",
+  "mcp",
+  "agent-skills"
+ ],
+ "textHash": "b0d9a3d1b7af0c362ddbdcffb5a81cb7d7cd2e29"
+}

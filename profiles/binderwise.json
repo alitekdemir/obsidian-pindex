@@ -1,0 +1,63 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import Scrivener projects",
+  "Convert binder order to folders and notes",
+  "Preserve formatting, footnotes and images",
+  "Copy research files into matching folders",
+  "Unlock Pro metadata with a license key"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general binder manager; it only imports Scrivener projects into Obsidian.",
+ "extras": "Pro is a one-time US$12 purchase via Polar, not sold in Japan; the license key activates via api.polar.sh and works offline for 7 days after the last check.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Moving a Scrivener project into Obsidian requires manually recreating folders, notes, and formatting because Obsidian cannot read Scrivener files.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "337a0392ec9e2b7b37582b3a4e4b4299099db03e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Binderwise reads Scrivener 3 and Scrivener 2 projects.",
+   "plugin": "Scrivener",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Binderwise Pro license key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Binderwise Pro",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Importer that converts Scrivener 2 and 3 projects into Obsidian folders and Markdown notes in binder order, with optional Pro metadata.",
+ "tags": [
+  "wikilinks",
+  "criticmarkup",
+  "local-first",
+  "freemium"
+ ],
+ "textHash": "bcbaff84bdf1ffed4ce2c17f23aadde5eab2ce86"
+}

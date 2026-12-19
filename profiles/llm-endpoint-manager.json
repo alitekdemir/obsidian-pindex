@@ -1,0 +1,99 @@
+{
+ "also": [
+  "developers",
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Store LLM endpoints centrally",
+  "Store API tokens in keychain",
+  "Check endpoint reachability",
+  "List endpoint models",
+  "Provide endpoint API to plugins"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a chat client; it only stores and checks endpoints for other plugins to use.",
+ "extras": "Warns that any installed plugin can obtain an endpoint and token via resolve() without asking; detailed documentation is linked externally.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "To let users enter the same server address and API token once instead of in each plugin separately.",
+ "primary": "ai",
+ "problem": "Several plugins that talk to language models each ask separately for the same server address and API token.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "90ae21f2abf91290e30339822843381f05bbb887",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "\"Detect\" recognizes LM Studio, Ollama, Open WebUI or a plain OpenAI-compatible server",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "\"Detect\" recognizes LM Studio, Ollama, Open WebUI or a plain OpenAI-compatible server",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a preset adds the Claude API as an endpoint of its own kind",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "lingotuner (since 0.10.0) and Koda (since 0.28.0) can use it already",
+   "plugin": "lingotuner",
+   "type": "integrates"
+  },
+  {
+   "evidence": "lingotuner (since 0.10.0) and Koda (since 0.28.0) can use it already",
+   "plugin": "Koda",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "At least one plugin that uses the API",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "LM Studio",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "API token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Central manager for LLM endpoint URLs, models, capabilities and keychain-stored API tokens shared with other plugins via an API.",
+ "tags": [
+  "llm",
+  "ollama",
+  "lm-studio",
+  "openai-compatible",
+  "claude",
+  "api-key",
+  "local-llm"
+ ],
+ "textHash": "da997db1a6b3aaca692a9f497f5bcae7d3fc706c"
+}

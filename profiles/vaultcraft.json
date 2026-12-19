@@ -1,0 +1,86 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Build linked study vaults from slides, notes and papers",
+  "Generate atomic concept notes with hover definitions",
+  "Create map notes, diagrams and comparison tables",
+  "Run builds through Claude Code, Codex or an API key",
+  "Sanitize generated notes against active HTML and scripts"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; macOS is tested while Windows and Linux are untested. Apache-2.0. No telemetry, ads or plugin account; API keys are stored in Obsidian SecretStorage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Turning slides, lecture notes and papers into structured, linked study notes is manual and time-consuming.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "e3c00bee7d2ac6ff2dc3ab0d2335be7795981f08",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claude Code: runs the claude CLI on your computer, with the output folder as the working directory.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Codex: runs the codex CLI the same way.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "API key: sends the prompt and your materials to Anthropic or to an OpenAI-compatible endpoint you choose.",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "for OpenAI, OpenRouter, Ollama and custom endpoints you type the model id yourself",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic or OpenAI-compatible API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Study-vault builder that turns slides, notes and papers into linked Markdown notes using Claude Code, Codex or an API key.",
+ "tags": [
+  "claude",
+  "codex",
+  "anthropic",
+  "openai",
+  "zettelkasten"
+ ],
+ "textHash": "3c7292bc3b6c7ca2451a15178ab7382678ca4e0b"
+}

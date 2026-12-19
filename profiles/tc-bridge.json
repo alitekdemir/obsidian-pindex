@@ -1,0 +1,98 @@
+{
+ "also": [
+  "developers"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Extend Local REST API with Obsidian-only endpoints",
+  "Bridge Templater, Dataview, Tasks, Excalidraw, Git, Remotely Save",
+  "Dispatch Obsidian commands to the MCP server",
+  "Reuse Local REST API bearer-token auth"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not the reliquary-tc MCP server itself; it is only a small optional bridge that adds Local REST API endpoints.",
+ "extras": "Desktop-only. Reuses Local REST API's bearer token, described as a vault-root password. The Obsidian plugin listing points to the server's README; plugin-specific docs are in packages/plugin/README.md. Formerly named Reliquary-TC; settings migrate on first load.",
+ "intent": "improve",
+ "intentEvidence": "It extends Local REST API with endpoints for Obsidian-only features",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "The reliquary-tc MCP server can reach vault files but not Obsidian-only features, which require dedicated Local REST API endpoints.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "d3ab6adf8e4137f77d1fbbae98e8226d58f5e942",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It extends Local REST API with endpoints for Obsidian-only features",
+   "plugin": "Local REST API",
+   "type": "extends"
+  },
+  {
+   "evidence": "reliquary-tc is a governed, agent-ready Model Context Protocol server for Obsidian vaults",
+   "plugin": "reliquary-tc",
+   "type": "integrates"
+  },
+  {
+   "evidence": "endpoints for Obsidian-only features (Templater, Dataview, Tasks, Excalidraw, Git, Remotely Save)",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "endpoints for Obsidian-only features (Templater, Dataview, Tasks, Excalidraw, Git, Remotely Save)",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "endpoints for Obsidian-only features (Templater, Dataview, Tasks, Excalidraw, Git, Remotely Save)",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "endpoints for Obsidian-only features (Templater, Dataview, Tasks, Excalidraw, Git, Remotely Save)",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "endpoints for Obsidian-only features (Templater, Dataview, Tasks, Excalidraw, Git, Remotely Save)",
+   "plugin": "Git",
+   "type": "integrates"
+  },
+  {
+   "evidence": "endpoints for Obsidian-only features (Templater, Dataview, Tasks, Excalidraw, Git, Remotely Save)",
+   "plugin": "Remotely Save",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Local REST API",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "reliquary-tc",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Companion Obsidian plugin that extends the Local REST API plugin with endpoints for Templater, Dataview, Tasks, Excalidraw, Git, and Remotely Save.",
+ "tags": [
+  "mcp",
+  "rest-api",
+  "local-server"
+ ],
+ "textHash": "f8ee9cada42ef3a184514f8b4cd819d957ec7690"
+}

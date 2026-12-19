@@ -1,0 +1,68 @@
+{
+ "also": [
+  "theming"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Draws a refraction lens for each floating glass surface",
+  "Adds chromatic dispersion, rim light and a pointer highlight",
+  "Switches to lighter glass on battery or in low power mode",
+  "Adds header cards to settings pages",
+  "Records slow frames into a shareable report"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Themes and CSS snippets"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; the manifest lists macOS. No network use, telemetry, ads, accounts or payments. Runs pmset -g once a minute for the battery saver and writes a slow-moments report to ~/Library/Caches/tahoe-glass/ when requested.",
+ "intent": "improve",
+ "intentEvidence": "Real refraction for the Tahoe theme's glass.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "appearance",
+ "problem": "CSS can blur what is behind a surface but cannot bend it, so the theme's glass looks flat instead of like a lens.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "4950543b0354ba7ef6d6daa52aac5f566ec20227",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Real refraction for the Tahoe theme's glass.",
+   "plugin": "Tahoe",
+   "type": "extends"
+  },
+  {
+   "evidence": "With Tahoe Run: the ▶ Run capsules on code blocks get the same glass.",
+   "plugin": "Tahoe Run",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The bend across the rim follows Liquid Glass Studio by Charles Yin (MIT)",
+   "plugin": "Liquid Glass Studio",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Tahoe theme",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Companion to the Tahoe theme that bends, colour-splits and glares the content behind glass surfaces, and adds header cards to settings pages.",
+ "tags": [
+  "macos",
+  "svg"
+ ],
+ "textHash": "ffb864994fe4298330712adeac36ffa74b8d8dd2"
+}

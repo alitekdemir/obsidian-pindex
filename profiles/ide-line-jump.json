@@ -1,0 +1,61 @@
+{
+ "also": [
+  "links",
+  "editing"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Open source-code links in IDE",
+  "Jump to exact line and column",
+  "Show syntax-highlighted hover code preview",
+  "Intercept Markdown file links in reading and editor views",
+  "Filter source files by extension"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Outgoing links",
+   "Page preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; requires desktop filesystem access and OS URI-scheme handling. 100% local and offline with no network requests or telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Clicking relative code links in Obsidian hands them to the OS file handler, which drops line fragments, opens non-Markdown files in the wrong app, and fails to jump to the requested line in JetBrains IDEs.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "e128a8f2e71bf98b3ae3e639545051807e352029",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "IDE (IntelliJ, VS Code, Zed, Sublime Text, etc.)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "IDE link jumper that opens standard relative Markdown source-code links in a configured IDE at exact line numbers with hover code previews.",
+ "tags": [
+  "hover-preview",
+  "context-menu",
+  "command-palette",
+  "relative-paths",
+  "local-first",
+  "offline"
+ ],
+ "textHash": "dbf02b5fd3e7fadb3f78e84df7cd34dca8aab316"
+}

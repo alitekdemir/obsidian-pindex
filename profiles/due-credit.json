@@ -1,0 +1,104 @@
+{
+ "also": [
+  "integrations",
+  "writing"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Export notes to Word, PDF or Markdown",
+  "Turn wikilinks into pandoc citations",
+  "Insert citation links from a bibliography",
+  "Add page numbers to citations",
+  "Toggle author in citations"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free and open source (EUPL-1.2); accepts Liberapay donations. Runs entirely offline with no internet access.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Links to papers are dead outside Obsidian, so exporting a chapter loses citations and reference lists.",
+ "profiledAt": "2026-12-12",
+ "provider": "Nvidia",
+ "readmeHash": "6d359d9bdad87f879ac2b8d2b2a6b0df98a29e3b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Paper Trail turns your Zotero library into a reading queue, with a note for each paper.",
+   "plugin": "Paper Trail",
+   "type": "integrates"
+  },
+  {
+   "evidence": "In the Open publishes a note as a post on your own website",
+   "plugin": "In the Open",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Take the Floor presents a note as slides, with your speaker notes on your own screen.",
+   "plugin": "Take the Floor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Export a .bib file from Zotero with Better BibTeX",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It runs pandoc on your note to turn your links into real citations",
+   "plugin": "pandoc",
+   "type": "integrates"
+  },
+  {
+   "evidence": "install typst, a single small program, and Due Credit uses that instead",
+   "plugin": "typst",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "pandoc",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "typst",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "TeX distribution",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Export tool that runs pandoc on Obsidian notes to convert links into real citations in Word, PDF or Markdown.",
+ "tags": [
+  "academic-writing",
+  "citations",
+  "zotero",
+  "docx",
+  "local-first"
+ ],
+ "textHash": "2589f619d4c6daa2bd3d8106b0be1190fd1268fd"
+}

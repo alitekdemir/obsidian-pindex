@@ -1,0 +1,60 @@
+{
+ "also": [
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "End heading folds at top-level horizontal rules",
+  "Stop folds at %% fold-stop %% marker lines, optionally level-matched",
+  "Ignore rule-like lines in code blocks, frontmatter and Setext underlines",
+  "Insert markers and jump to fold boundaries from the command palette",
+  "Apply vault, folder and note-property folding rules"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a way to turn folding off; it only ends a heading fold early at a divider or marker line.",
+ "extras": "Folder rules, the note override property and the effective-rule panel need a paid NoteMods Pro sponsorship; the vault toggle is free. No network requests are made until the user signs in with GitHub, and no note content is sent. Requires Obsidian 1.13.4 or later.",
+ "intent": "improve",
+ "intentEvidence": "It uses Obsidian's editor fold controls in Live Preview and Source mode.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "editing",
+ "problem": "Folding a heading in Obsidian hides everything up to the next heading, including text after a divider that the reader wants to keep in view.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "db0d1c2b57ff95c4dfb319db9f0b8ec93d56a381",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors (NoteMods Pro)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Plugin that ends heading folds at horizontal rules or %% fold-stop %% markers so the section after the divider stays visible.",
+ "tags": [
+  "folding",
+  "headings",
+  "live-preview",
+  "source-mode",
+  "freemium"
+ ],
+ "textHash": "4e5afbc72c30e633364ed4d0b4f1caab250a2322"
+}

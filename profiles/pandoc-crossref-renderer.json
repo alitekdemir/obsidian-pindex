@@ -1,0 +1,75 @@
+{
+ "also": [
+  "markdown",
+  "math"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Number equations, figures, tables, sections and listings",
+  "Render grouped cross-references and compressed ranges",
+  "Display numbered captions in preview views",
+  "Insert bracketed references through completion",
+  "Jump from rendered numbers to definitions"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Pandoc export filter; it renders numbered cross-references in Obsidian preview views.",
+ "extras": "Runtime uses no network, account or external executable and only edits a note when a completion is chosen; unsupported Pandoc options can make preview numbering differ from export.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "latex",
+ "problem": "Pandoc Markdown cross-references for equations, figures, tables, sections and listings appear as literal source text in Obsidian preview views instead of numbered rendered references.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "9ba006167a6b1ffe79abe081f6c8e83efe0df0e3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is a line-based subset of pandoc-crossref.",
+   "plugin": "pandoc-crossref",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Pandoc and its filter are optional external tools for export and integration tests.",
+   "plugin": "Pandoc",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Pandoc",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "pandoc-crossref",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Pandoc cross-reference renderer that numbers equations, figures, tables, sections and listings in Live Preview and Reading view.",
+ "tags": [
+  "pandoc",
+  "cross-references",
+  "academic-writing",
+  "live-preview",
+  "reading-view",
+  "headings"
+ ],
+ "textHash": "fc3e0c30815523b961857f6c5503f3f0e052155f"
+}

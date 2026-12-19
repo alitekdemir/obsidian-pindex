@@ -1,0 +1,77 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "List tasks through REST API",
+  "Create tasks through REST API",
+  "Update tasks through REST API",
+  "Toggle tasks through REST API",
+  "Serve tasks through MCP server"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No built-in write policy: any client with the API key can modify any note's tasks.",
+ "intent": "improve",
+ "intentEvidence": "An Obsidian plugin that adds Obsidian Tasks to Local REST API with MCP.",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian Tasks has no built-in remote API, so external clients cannot programmatically list, create, update, toggle or delete tasks.",
+ "profiledAt": "2026-12-07",
+ "provider": "Nvidia",
+ "readmeHash": "ad8f77b83a2177e907e8909c65f607c3d4cadeb8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "An Obsidian plugin that adds Obsidian Tasks to Local REST API with MCP.",
+   "plugin": "Local REST API with MCP",
+   "type": "extends"
+  },
+  {
+   "evidence": "It reads tasks from the Tasks plugin's own cache.",
+   "plugin": "Tasks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Local REST API with MCP",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Local REST API API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "REST and MCP extension that lists, creates, updates, toggles and deletes Obsidian Tasks through Local REST API.",
+ "tags": [
+  "tasks-plugin",
+  "rest-api",
+  "api-key"
+ ],
+ "textHash": "c23ac26d6dc3c3a5721e9591fa5fcb80c8b298f3"
+}

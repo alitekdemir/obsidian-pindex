@@ -1,0 +1,76 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "collect tasks from folders or the whole vault",
+  "move tasks between kanban columns",
+  "edit, complete, and archive tasks on the board",
+  "filter tasks with a single search query",
+  "embed read-only boards in notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Daily notes",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free, open source; edits on the board write back to the original Markdown task files.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian has no native kanban board to visualize and move Markdown tasks across files while keeping them in place.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "982ff5290d85f585015b2a220ecb284bd6cef75a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Obsidian Tasks plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "By default, the note's location comes from Obsidian's core Daily notes plugin.",
+   "plugin": "Obsidian's core Daily notes plugin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Obsidian Tasks plugin",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Kanban board plugin that turns Markdown tasks from vault files into boards and writes changes back to Markdown.",
+ "tags": [
+  "tasks-plugin",
+  "dataview",
+  "daily-notes"
+ ],
+ "textHash": "c7624d757cee5e068f58aff8ba9dab43aabccd57"
+}

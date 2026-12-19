@@ -1,0 +1,58 @@
+{
+ "also": [
+  "images",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Download remote images and media from pasted web content",
+  "Save base64 and inline SVG images as vault files",
+  "Name attachments with templates and deduplicate by MD5",
+  "Convert PNG images to JPEG at chosen quality",
+  "Remove orphaned attachments from the vault"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not limited to images; it also downloads any file type, converts PNG to JPEG and removes orphaned attachments.",
+ "extras": "Warns that the plugin can change all notes at once and recommends periodic backups; advises against copying very large files because buffered reading is not implemented; works on Obsidian Mobile.",
+ "intent": "alternative",
+ "intentEvidence": "Remove obsidian-local-images plugin to avoid any conflicts.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "attachments",
+ "problem": "Images pasted from web pages or documents stay as remote links, so notes break when the source disappears and the resulting attachment files are left unmanaged.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "1cbdcd3eb934e44f620c260004ef7f05e68f13fb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Remove obsidian-local-images plugin to avoid any conflicts.",
+   "plugin": "Local Images",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Downloads remote images and other media from pasted web or document content into the vault and manages the saved attachments.",
+ "tags": [
+  "png",
+  "jpeg",
+  "svg",
+  "duplicate-detection",
+  "batch-processing",
+  "offline"
+ ],
+ "textHash": "8b5def0d82eda3493578c73db66e32f8bedacfd1"
+}

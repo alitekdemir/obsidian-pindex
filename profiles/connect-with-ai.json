@@ -1,0 +1,78 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with Codex and Claude Code CLIs",
+  "Attach notes, selections, files, and images",
+  "Approve or deny tool actions",
+  "Resume and search saved conversations",
+  "Export conversations and answers to notes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Unofficial desktop-only integration independent of OpenAI, Anthropic, and Obsidian; uses existing CLI login with no API key entered, and Codex app-server experimental APIs may require plugin updates after CLI changes.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to chat with Codex or Claude Code CLI, attach note context, or approve tool actions from the sidebar.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "8699d7264c3356fd15cfb55358a51ca727c09ed6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A native, dockable Obsidian desktop chat for Codex CLI or Claude Code CLI",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code reports an unsupported option, update Claude Code or configure a compatible executable",
+   "plugin": "Claude Code CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Codex CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code CLI",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "OpenAI or Anthropic provider account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Dockable sidebar chat for Codex CLI and Claude Code CLI that attaches notes and images, streams Markdown, and handles tool approvals.",
+ "tags": [
+  "claude-code",
+  "codex",
+  "ai-chat",
+  "cli",
+  "mcp",
+  "agent-skills",
+  "tool-calling"
+ ],
+ "textHash": "0428e3fe6937657a0717298f0d3d5f5135059e2b"
+}

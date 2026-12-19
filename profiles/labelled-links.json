@@ -1,0 +1,67 @@
+{
+ "also": [
+  "properties",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read link-valued properties and inline fields as labelled relations",
+  "Show the inverse label from the other end of a link",
+  "List a note's outgoing, incoming and derived relations in a pane",
+  "Show label badges on links in Live Preview and Reading view",
+  "Expose relations to other plugins through a typed API and change event"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is an interactive demo vault, also shipped with each release and openable via a command on desktop; beta versions install through BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "A link in Obsidian says only that two notes are connected, never how, and the label people write down never appears on the link itself.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "d6c990e6db73724851847c45bdad9e9f43e615c3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It is meant to sit alongside Breadcrumbs, not replace it",
+   "plugin": "Breadcrumbs",
+   "type": "extends"
+  },
+  {
+   "evidence": "Alternative syntax: ordinary properties and inline fields remain readable without the plugin",
+   "plugin": "Typed Links",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Plugin that reads link-valued properties and inline fields as labelled relations, showing inverse labels, link badges and a relations pane.",
+ "tags": [
+  "wikilinks",
+  "inline-fields",
+  "backlinks",
+  "cross-references"
+ ],
+ "textHash": "0882c723c15845c289f8b38e677f21c3ee94efa6"
+}

@@ -1,0 +1,77 @@
+{
+ "also": [
+  "publishing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export a single file, a selection, a canvas or the whole vault to HTML",
+  "Bundle the HTML and all dependencies into one file",
+  "Include full-text search, file tree, outline, graph view and backlinks in the export",
+  "Toggle light and dark theme in the exported site",
+  "Run headless export through Docker or a GitHub Action"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a multi-format converter; it only exports to HTML.",
+ "extras": "Part of the Rich plugin series (Rich Table, Rich View, Rich Search, Rich Property); installable as a beta plugin via BRAT; minimum Obsidian version 1.6.0.",
+ "intent": "alternative",
+ "intentEvidence": "Rich Export is based on Webpage HTML Export by Nathan George (KosmosisDire).",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The original plugin it is based on had not been maintained for a long time, so the author continues it as a new project.",
+ "primary": "export",
+ "problem": "There is no built-in way to turn notes into a browsable static HTML site with search, graph and backlinks that can be hosted anywhere.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "7d912e0c5a2652d32942fda16512fa0331152710",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Rich Export is based on Webpage HTML Export by Nathan George (KosmosisDire).",
+   "plugin": "Webpage HTML Export",
+   "type": "fork"
+  },
+  {
+   "evidence": "Works with many plugins (Dataview, Tasks, …)",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Works with many plugins (Dataview, Tasks, …)",
+   "plugin": "Tasks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Docker",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "GitHub Actions",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Exports notes, canvases or a whole vault to a static HTML website or a single HTML file that keeps the vault's look.",
+ "tags": [
+  "static-site",
+  "digital-garden",
+  "docker",
+  "github",
+  "backlinks",
+  "dark-mode"
+ ],
+ "textHash": "26bf7595b9e8e18f1cde1f4d8ee1c561ab03ae08"
+}

@@ -1,0 +1,95 @@
+{
+ "also": [
+  "audio",
+  "video"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Scroll notes as a teleprompter",
+  "Track voice to follow reading",
+  "Read scripts aloud",
+  "Control playback remotely",
+  "Time rehearsal sections against targets"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only. Stream Deck companion plugin is built but not released yet; ElevenLabs is opt-in bring-your-own-key. Runs local programs, stores keys in plain text in plugin settings, and phone remote traffic is unencrypted.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian notes cannot be scrolled as a teleprompter that follows spoken delivery or stays visible over a video call.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "dd6ebe4d0af9c0fce1fa1b2eae9db2832c7b1dad",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "OBS integration — start/stop recording synced with teleprompter playback",
+   "plugin": "OBS",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Stream Deck integration — the plugin side is in this release",
+   "plugin": "Stream Deck",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ElevenLabs (optional, cloud, paid — bring your own key)",
+   "plugin": "ElevenLabs",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With an Elgato Prompter connected, it opens there and fills the screen with just the script.",
+   "plugin": "Elgato Prompter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The voice-tracking matcher (speech-to-script alignment) is ported from jlecomte/voice-activated-teleprompter (MIT)",
+   "plugin": "jlecomte/voice-activated-teleprompter",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "ElevenLabs API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OBS",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Stream Deck",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Elgato Prompter",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Teleprompter view that scrolls notes, follows spoken voice, and reads scripts aloud with remote controls.",
+ "tags": [
+  "speech-to-text",
+  "text-to-speech",
+  "elevenlabs",
+  "timer",
+  "scrolling"
+ ],
+ "textHash": "9a3665ddc0f1e20f46359cc2f7e73d5fe63d2add"
+}

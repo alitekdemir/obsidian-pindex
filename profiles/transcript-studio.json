@@ -1,0 +1,70 @@
+{
+ "also": [
+  "editing",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "play synchronized YouTube transcripts",
+  "navigate timestamped segments and chapters",
+  "edit inline transcript text in Markdown",
+  "annotate transcript text with comments",
+  "organize transcripts with speakers and display profiles"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Callouts",
+   "Outline",
+   "Footnotes view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an automatic transcription tool; it works with existing transcripts only.",
+ "extras": "YouTube IFrame API runs remote executable code in the plugin host; iOS playback requires a separately deployed GitHub Pages page; mobile support is unverified.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "Obsidian lacks a unified workspace to play back synchronized media while reading, navigating, and editing timestamped transcripts in Markdown.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "5296f9dd3a78d179268776b24b1b085ea054564b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Playback currently supports YouTube; local-file playback is not offered.",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Export previews for Markdown, TXT, JSON, YouTube chapters and Media Extended links are implemented but incomplete",
+   "plugin": "Media Extended",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "YouTube",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Workspace plugin that reads, navigates, edits, and annotates synchronized YouTube transcripts as Markdown in Obsidian.",
+ "tags": [
+  "youtube",
+  "annotations",
+  "comments",
+  "local-first",
+  "offline"
+ ],
+ "textHash": "ed79aa4e98cd6d06770f3e08ddf82d2ba37e0418"
+}

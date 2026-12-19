@@ -1,0 +1,83 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Translate selection into another language",
+  "Translate note into new note",
+  "Preserve links, code and front matter",
+  "Detect source language",
+  "Insert or replace selection with translation"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Default Google Translate service uses an unofficial endpoint Google can change or block; DeepL key is stored in Obsidian secret storage.",
+ "intent": "alternative",
+ "intentEvidence": "Quick Translate is a successor to Translate, Language Translator and DeepL,",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Predecessor translation plugins Translate, Language Translator and DeepL had not been updated for two years or more.",
+ "primary": "languages",
+ "problem": "Obsidian has no maintained way to translate selections or notes without breaking Markdown syntax such as links, code, and front matter.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "fce6666cf8c5bce43039f5243553a3e884cf4460",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Quick Translate is a successor to Translate, Language Translator and DeepL,",
+   "plugin": "Translate",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Quick Translate is a successor to Translate, Language Translator and DeepL,",
+   "plugin": "Language Translator",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Quick Translate is a successor to Translate, Language Translator and DeepL,",
+   "plugin": "DeepL",
+   "type": "alternative"
+  },
+  {
+   "evidence": "translate.googleapis.com: Google Translate.",
+   "plugin": "Google Translate",
+   "type": "integrates"
+  },
+  {
+   "evidence": "api-free.deepl.com or api.deepl.com: DeepL, with your key in a header.",
+   "plugin": "DeepL",
+   "type": "integrates"
+  },
+  {
+   "evidence": "api.mymemory.translated.net: MyMemory, and also what the retry setting falls back to.",
+   "plugin": "MyMemory",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "DeepL",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Quick Translate plugin that translates selections or whole notes into another language while preserving Markdown syntax.",
+ "tags": [
+  "translation",
+  "deepl",
+  "google-translate",
+  "language-detection"
+ ],
+ "textHash": "2e839493eadf487a732b7e42a340f7db8ca6d919"
+}

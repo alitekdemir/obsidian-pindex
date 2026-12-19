@@ -1,0 +1,60 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes and attachments to S3-compatible storage",
+  "Preview and schedule bidirectional sync operations",
+  "Resolve conflicts and restore file versions",
+  "Encrypt vault data end-to-end",
+  "Sync installed plugins across devices"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.11.4 or higher; encrypted history and recycle bin depend on OSS versioning.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian has no native way to sync vault notes and attachments to S3-compatible object storage such as AWS S3, Cloudflare R2, MinIO, or Aliyun OSS.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "e3941fa06ca4d1c1da9f77da1efcb6a42d3179a3",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "S3-compatible object storage (AWS S3, Cloudflare R2, MinIO, Aliyun OSS)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Access Key ID and Secret Access Key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "S3-compatible storage sync plugin that bidirectionally syncs Obsidian notes and attachments with preview, scheduling, encryption, and conflict resolution.",
+ "tags": [
+  "two-way-sync",
+  "version-history",
+  "conflict-resolution",
+  "end-to-end-encryption",
+  "self-hosted",
+  "api-key",
+  "secret-storage"
+ ],
+ "textHash": "c2ddca92a941c8f25c9d55a9c17e886af18d7732"
+}

@@ -1,0 +1,86 @@
+{
+ "also": [
+  "data",
+  "dates"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render yearly habit heatmaps",
+  "Track daily streaks from daily notes",
+  "Read frontmatter properties as habit data",
+  "Parse checked tasks, inline fields, and tags as habits",
+  "Export heatmaps as PNG images"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists",
+   "Tags view",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: free yearly heatmap; Pro is a one-time $12 unlock for flexible streaks, extra views, multi-habit blocks, and PNG export. Not available in Japan.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Daily notes often contain habit data, but Obsidian has no native way to visualize them as a yearly heatmap with current streaks.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "54e9a900229b79e46ab3cbaecc65d8c7589ee34e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Streakwise follows the folder and date format of the Periodic Notes plugin (daily notes) if enabled",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "otherwise the core Daily notes plugin",
+   "plugin": "Daily notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Polar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Polar license key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Polar",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Polar account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Habit heatmap and streak tracker that reads daily notes and renders yearly heatmaps with current streaks.",
+ "tags": [
+  "habit-tracking",
+  "daily-notes",
+  "inline-fields",
+  "checkboxes",
+  "offline",
+  "png"
+ ],
+ "textHash": "c53b59edca160d725c6115aa93110872f900970d"
+}

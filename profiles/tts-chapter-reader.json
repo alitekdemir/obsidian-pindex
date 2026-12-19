@@ -1,0 +1,80 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read notes aloud in heading chapters",
+  "Cache chapter audio recordings",
+  "Re-record only edited chapters",
+  "Export notes as MP3 files",
+  "Translate non-English notes for playback"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; natural voice is English-only with a ~330 MB download, and recordings and voice files are stored outside the vault in app storage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian notes cannot be listened to aloud with chapter navigation and cached audio that updates only when chapters change.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "fc5457ccaa209913413583a108e2c1939a54b2a7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The idea of reading Obsidian notes aloud with a floating player came from Obsidian Edge TTS by Travis Van Nimwegen.",
+   "plugin": "Obsidian Edge TTS",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Any server with the OpenAI speech API (POST /v1/audio/speech) works.",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "In the plugin settings choose Google Gemini and add the key.",
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Gemini API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Own voice server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Text-to-speech reader that plays notes as audiobook chapters by heading, caches recordings, and re-records only edited chapters.",
+ "tags": [
+  "text-to-speech",
+  "offline",
+  "translation",
+  "openai",
+  "gemini",
+  "api-key"
+ ],
+ "textHash": "f58a5833ee25a3e4f0e8318acd7d699087e0d4a9"
+}

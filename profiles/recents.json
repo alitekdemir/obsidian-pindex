@@ -1,0 +1,70 @@
+{
+ "also": [
+  "sidebar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Lists recently opened files in a sidebar pane",
+  "Pins files and reorders pins by dragging",
+  "Opens files in the current or a new tab, with hover preview",
+  "Shows folder paths beside or below file names, optionally shortened",
+  "Keeps files out of the recent list by path pattern"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not just a recent-files list; it also pins files and lets you reorder the pins.",
+ "extras": "Pins and settings sync with the vault, but the Recent list is kept separately on each device. Files outside the vault are listed and opened on desktop only.",
+ "intent": "alternative",
+ "intentEvidence": "Recents puts a recent list and pins in one pane, which otherwise takes two plugins.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted a recent list and pins in one pane, which otherwise takes two plugins.",
+ "primary": "navigation",
+ "problem": "Obsidian has no built-in list of recently opened files, and keeping pinned files next to one otherwise takes a second plugin.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "6537e3623913b7d18447482aaa08e58513638f3e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Recents puts a recent list and pins in one pane, which otherwise takes two plugins.",
+   "plugin": "Recent Files",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Pin to Top by valenzine, MIT, is the model for pinning files and for the pin commands.",
+   "plugin": "Pin to Top",
+   "type": "inspired"
+  },
+  {
+   "evidence": "If you use the Iconic plugin, the icons and colors you gave your files show next to their names.",
+   "plugin": "Iconic",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Iconic",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sidebar pane that lists recently opened files and pinned files, with drag reordering, folder paths and path-pattern filters.",
+ "tags": [
+  "recent-files",
+  "bookmarks",
+  "drag-and-drop",
+  "hover-preview"
+ ],
+ "textHash": "3f8116c37c8d34b062ee11dbaf5d7d7292718043"
+}

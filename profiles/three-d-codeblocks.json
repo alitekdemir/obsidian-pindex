@@ -1,0 +1,66 @@
+{
+ "also": [
+  "files",
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render 3D files inline",
+  "Embed models in notes",
+  "Edit glTF node transforms",
+  "Model shapes from text lines",
+  "Generate models from prompts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Draco-compressed models are unsupported (Meshopt works), and detailed modelling and troubleshooting guides are in separate documentation files.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "3D files generated next to a note cannot be viewed inside Obsidian without leaving the app.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "a9a8e7ed5c4eab62ce33ded7e55d006226ecf285",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "or a Claude entry of the LLM Endpoint Manager",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible language model endpoint",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "3D viewer that renders GLB, glTF, STL and other model files inline in notes with orbit, zoom and pan controls.",
+ "tags": [
+  "3d",
+  "code-blocks",
+  "embeds",
+  "file-extensions"
+ ],
+ "textHash": "81e3e2e8b3566ba8219fa688e37cf855139c7efd"
+}

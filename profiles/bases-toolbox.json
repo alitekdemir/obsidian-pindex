@@ -1,0 +1,80 @@
+{
+ "also": [
+  "properties",
+  "csv"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "find and replace property values",
+  "bulk edit base results",
+  "index every vault property",
+  "import and export CSV files",
+  "fix mismatched property formats"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Runs entirely locally with no network access or telemetry; all changes are logged in History for undo, and live refresh is desktop-only.",
+ "intent": "improve",
+ "intentEvidence": "Bases Toolbox adds tools for the properties behind Obsidian Bases.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Bases and properties lack vault-wide bulk editing, reliable property indexing, and safe fixes for mismatched values, so changes across many notes are manual and error-prone.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "5114caa7265ed1ca4baebf16d13aeb35f62d2ac6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "using the separate GridSense plugin",
+   "plugin": "GridSense",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Reviewing its code later inspired several history refinements here",
+   "plugin": "Mass Editor",
+   "type": "inspired"
+  },
+  {
+   "evidence": "opens it in the Stashpad view instead of the plain editor",
+   "plugin": "Stashpad",
+   "type": "integrates"
+  },
+  {
+   "evidence": "our migrator adds folder scoping, a dry-run preview, and revertible writes",
+   "plugin": "Dataview to Properties",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "GridSense",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Toolbox for Bases and properties that bulk-edits values, finds and replaces them vault-wide, formats rows, and imports and exports CSV.",
+ "tags": [
+  "find-and-replace",
+  "batch-processing",
+  "undo",
+  "duplicate-detection",
+  "inline-fields",
+  "migration",
+  "color-coding"
+ ],
+ "textHash": "fba22d5e33f377466cc1f002eca73eb8cdcdad0b"
+}

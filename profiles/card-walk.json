@@ -1,0 +1,102 @@
+{
+ "also": [
+  "ai",
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Review #card and cloze flashcards",
+  "Schedule reviews with FSRS or AnkiConnect",
+  "Sync phone answers to desktop Anki",
+  "Harvest questions from journals and AI chats",
+  "Ask Socratic Tutor about cards"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "See DESIGN.md and docs/cognitive-delta-spec.md for architecture and specs; README states zero telemetry and only explicitly configured network requests.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "The author aims to build a Cognitive Delta Loop that turns information delta from human-AI conversations into durable, human-owned knowledge.",
+ "primary": "flashcards",
+ "problem": "Obsidian notes can contain #card and cloze items but have no built-in spaced-repetition review panel or phone-to-desktop Anki answer sync.",
+ "profiledAt": "2026-12-10",
+ "provider": "Google",
+ "readmeHash": "b0072aec2a08a5d2f9b123dfb08b0b08dd8d3afc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connects to local Anki via AnkiConnect",
+   "plugin": "AnkiConnect",
+   "type": "integrates"
+  },
+  {
+   "evidence": "maps block IDs via Flashcards' flashcards frontmatter property",
+   "plugin": "Flashcards",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Dispatches the card + context straight to Agent Deck when installed on desktop",
+   "plugin": "Agent Deck",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Uses your own Upstash Redis REST endpoint as a lightweight relay",
+   "plugin": "Upstash Redis",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Anki",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "AnkiConnect",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Flashcards",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Upstash Redis",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Agent Deck",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "BYOK LLM API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Flashcard review panel that reviews #card and cloze cards from notes with FSRS or Anki scheduling and phone-to-computer sync.",
+ "tags": [
+  "fsrs",
+  "spaced-repetition",
+  "anki",
+  "cloze",
+  "ai-chat",
+  "ollama",
+  "claude"
+ ],
+ "textHash": "db566e59c788354046ae0ae1fa3d4e126b773b10"
+}

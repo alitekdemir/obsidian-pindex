@@ -1,0 +1,75 @@
+{
+ "also": [
+  "annotation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read Calibre books in a split pane",
+  "Turn highlights into per-book reading notes",
+  "Bulk import existing highlights",
+  "Customize note layout with templates",
+  "Write highlights into Bookdrop book notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free with a buy-me-a-coffee link. Setup requires enabling Calibre's 'Allow un-authenticated local connections to make changes', otherwise reader highlights never reach Calibre. Any server password is stored in the plugin's data.json inside the vault; Obsidian mobile may not render http:// pages in the pane.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Reading in Calibre keeps highlights separate from Obsidian, so passages you mark never make it into your notes.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "b470c196a192ae321907a049e26762ab7149290e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Read your Calibre books right next to your notes",
+   "plugin": "Calibre",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ExCalibre writes into that note instead of making a second one",
+   "plugin": "Bookdrop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "SuperLink writes its Supernote highlights under ### Supernote in the same section",
+   "plugin": "SuperLink",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Calibre with its Content server running",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Calibre server login, only if your server requires one",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Plugin that opens your Calibre library in a split pane and turns reading highlights into notes in your vault.",
+ "tags": [
+  "highlights",
+  "annotations",
+  "reading",
+  "ebooks"
+ ],
+ "textHash": "6a1cefa4abcc8986da8ff4edb9122311ca4af180"
+}

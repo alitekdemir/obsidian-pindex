@@ -1,0 +1,70 @@
+{
+ "also": [
+  "autocomplete",
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show grey ghost-text suggestions for the rest of the current line",
+  "Accept, accept word by word, or dismiss suggestions with Tab, Right arrow and Escape",
+  "Send requests to a chosen local LLM endpoint and model",
+  "Replace private keys, e-mail addresses and tokens with a marker before sending",
+  "Exclude folders, files and notes from requests by pattern or property"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only and needs Obsidian 1.15.1+; endpoints and keys are stored by the LLM Endpoint Manager in Obsidian's keychain. Adds command-line commands for status, endpoint and toggle, and a status bar switch. Full documentation, settings reference and troubleshooting live on a separate site.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian offers no inline way to suggest how the current line could continue, so writers must type the rest out or switch to a separate chat window.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "b51b71607ee292338acdedf3489d031831348159",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Endpoints, keys and the model list come from the LLM Endpoint Manager; Ghostline keeps no list or key of its own.",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A local LLM server with a model loaded, for example LM Studio.",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "local LLM server (for example LM Studio)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Inline ghost-text line completion that asks a local LLM through the LLM Endpoint Manager and inserts the suggestion with Tab.",
+ "tags": [
+  "ghost-text",
+  "llm",
+  "local-llm",
+  "lm-studio",
+  "privacy"
+ ],
+ "textHash": "7deb4809c1b56a6438952b308c7003e34e2ef5da"
+}

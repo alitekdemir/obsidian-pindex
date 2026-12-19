@@ -1,0 +1,56 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render TikZ blocks as SVG",
+  "Compile LaTeX diagrams offline",
+  "Load bundled TeX packages and libraries",
+  "Export diagrams as SVG files",
+  "Finalize diagrams as note attachments"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Math"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Runs fully offline with no network requests; refuses to start if the original TikZJax plugin is enabled because both register the tikz block; Android is untested and iOS Lockdown Mode can disable WebAssembly.",
+ "intent": "alternative",
+ "intentEvidence": "It is a fork of artisticat1/obsidian-tikzjax, which had not been updated since 2022.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "The original TikZJax plugin had not been updated since 2022 and lacked caching, error reporting, and PDF export, so this fork rebuilds the engine and rendering path.",
+ "primary": "latex",
+ "problem": "Obsidian notes cannot render TikZ and LaTeX diagrams from code blocks without an external TeX installation.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "a00fedf389179c50c517cd1d589aea5d36b2e0dd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It is a fork of artisticat1/obsidian-tikzjax, which had not been updated since 2022.",
+   "plugin": "artisticat1/obsidian-tikzjax",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "TikZ renderer that compiles TikZ and LaTeX code blocks to SVG diagrams inside Obsidian notes, offline via WebAssembly.",
+ "tags": [
+  "tikz",
+  "diagrams",
+  "svg",
+  "offline",
+  "ios",
+  "code-blocks"
+ ],
+ "textHash": "b29e76844f5722acf7b4006c1e048e3dfb47a442"
+}

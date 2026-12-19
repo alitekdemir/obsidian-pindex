@@ -1,0 +1,74 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open .lxshot web captures",
+  "Search capture page text",
+  "Embed captures in notes",
+  "Quote passages from captures",
+  "Browse captures on a capture wall"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer",
+   "Page preview",
+   "Embeds",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Runs a local server on 127.0.0.1 ports 41622–41629 to receive captures from the browser extension; page text requires Linxshot Pro.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "attachments",
+ "problem": "Web page screenshots saved as images lose their clickable links and searchable text, so Obsidian cannot search or quote inside them.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "11c2e32ecc102d8bb23fd269eb3dd96bd70dc959",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Linxshot is a browser extension for Chrome and Edge that captures web pages together with their links.",
+   "plugin": "Linxshot browser extension",
+   "type": "integrates"
+  },
+  {
+   "evidence": "turn on the Web viewer core plugin and its option to open external links in it.",
+   "plugin": "Web viewer",
+   "type": "extends"
+  },
+  {
+   "evidence": null,
+   "plugin": "Page preview",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Linxshot browser extension",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Web-capture viewer that opens .lxshot files in Obsidian with clickable links, searchable text, embeds, quotes, and a capture wall.",
+ "tags": [
+  "browser-extension",
+  "embeds",
+  "local-first",
+  "local-server",
+  "quotes"
+ ],
+ "textHash": "2351d62eb95f5163613a93e503a0ccc8f9276e53"
+}

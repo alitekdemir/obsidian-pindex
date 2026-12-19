@@ -1,0 +1,88 @@
+{
+ "also": [
+  "integrations",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Fix spelling, style, typos and punctuation",
+  "Ask about uncertain cases in a side panel",
+  "Accept, keep, edit or dismiss suggestions",
+  "Review and undo applied changes",
+  "Maintain accepted words"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Spellcheck"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "macOS only for now; requires prosefix 0.8.0 or newer plus Vale, LanguageTool and typos. Language model optional; OpenAI, Anthropic and OpenRouter need an account and API key and may charge; Ollama runs locally. Note text is sent to the chosen model.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Obsidian's built-in spellcheck does not cover style, punctuation and uncertain cases that need review.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "a34fbfa0a47a5bbf08d9f76db788f110a0ce8cba",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin runs prosefix on your notes.",
+   "plugin": "prosefix",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin itself talks only to Ollama on this Mac (127.0.0.1:11434).",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "prosefix",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "language model provider",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "OpenAI, Anthropic or OpenRouter",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "language model API",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Prosefix integration that fixes spelling, style, typos and punctuation, then settles uncertain suggestions in a side panel.",
+ "tags": [
+  "spellcheck",
+  "proofreading",
+  "english",
+  "llm",
+  "macos",
+  "api-key"
+ ],
+ "textHash": "1c20080558942bf42d0b753d1b611b7d0fd3b18e"
+}

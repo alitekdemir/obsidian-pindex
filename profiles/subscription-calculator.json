@@ -1,0 +1,69 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Track subscriptions with price, currency, and billing period",
+  "Total cost per year and average per month, kept separate per currency",
+  "Show upcoming renewals when a start date is set",
+  "Pause or edit a subscription from its card",
+  "Manage subscriptions from AI agents over MCP"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general-purpose calculator; it only totals recurring subscription costs.",
+ "extras": "MCP server is desktop-only, off by default, listens on 127.0.0.1, and can require an access token; favicon fetching uses Google S2 and sends the service domain; restoring a backup replaces current data rather than merging.",
+ "intent": "alternative",
+ "intentEvidence": "Options for tracking subscriptions in Obsidian are limited in convenience, and most options are not quite about subscription tracking",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author found existing Obsidian subscription-tracking options inconvenient and mostly aimed at expense history, note-per-service setups, or external spreadsheets.",
+ "primary": "finance",
+ "problem": "Obsidian has no built-in way to keep a list of recurring subscriptions and see what they cost per month and year.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "0fea592552a6995fa5a5085948c8ab91f6219456",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The best option if you want subscription tracking built directly on Obsidian Bases",
+   "plugin": "fkonovalov/obsidian-subscription-tracker",
+   "type": "alternative"
+  },
+  {
+   "evidence": "They can include subscription payments, but they do not treat subscriptions as a separate list of services to monitor",
+   "plugin": "lberts/personal-finance",
+   "type": "alternative"
+  },
+  {
+   "evidence": "are built around Beancount or hledger workflows",
+   "plugin": "mkshp-dev/obsidian-finance-plugin",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "MCP-capable AI agent (Claude Code, Codex, or other)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Panel that tracks recurring subscriptions and shows per-currency yearly totals, average monthly cost, and upcoming renewal dates.",
+ "tags": [
+  "budgeting",
+  "currency",
+  "favicon",
+  "mcp",
+  "ai-agents"
+ ],
+ "textHash": "9f1846f62fbae2be48d26769466d1f05faf972f4"
+}

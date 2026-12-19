@@ -1,0 +1,80 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Preview Markdown pages as you edit",
+  "Build typeset PDF with pfpdf CLI",
+  "Combine folder chapters into one document",
+  "Edit front matter and BibTeX citations",
+  "Export PDF to vault or output directory"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview",
+   "Templates",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "The plugin bundles no pfpdf CLI or browser; document scripts run by default in a sandboxed iframe; PDF output can write outside the vault through absolute or parent paths; MIT licensed with no telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "Obsidian has no built-in way to paginate and typeset Markdown to PDF using custom HTML/CSS templates, Mermaid, math, or BibTeX citations.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "8681f447ec73f2f175c6ec7c0d3f6e081a97c491",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Live Preview and editing tools require a local installation of @pfnet-research/pfpdf.",
+   "plugin": "@pfnet-research/pfpdf",
+   "type": "integrates"
+  },
+  {
+   "evidence": "PDF builds and exports also require an installed Chromium browser.",
+   "plugin": "Chromium",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "@pfnet-research/pfpdf",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Chromium",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "PDF builder that previews Markdown with HTML, CSS, and scripts in Obsidian and typesets output using the local pfpdf CLI.",
+ "tags": [
+  "bibtex",
+  "mermaid",
+  "japanese",
+  "typography",
+  "cli",
+  "local-first",
+  "academic-writing"
+ ],
+ "textHash": "40cf081c4a9ea9b5c3dd2452e3334bfaf7e804bc"
+}

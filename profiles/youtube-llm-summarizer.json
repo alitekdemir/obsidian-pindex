@@ -1,0 +1,117 @@
+{
+ "also": [
+  "video",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Fetch YouTube captions",
+  "Translate and summarize captions",
+  "Save structured study notes",
+  "Summarize subscription feed videos",
+  "Auto-summarize new channel videos"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Cloud AI use may incur fees; auto summarize sends captions daily without per-run confirmation, and captions rely on YouTube's public player response with no speech-to-text fallback.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian cannot fetch YouTube captions and turn them into translated study notes without a separate server or speech-to-text setup.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "b01329afeb79bb13710089fbd9e9a5e16e1ca544",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Fetch YouTube captions inside Obsidian",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Amazon Bedrock with AWS profile authentication first (IAM Roles Anywhere, SSO), falling back to a Bearer token",
+   "plugin": "Amazon Bedrock",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI / OpenAI-compatible | Base URL, model ID, API key | Chat Completions",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Anthropic Claude | Model ID, Anthropic API key | Messages",
+   "plugin": "Anthropic Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google Gemini | Model ID, Gemini API key | generateContent",
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Point an OpenAI-compatible server such as Ollama or LM Studio at a local address",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Point an OpenAI-compatible server such as Ollama or LM Studio at a local address",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Amazon Bedrock API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic Claude API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Gemini API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "YouTube Data API key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "AI provider usage fees",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "YouTube caption summarizer that translates captions and saves structured study notes using Bedrock, OpenAI-compatible, Claude, or Gemini models.",
+ "tags": [
+  "youtube",
+  "llm",
+  "summarization",
+  "claude",
+  "gemini",
+  "openai-compatible",
+  "subtitles"
+ ],
+ "textHash": "a908769df97396ed5bb7ff6b26764b3510da677f"
+}

@@ -1,0 +1,61 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Follow YouTube channels",
+  "Maintain a local watch queue",
+  "Create timestamped Markdown notes",
+  "Toggle watched status",
+  "Open videos in embedded or external players"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a YouTube client or downloader; it only manages channel follows, a watch queue, and timestamped notes inside Obsidian.",
+ "extras": "OpenTube 2.0.1 is for Obsidian desktop only; the standalone Rust app is a separate project. No Google account or API key is required by default.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no native way to follow YouTube channels, keep a local watch queue, or link notes to specific video timestamps.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "6817606422e3d13f8d9b9d62d884dff54e5a3f53",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The optional OpenMarks plugin for Obsidian lets you save videos as bookmarks.",
+   "plugin": "OpenMarks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "YouTube Data API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "YouTube channel follower and watch queue that creates timestamped Markdown video notes in your vault.",
+ "tags": [
+  "youtube",
+  "timestamps",
+  "local-first",
+  "privacy"
+ ],
+ "textHash": "4fef4d6f499e63f6be2d9a0776b6c3577a2cc517"
+}

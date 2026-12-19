@@ -1,0 +1,137 @@
+{
+ "also": [
+  "search",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "answer questions from vault notes",
+  "search notes by meaning",
+  "create notes from templates",
+  "capture voice, text, and photos",
+  "answer via phone app and Telegram"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Templates",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Optional paid Elton AI key (Unlimited 490 ₽ / 30 days, promo code Gift for credits) alongside BYOK and local models; phone app requires Elton AI key, keys are stored as plain text in data.json, and private folders are excluded from reading, search, and indexing.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian lacks a built-in assistant to search notes by meaning, answer from them, and capture voice, text, or photos from phone or Telegram into templated notes.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "7aa98a69e6b0be314a1a141d5d3a17ed654e3561",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "a bot in your Telegram",
+   "plugin": "Telegram",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI or OpenRouter",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI or OpenRouter",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama or LM Studio",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama or LM Studio",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code or Codex installed and signed in",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code or Codex installed and signed in",
+   "plugin": "Codex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenRouter",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "LM Studio",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Apify",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Elton AI",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Telegram",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "AI assistant that answers questions from vault notes by voice or text, creates notes from templates, and works via phone app and Telegram bot.",
+ "tags": [
+  "ai-chat",
+  "semantic-search",
+  "telegram",
+  "speech-to-text",
+  "text-to-speech",
+  "ollama",
+  "mcp",
+  "rag"
+ ],
+ "textHash": "f35bd58c93c85e5ffbb7e632e5892dfb06f7a039"
+}

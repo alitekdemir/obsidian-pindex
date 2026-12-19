@@ -1,0 +1,75 @@
+{
+ "also": [
+  "annotation",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Draw pressure-sensitive pen and highlighter strokes",
+  "Anchor ink to lines and characters as text reflows",
+  "Save ink as JSON sidecar files",
+  "Review agent-written plans across rounds",
+  "Approve notes and dim earlier ink"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Sidecars only reach other devices if Obsidian Sync's 'All other file types' is enabled, and the ink folder must not start with a dot. In reading view ink is placed by line rather than by character, and long strokes can run past the edge when a line rewraps.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "drawing",
+ "problem": "Markdown notes cannot be marked up by hand, and handwritten review of agent-written plans does not stay attached to the lines it refers to.",
+ "profiledAt": "2026-12-01",
+ "provider": "Baidu",
+ "readmeHash": "ff8c1f79a27b5ed89af1c8ab7f0908bd4394d48a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "existing Pencil Layer ink opens unchanged",
+   "plugin": "Pencil Layer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin is the editor half of inkback",
+   "plugin": "inkback",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "inkback",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Obsidian Sync",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Handwriting layer that draws pen and Apple Pencil ink over Markdown notes, anchored to lines and saved as JSON sidecars that review agents can read.",
+ "tags": [
+  "handwriting",
+  "stylus",
+  "annotations",
+  "sidecar-files",
+  "accessibility"
+ ],
+ "textHash": "426d3b74a8ad68c3fc7dd8196f541a28a8923b4b"
+}

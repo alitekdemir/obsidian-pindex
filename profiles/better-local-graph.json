@@ -1,0 +1,82 @@
+{
+ "also": [
+  "ai",
+  "tags"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Enhance the local graph with Lucide icons, direction arrows, and age-based colors",
+  "Define parent-child note relationships with the sewing property and nested tags",
+  "Bookmark graph nodes and sew notes across tag branches",
+  "Serve the note graph to external AI agents through a local MCP gateway",
+  "Show AI-generated note summaries on node hover (BYOK)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Tags view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not just a visual graph upgrade; its core is a sewing property for note relationships plus an MCP server for AI agents.",
+ "extras": "Desktop-only. Animated backgrounds execute user-created JS snippets via new Function — only run snippets you trust. No telemetry. Releases ship four separate files (no zip); the core bundle is minified with original source unavailable.",
+ "intent": "improve",
+ "intentEvidence": "transforms the local graph into a live project context for you and your AI agents",
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": "The author wanted AI agents to get precise context from a project structure the user built note by note, so agents never search the entire vault, saving tokens.",
+ "primary": "graph",
+ "problem": "Obsidian's local graph shows generic connections with no user-defined project structure, and AI agents waste tokens scanning the entire vault for context.",
+ "profiledAt": "2026-12-17",
+ "provider": "Decart",
+ "readmeHash": "8ad88058d6c345dc9f3f4b290a27a3268441c871",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "exposes your note graph to external AI agents (Claude Code, OpenCode, Gemini, etc.)",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "pin board with TaskNotes integration",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "open a markmap of any tag and its subtags in a modal",
+   "plugin": "markmap",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API key (AI tooltips)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Local graph enhancement that adds parent-child 'sewing' links, node bookmarks, tag overviews, and a local MCP server exposing the graph to AI agents.",
+ "tags": [
+  "mcp",
+  "ai-agents",
+  "local-graph",
+  "byok",
+  "openai-compatible",
+  "nested-tags",
+  "multi-vault"
+ ],
+ "textHash": "4d317b71f516813458958f245559f9bd8758be90"
+}

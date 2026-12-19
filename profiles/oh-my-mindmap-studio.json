@@ -1,0 +1,71 @@
+{
+ "also": [
+  "canvas"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Edit Markdown notes as mind maps",
+  "Browse vault folders as maps",
+  "Manage multiple independent trees per file",
+  "Annotate nodes and draw relationship lines",
+  "Export maps to PDF"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Outline"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Manual installation from GitHub Releases; first release requires Obsidian 1.15.1 or later on desktop. TikZJax support is experimental.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian has no built-in mind map editor for editing Markdown notes as multiple-root visual maps on the canvas.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "e16fa91b6401df6771c3fb4037b753f501a09a75",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Oh-My-Mindmap-Studio builds on MindMap Studio",
+   "plugin": "MindMap Studio",
+   "type": "extends"
+  },
+  {
+   "evidence": "uses the editor engine from gogoga Mind Map",
+   "plugin": "gogoga Mind Map",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Beyond-CodeTab adds live tabs and guarded edits through its OpenAPI.",
+   "plugin": "Beyond-CodeTab",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Beyond-CodeTab",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "A local-first mind map editor that lets users edit Markdown notes as multiple-root mind maps on the canvas and browse vault folders as maps.",
+ "tags": [
+  "mind-map",
+  "local-first",
+  "wikilinks",
+  "offline"
+ ],
+ "textHash": "cab3563c99fc3ed7aedea189ec3379c98baef056"
+}

@@ -1,0 +1,62 @@
+{
+ "also": [
+  "formatting"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Format a link into a bookmark with icon and title",
+  "Create a bookmark grid view in a note",
+  "Look up page titles and icons through Bookmarkify",
+  "Cache icons and titles in a vault folder",
+  "Add optional background and border styling to bookmarks"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a hover-preview or link-preview tool; it rewrites links into bookmark text with an inlined icon.",
+ "extras": "Requires Obsidian 1.13+ on desktop and mobile. Formatted lines become very long in Source mode (about 1,300–4,800 characters per icon) because the icon is inlined as text. Nothing is sent anywhere until Format is clicked; the token is read-only and only looks up a page's title and icon.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Bare URLs in notes carry no site title or icon, so readers cannot tell where a link leads without opening it.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "7c5945b4c7e9a993965aa43e60278478321910b5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Titles come from a small online service, Bookmarkify",
+   "plugin": "Bookmarkify",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Bookmarkify",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Bookmarkify access token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Turns bare web links into plain Markdown bookmarks showing the site's favicon and title, with an optional bookmark grid view.",
+ "tags": [
+  "bookmarks",
+  "favicon",
+  "external-links"
+ ],
+ "textHash": "e01b2af6101a7873eeb584c420f967e41a732d72"
+}

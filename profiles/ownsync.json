@@ -1,0 +1,68 @@
+{
+ "also": [
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync edits between devices in real time",
+  "Encrypt notes on the device before upload",
+  "Merge offline edits on reconnect",
+  "Keep note version history and recently deleted notes",
+  "Take daily encrypted vault snapshots"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Author states it is very new and tested only on their own vault and phone; users are told to keep a backup. Free on Cloudflare's free plan, with Workers Paid at $5 a month for more. Setup guide, security, cost, protocol and design notes are hosted on ownsync.dev. Built with AI.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "I wanted my notes on my laptop and my phone, in sync as I type, without handing them to anyone.",
+ "primary": "syncing",
+ "problem": "Syncing notes across devices normally means handing their contents to a third-party service.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "3a5332d100553f53b3dc8b421e59c74a2cb686a5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Ownsync runs on a free Cloudflare Worker in your own account.",
+   "plugin": "Cloudflare Worker",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Cloudflare account",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Cloudflare Workers Paid",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "End-to-end encrypted real-time sync of a vault between your own devices, running through a Cloudflare Worker in your own account.",
+ "tags": [
+  "end-to-end-encryption",
+  "cloudflare-workers",
+  "self-hosted",
+  "local-first",
+  "offline",
+  "version-history"
+ ],
+ "textHash": "d9f0ac52c600ea2a839addedbd1c710773bab8be"
+}

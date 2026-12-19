@@ -1,0 +1,103 @@
+{
+ "also": [
+  "writing",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "review whole notes with an LLM",
+  "review only changed paragraphs",
+  "show paragraph-anchored comments in sidebar",
+  "answer questions about the open note",
+  "run bundled textlint rules"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Spellcheck"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only and requires Obsidian 1.13.0 or newer; ChatGPT sign-in is a preview feature and not every account is eligible.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Author wanted a writing reviewer inside Obsidian instead of a separate tab or chat window.",
+ "primary": "ai",
+ "problem": "Writers must leave Obsidian for a separate tab or chat window to get AI feedback on a note.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "e294ecd82e52c0aecba2390e2d5b5b3ebe5e0b64",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claude Code and Codex reuse their existing CLI authentication.",
+   "plugin": "Claude Code CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The CLI for the selected remote provider: Claude Code or Codex.",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For Ollama, a running local server and a pulled model.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Select \"ChatGPT\" as the provider, then choose \"Continue with ChatGPT\" in the settings.",
+   "plugin": "ChatGPT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Runs a bundled set of textlint rules in parallel and lists the lint results alongside the AI comments.",
+   "plugin": "textlint",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "ChatGPT account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "textlint CLI",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "AI writing reviewer that sends notes to a chosen LLM provider and shows paragraph-anchored comments in a sidebar.",
+ "tags": [
+  "claude-code",
+  "codex",
+  "ollama",
+  "openai",
+  "llm",
+  "proofreading"
+ ],
+ "textHash": "d463f9d019696c73acc32402ce7cc7f464adabe6"
+}

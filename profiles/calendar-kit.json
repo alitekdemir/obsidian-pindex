@@ -1,0 +1,73 @@
+{
+ "also": [
+  "templating"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create periodic notes for five periods",
+  "Show month and year calendar views",
+  "Display lunar dates and public holidays",
+  "Import Periodic Notes and Daily Notes settings",
+  "Create notes via QuickAdd choices"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Chinese holiday data covers 2025-2026 and must be refreshed each year; US holidays are federal only and mobile is not tested yet.",
+ "intent": "improve",
+ "intentEvidence": "Five periodicities — daily, weekly, monthly, quarterly, yearly; each has its own folder, file name, template, and enable switch.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Obsidian's core Daily Notes covers only daily notes, with no built-in regional calendars for holidays, lunar dates, or week-start rules.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "f6d53d4de8828e2a0b3daea7a4f0890429d09034",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "copy a Periodic Notes or Daily Notes setup without moving notes",
+   "plugin": "Periodic Notes",
+   "type": "alternative"
+  },
+  {
+   "evidence": "For the core Daily Notes plugin, use Import settings from Daily Notes",
+   "plugin": "Daily Notes",
+   "type": "extends"
+  },
+  {
+   "evidence": "create notes through a QuickAdd choice",
+   "plugin": "QuickAdd",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "QuickAdd",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Calendar and periodic notes plugin with regional calendars for China and the US, including lunar dates, holidays, and templates.",
+ "tags": [
+  "daily-notes",
+  "periodic-notes",
+  "lunar-calendar",
+  "chinese",
+  "quickadd",
+  "date-format"
+ ],
+ "textHash": "2066177a699febcdc79803bb2a08d18ab28d7338"
+}

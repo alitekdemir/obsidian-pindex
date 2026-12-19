@@ -1,0 +1,98 @@
+{
+ "also": [
+  "annotation",
+  "integrations"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Read PDFs in place",
+  "Annotate PDFs with highlights and ink",
+  "Link citations to external papers",
+  "Maintain a linked paper library",
+  "Export annotated PDFs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Callouts",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Works offline for reading, annotating, ink and export; no account, payment, or AI service is required. AI summaries were removed in version 1.1.0.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "Obsidian's built-in PDF viewer lacks citation lookups, Zotero-style annotation tools, and a linked library for academic papers.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "f0b9712fbe956933910405ff311c878779c2ab38",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The toolbar has Zotero's annotation tools, in Zotero's order",
+   "plugin": "Zotero",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Paper+ opens PDFs in place of Obsidian's built-in viewer.",
+   "plugin": "Obsidian's built-in viewer",
+   "type": "replaces"
+  },
+  {
+   "evidence": "looks the paper up on Semantic Scholar, arXiv and OpenAlex",
+   "plugin": "Semantic Scholar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Import paper takes an arXiv id or link, a DOI, or a Semantic Scholar paper link.",
+   "plugin": "arXiv",
+   "type": "integrates"
+  },
+  {
+   "evidence": "looks the paper up on Semantic Scholar, arXiv and OpenAlex",
+   "plugin": "OpenAlex",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Crossref",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A Google Scholar search, if nothing else matches.",
+   "plugin": "Google Scholar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Semantic Scholar API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "PDF reader for academic papers that stores highlights, notes, ink and citations in the vault and links papers into a library.",
+ "tags": [
+  "pdf-annotation",
+  "citations",
+  "arxiv",
+  "doi",
+  "semantic-scholar",
+  "crossref",
+  "openalex"
+ ],
+ "textHash": "20d92bd80fbea8206740619085003fcfdf89d0c6"
+}

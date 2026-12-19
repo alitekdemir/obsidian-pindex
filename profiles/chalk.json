@@ -1,0 +1,96 @@
+{
+ "also": [
+  "math",
+  "export"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Pick LaTeX terms by Option+click",
+  "Write aligned derivations",
+  "Export notes to PDF with pandoc",
+  "Export beamer slides to PDF",
+  "Add LaTeX labels in Excalidraw"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Math",
+   "Slides"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "PDF and slides export are desktop-only; Hebrew RTL notes are supported, but slides are English only.",
+ "intent": "improve",
+ "intentEvidence": "Opens a LaTeX label editor; your Latex Suite snippets work in it.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Built for Hebrew teaching notes.",
+ "primary": "latex",
+ "problem": "Writing and teaching math in Obsidian requires manual align markup, copying LaTeX terms by hand, and separate tools to export problem sets and slides to PDF.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "2484abba7ff63e22bee78e58f960e25fa7f7848c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Saves a Latex Suite snippet (default trigger ;…, options mA)",
+   "plugin": "Latex Suite",
+   "type": "integrates"
+  },
+  {
+   "evidence": "draw graphs in Excalidraw with LaTeX labels",
+   "plugin": "Excalidraw",
+   "type": "extends"
+  },
+  {
+   "evidence": "builds it with pandoc + LuaLaTeX",
+   "plugin": "pandoc",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Latex Suite",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Excalidraw",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Excalidraw Extras",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "pandoc",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "LuaLaTeX",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Math teaching plugin that picks LaTeX terms by Option+click, writes aligned derivations, and exports notes to PDF or beamer slides with pandoc.",
+ "tags": [
+  "pandoc",
+  "excalidraw",
+  "hebrew",
+  "slides",
+  "academic-writing",
+  "ios"
+ ],
+ "textHash": "57d5a369bd009dfe6d2f836be0ccd8f1c45d78a5"
+}

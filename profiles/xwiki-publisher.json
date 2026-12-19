@@ -1,0 +1,94 @@
+{
+ "also": [
+  "publishing",
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish notes to XWiki pages",
+  "Pull XWiki pages into vault",
+  "Sync XWiki spaces and folders",
+  "Convert XWiki syntax to Markdown",
+  "Display XWiki comments and mentions"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish",
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Not affiliated with XWiki SAS; XWiki administrator and OpenProject setup checklists are in separate Turkish docs files; tokens are stored in Obsidian secret storage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian notes cannot be published to or synced with XWiki pages without manual copying and conversion.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "cdfc403b2c4b7d1816b01bee2a00f4ec86d8cbfa",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Publish notes from your vault to XWiki and pull XWiki pages back into your vault as Markdown.",
+   "plugin": "XWiki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With an OpenProject set up, publishing also links the XWiki page to those work packages",
+   "plugin": "OpenProject",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The layouts are the same as those of the Folder notes plugin by Lost Paul",
+   "plugin": "Folder notes plugin",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "XWiki instance with Markdown Syntax 1.2 extension",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "XWiki account with view and edit rights",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "XWiki access token",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenProject with XWiki integration",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenProject API token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "XWiki Publisher that publishes Obsidian notes to XWiki and pulls XWiki pages back into the vault as Markdown.",
+ "tags": [
+  "wiki",
+  "two-way-sync",
+  "folder-notes",
+  "comments",
+  "conflict-resolution",
+  "secret-storage"
+ ],
+ "textHash": "c04ee25b8d1eca6a28f8cdbc601f1f49b2efc235"
+}

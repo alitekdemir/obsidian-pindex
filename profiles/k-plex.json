@@ -1,0 +1,74 @@
+{
+ "also": [
+  "canvas",
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Navigate note relationships spatially",
+  "Create and edit relationships",
+  "Filter and style graph neighborhoods",
+  "Expand notes into heading sections",
+  "Save explorations as Canvas files"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Warning to test on small notes and keep a backup because it is a new plugin still undergoing real-world testing; detailed guides and a sample vault are referenced outside the README.",
+ "intent": "alternative",
+ "intentEvidence": "K-Plex and classic ExcaliBrain can coexist while you migrate.",
+ "lifecycle": "experimental",
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "graph",
+ "problem": "Large graph views become dense and hard to navigate, with no stable spatial meaning for relationship types.",
+ "profiledAt": "2026-12-15",
+ "provider": "Google",
+ "readmeHash": "af26f8c0403e31b92875c0376ff5357bf01c932a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "K-Plex and classic ExcaliBrain can coexist while you migrate.",
+   "plugin": "ExcaliBrain",
+   "type": "alternative"
+  },
+  {
+   "evidence": "optional Excalidraw note creation when Excalidraw is installed",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Plain Markdown, core template variables and supported Templater code are processed before relationship properties are written.",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Excalidraw",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Ontology-driven visual navigator that shows a note's relationships in directional Compass, Mind Map, Facets and Canvas views.",
+ "tags": [
+  "knowledge-graph",
+  "local-graph",
+  "mind-map",
+  "excalidraw",
+  "dataview",
+  "migration"
+ ],
+ "textHash": "0bbc8e898e5b127981550c8b959a8bcdea43be86"
+}

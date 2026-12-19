@@ -1,0 +1,74 @@
+{
+ "also": [
+  "integrations",
+  "annotation"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Import saved EndNote PDF highlights",
+  "Generate literature notes with metadata",
+  "Preserve My notes across synchronization",
+  "Synchronize highlighted PDFs and tracked notes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a footnote/endnote linking tool; it imports highlights from an EndNote reference library.",
+ "extras": "Pre-release, desktop only, initial interface in Chinese; requires manually installed Python and pdfannots2json; reads EndNote's undocumented SQLite storage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Obsidian lacks a direct way to bring saved EndNote PDF highlights and metadata into literature notes without losing personal notes.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "b0ffaf4872c60acbb24181880a428450e25a9027",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Import saved PDF highlights from a local EndNote library into Obsidian.",
+   "plugin": "EndNote",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python 3.9+",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "pdfannots2json",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "EndNote local library",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "EndNote highlight importer that creates literature notes with metadata and preserves a My notes section.",
+ "tags": [
+  "pdf-annotation",
+  "highlights",
+  "literature-notes",
+  "citations",
+  "doi",
+  "sqlite",
+  "local-first",
+  "privacy"
+ ],
+ "textHash": "98c6a9fd0795822c159f6a4a6a1fe7b6ae47dd77"
+}

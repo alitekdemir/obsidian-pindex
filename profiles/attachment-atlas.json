@@ -1,0 +1,65 @@
+{
+ "also": [
+  "images"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Find duplicate images",
+  "Clean up unreferenced images",
+  "Inspect image references and dimensions",
+  "Preview changes before applying",
+  "Recycle images to trash"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a map or visualization tool; it scans and manages image attachments.",
+ "extras": "Free to use with optional donations; runs locally with no account, network requests, or telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "attachments",
+ "problem": "Obsidian lacks built-in tools to detect duplicate images, find unreferenced attachments, or preview cleanup before deleting files.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "ae6cfab0cf9f2b4ce00637f266d7dcf4afc62fcd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Excalidraw drawings are scanned without modification, and their images are protected.",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Bases .base files are scanned only through a restricted static subset",
+   "plugin": "Bases",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Image organizer that finds duplicate and unreferenced images, inspects references, and recycles images with preview.",
+ "tags": [
+  "duplicate-detection",
+  "local-first",
+  "offline",
+  "png",
+  "webp",
+  "trash"
+ ],
+ "textHash": "19867e0dcce8753aee100e3513625863c46e2418"
+}

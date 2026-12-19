@@ -1,0 +1,77 @@
+{
+ "also": [
+  "tasks",
+  "utilities"
+ ],
+ "audience": [
+  "cyclists"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Fits part notes to slots on a clickable bike diagram",
+  "Counts part wear from ride distance and calendar time",
+  "Lists due and overdue service across all bikes",
+  "Tracks spare parts stock and which bikes need them",
+  "Checks part compatibility and runs a pre-ride checklist"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Reads the frontmatter of every note to find tagged bikes and parts; writes only to bike and part notes and the bike: field of rides. Tyre pressure suggestions use Frank Berto's 15% drop formula. Installable via BRAT until listed in the community directory.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "Obsidian notes cannot show which parts are fitted to a bike, how much wear they have built up, or when service is due.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "10e5f7c7eac5c176bd8212360d7b1fa635b97e38",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Rides — existing garmin-sync activity notes",
+   "plugin": "garmin-sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "with Brewin Planner, makes a task note through the Planner and marks it done",
+   "plugin": "Brewin Planner",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the same shape Brewin LAN uses for Network/Device and Network/VLAN",
+   "plugin": "Brewin LAN",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "garmin-sync",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Brewin Planner",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Bicycle workshop that fits part notes to a clickable bike diagram and tracks wear, service intervals and spare stock.",
+ "tags": [
+  "inventory",
+  "due-dates",
+  "scheduling",
+  "dashboard",
+  "reminders"
+ ],
+ "textHash": "379183e5a7e5acabf52b73d77bcfd85c388ab243"
+}

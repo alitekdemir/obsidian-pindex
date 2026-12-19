@@ -1,0 +1,72 @@
+{
+ "also": [
+  "automation"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Maintain canonical skill source in vault",
+  "Distribute complete local copies to agent runtimes",
+  "Detect existing local agent targets",
+  "Filter skills per destination",
+  "Snapshot and restore displaced skill trees"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "No cloud service, network requests, or telemetry; all reads and writes stay inside configured folders and machine-local state under ~/.skill-switchboard/.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to maintain a canonical skill source in a synced vault and push complete, managed copies to local agent runtimes.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "a4de78c89d9b8341eb2c97d0f0f0cf2bd06da17b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Built-in support covers Claude Code",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "preserving existing agents/openai.yaml for Codex",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Built-in support covers Claude Code, Codex, Cursor",
+   "plugin": "Cursor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Built-in support covers Claude Code, Codex, Cursor, Gemini CLI",
+   "plugin": "Gemini CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Skill-based distribution plugin that maintains a canonical skill source in an Obsidian vault and distributes complete local copies to agent runtimes.",
+ "tags": [
+  "agent-skills",
+  "ai-agents",
+  "claude-code",
+  "codex",
+  "cursor",
+  "gemini-cli",
+  "local-first"
+ ],
+ "textHash": "28ff326370566d3ec5997ef2205e216c34013e5b"
+}

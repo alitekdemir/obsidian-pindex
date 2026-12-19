@@ -1,0 +1,67 @@
+{
+ "also": [
+  "formatting",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Edit table cells",
+  "Resize table columns",
+  "Color table cells",
+  "Calculate column formulas",
+  "Sort table rows"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview",
+   "Math",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Encrypted columns lock with a master password; forgetting it makes the content unrecoverable.",
+ "intent": "improve",
+ "intentEvidence": "Enhance Markdown tables (on by default): turn off to go back to Obsidian's own tables.",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "tables",
+ "problem": "Obsidian's native Markdown tables cannot be edited cell-by-cell, colored, resized, or given column types and formulas while remaining plain Markdown files.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "ea4a7d302dd0cd03e5071075d1097a104e73eb0f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "exporting a note to an image with the Export Image plugin",
+   "plugin": "Export Image plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Items other plugins add to the right-click menu (such as adjustable-media's \"Wrap in a layout\")",
+   "plugin": "adjustable-media",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the same format as Meld Encrypt's inline encryption, so either can decrypt it",
+   "plugin": "Meld Encrypt",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Table editor that turns Markdown tables into Notion-style editable tables with cell editing, colors, formulas, and plain Markdown storage.",
+ "tags": [
+  "notion",
+  "feishu",
+  "excel",
+  "encryption"
+ ],
+ "textHash": "e0fe9d935b0926c0a5b21c2f67fc63bc53a39cd3"
+}

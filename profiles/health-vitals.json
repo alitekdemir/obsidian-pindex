@@ -1,0 +1,74 @@
+{
+ "also": [
+  "import",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import Apple Health exports",
+  "Stream-parse large Export.zip and Export.xml files",
+  "Show health metrics in dashboard charts and tables",
+  "Export value tables as Markdown or CSV",
+  "Write health properties to daily notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; stores health-cache.json in the plugin directory, makes no network calls, and links to separate documentation and troubleshooting pages.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Apple's Export.xml can reach several gigabytes with millions of records, and ordinary XML parsers load it all into memory and crash.",
+ "primary": "integrations",
+ "problem": "Apple Health exports are several gigabytes and cannot be parsed or explored inside Obsidian with ordinary tools.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "301029d07d7fcc969a498720ad01d9e3cb3500e7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "reads Apple Health exports",
+   "plugin": "Apple Health",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The note's folder and name come from the core Daily notes plugin.",
+   "plugin": "Daily notes",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Apple Health app on iPhone",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Daily notes",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Apple Health export importer that streams Export.zip/XML and shows daily aggregates in dashboard charts and tables.",
+ "tags": [
+  "fitness",
+  "dashboard",
+  "cli",
+  "daily-notes",
+  "xml",
+  "ios",
+  "privacy"
+ ],
+ "textHash": "439d4c4384f560c33acdf4e7f0bf5e4ce7f3638d"
+}

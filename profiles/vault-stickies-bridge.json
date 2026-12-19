@@ -1,0 +1,59 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Launch Vault Stickies app from Obsidian",
+  "Mark managed folder with badge",
+  "Open notes as stickies",
+  "Trigger Remotely Save sync",
+  "Detect Stickies folder via .stickies.json"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a sticky-notes editor; it only launches the external Vault Stickies app.",
+ "extras": "One plugin works on both desktop and mobile Obsidian; it does not use Node's fs or child_process.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian cannot launch the Vault Stickies app or identify which vault folder the app manages.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "44cf8c2d994728537c71cab5f8d573af957844b7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin then runs Remotely Save's sync command.",
+   "plugin": "Remotely Save",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Vault Stickies",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Bridge plugin that connects Obsidian to the Vault Stickies app, marks its managed folder, and opens notes as stickies.",
+ "tags": [
+  "android",
+  "windows",
+  "local-first",
+  "folder-structure",
+  "ribbon"
+ ],
+ "textHash": "cf7443d0779eeb5bd7fdefae00cccfefdb5ded94"
+}

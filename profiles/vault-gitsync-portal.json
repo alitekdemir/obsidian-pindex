@@ -1,0 +1,85 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vaults through GitHub",
+  "Reconcile file changes across devices",
+  "Preserve older file versions as conflict copies",
+  "Search note filenames and bodies",
+  "Deliver interactive quizzes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "Search",
+   "Outline"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Independent community project not affiliated with or endorsed by Obsidian; do not enable automatic sync in both this plugin and Obsidian Git simultaneously.",
+ "intent": "alternative",
+ "intentEvidence": "This repository is a fork of the original GitSync Portal plugin by Kai Liu",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian lacks native GitHub-based vault sync that works on mobile without system Git, plus a unified dashboard for search, favorites, history, and quizzes.",
+ "profiledAt": "2026-12-02",
+ "provider": "Nvidia",
+ "readmeHash": "48998bd4685fc15c07cd9e40cdfda014bcc7a9d5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This repository is a fork of the original GitSync Portal plugin by Kai Liu",
+   "plugin": "GitSync Portal",
+   "type": "fork"
+  },
+  {
+   "evidence": "originated from MorganTian886/Obsidian_Viewer",
+   "plugin": "MorganTian886/Obsidian_Viewer",
+   "type": "inspired"
+  },
+  {
+   "evidence": "If Obsidian Git is installed in the same vault, enable automatic sync in only one of the two plugins",
+   "plugin": "Obsidian Git",
+   "type": "alternative"
+  },
+  {
+   "evidence": "syncs your vault through GitHub",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "GitHub fine-grained personal access token",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "GitHub sync plugin that pairs vault synchronization with a multilingual dashboard for search, favorites, history, and quizzes.",
+ "tags": [
+  "github",
+  "two-way-sync",
+  "secret-storage",
+  "conflict-resolution",
+  "quizzes",
+  "multilingual",
+  "dashboard"
+ ],
+ "textHash": "1c5138114f4adfc528118b11e82db2e5aaec4675"
+}

@@ -1,0 +1,84 @@
+{
+ "also": [
+  "science"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Download NMR spectra archives from Gmail",
+  "Unpack archives by spectrometer frequency",
+  "Open spectra in MestReNova or Bruker TopSpin",
+  "Verify Gmail sender authentication"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; written for the Chemistry Lab Notebook vault, with a step-by-step guide in NMR Downloader guide.md in the vault root.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Written for Chemistry Lab Notebook for Obsidian, a vault for organic-chemistry lab notebooks.",
+ "primary": "integrations",
+ "problem": "NMR spectra archives arriving by email must be downloaded, unpacked into frequency folders, and opened manually in MestReNova or TopSpin.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "e0cb75cd5450c8b1a9542fd6a1dd09b323c86bcd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Mail is read through the Gmail API with Google sign-in",
+   "plugin": "Gmail",
+   "type": "integrates"
+  },
+  {
+   "evidence": "opens the spectrum in MestReNova or Bruker TopSpin",
+   "plugin": "MestReNova",
+   "type": "integrates"
+  },
+  {
+   "evidence": "opens the spectrum in MestReNova or Bruker TopSpin",
+   "plugin": "Bruker TopSpin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account with Gmail",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Google Cloud project with OAuth client (credentials.json)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "MestReNova",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Bruker TopSpin",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Gmail downloader that unpacks NMR spectra archives by frequency and opens them in MestReNova or Bruker TopSpin.",
+ "tags": [
+  "chemistry",
+  "email",
+  "oauth",
+  "zip"
+ ],
+ "textHash": "ec7d40de8b7546a3172206a466b9a32cdd579387"
+}

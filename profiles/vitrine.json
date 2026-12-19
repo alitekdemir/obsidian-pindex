@@ -1,0 +1,70 @@
+{
+ "also": [
+  "theming"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Apply glass presets",
+  "Add translucent Windows window",
+  "Blur and refract floating panels",
+  "Style glass headings",
+  "Copy diagnostics report"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Themes and CSS snippets"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; the translucent window needs Windows 11 22H2 or later with transparency effects on, only Obsidian 1.15.0 has been tested, and it should not run alongside Pseudo Mica or Translucent BG.",
+ "intent": "improve",
+ "intentEvidence": "Presets, a translucent window and refracting glass panels for the Vitrine theme in Obsidian.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "appearance",
+ "problem": "Obsidian's solid window and floating panels offer no translucent glass look with adjustable blur and refraction.",
+ "profiledAt": "2026-12-12",
+ "provider": "Meta",
+ "readmeHash": "8168aa06676beede9bd041304fa28a01aff3882a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin needs the Vitrine theme, which draws the glass.",
+   "plugin": "Vitrine theme",
+   "type": "extends"
+  },
+  {
+   "evidence": "Setting the window material through Electron follows the approach of Pseudo Mica.",
+   "plugin": "Pseudo Mica",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Vitrine theme",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Windows 11 22H2",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Glass appearance plugin for the Vitrine theme that adds presets, panel blur and refraction, and a translucent Windows window.",
+ "tags": [
+  "windows",
+  "dark-mode",
+  "macos",
+  "linux"
+ ],
+ "textHash": "0f6980e5b9a64ce0331fad05a04f6477560553cf"
+}

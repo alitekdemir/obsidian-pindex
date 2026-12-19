@@ -1,0 +1,57 @@
+{
+ "also": [
+  "status-bar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read Claude OAuth token from local file or macOS keychain",
+  "Poll Claude usage and profile endpoints",
+  "Render usage rings and reset times in the status bar",
+  "Apply warning and critical colour thresholds",
+  "Back off and hold after repeated fetch failures"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Uses an undocumented Anthropic OAuth endpoint that may break without notice; desktop only; fails closed on errors instead of retrying aggressively.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in view of Claude subscription quota, so users must check their usage outside the app.",
+ "profiledAt": "2026-12-08",
+ "provider": "Nvidia",
+ "readmeHash": "f826fb5622f0aefa746a4f00bdb1e9f8bdd93e02",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "reads the OAuth token from the Claude Code credentials file",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Status bar widget that reads Claude Code credentials and displays Claude subscription usage windows, percentages, and time until reset.",
+ "tags": [
+  "oauth",
+  "privacy",
+  "local-first"
+ ],
+ "textHash": "c5f3e1a898122aa386e18045f8b5b7a7b5e82a29"
+}

@@ -1,0 +1,117 @@
+{
+ "also": [
+  "export",
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "display RSS and YouTube articles as cards in columns",
+  "save articles as Markdown notes in the vault",
+  "show related vault notes beside each article",
+  "export and import subscriptions as JSON, CSV, or OPML",
+  "translate articles using DeepL, Google, or AI gateways"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Command palette",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Not yet in Obsidian's community plugin directory; install manually from a release. Web viewer translation and Claude Code/Codex AI features are desktop only. X feed checks may incur developer account costs (about $0.005 per post in 2026). CSV exports can be read as formulas by spreadsheet apps; JSON or OPML is recommended for backup.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to read RSS and YouTube feeds as cards, save articles as linked notes, and surface related vault notes beside them.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "033c65555d855204e1bf8be9ad35d93c06841b99",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The keys are the ones Feedly and Inoreader use",
+   "plugin": "Feedly",
+   "type": "inspired"
+  },
+  {
+   "evidence": "The keys are the ones Feedly and Inoreader use",
+   "plugin": "Inoreader",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Works with Claude Code or Codex on desktop",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Works with Claude Code or Codex on desktop",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Use DeepL or Google Cloud Translation with your own API key",
+   "plugin": "DeepL",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Use DeepL or Google Cloud Translation with your own API key",
+   "plugin": "Google Cloud Translation",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Feedian sends the site's address to Google News and Bing News",
+   "plugin": "Google News",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Feedian sends the site's address to Google News and Bing News",
+   "plugin": "Bing News",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "X developer app keys",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "DeepL or Google Cloud Translation API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code or Codex",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API gateway key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Feed reader that displays RSS and YouTube articles as cards in columns, saves them as Markdown notes, and surfaces related vault notes.",
+ "tags": [
+  "youtube",
+  "opml",
+  "deepl",
+  "google-translate",
+  "claude-code",
+  "codex",
+  "translation",
+  "web-search"
+ ],
+ "textHash": "2482e1741c072117b10759dae08c5b9a760078a3"
+}

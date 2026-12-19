@@ -1,0 +1,111 @@
+{
+ "also": [
+  "automation",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "chat with vault notes using multiple LLM providers",
+  "search vault semantically with local RAG",
+  "automate multi-step tasks with visual workflows",
+  "read, write, and edit notes through AI function calling",
+  "connect AI models to Discord and Kakeratta"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Slash commands"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Mobile support is experimental; Discord, Dashboard Hub, and Discussion Hub features require separate companion plugins; encrypted chat history and workflow logs are unrecoverable if the password is forgotten.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no native AI chat, semantic vault search, or visual workflow automation connecting notes to multiple LLM providers.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "bb71698542b992025e0b06b38476d92003e23125",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "LLM Hub supplies Dashboard Hub with its configured AI models, Chat handoff",
+   "plugin": "Dashboard Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "LLM Hub supplies Discussion Hub with its configured API, CLI, and local text models",
+   "plugin": "Discussion Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "LLM Connect Hub connects to Discord and Kakeratta, using the models, RAG, skills, and Vault tools exposed by LLM Hub",
+   "plugin": "LLM Connect Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install speech-popup and a microphone button appears above the send button",
+   "plugin": "speech-popup",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Based on kepano/obsidian-skills",
+   "plugin": "kepano/obsidian-skills",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "LLM provider API key (Gemini, OpenAI, Anthropic, OpenRouter, Grok, etc.)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Discord (for Discord bot integration)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "CLI tool (Antigravity, Claude Code, or Codex CLI)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Local LLM server (Ollama, LM Studio, vLLM, AnythingLLM, or OpenCode)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "MCP server",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "speech-popup (for voice conversation)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "AI assistant plugin that chats with notes, runs semantic vault search (RAG), and automates tasks with visual workflows across multiple LLM providers.",
+ "tags": [
+  "gemini",
+  "openai",
+  "anthropic",
+  "openrouter",
+  "ollama",
+  "rag",
+  "semantic-search",
+  "mcp"
+ ],
+ "textHash": "793010ce5956b0eed809986c37f24cb427e819ab"
+}

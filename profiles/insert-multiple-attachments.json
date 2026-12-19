@@ -1,0 +1,92 @@
+{
+ "also": [
+  "images"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert multiple attachments in one run",
+  "Insert multiple images with an image-only picker",
+  "Format link prefix, delimiter, and suffix",
+  "Expose command via palette, ribbon, and context menu",
+  "Save files to the vault attachment folder"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Beta releases install via BRAT; debug messages are hidden by default.",
+ "intent": "improve",
+ "intentEvidence": "This plugin adds a command that opens a multi-select picker instead",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "attachments",
+ "problem": "Obsidian's built-in Insert attachment command accepts only one file per dialog, so attaching several files requires repeated runs.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "9afd3db8c71ffd4af7e5e015c385a62a31efe183",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin adds a command that opens a multi-select picker instead",
+   "plugin": "Obsidian",
+   "type": "extends"
+  },
+  {
+   "evidence": "Ensure you have the BRAT plugin installed and enabled.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Same batch-insert goal; configurable link prefix, delimiter and suffix",
+   "plugin": "Add Attachment",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal of importing many files at once; inserts at the cursor rather than appending or creating notes",
+   "plugin": "Bulk Image to File Importer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Covers part of it: inserts the picked files at the cursor as plain embeds, not into a gallery block",
+   "plugin": "Media Viewer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Narrower than it: only batch attachment insertion; adds configurable text around the links",
+   "plugin": "Mobile UX",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Broader than it: any file type, not only images; follows link-format settings",
+   "plugin": "Simple Image Inserter",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Batch attachment inserter that opens a multi-select picker and embeds each chosen file at the cursor in one run.",
+ "tags": [
+  "multi-select",
+  "batch-processing",
+  "embeds",
+  "command-palette",
+  "context-menu",
+  "cursor"
+ ],
+ "textHash": "4de48f3f878d9a4c3681b7e1869108c2cf0e101e"
+}

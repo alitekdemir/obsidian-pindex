@@ -1,0 +1,86 @@
+{
+ "also": [
+  "video",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Play local and online videos in a pane",
+  "Convert links into timestamped notes",
+  "Transcribe audio with local Whisper",
+  "OCR video frames and scanned PDFs",
+  "Generate AI notes and Canvases"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a video editor; it only plays media and converts links into Obsidian notes.",
+ "extras": "Desktop only; basic playback and link-to-note need no installs, while Whisper, OCR, and AI require optional local tools or an API key.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no native desktop video player pane or built-in workflow to convert video and web links into timestamped notes.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "f50aafe3078c6312bb9cdcc1a27ebdc43ca1cd70",
+ "readmeSource": "README.en.md",
+ "relations": [
+  {
+   "evidence": "AI notes via any OpenAI-compatible API (or a local Magpie gateway)",
+   "plugin": "Magpie",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Local Whisper transcription (no subtitles needed): faster-whisper (GPU + large-v3 supported)",
+   "plugin": "faster-whisper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Built-in PDF reader: pdf.js inside the plugin, select text and copy",
+   "plugin": "pdf.js",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python 3.11+",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "faster-whisper",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "rapidocr",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Native video player that converts Bilibili, Douyin, web links, and local media into timestamped Obsidian notes with AI, OCR, and Canvas output.",
+ "tags": [
+  "bilibili",
+  "douyin",
+  "wechat",
+  "whisper"
+ ],
+ "textHash": "bc7f4144c204f64ca7e13f0bffe91a811516a783"
+}

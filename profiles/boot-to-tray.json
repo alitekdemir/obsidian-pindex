@@ -1,0 +1,63 @@
+{
+ "also": [
+  "hotkeys"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Start Obsidian in tray at Windows sign-in",
+  "Hide window to tray on close",
+  "Toggle window visibility with global hotkey",
+  "Show or hide window from tray icon",
+  "Restart Self-hosted LiveSync when disconnected"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Windows only; on macOS and Linux the plugin does nothing, and the window may flash for about half a second at sign-in before it is hidden.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Obsidian on Windows quits when its window is closed, stopping background work and leaving no way to keep it hidden in the tray.",
+ "profiledAt": "2026-12-09",
+ "provider": "Google",
+ "readmeHash": "245f1f17d6a5ccfca0cebd6005fff15959d92ca5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the plugin asks LiveSync to start its live sync again",
+   "plugin": "Self-hosted LiveSync",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Windows 10 and 11",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Self-hosted LiveSync",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Windows tray plugin that starts Obsidian in the tray, hides on close, and toggles visibility with a global hotkey.",
+ "tags": [
+  "windows",
+  "system-tray",
+  "self-hosted",
+  "multilingual"
+ ],
+ "textHash": "2416eaa066f07bfe49614241a28dff3fa3f71b3c"
+}

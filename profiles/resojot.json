@@ -1,0 +1,82 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Record audio inside Obsidian",
+  "Transcribe recordings automatically",
+  "Polish transcripts into readable notes",
+  "Extract todos from transcripts",
+  "Generate Mermaid diagrams from transcripts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium, closed-source plugin with license-gated features; cloud service costs are not included, the CLI is a testing feature, and local transcription on phones is experimental.",
+ "intent": "improve",
+ "intentEvidence": "Record right inside Obsidian: start with one click from the Workbench, use shortcuts and commands on desktop",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian lacks a built-in workflow to record speech, transcribe it, and organize the result as searchable notes.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "1f0197ccb04a63239065d7156a43be43c3757112",
+ "readmeSource": "README-en.md",
+ "relations": [
+  {
+   "evidence": "Write recordings into the current day's note already created by Daily Notes, Periodic Notes, Journals, or similar tools.",
+   "plugin": "Daily Notes",
+   "type": "extends"
+  },
+  {
+   "evidence": "Enter one SiliconFlow API key and Resojot configures and validates both transcription and polish",
+   "plugin": "SiliconFlow",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Requires yt-dlp on the machine (ffmpeg optional); Resojot only detects and calls it and does not install or update it.",
+   "plugin": "yt-dlp",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Transcription or polish service API key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Resojot license key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "yt-dlp",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Voice recording plugin that transcribes and organizes audio into searchable Markdown notes with AI polish and todos.",
+ "tags": [
+  "transcription",
+  "speech-to-text",
+  "voice-memos",
+  "speaker-diarization",
+  "bilibili",
+  "yt-dlp"
+ ],
+ "textHash": "bc71b757458b80cc57c1d0ed5ac81e540ebb1007"
+}

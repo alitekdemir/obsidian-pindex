@@ -1,0 +1,72 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "sync vault files with GitHub repository",
+  "transfer only changed files",
+  "preserve conflicted notes as separate files",
+  "run on desktop and mobile without git binary",
+  "skip workspace settings and large files"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "MIT license; no telemetry, ads, or payments; the token is stored only in each device's plugin data.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian lacks a built-in way to sync vault files across desktop and mobile through GitHub while keeping both sides of conflicting edits.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "bfc50bd1e6afd2cb86990550ab99ccbdef245003",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Syncs an Obsidian vault with a private GitHub repository, transferring only the files that changed.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GitHub",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "fine-grained personal access token",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Vault sync tool that mirrors an Obsidian vault to a private GitHub repository, syncing only changed files and keeping conflicted notes as separate files.",
+ "tags": [
+  "github",
+  "api-key",
+  "conflict-resolution",
+  "two-way-sync",
+  "ios",
+  "android"
+ ],
+ "textHash": "c20fac65d0b4df1b661639d1da289a1ffdd6da8c"
+}

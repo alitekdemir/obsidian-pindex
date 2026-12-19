@@ -1,0 +1,84 @@
+{
+ "also": [
+  "pdf",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Transcribe embedded images to Markdown",
+  "Transcribe PDF pages to Markdown",
+  "Describe text-sparse images with tags",
+  "Refine transcripts using feedback rounds",
+  "Stream transcription results into sidebar"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Runs fully offline via a local OpenAI-compatible vision server; API keys are stored in Obsidian's keychain, pdf.js is bundled, HEIC/HEIF images are skipped, and full documentation is maintained elsewhere.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ocr",
+ "problem": "Embedded images and PDFs in a note contain text that is not editable or searchable as Markdown.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "48600a62416d48d8db537c4d31463909524e1d20",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Image to Markdown was split out of vault-rag 0.2.0 on 2026-06-21 because image transcription is not RAG",
+   "plugin": "vault-rag",
+   "type": "fork"
+  },
+  {
+   "evidence": "If the LLM Endpoint Manager plugin is installed, the endpoints (and their keys) come from it instead",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "An OpenAI-compatible local server running a vision-capable model (e.g. LM Studio)",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible local vision server",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Vision endpoint API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Local vision LLM tool that transcribes embedded images and PDFs in a note to Markdown notes, streaming results into a sidebar.",
+ "tags": [
+  "vision-models",
+  "local-llm",
+  "offline",
+  "openai-compatible",
+  "lm-studio",
+  "transcription"
+ ],
+ "textHash": "0f65c0fd42890bea94158097d501080bee018ef3"
+}

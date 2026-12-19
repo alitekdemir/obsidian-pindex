@@ -1,0 +1,119 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run coding agents like Claude Code and Codex from a sidebar",
+  "Stream agent responses rendered with Obsidian's Markdown engine, showing tool calls with diffs",
+  "Attach notes, selections, files, folders, and images as agent context with @ mentions",
+  "Run several conversations side by side in tabs with session history, resume, and export to Markdown",
+  "Queue messages during turns, approve or deny permission requests, and show usage limits"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an AI chat plugin; it launches external coding agent CLIs (ACP over stdio) as local child processes and never bundles or runs an agent itself.",
+ "extras": "Desktop Obsidian 1.8.7 or newer only; mobile is not supported because the plugin launches local processes. Agents can read or write files and run commands outside the vault according to their permission mode; bypass modes require confirmation. Conversations and attachments are stored under <configDir>/plugins/agenthub/sessions/ and may be picked up by vault sync or Git; per-agent environment variables are stored as plain text in settings.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to run coding agents with your notes as context from inside the app.",
+ "profiledAt": "2026-12-19",
+ "provider": "PrimeIntellect",
+ "readmeHash": "2a812fb002bb14a8d62a0eb00b50abf36a3ac300",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sign in with claude (/login).",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Run codex login.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install the Antigravity CLI and run agy login once.",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Run copilot login.",
+   "plugin": "GitHub Copilot",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Run grok login.",
+   "plugin": "Grok",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google replaced Gemini CLI with Antigravity CLI",
+   "plugin": "Gemini CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Run opencode auth login.",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Use BRAT to try beta versions before they reach the community directory.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "coding agent CLIs (Claude Code, Codex, Antigravity, GitHub Copilot, Grok, Gemini CLI, OpenCode) installed and authenticated",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js including npx for the Claude Code and Codex ACP adapters",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "account with each agent's provider, signed in through the agent's own CLI",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "agent provider subscription or API usage depending on the provider",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Gemini API key for the legacy Gemini CLI agent",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Sidebar plugin for running coding agents like Claude Code and Codex with your notes as context.",
+ "tags": [
+  "claude-code",
+  "codex",
+  "antigravity",
+  "opencode",
+  "gemini",
+  "grok",
+  "ai-agents",
+  "agent-skills"
+ ],
+ "textHash": "d5ac4b70fc8da91d935740f61d7ad00e01fd4fb8"
+}

@@ -1,0 +1,71 @@
+{
+ "also": [
+  "editing",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open .docx, .xlsx, .pptx and PDF files from the vault",
+  "Edit documents in MR Office's editors",
+  "Save edits back to the vault file automatically",
+  "Start the desktop app in the background on demand",
+  "Write exports and printed PDFs next to the source file"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Obsidian 1.11.4 or newer). Editing needs either the MR Office desktop app running locally or a free MR Office account; the \"Local only: never upload\" setting restricts files to the desktop app. The plugin is free, but some MR Office features may need a paid plan. On Linux the desktop app cannot open files for Obsidian yet.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "formats",
+ "problem": "Obsidian cannot open or edit Office documents or PDFs, so they have to be edited in another app and copied back into the vault.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "adfec1cc6f59c1fe9563177b3e6b0435cc6111fb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "when MR Office's desktop app is running, the file opens through it",
+   "plugin": "MR Office desktop app",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "MR Office desktop app",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "MR Office account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "MR Office paid plan",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Opens and edits Word, Excel, PowerPoint and PDF files in the vault with MR Office's editors and saves changes back to the file.",
+ "tags": [
+  "docx",
+  "pptx",
+  "excel",
+  "spreadsheet"
+ ],
+ "textHash": "ebee50f008346d0a896368f906baaab7c048cfbf"
+}

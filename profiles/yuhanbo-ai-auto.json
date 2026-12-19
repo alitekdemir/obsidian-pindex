@@ -1,0 +1,85 @@
+{
+ "also": [
+  "automation",
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate text into a note at the cursor",
+  "Generate and save images to a vault folder",
+  "Insert or replace a selected passage with AI output",
+  "Retrieve matching notes from an indexed collection as context",
+  "Run scheduled generation with SMTP notifications"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Scheduled generation, task email and background index updates need a paid activation code verified offline with Ed25519; manual generation and manual indexing work without it. An optional local HTTP API listens on 127.0.0.1:27123 when a token is set. API keys, SMTP passwords, tokens and activation codes are stored in the vault's plugin data.json. Full source is kept in a private repository.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to generate AI text or images into a note, use vault notes as retrieval context, or run AI tasks on a schedule.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "51c29ab97931bc9e6ff84058e8cd53ef6ef08ceb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Configure its provider credentials or sign in to Codex CLI or OpenCode CLI on your computer.",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "sign in to Codex CLI or OpenCode CLI on your computer",
+   "plugin": "OpenCode CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Codex CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenCode CLI",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Activation code for scheduled generation, SMTP notifications and automatic indexing",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Generates AI text and images into notes, pulls matching notes from an indexed collection as context, and runs scheduled AI workflows.",
+ "tags": [
+  "llm",
+  "rag",
+  "semantic-search",
+  "image-generation",
+  "prompts",
+  "scheduling",
+  "openrouter",
+  "ollama"
+ ],
+ "textHash": "0cf1e473b89051ff7f48109b22519b26fef0bde6"
+}

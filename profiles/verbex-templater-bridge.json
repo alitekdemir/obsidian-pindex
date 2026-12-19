@@ -1,0 +1,68 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "guides Verbex on Templater templates and tp.* syntax",
+  "reports Verbex host and Templater status",
+  "provides Skill-only access to agentinterop"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a template runner; it only provides a read-only guide to Templater syntax for the Verbex agent.",
+ "extras": "Skill-only provider with no commands, editor features, or network access.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "The Verbex AI agent has no built-in reference for Templater template syntax and tp.* functions inside Obsidian.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "5b79ec2ddf995b38ea268ef328c1fc242a735489",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Verbex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Templater (templater-obsidian) enabled. The Skill declares it as required",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Verbex",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "A Skill-only bridge that gives the Verbex AI agent a guide to Templater templates and tp.* syntax while running no templates or tools.",
+ "tags": [
+  "ai-agents",
+  "llm",
+  "read-only",
+  "offline",
+  "english",
+  "korean"
+ ],
+ "textHash": "7262788af22e747a14190ddfa63507f1752cc9b0"
+}

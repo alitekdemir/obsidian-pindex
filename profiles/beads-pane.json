@@ -1,0 +1,79 @@
+{
+ "also": [
+  "tasks",
+  "project-management"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Render a live tabbed Beads issue pane",
+  "Edit issues inline in an editor tab",
+  "Filter issues by assignee, type, and labels",
+  "Embed live beads query blocks in notes",
+  "Show dependency lineage graph and status-bar count"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; live updates depend on bd 1.3.0's events journal, which is off by default and workspace-wide.",
+ "intent": "new",
+ "intentEvidence": "No Obsidian + Beads plugin existed before this one",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "No Obsidian + Beads plugin existed before this one, so it fills a genuine gap for anyone who tracks work in bd and lives in Obsidian.",
+ "primary": "integrations",
+ "problem": "Obsidian users who track work in the Beads (bd) issue tracker lack a native way to view, filter, edit, and embed bd issues inside Obsidian.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "c32d9a98a71fd2e65721e10a92528fbe940bf254",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Beads — bd --help, bd list --json, bd show --json, bd close.",
+   "plugin": "Beads",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Taitava/obsidian-shellcommands — the canonical desktop-only child_process pattern.",
+   "plugin": "Taitava/obsidian-shellcommands",
+   "type": "inspired"
+  },
+  {
+   "evidence": "High-star pane/view plugins (Kanban, Tasks, Dataview) for ItemView and workspace-leaf conventions.",
+   "plugin": "Kanban",
+   "type": "inspired"
+  },
+  {
+   "evidence": "High-star pane/view plugins (Kanban, Tasks, Dataview) for ItemView and workspace-leaf conventions.",
+   "plugin": "Tasks",
+   "type": "inspired"
+  },
+  {
+   "evidence": "High-star pane/view plugins (Kanban, Tasks, Dataview) for ItemView and workspace-leaf conventions.",
+   "plugin": "Dataview",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Beads (bd) CLI",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Desktop-only Obsidian plugin that renders a live Beads (bd) issue pane, edits issues inline, and embeds live query lists in notes.",
+ "tags": [
+  "issue-tracking",
+  "cli"
+ ],
+ "textHash": "410fd12b440501477af6f8eaaa6a05a2b37de37c"
+}

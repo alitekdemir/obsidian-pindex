@@ -1,0 +1,96 @@
+{
+ "also": [
+  "ai",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate images from prompts",
+  "Edit images from reference images",
+  "Upscale images with ComfyUI workflows",
+  "Save images as vault attachments",
+  "Reuse past generation recipes from history"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Built-in models require multi-gigabyte downloads stored outside the vault and a WebGPU-capable GPU; the plugin exposes an API and CLI commands and collects no telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "images",
+ "problem": "Obsidian has no local way to generate images from prompts without sending prompts and images to cloud services.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "40e64990ce620ce12bf4890071130d89dfed3d80",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Install Draw Things from the Mac App Store.",
+   "plugin": "Draw Things",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AUTOMATIC1111 (stable-diffusion-webui): Launch it with the --api flag",
+   "plugin": "AUTOMATIC1111",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Forge (stable-diffusion-webui-forge): Same A1111-compatible API — launch with --api, same default address.",
+   "plugin": "Forge",
+   "type": "integrates"
+  },
+  {
+   "evidence": "SD.Next: Same A1111-compatible API family — check its docs for the equivalent launch flag",
+   "plugin": "SD.Next",
+   "type": "integrates"
+  },
+  {
+   "evidence": "point it at your own running ComfyUI server and a vault folder of workflows you exported in the API format.",
+   "plugin": "ComfyUI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Runs entirely on-device through Apple's Image Playground via a Shortcut you install once",
+   "plugin": "Image Playground",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "A1111-compatible local image server",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "ComfyUI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Generate Image (Obsidian) Shortcut",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Local image generator that creates images in Obsidian on-device via built-in GPU models, a local server, ComfyUI, or Apple Image Playground.",
+ "tags": [
+  "image-generation",
+  "local-first",
+  "local-server",
+  "privacy",
+  "hugging-face",
+  "apple-shortcuts"
+ ],
+ "textHash": "e3a7fa6d6f55b0c644885b1d1998d268903f8d87"
+}

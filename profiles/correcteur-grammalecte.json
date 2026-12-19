@@ -1,0 +1,66 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Underline French grammar and spelling mistakes in the editor, blue for grammar and red for spelling",
+  "Click an underline to read Grammalecte's explanation, apply suggestions, ignore a rule, or add a word to the personal dictionary",
+  "Check on demand or as you type via a local server, a remote server, or a bundled offline engine that runs on mobile",
+  "Fix whole families of mistakes at once, such as typographic apostrophes and no-break spaces, in a single undo step",
+  "List every issue of the current note in a sidebar panel with filters, bulk fixes, and a status-bar count"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Spellcheck"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Not in the community catalogue: install by copying main.js, manifest.json and styles.css into <vault>/.obsidian/plugins/correcteur-grammalecte/. French documentation in README.fr.md and docs/. The bundled engine downloads the official Grammalecte browser extension from addons.mozilla.org.",
+ "intent": "alternative",
+ "intentEvidence": "This plugin started as a fork of grammalecte-obsidian by unurled, who wrote the original plugin, including its three backends.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Obsidian's spellcheck doesn't check French grammar, and Grammalecte's checking has to be wired in by hand.",
+ "profiledAt": "2026-12-19",
+ "provider": "PrimeIntellect",
+ "readmeHash": "76d5447b48efe6457f8d228fbfbe00a2451ea139",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin started as a fork of grammalecte-obsidian by unurled, who wrote the original plugin, including its three backends.",
+   "plugin": "grammalecte-obsidian by unurled",
+   "type": "fork"
+  },
+  {
+   "evidence": "This plugin only drives it: the engine is downloaded from the official releases and is not redistributed here.",
+   "plugin": "Grammalecte",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Grammalecte server (grammalecte-server.py)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "French grammar and spell checker powered by Grammalecte: mistakes underlined in the editor, clickable corrections, bulk fixes, three backends.",
+ "tags": [
+  "spellcheck",
+  "proofreading",
+  "dictionary",
+  "offline",
+  "privacy"
+ ],
+ "textHash": "16b144c059df9b5b1c095cca18705a36732d4a55"
+}

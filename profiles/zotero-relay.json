@@ -1,0 +1,74 @@
+{
+ "also": [
+  "import",
+  "research"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Import Zotero items as literature notes",
+  "Update existing notes from Zotero",
+  "Render Zotero Integration templates",
+  "Keep hand-written persist blocks on re-import",
+  "Insert citations and bibliographies"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a two-way sync: it only reads from Zotero and never writes to your library.",
+ "extras": "Desktop needs Zotero 7+ with local API access enabled; mobile or Zotero-closed use needs a read-only zotero.org key, which is stored in the plugin's data.json inside the vault. v1 omits inline citation autocomplete, image and ink annotation extraction, live sync, writing back to Zotero and Pandoc export.",
+ "intent": "improve",
+ "intentEvidence": "Zotero Relay runs your existing Zotero Integration templates, and your own writing survives every re-import.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Getting Zotero literature notes into Obsidian on mobile, and re-importing them later without losing text written by hand.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "1caecfbfd3ac49fd7d2f9606c3f62ff3072182f1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Zotero Relay runs your existing Zotero Integration templates",
+   "plugin": "Zotero Integration",
+   "type": "extends"
+  },
+  {
+   "evidence": "On desktop it reads Zotero on your computer through Zotero's local API.",
+   "plugin": "Zotero",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero 7 or later",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Zotero web API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Imports Zotero items as literature notes on desktop and mobile, running Zotero Integration templates and keeping text you wrote on re-import.",
+ "tags": [
+  "zotero",
+  "citations",
+  "literature-notes",
+  "annotations",
+  "bibtex"
+ ],
+ "textHash": "7792f6a17c20dba933689c80278accdd6c173f23"
+}

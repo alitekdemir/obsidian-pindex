@@ -1,0 +1,79 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync biometrics from Google Health",
+  "Import health JSON from watched folder",
+  "Render health dashboard charts and KPI cards",
+  "Log workouts and nutrition to Google Health",
+  "Calculate custom metrics from daily note data"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a direct Android Health Connect SDK plugin; it syncs via the Google Health v4 Cloud REST API and watched-folder JSON imports.",
+ "extras": "Free MIT plugin with no telemetry; direct Android Health Connect SDK access is a planned Tier 2 companion APK, and auto-sync should run on only one device when the vault is synced across devices.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian daily notes have no built-in way to import sleep, HRV, workout and nutrition data from health services or display it as charts.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "165bf1b42e8959b567c112f45372d04756cea9ef",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connects directly to the Google Health v4 REST API (health.googleapis.com) using your own free, personal Google OAuth 2.0 client",
+   "plugin": "Google Health",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Sync biometrics automatically from Google Health, Fitbit, and Apple Health",
+   "plugin": "Fitbit",
+   "type": "integrates"
+  },
+  {
+   "evidence": "letting the free Google Fit / Google Health iOS app sync Apple Health to Google Health",
+   "plugin": "Apple Health",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google Account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google OAuth client ID and secret",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Health dashboard plugin that syncs sleep, HRV, workouts and nutrition from Google Health, Fitbit and Apple Health into daily notes and charts them.",
+ "tags": [
+  "fitness",
+  "nutrition",
+  "daily-notes",
+  "dashboard",
+  "oauth",
+  "rest-api",
+  "local-first",
+  "privacy"
+ ],
+ "textHash": "843076aeb51aa4ca42f97dbe6711e346e205bce7"
+}

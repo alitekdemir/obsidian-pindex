@@ -1,0 +1,55 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render local HTML files in Obsidian tabs",
+  "Annotate HTML text with highlights, strikethroughs, and comments",
+  "Sync reading position across devices",
+  "Preview local images and drag them into Markdown",
+  "Approve JavaScript per page version"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a web browser; it only opens local HTML files stored inside the vault.",
+ "extras": "State files contain vault paths and reading activity; keep them private. Desktop requires a writable plugin directory. Mobile requires per-version JavaScript approval, and older devices cannot read new state.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "html",
+ "problem": "Obsidian cannot open local HTML files inside vault tabs with persistent annotations and synced reading positions.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "db47cb1c2eceb0aeb36e600f7aabdce6945e01c1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "imports existing data.json and Syncthing conflict copies",
+   "plugin": "Syncthing",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Local HTML viewer that renders .html/.htm files inside Obsidian tabs with annotations, reading position sync, and image previews on desktop and mobile.",
+ "tags": [
+  "local-first",
+  "annotations",
+  "image-viewer",
+  "drag-and-drop",
+  "reading-progress"
+ ],
+ "textHash": "82bf6ea489ac683beaabda3a6981f50f5f48dd30"
+}

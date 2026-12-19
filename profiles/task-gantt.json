@@ -1,0 +1,89 @@
+{
+ "also": [
+  "tasks",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show a folder's notes as a Gantt table and timeline",
+  "Reschedule tasks by dragging bars or editing cells",
+  "Link dependencies and mark milestones",
+  "Switch between Gantt, table and Kanban views with per-view settings",
+  "Export boards to PNG, PDF or CSV"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Gantt-only tool: the same folder can also be shown as a spreadsheet-like table or a Kanban board.",
+ "extras": "Optional network use only for webhook reminders and Google Calendar sync; Google Calendar sync is desktop-only because the OAuth loopback needs a desktop. No CSV import. Auto-scheduling (critical path), sub-day time granularity and cross-folder aggregation are listed as not implemented.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "Obsidian has no built-in way to schedule notes on a timeline, link task dependencies, or track task status across a project folder.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "2ecc381ed9cdb17dca740787f848118a21beb91f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "shown as tabs above the toolbar, like Wrike's views",
+   "plugin": "Wrike",
+   "type": "inspired"
+  },
+  {
+   "evidence": null,
+   "plugin": "ClickUp",
+   "type": "inspired"
+  },
+  {
+   "evidence": null,
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Slack",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Cloud OAuth client ID and secret",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Discord, Slack or Microsoft Teams incoming webhook",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Folder-based project board that shows each note as a task on a Gantt timeline, a table or a Kanban board, with several saved views per board.",
+ "tags": [
+  "gantt",
+  "kanban",
+  "drag-and-drop",
+  "milestones",
+  "google-calendar",
+  "webhook"
+ ],
+ "textHash": "cfcc399af287dd9b1e739540ebe8aa79ab118184"
+}

@@ -1,0 +1,74 @@
+{
+ "also": [
+  "bases",
+  "integrations"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "install SRD 5.2.1 rules notes",
+  "browse SRD catalogs in Bases views",
+  "build characters from rules notes",
+  "import characters from D&D Beyond",
+  "roll characters in Atlas VTT scenes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only and requires Obsidian 1.11.4 or later; SRD notes are bundled in the plugin, nothing is downloaded, and edited notes are preserved on reinstall; text is not a word-for-word SRD copy; unofficial, not endorsed by Wizards of the Coast, Atlas VTT or Atlas Online.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Obsidian vaults have no built-in SRD 5.2.1 rules notes, catalogs, or character builder for fifth edition play.",
+ "profiledAt": "2026-12-10",
+ "provider": "Meta",
+ "readmeHash": "55c599170985aa3f6a08fa278871473c541c86dc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Rolls go through the Atlas VTT plugin when it is installed.",
+   "plugin": "Atlas VTT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin then asks D&D Beyond's character service for that one character",
+   "plugin": "D&D Beyond",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Atlas VTT",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "D&D Beyond",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "SRD 5.2.1 catalog and character builder that installs linked rules notes in the vault and rolls characters into Atlas VTT scenes.",
+ "tags": [
+  "dnd-5e",
+  "character-sheet",
+  "dice-roller",
+  "statblocks",
+  "note-creation"
+ ],
+ "textHash": "be3f88dcaffdda9f69e09b811e70e3b14bf55d89"
+}

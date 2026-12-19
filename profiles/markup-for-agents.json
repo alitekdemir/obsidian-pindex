@@ -1,0 +1,98 @@
+{
+ "also": [
+  "annotation",
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Annotate selected passages with comments",
+  "Send annotations and current selection to agents",
+  "Share active note, selection, and open tabs with agy",
+  "Show pending annotations in terminal panel",
+  "Jump to, edit, or remove annotations"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Obsidian 1.7.0+); starts local servers on 127.0.0.1 and writes IDE lock and hook files; Claude Code and Codex IDE protocols are undocumented and may break; Windows Codex support is untested.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Passing selected note passages and comments to a coding agent in a terminal requires manual copying and pasting.",
+ "profiledAt": "2026-12-13",
+ "provider": "Google",
+ "readmeHash": "5f61708f0319d99fd0dbeb9377cabeb130f293b3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The Terminal plugin, to run the agents inside Obsidian and to get the panel.",
+   "plugin": "Terminal plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code connects by itself when Auto-connect to IDE is enabled (/config).",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Codex needs /ide once per session.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Antigravity CLI uses workspace hooks to receive the active note, selection, open tabs and annotations",
+   "plugin": "Antigravity CLI (agy)",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Terminal",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Antigravity CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Annotation tool that sends highlighted passages, comments, and the current selection to Claude Code, Codex, or agy in Obsidian terminals.",
+ "tags": [
+  "claude-code",
+  "codex",
+  "antigravity",
+  "ai-agents",
+  "annotations",
+  "terminal"
+ ],
+ "textHash": "b03dd19c2a45be0258c378a5c38acd4284c58c45"
+}

@@ -1,0 +1,74 @@
+{
+ "also": [
+  "ai",
+  "integrations"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "translate PDF text inline",
+  "answer AI questions about PDF selections",
+  "cite page numbers in answers",
+  "generate summary notes from answers",
+  "configure translation and assistant models"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "API keys are stored in Obsidian SecretStorage; no telemetry; PDFs require a text layer; Obsidian 1.13.1+ required.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "Obsidian lacks built-in inline translation, page-cited AI Q&A, and paper-specific memory for academic PDFs.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "b043b0ce5cd3bf4948cb38c74f4ba5cadb107b8c",
+ "readmeSource": "README.en.md",
+ "relations": [
+  {
+   "evidence": "translate with Google while the assistant uses DeepSeek",
+   "plugin": "Google",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the assistant uses DeepSeek, OpenAI/ChatGPT, or another OpenAI-compatible API",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the assistant uses DeepSeek, OpenAI/ChatGPT, or another OpenAI-compatible API",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "PDF translator and AI assistant that translates academic PDFs inline and answers questions with page citations inside Obsidian.",
+ "tags": [
+  "academic-writing",
+  "ai-chat",
+  "citations",
+  "deepseek",
+  "openai",
+  "reading",
+  "summarization"
+ ],
+ "textHash": "84bddc2bcc7646e2e5443209597bb663d7214ac3"
+}

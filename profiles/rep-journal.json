@@ -1,0 +1,69 @@
+{
+ "also": [
+  "calendar",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Log workout sets by date with an exercise picker",
+  "Follow Markdown workout plans and repeating splits",
+  "Review exercise history and estimated one-rep-max charts",
+  "Export training data to CSV and JSON",
+  "Import workouts from FitNotes and Garmin"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a daily diary or journaling plugin; it logs strength-training sets, plans and exercise history.",
+ "extras": "Early preview with live desktop and mobile testing still pending. The standalone app runs from a local server; Garmin imports need a local agent and API key; Obsidian Sync must be set to sync all other file types so JSON workouts travel.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian has no built-in way to record workout sets by date, follow a training plan, or track strength progress over time.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "c5fc144151a192395236efcd8eb6fbb7eb995e77",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "For Garmin runs and MTB rides, select Settings → Rep Journal → Garmin agent integration",
+   "plugin": "Garmin Connect",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Use the command-line JSON importer to bring in workouts from FitNotes or another tracker.",
+   "plugin": "FitNotes",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js 22.18 or later",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Garmin Connect Personal API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Workout log for Obsidian and a local browser app that records sets, follows Markdown training plans, charts estimated 1RM, and exports CSV/JSON.",
+ "tags": [
+  "fitness",
+  "svg",
+  "cli",
+  "llm"
+ ],
+ "textHash": "3a01bb3f0ab1801a738930ed06503c7bc002a3cb"
+}

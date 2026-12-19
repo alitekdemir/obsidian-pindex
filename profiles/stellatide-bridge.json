@@ -1,0 +1,73 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Show Claudian chat titles in StellaTide",
+  "Report pending approvals and unanswered questions",
+  "Clear completion and error reminders after viewing replies"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Windows only; requires Obsidian 1.13.0 or later and StellaTide session hooks; makes no network requests and writes local reminder data outside the vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Codex chats running in the background in Claudian give no taskbar indication of which chat needs approval, an answer, or has finished.",
+ "profiledAt": "2026-12-16",
+ "provider": "Google",
+ "readmeHash": "9f01bd6c0cf01718a9cfaf1a04c400a508f1e4ef",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Enable Claudian in the target vault and open a main Codex chat.",
+   "plugin": "Claudian",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Bridge shows custom tab names, approvals and unanswered questions in StellaTide.",
+   "plugin": "StellaTide",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Claudian",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "StellaTide for Windows",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Codex",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Bridge plugin that shows Claudian Codex chat titles and pending approvals or questions in StellaTide on Windows and clears reminders when replies are viewed.",
+ "tags": [
+  "codex",
+  "ai-chat",
+  "windows",
+  "notifications"
+ ],
+ "textHash": "900ebe82b37e5c38bdfe455057811c2dca9ad10e"
+}

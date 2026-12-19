@@ -1,0 +1,60 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Store long-term memory as Markdown",
+  "Search notes and memory layers together",
+  "Review and correct memory cards",
+  "Run DeepSeek Harness service locally",
+  "Link replies to source memory cards"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Version 0.8.4 is a prototype; mathematical understanding features are planned for the 1.0 release. Requires Node.js 24.x or 26.x and DeepSeek Harness ≥ 0.1.7-rc.2.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Most chat assistants lose all context when a conversation ends, making it hard to resume math-note work across sessions.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "bdd1483cf026af7df8de2dfed628cc3172d84d4c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "On first run the plugin finds DeepSeek Harness, sets up its configuration and vault templates, and starts the service.",
+   "plugin": "DeepSeek Harness",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "DeepSeek Harness",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Math-focused sidebar assistant that stores long-term memory as Markdown in the vault and recalls notes across sessions using DeepSeek Harness.",
+ "tags": [
+  "deepseek",
+  "local-first",
+  "local-llm",
+  "note-creation",
+  "privacy",
+  "offline"
+ ],
+ "textHash": "fc0c7ed4df7647fef26c238d4defdb65aa8be995"
+}

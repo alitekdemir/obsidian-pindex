@@ -1,0 +1,91 @@
+{
+ "also": [
+  "publishing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish notes as Nostr long-form articles",
+  "Save encrypted private drafts",
+  "Upload images to Blossom server",
+  "Update published articles",
+  "Sign events through remote signer"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Formerly Obstrlish; versions before 0.2.0 stored the private key unencrypted in data.json, which upgrading deletes, with advice to rotate a possibly exposed key. Images are uploaded publicly even for private drafts.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Writers keeping work in Obsidian have no built-in way to publish notes as long-form articles to Nostr under their own identity.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "ae2f75be0b805f9f91c9e71e6aff7632b5ea0851",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A NIP-46 remote signer, such as Bancwr, Symudol, Amber or nsec.app.",
+   "plugin": "Bancwr",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A NIP-46 remote signer, such as Bancwr, Symudol, Amber or nsec.app.",
+   "plugin": "Symudol",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A NIP-46 remote signer, such as Bancwr, Symudol, Amber or nsec.app.",
+   "plugin": "Amber",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A NIP-46 remote signer, such as Bancwr, Symudol, Amber or nsec.app.",
+   "plugin": "nsec.app",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Images in the note and the feature image are uploaded to your Blossom server.",
+   "plugin": "Blossom server",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "NIP-46 remote signer",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Nostr relay list (NIP-65)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Blossom server",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Obsidian plugin that publishes Markdown notes to Nostr as long-form articles and encrypted private drafts.",
+ "tags": [
+  "articles",
+  "blog",
+  "drafts",
+  "encryption",
+  "image-hosting"
+ ],
+ "textHash": "aaec1864cebdaf2630983fefabd076a36539e3aa"
+}

@@ -1,0 +1,76 @@
+{
+ "also": [
+  "canvas",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import ChatGPT Exporter ZIP archives into a canvas file",
+  "Draw shared prompts and replies once as connected cards",
+  "Label edges for prompt edits, retries and new branches",
+  "Collapse tool calls and reveal hidden image generation prompts",
+  "Save each card as a separate Markdown file in File Mode"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an AI chat client or canvas generator; it only imports already-exported ChatGPT JSON files.",
+ "extras": "Import runs entirely on the device with no telemetry; a separate chatgpt-to-canvas-cli handles batch imports of multiple exports; requires Obsidian desktop 1.13.4 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Exported ChatGPT chats are flat JSON files, so the branching structure of a conversation, including prompt edits, regenerated replies and new chats, is not visible in Obsidian.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "b96f2eb0bdf67ce5f4b60ff1a532230a412d9626",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "turns chats exported by ChatGPT Exporter into conversation trees on an Obsidian canvas",
+   "plugin": "ChatGPT Exporter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install the Tampermonkey extension in your browser.",
+   "plugin": "Tampermonkey",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "ChatGPT Exporter userscript",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Tampermonkey",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 24.15.0 (for the CLI)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Importer that converts ChatGPT Exporter JSON ZIPs into Obsidian canvas conversation trees, keeping prompt edits, retries and branches.",
+ "tags": [
+  "ai-chat",
+  "openai",
+  "zip",
+  "whiteboard"
+ ],
+ "textHash": "5cfe44a9e54d3a156acd702f7bfd3a0ffac1a175"
+}

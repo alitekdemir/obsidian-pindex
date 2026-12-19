@@ -1,0 +1,66 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "embed DeepSeek Harness Web UI in Obsidian",
+  "manage local DSH service",
+  "bridge notes to DSH",
+  "recommend @ documents from vault",
+  "backup and repair DSH installations"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not the DeepSeek Harness service itself; it only embeds and manages DSH inside Obsidian.",
+ "extras": "Desktop only; Linux is preview and unvalidated on real Ubuntu/Debian hardware. The plugin never writes note bodies; DSH file tools handle writes.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to run DeepSeek Harness locally or connect vault notes to its Web UI through official extension points.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "851816b25b1283a3f9bd8570aae731c8c04b4409",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "connects notes to DSH through official extension points without modifying DSH source",
+   "plugin": "DeepSeek Harness",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "DeepSeek Harness",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "model API key (DeepSeek or OpenAI/Anthropic-compatible)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Desktop plugin that embeds DeepSeek Harness Web UI in Obsidian, manages the local DSH service, and bridges notes to DSH via official extension points.",
+ "tags": [
+  "deepseek",
+  "openai-compatible",
+  "local-llm",
+  "local-first",
+  "embeds",
+  "privacy",
+  "api-key"
+ ],
+ "textHash": "bc0802113ee57be40fd782436f12b77271ef5064"
+}

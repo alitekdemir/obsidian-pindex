@@ -1,0 +1,86 @@
+{
+ "also": [
+  "pdf",
+  "ai"
+ ],
+ "audience": [
+  "academics",
+  "researchers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Highlight, underline and region-capture PDFs and other documents",
+  "Ask AI to explain a passage or figure and follow up on the same annotation",
+  "Save explanations, references and answers alongside the annotation",
+  "Export annotations and conclusions to Markdown",
+  "Build cross-document knowledge maps as linked notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Local reading and annotation work without an AI account; AI features may need a separate provider account, key or paid plan. API keys are stored in Obsidian's SecretStorage. The README says the community plugin listing is not yet available, so installation is from a GitHub release.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "Obsidian has no built-in way to annotate PDFs and other documents or to keep an AI explanation attached to the passage or figure it answers.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "990bddbe2b19d6f1a8488651047489a7a5413826",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "On Obsidian Desktop, choose Codex or Claude Code.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "On Obsidian Desktop, choose Codex or Claude Code.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a local Microsoft Word installation generates a PDF preview that supports underlines, highlights, and region captures",
+   "plugin": "Microsoft Word",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex or Claude Code CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Microsoft Word",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Document reader and annotator that highlights PDFs, Markdown, HTML and Word files and stores AI explanations next to each annotation.",
+ "tags": [
+  "pdf-annotation",
+  "annotations",
+  "ai-chat",
+  "highlights",
+  "docx",
+  "wikilinks"
+ ],
+ "textHash": "d89541583cae2b7edf9122dc0fff24c478d21f52"
+}

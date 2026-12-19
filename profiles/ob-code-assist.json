@@ -1,0 +1,68 @@
+{
+ "also": [
+  "code",
+  "snippets"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Complete code from templates, snippets, and note identifiers",
+  "Copy, download, and fold code blocks",
+  "Expand ;; snippet triggers",
+  "Wrap selections in fenced code blocks",
+  "Clean copied code and create code notes from selections"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Installation is manual: copy main.js, manifest.json, and styles.css into <vault>/.obsidian/plugins/ob-code-assist/ and enable it after restarting Obsidian.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "To reduce repetitive actions when writing code notes, such as copying, downloading, folding, cleaning, wrapping, and turning selected code into a note.",
+ "primary": "autocomplete",
+ "problem": "Writing code notes requires repeated manual copying, downloading, folding, cleaning pasted code, and inserting snippets.",
+ "profiledAt": "2026-12-11",
+ "provider": "Google",
+ "readmeHash": "459d94debe143cc3424d71c2a9097d010b137c43",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "only talks to an Ollama endpoint you configure",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ob-office-hub：面板里的「代码助手」区块调用本插件命令",
+   "plugin": "ob-office-hub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 3
+ },
+ "summary": "Code completion and toolbar plugin for code blocks, with snippet expansion, selection wrapping, code cleaning, and optional local Ollama explanation.",
+ "tags": [
+  "code-blocks",
+  "ollama",
+  "local-llm",
+  "text-expansion",
+  "folding",
+  "clipboard"
+ ],
+ "textHash": "24956cce3382e568ca8f9a202bbca04c247eab19"
+}

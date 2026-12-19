@@ -1,0 +1,71 @@
+{
+ "also": [
+  "links"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create JW Library Bible reference links",
+  "Convert existing JW links to jwlibrary:// links",
+  "Link unlinked plain-text Bible references",
+  "Insert Bible quotes for JW Library links"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Slash commands"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13.0 or later and an imported Bible for offline quotes, with optional online fallback to wol.jw.org; known issues with Iconize and Various Complements.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Bible references typed in notes are plain text and do not open in JW Library, and existing JW links use formats that do not open directly there.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "4d2e1317bdcce361a4c4dc8a626fff2142294475",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Type a Bible reference and the plugin creates a markdown link that opens directly in JW Library.",
+   "plugin": "JW Library",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the plugin requests the chapter from wol.jw.org using the book, chapter and language.",
+   "plugin": "wol.jw.org",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "JW Library",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "wol.jw.org",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Bible reference linker that creates JW Library links from typed references, converts existing links, and inserts Bible quotes.",
+ "tags": [
+  "bible",
+  "scripture",
+  "auto-linking",
+  "external-links",
+  "multilingual",
+  "quotes"
+ ],
+ "textHash": "50147db7499b17bada638aa934319b4bfe820b94"
+}

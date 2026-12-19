@@ -1,0 +1,76 @@
+{
+ "also": [
+  "publishing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes and attachments",
+  "Review conflicting edits",
+  "Recover earlier versions",
+  "Publish notes publicly",
+  "Sync settings across devices"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Sync is not end-to-end encrypted; continued hosted sync requires a paid subscription after a 14-day trial.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian users need cross-device sync for notes and attachments plus conflict review and version recovery outside Obsidian Sync.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "ee8d62fa8de88d68899c7e812b1538b9dcb9806b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "sign in with GitHub",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The hosted service uses Cloudflare for storage, recovery and search",
+   "plugin": "Cloudflare",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Diwan server",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Diwan hosted service",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Diwan syncs notes and attachments between desktop and mobile through a compatible Diwan server, with conflict review and version recovery.",
+ "tags": [
+  "github",
+  "cloudflare",
+  "version-history",
+  "conflict-resolution",
+  "two-way-sync"
+ ],
+ "textHash": "7c1d1bb6180fdbac8a74c7152b529ffc82959ab9"
+}

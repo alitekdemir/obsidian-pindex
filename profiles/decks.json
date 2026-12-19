@@ -1,0 +1,81 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Turn tagged notes into flashcards",
+  "Schedule card reviews with FSRS-7",
+  "Build practice exams from notes",
+  "Import Anki decks and migrate schedules",
+  "Generate cards with AI assistance"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Works offline with no telemetry; AI API keys are stored in ai-keys.json in the plugin folder and can be copied by vault-wide sync services such as iCloud Drive or Dropbox unless excluded. AI features are optional via own API key or paid DecksMD Pro subscription.",
+ "intent": "alternative",
+ "intentEvidence": "migrate cards and schedules from the Spaced Repetition plugin",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "flashcards",
+ "problem": "Obsidian notes cannot be reviewed as spaced repetition flashcards without separate decks or special syntax.",
+ "profiledAt": "2026-12-16",
+ "provider": "Google",
+ "readmeHash": "14182c4d00b475e22d44aa75f9e7f4a0873ec0da",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Import an Anki .apkg with its media and review history",
+   "plugin": "Anki",
+   "type": "alternative"
+  },
+  {
+   "evidence": "migrate cards and schedules from the Spaced Repetition plugin",
+   "plugin": "Spaced Repetition plugin",
+   "type": "alternative"
+  },
+  {
+   "evidence": "The DecksMD app opens the same vault",
+   "plugin": "DecksMD app",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "DecksMD account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "DecksMD Pro",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Spaced repetition flashcard plugin that turns tagged notes into cards scheduled with FSRS-7.",
+ "tags": [
+  "spaced-repetition",
+  "fsrs",
+  "anki",
+  "cloze",
+  "image-occlusion",
+  "exam-prep",
+  "migration"
+ ],
+ "textHash": "258d570c111c9ab6bba78a61ce6fad208581cb87"
+}

@@ -1,0 +1,63 @@
+{
+ "also": [
+  "search",
+  "graph"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault notes to EpochDB server",
+  "Convert wikilinks and tags into knowledge graph triples",
+  "Search vault by meaning and multi-hop relationships",
+  "Show related memories and entity timeline for open note"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Server defaults listed are EMBEDDING_MODEL=jersobh/epochdb-embed (EMBEDDING_DIM=384) and EPOCHDB_EXTRACTION_MODEL=jersobh/epochdb-extractor.",
+ "intent": "improve",
+ "intentEvidence": "Semantic & Multi-Hop Search Modal — Query your vault by meaning or traverse multi-hop entity relationships",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian notes cannot be searched by meaning or traversed through multi-hop entity relationships using built-in tools.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "51b2ae4eee4f963feaab7182561ecafc9da9b329",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "connects your vault to a local (or remote) EpochDB HTTP server for:",
+   "plugin": "EpochDB HTTP server",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "EpochDB HTTP server",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 3
+ },
+ "summary": "Obsidian plugin that syncs notes to a local or remote EpochDB server for semantic search, multi-hop graph recall, and entity timelines.",
+ "tags": [
+  "semantic-search",
+  "knowledge-graph",
+  "embeddings",
+  "wikilinks",
+  "timeline",
+  "local-server"
+ ],
+ "textHash": "4f2194e363d8375f2a6346b4af9ac108d543e455"
+}

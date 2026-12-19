@@ -1,0 +1,84 @@
+{
+ "also": [
+  "formatting"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Transcribe screenshots into Markdown",
+  "Convert images to pseudocode blocks",
+  "Redraw figures as editable diagrams",
+  "Paste AI chat answers with LaTeX formulas",
+  "Fix AI chat Markdown formatting"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Math",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only. The API key is stored in plain text in .obsidian/plugins/vision-paste/data.json.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Pasting screenshots or AI chat answers into Obsidian loses formulas, structure, and formatting because Obsidian has no built-in vision transcription or chat-paste repair.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "a8593ec75f3faf5ca6e669604fddebc67d504c42",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Requires the Pseudocode Suite plugin.",
+   "plugin": "Pseudocode Suite",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Requires the Figure Suite plugin, version 1.2.0 or later.",
+   "plugin": "Figure Suite",
+   "type": "integrates"
+  },
+  {
+   "evidence": "select an answer in ChatGPT, DeepSeek, Claude, Gemini, Qwen, Doubao or Zhihu",
+   "plugin": "ChatGPT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Pseudocode Suite",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Figure Suite",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Vision model API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Vision Paste transcribes clipboard screenshots into Markdown, LaTeX, pseudocode, or figures via a vision API, and pastes AI chat answers with formulas intact.",
+ "tags": [
+  "openai",
+  "gemini",
+  "deepseek",
+  "qwen",
+  "ollama",
+  "lm-studio",
+  "offline"
+ ],
+ "textHash": "6c4a34816175c39f41236686016e950037f1db04"
+}

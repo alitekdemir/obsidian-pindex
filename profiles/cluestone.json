@@ -1,0 +1,65 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Build Commander decklists",
+  "Choose exact card printings",
+  "Check Commander legality",
+  "Playtest decks solo",
+  "Track life totals and game results"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Scryfall network access is enabled by default and sends queries and printing IDs; it can be turned off to work offline with cached data and images.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Obsidian has no built-in way to build Commander decklists with exact printings, check legality, playtest, or log game results.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "7b9667daf325906e4d4b3415c45c5b380f95f94c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Scryfall search and images are enabled by default.",
+   "plugin": "Scryfall",
+   "type": "integrates"
+  },
+  {
+   "evidence": "request the matching full-color SVG from MTG Vectors.",
+   "plugin": "MTG Vectors",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Scryfall",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Magic Commander deck manager that builds decklists with exact printings, tracks games and life totals, and playtests decks.",
+ "tags": [
+  "card-view",
+  "gallery",
+  "statistics",
+  "offline"
+ ],
+ "textHash": "0e64425bacafdee74e0e4227a7d98cd088429f7b"
+}

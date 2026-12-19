@@ -1,0 +1,97 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Open vault in terminal",
+  "Launch coding agents",
+  "Pass active note to agent",
+  "Run Git commit and push",
+  "Run Git pull"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not just a terminal opener; it also launches coding agents and runs Git commands from the vault.",
+ "extras": "Desktop only; requires Obsidian 1.5.0 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Users must manually open a terminal, locate the vault path, and type cd before using coding agents or Git with their Markdown notes.",
+ "profiledAt": "2026-12-02",
+ "provider": "Nvidia",
+ "readmeHash": "fd7d9265fd4247d0d39381ee44dc1054c926cbd0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Open in Claude Code | Runs claude",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Open in Codex cli | Runs codex",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Open in Gemini cli | Runs gemini",
+   "plugin": "Gemini CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Git: commit and push | Runs git add . && git commit -m",
+   "plugin": "Git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "terminal emulator",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Gemini CLI",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Terminal launcher that opens an Obsidian vault in a terminal and starts coding agents or Git commands from it.",
+ "tags": [
+  "claude",
+  "codex",
+  "gemini",
+  "opencode",
+  "cli",
+  "command-palette"
+ ],
+ "textHash": "2f35654eae17397d3424c2947805fbea5ca149b3"
+}

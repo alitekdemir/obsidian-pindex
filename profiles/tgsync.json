@@ -1,0 +1,73 @@
+{
+ "also": [
+  "integrations",
+  "collaboration"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "sync vaults through Telegram",
+  "encrypt note content end-to-end",
+  "merge concurrent note edits",
+  "manage vault member roles",
+  "recover older file versions"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Alpha release; keep a copy of anything important. Automating a Telegram user account is a grey area under Telegram's Terms of Service.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian has no native end-to-end encrypted vault syncing through Telegram with automatic merging of concurrent edits.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "d0829a8434693628944e2c751edab4e173aa0dcc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "synced through a private Telegram group",
+   "plugin": "Telegram",
+   "type": "integrates"
+  },
+  {
+   "evidence": "two sync tools on one vault fight over every file",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Telegram account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Telegram API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "End-to-end encrypted vault sync plugin that stores notes in a private Telegram group and merges concurrent edits.",
+ "tags": [
+  "telegram",
+  "end-to-end-encryption",
+  "encryption",
+  "local-first",
+  "offline",
+  "persian"
+ ],
+ "textHash": "ff1ad74b807a7eb12b32b3bb3ea77c2bde3e4caa"
+}

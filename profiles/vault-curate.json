@@ -1,0 +1,77 @@
+{
+ "also": [
+  "ai",
+  "canvas"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search notes by meaning",
+  "Generate relation graphs on Canvas",
+  "Find semantic paths between notes",
+  "Rediscover untouched notes",
+  "Generate descriptions and tags with AI"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Canvas",
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Built-in ~110 MB model runs on-device with no API key by default; mobile is a read-only consumer of the desktop-built index, and any OpenAI API key is stored as plain text in data.json.",
+ "intent": "improve",
+ "intentEvidence": "Search by meaning, not just literal characters.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Author built it because notes piled up and were hard to find without exact keywords, related notes were scattered, and old notes were forgotten.",
+ "primary": "search",
+ "problem": "Notes are hard to find without exact keywords, related notes stay unlinked, and old notes are forgotten.",
+ "profiledAt": "2026-12-10",
+ "provider": "Google",
+ "readmeHash": "4cb182f96d36db532088fcf100f57f43d93c23ff",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "For other languages, switch to Ollama or any OpenAI-compatible service.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Obsidian 1.12+ ships an official CLI, and Vault Curate is scriptable through it:",
+   "plugin": "Obsidian CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Local-first semantic search plugin that finds, connects, and rediscovers notes using on-device embeddings.",
+ "tags": [
+  "semantic-search",
+  "local-first",
+  "embeddings",
+  "ollama",
+  "openai-compatible",
+  "rag",
+  "chinese",
+  "cjk"
+ ],
+ "textHash": "e83f45bf08452384fb59b5f208ed374a5fa46e5b"
+}

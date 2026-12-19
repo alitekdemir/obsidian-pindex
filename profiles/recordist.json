@@ -1,0 +1,67 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "import Recordist meeting as Markdown note",
+  "list and search recent meetings",
+  "add latest ended meeting",
+  "include notes, action items, and transcript"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an audio recorder; it imports meetings already recorded by the separate Recordist desktop app.",
+ "extras": "Free Recordist app limits monthly AI-written meeting notes without paid Pro after 7 days; plugin reads the local api_token file, sanitizes meeting text to plain text, and never overwrites an existing note.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Recordist meetings are kept in the Recordist app, separate from other notes in the vault.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "f85c8a9b76d927832bc3e122194975051f0cb4a3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin talks to the Recordist app on the same device",
+   "plugin": "Recordist desktop app",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Recordist desktop app",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Recordist Pro",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Recordist access token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Obsidian plugin that imports a chosen Recordist meeting as a Markdown note with its notes, action items, and transcript.",
+ "tags": [
+  "meeting-notes",
+  "transcription",
+  "action-items",
+  "speech-to-text"
+ ],
+ "textHash": "db7ce3eb7df08ee592b281ccc961ce3ec9c12cc2"
+}

@@ -1,0 +1,59 @@
+{
+ "also": [
+  "data",
+  "properties"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Convert Dataview queries to Bases blocks",
+  "Scan vault for convertible Dataview queries",
+  "Move inline fields to properties",
+  "Report unconvertible queries with reasons"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Optional paid Pro companion exists; the free plugin never needs Pro, uses no network, and requires Obsidian 1.10+ with Bases (1.11+ for sum/min/max of a list).",
+ "intent": "improve",
+ "intentEvidence": "Convert Dataview queries into Bases blocks",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Dataview has had no release in over a year, so people moving to Bases need a migration helper.",
+ "primary": "bases",
+ "problem": "Dataview has had no release in over a year, and Bases reads only properties, so Dataview queries and inline fields do not work in Bases.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "040634cd99d6a09741ee3e335473c621dbf93c2e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Replaces the dataview block under the cursor with a base block",
+   "plugin": "Dataview",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Dataview to Bases Pro is an optional paid companion",
+   "plugin": "Dataview to Bases Pro",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Migration helper that converts Dataview queries to Bases blocks, moves inline fields to properties, and reports convertible queries.",
+ "tags": [
+  "dataview",
+  "migration",
+  "inline-fields",
+  "query-language"
+ ],
+ "textHash": "95c911b5cf204041d0da2379ab0c75e170fcdc5d"
+}

@@ -1,0 +1,96 @@
+{
+ "also": [
+  "pdf",
+  "research"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "browse local Zotero SQLite",
+  "sync Markdown and Zotero notes bidirectionally",
+  "drag PDF annotations and crops into notes",
+  "search PDF highlights and child notes",
+  "open Zotero child notes from Obsidian links"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Files",
+   "Embeds",
+   "Outgoing links"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Makes zero external internet requests; Zotero 7 Local API communication is localhost-only and opt-in via settings.",
+ "intent": "improve",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian lacks native integration with Zotero 7's local database, PDF Reader annotations, and child notes, forcing researchers to switch apps for literature workflows.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "53c0a07d8e607d705be4e7e8286578cb2fe9b0e3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Unifies ZotLit (fast local Zotero SQLite browsing, citation graph & @citekey citations)",
+   "plugin": "ZotLit",
+   "type": "extends"
+  },
+  {
+   "evidence": "and ZotFlow (bidirectional Markdown/Zotero note sync & embedded Zotero 7 PDF Reader)",
+   "plugin": "ZotFlow",
+   "type": "extends"
+  },
+  {
+   "evidence": "reads from Zotero 7 Desktop's official Local HTTP API",
+   "plugin": "Zotero 7",
+   "type": "integrates"
+  },
+  {
+   "evidence": "(Recommended companion: Asstrole/obsidian-taxonomy-notetaker.)",
+   "plugin": "Asstrole/obsidian-taxonomy-notetaker",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero 7",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "ZotFlow",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "ZotLit",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Asstrole/obsidian-taxonomy-notetaker",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Zotero 7 research bridge that unifies ZotLit and ZotFlow for PDF-to-note drag-and-drop, citation popovers, child-note editing, and annotation search inside Obsidian.",
+ "tags": [
+  "citations",
+  "drag-and-drop",
+  "local-first",
+  "annotations"
+ ],
+ "textHash": "a72cddc5cf1a9c571d9390196783df4a27dcb139"
+}

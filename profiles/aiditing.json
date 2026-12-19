@@ -1,0 +1,58 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Transcribe local audio and video files from the vault",
+  "Transcribe Bilibili, Douyin and Xiaohongshu links",
+  "Split transcripts into time-based chapters",
+  "Add per-sentence timestamps that jump to the source",
+  "Write new notes with YAML frontmatter, summary and plain-text body"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an AI chat or writing assistant; it only sends a chosen audio/video file or a link for transcription and writes a new note.",
+ "extras": "Uploads the selected file or pasted link to api.diting.cc for transcription; free tier is 30 minutes per month; desktop only; timestamp jumping works only in Reading view and only when the source media is embedded in the note.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian has no way to turn recorded audio, video files or Chinese video-platform links into searchable, timestamped text notes.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "9c40f92ccf3a62665a73e80f2441410508939391",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AiDiTing API key",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "AiDiTing workspace account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Transcriber that turns local audio/video files or Bilibili, Douyin and Xiaohongshu links into timestamped, chaptered Markdown notes.",
+ "tags": [
+  "transcription",
+  "speech-to-text",
+  "bilibili",
+  "timestamps",
+  "chinese"
+ ],
+ "textHash": "3686a9a2c96db5b63349c2a09daf2d8e699829a9"
+}

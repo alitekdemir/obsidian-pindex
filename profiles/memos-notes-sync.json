@@ -1,0 +1,61 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "sync self-hosted Memos with Obsidian vaults",
+  "push local attachments to Memos",
+  "pull remote memos into daily notes",
+  "route notes to multiple Memos accounts",
+  "update sync blocks non-destructively"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.8.7+; AI cleanup requires a separate OpenAI-compatible API key, base URL, and model.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to push or pull notes and attachments to or from a self-hosted Memos instance.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "a700d3524a70cbd1783ea172abc9727531a26dd3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "syncs your self-hosted Memos into your vault as daily notes, and pushes your notes back as Memos",
+   "plugin": "Memos",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Memos",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Memos access token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Bidirectional sync plugin that connects self-hosted Memos to Obsidian vaults as daily notes with attachments and non-destructive block updates.",
+ "tags": [
+  "self-hosted",
+  "daily-notes",
+  "openai-compatible",
+  "api-key"
+ ],
+ "textHash": "19b2b0b90cf6f6b3986b8c9323a11136739f7bc4"
+}

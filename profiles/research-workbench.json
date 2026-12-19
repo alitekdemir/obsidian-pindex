@@ -1,0 +1,93 @@
+{
+ "also": [
+  "research",
+  "tasks"
+ ],
+ "audience": [
+  "academics",
+  "researchers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Browse projects and layered problem cards in a three-column workbench",
+  "Capture papers, ideas and notes into an inbox with pending and processed states",
+  "Record research progress into daily notes with reasoning and validation plans",
+  "Trace research rounds in a branch graph with explicit parent links",
+  "Edit project and problem frontmatter fields inline with conflict checks"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Settings live in the plugin's data.json and are kept per desktop or mobile configuration; the Templater runtime adapter may need maintenance after a Templater upgrade. The repository also ships a Node CLI context exporter and a test vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "Obsidian has no built-in way to see a project's problems, focus, pending material and research progress together without keeping a separate database.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "952a1317b720eaedd294319c17a3dcf8bc4034ea",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "TaskNotes-compatible status, priority, due, projects, and tags fields.",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Rendering this list requires the Dataview plugin.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "When Templater is installed, templates containing <% ... %> are executed through Templater at creation time.",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The adapter example forwards an existing QuickAdd shortcut to the native API.",
+   "plugin": "QuickAdd",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "QuickAdd",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Mobile-compatible workbench that plans projects and research problems from existing Markdown notes, with inbox capture and progress records.",
+ "tags": [
+  "tasknotes",
+  "dataview",
+  "templater",
+  "quickadd",
+  "daily-notes",
+  "timeline",
+  "dashboard"
+ ],
+ "textHash": "26c47015406a8d0dbb78fe24f02aca9cea4dc12f"
+}

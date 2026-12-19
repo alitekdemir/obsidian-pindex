@@ -1,0 +1,70 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files two-way via WebDAV",
+  "Review conflicts with text diffs",
+  "Pick versions for attachment conflicts",
+  "Move deletions to local or remote trash",
+  "Run scheduled or on-demand sync"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Settings labels are currently in Chinese. Requires Obsidian 1.13.0 or later. HTTP sends credentials and file contents without encryption; use HTTPS.",
+ "intent": "alternative",
+ "intentEvidence": "Upgrade from a previous plugin ID",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian vaults are local files, so keeping notes and attachments consistent across devices requires a separate sync service.",
+ "profiledAt": "2026-12-16",
+ "provider": "Google",
+ "readmeHash": "71ead7da05e428228af8fa3b9e1079b3274d0acf",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "copy data.json from the old plugin directory (plugins/webdav-vault-sync/ or plugins/webdav-sync/)",
+   "plugin": "webdav-vault-sync",
+   "type": "replaces"
+  },
+  {
+   "evidence": "copy data.json from the old plugin directory (plugins/webdav-vault-sync/ or plugins/webdav-sync/)",
+   "plugin": "webdav-sync",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "WebDAV server",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "WebDAV server account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "WebDAV sync plugin that two-way syncs vault notes and attachments to a user-chosen server with conflict review and scheduled sync.",
+ "tags": [
+  "webdav",
+  "two-way-sync",
+  "conflict-resolution",
+  "trash",
+  "diff",
+  "scheduling"
+ ],
+ "textHash": "4cdf31f4760eba3d685493ddadd31bba34f0bd29"
+}

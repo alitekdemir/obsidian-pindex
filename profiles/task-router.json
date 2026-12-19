@@ -1,0 +1,60 @@
+{
+ "also": [
+  "links",
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Move tagged tasks to collecting notes",
+  "Leave stub links in source notes",
+  "Add backlinks to moved tasks",
+  "Sync task status with linked notes",
+  "Route tasks per device"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Runs locally; Tasks plugin optional; preview mode shows what would move before any changes.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "The author needed meeting-note tasks to live in specific notes, and existing task routers did not fit that need.",
+ "primary": "tasks",
+ "problem": "Tasks written in one note often belong in another note, but Obsidian has no built-in way to move them while keeping links in both places.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "9de04375564834edc07f5a1d405e66c902498dec",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Works on desktop and mobile, and with the Tasks plugin (it isn't needed).",
+   "plugin": "Tasks plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a created date if it has none (Tasks emoji ➕ or Dataview [created:: ])",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Task router that moves tagged tasks to target notes and leaves backlinks in both places.",
+ "tags": [
+  "backlinks",
+  "meeting-notes",
+  "local-first"
+ ],
+ "textHash": "db7c711c91def465c03b57b5cf7b288b93c72ae1"
+}

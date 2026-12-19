@@ -1,0 +1,73 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create card and deck primers",
+  "Paste decklists from Moxfield, Arena or MTGO",
+  "Log games and track win rates",
+  "Render mana symbols and hover previews",
+  "Export primers to Moxfield"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Templates",
+   "Command palette",
+   "Page preview",
+   "Outgoing links"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Magic: The Gathering playing tool or card database; it only manages study notes and deck data in Markdown.",
+ "extras": "The plugin only reads notes in its Primers and Deck primers folders and sends card lookups to Scryfall; no telemetry or note uploads.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Obsidian has no built-in way to track Magic: The Gathering deck knowledge, combos, sideboard plans, and game logs with live card data.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "b7efe9b11a881374788d57ed9b3f45984fa5a50e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the card data and images come from Scryfall.",
+   "plugin": "Scryfall",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Copy a primer and paste it in the deck's Primer tab on Moxfield",
+   "plugin": "Moxfield",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Find combos looks up the combos of a deck on Commander Spellbook",
+   "plugin": "Commander Spellbook",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Paste a list from Moxfield, Arena or MTGO into an mtg-deck block",
+   "plugin": "Arena",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Paste a list from Moxfield, Arena or MTGO into an mtg-deck block",
+   "plugin": "MTGO",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "MTG study-note plugin that creates card and deck primers in Markdown, pulling card data and images from Scryfall.",
+ "tags": [],
+ "textHash": "684f49716f6eccd642da636fbddaf57976d512eb"
+}

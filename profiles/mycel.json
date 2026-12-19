@@ -1,0 +1,84 @@
+{
+ "also": [
+  "collaboration",
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault notes and attachments across devices",
+  "Share notes and folders for live collaboration",
+  "Merge edits with CRDTs offline",
+  "Keep note history and trash",
+  "Back up vault to self-hosted restic repository"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "All plugin and server code was written with AI (Claude) under the author's direction; licensed under AGPL v3 or later; still being tested, so a separate backup is mandatory.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian lacks built-in cross-device sync and live multi-user collaboration without relying on third-party services.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "532899d8d88c1616180148824f16dab4793cc4bb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The server is a single Docker container.",
+   "plugin": "Docker",
+   "type": "integrates"
+  },
+  {
+   "evidence": "hands it to restic, which encrypts it again",
+   "plugin": "restic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "through rclone Google Drive, OneDrive, Dropbox, Nextcloud",
+   "plugin": "rclone",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Docker",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Mycel sync server account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "restic",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Self-hosted sync and collaboration plugin that merges vault changes with CRDTs, shares notes and folders, and keeps version history.",
+ "tags": [
+  "crdt",
+  "end-to-end-encryption",
+  "self-hosted",
+  "docker",
+  "version-history",
+  "two-way-sync",
+  "trash"
+ ],
+ "textHash": "df3938f67d268b65c1c24a54138dc37e4b735375"
+}

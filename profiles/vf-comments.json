@@ -1,0 +1,80 @@
+{
+ "also": [
+  "collaboration",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add comments to Markdown, Excalidraw, and PDF documents",
+  "Store comment conversations as Markdown files",
+  "Jump to comments and headings needing attention",
+  "Track headings that require decisions or work",
+  "Write agent instructions for AI collaboration"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Footnotes view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No network access or telemetry; all comment data stays in the vault. Desktop only by default, with an experimental switch for mobile.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "The author wanted an easy way to mark up documents with comments that was \"just Markdown\" and could not find anything that suited their needs.",
+ "primary": "annotation",
+ "problem": "Obsidian has no native way to keep document comments and conversations as plain Markdown files inside the vault.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "daed555d28d952611249d996d3bd428284b270ba",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "VF Comments allows commenting on Excalidraw diagrams and PDFs.",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "agents such as Codex and Claude Code reply in the right shape.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "agents such as Codex and Claude Code reply in the right shape.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Excalidraw",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Comment plugin that stores discussions as plain Markdown footnote references and comment files in the vault.",
+ "tags": [
+  "ai-agents",
+  "excalidraw",
+  "local-first"
+ ],
+ "textHash": "c4220c31ae8476613fa0c3fcc61a16d70ec709c6"
+}

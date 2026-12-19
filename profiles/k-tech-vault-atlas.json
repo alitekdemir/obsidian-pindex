@@ -1,0 +1,61 @@
+{
+ "also": [
+  "links"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Scan folder and hub structure",
+  "Flag link gaps and recommend hubs",
+  "Create or trash hub notes",
+  "Check hub lists for missing notes",
+  "Export Markdown reports"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Outgoing links"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a map or graph visualization; it audits folder and hub-note structure and links.",
+ "extras": "Runs fully offline; the only network use is an optional Buy Me a Coffee link. Folder Guide is report-only, and hub creation, hub moves and hub-list appends each require confirmation. Further documentation lives in the repository (ROADMAP.md, HANDOFF.md, docs/diagnosis-rules.md).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "folders",
+ "problem": "Folder hubs and parent links drift out of date as a vault grows, and there is no built-in way to see which notes are missing from a hub list.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "fa7e61dffcfb114f53a46fa59c70781838a286ff",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Homepage integration — optional entry note from Homepage plugin",
+   "plugin": "Homepage",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Homepage",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Panel that scans a vault's folder and hub (MOC) structure, reports gaps, and fixes parent and entry links.",
+ "tags": [
+  "moc",
+  "folder-structure",
+  "folder-notes",
+  "vault-health"
+ ],
+ "textHash": "1bbc0dabffda10e209886368a0ab6e51b83d0329"
+}

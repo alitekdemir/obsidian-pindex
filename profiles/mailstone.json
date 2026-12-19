@@ -1,0 +1,90 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync IMAP allowlist folder to notes",
+  "Import .eml files as notes",
+  "Send mail and iMIP invitations via SMTP",
+  "Relink mail threads in notes",
+  "Create TaskNotes tasks from mail notes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Sync, sending and the inbox tab are desktop-only; mobile only reads synced notes. OAuth providers are not supported, TLS is required, and separate documentation pages are linked for getting started and troubleshooting.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to turn selected email into vault notes without marking messages as read on the server.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "8072f666755367eeebb2e78aa6f5032cdb30fd4b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "delivers iMIP calendar invitations on behalf of the sister plugin calendar-notes",
+   "plugin": "calendar-notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "create a TaskNotes task",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "hand every new mail to a separate plugin, pseudonymizer",
+   "plugin": "pseudonymizer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "by the Filename Sanitizer plugin if installed",
+   "plugin": "Filename Sanitizer",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "IMAP/SMTP account",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "pseudonymizer",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "calendar-notes",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "IMAP mail-to-notes plugin that syncs a server allowlist folder into Markdown notes with original .eml files and sends mail via SMTP.",
+ "tags": [
+  "email",
+  "inbox",
+  "threads",
+  "tasknotes",
+  "ics",
+  "cli"
+ ],
+ "textHash": "9f7f98d1a7d4a75381cf6fa259e0b0e2249d862d"
+}

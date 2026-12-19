@@ -1,0 +1,101 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Apply semantic text colors, highlights, and underlines",
+  "Open a customizable floating formatting palette",
+  "Copy selections to Zotero preserving colors",
+  "Export SVG visual summary cards and color keys",
+  "Pronounce selected words with studio audio"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Callouts",
+   "Command palette",
+   "Hotkeys"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not merely a Zotero companion; it works standalone in any Obsidian vault with zero hard Zotero dependency.",
+ "extras": "Core highlighting, formatting, and export work fully offline; optional network only for pronunciation audio and Google Fonts. Part of the Asstrole Researcher Suite.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "formatting",
+ "problem": "Obsidian lacks native keyboard-driven semantic text coloring, highlighting, and colored underlining with a floating palette and Zotero color-preserving copy for research notes.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "c9fa4935be80a3b9e077dc0186dba9677f3daacc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Companion to Taxonomy Note-Taker for Zotero 7.",
+   "plugin": "Taxonomy Note-Taker for Zotero 7",
+   "type": "integrates"
+  },
+  {
+   "evidence": "falls back to Zotero 7's Local HTTP API (localhost:23119)",
+   "plugin": "Zotero 7",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Adds passive right-click actions in ZotLit's Library View",
+   "plugin": "ZotLit",
+   "type": "integrates"
+  },
+  {
+   "evidence": "reads ZotFlow IndexedDB PDF annotations read-only",
+   "plugin": "ZotFlow",
+   "type": "integrates"
+  },
+  {
+   "evidence": "hands off seamlessly to Taxonomy PDF Triage 1.10.0+",
+   "plugin": "Taxonomy PDF Triage",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Taxonomy Constellation",
+   "type": "integrates"
+  },
+  {
+   "evidence": "for Excalidraw, PDF, 16:9 Seminar Slide Decks & Atelier themes",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Taxonomy PDF Triage",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Zotero 7",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Keyboard-first semantic text colorer, highlighter, and underliner with a floating palette, formatting menu, audio pronunciation, and Zotero integration.",
+ "tags": [
+  "zotero",
+  "color-coding",
+  "text-styling",
+  "callouts",
+  "text-to-speech",
+  "local-first"
+ ],
+ "textHash": "3327c6bb7e1071439eb545deb2551256dc83da41"
+}

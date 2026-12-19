@@ -1,0 +1,117 @@
+{
+ "also": [
+  "research",
+  "integrations"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Map plasmids and DNA sequences",
+  "Align DNA and protein sequences",
+  "Design primers and simulate restriction digests",
+  "Track plasmids, primers, and lab inventory",
+  "Expose analyses to AI agents via MCP"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Command palette",
+   "Search",
+   "Templates",
+   "Canvas",
+   "Properties view",
+   "Task lists",
+   "Embeds",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Alpha release (0.1.5); requires Obsidian desktop 1.12.7 or later; main.js exceeds the 5 MB Obsidian Sync per-file limit; no telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "science",
+ "problem": "Obsidian has no native tools for plasmid mapping, sequence alignment, cloning design, or lab inventory, forcing researchers to use separate software.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "2488715da22ef636e8f9596bde98be5be7c7d605",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Query notes with Bases and Dataview",
+   "plugin": "Bases",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Query notes with Bases and Dataview",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "use Templater templates, Tasks checkboxes",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "use Templater templates, Tasks checkboxes",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Collect stock requests in a Notion queue",
+   "plugin": "Notion",
+   "type": "integrates"
+  },
+  {
+   "evidence": "syncing it through Obsidian Sync, Google Drive, or Dropbox",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code, Codex, Antigravity, Gemini CLI, Grok Build",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js 26 or later",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Notion",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Biohub",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "NVIDIA",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Molecular biology workbench that maps plasmids, aligns sequences, plans cloning experiments, and tracks lab inventory as Markdown notes in Obsidian.",
+ "tags": [
+  "mcp",
+  "notion",
+  "inventory",
+  "notebook",
+  "ai-agents",
+  "dataview"
+ ],
+ "textHash": "4b538d784e101a18731a77ff66bd59897d1ce4e1"
+}

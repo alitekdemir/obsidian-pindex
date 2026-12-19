@@ -1,0 +1,60 @@
+{
+ "also": [
+  "tables"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Page Dataview tables",
+  "Page Dataview lists",
+  "Show page controls",
+  "Change page size",
+  "Jump to page"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Beta versions are installable via BRAT; an interactive demo vault is available online or as a download.",
+ "intent": "improve",
+ "intentEvidence": "Adds pagination to Dataview tables and lists",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "Dataview tables and lists render every result at once, which is slow to draw and hard to read with thousands of results.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "f705245f73777462dd6c4b6696855a431dfa0588",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Adds pagination to Dataview tables and lists",
+   "plugin": "Dataview",
+   "type": "extends"
+  },
+  {
+   "evidence": "Same goal for existing Dataview queries; no rewrite needed",
+   "plugin": "Datacore",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Pagination controls for Dataview tables and lists that show one page at a time.",
+ "tags": [
+  "query-language"
+ ],
+ "textHash": "74619fd72688f8b86552c4fe05e292fa529628f8"
+}

@@ -1,0 +1,108 @@
+{
+ "also": [
+  "import",
+  "research"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Import Zotero paper libraries",
+  "Convert PDFs to Markdown",
+  "Translate documents side-by-side",
+  "Copy citations in multiple formats",
+  "Generate structured paper summaries"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Search",
+   "Format converter"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Obsidian desktop only; mobile is not supported. Cloud processing requires a free Recto account and internet; translation uses page credits while PDF conversion is free. Payments via WeChat Pay or Paddle.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Researchers must switch between a PDF reader and a translation tool, and copied equations and tables lose their formatting when moved into notes.",
+ "profiledAt": "2026-12-12",
+ "provider": "Nvidia",
+ "readmeHash": "b72c36089e4a9cb1262e97995889c968b32238a0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Import bibliographic metadata and locally available PDF attachments together",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "queries OpenAlex, Unpaywall, Crossref, Semantic Scholar, and arXiv directly",
+   "plugin": "OpenAlex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "can complete them from Crossref",
+   "plugin": "Crossref",
+   "type": "integrates"
+  },
+  {
+   "evidence": "queries OpenAlex, Unpaywall, Crossref, Semantic Scholar, and arXiv directly",
+   "plugin": "arXiv",
+   "type": "integrates"
+  },
+  {
+   "evidence": "card checkout via Paddle (USD)",
+   "plugin": "Paddle",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Sign in with email, Google, or GitHub.",
+   "plugin": "Google",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Sign in with email, Google, or GitHub.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Recto account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Recto translation credits",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Paper-library importer that converts Zotero PDFs to Markdown, translates them side-by-side, and copies citations.",
+ "tags": [
+  "zotero",
+  "crossref",
+  "arxiv",
+  "doi",
+  "bibtex",
+  "citations",
+  "translation"
+ ],
+ "textHash": "72880da4963563ea967ed746f8d5ebf2186404cb"
+}

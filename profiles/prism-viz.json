@@ -1,0 +1,101 @@
+{
+ "also": [
+  "integrations",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render interactive charts and dashboards",
+  "Query vault notes, frontmatter and tasks",
+  "Edit notes from dashboard widgets",
+  "Run sandboxed viz code blocks offline",
+  "Lint viz blocks from the command line"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid",
+   "Math",
+   "Task lists",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Works offline by default with no telemetry; optional network access and agent skill for Claude Code/Codex.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "To let AI agents write viz blocks, render them from the command line, and fix errors using line numbers and PNG snapshots without copy-pasting, while keeping notes as the data source and rendering safely offline.",
+ "primary": "visualization",
+ "problem": "Obsidian lacks a sandboxed, theme-aware way to render interactive charts and dashboards from code blocks that AI agents can author and verify automatically.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "db1c3eea2cad7dcec7cab7a56fe02b3c5a1589d4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A ready-made skill teaches Claude Code and Codex how to do it.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A ready-made skill teaches Claude Code and Codex how to do it.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "tasks carry Tasks-plugin dates and priorities.",
+   "plugin": "Tasks plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Bases",
+   "type": "integrates"
+  },
+  {
+   "evidence": "On macOS, you can also control Spotify.",
+   "plugin": "Spotify",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Spotify",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Tasks plugin",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Sandboxed renderer that turns viz code blocks into interactive charts, diagrams and dashboards inside Obsidian notes, built for AI agents.",
+ "tags": [
+  "claude-code",
+  "codex",
+  "ai-agents",
+  "mermaid",
+  "yaml",
+  "offline"
+ ],
+ "textHash": "e959a6a9fecd85138c1647fbfb69f4e9944451f1"
+}

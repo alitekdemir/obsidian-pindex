@@ -1,0 +1,62 @@
+{
+ "also": [
+  "tables"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Size Bases table rows to fit content",
+  "Wrap long text in table cells",
+  "Set cell height per column to line counts",
+  "Toggle Auto row height with a command",
+  "Preserve table clicks, selection, and keyboard navigation"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Without the plugin, Obsidian reads rowHeight: auto as Short, so bases stay valid; beta versions install via BRAT.",
+ "intent": "improve",
+ "intentEvidence": "Adds an Auto row height to Bases table views",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Bases table views force every row to one fixed height, cutting off long text or wasting space on short rows.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "63ab16957e16b2bd5144a7c72d59f8fab8272845",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same goal as: it wraps within the fixed Medium, Tall or Extra tall height",
+   "plugin": "Bases Wrap Text",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal as: a replacement view; this plugin keeps the core table view",
+   "plugin": "Extended Base",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Adds Auto row height to Bases table views so each row grows to fit its content like a Markdown table.",
+ "tags": [
+  "keyboard-navigation"
+ ],
+ "textHash": "d820585a59706e95732c695fb65ce35e2f9e2faa"
+}

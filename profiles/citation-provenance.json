@@ -1,0 +1,83 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Verify verbatim quotes against source text",
+  "Check page locators in citations",
+  "Detect missing or orphan references",
+  "Audit sources for retractions and errata",
+  "Export audit certificates as Markdown or CSV"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general fact-checker; it only verifies verbatim quotes against cited sources.",
+ "extras": "Works on desktop and mobile, but Zotero and ZotFlow sources require the desktop apps.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "research",
+ "problem": "Obsidian lacks built-in verification that quotations match cited sources, page numbers, reference lists, or retraction status.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "551909149a289676a6d1223d1a72c7ada5d4eb71",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Supports direct zotero://open-pdf/.../<KEY> lookup",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ZotFlow annotations streamed via cursor from the local zotflow-dev database",
+   "plugin": "ZotFlow",
+   "type": "integrates"
+  },
+  {
+   "evidence": "api.crossref.org | Only when you run Check retractions and confirm",
+   "plugin": "Crossref",
+   "type": "integrates"
+  },
+  {
+   "evidence": "api.openalex.org | Only when you run Check retractions and confirm",
+   "plugin": "OpenAlex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "ZotFlow",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Citation auditor that verifies quotes, page locators, references, and retractions in Obsidian drafts.",
+ "tags": [
+  "citations",
+  "academic-writing",
+  "zotero",
+  "crossref",
+  "openalex",
+  "quotes",
+  "literature-notes"
+ ],
+ "textHash": "500f98e0580630312cf9a2fafdd0cddfcdd95aa1"
+}

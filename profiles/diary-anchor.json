@@ -1,0 +1,54 @@
+{
+ "also": [
+  "sidebar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Save named reading anchors per note",
+  "Restore the last reading position when no anchors exist",
+  "Auto-jump to the anchor when exactly one is saved",
+  "Choose among multiple anchors in a right sidebar",
+  "Keep anchors valid across edits and moved paragraphs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bookmarks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not diary-specific; it manages reading anchors and position restore for any long Markdown note.",
+ "extras": "Desktop-only; mobile is not supported. The full manual is in Chinese in the repo README. All data stays in the plugin's local data.json — no network, accounts or telemetry, and notes are never modified. Display name changed from 'Diary Anchor' to 'Diary Reading Anchors' for the community directory.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "navigation",
+ "problem": "Obsidian reopens long notes at the top, so readers of journals or long documents lose their place between sessions.",
+ "profiledAt": "2026-12-18",
+ "provider": "Decart",
+ "readmeHash": "25c58fa319902f62bdd8914dbfe17f27c817fbe1",
+ "readmeSource": "README.en.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian desktop 1.7.2+ (mobile not supported)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Reading-position manager for long notes that restores the last read spot and saves named anchors that survive edits, selectable in a sidebar.",
+ "tags": [
+  "reading-progress",
+  "bookmarks",
+  "scrolling",
+  "local-first"
+ ],
+ "textHash": "c96c2885fdef6c251cc1674d6fe6f1a0c37462f7"
+}

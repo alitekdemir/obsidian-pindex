@@ -1,0 +1,101 @@
+{
+ "also": [
+  "flashcards"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Run timed practice tests",
+  "Track answer confidence and mistakes",
+  "Schedule spaced repetition reviews",
+  "Import questions from documents and flashcards",
+  "Save attempts to question note properties"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Command palette",
+   "Tags view",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not just an MCQ tracker; it also covers FRQ, flashcards, calendar, assignments, and spaced repetition review.",
+ "extras": "Free, local-first, MIT-licensed; no telemetry or account required; review state lives in note YAML properties; AI, AnkiConnect, CouchDB sync, and calendar feeds are opt-in.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "review",
+ "problem": "Obsidian has no native way to run timed practice tests, rate answer confidence, tag mistakes, and schedule spaced repetition reviews on individual question notes.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "6987b7fced3f11f8942801d667b45395b0f900b2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "keep decks in step with a running Anki desktop through the AnkiConnect add-on.",
+   "plugin": "AnkiConnect",
+   "type": "integrates"
+  },
+  {
+   "evidence": "uses your own provider key or the OpenCode desktop agent.",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "CouchDB sync is optional and only uses the server you configure.",
+   "plugin": "CouchDB",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install Ollama and start it (ollama serve, or the Ollama app).",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenCode desktop agent",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Anki desktop",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "CouchDB server",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "Question-first study plugin that turns Obsidian notes and PDFs into timed practice with spaced repetition, confidence ratings, and mistake tracking.",
+ "tags": [
+  "spaced-repetition",
+  "exam-prep",
+  "offline",
+  "local-first",
+  "anki",
+  "cloze",
+  "image-occlusion"
+ ],
+ "textHash": "c0b9140e9265080957f872a51622ee4f4ab8a20c"
+}

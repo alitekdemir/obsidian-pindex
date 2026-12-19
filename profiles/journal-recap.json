@@ -1,0 +1,65 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate AI summaries of journal entries",
+  "Save recaps in note Properties",
+  "Edit generated recaps manually",
+  "Test API connection",
+  "Customize prompt template and output schema"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; API usage is billed separately from ChatGPT subscriptions.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Long journal entries are hard to skim later, and Obsidian has no built-in way to save short AI-generated reminders inside a note's Properties.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "7747eb8b89cd547b73e6477a1ff9b1b48822ae75",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Journal Recap is based on Auto Classifier by Hyeonseo Nam.",
+   "plugin": "Auto Classifier",
+   "type": "inspired"
+  },
+  {
+   "evidence": "The default connection uses OpenAI.",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "AI journal summarizer that writes short recaps into a note's Properties under summary.",
+ "tags": [
+  "openai",
+  "summarization",
+  "journaling",
+  "frontmatter"
+ ],
+ "textHash": "f6e789aee721c4da4edcbd86ee251f06d2e0194b"
+}

@@ -1,0 +1,76 @@
+{
+ "also": [
+  "dates"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create ISO weekly notes",
+  "Sync self-hosted Memos",
+  "Download attachments and media",
+  "Transcribe voice notes",
+  "Generate link previews"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a cross-device vault sync tool; it pulls self-hosted Memos content into weekly Obsidian notes.",
+ "extras": "All network features are optional and user-configured; audio transcription is disabled by default.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "To aggregate an entire week's quick thoughts, screenshots, voice notes, and shared links into one weekly note so reviewing and searching stays clean and high-signal.",
+ "primary": "integrations",
+ "problem": "Syncing Memos into daily notes creates dozens of sparse files, so reviewing a week's content is fragmented and noisy.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "6e57b7fe3326db6996d40fcc5f5d3a3eef45d89e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Works with Memos v0.24+ (/api/memos) as well as legacy /api/v1/memos and /api/v1/memo",
+   "plugin": "Memos",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Sends synced audio memos to any OpenAI-compatible /audio/transcriptions endpoint",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "FxTwitter",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Memos server",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible transcription API",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Weekly note aggregator that syncs self-hosted Memos into one ISO weekly note with attachments, transcription, and link previews.",
+ "tags": [
+  "memos",
+  "self-hosted",
+  "transcription",
+  "twitter",
+  "periodic-notes"
+ ],
+ "textHash": "a4ef473f8be6d51c53594e984feee90f43d1630f"
+}

@@ -1,0 +1,55 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Copy selected files from the file explorer to the system clipboard",
+  "Copy the active file via a command palette command",
+  "Copy files with a keyboard shortcut in the file explorer",
+  "Configure context menu placement and toggle the explorer shortcut"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; requires Obsidian 1.8.7 or newer. Linux needs xclip (X11) or wl-clipboard (Wayland) on PATH; the plugin reports missing tools but never installs them. No account, payment, network or analytics.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Obsidian has no built-in way to copy vault files themselves to the clipboard, so they cannot be pasted as attachments into other apps or file managers.",
+ "profiledAt": "2026-12-18",
+ "provider": "Decart",
+ "readmeHash": "aeaad9877954feed2fd1884aac89abbc65194eb0",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "xclip (X11) or wl-clipboard (Wayland) on Linux",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Utility that copies one or more vault files to the system clipboard as file references, for pasting into folders or apps that accept file attachments.",
+ "tags": [
+  "clipboard",
+  "file-explorer",
+  "context-menu",
+  "macos",
+  "windows",
+  "linux"
+ ],
+ "textHash": "c5df507d7b9e83eb64816e1bdd3675cef776fb32"
+}

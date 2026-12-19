@@ -1,0 +1,108 @@
+{
+ "also": [
+  "import",
+  "tags"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Kindle highlights to Obsidian",
+  "Sync KOReader notes to Obsidian",
+  "Apply custom templates to synced books",
+  "Merge duplicate highlights across sources",
+  "Send tags to Obsidian vault"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Unearthed Local is a separate local-first app; this plugin is only needed for the online Unearthed service. Kindle sync requires a browser extension and Unearthed API key.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to import Kindle or KOReader highlights and notes automatically.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "80ec74fad4f5bd3b0cf2b6005e35b894e8eaf77c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Unearthed is a service that seamlessly syncs your Kindle (& KOReader) highlights and notes to your preferred platforms.",
+   "plugin": "Unearthed.app",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Only the books visible in your Kindle notebook at Amazon Kindle Notebook will be synced.",
+   "plugin": "Kindle",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Highlights and notes made in the KOReader app can now also be sent to Unearthed, and therefore Obsidian.",
+   "plugin": "KOReader",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Notion",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Capacities",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Supernotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "there is an alternative way to sync with Unearthed and that is through Unearthed Local",
+   "plugin": "Unearthed Local",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Unearthed account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Unearthed API key",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Kindle",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "KOReader",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Syncs Kindle and KOReader highlights and notes to Obsidian using custom templates and Unearthed API.",
+ "tags": [
+  "kindle",
+  "kobo",
+  "notion",
+  "capabilities",
+  "supernotes",
+  "api-key",
+  "browser-extension",
+  "wikilinks"
+ ],
+ "textHash": "a4eebdba0d4f5a29808bc61830e5019d4ff14081"
+}

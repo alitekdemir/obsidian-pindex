@@ -1,0 +1,80 @@
+{
+ "also": [
+  "audio",
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Transcribe microphone speech live in sidebar",
+  "Enhance shorthand bullets from transcript",
+  "Generate meeting summaries and action items",
+  "Answer questions from transcript and vault",
+  "Create companion note per meeting"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Local-only by default via Ollama with no telemetry; warns that a remote Ollama address sends transcripts and vault passages, and that meeting participants should be asked before recording. A guided walkthrough is in docs/TUTORIAL.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Meeting attendees must type shorthand while listening, then expand notes and find answers in the transcript and vault afterwards.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "16c72d12a79b740b9675c2657b18f5fb4d86839a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the writing and retrieval models through Ollama",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "speech recognition with NVIDIA's Nemotron 3.5 ASR model through sherpa-onnx",
+   "plugin": "sherpa-onnx",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Apple silicon Mac (M1 or later)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Meeting assistant that transcribes speech live, enhances shorthand notes, summarizes meetings, and answers questions from the transcript and vault.",
+ "tags": [
+  "meeting-notes",
+  "transcription",
+  "ollama",
+  "local-llm",
+  "summarization",
+  "rag",
+  "macos",
+  "multilingual"
+ ],
+ "textHash": "7b823df1cc38fee2d5559425fe1b3ee5936dfe0a"
+}

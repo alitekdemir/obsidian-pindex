@@ -1,0 +1,83 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "View note sections as cards",
+  "Edit section content in place",
+  "Reorder cards by drag and drop",
+  "Filter and group sections by tags or dates",
+  "Embed sections from other notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Templates",
+   "Embeds",
+   "Outline",
+   "Tags view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a flashcard plugin; sections stay in one Markdown note and use cards only as a view.",
+ "extras": "Loads live web pages in the Links canvas and fetches calendar feeds from URLs you provide; calendar feed addresses are stored in plain text in the plugin's data folder.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Working with one large Markdown note means excessive scrolling to find sections, while splitting into many small files loses context and portability.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "4b6a5283cfddce2b3a73557037c1a9f28525938c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Plays with the Tasks plugin.",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "it pairs nicely with Single File Daily Notes as well as Tasks.",
+   "plugin": "Single File Daily Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With the Style Settings plugin installed",
+   "plugin": "Style Settings",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Dataview [due:: 2026-09-10] fields count.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Style Settings",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Section-card viewer that turns headings in a single Markdown note into editable, reorderable cards across multiple layouts.",
+ "tags": [
+  "dashboard",
+  "brainstorming",
+  "sticky-notes"
+ ],
+ "textHash": "b1cfbda0e2489869d2f3371220e733857ca704f1"
+}

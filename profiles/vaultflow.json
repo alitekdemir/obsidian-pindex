@@ -1,0 +1,88 @@
+{
+ "also": [
+  "project-management"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Process inbox notes into meeting notes",
+  "Draft summaries and action items",
+  "Link attendees as WikiLinks",
+  "Maintain long-term memory index",
+  "Display project notes and open tasks"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Salience decay applies only to _meta/memory-index.json and never modifies or deletes raw Markdown notes.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Raw meeting notes and transcripts in an inbox are not turned into structured summaries, linked attendees, decisions, and tasks.",
+ "profiledAt": "2026-12-10",
+ "provider": "Meta",
+ "readmeHash": "06fb3880b224b102c9e68a920b75f80b1664f03c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Companion plugin: VaultOS",
+   "plugin": "VaultOS",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google Gemini (1.5 Flash, 1.5 Pro, 2.0)",
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Anthropic Claude (3.5 Sonnet, 3.5 Haiku, 3 Opus)",
+   "plugin": "Anthropic Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI (GPT-4o, GPT-4o-mini, o1-mini)",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama (Local models: Llama 3, Mistral, Qwen)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Gemini, Claude, or OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 3
+ },
+ "summary": "LLM-powered note intake tool that processes inbox notes into meeting summaries, action items, and a long-term memory index.",
+ "tags": [
+  "llm",
+  "gemini",
+  "claude",
+  "openai",
+  "ollama",
+  "meeting-notes",
+  "summarization"
+ ],
+ "textHash": "be53d1cd4b4509e1913db7b9146f82558503d270"
+}

@@ -1,0 +1,70 @@
+{
+ "also": [
+  "publishing",
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish notes by moving them into a folder",
+  "Detect remote drift before each push",
+  "Pull wiki changes into the vault",
+  "Translate Markdown to Wiki.js format",
+  "Import existing wiki pages"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish",
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general Wiki.js administration tool; it only publishes and syncs one vault folder to a wiki.",
+ "extras": "Text only; images and attachments are not synced yet (planned for a later version). Detailed getting-started and troubleshooting docs live on a separate documentation site. Requires Obsidian 1.15.1 or newer; the CLI commands need Obsidian's command line interface enabled.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to publish and keep notes in sync with a self-hosted Wiki.js wiki without risking silent overwrites.",
+ "profiledAt": "2026-12-07",
+ "provider": "Baidu",
+ "readmeHash": "3bb5333c2a6c6a56b1d4f1c257c47789efcc82a8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "publishes and syncs notes from one folder of your vault to a Wiki.js 2.x instance",
+   "plugin": "Wiki.js",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Wiki.js 2.x over HTTPS",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Wiki.js API key with page-write access",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Obsidian plugin that publishes and syncs a vault folder to a Wiki.js 2.x instance over GraphQL, with drift detection before each push.",
+ "tags": [
+  "graphql",
+  "api-key",
+  "wikilinks",
+  "callouts",
+  "conflict-resolution",
+  "two-way-sync",
+  "self-hosted"
+ ],
+ "textHash": "1887b0087df4c928588aa99cfc6ec56fa7482b9d"
+}

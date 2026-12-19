@@ -1,0 +1,59 @@
+{
+ "also": [
+  "formatting",
+  "links"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Strip tracking parameters from pasted URLs",
+  "Fetch page titles and build Markdown links",
+  "Save images copied in Safari into the vault",
+  "Reindent nested lists and continue block quotes",
+  "Run custom regex snippets on pastes and selections"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a clipboard history manager; it only transforms content as it is pasted into a note.",
+ "extras": "Runs locally; network requests only for image downloads, link title fetching and dialog artwork. Pull requests are not accepted; ideas go in as feature requests. GPL-3.0.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted to stop fixing formatting after every paste.",
+ "primary": "editing",
+ "problem": "Pasted content arrives with tracking parameters, broken list indentation, curly quotes and hard-wrapped lines, so every paste needs manual fixing.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "57af5b2fe68ce17367be14d3144e4cb718abfafa",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Use Copy image in Safari and the clipboard holds two versions",
+   "plugin": "Safari",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "regex101",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Paste pipeline that strips tracking parameters, fetches link titles, saves Safari images into the vault, and cleans text from AI chats, terminals and PDFs.",
+ "tags": [
+  "clipboard",
+  "regex"
+ ],
+ "textHash": "feed501b50fe98152307a55f4c76cbb20b84bdc0"
+}

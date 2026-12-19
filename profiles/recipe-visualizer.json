@@ -1,0 +1,67 @@
+{
+ "also": [
+  "tables",
+  "json"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render recipe JSON as interactive diagrams, tables, and cooking timelines",
+  "Import recipe JSON from the Playground into the current note",
+  "Adjust layout and servings with shared rendering controls",
+  "Save display settings into the note",
+  "Copy recipe JSON to the clipboard for export"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Rendering is local but the bundled engine fetches the public Kumo HQ cooking catalog and artwork from GitHub/jsDelivr, with catalog fallbacks; clipboard access is write-only on explicit Copy recipe JSON clicks.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian cannot render structured recipe JSON as interactive diagrams, tables, and cooking timelines inside notes.",
+ "profiledAt": "2026-12-19",
+ "provider": "PrimeIntellect",
+ "readmeHash": "122c183c6b0c98c92d130955641e39bec3fc51ac",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "using the official Recipe Visualizer engine, bundled at build time",
+   "plugin": "Recipe Visualizer engine",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Export Recipe JSON and optionally Visualizer/Display JSON from the Playground.",
+   "plugin": "the Playground",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The bundled engine fetches the public Kumo HQ cooking catalog and artwork",
+   "plugin": "Kumo HQ cooking catalog",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Playground",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Interactive recipe renderer that displays diagrams, tables, and cooking timelines from JSON blocks in Markdown notes.",
+ "tags": [
+  "diagrams",
+  "timeline"
+ ],
+ "textHash": "d201cf42529bec9dab0a2c7db61e5f6c45fcaa3e"
+}

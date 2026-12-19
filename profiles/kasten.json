@@ -1,0 +1,64 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open a desk tab over the vault",
+  "List today's daily note and orphaned notes",
+  "Show notes created each month and most cited notes",
+  "Display shelves of chosen folders with date flags",
+  "Open notes in the desk's own tab"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Backlinks",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; indexes the vault in memory and clears the index when Obsidian closes.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "navigation",
+ "problem": "Obsidian lacks a single overview tab that combines daily notes, orphaned notes, recent changes, backlink counts, and dated folder shelves.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "b294486e558c68774d69b12f6a3607bef343e299",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "daily notes (Periodic Notes if you use it, else the core plugin)",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the data.json of Periodic Notes and of Dataview.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Kasten opens a library card catalogue desk in an Obsidian tab showing daily notes, orphans, recent notes, most cited notes, and custom shelves.",
+ "tags": [
+  "backlinks",
+  "daily-notes",
+  "orphan-notes",
+  "recent-files",
+  "local-first",
+  "offline",
+  "dark-mode"
+ ],
+ "textHash": "160d8a366cfabf7c5cbbd1bcff0088d7b1384c5e"
+}

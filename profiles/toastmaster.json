@@ -1,0 +1,44 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Extend minimum toast duration",
+  "Keep toasts until dismissed",
+  "Log recent toasts",
+  "Review missed toasts"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Patches the undocumented internal Notice.prototype.setAutoHide method; may need an update if Obsidian changes its auto-hide scheduling, and only affects toasts created after the plugin loads.",
+ "intent": "improve",
+ "intentEvidence": "Toastmaster patches the single method Obsidian's Notice class uses internally to schedule its auto-hide timer.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Obsidian toast notifications auto-hide after a fixed 4 seconds with no setting to change the duration, so detailed messages can vanish before they are read.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "ac1f2d11a58dace73196a6addd144fa72ebe44bb",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Toast duration controller that extends how long Obsidian Notice toasts stay visible and logs recent toasts for review.",
+ "tags": [
+  "notifications",
+  "activity-log",
+  "command-palette"
+ ],
+ "textHash": "aae24d4897b040eb88af74fdc5f345416f94b442"
+}

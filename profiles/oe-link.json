@@ -1,0 +1,91 @@
+{
+ "also": [
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import attachments into Eagle",
+  "Manage Eagle tags and folders",
+  "Link Eagle assets in notes and canvases",
+  "Access Eagle assets via OneDrive or WebDAV",
+  "Preview Eagle assets in Obsidian"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Original attachment references are replaced after import and cannot be restored automatically; cloud mode is read-only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian vaults become heavy and hard to sync when they store many attachments, and Eagle assets cannot be directly referenced or managed from notes.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "7ca6e46bd470256d8526b0843bfa457c156e2088",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "referencing, importing, and managing assets between Obsidian and Eagle",
+   "plugin": "Eagle",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Obsidian-EagleBridge",
+   "type": "inspired"
+  },
+  {
+   "evidence": null,
+   "plugin": "Imagine",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Cloud connection mode supports OneDrive or a user-configured WebDAV service",
+   "plugin": "OneDrive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cloud connection mode supports OneDrive or a user-configured WebDAV service",
+   "plugin": "WebDAV",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Eagle",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "OE Link Helper",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "OneDrive or WebDAV",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Asset manager that moves Obsidian attachments into Eagle while keeping previewable references in notes and canvases.",
+ "tags": [
+  "onedrive",
+  "webdav",
+  "cloud",
+  "local-first"
+ ],
+ "textHash": "8a1bd73e27b04b8b15a225d475a2dc277d0f7d61"
+}

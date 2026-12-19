@@ -1,0 +1,68 @@
+{
+ "also": [
+  "tasks",
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Plan issues into sprints",
+  "Drag cards between workflow columns",
+  "Link issues with bidirectional relationships",
+  "Pull issues from GitHub or GitLab",
+  "Generate agent-readable project index files"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Only tested on desktop; GitHub/GitLab pulls are one-way (no push). Deleting issues, burndown charts, board epic filtering, and pushing or importing comments are not built yet.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "Obsidian has no native agile backlog, sprint planning, or Kanban board for tracking work across projects.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "d5138c05ec462cb83f5e78a999b0b3dfb281172d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Link a project to a repository and pull its issues into the project's issues folder.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Link a project to a repository and pull its issues into the project's issues folder.",
+   "plugin": "GitLab",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "GitHub or GitLab access token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Jira-style backlog, sprints and board plugin that stores issues and sprints as plain Markdown notes in Obsidian.",
+ "tags": [
+  "backlog",
+  "github",
+  "gitlab",
+  "ai-agents",
+  "local-first",
+  "wikilinks"
+ ],
+ "textHash": "3011162d5e41672a0040dbd0b02ccf14810fc7e6"
+}

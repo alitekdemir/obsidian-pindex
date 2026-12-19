@@ -1,0 +1,54 @@
+{
+ "also": [
+  "formatting"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Format paragraphs and table cells",
+  "Manage multiline checklists in tables",
+  "Drag and reorder table rows and columns",
+  "Insert emoji using keyword search",
+  "Apply text and background colors"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Editing controls only work in Live Preview; reading view has limited checkbox support. Nested, blockquoted, and irregular tables are unsupported.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "tables",
+ "problem": "Live Preview lacks a unified toolbar for styling paragraphs and table cells, plus native support for multiline checklists and draggable table rows and columns.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "f45eeaa2f7fd34f94d35627d03d018d446ecd1a9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Disable doc-table-flow before enabling conf-doc. Both read the same table metadata.",
+   "plugin": "Doc Table Flow",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Table and paragraph editor that adds a shared formatting toolbar, multiline checklists, and draggable rows and columns in Live Preview.",
+ "tags": [
+  "live-preview",
+  "chinese",
+  "offline"
+ ],
+ "textHash": "96ce359a5293aa89e0b78a9f02ab1082bd250e57"
+}

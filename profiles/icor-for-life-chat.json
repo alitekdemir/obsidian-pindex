@@ -1,0 +1,113 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with AI using the open note and selection",
+  "Read vault instructions, skills and schema as context",
+  "Create named bots with roles and memory",
+  "Mention bots and notes in chats",
+  "Save conversations as dated notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Beta; works best with the ICOR for Life folder and some features may not work without it; Claude Code and Codex engines are desktop-only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Copying a note into a separate chat window strips its project, people and linked-note context.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "1bec116f457f0132f3546d284594853406e68d64",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "You need the Claude Code command line tool, installed and signed in on this machine.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Optionally, the Codex command line tool as a second engine.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "with your own ElevenLabs API key.",
+   "plugin": "ElevenLabs",
+   "type": "integrates"
+  },
+  {
+   "evidence": "You need an account at Anthropic (console.anthropic.com) or OpenRouter (openrouter.ai), and a key from there.",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "You need an account at Anthropic (console.anthropic.com) or OpenRouter (openrouter.ai), and a key from there.",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Linear inbox for a bot you connect to Linear",
+   "plugin": "Linear",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Away from home it needs Tailscale, a free app that links your own devices privately",
+   "plugin": "Tailscale",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "ElevenLabs API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic or OpenRouter API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Tailscale",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "AI chat panel with named bots that use the open note, selection, and vault instructions, skills and schema via Claude Code, Codex or an API key.",
+ "tags": [
+  "ai-chat",
+  "ai-agents",
+  "claude-code",
+  "codex",
+  "openrouter",
+  "elevenlabs",
+  "tailscale"
+ ],
+ "textHash": "4e2da80927330adb3ddd9e0f431ec58a5305d6da"
+}

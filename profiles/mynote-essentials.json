@@ -1,0 +1,68 @@
+{
+ "also": [
+  "editing",
+  "git"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Drag files and folders into a custom order",
+  "Edit notes with a toolbar",
+  "Apply the MyNote preset that turns off selected core features",
+  "Download and upload vault changes through Git",
+  "Keep shared file order in mynote-order.json at the vault root"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Sync",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Obsidian 1.13+). Upload adds /.obsidian/ to the vault's .gitignore and stops tracking it in the same commit as the notes; other devices that tracked that directory should back up local settings before pulling. Includes MPL 2.0 text tools and an MIT theme; updates via settings or GitHub Releases.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Obsidian offers no manual ordering of files and folders, no note editing toolbar, and no built-in way to push vault changes to a Git remote.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "2a733d20d6eefcfa4d7d581db73b944bf2a70fe3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "commits eligible vault changes and pushes via your configured Git remote",
+   "plugin": "Git",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The preset turns off Obsidian Sync, File Recovery, and deletion confirmation.",
+   "plugin": "Obsidian Sync",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 2
+ },
+ "summary": "Bundle that adds drag-to-reorder files and folders, a note editing toolbar, a settings preset, and Git download/upload of vault changes.",
+ "tags": [
+  "drag-and-drop",
+  "sorting",
+  "file-explorer",
+  "toolbar"
+ ],
+ "textHash": "75a2256c4a5f6a7502e8562b351e1752486bd045"
+}

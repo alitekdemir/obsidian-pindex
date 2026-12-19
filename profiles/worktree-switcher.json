@@ -1,0 +1,71 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Switch notes and file tree between Git worktrees",
+  "Inspect changed files and diffs",
+  "Preview Markdown across worktrees",
+  "Search and filter worktrees by branch or commit",
+  "Recover open text buffers after worktree deletion"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a Git worktree creator or manager; it only switches between existing worktrees and inspects changes.",
+ "extras": "Uses private Obsidian desktop adapter and metadata APIs; a newer Obsidian version meeting the minimum is not a compatibility guarantee.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "git",
+ "problem": "Obsidian has no built-in way to view and edit notes across multiple Git worktrees within a single vault window.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "258576a6107032314b0dcc53a921799a55bd74f9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "use BRAT to add rohitgirdhar/obsidian-worktree-switcher, select Latest version",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Create worktrees with Git or another tool, for example git worktree add",
+   "plugin": "Git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Git worktree switcher that changes Obsidian's notes and file tree between worktrees in one window while showing diffs and Markdown previews.",
+ "tags": [
+  "command-palette",
+  "ribbon",
+  "local-first",
+  "read-only",
+  "diff"
+ ],
+ "textHash": "68d016890239e311cdfc7009d14d902ce5d017e5"
+}

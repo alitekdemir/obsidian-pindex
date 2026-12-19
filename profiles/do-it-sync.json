@@ -1,0 +1,59 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault notes with do-it notebooks",
+  "Select notebooks and folders to sync",
+  "Preview first sync of a selection",
+  "Sign in to a do-it account"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a task sync; it syncs notes only.",
+ "extras": "Token falls back to data.json in the vault on older Obsidian versions without secret storage, with a settings warning; behavior and limits are specified in a private monorepo.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian vault notes and do-it notes are kept separate, so edits in one place do not appear in the other.",
+ "profiledAt": "2026-12-09",
+ "provider": "Google",
+ "readmeHash": "2e38ca87619f2bce407a17ec0cd150694678bdcc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Two-way sync between your vault and your do-it notes.",
+   "plugin": "do-it",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "do-it account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Two-way sync plugin that mirrors notes between a vault and do-it notebooks as Markdown files.",
+ "tags": [
+  "two-way-sync",
+  "oauth",
+  "supabase",
+  "secret-storage"
+ ],
+ "textHash": "08609f86bc7d55aefdd68dcd685e8d82112f3b1c"
+}

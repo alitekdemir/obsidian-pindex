@@ -1,0 +1,79 @@
+{
+ "also": [
+  "pdf",
+  "ai"
+ ],
+ "audience": [
+  "Chinese-speaking readers",
+  "language learners"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Highlight and underline selected PDF text",
+  "Attach comments and sticky notes to PDF pages",
+  "Explain, translate and annotate selections with an AI model",
+  "Export all annotations into a Markdown note",
+  "Draw stylus ink, shapes and ruler lines on PDF pages"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "AI features need a configured OpenAI-compatible endpoint and key; local OCR is opt-in and downloads about 9.4 MB of engine files on first use; cross-device annotation and ink sync is off by default; API keys are kept in Obsidian's system keychain unless the user switches storage to data.json.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "Obsidian has no built-in way to highlight, comment on, or export annotations from PDFs, and selecting CJK text inside PDFs is unreliable.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "9cde5e911fb6280d1c88473c68a2fa1a8398e689",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Supports any OpenAI-compatible API (DeepSeek, OpenAI, etc.)",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supports any OpenAI-compatible API (DeepSeek, OpenAI, etc.)",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "which travels with whatever sync you already use (Remotely Save, iCloud, …)",
+   "plugin": "Remotely Save",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ruler (pen bar → ruler icon, Apple Notes style)",
+   "plugin": "Apple Notes",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible AI provider key (DeepSeek, OpenAI or custom)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "PDF reader and annotator with highlights, underlines, comments, sticky notes, stylus ink, and AI explain, translate and annotate features.",
+ "tags": [
+  "pdf-annotation",
+  "annotations",
+  "highlights",
+  "openai-compatible",
+  "translation",
+  "stylus"
+ ],
+ "textHash": "d0c1d32e397ec9ef063ad03be6c4e9134932ae29"
+}

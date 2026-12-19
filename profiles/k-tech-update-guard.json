@@ -1,0 +1,68 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Check community plugin and theme updates on demand",
+  "Install only the selected updates from GitHub releases",
+  "Restore the files from before an update",
+  "Ignore items so they are not offered again",
+  "Show release notes and remaining GitHub API calls"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a security or malware scanner; it only checks for and installs community plugin and theme updates.",
+ "extras": "Interface in 10 languages; a support prompt appears on install and on the plugin's own update; without a token GitHub allows roughly 60 requests per hour; sideloaded or BRAT-only items are skipped.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "There is no way to pick which community plugin and theme updates to install, or to roll back the files of an update that went wrong.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "ea6e0feb0cf934ed7fde00063ed71c7060bfaee5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Talks to GitHub at that moment (not a third-party server)",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Lazy Loader: read its settings so delayed items are not treated as disabled",
+   "plugin": "Lazy Loader",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GitHub",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub personal access token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "On-demand checker for community plugin and theme updates that installs only the items you select and can restore the previous files.",
+ "tags": [
+  "plugin-management",
+  "github",
+  "version-history",
+  "api-key"
+ ],
+ "textHash": "04129649c53b36eb062fad69b9b39a040c7dcbf1"
+}
