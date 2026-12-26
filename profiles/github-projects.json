@@ -1,0 +1,70 @@
+{
+ "also": [
+  "project-management"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Open GitHub Projects boards and tables",
+  "Edit items and project fields",
+  "Sync items to notes",
+  "Show backlinks and dependency graphs",
+  "Write project views to Canvas"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Graph view",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Token is stored in plain text in data.json and should not be synced publicly; GitHub Enterprise Server and roadmap layout are not yet supported, and canvas code is shared with the GitLab Boards and Jira Boards plugins.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "GitHub Projects boards and tables are separate from Obsidian notes, so items, their links, and dependencies cannot be viewed or edited inside the vault.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "bb8f506f9f72ec9399606e2c3218000a33b51d3d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin talks to the GitHub API (api.github.com) to load and change your projects",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub personal access token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "GitHub Projects viewer and editor that opens boards and tables in Obsidian, syncs items to notes, and shows links and dependencies.",
+ "tags": [
+  "github",
+  "api-key",
+  "backlinks",
+  "kanban",
+  "issue-tracking"
+ ],
+ "textHash": "868fcbaca60547cd5a519be87d1d516eca814887"
+}

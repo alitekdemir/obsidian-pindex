@@ -1,0 +1,74 @@
+{
+ "also": [
+  "pdf",
+  "annotation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read EPUB, TXT, PDF, Kindle formats, FB2 and CBZ comics from a shelf with progress tracking",
+  "Highlight and annotate books, saving excerpts as wikilinks that jump back to the text",
+  "Ask AI follow-up and whole-book questions backed by local chunked vectors and hybrid retrieval",
+  "Read books aloud with system, online or self-hosted voices, with offline pre-generated audio",
+  "Track reading stats, goals and streaks, and turn highlights into AI flashcards for review"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: the free edition covers EPUB/TXT reading, highlights, export, basic AI and read-aloud; PDF, comics, Kindle import, semantic search, offline audio, stats and advanced AI require a paid Pro license key. All data stays local; only AI features and a public supporter list go online. The rendering engine is foliate-js (MIT) with local patches; companion plugins bz and bz Review are recommended.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "formats",
+ "problem": "Obsidian has no built-in way to read books, so EPUBs, PDFs and comics must be read in separate apps, disconnected from notes and highlights.",
+ "profiledAt": "2026-12-22",
+ "provider": "Decart",
+ "readmeHash": "5f9899a735bb0c0408dedbf0e024b61c82a9d236",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The embedding layer comes from bz (Second Brain).",
+   "plugin": "bz",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "bz",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible endpoint",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Pro license key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "E-book reader that turns Obsidian into a reading app for EPUB, PDF and comics, with highlights, AI Q&A, text-to-speech and reading stats.",
+ "tags": [
+  "ebooks",
+  "epub",
+  "highlights",
+  "pdf-annotation",
+  "text-to-speech",
+  "semantic-search",
+  "kindle"
+ ],
+ "textHash": "6bfbd199cb6371e2bb0f11e425477340760f0efc"
+}

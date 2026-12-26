@@ -1,0 +1,69 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Embed filtered OpenTodo task lists in code blocks",
+  "Create, complete, edit and delete tasks inline in notes",
+  "Sync with an OpenTodo server, queueing changes made offline",
+  "Build blocks visually and quick-capture tasks with quick-add syntax",
+  "Create projects and labels on the server from Obsidian"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No real-time push from the server: changes made elsewhere appear only at the next poll (default 30 s). The plugin contacts only the user's own server (no telemetry, no third-party assets) and stores the API token in Obsidian's secret storage; the interface is translated into 13 languages and filters understand English and French syntax.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": "The author uses OpenTodo to manage tasks and Obsidian for notes, and built the plugin to bridge the two so filtered task lists can live inside notes.",
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to display or act on tasks stored in an OpenTodo server from inside your notes.",
+ "profiledAt": "2026-12-22",
+ "provider": "Decart",
+ "readmeHash": "09145ff001be3cde52783849eff5e7c9a54bb6e5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Obsidian plugin to display and manage OpenTodo tasks directly in your notes",
+   "plugin": "OpenTodo",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenTodo server exposing the v1 API (tested with OpenTodo 1.25.1)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenTodo API token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Integration that embeds filtered OpenTodo task lists in code blocks and lets you create, complete, edit and delete tasks synced with an OpenTodo server.",
+ "tags": [
+  "api-key",
+  "rest-api",
+  "query-language",
+  "quick-capture",
+  "offline",
+  "two-way-sync",
+  "natural-language-dates",
+  "self-hosted"
+ ],
+ "textHash": "418d50e0fc52a7d54f2d13c02be2005e98bcd2dd"
+}

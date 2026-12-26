@@ -1,0 +1,76 @@
+{
+ "also": [
+  "latex",
+  "languages"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert inline and display math from Pinyin",
+  "Switch input sources when entering or leaving math",
+  "Customize rules by folder, note, or tag",
+  "Jump past closing brackets with Tab in math"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Math"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires macOS, Obsidian 1.15.1+, and the macism binary; processes text locally with no network requests, and detailed rules are documented separately.",
+ "intent": "alternative",
+ "intentEvidence": "Adapted from IMSwitch in Math Block",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "math",
+ "problem": "Switching between Chinese Pinyin and English input sources manually interrupts entering math formulas and mixed Chinese-English text on macOS.",
+ "profiledAt": "2026-12-08",
+ "provider": "Meta",
+ "readmeHash": "d1eddfcbdbd2d3ae091a364106bd67f5edc8e2b8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Adapted from IMSwitch in Math Block",
+   "plugin": "IMSwitch in Math Block",
+   "type": "fork"
+  },
+  {
+   "evidence": "When LaTeX Suite is enabled, its snippets and placeholders take priority without double-expanding.",
+   "plugin": "LaTeX Suite",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Mixed-language rules draw on Smart IME",
+   "plugin": "Smart IME",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "macism",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "LaTeX Suite",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "macOS input-source switcher that starts math formulas from Pinyin and switches between Chinese and English automatically in Obsidian.",
+ "tags": [
+  "chinese",
+  "pinyin",
+  "macos",
+  "multilingual",
+  "local-first"
+ ],
+ "textHash": "6f5a6839bb599dc536e0f3e87e81f21ff81ec9aa"
+}

@@ -1,0 +1,61 @@
+{
+ "also": [
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Build directions between the waypoints in a block",
+  "Generate isochrone reachability polygons around a center point",
+  "Resolve POI search terms to place suggestions and coordinates",
+  "Read elevation for the points of a track",
+  "Snap recorded tracks to the road or path network"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a stand-alone routing plugin; it must be installed alongside Places to work.",
+ "extras": "Not a stand-alone plugin; install alongside Places. Usage examples live in the Places sandbox, not in this README.",
+ "intent": "improve",
+ "intentEvidence": "Routing provider for Places using openrouteservice",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Places cannot offer openrouteservice routing on its own, so users lack directions, isochrones, POI search, elevation, and track snapping without a provider plugin.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "8e6df6ff26195c08352f4c5405c4c5b21454ff36",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Routing provider for Places using openrouteservice, with directions, isochrones, POI search, elevation replacement, and track snapping.",
+   "plugin": "Places",
+   "type": "extends"
+  },
+  {
+   "evidence": "Requests go to HeiGIT's host for openrouteservice: routing at /openrouteservice/v2",
+   "plugin": "openrouteservice",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Places",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Routing provider for Places using openrouteservice, with directions, isochrones, POI search, elevation replacement, and track snapping.",
+ "tags": [
+  "maps",
+  "self-hosted"
+ ],
+ "textHash": "603a52f2a49cb1b907a7f0fe4525870869e99faa"
+}

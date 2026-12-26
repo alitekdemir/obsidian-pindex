@@ -1,0 +1,63 @@
+{
+ "also": [
+  "search",
+  "canvas"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with notes and canvases through tool calls",
+  "Manage multiple conversation sessions",
+  "Search the vault with keyword and semantic search",
+  "Read and write notes and canvas cards",
+  "Attach text files and images to prompts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Image attachments need a vision-capable model; semantic search falls back to keyword search when embeddings are unavailable; API keys and settings are stored locally in the plugin's data.json, and write backups in the plugin folder.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Asking an AI about a vault usually means pasting notes manually or sending the whole vault, which is impractical for large vaults and gives no way to act on the results.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "9bff1570129c9b3dba8ed8c78f17a108e259549f",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible chat provider API key",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Embedding provider API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "AI chat assistant that reads and writes vault notes and canvases through tool calls, with sessions, hybrid search, and your own provider.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "openai-compatible",
+  "byok",
+  "semantic-search",
+  "tool-calling"
+ ],
+ "textHash": "c32a093b5afd4c93b331ed77522bddef42ecfdbe"
+}

@@ -1,0 +1,69 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Discover TaskNotes project hierarchies and subtask prerequisites",
+  "Schedule finish-to-start dependencies with 24-hour gaps and durations",
+  "Enforce hard deadlines via backward scheduling of children",
+  "Render a Gantt timeline of root projects, nested projects, and tasks",
+  "Retain project-card hex colors across TaskNotes Kanban and Gantt views"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Privacy: works entirely within the active vault with no network requests; Google Calendar sync delegates to TaskNotes, which retains all OAuth credentials. Functional requirements and limitations live in Tasknotes-PM-requirements.md; release process in RELEASING.md. The plugin intentionally never removes a dependency when a task stops being a subtask.",
+ "intent": "improve",
+ "intentEvidence": "Tasknotes-PM is an Obsidian companion plugin for TaskNotes.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "TaskNotes projects lack scheduling: no finish-to-start dependencies, deadline enforcement, Gantt timeline, or persistent project colors across views.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "a5cd702ad456d044a5ce6b6335f5557d51ec95e4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Tasknotes-PM is an Obsidian companion plugin for TaskNotes.",
+   "plugin": "TaskNotes",
+   "type": "extends"
+  },
+  {
+   "evidence": "it asks the installed TaskNotes plugin to run TaskNotes' own local Google Calendar sync",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Companion plugin for TaskNotes that schedules project dependencies and deadlines, renders a Gantt timeline, and retains project-card colors across views.",
+ "tags": [
+  "scheduling",
+  "timeline",
+  "due-dates",
+  "google-calendar",
+  "color-palette"
+ ],
+ "textHash": "eba5791a043336aa58843af4fafd8feb3c7122dd"
+}

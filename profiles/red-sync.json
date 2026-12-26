@@ -1,0 +1,77 @@
+{
+ "also": [
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Live-sync vaults between devices through a self-hosted server",
+  "Merge concurrent edits instead of conflicting, keeping conflicted copies",
+  "Encrypt vault contents end-to-end per vault on the device",
+  "Keep 30 days of file history with per-save versions and restore",
+  "Share single folders with Linux devices such as AI-agent servers"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Self-hosted only: no hosted service and nothing to pay for; requires Obsidian 1.13 or later, and the .obsidian settings folder is not synchronised.",
+ "intent": "alternative",
+ "intentEvidence": "Red Sync is a self-hosted alternative to a sync subscription.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Syncing vaults between devices normally means a paid sync subscription or a hosted service; Red Sync lets you run your own server instead.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "dba8b0eac6b5d74d621e2829f1477fdfd87b8ff4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Red Sync is a self-hosted alternative to a sync subscription.",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Cloudflare R2 keeps every file and a snapshot of each vault",
+   "plugin": "Cloudflare R2",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Red Sync server",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "invite code from the server's owner",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Cloudflare R2 bucket",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Self-hosted sync plugin that keeps vaults in sync between your devices through your own server, with optional end-to-end encryption.",
+ "tags": [
+  "self-hosted",
+  "end-to-end-encryption",
+  "conflict-resolution",
+  "version-history",
+  "obsidian-sync",
+  "cloudflare"
+ ],
+ "textHash": "26607a9d680c8a0f98b1e1ccd9646a2e0f8c105e"
+}

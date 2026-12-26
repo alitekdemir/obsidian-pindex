@@ -1,0 +1,72 @@
+{
+ "also": [
+  "graph",
+  "properties"
+ ],
+ "audience": [
+  "researchers",
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Index typed frontmatter notes as classes, individuals and properties",
+  "Draw an ontology graph with stated and inferred edges",
+  "Run local OWL 2 EL reasoning over the vault",
+  "Answer SPARQL queries, including in-note code blocks",
+  "Apply reviewed frontmatter edits and model-extracted facts as diffs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only. Assisted ingest and the Jev typed-decision option are off by default; nothing is sent until an endpoint is set, and the Jev helpers are described as unevaluated research candidates. Plain http endpoints other than this machine are refused unless explicitly allowed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Backlinks tell you two notes are related but cannot tell you how; the author wanted a typed graph that people and AI tools can follow, check and cite.",
+ "primary": "data",
+ "problem": "Backlinks show that two notes are related but not how, so a vault cannot answer questions such as which notes are animals by inheritance.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "42f8aa9eb5bd2aefe6de60514cbcb65662e47cdc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The in-note surface and its two tokens follow Cristian Vasquez's Dot Triples",
+   "plugin": "Dot Triples",
+   "type": "inspired"
+  },
+  {
+   "evidence": "The plugin's optional Estate corpus profile reads that spec directly.",
+   "plugin": "VisionFlow",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Model endpoint key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Plugin that turns typed frontmatter notes into an ontology with a graph, local OWL 2 EL reasoning, SPARQL queries and reviewed edits.",
+ "tags": [
+  "knowledge-graph",
+  "yaml",
+  "wikilinks",
+  "local-first",
+  "llm",
+  "openai-compatible"
+ ],
+ "textHash": "a15d2dccce372abd39612c66e45f920ce01f3d51"
+}

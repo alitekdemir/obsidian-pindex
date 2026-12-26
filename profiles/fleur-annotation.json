@@ -1,0 +1,104 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Highlight selected text with customizable colors",
+  "Underline text in solid, dashed, dotted, or wavy styles",
+  "Attach personal comments to selected text",
+  "Explain, translate, and auto-annotate selected text with AI",
+  "Manage annotations in a sidebar and export them as a Markdown note"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "API key defaults to Obsidian SecretStorage (system keychain); switching storage to data.json keeps it in plaintext inside the vault and syncs with it, with a settings-page warning. Plugin is offline by default with no telemetry, analytics, or ads.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "PDF annotation plugins don't cover Markdown files, so the author built native Markdown highlighting and annotation with AI-powered reading assistance, one-click export, and lightweight setup.",
+ "primary": "annotation",
+ "problem": "Obsidian has no native way to highlight, underline, or comment on Markdown text, and PDF annotation plugins don't cover Markdown files.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "84bf1d725dd5a13c0174bb2a80dd73bfcc4ccad5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If FleurDict is installed and enabled, lookups are handed to the FleurDict plugin instead",
+   "plugin": "FleurDict",
+   "type": "integrates"
+  },
+  {
+   "evidence": "queries public dictionary services: Youdao (dict.youdao.com, JSON API) and the Free Dictionary API (api.dictionaryapi.dev)",
+   "plugin": "Youdao",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the Free Dictionary API (api.dictionaryapi.dev). Only the queried word goes out — never the surrounding text or context",
+   "plugin": "Free Dictionary API",
+   "type": "integrates"
+  },
+  {
+   "evidence": "so the vault sync service you already use (Obsidian Sync, iCloud, Remotely Save, etc.) carries it between desktop and mobile",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "so the vault sync service you already use (Obsidian Sync, iCloud, Remotely Save, etc.) carries it between desktop and mobile",
+   "plugin": "iCloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "so the vault sync service you already use (Obsidian Sync, iCloud, Remotely Save, etc.) carries it between desktop and mobile",
+   "plugin": "Remotely Save",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key (DeepSeek, OpenAI, Zhipu AI, Moonshot, Alibaba Qwen)",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "FleurDict",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "vault sync service (Obsidian Sync, iCloud, Remotely Save)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Youdao and Free Dictionary API dictionary services",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Markdown reading and annotation plugin: highlight, underline, comment on text, AI explain/translate/annotate, sidebar management, export, and dictionary lookup.",
+ "tags": [
+  "annotations",
+  "highlights",
+  "translation",
+  "dictionary",
+  "youdao",
+  "deepseek",
+  "openai",
+  "qwen"
+ ],
+ "textHash": "59ce463b0e31ae9c2a5929794715ac9fa166c9b9"
+}

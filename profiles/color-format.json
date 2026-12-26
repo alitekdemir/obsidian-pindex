@@ -1,0 +1,66 @@
+{
+ "also": [
+  "ai",
+  "appearance"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Beautify selected text or whole notes with rule-based and AI-assisted cleanup plus a review step before writing back",
+  "Apply color palettes, heading levels, chapter numbering and character highlights in a mobile-style preview sidebar without changing the text itself",
+  "Organize Markdown files and folders by splitting chapter collections and normalizing filenames and H1 headings with preview, backups, trash and rollback",
+  "Configure DeepSeek or OpenAI-compatible Chat Completions endpoints, store the API key in secret storage, and view spending and account balance"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a color-code converter or theme tool; it AI-typesets text, colors notes, and organizes files and folders.",
+ "extras": "Desktop-only (isDesktopOnly: true, Obsidian desktop 1.15.1+); Chinese UI; MPL-2.0; AI features send selected text or note content to the configured provider and require confirming a data-sharing notice; API key stored in Obsidian secret storage, never in data.json.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "formatting",
+ "problem": "Manually cleaning messy Markdown, adding visual color schemes, and organizing chapter collections in Obsidian is tedious and error-prone.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "04222176f25aebf516c05e7e94fd4d82c6a1a92d",
+ "readmeSource": "README.md#English",
+ "relations": [
+  {
+   "evidence": "Thanks to ColorTxt (MPL-2.0) for inspiration and reference on palettes, prompt organization, segmentation budgeting and fidelity validation.",
+   "plugin": "ColorTxt",
+   "type": "inspired"
+  },
+  {
+   "evidence": "works with DeepSeek and OpenAI-compatible Chat Completions endpoints",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "compatible AI endpoint (DeepSeek or OpenAI-compatible Chat Completions)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "AI-powered formatting and coloring plugin that beautifies selected text or whole notes, applies color palettes and heading levels, and organizes Markdown files and folders.",
+ "tags": [
+  "deepseek",
+  "openai-compatible",
+  "llm",
+  "color-palette",
+  "chinese"
+ ],
+ "textHash": "83ce67e55c30e57aa64947f73340e799d098ce5e"
+}

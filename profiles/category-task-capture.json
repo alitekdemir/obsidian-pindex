@@ -1,0 +1,68 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add New task button to a Base",
+  "Open TaskNotes creation form from a Base row",
+  "Save tasks to the row-specified folder",
+  "Save tasks to category or item tasks folders"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Uses TaskNotes 5.2.0 internals; later TaskNotes versions may change that interface. Runs locally with no network requests.",
+ "intent": "improve",
+ "intentEvidence": "Add a New task button to an Obsidian Base.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Obsidian Bases has no button to create a TaskNotes task saved to the folder specified by a row.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "b33e9b79014c766d7b5f157d056922491fb41be7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Add a New task button to an Obsidian Base.",
+   "plugin": "Obsidian Bases",
+   "type": "extends"
+  },
+  {
+   "evidence": "It looks up the destination in the current vault and delegates the form and task creation to TaskNotes.",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Obsidian Bases",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Button for Obsidian Bases that opens the TaskNotes creation form and saves tasks to a folder specified by the row.",
+ "tags": [
+  "tasknotes",
+  "quick-capture",
+  "obsidian-uri"
+ ],
+ "textHash": "08b25fc524bfb673d7466140075eeb3208cfcef4"
+}

@@ -1,0 +1,78 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add inline comments to Markdown text",
+  "Show comment cards in margin and sidebar",
+  "Suggest edits with accept and reject",
+  "Format comment text and customize highlight colors",
+  "Print comments in PDF export margin"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a Notion integration; it stores comments inline in Markdown files.",
+ "extras": "Fork of Document Comments; includes an agent skill and validation script for the comment format; no network, telemetry, or accounts.",
+ "intent": "alternative",
+ "intentEvidence": "This is a fork of Document Comments by Kyle McDonald (@kylemcd).",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "Obsidian has no built-in way to attach threaded comments to specific text while keeping them inside the note file.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "d36a85c778202235de032634a6e49757b085b587",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is a fork of Document Comments by Kyle McDonald (@kylemcd).",
+   "plugin": "Document Comments",
+   "type": "fork"
+  },
+  {
+   "evidence": "Pair this fork with Notion Selection Toolbar, another plugin of mine.",
+   "plugin": "Notion Selection Toolbar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The optional Commander plugin can add commands to the editor menu.",
+   "plugin": "Commander",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Commander",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Notion Selection Toolbar",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Inline comment plugin that stores comments as HTML comments in Markdown, shows margin cards, and adds suggesting mode and PDF comment export.",
+ "tags": [
+  "comments",
+  "annotations",
+  "highlights",
+  "pdf-annotation"
+ ],
+ "textHash": "66f58638ab5d13508bfa24fecd05ef011a21465b"
+}

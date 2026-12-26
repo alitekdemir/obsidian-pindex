@@ -1,0 +1,88 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Stream agent replies in a sidebar chat panel with inline approvals",
+  "Attach notes, selections, and @-mentioned notes as context with a Context Inspector",
+  "Approve or deny tool calls, permission changes, and t3c-edit proposals with Diff preview",
+  "Insert or copy replies as neutralized Markdown at the editor cursor",
+  "Pin sessions to notes or projects and search session history"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a T3 Code installer or server; it is a client that requires T3 Code already running on your machine.",
+ "extras": "Plugin UI is currently Chinese-only; desktop only (Windows/macOS/Linux), mobile unsupported; directory entry states it has not been manually reviewed by Obsidian staff; free and open source (MIT).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no way to run local coding agents like Codex or Claude Agent against your notes, forcing copy-paste between apps and leaving the vault to approve edits.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "a7e6cdbc49ccd48f0f3219b25ac22528779d8387",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A native Obsidian sidebar for T3 Code — stream replies, attach notes, approve tool calls",
+   "plugin": "T3 Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "agents already signed in on your computer — Codex, Claude Agent, Antigravity, or any ACP agent T3 Code supports",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "agents already signed in on your computer — Codex, Claude Agent, Antigravity, or any ACP agent T3 Code supports",
+   "plugin": "Claude Agent",
+   "type": "integrates"
+  },
+  {
+   "evidence": "agents already signed in on your computer — Codex, Claude Agent, Antigravity, or any ACP agent T3 Code supports",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "T3 Code",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "AI agent provider account (OpenAI/Anthropic)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 22",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Sidebar client for local T3 Code coding agents that streams replies, attaches notes as context, and approves agent edits inside Obsidian.",
+ "tags": [
+  "ai-agents",
+  "codex",
+  "claude",
+  "antigravity",
+  "tool-calling"
+ ],
+ "textHash": "ea28e0cfb9a6ca8c9ea81474781d4e8d4df9b341"
+}

@@ -1,0 +1,64 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Classify tracks from named OpenStreetMap features along and around them",
+  "Name tracks by identifying the named ways a track follows",
+  "Build tracks using a maplibre-gl map tool",
+  "Play back routes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a stand-alone plugin; it only works alongside Places.",
+ "extras": "Usage examples live in the sandbox, not this README; network-request details for track requests are listed by the track-matching provider's plugin.",
+ "intent": "improve",
+ "intentEvidence": "Provider for Places, with track classification and naming, track building, and route playback.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "The Places plugin alone cannot classify, name, build, or play back tracks and routes.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "c03288a80decee750b4ab7b30400fa9c83dec411",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Provider for Places, with track classification and naming, track building, and route playback.",
+   "plugin": "Places",
+   "type": "extends"
+  },
+  {
+   "evidence": "Reads named OpenStreetMap features along and around a track",
+   "plugin": "OpenStreetMap",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Overpass requests go to",
+   "plugin": "Overpass",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Places",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 3
+ },
+ "summary": "Companion plugin for Places providing track classification, track naming, track building, and route playback.",
+ "tags": [
+  "maps"
+ ],
+ "textHash": "3312a853f655a0a29d7de5c02246ee2677ff1b45"
+}

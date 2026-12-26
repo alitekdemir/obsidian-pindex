@@ -1,0 +1,77 @@
+{
+ "also": [
+  "tags",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import .eml and .msg emails",
+  "Auto-tag emails with keyword, sender, and domain filters",
+  "Track task status from email replies and status phrases",
+  "Build a dashboard with charts and recurring-tag reports",
+  "Encrypt stored records and export CSV"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; 0.x early development with changing record format; export CSV before updating; CSV exports are plain text; uninstalling deletes records; 50 MB import limit.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Obsidian has no built-in way to turn incoming emails into tagged records and track task status from replies.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "a10fc3a66f7eb063ee7351c678e80df7d5bcd9af",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Classic Outlook (Windows): drag a message onto the dashboard",
+   "plugin": "Outlook",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Gmail (web): open the email → ⋮ → Download message → drop the .eml file.",
+   "plugin": "Gmail",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Obsidian 1.13 or later (desktop)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Outlook",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Gmail",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Email-to-task tracker that imports .eml/.msg messages, auto-tags them, and follows task status from replies.",
+ "tags": [
+  "email",
+  "outlook",
+  "tasks-plugin",
+  "tasknotes",
+  "encryption",
+  "milestones",
+  "due-dates"
+ ],
+ "textHash": "cceb2b52d068553894803f147558845a80c650cc"
+}

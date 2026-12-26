@@ -1,0 +1,75 @@
+{
+ "also": [
+  "ttrpg",
+  "drawing"
+ ],
+ "audience": [
+  "worldbuilders",
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Generate random coats of arms from a name or seed",
+  "Build arms manually from shield shapes, fields, ordinaries and charges",
+  "Save arms to a searchable library and find unused ones",
+  "Embed arms in notes as blocks or inline shields",
+  "Import custom SVG and WMF art and export arms as SVG or PNG"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "An optional bundled charge pack of about 28 fantasy charges from game-icons.net (CC BY 3.0) can be toggled off; no other third-party artwork ships with the plugin, though commercial SVG/WMF art packs such as heraldryclipart.com can be imported. EPS is not supported.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "images",
+ "problem": "Worldbuilders and TTRPG GMs writing about fictional places and characters have no way to create, keep and display coats of arms inside Obsidian.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "9b871542b9bc5022435e4f8592b1f12f3d68be4e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Register a provider on load — e.g. from a Templater startup script",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "api is bound to the .api of the plugin named in Connector plugin id (default randomness)",
+   "plugin": "Randomness",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Randomness",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Generates or hand-builds coats of arms, saves them to a library, and embeds them in notes as blocks or inline shields.",
+ "tags": [
+  "worldbuilding",
+  "svg",
+  "image-generation",
+  "png",
+  "templater"
+ ],
+ "textHash": "9ae686fcbe1a001396b4302bcb5884e7e0b9440f"
+}

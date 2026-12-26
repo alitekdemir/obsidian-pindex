@@ -1,0 +1,85 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Translate Obsidian Release Notes side-by-side into Simplified Chinese beneath each heading, paragraph, and list item",
+  "Translate Community Plugins browser cards and plugin detail pages/READMEs, including popout modal windows",
+  "Switch translation engines from the toolbar dropdown (Google, MyMemory, OpenAI-compatible LLM)",
+  "Hide or re-translate Chinese translations with one click",
+  "Cache translations locally per engine with LRU cache up to 3,000 entries"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a translator for your vault notes; it only translates Obsidian's built-in Release Notes and Community Plugins browser UI text.",
+ "extras": "Privacy disclosure: only public UI text currently displayed in Obsidian's Release Notes or Community Plugins browser is sent to the chosen translation provider; vault notes are never read or uploaded, and settings and cached translations are stored locally in data.json.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Obsidian's Release Notes and Community Plugins browser are English-only, leaving Simplified Chinese users without readable translations of changelogs, plugin cards, and READMEs.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "731e727e05c4d4b71b88cb5abe17c5430e91db9b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "free translation providers (Google Translate with automatic MyMemory fallback)",
+   "plugin": "Google Translate",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Free · MyMemory (proxy-free fallback)",
+   "plugin": "MyMemory",
+   "type": "integrates"
+  },
+  {
+   "evidence": "any OpenAI-compatible LLM API (DeepSeek, OpenAI, local Ollama, etc.)",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "any OpenAI-compatible LLM API (DeepSeek, OpenAI, local Ollama, etc.)",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "API Key (optional for local Ollama)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible LLM API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "local Ollama server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Side-by-side Simplified Chinese translator for Obsidian Release Notes, Community Plugins cards, and plugin READMEs, free engines or OpenAI-compatible LLM.",
+ "tags": [
+  "chinese",
+  "google-translate",
+  "llm",
+  "openai-compatible",
+  "deepseek",
+  "ollama"
+ ],
+ "textHash": "2f08d7a98ec5a41e781dcfca990006029c7f554b"
+}

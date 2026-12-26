@@ -1,0 +1,64 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Surface related notes while writing via paragraph focus or whole-note scan",
+  "Discover unlinked semantically distinct notes and 2-hop concept bridges",
+  "Run active semantic search from the sidebar",
+  "Filter results with interactive context chips and a feedback loop",
+  "Index the vault with hardware-adaptive local embedding and reranker models"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general-purpose vector database or knowledge graph; it only surfaces related notes and connections within Obsidian Markdown writing and retrieval workflows.",
+ "extras": "Desktop Obsidian only; mobile is not supported. Installing via Community Plugins provides only plugin assets—the local Python engine folder (or a private remote engine URL) must be set up separately. Further docs in AGENTS.md and docs/.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Obsidian's keyword search misses semantically related notes, and unlinked connections between notes stay hidden while writing.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "e2e416273b601ee4c3673cea57320cdca6ce52c9",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python 3.11+",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "uv",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "SEMANTIX_API_TOKEN",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Local-first semantic retrieval plugin that surfaces related notes and unexpected connections as you write, powered by local models.",
+ "tags": [
+  "semantic-search",
+  "embeddings",
+  "offline",
+  "hugging-face"
+ ],
+ "textHash": "100e97ca2052dd27cceed05672be100a49f2d163"
+}

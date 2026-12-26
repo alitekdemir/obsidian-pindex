@@ -1,0 +1,75 @@
+{
+ "also": [
+  "import",
+  "export"
+ ],
+ "audience": [
+  "beancount users",
+  "accountants"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Parse and edit Beancount ledgers",
+  "Display accounting dashboards and reports",
+  "Reconcile account balances",
+  "Import CSV statements with rules",
+  "Export HTML/PDF reports and annual posters"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Local-first and offline with no network access; optional Fava/Python features; desktop-only PDF/PNG export and Fava launcher; built-in English and Simplified Chinese.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "finance",
+ "problem": "Obsidian users who keep Beancount ledgers lack a native way to view dashboards, reconcile balances, import CSV statements, edit .bean files, and export reports without Python or external tools.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "ac3edadbf22ac6a7ce7d4d83ac8938a074e2cd85",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Optional Fava Launcher (Desktop) — If you already have Python and Fava installed, launch/stop Fava for the active ledger",
+   "plugin": "Fava",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Fava Dashboards",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Fava",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "fava-dashboards",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Pure TypeScript Beancount accounting dashboard with reconciliation, CSV import, .bean editing, and HTML/PDF report and poster export.",
+ "tags": [
+  "budgeting",
+  "currency"
+ ],
+ "textHash": "326066c5d11837a4aa0dd4d835662a8fe28d99ff"
+}

@@ -1,0 +1,71 @@
+{
+ "also": [
+  "publishing"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Approve or deny incoming comments",
+  "List waiting comments, reactions and mentions",
+  "Write comments and emoji reactions",
+  "Show conversation under each post",
+  "Update approved comments list in front matter"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a notifier server; it is the Obsidian client that connects to one to approve and read Webmention comments.",
+ "extras": "Works on desktop and mobile; conversation display works without a server, other Webmention servers are planned, external pages are limited to 512 KiB and shown with a safe Markdown subset, and there is no telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Markdown site owners have no way in Obsidian to approve incoming Webmention comments or read the conversation under a post.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "8080867c7a652e1d11c2c7aceabd33d7a84cb9c5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It pairs with the notifier server and works with any notifier that follows its SPEC.md.",
+   "plugin": "notifier server",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the notifier server, Markmallow's built-in one, or any server that follows SPEC.md",
+   "plugin": "Markmallow",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "notifier server",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "notifier key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Obsidian client for a self-hosted Webmention comment system that approves comments, writes comments and reactions, and shows conversations under posts.",
+ "tags": [
+  "comments",
+  "blog",
+  "self-hosted",
+  "api-key",
+  "notifications"
+ ],
+ "textHash": "727b583a6e34d2cff62ba087d03a7d0cfed60f5c"
+}

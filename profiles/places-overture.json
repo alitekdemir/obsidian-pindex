@@ -1,0 +1,75 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search Overture Maps POIs by name or area or coordinates",
+  "Query local place data with VaultQuery",
+  "Download Overture Maps release details and place data for selected areas",
+  "Schedule background refreshes for configured Overture Maps tables"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a stand-alone Overture Maps search; it is a search provider that only works installed alongside the Places plugin.",
+ "extras": "Not stand-alone: must be installed alongside Places, with usage examples in the Places sandbox rather than this README. Downloads can reveal the approximate area of the vault.",
+ "intent": "improve",
+ "intentEvidence": "This is not a stand-alone plugin, to use, install along side Places.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "The Places plugin cannot search Overture Maps place data by name or coordinates, nor query local place tables with VaultQuery.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "3d18ee089f01c01ec196706cd5bdd0159a535597",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is not a stand-alone plugin, to use, install along side Places.",
+   "plugin": "Places",
+   "type": "extends"
+  },
+  {
+   "evidence": "VaultQuery schedules refreshes for configured Overture Maps tables.",
+   "plugin": "VaultQuery",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Search provider for Places using Overture Maps.",
+   "plugin": "Overture Maps",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Places",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Overture Maps API key",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "VaultQuery",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Search provider for Places that searches Overture Maps by name or coordinates and queries local place data with VaultQuery.",
+ "tags": [
+  "maps",
+  "api-key"
+ ],
+ "textHash": "23c69c8a2a365f1975cb034e43422efb814c694c"
+}

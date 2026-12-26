@@ -1,0 +1,66 @@
+{
+ "also": [
+  "navigation",
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show backlinks and outgoing links as side-pane cards",
+  "Draw curves from each card to the linked text",
+  "Sync side panes with note scrolling",
+  "Navigate between notes by clicking cards",
+  "List similar notes through Verbex"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Outgoing links"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; reading view is partly supported and side panes do not follow scrolling there. The plugin makes no network requests and has no accounts, payments or telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Backlinks and outgoing links sit in separate panes away from the note text, so seeing which words a link connects to means jumping between views.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "7d1d4f213ce9e7dc8dd5e1dfbc5f4fef398dbd5d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If you also use the Verbex plugin, a folded Similar notes row sits above the cards.",
+   "plugin": "Verbex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Obsidian's Note composer core plugin does the merging.",
+   "plugin": "Note composer",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Verbex",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Shows backlinks and outgoing links as cards in side panes beside the note, with curves tying each card to the text it connects to.",
+ "tags": [
+  "backlinks",
+  "wikilinks",
+  "split-view"
+ ],
+ "textHash": "823321001ae4f6d60188561db60b63563100afb4"
+}

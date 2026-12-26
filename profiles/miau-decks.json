@@ -1,0 +1,104 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import decks from pasted card lists or public Moxfield links",
+  "Set one or two commanders and manage deck sections",
+  "Suggest card improvements and similar cards from Scryfall",
+  "Query card prices via Scryfall, MYP Cards, and ReefAPI/LigaMagic",
+  "Analyze deck colors, mana curve, and card functions while tracking owned quantities"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a flashcard deck plugin; it manages Magic: The Gathering card decks.",
+ "extras": "GPL-3.0-only; independent project not affiliated with Wizards of the Coast, Obsidian, or the cited services. LigaMagic price queries consume ReefAPI credits; README is in Portuguese.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian has no visual Magic: The Gathering deck manager with card data, prices, improvement suggestions, and collection tracking.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "a28711b3bf0046080f1c3aaeb3363f5f6ccf40b9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "BRAT permanece como alternativa para instalação e atualização a partir do repositório.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cartas parecidas vêm do Scryfall, por tipo, identidade de cor e habilidades",
+   "plugin": "Scryfall",
+   "type": "integrates"
+  },
+  {
+   "evidence": "somente o ID público do deck de um link aceito, por ação explícita de importar",
+   "plugin": "Moxfield",
+   "type": "integrates"
+  },
+  {
+   "evidence": "MYP pode ser consultado sem token.",
+   "plugin": "MYP Cards",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Uma consulta LigaMagic consome quatro créditos ReefAPI; exige conta/chave e saldo.",
+   "plugin": "ReefAPI/LigaMagic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "uma consulta diária à série pública PTAX venda SGS 1",
+   "plugin": "Banco Central do Brasil",
+   "type": "integrates"
+  },
+  {
+   "evidence": "O link EDHREC vem de related_uris.edhrec do Scryfall, quando disponível",
+   "plugin": "EDHREC",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "ReefAPI key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "MYP Cards token",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "ReefAPI account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "ReefAPI credits",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Visual Magic: The Gathering deck manager for Obsidian: import decks, set commanders, get improvement suggestions, price quotes, and deck analysis.",
+ "tags": [
+  "inventory",
+  "card-view",
+  "currency",
+  "api-key",
+  "secret-storage"
+ ],
+ "textHash": "1eef9e9f6c6b5ac8c43bbd628529f035f56cb9b2"
+}

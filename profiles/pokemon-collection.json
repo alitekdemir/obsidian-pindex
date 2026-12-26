@@ -1,0 +1,85 @@
+{
+ "also": [
+  "csv"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Look up cards, printings, and market prices via the TCGdex API",
+  "Track collection value, price history, and biggest price moves",
+  "Check which decks can be built from owned cards using Pokémon TCG Live lists",
+  "Collect sets, Pokémon, or illustrators with owned/missing progress and wishlist",
+  "Import and export CSV from Collectr, TCGplayer, and Cardmarket"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a Pokémon video-game or merchandise tracker; it manages Pokémon Trading Card Game cards only.",
+ "extras": "Unofficial fan project, not affiliated with Nintendo, Creatures, GAME FREAK, The Pokémon Company, Cardmarket or TCGplayer; free with optional Ko-fi support; full documentation lives on an external site.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no way to track a Pokémon TCG collection: cards, printings, prices, decks, and set completion all live outside the vault.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "e747a5a417c44e5d2be7030ec14ab00840e7e4df",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Card data, images and prices come from the free TCGdex API.",
+   "plugin": "TCGdex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "CSV import and export. Reads files from Collectr, TCGplayer and Cardmarket.",
+   "plugin": "Collectr",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cardmarket or TCGplayer prices for each printing and condition",
+   "plugin": "TCGplayer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cardmarket links are only opened when you click them.",
+   "plugin": "Cardmarket",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Paste a list from Pokémon TCG Live.",
+   "plugin": "Pokémon TCG Live",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install the BRAT plugin, choose Add beta plugin and enter Erni0k/PokeObsidian.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "TCGdex",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Pokémon TCG collection manager keeping cards as Markdown notes, with TCGdex printings and price lookup, collection value, missing cards, and buildable decks.",
+ "tags": [
+  "inventory",
+  "dashboard",
+  "gallery",
+  "offline",
+  "multilingual",
+  "japanese"
+ ],
+ "textHash": "532199551bf45bdaa34e54199c40785853903e68"
+}

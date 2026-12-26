@@ -1,0 +1,69 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes, canvases, and attachments across Windows, Android, and iOS/iPadOS through Quark Drive",
+  "Preview and manually confirm the first sync before applying changes",
+  "Sign in by QR code or encrypted authorization code and manage the saved session",
+  "Resolve sync conflicts by keeping one version or merging text sections",
+  "Insert Quark Drive files into notes as links or local copies and stream video in Obsidian"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Warns that it uses Quark Drive's unofficial web API, so API or account-permission changes may interrupt sign-in or sync; iOS/iPadOS transport and Android/iOS video playback still need device testing. Settings default to Simplified Chinese; manual install from GitHub Releases requires Obsidian 1.11.4 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian offers no way to keep notes, canvases, and attachments in sync between Windows and Android devices using Quark Drive storage.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "54b3d83e4c2227a96cd0acf406f94a56ff48b444",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync Obsidian notes, canvases, and attachments through Quark Drive on Windows, Android, and iOS/iPadOS.",
+   "plugin": "Quark Drive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "select Sign in with QR code and confirm the login in the Quark app",
+   "plugin": "Quark app",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Quark Drive account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Quark app",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Cross-device sync of Obsidian notes, canvases, and attachments through Quark Drive on Windows, Android, and iOS/iPadOS.",
+ "tags": [
+  "conflict-resolution",
+  "version-history",
+  "secret-storage"
+ ],
+ "textHash": "27f3f4fbbb304a2b2edfaa8b31e80d746ba2ba73"
+}

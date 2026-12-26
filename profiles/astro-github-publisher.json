@@ -1,0 +1,78 @@
+{
+ "also": [
+  "integrations",
+  "export"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Detect Astro collections and Zod schema fields from repository config",
+  "Map and auto-fill frontmatter fields for a note",
+  "Commit a note and its attachments to GitHub in one atomic commit",
+  "Convert Obsidian Markdown syntax to Astro-compatible Markdown",
+  "Inspect and import published articles back into the vault"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general GitHub backup or sync tool; it commits notes as Astro content collection entries.",
+ "extras": "Bilingual English/Simplified Chinese interface; settings export leaves out tokens and publish history by default; requires Obsidian 1.13.0 or higher and works on desktop and mobile.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Publishing to an Astro content collection means matching its Zod schema, rewriting Obsidian syntax and committing notes with their attachments by hand.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "eb52c599f9bb045ea238eec692d80e0910f25504",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "publishing notes and local attachments directly to an Astro GitHub repository",
+   "plugin": "Astro",
+   "type": "integrates"
+  },
+  {
+   "evidence": "commit published notes and attachments using your configured GitHub Personal Access Token",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "GitHub Personal Access Token",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Astro GitHub repository",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Publishes notes and local attachments to an Astro GitHub repository, mapping frontmatter to detected Zod schemas and importing published articles back.",
+ "tags": [
+  "github",
+  "astro",
+  "static-site",
+  "openai-compatible"
+ ],
+ "textHash": "8edff7267e27356525ad2f6d0bb2248063a16669"
+}

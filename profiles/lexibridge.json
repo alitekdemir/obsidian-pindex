@@ -1,0 +1,101 @@
+{
+ "also": [
+  "flashcards",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Look up words offline with the locally installed ECDICT English-Chinese dictionary, or enrich one word at a time with Youdao",
+  "Create and refresh structured vocabulary notes from Markdown and frontmatter templates, preserving content under protected headings",
+  "Preview and insert WikiLinks, with non-destructive virtual links, hover previews, and configurable click actions",
+  "Synchronize selected Eudic wordbooks with mapped local vocabulary folders using three alignment strategies",
+  "Export vocabulary notes one way to Anki through AnkiConnect, preserving note and card IDs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Page preview",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Plugin is in 0.x development with features and data structures subject to change; the whole-file ECDICT installer and Anki export require desktop Obsidian; the Eudic token is stored as plain text in the plugin's data.json and should not be published or shared.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Obsidian has no built-in dictionary lookup or vocabulary-note workflow, so language learners juggle external dictionary apps and hand-made notes.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "43421f26d27d1f0970d9332e900c11eb04768055",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Install and enable Note Definitions separately, then register the vocabulary folder in its settings.",
+   "plugin": "Note Definitions",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Optionally send vocabulary notes one way to Anki through AnkiConnect.",
+   "plugin": "AnkiConnect",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Eudic is an optional wordbook connector, not a general definition source.",
+   "plugin": "Eudic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Youdao is an optional, user-initiated online source.",
+   "plugin": "Youdao",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ECDICT is the default definition source.",
+   "plugin": "ECDICT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The project structure is based on the Obsidian Sample Plugin.",
+   "plugin": "Obsidian Sample Plugin",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "AnkiConnect",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Eudic Open API token",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Note Definitions",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Local-first English-Chinese dictionary toolkit: offline ECDICT definitions, vocabulary notes, WikiLinks, Youdao enrichment, Eudic wordbook sync, one-way Anki export.",
+ "tags": [
+  "english",
+  "chinese",
+  "offline",
+  "anki",
+  "youdao",
+  "wikilinks",
+  "hover-preview"
+ ],
+ "textHash": "a404207008ccf5d5305556527a5f5d7de7d6f391"
+}

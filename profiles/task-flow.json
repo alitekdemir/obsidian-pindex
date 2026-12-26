@@ -1,0 +1,60 @@
+{
+ "also": [
+  "tasks",
+  "graph"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Draw task dependencies as a node graph",
+  "Link tasks by dragging between nodes",
+  "Create new tasks by dropping on empty canvas",
+  "Arrange nodes with layout, date axis and lanes",
+  "Edit task name, dates, priority and tags in place"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general diagramming or canvas tool; it only draws task lines from the Tasks plugin and writes dependency fields back to them.",
+ "extras": "No undo inside the flowchart; it relies on Obsidian's undo and File recovery, and the README advises keeping the vault backed up or under version control. Node positions, filters and view settings are stored in the plugin's data.json. Detailed instructions live in a separate manual, and translations are not proofread.",
+ "intent": "improve",
+ "intentEvidence": "Install and enable the Tasks plugin. Tasks Flowchart reads ids and dependencies in either of its formats",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To keep the plan in plain task lines in notes, with no database or hidden file format, and to show which tasks hold others up.",
+ "primary": "visualization",
+ "problem": "Dependencies kept as id and dependsOn fields on task lines are hard to follow, so blockers and ready-to-start tasks stay invisible.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "40f28e2310b2ab12068971c2d0f679367241787b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Requires the Tasks plugin.",
+   "plugin": "Tasks",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Interactive node graph that draws Tasks plugin dependencies as a flowchart, with drag-to-link, layout, date axis and lanes.",
+ "tags": [
+  "tasks-plugin",
+  "drag-and-drop",
+  "local-first",
+  "plain-text",
+  "timeline"
+ ],
+ "textHash": "dd7c4267342f3711d405d6299245dd6dc7292278"
+}

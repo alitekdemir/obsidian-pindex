@@ -1,0 +1,78 @@
+{
+ "also": [
+  "interface",
+  "ocr"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Translate selected text via streaming AI with in-place editor replacement",
+  "Explain, summarize, and optimize prompts for selected text",
+  "Read selected text aloud via the Web Speech API",
+  "Translate clipboard images with a vision-capable endpoint",
+  "Capture screenshots for translation and OCR via optional desktop companions"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a text-selection or cursor utility; it is an AI translation, explanation, and read-aloud toolbar that appears when text is selected.",
+ "extras": "Companion binaries must be manually downloaded from GitHub Releases and placed in the vault's plugin folder; the plugin never auto-downloads or updates executables, DLLs, or dependencies.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to translate, explain, summarize, or read selected text aloud, so users must copy text into external tools or apps.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "76e9683da2fa5fc71ef213d4dbe3c3ed3cc9ddb3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "local Sherpa-ONNX CPU TTS",
+   "plugin": "Sherpa-ONNX",
+   "type": "integrates"
+  },
+  {
+   "evidence": "deep multi-webview Electron apps such as Antigravity 2.0",
+   "plugin": "Antigravity 2.0",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible or Anthropic API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "selection-helper.exe (Windows) or selection-helper-darwin (macOS)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Sherpa-ONNX v1.13.8 runtime libraries and voice models",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Floating selection toolbar for AI translation, explanation, summary, prompt optimization, and read-aloud, plus optional desktop companions.",
+ "tags": [
+  "translation",
+  "summarization",
+  "text-to-speech",
+  "llm",
+  "openai-compatible",
+  "anthropic",
+  "vision-models",
+  "toolbar"
+ ],
+ "textHash": "0fb952ebaf8a482b80c318d4c1511c2657a8b99d"
+}

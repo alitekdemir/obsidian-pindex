@@ -1,0 +1,81 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search nearby Wikipedia articles by location, bounds, or article",
+  "Query article locations into Places tables with VaultQuery",
+  "Display results as map markers with popups",
+  "Fetch article introductions, thumbnails, and image credits",
+  "Configure search radius, language edition, limit, and sort order"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a Wikipedia reader or importer; it only searches nearby article locations and displays them in Places.",
+ "extras": "Not stand-alone: install alongside Places; usage examples live in the Places sandbox.",
+ "intent": "improve",
+ "intentEvidence": "This is not a stand-alone plugin, to use, install along side Places.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Places cannot search nearby Wikipedia articles or article locations on its own, so users must leave the vault to find them.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "77ac611cdff36fc71e7f9f31ca192622ec85d601",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is not a stand-alone plugin, to use, install along side Places.",
+   "plugin": "Places",
+   "type": "extends"
+  },
+  {
+   "evidence": "VaultQuery schedules refreshes for configured Wikipedia tables.",
+   "plugin": "VaultQuery",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Overlay presets, article popups and note creation",
+   "plugin": "places-shared",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Searches request Wikipedia articles.",
+   "plugin": "Wikipedia",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Places",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "VaultQuery",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Wikipedia",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Wikipedia article search for Places: query nearby articles on a map or via VaultQuery tables and display results in Places.",
+ "tags": [
+  "wikipedia",
+  "maps"
+ ],
+ "textHash": "af623e5b1983b0b73a339b60061fe3dd5d2e18f1"
+}

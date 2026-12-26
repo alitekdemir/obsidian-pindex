@@ -1,0 +1,61 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files with a Filen folder",
+  "Run two-way or one-way syncs",
+  "Auto-sync on idle, interval, startup or remote change",
+  "Resolve conflicts with a line diff against the original",
+  "Restore or save file versions from Filen version history"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13.0 or later and warns users to back up the vault first; logging in grants the plugin full access to the Filen drive, and the README suggests a separate Filen account for isolation. On mobile, files are held in memory during transfer.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to keep a vault in sync with Filen's encrypted cloud storage, so notes have to be copied between devices by hand.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "1beecb81cb59442774fa0e81fb85d222d2d73ea9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Talks to Filen directly through the official Filen SDK",
+   "plugin": "Filen",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Filen account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Plugin that syncs a vault with Filen end-to-end encrypted cloud storage, both ways or one way, on desktop and mobile.",
+ "tags": [
+  "end-to-end-encryption",
+  "two-way-sync",
+  "one-way-sync",
+  "conflict-resolution",
+  "version-history"
+ ],
+ "textHash": "545f4f692061185ba5e7ddba89cd8f853016ce6c"
+}

@@ -1,0 +1,59 @@
+{
+ "also": [],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Install plugins from public or private GitHub Releases",
+  "Update managed plugins automatically with startup checks",
+  "Preview plugin ID, version, compatibility and release notes before installing",
+  "Manage installed plugins: enable, disable, reinstall and uninstall",
+  "Roll back failed installations and reconcile interrupted transactions"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a vault-content or note fetcher; it installs and updates Obsidian plugins from GitHub Releases.",
+ "extras": "Warning: installing or updating a plugin executes that publisher's code, so only install trusted sources. Requires Obsidian 1.13.0+ for SecretStorage; VaultFetch cannot install or update itself.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian's built-in plugin manager cannot install or update plugins from private GitHub repositories.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "34ad2947bb15f5284f6f70e8928a09dda182ebd7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Install and update Obsidian plugins from public or private GitHub Releases, using credentials linked through Obsidian SecretStorage.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "GitHub token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Plugin installer and updater that fetches Obsidian plugins from public or private GitHub Releases using device-local credentials.",
+ "tags": [
+  "github",
+  "plugin-management",
+  "secret-storage",
+  "api-key",
+  "localization"
+ ],
+ "textHash": "7e4da48185b450f695d003e2a8284d50f9dac2fb"
+}

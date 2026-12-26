@@ -1,0 +1,75 @@
+{
+ "also": [
+  "commands",
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render button code blocks in Reading view and Live Preview",
+  "Run commands, open links, and insert text from buttons",
+  "Show inline buttons via button-id references",
+  "Copy text to clipboard with copy buttons",
+  "Chain multiple button actions in sequence"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview",
+   "Templates",
+   "Command palette"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: template buttons, calculate buttons, and the vault check require NoteMods Pro ($29 once or $9/month via GitHub Sponsors). Command buttons rely on an undocumented part of Obsidian that may break after updates. Requires Obsidian 1.13.4 or newer. No telemetry; GitHub token stored via Obsidian secret storage.",
+ "intent": "alternative",
+ "intentEvidence": "turn off the legacy Buttons plugin first to avoid duplicate buttons",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "automation",
+ "problem": "Obsidian has no built-in way to turn code blocks into clickable buttons that run commands, open links, or insert text.",
+ "profiledAt": "2026-12-07",
+ "provider": "Baidu",
+ "readmeHash": "e534c657fc5e8f0a4b4ae45774291d6862acefe4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Turn off the Buttons plugin first, or each block shows two buttons.",
+   "plugin": "Buttons",
+   "type": "alternative"
+  },
+  {
+   "evidence": "They look in the folder of the core Templates plugin and of Templater, like Buttons.",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "NoteMods Pro (GitHub Sponsors)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Renders fenced button code blocks that run commands, open links, and insert text using the existing Buttons syntax.",
+ "tags": [
+  "code-blocks",
+  "live-preview",
+  "reading-view",
+  "templates",
+  "templater",
+  "clipboard"
+ ],
+ "textHash": "e5cc88d58b5de21af083b2c3101ea0aff4c97d9f"
+}

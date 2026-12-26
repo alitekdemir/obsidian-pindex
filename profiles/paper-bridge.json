@@ -1,0 +1,82 @@
+{
+ "also": [
+  "pdf",
+  "import"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Import papers from arXiv, IEEE Xplore, or DOI links as reading notes",
+  "Annotate local PDFs with highlights, underlines, and Markdown comments",
+  "Filter annotations across papers by color and tags",
+  "Pin notes and preview citations while reading PDFs",
+  "Extract main figures and backfill author affiliations"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Commands, UI labels, and example tags are Chinese (e.g. 打开论文批注中心); annotations for paper.pdf are stored in paper.pdf.annotations.md next to the PDF. Standalone Annotator must be disabled first because the two plugins keep separate settings. Translation and AI overviews need an AI provider key stored in Obsidian's keychain and may charge for requests; basic imports and local PDF annotations work without one.",
+ "intent": "alternative",
+ "intentEvidence": "If you already use standalone Annotator, back up your annotations and disable it in this vault before enabling Paper Bridge.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "research",
+ "problem": "Obsidian has no built-in way to import academic papers, annotate their PDFs, and keep highlights and comments attached to reading notes.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "2414f3fb641d2868ad5cccb66204d7ffa89c6add",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If you already use standalone Annotator, back up your annotations and disable it in this vault before enabling Paper Bridge.",
+   "plugin": "Annotator",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Optional OCR can download recognition assets from the Annotator GitHub releases.",
+   "plugin": "Annotator",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Download the optional Table Layout plugin 0.1.0.",
+   "plugin": "Table Layout",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Table Layout",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Paper importer and PDF annotator that turns arXiv, IEEE Xplore, or DOI links into reading notes and filters annotations across papers by color and tags.",
+ "tags": [
+  "arxiv",
+  "doi",
+  "pdf-annotation",
+  "annotations",
+  "highlights",
+  "citations",
+  "openalex",
+  "crossref"
+ ],
+ "textHash": "4f891f9ed0e58a6efefcf3fa6cb37c87c3a6c145"
+}

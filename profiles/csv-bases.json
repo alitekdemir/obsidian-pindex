@@ -1,0 +1,57 @@
+{
+ "also": [
+  "csv"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Use CSV files as base sources",
+  "Use csv blocks and tables as base sources",
+  "Write base changes back to sources",
+  "Merge multiple sources into one base",
+  "Create bases from CSV files and tables"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Relies on internal Bases APIs via monkey-patching and may break when Obsidian is updated; tested on Obsidian 1.16. Developed with generative AI help, with code reviewed and tested by hand.",
+ "intent": "improve",
+ "intentEvidence": "as the data source of a base (core Bases plugin), instead of individual notes.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Obsidian Bases uses individual notes as entries, so CSV files and Markdown tables in notes cannot serve as base data sources.",
+ "profiledAt": "2026-12-10",
+ "provider": "Google",
+ "readmeHash": "58bd74222c0dbad32e2a97b81ad4f4c27eb4609e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "as the data source of a base (core Bases plugin), instead of individual notes.",
+   "plugin": "Bases",
+   "type": "extends"
+  },
+  {
+   "evidence": "and views added by other plugins (tested with Agate).",
+   "plugin": "Agate",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "CSV Bases plugin that uses CSV files, csv blocks, or Markdown tables as Bases data sources with read and write support in all views.",
+ "tags": [
+  "spreadsheet",
+  "kanban"
+ ],
+ "textHash": "7388b59d53fa32a55e1610f0c004efa02c96dd45"
+}

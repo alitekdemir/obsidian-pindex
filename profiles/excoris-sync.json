@@ -1,0 +1,80 @@
+{
+ "also": [
+  "integrations",
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes and folders two-way with an Exodus Vault",
+  "Sync attachments up to 25 MB each",
+  "Optionly sync settings, themes, snippets and plugins",
+  "View and restore earlier note versions",
+  "Recover deleted notes from the last year"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Plugin is free; Excoris sells optional paid features on its website. The connector link contains the vault key and is stored only in the plugin's data.json, which is never synced. While a hosted AI connector is in use, it holds the vault key in memory for that call. Sync stops and warns if a run would delete many files at once.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Notes kept in Obsidian are not reachable by AI assistants working in other apps, and there is no encrypted off-device copy with version history.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "7afc5417cc09f511dd8d442d677af34c0cbdf360",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claude, ChatGPT, Cursor and other AIs connected to the same Exodus Vault can read and add notes",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude, ChatGPT, Cursor and other AIs connected to the same Exodus Vault can read and add notes",
+   "plugin": "ChatGPT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude, ChatGPT, Cursor and other AIs connected to the same Exodus Vault can read and add notes",
+   "plugin": "Cursor",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Excoris account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "AI app such as Claude, ChatGPT or Cursor",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Two-way sync between an Obsidian vault and an end-to-end encrypted Exodus Vault on excor.is, with version history and AI access.",
+ "tags": [
+  "end-to-end-encryption",
+  "encryption",
+  "version-history",
+  "claude",
+  "claude-code",
+  "cursor",
+  "privacy"
+ ],
+ "textHash": "25b03a967241ddce239e72f29ace5221263a95f0"
+}

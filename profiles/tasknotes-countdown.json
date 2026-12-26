@@ -1,0 +1,84 @@
+{
+ "also": [
+  "dates"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Count down to TaskNotes due dates with steps left, hours left, and required daily pace",
+  "Plan today's work across every deadline and name the first step that will not fit",
+  "List waiting steps with days waited so you know whom to chase",
+  "Show each step's latest start day with buffer days",
+  "Share the nearest deadline as an image and show next deadlines in sidebar, status bar, daily-note blocks, and Countdown views for Bases"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free and offline: no account, no network requests, and it never changes a task. Ships AI-agent skills folders for Claude Code and Codex; UI in English, Chinese and Japanese.",
+ "intent": "improve",
+ "intentEvidence": "TaskNotes adds the hours plan: with TaskNotes 4 or later, make each step a subtask of its deadline",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "TaskNotes due dates alone don't show whether the remaining steps fit the hours you have each day, when each step must start, or whom you are waiting on.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "1c4372ff25ea862421c7c3d302008b4768dc497f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "TaskNotes adds the hours plan: with TaskNotes 4 or later, make each step a subtask of its deadline",
+   "plugin": "TaskNotes",
+   "type": "extends"
+  },
+  {
+   "evidence": "Copy the folder into ~/.claude/skills/ for Claude Code",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "or ~/.codex/skills/ for Codex",
+   "plugin": "Codex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Countdown planner for TaskNotes due dates: adds up work left across every deadline, tells you what to do today, and names the first step that will not fit.",
+ "tags": [
+  "tasknotes",
+  "due-dates",
+  "scheduling"
+ ],
+ "textHash": "0a0fab36a019dca0517861ec907d1d63593b30b7"
+}

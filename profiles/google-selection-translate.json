@@ -1,0 +1,61 @@
+{
+ "also": [
+  "languages",
+  "sidebar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Translate selected text automatically into a side panel",
+  "Switch between eight translation services",
+  "Merge hard line breaks from PDFs and papers before translating",
+  "Cache translations per service, optionally persisted across restarts",
+  "Lock and copy the current translation"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Formerly named Google Selection Translate; the plugin ID is unchanged so existing installs keep updating. Ships an optional Claude Code skill (configure-google-translate) that writes the plugin's data.json. Every service needs its own credentials, and the cache is kept separately per service.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted to remove the friction of opening a panel, pasting text and clicking a button when the original text is already in the note.",
+ "primary": "integrations",
+ "problem": "Translation plugins usually make you open a panel, paste text into an input box and click a button, even though the source text is already in the note.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "46d002f48826e42dde624d560f699aa177f7926e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "adapted from obsidian-translate by Fevol, licensed under MIT",
+   "plugin": "obsidian-translate by Fevol",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Credentials for the chosen translation service (API key, app ID/secret, or base URL and model)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Translates selected note text into a read-only side panel using Google, DeepL, Microsoft, Baidu, Youdao, Alibaba Cloud, DeepSeek or OpenAI-compatible LLMs.",
+ "tags": [
+  "translation",
+  "deepl",
+  "openai-compatible",
+  "deepseek",
+  "llm",
+  "api-key"
+ ],
+ "textHash": "b50c843a2962c550c62943ac586f57577d90faf9"
+}

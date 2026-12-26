@@ -1,0 +1,63 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Rename files and folders with invalid names automatically after a quiet time",
+  "Update links to renamed files and keep old names as aliases in notes",
+  "Log every change to a per-device JSONL log with a filterable view",
+  "Offer sanitizeName and checkName API to writing plugins",
+  "Show a review list for manual approval before renaming"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Full guides (getting started, troubleshooting) live in a separate documentation index; automatic renaming needs Obsidian's Files and links → Automatically update internal links turned on, and names containing a backslash stay invisible to Obsidian.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "LLMs, scripts and other tools create files whose names contain characters that Obsidian Sync on a phone may refuse, or that break links, and Obsidian itself never repairs such names.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "e2b11ee4034efa2d977c383efcef923d4dc17f3a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "fall back to the same default rules without it, through safeFileName in obsidian-kit",
+   "plugin": "obsidian-kit",
+   "type": "integrates"
+  },
+  {
+   "evidence": "or through a wrapper such as obsidian-shell run -- <command>",
+   "plugin": "obsidian-shell",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Add johannes-kaindl/filename-sanitizer as a beta plugin in the BRAT plugin.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Tool that repairs file names that sync or links reject by adjustable rules, keeping links and aliases, logging changes, and a name API for writing plugins.",
+ "tags": [
+  "filenames",
+  "rename",
+  "obsidian-sync",
+  "aliases",
+  "duplicate-detection"
+ ],
+ "textHash": "e66c2889a0c45950530781064b2aa372ae5bd87f"
+}

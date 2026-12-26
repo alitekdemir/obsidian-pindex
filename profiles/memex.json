@@ -1,0 +1,60 @@
+{
+ "also": [
+  "search",
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search Memex content from a sidebar",
+  "Ask questions across a Memex account",
+  "Drag results into notes as Memex result cards",
+  "Import items into folders by rule",
+  "Append annotation imports under parent content notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a local knowledge archive; it is a client for the external Memex bookmarking service.",
+ "extras": "Pull imports are off by default and need a poll interval plus import rules; templates live in the vault under Memex Plugin/Templates and missing defaults are restored on startup without overwriting edits.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Saved web pages, highlights and PDFs sit in a Memex account, so they cannot be searched or reused from inside an Obsidian vault.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "980ee98c74bb8e428950f987f4a57a8793b66f1f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Memex brings your Memex library into Obsidian Desktop.",
+   "plugin": "Memex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Memex account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Sidebar client that searches a Memex library, answers questions across it, and imports saved pages, highlights and PDFs into vault notes.",
+ "tags": [
+  "bookmarks",
+  "highlights",
+  "annotations"
+ ],
+ "textHash": "44767b345d06309fda7580e0f11fc5e883d3d21b"
+}

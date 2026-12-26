@@ -1,0 +1,88 @@
+{
+ "also": [
+  "integrations",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read Copilot replies aloud with Edge or ElevenLabs voices",
+  "Auto-read newly completed replies",
+  "Transcribe microphone speech into the Copilot input box",
+  "Run hands-free call mode with streaming speech and barge-in",
+  "Show a full-screen playback view with a visualizer"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a standalone voice assistant or a GitHub Copilot tool; it only adds speech to the Copilot for Obsidian chat plugin.",
+ "extras": "Desktop only; settings UI is currently in Chinese with an English translation table in the README; the plugin hooks into Copilot's chat view DOM and may break after Copilot updates; Edge voices rely on an unofficial Microsoft endpoint.",
+ "intent": "improve",
+ "intentEvidence": "Copilot Voice is a desktop companion plugin for the Copilot for Obsidian plugin (plugin id copilot).",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Copilot for Obsidian replies are text-only and its input is keyboard-only, so you cannot listen to answers or ask questions by voice.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "151ec2cee62afd7b0c05138056d966d18d107f47",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Copilot Voice is a desktop companion plugin for the Copilot for Obsidian plugin (plugin id copilot).",
+   "plugin": "Copilot for Obsidian",
+   "type": "extends"
+  },
+  {
+   "evidence": "Requires an ElevenLabs API key (speech is billed to your own ElevenLabs account).",
+   "plugin": "ElevenLabs",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Local whisper.cpp (default, free, offline): point the plugin at whisper-cli.exe and a GGML model.",
+   "plugin": "whisper.cpp",
+   "type": "integrates"
+  },
+  {
+   "evidence": "This uses the same (unofficial) online interface as Edge's \"Read aloud\" feature",
+   "plugin": "Microsoft Edge",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Copilot for Obsidian",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "ElevenLabs API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "whisper.cpp (whisper-cli.exe and a GGML model)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Companion plugin for Copilot for Obsidian that reads chat replies aloud and transcribes spoken input, including hands-free call mode.",
+ "tags": [
+  "text-to-speech",
+  "speech-to-text",
+  "elevenlabs",
+  "whisper",
+  "transcription",
+  "ai-chat"
+ ],
+ "textHash": "016a4b9a85840271be3fd9110a6881689fc87e65"
+}

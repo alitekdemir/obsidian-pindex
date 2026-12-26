@@ -1,0 +1,75 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Embed the native DeepSeek Harness Web UI in an Obsidian panel (theme-following, 0.5x-2.0x zoom)",
+  "Install, start, update, back up, and repair DSH with one-click setup and service control",
+  "Bridge selections, notes, files, wikilinks, and shortcuts between Obsidian and DSH",
+  "Control multiple DSH instances: managed, external attach, and per-vault instances",
+  "Scope bridge permissions per session with open/write grants and privacy controls"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not DeepSeek Harness itself; it embeds and manages the separate DSH app inside Obsidian without modifying its source.",
+ "extras": "Desktop only (Windows/macOS supported, Linux preview not validated on real Ubuntu/Debian hardware); DSH verified range 0.1.5-rc.1 to 0.3.0-rc.5, versions outside not promised; updates never install silently.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no DeepSeek Harness interface, so using DSH means a separate browser tab plus manual install, service, and file-transfer management between apps.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "4496311f7ae7d67aa1d05f70c9c21e6dd9610db7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "embeds the native DeepSeek Harness (DSH) Web UI in Obsidian",
+   "plugin": "DeepSeek Harness",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claudian, whose select-and-send design inspired the bridge",
+   "plugin": "Claudian",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "DeepSeek Harness (DSH)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "model API key for DSH (DeepSeek by default; OpenAI/Anthropic-compatible endpoint or local model also works)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js matching the target DSH",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Desktop plugin embedding the DeepSeek Harness Web UI in Obsidian with DSH management, multi-instance control, and two-way text/file/shortcut bridging.",
+ "tags": [
+  "deepseek",
+  "ai-chat",
+  "llm",
+  "webview"
+ ],
+ "textHash": "4628975201a759a427f93e805138f3c6e1af23d4"
+}

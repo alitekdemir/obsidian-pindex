@@ -1,0 +1,70 @@
+{
+ "also": [
+  "annotation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Map PDF annotations (highlights, strikethroughs, sticky notes, carets) onto exact AsciiDoc source lines",
+  "Read Word .docx comments and tracked changes as review marks",
+  "Show review items in a panel with line highlights, gutter badges and hover",
+  "Apply editor suggestions to the source with one-click buttons",
+  "Track rounds, mappings and resolved state in sidecar files, export reports and stamp reviewed PDFs"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a documentation tool; it maps editor PDF annotations back onto AsciiDoc source as review items.",
+ "extras": "Obsidian plugin specifics live in docs/OBSIDIAN.md; this README documents the shared core and the VS Code extension. Mobile support was tried by hand, not measured; plugin is BRAT-installable at 1.4.0. No telemetry, accounts or ads; everything runs locally.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "It is built for a real editing process: several rounds of edits, each of which can come back as more than one annotated PDF from more than one place.",
+ "primary": "pdf",
+ "problem": "Reconciling an editor's annotated PDF marks against the original .adoc by hand is slow and error-prone.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "d36b079593a8cd2a8158d93d855b4c7c6524d6ea",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Rescue unmatched items via a local embedding model served by Ollama.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Asciidoctor has no concept of PDF annotations, so every rebuild starts from a blank page",
+   "plugin": "Asciidoctor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Reads Word comments too.",
+   "plugin": "Word",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "AsciiDoc PDF review tool that maps an editor's annotated PDF marks back onto exact source lines as navigable, resolvable review items.",
+ "tags": [
+  "pdf-annotation",
+  "docx",
+  "manuscript",
+  "proofreading",
+  "sidecar-files",
+  "ollama"
+ ],
+ "textHash": "b4e5fe524ebeb0397a7463f3e0ad5003d363ce4c"
+}

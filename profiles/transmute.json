@@ -1,0 +1,98 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate regex, replacement and explanation from a plain-language instruction via a local LLM",
+  "Preview every match before/after with per-match Replace/Keep checkboxes",
+  "Apply replacements through the editor with one-step undo",
+  "Refine rules with follow-ups kept in a history",
+  "Screen patterns for runaway backtracking and time them before running"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a vault-hygiene toolkit despite the alchemy imagery; it only turns plain-language instructions into reviewed regex replacements.",
+ "extras": "Detailed feature walkthrough, settings table and troubleshooting live in external documentation pages linked from the README; interface is English and German.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Writing regular expressions by hand for search and replace is error-prone, and bulk replacements across notes risk unintended edits with no per-match review.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "f0c8cadd906465f6cd019e1a613146751434868c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With the LLM Endpoint Manager plugin and a Claude entry in it",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Optional: Claude (Anthropic). With the LLM Endpoint Manager plugin and a Claude entry in it",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "An OpenAI-compatible local server (e.g. LM Studio or Ollama) with a chat-capable model loaded",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "An OpenAI-compatible local server (e.g. LM Studio or Ollama) with a chat-capable model loaded",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ksawl/obsidian-alchemist shares the alchemy/transmutation imagery but a different job",
+   "plugin": "ksawl/obsidian-alchemist",
+   "type": "inspired"
+  },
+  {
+   "evidence": "obsidian-shell run turns such an answer into exit code 20",
+   "plugin": "obsidian-shell",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible local LLM server (LM Studio or Ollama) with a chat-capable model loaded",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic API key (Claude entry in LLM Endpoint Manager)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Natural-language search and replace: a local LLM writes the regex, and every match is reviewed before anything is written.",
+ "tags": [
+  "llm",
+  "local-llm",
+  "regex",
+  "ollama",
+  "lm-studio",
+  "openai-compatible",
+  "claude"
+ ],
+ "textHash": "e0a2e8ba1978946fee675697ca2855230b5a86b5"
+}

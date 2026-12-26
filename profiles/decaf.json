@@ -1,0 +1,122 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with AI in Markdown notes",
+  "Read and search vault notes",
+  "Preview changes before accepting them",
+  "Run vault commands and web searches",
+  "Send email and manage calendar events"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Backlinks",
+   "Outgoing links",
+   "Tags view",
+   "Task lists",
+   "Daily notes",
+   "Canvas",
+   "Bases",
+   "Templates",
+   "Properties view",
+   "Command palette",
+   "Hotkeys"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only. Restricted mode must be disabled. API keys and tokens are stored in the vault's plugin data (data.json, gitignored).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in AI assistant that can read and edit vault notes while keeping chats as Markdown and requiring approval before changes.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "b12f8afc4ae82cc0d7f7a5e9475754ec78a64ec1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It talks to xAI (Grok) or any OpenAI-compatible server",
+   "plugin": "xAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The default is LM Studio",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you have Excalidraw or Templater enabled, it can use them too.",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you have Excalidraw or Templater enabled, it can use them too.",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google is the first provider.",
+   "plugin": "Google",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Web search asks DuckDuckGo.",
+   "plugin": "DuckDuckGo",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "xAI or OpenAI-compatible server account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "xAI API key or OpenAI-compatible server token",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible server (e.g. LM Studio)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Excalidraw",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "AI assistant that chats in Markdown notes, talks to xAI or OpenAI-compatible servers, and previews vault changes before acceptance.",
+ "tags": [
+  "openai-compatible",
+  "llm",
+  "ai-chat",
+  "email",
+  "web-search"
+ ],
+ "textHash": "475bb12c1a3b4be2d7a458b274a9d0d2cb392d09"
+}

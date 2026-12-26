@@ -1,0 +1,100 @@
+{
+ "also": [
+  "ai",
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Capture daily moments with photos into per-day Markdown files under 日志",
+  "AI-fill moods, tags, people and cover pictures via optional smart fill",
+  "Render a homepage in journal, magazine or board styles with mood map, calendar and search",
+  "Extract people, pets, things and ideas into linked notes in 资料 with undo",
+  "Manage to-dos as plain Markdown tasks and auto-write weekly, monthly and yearly summaries"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Interface, AI prompts and city list are Chinese only; smart fill needs a free ModelScope account tied to a verified Alibaba Cloud account, and the author's invitation link earns the author credits. AI-generated illustrations should be credited when shared publicly.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Capturing daily moments in Obsidian means hand-writing moods, tags and pictures into scattered notes with no homepage to bring them together.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "2ff9dbde8da05e4c86608d9ebcb6d808323b056d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "We recommend using the plugin with Crumbs Journal, a theme designed to go with it",
+   "plugin": "Crumbs Journal",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It uses ModelScope's free service",
+   "plugin": "ModelScope",
+   "type": "integrates"
+  },
+  {
+   "evidence": "An entry asks for something to be looked up, or you press the search test button",
+   "plugin": "AnySearch",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A Baidu key is set, and either Baidu is the chosen search engine or AnySearch is unavailable",
+   "plugin": "Baidu",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "ModelScope access token",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "ModelScope account with linked Alibaba Cloud",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AnySearch key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Baidu key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Git repository with HTTP(S) remote",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Daily journal plugin that captures moments as Markdown files, AI-fills moods, tags and pictures, and shows them on a homepage in three styles.",
+ "tags": [
+  "journaling",
+  "daily-notes",
+  "mood-tracking",
+  "llm",
+  "image-generation",
+  "summarization",
+  "chinese"
+ ],
+ "textHash": "3bbfb30ad375ce5019b8f57ecf44ca6d5ee49841"
+}

@@ -1,0 +1,94 @@
+{
+ "also": [
+  "research",
+  "templating"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search book metadata across four providers",
+  "Merge duplicate records field by field",
+  "Create reading notes from static, reactive or custom templates",
+  "Download cover images into the vault as wikilinks",
+  "Import books from Kitapyurdu or D&R invoice PDFs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates",
+   "Properties"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Hardcover keys are kept in the OS keychain through Obsidian's Secret Storage API; invoice import skips prices when columns are ambiguous, VAT is non-zero or amounts do not divide evenly, and there is no OCR for scanned PDFs.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Building a reading note by hand means copying title, author, ISBN, publisher, cover and synopsis from bookstore or catalog pages.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "c64bbb529d80afe5271f74a868e7f13740af60ad",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Interactive Metadata Comparison Modal (MediaDB-inspired)",
+   "plugin": "MediaDB",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Automatically evaluates Templater syntax upon note creation and exposes the raw book object",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Reactive Template (Dataview & Templater): Built-in visual reading progress bar, quotes table, and reading log",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install and enable the BRAT plugin in Obsidian.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Hardcover personal API token",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Hardcover account",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Searches book metadata from Kitapyurdu, D&R, Open Library and Hardcover and turns the merged record into a structured reading note.",
+ "tags": [
+  "isbn",
+  "open-library",
+  "literature-notes",
+  "templater",
+  "dataview",
+  "cover-art"
+ ],
+ "textHash": "2a7589f1ec2189ea2bfab3cbde32c37306347395"
+}

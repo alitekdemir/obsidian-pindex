@@ -1,0 +1,109 @@
+{
+ "also": [
+  "markdown"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render a Markdown note as slides in a live side-panel preview with overflow warnings",
+  "Export decks to PDF, a PNG image series, or a self-contained HTML presentation",
+  "Apply fifteen built-in themes or user CSS themes with a live theme switcher",
+  "Assign twelve per-slide templates via layout directives or content-shape inference",
+  "Generate decks with an OpenAI-compatible LLM endpoint and refine rounds before writing"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Slides"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Install recommended via AnySource Sideloader catalog; layout, theming and troubleshooting guides live in external docs; API keys go to Obsidian's secret storage, not plugin data.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Obsidian notes cannot become styled, exportable slide decks, so presentations force you out of the vault into separate tools.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "06d1519d20ebc975df6a1e592462075f8b2d14a7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Requires the local-image-generator plugin (desktop only).",
+   "plugin": "local-image-generator",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If the LLM Endpoint Manager plugin is installed, the endpoints (and their keys) come from it instead",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Via AnySource Sideloader, which installs and updates plugins from any git forge.",
+   "plugin": "AnySource Sideloader",
+   "type": "integrates"
+  },
+  {
+   "evidence": "an OpenAI-compatible LLM endpoint that you configure (default i.e. a local LM Studio)",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama needs OLLAMA_ORIGINS=app://obsidian.md (or *)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a local server and a hosted provider (e.g. OpenRouter) can sit side by side in the same list",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the LLM Endpoint Manager hands you a Claude endpoint: then the note's content goes to Anthropic",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "local-image-generator",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible LLM endpoint",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "LLM endpoint API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Markdown note-to-slide-deck converter with live preview, PDF/PNG/HTML export, built-in themes, per-slide templates, and LLM deck generation.",
+ "tags": [
+  "slides",
+  "mermaid",
+  "callouts",
+  "readability",
+  "llm",
+  "local-llm",
+  "openai-compatible",
+  "lm-studio"
+ ],
+ "textHash": "e3239616311d2bc146ee282bb8adb8af72037dc0"
+}

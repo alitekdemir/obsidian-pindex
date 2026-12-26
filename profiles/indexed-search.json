@@ -1,0 +1,65 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Narrow core Search with trigram index",
+  "Store trigram index in IndexedDB",
+  "Provide typed API for core Search queries",
+  "Support short CJK search terms"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is an interactive demo vault available online, via a command on desktop, or as a downloaded zip from Releases; beta versions are offered via BRAT.",
+ "intent": "improve",
+ "intentEvidence": "Makes Obsidian's core Search fast on large vaults, with exactly the results core gives.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Core Search has no index, so every query reads every note and runs its matcher on each one, which is slow on large vaults.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "77280f7e081ec7123e7ab8d628c560f5d3ada5fa",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same goal, different engine: keeps core Search's pane, syntax and exact results",
+   "plugin": "CFR Find",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal, different engine: no separate search box or ranking; core Search answers",
+   "plugin": "Fast Find 10K",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal, different engine: keeps core Search's pane, syntax and exact results; also on mobile",
+   "plugin": "Jet Search",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal, different engine: keeps core Search's pane, syntax and exact results",
+   "plugin": "Omnisearch",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Trigram-indexed accelerator that makes core Search faster on large vaults while returning exactly core's results.",
+ "tags": [
+  "cjk",
+  "regex",
+  "query-language"
+ ],
+ "textHash": "19b195b4aa09c9ed2ce2403955be83bc624a3628"
+}

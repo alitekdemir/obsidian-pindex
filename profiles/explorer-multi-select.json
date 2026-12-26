@@ -1,0 +1,81 @@
+{
+ "also": [
+  "folders"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Select files and folders with checkboxes in the File explorer",
+  "Select rows with keyboard shortcuts and shrinking range extension",
+  "Select by extension, glob pattern, property value or the explorer filter",
+  "Delete a whole selection with one confirmation",
+  "Move, bookmark or open selected files in batch"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is an interactive demo vault available as a website, an in-app command or a downloadable zip; beta builds install via BRAT.",
+ "intent": "improve",
+ "intentEvidence": "The missing keys: Ctrl+A / Cmd+A, Space to toggle a row, and a Shift+Up / Shift+Down range",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "The core File explorer selects only with Alt-click and Shift-click on desktop, offers no selection on phones, and asks for confirmation once per item when deleting several.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "a8600c4e53c886f60b04caa8e39270c57959b14b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same selection goal in its own view; keeps the core File explorer",
+   "plugin": "Column Explorer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same selection goal in its own drawer; works in the core File explorer",
+   "plugin": "Drawer Explorer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different surface: selects inside the core File explorer instead of a list of its own",
+   "plugin": "File Commander",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same selection goal in its own view; keeps the core File explorer",
+   "plugin": "Notebook Navigator",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps in the core File explorer on toggle, clear and delete",
+   "plugin": "Sidebar Keyboard Navigation",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same selection goal in its own view; works in the core File explorer",
+   "plugin": "Yazi Explorer",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Adds a checkbox selection mode, keyboard selection keys, rule-based selection and batch actions to Obsidian's built-in File explorer.",
+ "tags": [
+  "file-explorer",
+  "multi-select",
+  "batch-processing",
+  "keyboard-navigation",
+  "touch",
+  "glob-patterns"
+ ],
+ "textHash": "fbae989cfbad489c85a8064c898bf15f299bde56"
+}

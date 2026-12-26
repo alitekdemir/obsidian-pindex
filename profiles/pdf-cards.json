@@ -1,0 +1,90 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Turn PDF++ excerpts into note cards",
+  "Handwrite on PDF pages",
+  "Send cards to Excalidraw mind maps",
+  "Manage cards in an Obsidian Bases table",
+  "Refresh and remove card elements in canvases"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Templates",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not the official MarginNote app; it is an independent Obsidian plugin that imitates a MarginNote-style workflow.",
+ "extras": "Not in the community plugin list yet; install via BRAT or manual download. The UI is in Chinese while the README and code are in English.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "PDF++ excerpts are not automatically turned into structured note cards linked to their source, and Obsidian has no native way to send them to Excalidraw mind maps.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "a2aebf35b39e987fd3d11b38cbe30793d18fe92f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "PDF++ — excerpts, page highlights and rectangle selection. Required.",
+   "plugin": "PDF++",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Excalidraw — only needed for 「送脑图」 (send to mind map). Optional.",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin bundles Inkstone PDF 0.1.5 (MIT, by Virkiin; see THIRD-PARTY-NOTICES.md)",
+   "plugin": "Inkstone PDF",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A small Obsidian plugin for a MarginNote-style study workflow",
+   "plugin": "MarginNote",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "PDF++",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Obsidian Bases",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Excalidraw",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "PDF study plugin that turns PDF++ excerpts into note cards, supports handwriting on pages, and sends cards to Excalidraw mind maps.",
+ "tags": [
+  "pdf-annotation",
+  "excalidraw",
+  "handwriting",
+  "ios",
+  "clipboard",
+  "local-first",
+  "privacy"
+ ],
+ "textHash": "4801a4e36606c770bd9caf263cc334c8765d7f41"
+}

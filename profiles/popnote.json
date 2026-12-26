@@ -1,0 +1,57 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show note in floating window",
+  "Pin window on top",
+  "Fade window opacity",
+  "Hide window with shortcut",
+  "Switch note via search box"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Workspaces"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; uses undocumented Electron access that an Obsidian update could break, with affected features disabled individually. Makes no network requests.",
+ "intent": "improve",
+ "intentEvidence": "It uses Obsidian's own pop-out window, so it looks like your theme and fonts.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Obsidian notes are hidden behind other apps, so reference text, agendas, and checklists cannot stay visible while working elsewhere.",
+ "profiledAt": "2026-12-10",
+ "provider": "Google",
+ "readmeHash": "c157e6953e910adfba913ff8e2bb8777b6a09519",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The unique-title native-window lookup follows the approach credited to Desktop Sticky Notes (MIT).",
+   "plugin": "Desktop Sticky Notes",
+   "type": "inspired"
+  },
+  {
+   "evidence": "The remote entry-point fallback follows the approach credited to Quick Tray (MIT).",
+   "plugin": "Quick Tray",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Floating window plugin that shows an Obsidian note over other apps, with pin-on-top, opacity fade, and shortcut hide.",
+ "tags": [
+  "popout-windows",
+  "sticky-notes",
+  "system-tray",
+  "scratchpad"
+ ],
+ "textHash": "9bd94946478f9a9bc5887cb89289457e6e0eba0d"
+}

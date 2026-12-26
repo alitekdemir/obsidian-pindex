@@ -1,0 +1,86 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Translate selected text (insert below, replace, or view-only dialog)",
+  "Render whole-note translations paragraph by paragraph in reading view without touching files",
+  "Create safe translated copies in bilingual, translation-only, or split-view layouts",
+  "Batch-translate folders of up to 20 notes with cost preflight and resumable queue",
+  "Enforce glossary terms and flag stale or inconsistent translations"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Warning: AI API keys stay local, but data.json (settings/glossary) rides along when the vault syncs via Obsidian Sync/iCloud — README suggests a separate key or self-hosted endpoint if that matters. Plugin code is MIT; bundled @dualtran/core is MPL-2.0. Copy buttons and the reading selection bubble are desktop-only. The comparison table lists public capabilities only and does not judge translation quality.",
+ "intent": "alternative",
+ "intentEvidence": "the older top plugins have been unmaintained since 2024; the immersive plugin's SDK/login path keeps breaking.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Obsidian has no built-in bilingual translation, so reading foreign-language notes means leaving the app, losing the original text, or risking broken Markdown structure and overwritten files.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "2c2407d39168e10c7e29d68f024b294bef03b2c4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Interlinear is reading-only and has no glossary",
+   "plugin": "Interlinear",
+   "type": "alternative"
+  },
+  {
+   "evidence": "From Translate: the commands map 1:1 (replace, insert, view, whole note).",
+   "plugin": "Translate",
+   "type": "replaces"
+  },
+  {
+   "evidence": "the immersive plugin's SDK/login path keeps breaking.",
+   "plugin": "沉浸式翻译插件",
+   "type": "alternative"
+  },
+  {
+   "evidence": "powered by @dualtran/core, the engine extracted from the DualTran browser extension",
+   "plugin": "DualTran browser extension",
+   "type": "integrates"
+  },
+  {
+   "evidence": "其余来自 models.dev 目录（200+ 服务商）",
+   "plugin": "models.dev",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama local server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Bilingual note translation: reading-view paragraph translation, safe copies, glossary, folder batch, stale checks, BYOK providers; Google free by default.",
+ "tags": [
+  "google-translate",
+  "byok",
+  "openai-compatible",
+  "ollama",
+  "openrouter",
+  "deepseek",
+  "qwen"
+ ],
+ "textHash": "009b34be1638f1c94bfbf5414cff0da919a1373d"
+}

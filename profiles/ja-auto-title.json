@@ -1,0 +1,81 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate Japanese titles for untitled notes",
+  "Rename notes and attachments automatically",
+  "Batch-title untitled notes with confirmation",
+  "Undo the last rename",
+  "Store API keys in Obsidian Keychain"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a translation plugin; it only generates Japanese titles for note and attachment filenames.",
+ "extras": "API key must be entered once per device and is kept in Obsidian's Keychain, never synced. Attachment naming is off by default and sends file content to the chosen AI. Gemini's free tier may use submitted content to improve Google products; Claude requires paid credits. The plugin is free and MIT-licensed, and the README notes community directory listing is pending approval, with BRAT as the beta install route.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "New notes start as \"Untitled\" and naming them by hand interrupts writing, leaving vaults full of meaningless filenames.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "bf8f9ea7945eb666249b575f7d4995126b905d25",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With BRAT (beta, works on iPhone)",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Works with Google Gemini (free tier available) or Anthropic Claude",
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Works with Google Gemini (free tier available) or Anthropic Claude",
+   "plugin": "Anthropic Claude",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Google Gemini API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic Claude API key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Anthropic Claude API credits",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Plugin that sends untitled notes to Google Gemini or Anthropic Claude and renames them with AI-generated Japanese titles.",
+ "tags": [
+  "gemini",
+  "claude",
+  "rename",
+  "filenames",
+  "japanese"
+ ],
+ "textHash": "1f4e53f022df7b814abc700e16a922c29019088d"
+}

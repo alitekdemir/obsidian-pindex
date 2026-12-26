@@ -1,0 +1,70 @@
+{
+ "also": [
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault snapshots across desktop and mobile",
+  "Encrypt file contents, file names and folder names on-device",
+  "Merge concurrent edits line by line and keep conflict copies",
+  "Browse version history and recover deleted files",
+  "Filter synced file types, folders and config categories"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "First sign-in needs a one-time activation code bound to the email; accounts are limited to an email allowlist; the server stores only ciphertext and sync metadata. README is bilingual (English and Chinese).",
+ "intent": "alternative",
+ "intentEvidence": "It is a fork of Pickpen Sync (MIT)",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author forked Pickpen Sync to remove its subscription features and point the cloud backend at a self-hosted sync service.",
+ "primary": "syncing",
+ "problem": "Vaults need to stay in sync across desktop and mobile while keeping note contents private and recoverable, without depending on a hosted subscription service.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "ebe2a9bf3bb2f33b2eebacf374c6902669fbc6c6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It is a fork of Pickpen Sync (MIT)",
+   "plugin": "Pickpen Sync",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Self-hosted YYS sync service",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Email account with activation code",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Multi-device vault sync plugin with end-to-end encryption, version history, and line-by-line conflict merging.",
+ "tags": [
+  "end-to-end-encryption",
+  "conflict-resolution",
+  "version-history",
+  "self-hosted",
+  "multi-vault",
+  "android",
+  "ios",
+  "macos"
+ ],
+ "textHash": "2733e2872156fbb245d759f49b19d3a5a6eed525"
+}

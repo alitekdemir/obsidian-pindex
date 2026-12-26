@@ -1,0 +1,86 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with a local AI agent in a sidebar or main-area panel",
+  "Approve or reject file writes, shell commands and MCP calls",
+  "Reference notes, files, subagents and MCP servers with @",
+  "Run slash commands, skills and prompt templates",
+  "Rewrite selected text inline with line-level diffs and one-click undo"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not limited to the WorkBuddy desktop app; it also drives the CodeBuddy CLI and Hermes Agent.",
+ "extras": "Desktop only (Windows/macOS, Obsidian 1.7.2+); Linux unsupported. Chat through the international WorkBuddy AI edition does not work. Hermes on Windows is unverified by the maintainer, and in Hermes lite mode the agent may act without approval cards. Exported settings files contain the Hermes API key in plain text.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to talk to an AI agent running on the same computer that can read and edit vault files with per-step approval.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "216003c7bc6fa0a46fa6c028a229043472740ccf",
+ "readmeSource": "README.en.md",
+ "relations": [
+  {
+   "evidence": "Workbuddian's UI follows its design patterns (no code copied).",
+   "plugin": "Claudian",
+   "type": "inspired"
+  },
+  {
+   "evidence": "early versions referenced or used parts of its implementation; the current version has been rewritten independently",
+   "plugin": "BuddyBridge",
+   "type": "inspired"
+  },
+  {
+   "evidence": "CodeBuddy / WorkBuddy: the CLI behind this plugin's CodeBuddy backend.",
+   "plugin": "CodeBuddy / WorkBuddy",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Hermes Agent: the agent behind this plugin's Hermes backend.",
+   "plugin": "Hermes Agent",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "CodeBuddy CLI or Hermes Agent",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "CodeBuddy account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Chat panel that connects Obsidian to a local Hermes Agent or CodeBuddy/WorkBuddy CLI, with tool approvals, @-note references and inline edits.",
+ "tags": [
+  "ai-chat",
+  "ai-agents",
+  "tool-calling",
+  "mcp",
+  "cli",
+  "diff",
+  "inline-editing"
+ ],
+ "textHash": "183b2845a52b0ca328fed84920bde2667c25dc7c"
+}

@@ -1,0 +1,82 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with Ollama, llama.cpp, or Google Gemini models",
+  "Scope notes and folders for vault tools",
+  "Propose note edits and appends for approval or revert",
+  "Track token counts and estimated Gemini costs",
+  "Export conversation threads to Markdown notes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a bulk or scattergun editing tool; it is an AI chat assistant that works only within the notes and folders you scope.",
+ "extras": "Gemini API key is kept in Obsidian Secret Storage; incognito mode sends store: false but resends full history each turn, using more input tokens. Cost estimates use Google Gemini Developer API Standard Paid Tier rates. No telemetry or third-party servers.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Chatting with an AI about vault notes usually means copying text in and out, with no way to let the model read or change only the notes you choose.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "3d73169245e9fc3df72e4bdc60991c46a4f05166",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect to a local Ollama server",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect to an OpenAI-compatible llama.cpp server",
+   "plugin": "llama.cpp",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google Gemini (Interactions API): Powered by @google/genai",
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "llama.cpp server",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Gemini API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Multi-provider AI chat assistant for the vault, with scoped note read/search/edit tools, edit approval, and token and cost tracking.",
+ "tags": [
+  "ai-chat",
+  "ollama",
+  "llama-cpp",
+  "gemini",
+  "local-llm",
+  "token-usage",
+  "prompts",
+  "byok"
+ ],
+ "textHash": "da86bc90851458f26a0b9bb180ef17d02b4c3f2f"
+}

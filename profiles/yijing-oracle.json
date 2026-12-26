@@ -1,0 +1,101 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Cast three-coin I Ching readings in a sidebar panel with changing lines and resulting hexagram",
+  "Save each reading as a Markdown note with frontmatter in a chosen folder or at the cursor",
+  "Enter your own six throws manually",
+  "Stream AI interpretations from an OpenAI-compatible LLM server into the panel and the note",
+  "Generate one meditation image per reading through the Local Image Generator plugin"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Unique note creator"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Privacy warning: casting and saving send nothing, but with a non-default endpoint your question, reading texts, system prompt and that row's API key leave the computer when you press Interpret with AI; API keys are kept in Obsidian's keychain per device and never synced. Live streaming needs CORS enabled on the server (mandatory on mobile for API-key servers). Command-line failures still exit with code 0.",
+ "intent": "alternative",
+ "intentEvidence": "Native Obsidian re-implementation of the oracle core from the Yijing web/app project.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "A focused plugin where the vault is the oracle journal — a native re-implementation of the oracle core from the Yijing web/app project rather than a port of the whole app.",
+ "primary": "utilities",
+ "problem": "Obsidian has no built-in I Ching oracle, so casting the coins and keeping readings as searchable, linkable notes means leaving the vault.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ab78db9b3e794d4e26b3e3093a6f60ac621ccf46",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "generate one image per reading from the hexagram's curated motif, through the Local Image Generator plugin",
+   "plugin": "Local Image Generator plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With LLM Endpoint Manager installed, the interpretation uses its endpoint",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With the Filename Sanitizer plugin installed, a name it changes is entered in that plugin's own log",
+   "plugin": "Filename Sanitizer plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Native Obsidian re-implementation of the oracle core from the Yijing web/app project",
+   "plugin": "Yijing web/app project",
+   "type": "alternative"
+  },
+  {
+   "evidence": "local (e.g. LM Studio or Ollama) or hosted with an API key",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "local (e.g. LM Studio or Ollama) or hosted with an API key",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Local Image Generator plugin",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible LLM server",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "LLM endpoint API key",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Three-coin I Ching oracle with Wilhelm hexagram texts; readings saved as searchable vault notes, with optional local AI interpretation and meditation images.",
+ "tags": [
+  "llm",
+  "openai-compatible",
+  "local-first",
+  "journaling",
+  "image-generation"
+ ],
+ "textHash": "24d09d8b942eb7bed58b1c6fdabc44d39475af92"
+}

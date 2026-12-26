@@ -1,0 +1,87 @@
+{
+ "also": [
+  "formatting"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Design reusable page layouts from blocks",
+  "Bind blocks to note properties, sections and embeds",
+  "Style blocks with typography, borders, backgrounds and saved styles",
+  "Arrange blocks in columns, rows and grids",
+  "Export and import layouts, styles and colors"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a workspace layout manager; it designs reusable page layouts inside notes.",
+ "extras": "Part of the Anvil suite; optional Anvil-Tools, Anvil-Landmarks and Anvil-Chronicles add fonts, unit conversion and calendar dates. Sample layouts download from GitHub; internet is used only for that.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "templating",
+ "problem": "Notes lack a way to design a page once and reuse it across notes while still filling it from each note's properties and sections.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "c1efbb8d7fbc928bbe5b934998a3fa327183be5a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Anvil-Tools is optional; install it if you want to use your own font files in layouts.",
+   "plugin": "Anvil-Tools",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With Anvil-Landmarks installed, a block can show a property that's a length in the unit you choose.",
+   "plugin": "Anvil-Landmarks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With Anvil-Chronicles installed, a block can show a property that's a date in one of your calendars",
+   "plugin": "Anvil-Chronicles",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Anvil-Tools",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Anvil-Landmarks",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Anvil-Chronicles",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Reusable, data-bound page layout builder that composes Markdown blocks and note properties into styled cards, articles and statblocks.",
+ "tags": [
+  "yaml",
+  "live-preview",
+  "multi-column",
+  "typography",
+  "statblocks"
+ ],
+ "textHash": "ecbd37e4d582315535ce8c594771bfbba0e4ed6d"
+}

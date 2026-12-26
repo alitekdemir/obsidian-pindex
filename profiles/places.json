@@ -1,0 +1,74 @@
+{
+ "also": [
+  "data",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render interactive maps in notes",
+  "Display markers, tracks, and overlays",
+  "Import GPX, GeoJSON, CSV, and polyline data",
+  "Compute heatmaps and elevation, speed, and pace charts",
+  "Query vault notes via VaultQuery or Dataview as map data"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Map rendering, search, directions, and other capabilities come from separate Places provider plugins; the core plugin alone cannot display a map. It makes network requests to configured tile, image, and file hosts, and to GitHub for update checks.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian notes have no built-in way to store geographic data such as points of interest, GPX tracks, or GeoJSON and view it on interactive maps.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "8207a387464c46ff738a20b1a643507e6b925fa7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "VaultQuery | SQL queries over vault notes as a map data source",
+   "plugin": "VaultQuery",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Dataview queries as a map data source",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "a Places map provider plugin (e.g. places-leaflet)",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "VaultQuery",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 3
+ },
+ "summary": "Plugin for building interactive maps in notes, with markers, tracks, overlays, heatmaps, CSV/GPX imports, charts, and search via provider plugins.",
+ "tags": [
+  "maps",
+  "heatmap",
+  "dataview",
+  "sql"
+ ],
+ "textHash": "12073166ec0a58130b195790501d07860ca2a185"
+}

@@ -1,0 +1,73 @@
+{
+ "also": [
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Build dashboards and inline buttons in Markdown",
+  "Preview shortcuts live while editing",
+  "Save and reuse design presets",
+  "Export and import presets between vaults as JSON",
+  "Trigger actions: open notes and websites, search the vault, run commands, copy text, create notes from templates, toggle properties"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Version 2.0.0 removed JavaScript execution from notes; existing js buttons are disabled and the old permission is ignored. A Korean usage guide is linked separately.",
+ "intent": "alternative",
+ "intentEvidence": "The plugin ID changed from with-buttons to action-cards.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Obsidian notes are static text; there is no built-in way to add interactive buttons or dashboards that stay plain Markdown.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "6a6b75b6407ef5f8c32be7196f5378635535efb8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin ID changed from with-buttons to action-cards.",
+   "plugin": "With Buttons",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Basic dv.current() fields work without Dataview.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Search requires the Search core plugin.",
+   "plugin": "Search",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Search",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Markdown dashboard and inline button builder with live previews and reusable design presets.",
+ "tags": [
+  "dashboard",
+  "start-page",
+  "migration",
+  "live-preview",
+  "command-palette",
+  "context-menu",
+  "color-palette"
+ ],
+ "textHash": "a968de7ea3c48329a47e194176d52d33c4b2a27a"
+}

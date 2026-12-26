@@ -1,0 +1,80 @@
+{
+ "also": [
+  "data",
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search TMDB, AniList, and Apple Music for titles",
+  "Create notes with poster, credits, and details",
+  "Rate titles in half stars with a one-line review",
+  "Track episode and chapter progress",
+  "Build Bases views and a year-in-review note"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Daily notes",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Korean-first content and interface with six interface languages; the TMDB key is only needed for movies and series; the Bases views require Obsidian 1.9 or later with the Bases core plugin enabled; the Korean Apple Music store cannot be used for album searches.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Keeping track of what you have watched, read, and listened to in Obsidian means building notes by hand and looking up posters, credits, and details elsewhere.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "258162b5087992133ba38200e5ef5f097e04e69b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Movie and series data: TMDB.",
+   "plugin": "TMDB",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Anime, webtoon, and manga data: AniList.",
+   "plugin": "AniList",
+   "type": "integrates"
+  },
+  {
+   "evidence": "albums (Apple Music)",
+   "plugin": "Apple Music",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Media Diary asks Bookdrop which notes are books when it's installed",
+   "plugin": "Bookdrop",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "TMDB API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Media diary that searches TMDB, AniList, and Apple Music to create notes for movies, series, anime, webtoons, manga, and albums with ratings and reviews.",
+ "tags": [
+  "movies",
+  "tmdb",
+  "korean",
+  "daily-notes",
+  "quotes",
+  "multilingual"
+ ],
+ "textHash": "986da93f54adadf25155954ddcaf6f2cb4105176"
+}

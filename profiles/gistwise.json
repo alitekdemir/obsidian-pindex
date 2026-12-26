@@ -1,0 +1,83 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "rank search results by relevance",
+  "find notes, sections and blocks",
+  "explain why each result matches",
+  "search by meaning with local models",
+  "save and switch search profiles"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Part of a four-tool family by 4 Humans (Lucent Glass, Lucent Glass Studio, Graph Color Legend) that may need coordinated updates; search by meaning downloads a 111 MB model from Hugging Face and runs entirely on device.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Obsidian's core search returns unranked matches without handling word forms, typos, wrong keyboard layouts, or explaining why a note matched, and it has no built-in semantic search or AI agent access.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "de682d1c585cc37189ec881ba235022538191453",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Lucent Glass, a glass theme for Obsidian. It styles the GistWise search panel and button",
+   "plugin": "Lucent Glass",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the chosen line in Graph Color Legend glows like any other selected item",
+   "plugin": "Graph Color Legend",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Choose Add to CLAUDE.md (Claude Code) or Add to AGENTS.md",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For other agents and for apps that connect tools over MCP (Claude Desktop, Cursor)",
+   "plugin": "Cursor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin downloads it once from Hugging Face (111 MB)",
+   "plugin": "Hugging Face",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Ranked search plugin that finds notes, sections or blocks by word forms, typos, layout, properties and meaning, explaining each match.",
+ "tags": [
+  "semantic-search",
+  "fuzzy-search",
+  "keyboard-layout",
+  "language-detection",
+  "multilingual",
+  "ai-agents",
+  "mcp"
+ ],
+ "textHash": "a9bd7217b2e878b18fc52052f207e5d162ae8954"
+}

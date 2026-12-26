@@ -1,0 +1,56 @@
+{
+ "also": [
+  "csv",
+  "formatting"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Paste spreadsheet cells as a Markdown table",
+  "Convert CSV or tab-separated text into a table",
+  "Insert, delete, and move rows and columns",
+  "Sort rows by column and set column alignment",
+  "Copy a table out as CSV, cells, or rich text"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an .xlsx workbook importer; it converts clipboard cells and .csv/.tsv text, not Excel files.",
+ "extras": "Not yet listed in the community directory; until then it is installed manually from the latest release. No command has a hotkey by default. Makes no network requests and reads the clipboard only on paste or the Paste as table command. The README says to disable Excel to Markdown Table before enabling this one.",
+ "intent": "alternative",
+ "intentEvidence": "This plugin does the same job and adds CSV and semicolon input",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "The author built it because Obsidian's pasted tables have an empty header row and tab-separated text is not converted.",
+ "primary": "tables",
+ "problem": "Obsidian's own paste turns a spreadsheet selection into a table with an empty header row, and tab-separated text from a terminal or CSV file is not converted at all.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "d546291799c1e7138db4d388f6c7f835e0bb06e0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin does the same job and adds CSV and semicolon input",
+   "plugin": "Excel to Markdown Table",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Table toolkit that pastes spreadsheet cells or CSV as a Markdown table with a real header row, and edits, sorts, and copies tables back out.",
+ "tags": [
+  "excel",
+  "spreadsheet",
+  "clipboard",
+  "tsv",
+  "google-docs"
+ ],
+ "textHash": "f4889bcc43e08828c5cbe807d9f0353c3bcf2311"
+}

@@ -1,0 +1,74 @@
+{
+ "also": [
+  "project-management"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Syncs OpenProject work packages into vault notes as Markdown",
+  "Filters work packages by project, assignee, responsible person, status, type, category, and date phases",
+  "Maps work-package details to note properties via configurable mapping rules",
+  "Syncs on demand, at startup, or on a schedule via commands and ribbon button",
+  "Moves notes of deleted or filtered-out work packages to Obsidian Trash"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a two-way sync; OpenProject remains unchanged and local edits to synced notes are silently overwritten.",
+ "extras": "One-directional sync only: local edits to synced notes are overwritten and deleted work packages move notes to Trash. Not officially associated with OpenProject; connect only to a trusted HTTPS instance. AI tools assisted development.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "OpenProject work packages live outside Obsidian, so project data cannot be viewed, linked, or tracked alongside vault notes.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "fa8b70e6eced91464fcb86b4d1d4657e3e3ee569",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "OpenProject Sync brings selected OpenProject work packages into your Obsidian vault as notes.",
+   "plugin": "OpenProject",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "NoteTasks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "OpenProject account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenProject API token",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "NoteTasks",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "One-way sync that brings selected OpenProject work packages into the vault as Markdown notes with mapped properties.",
+ "tags": [
+  "one-way-sync",
+  "api-key",
+  "secret-storage",
+  "rest-api",
+  "issue-tracking"
+ ],
+ "textHash": "0b636ded3c98247ce52d36dd7f99db36fae0e180"
+}

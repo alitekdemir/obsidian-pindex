@@ -1,0 +1,66 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open and edit HWP/HWPX documents, typing into body text, table cells, and form fields",
+  "Edit paragraphs and character formatting, insert tables, search and replace across ranges",
+  "Create new HWPX documents and save as .hwp or .hwpx with safety backups",
+  "Generate a Markdown search index (.index.md) of document contents",
+  "Expose a versioned document API and AI agent tools to other plugins"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Search",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not handwriting or gesture software; it opens and edits Hangul HWP/HWPX word processor documents.",
+ "extras": "Desktop only; mobile unsupported. The bundled RHWP engine's SHA-256 is verified before it starts, and the plugin makes no network requests.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "formats",
+ "problem": "Obsidian cannot open or edit Hangul HWP/HWPX word processor files, so users must convert them or work outside the vault.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "3f34a22ff83151fbbab18869a5ed8120537a1ada",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Verbex is currently the only agent host that implements agentinterop v1",
+   "plugin": "Verbex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The engine is built from RHWP 0.9.2 with local patches",
+   "plugin": "RHWP",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Verbex",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Local editor for Hangul HWP and HWPX documents with a bundled RHWP engine, plus a document API and AI agent tools for other plugins.",
+ "tags": [
+  "korean",
+  "offline",
+  "ai-agents"
+ ],
+ "textHash": "6cc6da20ffc885e834d23d6079c2ba0b2d6a1c67"
+}

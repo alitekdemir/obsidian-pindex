@@ -1,0 +1,90 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Write flashcards in plain Markdown notes (cloze, image occlusion, multiple choice, typed answers)",
+  "Review cards with FSRS-7 or FSRS-6 scheduling, daily limits and full review controls",
+  "Run timed exams with question map, score, pass marks and resume",
+  "Sync two-way with Anki desktop via AnkiConnect and import or export decks with progress",
+  "Show statistics, streaks and heatmaps; plan study with Smart study and AI card generation"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Offline by default; network use only for opt-in AI features, the update notice and Anki sync. UI follows Obsidian's language in 15 languages, Arabic right to left. MIT licensed.",
+ "intent": "alternative",
+ "intentEvidence": "Flashcard Studio reads and writes the note format of the Spaced Repetition plugin.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "flashcards",
+ "problem": "Notes already contain flashcards, but Obsidian offers no spaced-repetition study, scheduling or exam practice for them, forcing a separate app.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "fe1d11235ca9f1864c2acf39bcc2fc633fbe5242",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Flashcard Studio reads and writes the note format of the Spaced Repetition plugin.",
+   "plugin": "Spaced Repetition",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Two-way sync with Anki desktop through AnkiConnect, for the decks you choose.",
+   "plugin": "Anki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "talks only to the AnkiConnect add-on on this computer",
+   "plugin": "AnkiConnect",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Anki",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "AnkiConnect",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI provider",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Spaced Repetition",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Flashcard plugin that turns Markdown notes into flashcards and reviews them with FSRS scheduling, exams, statistics and two-way Anki sync.",
+ "tags": [
+  "anki",
+  "fsrs",
+  "spaced-repetition",
+  "cloze",
+  "image-occlusion",
+  "exam-prep"
+ ],
+ "textHash": "c0cb9d813c90a8ef21f37d11323687bd2ff1dd58"
+}

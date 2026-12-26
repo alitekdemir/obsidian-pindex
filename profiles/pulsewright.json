@@ -1,0 +1,70 @@
+{
+ "also": [
+  "visualization",
+  "charts"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Computes daily, weekly and yearly writing statistics from Markdown notes",
+  "Draws heatmaps, stacked area charts, a moon calendar and weekday distributions",
+  "Surfaces stale notes, orphan notes, broken links and near-duplicate titles",
+  "Exports Markdown reports, CSV/JSON data and 1080×1440 share cards",
+  "Adds a memo scratch pad and a Zotero reading panel"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Word count",
+   "Graph view",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a health or habit tracker; \"pulse\" here means writing activity computed from your Markdown notes.",
+ "extras": "Ships a separate Zotero extension (XPI) alongside the Obsidian plugin. Hard caps: 5000 notes per scan, 1.5 MB per note, 8 folder levels. History retention is destructive once set to a non-zero day count. A sample-data mode fills every page with in-memory synthetic activity.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author built it for his own three-year-old vault to answer questions about monthly output, empty weeks and unread essays, after trying dashboards that wanted a sign-up or a licence check first.",
+ "primary": "data",
+ "problem": "Backlinks and the graph view do not show how much you actually wrote, which weeks were empty, or whether an old note was ever reopened.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "a229939bf225c7465d0a6a30f9d9b32d50e0d259",
+ "readmeSource": "README.md#English",
+ "relations": [
+  {
+   "evidence": "It calls Zotero's in-process item API only — no local HTTP server, no outbound requests.",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Also installable via BRAT using yhjes2019/pulsewright.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Local-only dashboard that computes writing statistics from vault notes and draws heatmaps, charts, a moon calendar, reports and share cards.",
+ "tags": [
+  "dashboard",
+  "heatmap",
+  "statistics",
+  "local-first",
+  "privacy",
+  "zotero"
+ ],
+ "textHash": "27808563ee1c4b8597c31cbdd049a747a454a9f9"
+}

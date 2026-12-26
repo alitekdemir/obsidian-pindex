@@ -1,0 +1,88 @@
+{
+ "also": [
+  "ttrpg",
+  "writing"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Visualise frontmatter-defined relationships as interactive graphs",
+  "Render family-tree and family-graph genealogy views with typed edges",
+  "Embed graphs in notes via relations code blocks, mini-mode inside callouts and infoboxes",
+  "Filter graphs by relationship type, group, tag, scope and depth",
+  "Lock node layouts per block with saved positions"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13 or later; not yet in Obsidian's official catalogue, so BRAT install is recommended.",
+ "intent": "improve",
+ "intentEvidence": "Obsidian's built-in graph shows every link in your vault, all at once, undifferentiated.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Because Obsidian's built-in graph shows every link undifferentiated, the author built Relations to show just the connections you care about, with meaning: who's allied, married, rivalrous, or descended from whom.",
+ "primary": "graph",
+ "problem": "Obsidian's built-in graph shows every link undifferentiated, so explicitly named relationships like allies, spouses and parents get lost in the noise.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "e5a8ff1f67204e204113da3ff829084e6e6bdfb1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "BRAT is the standard way to install community plugins that aren't (yet) in Obsidian's official catalogue.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Built on Cytoscape.js for graph rendering, with fcose for force-directed layouts and dagre for top-down trees.",
+   "plugin": "Cytoscape.js",
+   "type": "integrates"
+  },
+  {
+   "evidence": "with fcose for force-directed layouts",
+   "plugin": "fcose",
+   "type": "integrates"
+  },
+  {
+   "evidence": "dagre for top-down trees",
+   "plugin": "dagre",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the popular ITS Theme infobox, the Fancy a Story fas-infobox, anything",
+   "plugin": "ITS Theme",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the Fancy a Story fas-infobox",
+   "plugin": "Fancy a Story",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Graph visualisation of named relationships between notes, driven by frontmatter, with family-tree views and embeddable graphs.",
+ "tags": [
+  "worldbuilding",
+  "fiction",
+  "genealogy",
+  "knowledge-graph"
+ ],
+ "textHash": "67e4702a6258bb194822bd813d0d505da6ac2eb0"
+}

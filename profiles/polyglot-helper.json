@@ -1,0 +1,117 @@
+{
+ "also": [
+  "languages"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Look up English and Japanese words in notes and open study cards with reading, meaning, examples and audio",
+  "Review saved words on a spaced schedule from a word list, with due count in the status bar",
+  "Generate speaking phrases from a note with Learn to say it and review them as saying cards",
+  "Send the word list to Anki through AnkiConnect and export flashcard notes or Anki import files",
+  "Underline saved words while reading and show readings and meanings on hover"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general translator for many languages; it turns English and Japanese words in your notes into study cards kept in a word list for spaced review.",
+ "extras": "Free plugin with no account; AI lookups are billed by your chosen provider and keys live in Obsidian's Keychain under shared names without syncing across devices. SiliconFlow refuses even its free models at zero balance; some dictionary sources are web pages that can break on layout changes; speech and large word lists are slower on phones.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "flashcards",
+ "problem": "Obsidian has no built-in way to look up foreign words while reading notes and turn them into study cards with readings, examples, audio and spaced-repetition review.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "1a50593408e19858d3e812d179bbd9aae19db0c6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Send to Anki in one command through the AnkiConnect add-on",
+   "plugin": "AnkiConnect",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin ID changed from obsidian-polyglot-helper to polyglot-helper.",
+   "plugin": "obsidian-polyglot-helper",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Export to a Spaced Repetition flashcard note or an Anki import file.",
+   "plugin": "Spaced Repetition",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Copy the folder into ~/.claude/skills/ for Claude Code or ~/.codex/skills/ for Codex.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Copy the folder into ~/.claude/skills/ for Claude Code or ~/.codex/skills/ for Codex.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Antigravity (agy) saves every conversation, with the text sent, in ~/.gemini/antigravity-cli.",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI service key from OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter, Qwen, Kimi, Zhipu GLM, SiliconFlow or an OpenAI-compatible server",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "AnkiConnect add-on",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code, Codex or Antigravity signed in on this computer",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio with local models",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Merriam-Webster key for thesaurus and medical sections",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI, Gemini or Youdao key for Japanese speech",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "AI provider usage billed per use",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Vocabulary study plugin: look up English and Japanese words in notes, get study cards with meaning, reading, examples and audio, reviewed on a spaced schedule.",
+ "tags": [
+  "vocabulary",
+  "language-learning",
+  "japanese",
+  "english",
+  "spaced-repetition",
+  "anki",
+  "dictionary",
+  "pronunciation"
+ ],
+ "textHash": "a3579bf475730674ef55c43ccbc16f3eeb586b98"
+}

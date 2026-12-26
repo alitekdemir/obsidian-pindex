@@ -1,0 +1,74 @@
+{
+ "also": [
+  "developers",
+  "data"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Record LLM calls from other plugins as JSONL traces",
+  "Rate recorded calls and collect ratings in a dataset",
+  "Compare two system prompts on test cases with blind judging",
+  "Mask tokens and personal data in traces",
+  "Exclude folders and features from recording"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an LLM chat client; it records calls made by other plugins and only sends requests in its optional Compare tab.",
+ "extras": "The Compare tab is off by default and is the only part that sends network requests; statistics and an export dialog are not built yet. Further documentation lives in separate files such as AGENTS.md and SECURITY.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author's other plugins called local LLMs and none kept any record of how well those calls actually went.",
+ "primary": "ai",
+ "problem": "Plugins that call local LLMs keep no record of how those calls went, so good answers cannot be reviewed, rated or reused.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "90015557d93efd39b89cee3f593813295ca3f5aa",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The first consumer is vault-rag.",
+   "plugin": "vault-rag",
+   "type": "integrates"
+  },
+  {
+   "evidence": "from the LLM Endpoint Manager or a list in the settings",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "a plugin that calls the LLM Lab API",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "reachable chat endpoint",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Recorder that logs local LLM calls from other plugins as JSONL traces in the vault, with rating and prompt comparison.",
+ "tags": [
+  "llm",
+  "local-llm",
+  "prompts",
+  "redaction",
+  "privacy",
+  "cli",
+  "local-first"
+ ],
+ "textHash": "5135cce034ba795ed8c366f16c722bc9b70a856e"
+}

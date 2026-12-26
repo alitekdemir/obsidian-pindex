@@ -1,0 +1,94 @@
+{
+ "also": [
+  "writing",
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Answer questions about a note or the vault with cited [[source]] references",
+  "Generate concept pages, structured Q&A, follow-ups, and Mermaid question-evolution graphs",
+  "Continue, insert, or draft long-form text, novels, and chapters with outlines and character cards",
+  "Annotate selections, check typos, beautify documents, and generate Mermaid diagrams or LaTeX",
+  "Sync the vault with Git to Baidu Pan and distribute articles to WeChat, Zhihu, and Bilibili"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "The UI and settings use Chinese labels though commands are described in English; the store lists it as IStart-Note-AI while the plugin is IStart Notes (启点笔记). The Knowledge Workbench cards are a development preview not included in the released 2.9.2 package. Sync supports Baidu Pan only, is disabled by default, and Vault QA has no embeddings or full-text semantic search.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian offers no built-in AI help with reading notes, drafting long-form text, annotating, and checking typos.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "c4e5e4eed35744a5b946bef9e44e656216b9250e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "configure the API key, Base URL, and built-in model choices",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "send image articles to WeChat Official Accounts, Zhihu and Bilibili column drafts through Wechatsync",
+   "plugin": "Wechatsync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "share skill files with Codex/OpenCode",
+   "plugin": "Codex/OpenCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Baidu Pan storage — configure your application, authorization, and remote path",
+   "plugin": "Baidu Pan",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "DeepSeek API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 24+",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Wechatsync companion service",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Baidu Pan account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "AI knowledge-and-writing assistant: structured Q&A and concept pages from questions and selections, long-form drafting, annotations, typo checks, and Baidu Pan Git sync.",
+ "tags": [
+  "deepseek",
+  "mermaid",
+  "agent-skills",
+  "fiction",
+  "proofreading",
+  "wechat"
+ ],
+ "textHash": "b8cc32688eec60c9e1e318a08160fadea576b5a0"
+}

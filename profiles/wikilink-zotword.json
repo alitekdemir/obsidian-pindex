@@ -1,0 +1,103 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Export wikilink citations to Word",
+  "Create live Zotero citations in docx",
+  "Export Markdown author-year footnotes",
+  "Add figure and table captions",
+  "Compare Word documents with track changes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian desktop 1.13.0 or later; illustrated tutorial is in docs/tutorial.md and batch export is not yet supported.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "The author wanted fast writing in Obsidian with professional Word output for academic publishing, where Word typesetting and CSL styles are required.",
+ "primary": "export",
+ "problem": "Obsidian wikilink citations cannot be exported to Word as live, updatable Zotero citations for journal submission.",
+ "profiledAt": "2026-12-16",
+ "provider": "Google",
+ "readmeHash": "eca816a26097fa427ebe5e3f29aae87bb2a510f4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Works best with Zotero One",
+   "plugin": "Zotero One",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Powered by Better BibTeX's zotero.lua, it seamlessly converts your Obsidian wikilink citations into Word documents",
+   "plugin": "Better BibTeX",
+   "type": "integrates"
+  },
+  {
+   "evidence": "converts your Obsidian wikilink citations into Word documents with live, dynamically updatable Zotero citations (Live Citations)",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ensure Pandoc is installed and in your system PATH",
+   "plugin": "Pandoc",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Requires Microsoft Word installed locally (Windows, via COM automation)",
+   "plugin": "Microsoft Word",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Pandoc",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Better BibTeX",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "pandoc-crossref",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Microsoft Word",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Exporter that converts Obsidian wikilink citations to Word documents with live Zotero citations via Pandoc.",
+ "tags": [
+  "zotero",
+  "pandoc",
+  "citations",
+  "docx",
+  "academic-writing"
+ ],
+ "textHash": "f42f727704717df47395b03f9b2ac1b165a4549d"
+}

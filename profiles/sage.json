@@ -1,0 +1,55 @@
+{
+ "also": [
+  "links"
+ ],
+ "audience": [
+  "researchers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Generate a concept note from selected text",
+  "Link the selection to the new note",
+  "Reuse an existing note with the same title",
+  "Configure context size, model, effort, max tokens and prompt",
+  "Store the API key in Obsidian secret storage"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a chat assistant; it only creates a concept note from the current selection.",
+ "extras": "Sends the selected text plus up to 1000 configurable characters of context on each side to the Anthropic API; requires Obsidian 1.13.2 or later; if a model declines, an earlier model may answer at its own price.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to turn a selected term or passage into a new linked note with an explanation.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "308b54856e8935267d8e5e79d89e0b9927405628",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Anthropic API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Generates a linked concept note from selected text using the Anthropic API and saves it to a concepts folder.",
+ "tags": [
+  "claude",
+  "api-key",
+  "note-creation",
+  "auto-linking",
+  "llm"
+ ],
+ "textHash": "25b2784f7931dc87003b689148c422e17a07a4ac"
+}

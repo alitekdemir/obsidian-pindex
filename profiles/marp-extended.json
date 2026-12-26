@@ -1,0 +1,82 @@
+{
+ "also": [
+  "export",
+  "markdown"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Preview Marp slides inside Obsidian",
+  "Present slide decks from the plugin",
+  "Export decks to HTML, PDF or PPTX through Marp CLI",
+  "Convert image and note wiki-links into Marp-compatible links",
+  "Render Mermaid diagrams with zoom and pan"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Slides"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "PDF and PPTX export need a Chromium-based browser; the supported Marp CLI version is exactly 4.5.1; HTML exports may execute author-supplied scripts; bundled themes do not include font files, and TsangerJinKai02 may need a separate commercial license.",
+ "intent": "alternative",
+ "intentEvidence": "Marp Extended originated from Samuele Cozzi's Marp Slides for Obsidian and is now maintained as an independent plugin project.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "formats",
+ "problem": "Obsidian has no built-in way to preview, present or export Marp slide decks from Markdown notes.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "96f63148242eee94005df7d43c5eb8d5d88dfb57",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Marp Extended originated from Samuele Cozzi's Marp Slides for Obsidian and is now maintained as an independent plugin project.",
+   "plugin": "Marp Slides for Obsidian",
+   "type": "fork"
+  },
+  {
+   "evidence": "we recommend using Marp Extended together with Pivi",
+   "plugin": "Pivi",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Export runs an external Marp CLI command",
+   "plugin": "Marp CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Marp CLI 4.5.1",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google Chrome, Chromium or Microsoft Edge",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 20.19+ and npm (npx fallback)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Plugin for creating, previewing, presenting and exporting Marp slide decks from Markdown notes, with extra comment markers and Mermaid support.",
+ "tags": [
+  "slides",
+  "mermaid",
+  "pptx",
+  "typography",
+  "cjk"
+ ],
+ "textHash": "41efa08d1b6e3bf2a86e17683a46f4d82dc0800c"
+}

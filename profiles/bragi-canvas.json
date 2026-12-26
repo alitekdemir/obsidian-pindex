@@ -1,0 +1,156 @@
+{
+ "also": [
+  "canvas",
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate images, videos, text, speech, music, and sound effects from selected canvas nodes",
+  "Use incoming canvas edges as prompt text and reference inputs",
+  "Batch-generate outputs from one prompt",
+  "Import and export portable .bragi canvas workflow packages",
+  "Expose canvases through a local MCP server for agent workflows and automation"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only and requires Obsidian UI language English or English (GB) or the plugin will not load; MCP server is disabled by default with warnings to connect only trusted clients and set an access token; no provider API keys bundled; no client-side analytics or telemetry.",
+ "intent": "improve",
+ "intentEvidence": "Bragi Canvas turns Obsidian Canvas into a node-based AI generation workspace.",
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian Canvas has no node-based AI generation: prompts, references, and generated media cannot flow through canvas nodes and edges as a pipeline.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "0752eb1b2c5cf9f097d1d1a74387ea76264eb63a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "For beta testing before community approval, install the latest GitHub release with BRAT:",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "including OpenAI, Anthropic, AWS Bedrock, Google Gemini (Gemini, Imagen, and Veo), Volcengine, BytePlus, Kling, fal.ai, ElevenLabs, MiniMax, Mureka, Legnext, TokenRouter",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "including OpenAI, Anthropic, AWS Bedrock, Google Gemini (Gemini, Imagen, and Veo), Volcengine, BytePlus, Kling, fal.ai, ElevenLabs, MiniMax, Mureka, Legnext, TokenRouter",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "including OpenAI, Anthropic, AWS Bedrock, Google Gemini (Gemini, Imagen, and Veo), Volcengine, BytePlus, Kling, fal.ai, ElevenLabs, MiniMax, Mureka, Legnext, TokenRouter",
+   "plugin": "AWS Bedrock",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Gemini multimodal text generation uses inline image data, and sends upstream video, audio, and PDF refs through Bragi Relay",
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Right-click the file node, choose Set Seedance asset ID, select TokenRouter, BytePlus, or Volcengine",
+   "plugin": "Volcengine",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Right-click the file node, choose Set Seedance asset ID, select TokenRouter, BytePlus, or Volcengine",
+   "plugin": "BytePlus",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Right-click the file node, choose Set Seedance asset ID, select TokenRouter, BytePlus, or Volcengine",
+   "plugin": "TokenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "including OpenAI, Anthropic, AWS Bedrock, Google Gemini (Gemini, Imagen, and Veo), Volcengine, BytePlus, Kling, fal.ai, ElevenLabs, MiniMax, Mureka, Legnext, TokenRouter",
+   "plugin": "Kling",
+   "type": "integrates"
+  },
+  {
+   "evidence": "including OpenAI, Anthropic, AWS Bedrock, Google Gemini (Gemini, Imagen, and Veo), Volcengine, BytePlus, Kling, fal.ai, ElevenLabs, MiniMax, Mureka, Legnext, TokenRouter",
+   "plugin": "fal.ai",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The action requires a configured ElevenLabs provider and creates a new audio node for every click",
+   "plugin": "ElevenLabs",
+   "type": "integrates"
+  },
+  {
+   "evidence": "including OpenAI, Anthropic, AWS Bedrock, Google Gemini (Gemini, Imagen, and Veo), Volcengine, BytePlus, Kling, fal.ai, ElevenLabs, MiniMax, Mureka, Legnext, TokenRouter",
+   "plugin": "MiniMax",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Under Audio → Music, Mureka Music supports prompt-to-song, lyrics-to-song, and instrumental generation.",
+   "plugin": "Mureka",
+   "type": "integrates"
+  },
+  {
+   "evidence": "including OpenAI, Anthropic, AWS Bedrock, Google Gemini (Gemini, Imagen, and Veo), Volcengine, BytePlus, Kling, fal.ai, ElevenLabs, MiniMax, Mureka, Legnext, TokenRouter",
+   "plugin": "Legnext",
+   "type": "integrates"
+  },
+  {
+   "evidence": "TokenRouter ( APIMart, SuChuang, xAI, and Luma",
+   "plugin": "APIMart",
+   "type": "integrates"
+  },
+  {
+   "evidence": "TokenRouter ( APIMart, SuChuang, xAI, and Luma",
+   "plugin": "SuChuang",
+   "type": "integrates"
+  },
+  {
+   "evidence": "TokenRouter ( APIMart, SuChuang, xAI, and Luma",
+   "plugin": "xAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "TokenRouter ( APIMart, SuChuang, xAI, and Luma",
+   "plugin": "Luma",
+   "type": "integrates"
+  },
+  {
+   "evidence": "upload temporary copies of selected reference files to the built-in Bragi Relay service so the provider can fetch them",
+   "plugin": "Bragi Relay",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Node-based AI generation workspace that turns Canvas nodes and edges into prompts and references and writes generated media back as connected nodes.",
+ "tags": [
+  "image-generation",
+  "text-to-speech",
+  "mcp",
+  "ai-agents"
+ ],
+ "textHash": "ddf1af7481d7a0d9784ec5acb5aea52cd2ae4d21"
+}

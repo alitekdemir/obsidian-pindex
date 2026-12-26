@@ -1,0 +1,66 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Unlock the Ulixes privacy screen with Touch ID",
+  "Fall back to the Mac login password when offered",
+  "Listen for screen lock and sleep events",
+  "Restore Touch ID from the lock screen after the extension is disabled"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general Obsidian lock; it only unlocks the privacy screen of the Ulixes plugin and does not encrypt files.",
+ "extras": "Requires Ulixes 1.5.87 or later for standalone unlock; the privacy screen only covers the interface and does not encrypt vault files; README is also provided in Simplified Chinese.",
+ "intent": "improve",
+ "intentEvidence": "This optional companion works on macOS only and requires the main plugin.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to lock the interface, and typing a library password each time is inconvenient on a Mac that supports Touch ID.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "8d927208478ca2886a14c785f22abe6a16040f25",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This optional companion works on macOS only and requires the main plugin.",
+   "plugin": "Ulixes",
+   "type": "extends"
+  },
+  {
+   "evidence": "It uses Electron on macOS for the system authentication prompt",
+   "plugin": "macOS",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Ulixes",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "macOS",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "macOS-only companion extension that unlocks the Ulixes privacy screen with Touch ID or the Mac login password.",
+ "tags": [
+  "macos",
+  "privacy",
+  "password-protection"
+ ],
+ "textHash": "fb8f4587e59d144487c990dc437d4df30251f1cf"
+}

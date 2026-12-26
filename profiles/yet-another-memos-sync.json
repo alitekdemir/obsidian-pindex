@@ -1,0 +1,86 @@
+{
+ "also": [
+  "dates",
+  "formatting"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "sync Memos entries to daily notes",
+  "detect deletions before force sync",
+  "format entries with emoji timelines",
+  "support List Callout styling",
+  "auto-sync on startup or schedule"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Stores the Memos personal access token in the vault's plugin data.json; keep that file private.",
+ "intent": "improve",
+ "intentEvidence": "Inspired by the original obsidian-memos-sync plugin, this version offers advanced features",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "To enhance the original obsidian-memos-sync plugin with emoji timelines, intelligent formatting, and robust synchronization strategies.",
+ "primary": "integrations",
+ "problem": "Obsidian lacks a native way to import Memos entries into daily notes with emoji timelines and callout formatting.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "479172155d2c0fe629da55652ee69afca2336094",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Inspired by the original obsidian-memos-sync plugin",
+   "plugin": "obsidian-memos-sync",
+   "type": "inspired"
+  },
+  {
+   "evidence": "recommended with List Callouts plugin",
+   "plugin": "List Callouts",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Seamless integration with Daily Notes plugin",
+   "plugin": "Daily notes",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Memos server",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "personal access token",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Daily notes",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "List Callouts",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "One-way sync plugin that imports Memos entries into Obsidian daily notes with emoji timelines and callout formatting.",
+ "tags": [
+  "daily-notes",
+  "callouts",
+  "api-key",
+  "local-first"
+ ],
+ "textHash": "0e3f4a2ee12bf901ca7019ae78853e881d502be9"
+}

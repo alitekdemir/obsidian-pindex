@@ -1,0 +1,68 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "run read-only Dataview DQL queries",
+  "report source notes for query results",
+  "list note fields and value types",
+  "render fenced dataview blocks from a note",
+  "refuse results touching AI-private notes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "No commands, editor features, or network access; read-only Dataview provider for Verbex.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "An external AI agent cannot safely run Dataview queries in Obsidian without a read-only bridge that tracks source notes and can refuse results touching AI-private notes.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "c46b36a81e2c862002c1f5496fa1995b73f5c6e2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It is a small provider for the agentinterop protocol (v1).",
+   "plugin": "Verbex",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Verbex",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Read-only Dataview bridge that lets the Verbex AI agent run DQL queries and report source notes for privacy refusal.",
+ "tags": [
+  "ai-agents",
+  "privacy",
+  "read-only",
+  "local-first"
+ ],
+ "textHash": "466147fd89aa00c5b5adc1f0b60f50654de2d4c2"
+}

@@ -1,0 +1,69 @@
+{
+ "also": [
+  "tasks",
+  "integrations"
+ ],
+ "audience": [
+  "security-analysts",
+  "soc-analysts"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Track case notes on a Kanban board with severity, alert type, progress and SLA clocks",
+  "Manage tasks, requests and goals on a second board",
+  "Build a two-column shift handover table and copy it for Teams",
+  "Score IPs, domains, URLs, hashes and email addresses through threat intel services",
+  "Take apart a .eml file for sender, authentication, links, attachments, route and headers"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a helpdesk or ticketing system; it is a set of boards and analysis tools that work on notes in the vault.",
+ "extras": "Desktop only. No telemetry; indicators are sent only when Look up is pressed, and private or user-listed domains are never sent. Keys are kept in Obsidian's secret storage. If Responder is installed, its settings file is read once at first start to copy team, columns and SLA times. The README states phishing check limits: look-alike domains are not detected, a forged Authentication-Results header can supply a missing result, and links inside HTML attachments are not listed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "SOC analysts track cases, handovers and indicator checks across separate tools, with no single place in the vault to run daily security operations work.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "383f0987d17c885fa611b936ad0686748e0e1dae",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Cases are notes with the property pm-task: true, the format used by the Responder plugin.",
+   "plugin": "Responder",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "VirusTotal, AbuseIPDB, abuse.ch ThreatFox and URLhaus, IPQualityScore, urlscan.io",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Account with each lookup service",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Security operations workspace with a case Kanban board, shift handover table, indicator lookup, threat hunt tracker and .eml phishing analysis.",
+ "tags": [
+  "kanban",
+  "email",
+  "api-key",
+  "secret-storage",
+  "dashboard",
+  "local-first"
+ ],
+ "textHash": "e60e6addf7c9d2f113d0dcd971840726817b4122"
+}

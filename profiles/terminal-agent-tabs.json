@@ -1,0 +1,94 @@
+{
+ "also": [
+  "ai",
+  "developers"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run multiple agent CLI sessions as tabs",
+  "Configure CLI profiles and resume conversations",
+  "Show session status and hook notifications",
+  "Send note selections to the active session",
+  "Expose a public API and CLI commands"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "macOS only; Windows is unsupported and Linux is unverified. The public API and CLI commands can type commands with the user's permissions; managed hooks remain after uninstall.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to run and manage multiple local agent CLI sessions alongside notes.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "590806cd363f6bc43c1ff34a08be0f723d66df9d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "CLIs include Claude Code, Codex, Gemini CLI, Grok and agy.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "CLIs include Claude Code, Codex, Gemini CLI, Grok and agy.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "CLIs include Claude Code, Codex, Gemini CLI, Grok and agy.",
+   "plugin": "Gemini CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "CLIs include Claude Code, Codex, Gemini CLI, Grok and agy.",
+   "plugin": "Grok",
+   "type": "integrates"
+  },
+  {
+   "evidence": "CLIs include Claude Code, Codex, Gemini CLI, Grok and agy.",
+   "plugin": "agy",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Load terminal color themes from Ghostty config",
+   "plugin": "Ghostty",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Agent CLI (Claude Code, Codex, Gemini CLI, Grok or agy)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ghostty",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Obsidian plugin that runs multiple agent CLI sessions (Claude Code, Codex, Gemini, Grok, agy) as editor tabs.",
+ "tags": [
+  "claude-code",
+  "codex",
+  "gemini-cli",
+  "ai-agents",
+  "terminal",
+  "macos",
+  "cli"
+ ],
+ "textHash": "7244fce1d6b3675c7071384f1d293efac87276eb"
+}

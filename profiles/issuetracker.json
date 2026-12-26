@@ -1,0 +1,94 @@
+{
+ "also": [
+  "git",
+  "import"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Sync repository issues into notes",
+  "Classify issues as bug or requirement",
+  "Generate daily reports and briefs",
+  "Generate XLSX issue ledger",
+  "Send notifications for new issues"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "GitHub and Gitee compatibility paths have not been fully tested yet, and generated issue notes are rewritten on sync so manual edits are disposable.",
+ "intent": "alternative",
+ "intentEvidence": "This workspace is adapted from the upstream obsidian-gitlab-issues plugin and reoriented around a multi-host issue workflow.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to sync issues from GitCode, GitLab, GitHub, or Gitee repositories into vault notes and reports.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "df972e9e56c067872992477f218c50e5ecd49d6e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This workspace is adapted from the upstream obsidian-gitlab-issues plugin and reoriented around a multi-host issue workflow.",
+   "plugin": "obsidian-gitlab-issues",
+   "type": "fork"
+  },
+  {
+   "evidence": "The current implementation is verified against GitCode and GitLab-style issue APIs, including GitLab API v4 and GitCode API v5.",
+   "plugin": "GitCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The current implementation is verified against GitCode and GitLab-style issue APIs, including GitLab API v4 and GitCode API v5.",
+   "plugin": "GitLab",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It also includes compatibility paths for GitHub and Gitee host layouts, but those paths have not been fully tested yet.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It also includes compatibility paths for GitHub and Gitee host layouts, but those paths have not been fully tested yet.",
+   "plugin": "Gitee",
+   "type": "integrates"
+  },
+  {
+   "evidence": "An optional Feishu group-bot webhook sends newly discovered external Issues only",
+   "plugin": "Feishu",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Git host Personal Access Token",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Feishu group-bot webhook",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Issue sync plugin that imports GitCode and GitLab issues as notes, classifies them, and generates daily reports and an XLSX ledger.",
+ "tags": [
+  "issue-tracking",
+  "github",
+  "gitlab",
+  "feishu",
+  "excel",
+  "webhook",
+  "notifications"
+ ],
+ "textHash": "6ddd2d0a6b4ab8e5b987729aced28b7ad37953c8"
+}

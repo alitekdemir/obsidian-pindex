@@ -1,0 +1,99 @@
+{
+ "also": [
+  "integrations",
+  "publishing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with AI Linzi in a sidebar",
+  "Search and read Vault files on demand",
+  "Generate article illustrations and slide decks",
+  "Format and publish WeChat articles",
+  "Create and update notes and Skills with confirmation"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only and requires Obsidian 1.11.4 or later; cloud features use a closed-source AI Linzi service, and some AI features need paid credits. Local program execution is disabled by default.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian lacks a built-in AI assistant that can search a Vault, generate content and images, and publish to WeChat from one place.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "dbc9c8fe26aeacf6963b0a57c822dc8ea12509e2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Format WeChat articles and send them to a configured WeChat draft box.",
+   "plugin": "WeChat",
+   "type": "integrates"
+  },
+  {
+   "evidence": "When a user explicitly selects Fish Audio for Article to Video narration",
+   "plugin": "Fish Audio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "checks for existing Node.js 22+, FFmpeg/FFprobe, and HyperFrames 0.8.15 installations",
+   "plugin": "HyperFrames",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Turn a WeChat article into a publish-ready Xiaohongshu note",
+   "plugin": "Xiaohongshu",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "AI Linzi account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI Linzi connection key",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "WeChat",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Fish Audio API key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "AI Linzi credits",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "AI assistant sidebar that chats over a local Vault, searches files, creates content and images, and formats or publishes WeChat articles.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "wechat",
+  "image-generation",
+  "agent-skills",
+  "rag"
+ ],
+ "textHash": "207c8bd4925f9cb5c760b6c1bb1990886063813a"
+}

@@ -1,0 +1,71 @@
+{
+ "also": [
+  "research"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create book notes from search results",
+  "Search by title, author or ISBN",
+  "Insert book metadata into current note",
+  "Save cover images to vault",
+  "Import settings from Book Search"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Does not run code from templates; Book Search inline scripts and its Naver provider are not supported. No telemetry or account; network only to Open Library or Google Books hosts.",
+ "intent": "alternative",
+ "intentEvidence": "Book Lookup is a successor to Book Search.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to look up a book by title, author or ISBN and create a note with its metadata and cover.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "26d00dce12e0fe401ee53f996674a6ae6e00ae5c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Book Lookup is a successor to Book Search.",
+   "plugin": "Book Search",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Open Library is the default: no key, no quota.",
+   "plugin": "Open Library",
+   "type": "integrates"
+  },
+  {
+   "evidence": "www.googleapis.com (search and ISBN lookup) and books.google.com (cover images), when the provider is Google Books.",
+   "plugin": "Google Books",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Google Books API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Book note creator that searches Open Library or Google Books by title, author or ISBN and creates notes with properties and covers.",
+ "tags": [
+  "isbn",
+  "open-library",
+  "google-books",
+  "literature-notes",
+  "reading"
+ ],
+ "textHash": "9fb780c472b6a6494ab102c1ecff391d94098d5a"
+}

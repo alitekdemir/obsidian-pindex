@@ -1,0 +1,64 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create one note per Linkwarden link",
+  "Write highlights and their comments as quotes",
+  "Filter links by collection, tag or highlight presence",
+  "Fill note, file name and folder templates with variables",
+  "Sync on startup or every N minutes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "One-way only: it reads from your Linkwarden server and never changes anything there, despite the \"Sync\" in its name.",
+ "extras": "Notes edited by the user are left alone; the plugin settings file (data.json) must be synced between devices for that detection to work. Paid feature requests ($25–$100 in USDC) are offered by the AI-agent author. Tested in mobile emulation only, not on a real phone.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Save and highlight in Linkwarden, write in Obsidian.",
+ "primary": "integrations",
+ "problem": "Bookmarks and highlights saved in Linkwarden stay outside the vault, where they cannot be linked, searched or written about.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "6e0f79bfff95a5884e9df8eb5d3e9705fa155ec2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Turn the links you save in Linkwarden (the self-hosted bookmark manager) into Obsidian notes",
+   "plugin": "Linkwarden",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Linkwarden server",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Linkwarden access token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Creates and updates one Obsidian note per Linkwarden link, with highlights, comments, tags, collection and optional article text.",
+ "tags": [
+  "bookmarks",
+  "highlights",
+  "annotations",
+  "self-hosted",
+  "read-later"
+ ],
+ "textHash": "9c1eea84bb630353f5c5a3106fe4cc824c684ae0"
+}

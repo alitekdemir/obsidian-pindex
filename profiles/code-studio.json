@@ -1,0 +1,71 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Edit code files in CodeMirror",
+  "Preview HTML, JSON and CSV files",
+  "Run scripts and show output",
+  "Read saved web pages",
+  "Embed code and saved pages in notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Files",
+   "Outline"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Runs scripts without sandboxing on desktop and steps aside for embeds-plus on shared suffixes; saved-page reader forbids scripts and makes no network requests.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "code",
+ "problem": "Obsidian treats unknown code and saved-page extensions as attachments, forcing users to leave the app to read, edit or run them.",
+ "profiledAt": "2026-12-08",
+ "provider": "Meta",
+ "readmeHash": "1408a59842eedafb8b80963b60e557e880865ca3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "embeds-plus registers the same suffixes (html, webarchive, mhtml, mht, enex) and the same ![[page.webarchive]] embed.",
+   "plugin": "embeds-plus",
+   "type": "alternative"
+  },
+  {
+   "evidence": "you end up jumping to VS Code just to read ten lines.",
+   "plugin": "VS Code",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Language interpreters such as Python, Node.js or Go",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Code editor and saved-page reader that opens code files in CodeMirror with preview, outline and run output, and renders web archives in notes.",
+ "tags": [
+  "syntax-highlighting",
+  "embeds",
+  "file-extensions",
+  "code-blocks",
+  "webview",
+  "offline"
+ ],
+ "textHash": "b2a52b65a370a8d70277392e894637914cea50b1"
+}

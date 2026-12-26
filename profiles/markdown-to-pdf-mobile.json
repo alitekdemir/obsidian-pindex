@@ -1,0 +1,88 @@
+{
+ "also": [
+  "pdf",
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export single notes to PDF",
+  "Export folders recursively to separate PDFs",
+  "Merge notes or folders into one PDF",
+  "Preview and adjust PDF layout",
+  "Run CLI and AI-agent export jobs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Mobile exports require Obsidian to stay in the foreground; PDFs are not guaranteed to match Live Preview exactly.",
+ "intent": "improve",
+ "intentEvidence": "without relying on desktop-only print APIs",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Obsidian's desktop-only print APIs do not cover mobile PDF export, recursive folder export, or merged chapter PDFs.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "3147945df7153231eed8f877b687ff783b0ab292",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "AI agents (Antigravity, Claude Code, Codex, OpenCode) simply invoke python export.py",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AI agents (Antigravity, Claude Code, Codex, OpenCode) simply invoke python export.py",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AI agents (Antigravity, Claude Code, Codex, OpenCode) simply invoke python export.py",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AI agents (Antigravity, Claude Code, Codex, OpenCode) simply invoke python export.py",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.3.5 or newer",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 18+",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python 3.6+",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Mobile and desktop PDF exporter that renders notes, folders, and merged chapters locally with preview and layout controls.",
+ "tags": [
+  "android",
+  "ios",
+  "cli",
+  "ai-agents",
+  "batch-processing",
+  "mermaid"
+ ],
+ "textHash": "07a4dccb60930bd7c20162a74ac3525e43f3cb0f"
+}

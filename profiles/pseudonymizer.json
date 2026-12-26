@@ -1,0 +1,62 @@
+{
+ "also": [
+  "editing",
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Replace names, addresses, phone numbers and IDs with stable placeholders",
+  "Store the mapping encrypted in per-device vault files",
+  "Show plain text in reading view and Live Preview",
+  "Review new findings before writing",
+  "Pseudonymize notes, folders, the vault and imported files"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an anonymizer; it replaces personal data with reversible placeholders and keeps an encrypted mapping.",
+ "extras": "Makes no network requests; includes a plugin API and CLI; folder import is desktop only; sync must transfer .pseudo files.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Agents with file access, sync services, Git remotes and backups see notes as plain files, so the plugin hides personal data from them.",
+ "primary": "utilities",
+ "problem": "Notes are plain files, so agents, sync services, Git remotes and backups can read personal data that should stay hidden.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "dc06b16331b50fe54b209850150fd7271143785c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A note that comes from mailstone is not touched here; use the mailstone command Re-render mail note from its original.",
+   "plugin": "mailstone",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.16.2 or newer",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Replaces personal data in notes with stable placeholders, keeps the mapping encrypted in the vault, and shows plain text while reading.",
+ "tags": [
+  "privacy",
+  "encryption",
+  "redaction",
+  "local-first",
+  "secret-storage",
+  "placeholders",
+  "cli"
+ ],
+ "textHash": "9d5aabcb185ae034191fa82dab2dda1e3104b604"
+}

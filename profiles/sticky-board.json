@@ -1,0 +1,82 @@
+{
+ "also": [
+  "tasks",
+  "collaboration"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Organize cards into type columns with drag-and-drop renumbering",
+  "Track dependencies with cycle detection and a start-now list",
+  "Draw a Gantt chart from start and due dates",
+  "Comment on cards with read state and thread resolution",
+  "Show presence, notifications and image thumbnails"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a freeform canvas of sticky notes; it is a folder-based project board where each card is a Markdown file with YAML frontmatter.",
+ "extras": "The plugin does not sync anything itself; sharing a board requires the Relay plugin, and Relay's free plan does not sync attachments. The MCP server is a separate npm package (sticky-board-mcp), not installed from Community plugins. Presence writes small files every 30 seconds, and the whole board folder is rescanned on each change. The card format specification in docs/format.md is in Traditional Chinese only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "Obsidian has no built-in way for two people sharing a vault folder to track project cards with dependencies, comments and who is viewing which card.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "205b121ef7dfea5e3355c33acbeeaead9110d8e8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Relay",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AI coding agents (Claude Code, Codex) can read and update it through an optional MCP server",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AI coding agents (Claude Code, Codex) can read and update it through an optional MCP server",
+   "plugin": "Codex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Relay",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 22 or later",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code or Codex",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Shared sticky-note project board where each card is a Markdown file, with type columns, dependencies, comments, images and presence.",
+ "tags": [
+  "kanban",
+  "sticky-notes",
+  "gantt",
+  "mcp",
+  "claude-code",
+  "codex",
+  "comments"
+ ],
+ "textHash": "b20015b15adda98d76f42d08893fcbbbffdec724"
+}

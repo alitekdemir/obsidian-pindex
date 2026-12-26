@@ -1,0 +1,53 @@
+{
+ "also": [
+  "editing",
+  "tables"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show ghost-text answers after =, equals or is",
+  "Evaluate symbolic and word-based math expressions",
+  "Convert currencies, percentages, units and dates",
+  "Define and reuse variables across notes",
+  "Summarize table columns with live-updating statistics"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a LaTeX or math-rendering plugin; it evaluates arithmetic expressions and shows the result as ghost text.",
+ "extras": "Uses a hand-written parser rather than eval; ghost text is skipped in code blocks, frontmatter and LaTeX math. Full syntax list lives in docs/syntax.md, and the README notes automated tests cover math, variables and table summaries but editor interactions should be checked on your device.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "math",
+ "problem": "Quick arithmetic inside a note means leaving the editor for a calculator or typing the result by hand.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "9cbdf32161838d3dc754192ce22ccd355a2d9027",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Inspired by the Solve plugin by liamriddell. This is an independent implementation with its own behavior.",
+   "plugin": "Solve",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Ghost-text calculator that shows a faded answer after = in a note, handling words, units, currencies, dates, variables and table summaries.",
+ "tags": [
+  "calculator",
+  "ghost-text",
+  "unit-conversion",
+  "currency"
+ ],
+ "textHash": "e3501d50450fd932c6e339eedb03fcb5f4888721"
+}

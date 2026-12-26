@@ -1,0 +1,56 @@
+{
+ "also": [
+  "dates"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Delay the daily-note day switch to a chosen local time",
+  "Keep opening yesterday's daily note when writing after midnight",
+  "Leave explicit Calendar date picks unchanged"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "On mobile, opening a daily note at startup can bypass the offset; the Daily Notes command must be used after launch.",
+ "intent": "improve",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Obsidian's daily notes roll over at midnight, splitting late-night writing sessions across two daily notes.",
+ "profiledAt": "2026-12-20",
+ "provider": "Decart",
+ "readmeHash": "6d46963ed1fbe6e818e287275510325af6d9a0f8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Picking a date in Calendar still opens that date.",
+   "plugin": "Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Daily Notes (core plugin)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Daily notes helper that delays the day switch until a chosen local time, so writing after midnight stays in yesterday's note.",
+ "tags": [
+  "daily-notes",
+  "clock"
+ ],
+ "textHash": "b1072f8a2efcad71e5827302c54ca1cc146a9f39"
+}

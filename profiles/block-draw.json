@@ -1,0 +1,70 @@
+{
+ "also": [
+  "export",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Draw block diagrams with titled blocks, links and frames",
+  "Link blocks to notes, frames, other drawings and URLs",
+  "Present frames as a full-screen slideshow",
+  "Export diagrams to Sheets, Slides, Excel, JSON, SVG, PNG and graph formats",
+  "Check an ontology and analyze graph structure"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Slides"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Google Sheets and Slides export needs an Apps Script web app deployed in the user's own Google account or a Google sign-in; web fonts are off by default; no telemetry. Some setup steps are in an external design doc.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "drawing",
+ "problem": "Obsidian has no built-in way to draw linked block diagrams with frames, present them as slides, or export them to spreadsheets and graph formats.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "126c93fd78906d49e809ba1b1f1f62b03f97a56c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Export: Google Sheets (one tab per frame), Google Slides (one editable slide per frame), Excel",
+   "plugin": "Google Sheets",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google Slides (one editable slide per frame)",
+   "plugin": "Google Slides",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Block diagram editor with titled blocks, links and frames, plus slideshow presentation and export to Sheets, Excel, JSON, SVG and graph formats.",
+ "tags": [
+  "diagrams",
+  "slides",
+  "mermaid",
+  "graphviz",
+  "plantuml",
+  "spreadsheet",
+  "excel"
+ ],
+ "textHash": "2507aea785b2d52c7667382e8ef477fb1dc94e78"
+}

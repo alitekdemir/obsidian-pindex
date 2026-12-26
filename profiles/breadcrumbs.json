@@ -1,0 +1,80 @@
+{
+ "also": [
+  "graph",
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show breadcrumb trails of ancestors above each note",
+  "Browse hierarchies with the Tree side view and Matrix view",
+  "Move through note chains with Previous / Next buttons",
+  "Define typed relationships via frontmatter, tags, lists, naming schemes, folders, and Dataview",
+  "Render neighbourhoods as tree, Mermaid, or Markmap codeblocks and export them to Canvas"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Canvas",
+   "Mermaid"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not just a top-of-note trail; its core job is visualising the vault's hierarchy as a typed-link graph with tree, matrix, and canvas views.",
+ "extras": "Detailed documentation lives on a separate docs site; requires Obsidian 1.13+ as of v4.15.0 (4.14.2 is the last 1.12-compatible release); a demo vault is available; fully open source with no automatic network requests.",
+ "intent": "improve",
+ "intentEvidence": "Where Obsidian's own graph only shows that two notes link, Breadcrumbs shows how they relate",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian's graph view only shows that two notes link, not how they relate — which note is the parent, which comes next, which belongs to which.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "a306924f597d98be61a97e8392061f6f647aaccd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Folders (folder notes) and Dataview queries",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Dendron (parent.child)",
+   "plugin": "Dendron",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Johnny.Decimal (01.02 Title)",
+   "plugin": "Johnny.Decimal",
+   "type": "integrates"
+  },
+  {
+   "evidence": "an interactive Markmap mind-map",
+   "plugin": "Markmap",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Visualise and navigate your vault's hierarchy with typed links, breadcrumb trails, tree and matrix views.",
+ "tags": [
+  "breadcrumbs",
+  "knowledge-graph",
+  "dataview",
+  "mermaid",
+  "mind-map",
+  "folder-notes"
+ ],
+ "textHash": "bd3308e4fb379a43f29299db215790113ad179a5"
+}

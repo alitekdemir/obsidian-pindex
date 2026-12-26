@@ -1,0 +1,73 @@
+{
+ "also": [
+  "images"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate illustrations from selected text with OpenAI or Gemini",
+  "Insert a WebP embed above the cursor line",
+  "Validate static SVG and rasterize it locally to lossless WebP",
+  "Edit, reset and choose illustration prompt presets",
+  "Track recent selections to discourage repeated drawings"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Despite the name, it does not save or edit SVG files; it generates raster WebP illustrations from selected text and discards the SVG source.",
+ "extras": "Requires Obsidian 1.11.4 or later and an internet connection; API charges may apply even if insertion fails; the SVG source is not saved and undo leaves the WebP attachment in place.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Notes have no quick way to add an illustration for a passage without leaving the editor or drawing it by hand.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "e3948c927e517881fc1d6de61f38eaf65fa99afd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Enable Vault HTML Browser 1.10.2 or later and Draw SVG Concept together to add a button",
+   "plugin": "Vault HTML Browser",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Static SVG validation was adapted from lessonl/lessonl-app.",
+   "plugin": "lessonl/lessonl-app",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI or Google Gemini API key",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "OpenAI or Google API account",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Vault HTML Browser",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Turns selected text into an AI-generated square WebP illustration and inserts it above the cursor line.",
+ "tags": [
+  "openai",
+  "gemini",
+  "image-generation",
+  "webp"
+ ],
+ "textHash": "8f8bb10def7a5eb68bda97a59fcbd3a099fe487c"
+}

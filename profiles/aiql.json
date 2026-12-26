@@ -1,0 +1,61 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sends note text, properties, tags, aliases and links to an AiQL workspace",
+  "Sends only changes, a few seconds after typing stops",
+  "Restricts sending to chosen folders or to structure only",
+  "Skips notes marked aiql: false and removes them from AiQL",
+  "Connects and disconnects a workspace through the browser"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a query language or SQL console for your vault; it sends notes to the AiQL service, where the questions are asked.",
+ "extras": "Commercial service; attachments and canvases are not sent, and everyone in the chosen workspace can see the notes. The connection key is stored in the plugin's data.json inside the vault, so syncing the vault copies it.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Notes stay inside the vault, so they cannot be queried together with the other sources a user has connected to an outside service.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "28b3b864fe58cfe9e66b155bd33fb8fba7f5146b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sends your notes to an AiQL workspace as you write",
+   "plugin": "AiQL",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "AiQL account",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "AiQL paid plan",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Sends notes from chosen folders to an AiQL workspace as you write, so you can ask questions across them and other connected sources.",
+ "tags": [
+  "api-key",
+  "privacy"
+ ],
+ "textHash": "72cebd2f1a99bb4c8d3be1c7e811973300371e90"
+}

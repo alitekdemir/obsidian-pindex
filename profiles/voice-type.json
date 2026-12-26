@@ -1,0 +1,62 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Dictate text live at the cursor in notes and other text fields",
+  "Transcribe audio and video files offline with a time-range selector",
+  "Batch transcribe multiple files into one note or separate notes",
+  "Record meeting audio alongside a live transcript",
+  "Save transcripts as Markdown notes with customizable YAML frontmatter"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Engine and language packs (~30 MB each) download from GitHub on first use and are then cached for offline use; the plugin exposes window.AvakAPI so other plugins can call its transcription. Licensed GPL-3.0-or-later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted speech recognition that runs entirely on the device, with no audio sent to external servers and no API keys or subscriptions.",
+ "primary": "audio",
+ "problem": "Obsidian has no built-in way to turn speech or recorded audio into note text, and cloud dictation services require sending audio off the device.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "1f5373f0e346ec08ab19d36309982686768466d4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Integrates natively with the Persian Calendar plugin API (with built-in Jalali fallback if not installed).",
+   "plugin": "Persian Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Persian Calendar",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Offline speech-to-text plugin that dictates live into notes and text fields, transcribes audio and video files, and saves transcripts as Markdown.",
+ "tags": [
+  "speech-to-text",
+  "transcription",
+  "offline",
+  "local-first",
+  "persian",
+  "meeting-notes"
+ ],
+ "textHash": "7dee1cfe52f7ad9e4a0fe4563ed08bbfd596b21d"
+}

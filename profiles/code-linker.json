@@ -1,0 +1,81 @@
+{
+ "also": [
+  "code",
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Autocomplete source files and type declarations on a trigger",
+  "Insert deep links that open a file at a line in an editor or permalink",
+  "Embed live code snippets in notes with a code-link block",
+  "Preview code around a link on hover",
+  "Pin links to symbols and repair drifted links in place"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Page preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only: it reads repositories from disk through Node's filesystem API, so it does not work on mobile. Beta builds are offered via BRAT. The in-memory index is exposed as a public API for other plugins and DataviewJS. A priority setting resolves conflicts when several linker plugins are installed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Notes about code cannot point at the exact line of a source file, so references drift as the code moves and readers have to search the repository by hand.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "f3abebfca438382c0589aca625163526705bc775",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the source-code counterpart to Reference Linker, which does the same for PDFs and Office documents",
+   "plugin": "Reference Linker",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Everything the plugin draws is exposed to the Style Settings plugin under a Code Linker section",
+   "plugin": "Style Settings",
+   "type": "integrates"
+  },
+  {
+   "evidence": "so other plugins and DataviewJS can read it without re-scanning",
+   "plugin": "DataviewJS",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "VS Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "JetBrains IDE",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Autocompletes references to source files and inserts deep links that open the file at the right line in VS Code, JetBrains, or a GitHub/GitLab permalink.",
+ "tags": [
+  "vscode",
+  "github",
+  "gitlab",
+  "hover-preview",
+  "embeds",
+  "auto-linking"
+ ],
+ "textHash": "b572497d658aacc94ab3c276e201c0b9e820e6d1"
+}

@@ -1,0 +1,63 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files with a dedicated pCloud folder",
+  "Preview and approve sync plans before changes apply",
+  "Compare text and resolve conflicting file versions",
+  "Restore earlier file versions from local backups",
+  "Run syncs on startup, foreground, file-change or interval triggers"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "0.1.0 Beta: author advises a disposable vault and independent backups; sync is disabled on iOS; edits saved by another app during a replacement can be lost (known limitation #62); sends no telemetry; backups capped at 30 days and 1 GiB per sync location.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": "Designed for one person syncing one device at a time, for personal use across devices.",
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to sync a vault with pCloud while reviewing each change and recovering earlier file versions.",
+ "profiledAt": "2026-12-22",
+ "provider": "Decart",
+ "readmeHash": "940da97e7ce06584e45531f2c507298d64c82700",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync Obsidian notes and attachments between your vault and a dedicated pCloud folder.",
+   "plugin": "pCloud",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "pCloud",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Sync client that keeps a vault in sync with a dedicated pCloud folder, with change review, conflict resolution and restore from local backups.",
+ "tags": [
+  "two-way-sync",
+  "conflict-resolution",
+  "version-history",
+  "secret-storage",
+  "android",
+  "windows"
+ ],
+ "textHash": "47b26fe032ae5ef96813772629308a00484f3a07"
+}

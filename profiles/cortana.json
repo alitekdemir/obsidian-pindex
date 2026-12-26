@@ -1,0 +1,121 @@
+{
+ "also": [
+  "audio",
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Talk to vault by voice",
+  "Manage kanban board by voice",
+  "File conversation details into notes",
+  "Run scheduled check-ins and nudges",
+  "Share vault with other AIs via MCP"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only and runs external CLI programs; stores agent state outside the vault and downloads local speech models on first use.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian notes and kanban boards cannot be queried, updated, or reviewed by voice, and capture notes need manual filing and follow-up.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "fd2a3a69025bc42baadc556f378fbbb21e4e9b35",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "turns the coding agent already on your computer (Claude Code, Codex or Antigravity) into a spoken assistant for your notes",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "turns the coding agent already on your computer (Claude Code, Codex or Antigravity) into a spoken assistant for your notes",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "turns the coding agent already on your computer (Claude Code, Codex or Antigravity) into a spoken assistant for your notes",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ElevenLabs, Sarvam and Soniox are optional cloud voices if you want a more natural voice or Indian languages.",
+   "plugin": "ElevenLabs",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ElevenLabs, Sarvam and Soniox are optional cloud voices if you want a more natural voice or Indian languages.",
+   "plugin": "Sarvam",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ElevenLabs, Sarvam and Soniox are optional cloud voices if you want a more natural voice or Indian languages.",
+   "plugin": "Soniox",
+   "type": "integrates"
+  },
+  {
+   "evidence": "from the folder set in the Templates or Templater plugin",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code, Codex, Cursor, Gemini CLI and other AI apps on your computer can connect to Cortana (MCP).",
+   "plugin": "Cursor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code, Codex, Cursor, Gemini CLI and other AI apps on your computer can connect to Cortana (MCP).",
+   "plugin": "Gemini CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code, Codex or Antigravity CLI",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "ElevenLabs API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Sarvam API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Soniox API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Voice agent powered by Claude Code, Codex or Antigravity that talks to your vault, files notes, and manages kanban check-ins.",
+ "tags": [
+  "ai-agents",
+  "antigravity",
+  "claude-code",
+  "codex",
+  "mcp",
+  "speech-to-text",
+  "text-to-speech",
+  "whisper"
+ ],
+ "textHash": "aa1d2cae59d8031fd38bf57389ea77b84c819430"
+}

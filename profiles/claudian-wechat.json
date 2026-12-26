@@ -1,0 +1,89 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Relay WeChat text and images into Claudian",
+  "Return Claudian responses and status to WeChat",
+  "Switch sessions and change model, effort, permission",
+  "Forward slash commands and list sessions",
+  "Mirror desktop Claudian turns to WeChat"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general WeChat messaging plugin; it only relays WeChat to the Claudian agent.",
+ "extras": "Desktop-only; local HTTP binds to 127.0.0.1:39217; relay.py lifecycle is managed automatically.",
+ "intent": "improve",
+ "intentEvidence": "Remote control your Claudian AI coding agent inside Obsidian directly from WeChat",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian's Claudian coding agent is desktop-bound, so there is no way to drive it from a phone.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "ecb05c7ef6e4fd1afb7050564f2d14f97e6bdbdc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claudian by Yishen Tu — The core Obsidian agent plugin driven by this bridge.",
+   "plugin": "Claudian",
+   "type": "integrates"
+  },
+  {
+   "evidence": "wechat-clawbot by nightsailer (Pan Fan) — Python WeChat ClawBot iLink API client foundation.",
+   "plugin": "wechat-clawbot",
+   "type": "integrates"
+  },
+  {
+   "evidence": "via the official WeChat ClawBot (iLink) interface.",
+   "plugin": "WeChat ClawBot",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Claudian 2.3+",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "WeChat account with official ClawBot access",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python 3.11+ on system PATH",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js & npm",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "WeChat bridge that remotely controls the Claudian AI coding agent in Obsidian, relaying messages, images, slash commands, and desktop turns.",
+ "tags": [
+  "wechat",
+  "claude-code",
+  "ai-agents",
+  "slash-menu",
+  "qr-code",
+  "local-server",
+  "python",
+  "token-usage"
+ ],
+ "textHash": "2bf6f60ce7777434691a5a756bd7c400cbf5320b"
+}

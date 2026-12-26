@@ -1,0 +1,75 @@
+{
+ "also": [
+  "tasks",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "compute task check-off results",
+  "return toggled task lines",
+  "expose toggle_done tool to Verbex",
+  "ship Obsidian Tasks Guide Skill",
+  "validate task line format"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a task manager or sync tool; it only returns check-off results for Verbex to apply.",
+ "extras": "No network access; never writes files directly; settings tab shows status only; ships Obsidian Tasks Guide Skill in English and Korean.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Verbex cannot compute Tasks check-off results, including recurrence, inside Obsidian without a bridge to the Tasks plugin.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "90ee6c8a671d2a4107a8193176eaf57fd8ac471d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "lets the Verbex AI agent compute Tasks check-off results",
+   "plugin": "Verbex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "calls its apiV1.executeToggleTaskDoneCommand(line, path)",
+   "plugin": "Tasks plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Listing is done with a Dataview TASK query (Verbex Dataview Bridge, when installed)",
+   "plugin": "Verbex Dataview Bridge",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Verbex",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Tasks plugin",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Bridge that lets the Verbex AI agent compute Tasks check-off results through the Tasks plugin without writing files.",
+ "tags": [
+  "tasks-plugin",
+  "ai-agents",
+  "agent-skills",
+  "offline",
+  "diff"
+ ],
+ "textHash": "f5c0067f7c00d087a3e86cdea0ba9cf76893f256"
+}

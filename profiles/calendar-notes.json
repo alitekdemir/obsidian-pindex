@@ -1,0 +1,112 @@
+{
+ "also": [
+  "calendar",
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Mirror CalDAV calendars and CardDAV address books as Markdown notes",
+  "Sync collections on an interval with dry-run previews",
+  "Write changes back to the server via explicit previewed commands",
+  "Adopt existing notes by matching server entries to vault notes",
+  "Expose a read/write plugin API with LLM tool definitions"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a hand-written calendar or contact journal; it mirrors CalDAV/CardDAV server data as notes.",
+ "extras": "Further docs live outside this README: Getting started, Troubleshooting, and the Plugin API (in German). mailbox.org and Nextcloud support is not yet verified live; only Radicale was tested end-to-end.",
+ "intent": "improve",
+ "intentEvidence": "A button in the settings reads the status names out of this vault's own TaskNotes installation",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Calendars, tasks and contacts usually live on a server you never see from inside Obsidian — not linkable, not queryable, not part of your vault.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "02eecd4e8f82af4d9d2afce7e7496da94c9ee225",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "written the way TaskNotes expects it",
+   "plugin": "TaskNotes",
+   "type": "extends"
+  },
+  {
+   "evidence": "With the pseudonymizer plugin, a calendar or address book can be written with placeholders instead of names",
+   "plugin": "pseudonymizer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "tested end-to-end against Radicale",
+   "plugin": "Radicale",
+   "type": "integrates"
+  },
+  {
+   "evidence": "mailbox.org or Nextcloud are the intended targets",
+   "plugin": "mailbox.org",
+   "type": "integrates"
+  },
+  {
+   "evidence": "designed to the same standards as mailbox.org and Nextcloud",
+   "plugin": "Nextcloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you keep tasks in Thunderbird, the iOS Reminders app or any other CalDAV client",
+   "plugin": "Thunderbird",
+   "type": "integrates"
+  },
+  {
+   "evidence": "tasks in Thunderbird, the iOS Reminders app or any other CalDAV client",
+   "plugin": "iOS Reminders",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "CalDAV/CardDAV server over HTTPS with Basic Auth",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "CalDAV/CardDAV account credentials",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "pseudonymizer",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "mail plugin",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Mirror CalDAV calendars and CardDAV address books as Markdown notes, one note per event, task or contact, synced on an interval.",
+ "tags": [
+  "caldav",
+  "webdav",
+  "contacts",
+  "ics",
+  "recurring-events",
+  "nextcloud",
+  "tasknotes"
+ ],
+ "textHash": "5c2fc9a1f9903eef8ba8a3c50ac56ee1d5547fa8"
+}

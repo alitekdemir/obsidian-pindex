@@ -1,0 +1,102 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Look up English words in context, showing the meaning that fits the sentence in your language",
+  "Show IPA pronunciation and read words aloud with device or Google voices",
+  "Translate phrases and passages sentence by sentence, highlighting phrases worth knowing",
+  "Answer questions about grammar, usage, or culture for any part of a passage",
+  "Look up words in PDFs in Obsidian's PDF viewer, and save lookups to a review note or insert meanings into notes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Closed-source: source code is kept in a private repository and the community directory reviews it there; this repository holds only release files. API keys are stored in Obsidian's keychain, not in the vault, and survive plugin removal. The plugin is free; usage is paid to the chosen AI company from prepaid credit (at least $5), with no LexWeave account or server in between.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Obsidian has no built-in way to look up English words in context while reading notes or PDFs, with a meaning that fits the sentence rather than the dictionary's first sense.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "2df07ca9a76139663326f3c485758ea0da5ad2e5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "An API key from one AI company: OpenAI, Anthropic (Claude) or Google (Gemini).",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the Claude API (api.anthropic.com)",
+   "plugin": "Anthropic (Claude)",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the Gemini API (generativelanguage.googleapis.com)",
+   "plugin": "Google (Gemini)",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cloud Translation API (translation.googleapis.com), only if you add its key",
+   "plugin": "Cloud Translation API",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cloud Text-to-Speech API (texttospeech.googleapis.com), only if you choose Google's voices",
+   "plugin": "Cloud Text-to-Speech API",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI, Anthropic (Claude) or Google (Gemini) API key",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "account at the chosen AI company",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "prepaid credit at the AI company (at least $5)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Cloud Translation API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Cloud Text-to-Speech API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "English word lookup in context: sentence-fitting meaning in your language, IPA, read-aloud, passage translation, and saving to a review note.",
+ "tags": [
+  "language-learning",
+  "vocabulary",
+  "translation",
+  "pronunciation",
+  "text-to-speech",
+  "openai",
+  "claude",
+  "gemini"
+ ],
+ "textHash": "a9cdd4f04bcc7ca109f49a8bbd406907e19531da"
+}

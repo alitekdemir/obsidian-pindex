@@ -1,0 +1,72 @@
+{
+ "also": [
+  "calendar",
+  "sidebar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "View upcoming Google Calendar events",
+  "Create and delete calendar events",
+  "Reconnect after sleep or network changes",
+  "Switch visible calendars",
+  "Copy events as Markdown"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only because interactive sign-in uses a temporary local OAuth loopback server; tokens are stored locally and no third-party backend is used.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to view or manage Google Calendar events from a sidebar.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "cdba701d2d2e19c1f62e806875c2b67c1a05df4d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect Obsidian directly to your Google Calendar",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Join Google Meet links",
+   "plugin": "Google Meet",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google Calendar",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Cloud OAuth 2.0 client ID and secret",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Sidebar agenda for Google Calendar that connects via your own OAuth credentials to view, create, and delete events.",
+ "tags": [
+  "google-calendar",
+  "oauth"
+ ],
+ "textHash": "8ee28a44985c418b0f13394088f4b4bfde8105f6"
+}

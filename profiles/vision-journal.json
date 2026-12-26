@@ -1,0 +1,70 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [
+  "traders"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Log trades as Markdown notes with structured frontmatter",
+  "Import executions from brokers and CSV files",
+  "Track P&L, win rate, expectancy and drawdown on a dashboard",
+  "Monitor prop firm evaluation phases and payout rules",
+  "Export trade and period summary cards as images or video"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general daily journaling or reflection tool; it is a trade log and trading performance tracker.",
+ "extras": "README includes a detailed network-usage disclosure: market data, news feeds, media lookups and TrueVision requests are optional and only sent when those features are used. Desktop-only options (external export folder, yt-dlp/ffmpeg, macOS window chrome) are disabled on mobile. Bundles three open-source fonts under the SIL OFL.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "finance",
+ "problem": "Traders have no way to log trades and review their performance inside their own vault without sending data to a separate service.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "c4a5bfa22c6d58223dcdd4047063714ebb7cccae",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If you configure TradingView credentials/API settings, Vision communicates with your configured endpoint",
+   "plugin": "TradingView",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Databento",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "TradingView credentials",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "yt-dlp and ffmpeg",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 2
+ },
+ "summary": "Local-first trading journal that stores each trade as a Markdown note with frontmatter, plus P&L dashboards, guided reviews and shareable cards.",
+ "tags": [
+  "journaling",
+  "statistics",
+  "dashboard",
+  "heatmap"
+ ],
+ "textHash": "d7eff6cf040edb28caab3ba7456820c1eea7c1a0"
+}

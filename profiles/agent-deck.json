@@ -1,0 +1,101 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Track AI agent sessions from 22 built-in local clients, custom ACP CLIs, and custom tracking sources",
+  "Delegate tasks from notes to agents with preview, permissions, and in-place write-back",
+  "Manage projects with synced task boards, attention rulers, squads, and staged waves",
+  "Auto-log sessions into daily journals, tidy layouts, and archive finished tasks",
+  "Show agent status, usage analytics, and security replays in sidebar, dashboard, and macOS menu bar"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an AI chat client itself; it tracks and delegates to external agent CLIs from inside Obsidian.",
+ "extras": "Early-stage project with possible bugs; AGPL-3.0; local-first privacy (uploads nothing except when delegating, tidying, summarising or Dreaming); full features need Obsidian 1.4.0+ desktop, mobile runs read & light-management companion mode only; detailed docs live in the Wiki.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "To continuously gather users' conversations and work records from different agent clients and turn them into reusable context that supports time management, builds long-term memory, and helps people learn from their work.",
+ "primary": "integrations",
+ "problem": "AI sessions scattered across separate local agent clients stay disconnected from your notes and journals, with no unified way to track, delegate to, or review them from Obsidian.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "349edbce4a603b9bbcc2bd3922f8aa65a65540bb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "22 built-in local agents + Custom ACP & Custom Tracking Sources: Claude Code, Codex, WorkBuddy, DeepSeek Harness, Antigravity",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "automatic attribution updates when Codex Desktop threads move between projects",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Antigravity forked side-Q&A (via parent_references)",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  },
+  {
+   "evidence": "local Ollama via native clients",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "pair it with Nautilus Spiral so Agent Deck owns the AI writes while Spiral keeps its schedule",
+   "plugin": "Nautilus Spiral",
+   "type": "integrates"
+  },
+  {
+   "evidence": "for companion plugins such as Card Walk",
+   "plugin": "Card Walk",
+   "type": "integrates"
+  },
+  {
+   "evidence": "semantic colors aligned with Logseq task keywords",
+   "plugin": "Logseq",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "AI agent CLI clients (Claude Code, Codex, Antigravity, etc.)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Multi-agent collaboration workbench that tracks AI agent sessions from local clients in Obsidian, delegates tasks from notes, and shows agent status in the macOS menu bar.",
+ "tags": [
+  "ai-agents",
+  "claude-code",
+  "codex",
+  "antigravity",
+  "ollama",
+  "mcp",
+  "ssh"
+ ],
+ "textHash": "489b7fb2c914a675c24c616b29f6fbc290f9f647"
+}

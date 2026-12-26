@@ -1,0 +1,75 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Run AI coding agents with the vault as working directory",
+  "Rewrite a selection or insert at the cursor with a diff preview",
+  "Group sessions into projects with shared instructions and memory",
+  "Message and start sessions across providers",
+  "Use slash commands, skills and @ mentions for files, folders and profiles"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not Claude-only: it runs several agent harnesses, including Codex, OpenCode, Antigravity CLI and others.",
+ "extras": "Desktop only (macOS, Linux, Windows) and requires Obsidian v1.13.0+; states no telemetry; the plugin API is experimental; Grok Build 1.x support ends March 6, 2027.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to run AI coding agents against the vault as their working directory, so multi-step agent work happens outside the app.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "5bfe6f23c8e79e697b8fb47c95a1fdc5eea01c2f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claudian embeds AI coding agents in Obsidian and makes your vault their working directory.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Embeds Claude Code/Codex and other local Agents as AI collaborators in your vault.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "whichever provider you configure in OpenCode, Pi or DeepSeek Harness",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "A supported agent harness (e.g. Claude Code, Codex, OpenCode)",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Subscription or API provider for the chosen agent",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Plugin that embeds local AI coding agents such as Claude Code and Codex in Obsidian, letting them read, write and search vault notes.",
+ "tags": [
+  "claude-code",
+  "codex",
+  "ai-agents",
+  "ai-chat",
+  "llm",
+  "inline-editing"
+ ],
+ "textHash": "3d431e80a91bb3b6dadf2aa566d574ea1dc58afb"
+}

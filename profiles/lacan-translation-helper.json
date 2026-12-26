@@ -1,0 +1,116 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Pair French originals with Chinese translations by segment ID for bilingual reading and in-text search",
+  "Edit Chinese translations, comments, and suggestions in place and create chapter reading notes",
+  "Look up French words in the French Assistant online dictionary, translate selections via CLI, read aloud, and collect words to the Eudic vocabulary book",
+  "Run a read-only local Agent interpretation sidebar via Codex CLI, Claude Code, or DeepSeek Harness",
+  "Sync seminar texts, attachments, and knowledge cards from the WordPress library while protecting local edits"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general machine-translation plugin; it pairs existing French originals with Chinese translations of Lacan seminars for aligned reading and editing.",
+ "extras": "Desktop-only plugin (isDesktopOnly, Obsidian 1.8.0+); plugin source maintained in kotoba-rin/LCTPlugin while seminar texts stay in the original translation project; segment AI analysis is off by default; Eudic authorization code is stored in Obsidian SecretStorage where supported.",
+ "intent": "improve",
+ "intentEvidence": "Obsidian Bases API 可用时提供课次状态浏览",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Obsidian lacks aligned bilingual French–Chinese reading, in-place translation editing, French word lookup, and read-only AI interpretation for Lacan seminar translation projects.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "c40544acd68362ab24c6c5cf15bbac3b55e2cb9d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "AI 功能支持 Codex CLI、Claude Code、DeepSeek Harness",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AI 功能支持 Codex CLI、Claude Code、DeepSeek Harness",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AI 功能支持 Codex CLI、Claude Code、DeepSeek Harness",
+   "plugin": "DeepSeek Harness",
+   "type": "integrates"
+  },
+  {
+   "evidence": "插件默认从 KotobaRin 的 WordPress 同域文库接口同步原项目的已发布内容",
+   "plugin": "WordPress",
+   "type": "integrates"
+  },
+  {
+   "evidence": "查询法语助手在线词典",
+   "plugin": "法语助手",
+   "type": "integrates"
+  },
+  {
+   "evidence": "收藏到所选欧路生词本",
+   "plugin": "欧路生词本",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Obsidian Bases API 可用时提供课次状态浏览",
+   "plugin": "Obsidian Bases API",
+   "type": "extends"
+  },
+  {
+   "evidence": "使用 Obsidian 内置 PDF 阅读器，并对 PDF 文字层进行法语取词",
+   "plugin": "Obsidian 内置 PDF 阅读器",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Codex CLI, Claude Code, or DeepSeek Harness",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "欧路 API 授权码 (Eudic API authorization code)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "third-party model service or Eudic account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "model service or Eudic subscription or pay-per-use",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Desktop plugin for reading Lacan seminars with segment notes, bilingual reading, translation tools, and a read-only local Agent interpretation sidebar.",
+ "tags": [
+  "translation",
+  "dictionary",
+  "vocabulary",
+  "codex",
+  "claude-code",
+  "deepseek",
+  "cli",
+  "chinese"
+ ],
+ "textHash": "7f73f49b9d84dba453f82e63472ecbf0637c3c2f"
+}

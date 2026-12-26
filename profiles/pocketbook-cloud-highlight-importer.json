@@ -1,0 +1,68 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import highlights from Pocketbook Cloud",
+  "Save highlights as Markdown files with YAML frontmatter",
+  "Create Dataview queries to aggregate comments",
+  "Save highlights in flat or nested folder structure"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Only works for login with password; password is not saved but a refresh token is saved, and Dataview installation is not checked.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Highlights and notes made on a Pocketbook reader or app are stored in Pocketbook Cloud, outside the Obsidian vault.",
+ "profiledAt": "2026-12-09",
+ "provider": "Google",
+ "readmeHash": "92be538d48d683ac7967c3ce378c9b5202b0a041",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Requires the \"dataview\" plugin to work correctly",
+   "plugin": "dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "read all highlights from your pocketbook account",
+   "plugin": "Pocketbook Cloud",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "dataview",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Pocketbook Cloud account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Importer that reads highlights from a Pocketbook Cloud account and saves them as Markdown files in Obsidian.",
+ "tags": [
+  "highlights",
+  "dataview",
+  "yaml",
+  "e-ink",
+  "annotations"
+ ],
+ "textHash": "299f126c60441448d71fefbc0c56f1335ef7b67d"
+}

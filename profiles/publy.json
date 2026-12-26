@@ -1,0 +1,77 @@
+{
+ "also": [
+  "publishing",
+  "export"
+ ],
+ "audience": [
+  "WeChat Official Account publishers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Preview Markdown notes as WeChat articles",
+  "Render image posts as 3:4 card PNGs",
+  "Copy rich text to the clipboard",
+  "Send drafts to a WeChat Official Account",
+  "Select local theme bundles"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general-purpose publishing platform; it formats Markdown and delivers drafts to WeChat Official Accounts.",
+ "extras": "Local preview and rich-text copy work offline without an account; draft delivery needs network access and a connected WeChat Official Account. Hosted delivery is paid (¥29/month, or ¥19/month Personal) while self-hosting is free. The bundled renderer exceeds Obsidian Sync Standard's 5 MB per-file limit.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Getting Markdown notes into WeChat Official Account drafts normally means reformatting and copying content by hand.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "70c52f415e21512c9e25370496f08cf0ab0f9d12",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "send the draft to a named WeChat Official Account",
+   "plugin": "WeChat Official Account",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "WeChat Official Account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Publy server",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Publy hosted service",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Publy Key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Markdown-to-WeChat draft publisher that previews notes in Obsidian and sends them to a WeChat Official Account draft box.",
+ "tags": [
+  "wechat",
+  "png",
+  "chinese",
+  "cli",
+  "agent-skills"
+ ],
+ "textHash": "4ccd79a085ee3f92345010009b246384830a658a"
+}

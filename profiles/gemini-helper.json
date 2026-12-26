@@ -1,0 +1,96 @@
+{
+ "also": [
+  "automation",
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with Gemini about vault notes",
+  "Build and run multi-step workflows",
+  "Search vault content with RAG",
+  "Check ontology rules and tests",
+  "Connect MCP servers and agent skills"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free and open-source; Google API usage may incur charges; paid API key required for image generation and some models; voice/Live features incur API charges; README includes built-in OKF help and extensive security and privacy notes.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian lacks built-in AI chat, multi-step workflow automation, semantic vault search, and ontology rule checking.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "987532ed59002e070b3cb613e49e2b3ea7275093",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Supply Gemini models, Chat, Base generation, text rewriting, and Workflow execution to the separate Dashboard Hub plugin",
+   "plugin": "Dashboard Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Use Gemini Helper's configured text models in shared multi-model conversations provided by Discussion Hub",
+   "plugin": "Discussion Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install speech-popup and a microphone button appears above the send button.",
+   "plugin": "speech-popup",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A new plugin obsidian-llm-hub has been created with CLI and multiple LLM provider support",
+   "plugin": "obsidian-llm-hub",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Google Gemini API key",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "speech-popup",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Dashboard Hub",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Discussion Hub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "AI assistant for Obsidian with Gemini chat, workflow automation, RAG search, MCP tools, and ontology rule checking.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "rag",
+  "semantic-search",
+  "mcp",
+  "agent-skills",
+  "tool-calling",
+  "web-search"
+ ],
+ "textHash": "eef449d4e779144c19ba4f3535acfe85269dbd74"
+}

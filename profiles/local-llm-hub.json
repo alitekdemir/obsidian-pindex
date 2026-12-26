@@ -1,0 +1,107 @@
+{
+ "also": [
+  "automation",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with notes and PDFs using local LLMs",
+  "Search notes by meaning with local-embedding RAG",
+  "Build and run AI workflows with a visual node editor",
+  "Connect local MCP servers and agent skills",
+  "Automate vault tasks via function calling and event triggers"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Slash commands",
+   "Hotkeys"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Full node, RAG search, and agent-skill references live under docs/okf/local-llm-hub-help/; Ollama diagnostic request capture saves full prompts, conversations, and tool contents — review files before sharing; Flatpak Obsidian needs a portal override plus the host binary path for speech-popup.",
+ "intent": "alternative",
+ "intentEvidence": "This plugin is the local-only sibling of obsidian-gemini-helper.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The author built it as the local-only sibling of Gemini Helper for environments where cloud APIs are not an option, keeping every byte on the machine with the same workflow engine and UX.",
+ "primary": "ai",
+ "problem": "Security policies block cloud AI APIs, forcing users to give up AI-powered note automation or send vault data to outside servers.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "003114e34fa0209cca2df5de774f71e957f2b66c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin is the local-only sibling of obsidian-gemini-helper.",
+   "plugin": "obsidian-gemini-helper",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Dashboard functionality is provided by the separate Dashboard Hub plugin.",
+   "plugin": "Dashboard Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Local LLM Hub automatically registers its configured text models with Discussion Hub.",
+   "plugin": "Discussion Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install speech-popup and a microphone button appears above the send button.",
+   "plugin": "speech-popup",
+   "type": "integrates"
+  },
+  {
+   "evidence": "You can select ontologies even with OKF disabled.",
+   "plugin": "OKF",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It works with OS dictation, Aqua Voice and similar tools.",
+   "plugin": "Aqua Voice",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama, LM Studio, vLLM, or AnythingLLM",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "local chat model (e.g. ollama pull qwen3.5:4b)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "local embedding model for RAG (e.g. nomic-embed-text)",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "speech-popup",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Local-only AI hub for Obsidian: chat with notes and PDFs, semantic RAG search, AI workflow automation, MCP tools, and agent skills, all running on your machine.",
+ "tags": [
+  "ollama",
+  "lm-studio",
+  "local-llm",
+  "rag",
+  "mcp",
+  "embeddings",
+  "tool-calling",
+  "agent-skills"
+ ],
+ "textHash": "796dea153b2030909d980af6be8fd064e8b7ef6f"
+}

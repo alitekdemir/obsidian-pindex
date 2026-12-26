@@ -1,0 +1,83 @@
+{
+ "also": [
+  "project-management"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Gather tasks from notes onto a weekly or monthly board",
+  "Drag cards to schedule, nest, or drop tasks",
+  "Add tasks with natural-language dates in English and Chinese",
+  "Build custom views from lists, grids, calendars, and drop zones",
+  "Expose task commands to AI agents through the Obsidian CLI"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a separate task database; it reads and edits tasks that stay in your Markdown notes.",
+ "extras": "CLI commands are desktop-only and need Obsidian 1.12.2+ with the CLI enabled; a companion AI skill is installed separately for agents such as Claude Code. The README includes AI-agent benchmark tables and notes on migrating CLI usage to 2.0.",
+ "intent": "improve",
+ "intentEvidence": "Read both task syntaxes and write changes in your preferred format",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Tasks spread across daily notes, meeting notes, and project pages are hard to plan together without moving them out of their notes.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "d033f97160b8996bd8842f10c0ca994f98e2205a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "For task syntax, install and enable either Obsidian Tasks or Dataview.",
+   "plugin": "Obsidian Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For task syntax, install and enable either Obsidian Tasks or Dataview.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Nest subtasks, navigate up the parent chain, and save custom views",
+   "plugin": "OmniFocus",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Add tasks in natural language and filter by combinations of tags",
+   "plugin": "Todoist",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Obsidian Tasks or Dataview",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Obsidian CLI (Obsidian 1.12.2+, desktop)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Task board that gathers tasks from notes into weekly and monthly views with drag scheduling, custom query panels, and an AI-agent CLI.",
+ "tags": [
+  "tasks-plugin",
+  "dataview",
+  "cli",
+  "ai-agents",
+  "natural-language-dates",
+  "drag-and-drop",
+  "time-tracking"
+ ],
+ "textHash": "ecb53fc2c1272230e7866dd00912eac2f51e7cc6"
+}

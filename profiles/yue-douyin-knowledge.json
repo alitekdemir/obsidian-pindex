@@ -1,0 +1,80 @@
+{
+ "also": [
+  "integrations",
+  "video"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search Douyin videos by keyword",
+  "Import pasted share links and image posts",
+  "Save selected works as Markdown notes with source link and author",
+  "Search saved notes locally",
+  "Import SRT, VTT or TXT transcripts offline"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Formerly called Yue Douyin Knowledge; the plugin ID and settings folder stay yue-douyin-knowledge. The UI is in Chinese, and online search and extraction need a separately installed local companion service with Windows setup scripts. No paid AI API or analytics is required.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Obsidian has no built-in way to bring Douyin video captions, image posts and transcripts into a local Markdown vault.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "f3509137182fa1868f2699d8fa7c4e8c94c5a994",
+ "readmeSource": "EN.md",
+ "relations": [
+  {
+   "evidence": "Douyin is the only supported online platform in this release.",
+   "plugin": "Douyin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Local companion service (run-web.bat)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python 3.11+",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "FFmpeg",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Chrome",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Douyin login for manual verification",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Plugin that searches Douyin by keyword or pasted links and saves selected videos and image posts as local Markdown notes.",
+ "tags": [
+  "web-clipper",
+  "subtitles",
+  "transcription",
+  "chinese",
+  "local-server"
+ ],
+ "textHash": "de4c8d0e2bcd367550db55cc22fc776623d55e37"
+}

@@ -1,0 +1,83 @@
+{
+ "also": [
+  "pdf"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Search vault full text through SQLite FTS4 via sql.js",
+  "Filter results by format (md, pdf, epub, docx)",
+  "Open markdown files with the search term selected",
+  "Open PDFs at the matching page when available",
+  "Launch the tray, force an index rebuild, and show index stats from plugin settings"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "full"
+ },
+ "disambiguation": "Not an indexer itself: the plugin only searches the SQLite index that the separate Rust CLI builds.",
+ "extras": "Plugin pending Obsidian catalog validation, install via BRAT; PDF text indexing needs Pdfium (pdfium.dll on Windows), without which PDFs are skipped but the rest of the vault is still indexed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Obsidian's own search cannot full-text search PDF, DOCX and EPUB documents, which need an external index to be findable inside the vault.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "a0490615e8400c1004bda1df27bd8bd4fbfeec70",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Installer BRAT : Obsidian — BRAT",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "La base peut être synchronisée avec le vault (Syncthing, Drive, git, etc.)",
+   "plugin": "Syncthing",
+   "type": "integrates"
+  },
+  {
+   "evidence": "La base peut être synchronisée avec le vault (Syncthing, Drive, git, etc.)",
+   "plugin": "git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "obsidian-indexer",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Pdfium",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Full-text search plugin that queries a SQLite FTS4 index of the vault, built by a companion Rust CLI indexer covering MD, DOCX, EPUB and PDF.",
+ "tags": [
+  "sqlite",
+  "pdf-annotation",
+  "docx",
+  "epub",
+  "offline"
+ ],
+ "textHash": "dd7d0724d1178a094fe6f72cb2869ccf77a01c07"
+}

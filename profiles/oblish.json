@@ -1,0 +1,78 @@
+{
+ "also": [
+  "audio"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Look up words in local MDX dictionaries and web dictionaries",
+  "Insert collapsible definitions into notes and save words to vocabulary with tags",
+  "Run reverse dictionary lookup inside local definitions",
+  "Practice word and example-sentence dictation with playback and character-by-character checking",
+  "Import and export vocabulary in JSON, CSV, TSV, Eudic CSV, and Anki TSV formats"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Web dictionary lookups send the query to configured sites; the YouGlish video card may load YouTube content in a cookie-isolated iframe on the loopback interface. On mobile, dictionary files must live inside the vault; desktop can read explicitly configured files outside it.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Obsidian has no built-in dictionary lookup, vocabulary saving, or dictation practice for language learners.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "70581d21191860ac0e4be582f15dbb20188709e6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "YouGlish is an optional source for video examples.",
+   "plugin": "YouGlish",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Use the Eudic CSV preset for import",
+   "plugin": "Eudic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "select Anki TSV to include Anki's column and tag directives",
+   "plugin": "Anki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The desktop tab uses Obsidian's Web viewer core plugin.",
+   "plugin": "Web viewer",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "YouGlish",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Dictionary lookup plugin that searches local MDX and web dictionaries, saves vocabulary words with tags, and offers word and sentence dictation practice.",
+ "tags": [
+  "dictionary",
+  "vocabulary",
+  "language-learning",
+  "pronunciation",
+  "anki",
+  "mdx",
+  "youtube"
+ ],
+ "textHash": "e82f0e4f21bf762767cc37666ed4566dcd9ce643"
+}

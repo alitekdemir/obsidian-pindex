@@ -1,0 +1,107 @@
+{
+ "also": [
+  "integrations",
+  "graph"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "extract entities and concepts from notes",
+  "ingest PDFs, images, and Office files",
+  "answer questions from wiki pages with citations",
+  "detect and merge duplicate wiki pages",
+  "render tag-coloured graph views of the wiki"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Command palette",
+   "Backlinks",
+   "Outgoing links",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not Andrej Karpathy's personal wiki; it builds an LLM-powered knowledge base from your own notes.",
+ "extras": "Original notes are treated as read-only; all generated pages are written under wiki/. MinerU online uploads documents to mineru.net with no published retention statement.",
+ "intent": "alternative",
+ "intentEvidence": "Other open-source reimplementations of Karpathy's LLM Wiki idea exist — but none ships as a one-click Obsidian plugin.",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "Existing Karpathy LLM Wiki reimplementations are CLI tools, Claude Code skills, or separate desktop apps, so this one runs inside Obsidian as a one-click plugin.",
+ "primary": "ai",
+ "problem": "Your notes sit in folders and finding what relates to what means remembering threads you forgot months ago, and no one-click Obsidian plugin exists for Karpathy's LLM Wiki idea.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "e625205d76b41a1a1e66b1dadf4ece6e30159271",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "nashsu / llm_wiki",
+   "type": "alternative"
+  },
+  {
+   "evidence": null,
+   "plugin": "SamurAIGPT / llm-wiki-agent",
+   "type": "alternative"
+  },
+  {
+   "evidence": null,
+   "plugin": "atomicstrata / llm-wiki-compiler",
+   "type": "alternative"
+  },
+  {
+   "evidence": "MinerU multi-format backend — what used to be a separate CLI/UI step is a built-in plugin switch",
+   "plugin": "MinerU",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Dataview — query the wiki like a database with DQL",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Andrej Karpathy's LLM Wiki — the original concept",
+   "plugin": "Andrej Karpathy's LLM Wiki",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "LLM provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio for local models",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Cloud LLM provider such as Anthropic or OpenAI",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Codex OAuth or AWS Bedrock account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "LLM-powered wiki plugin that extracts entities and concepts from notes and PDFs into an interlinked, queryable knowledge base inside Obsidian.",
+ "tags": [
+  "llm",
+  "local-llm",
+  "wikilinks",
+  "knowledge-graph",
+  "citations",
+  "local-first"
+ ],
+ "textHash": "6c4cd661a3ee446e49facdef12be463f05fd4271"
+}

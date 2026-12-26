@@ -1,0 +1,76 @@
+{
+ "also": [
+  "pdf",
+  "research"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Open cited PDFs in Zotero at the cited page locator",
+  "Autocomplete Pandoc @citekeys with author, year and title",
+  "Open the citekey nearest the cursor via command palette",
+  "Refresh the Zotero library list after adding group libraries",
+  "Match printed page numbers even when PDF pages differ (front matter, journal articles)"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a bibliography or citation-formatting plugin; it opens cited PDFs in Zotero at the cited page locator.",
+ "extras": "Desktop only; requires Obsidian 1.4.0 or later. Talks only to Zotero on 127.0.0.1 via its local API and Better BibTeX; reads cited PDFs from the Zotero storage folder without changing or copying them.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Citation plugins don't open sources directly, so the author built this to take you straight from a citekey to the cited page in Zotero.",
+ "primary": "integrations",
+ "problem": "Obsidian's citation plugins show bibliographies and tooltips, but opening a source still means finding the PDF in Zotero and scrolling to the page yourself.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "e5a1dcf90348abd0020bbfa836211659cbfa7f3c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Without the local API, it falls back to Better BibTeX.",
+   "plugin": "Better BibTeX",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The Better BibTeX integration approach draws on patterns from mgmeyers/obsidian-pandoc-reference-list.",
+   "plugin": "mgmeyers/obsidian-pandoc-reference-list",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Better BibTeX",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Cmd-click Pandoc @citekeys in notes to open cited PDFs in Zotero at the cited page, with citekey autocomplete from your Zotero library.",
+ "tags": [
+  "zotero",
+  "citations",
+  "pandoc",
+  "bibtex"
+ ],
+ "textHash": "aad67ba852f0c179ad766c3206df098e057d2102"
+}

@@ -1,0 +1,59 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search agent memory through a progressive-disclosure modal",
+  "Insert memory records as callout blocks into the active note",
+  "Save selected note text to the local worker",
+  "Strip private blocks and secret tokens before saving",
+  "Show worker health in the status bar"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an in-Obsidian AI chat or note assistant; it is a client for a separately running local Claude-Mem worker.",
+ "extras": "Desktop only (isDesktopOnly: true) and needs a running local worker with Node and Bun. README cites benchmark results and notes that the Mem0 and Cherry Studio baselines were retrieval proxy reconstructions, not live vendor runs.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "AI agent memory lives outside the vault, so past agent observations cannot be searched or pulled into Obsidian notes.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "d466e396d5c2f2dade95e7e0dc47a5ad7537d6ab",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Built on thedotmack/claude-mem (Apache-2.0, 124k+ GitHub stars)",
+   "plugin": "thedotmack/claude-mem",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude-Mem local worker",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Obsidian client for a local Claude-Mem worker that searches, recalls, and saves cross-session AI agent memory into notes.",
+ "tags": [
+  "claude",
+  "ai-agents",
+  "mcp",
+  "local-first",
+  "sqlite"
+ ],
+ "textHash": "c767ee19ee30e323aa75a7d242dfc854b2694d4d"
+}

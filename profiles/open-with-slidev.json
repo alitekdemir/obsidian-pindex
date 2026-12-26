@@ -1,0 +1,99 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Preview a note as Slidev slides next to the editor",
+  "Export slides to HTML, PDF and Markdown",
+  "Convert Obsidian syntax such as embeds, links and callouts",
+  "Serve several notes at once, each on its own port",
+  "Apply one of 32 built-in Slidev themes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Slides"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not the VS Code extension Hossam Open with Slidev for VSCode; this plugin runs inside Obsidian.",
+ "extras": "The illustrated guide and step-by-step manual are in Korean and live outside the README. Warning: Slidev runs the code inside notes and themes on your computer; only open notes and themes from people you trust. Needs Node.js, so phones and tablets are unsupported.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian cannot show a note as presentation slides or export it to HTML, PDF and Markdown without leaving the app and setting up Slidev by hand.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "1d35626639f140d3ee91ad42dd151a0b49cfb60e",
+ "readmeSource": "README.en.md",
+ "relations": [
+  {
+   "evidence": "shows an Obsidian note as Slidev slides next to the editor and exports it to HTML, PDF and Markdown",
+   "plugin": "Slidev",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The VS Code extension Hossam Open with Slidev for VSCode uses the same .open-with-slidev folder.",
+   "plugin": "Hossam Open with Slidev for VSCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Node.js: Starts Slidev and asks npm where global packages are installed (npm root -g).",
+   "plugin": "Node.js",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Chrome or Edge: Runs without a window to make PDF and Markdown files.",
+   "plugin": "Chrome or Edge",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Only when you press Send in Send feedback, it connects to github.com (sign-in) and api.github.com (creating the issue).",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Slidev",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Chrome or Edge",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Obsidian plugin that previews a note as Slidev slides next to the editor and exports it to HTML, PDF and Markdown.",
+ "tags": [
+  "slides",
+  "github",
+  "vscode",
+  "reading-view",
+  "password-protection",
+  "callouts",
+  "embeds",
+  "wikilinks"
+ ],
+ "textHash": "769318c4ad2a9627111c2c45ee4037f6055df657"
+}

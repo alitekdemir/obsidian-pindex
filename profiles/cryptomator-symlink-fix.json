@@ -1,0 +1,58 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Fall back to Node's path resolution when native resolution fails",
+  "Reload linked folders that Obsidian skipped at startup",
+  "Rescan linked folders with a command",
+  "Rename a link briefly so the file watcher notices it"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a fix to Cryptomator itself; it makes Obsidian load symlinked folders from a Cryptomator mount on Windows.",
+ "extras": "Desktop only and does nothing on macOS or Linux; no settings; uses the Node.js fs module directly, which Obsidian flags, and relies on Obsidian's internal link resolution, so an update could break it; makes no network requests and stores nothing; not affiliated with Cryptomator or Skymatic.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "On Windows, Obsidian silently skips folders linked from a Cryptomator mount, so the linked notes never appear in the vault and nothing is logged.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "15c05d4a1ab70ba03cd2ff03ba185366924fb78f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "makes folders linked from a Cryptomator mount show up in your vault on Windows",
+   "plugin": "Cryptomator",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Cryptomator",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Plugin that makes folders symlinked from a Cryptomator mount show up in the Obsidian vault on Windows.",
+ "tags": [
+  "symlinks",
+  "windows",
+  "encryption"
+ ],
+ "textHash": "900fc9ae6579425b91332dc576068ead187dc46a"
+}

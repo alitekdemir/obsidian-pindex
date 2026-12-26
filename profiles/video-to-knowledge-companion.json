@@ -1,0 +1,92 @@
+{
+ "also": [
+  "integrations",
+  "audio"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Fetch public YouTube captions directly into the current note",
+  "Transcribe YouTube and Bilibili videos through a local Video2Knowledge service",
+  "Insert optional DeepSeek summaries after transcripts via the local service",
+  "Update controlled transcript and summary regions without replacing surrounding note content",
+  "Preview and select Bilibili multi-part videos before processing"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not the Video2Knowledge service itself; it only captures transcripts into notes and delegates transcription, ASR, and DeepSeek summaries to the separately installed local service.",
+ "extras": "Plugin ID changed from video2knowledge-companion to video-to-knowledge-companion in 0.10.1; settings are not migrated automatically and only one copy should stay enabled. Local-service commands are desktop-only, and DeepSeek API usage may incur charges.",
+ "intent": "alternative",
+ "intentEvidence": "the original author of obsidian-yt-transcript and a contributor to Video2Knowledge Companion through the code inherited from that project",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "video",
+ "problem": "Obsidian has no built-in way to capture video transcripts or transcribe YouTube and Bilibili videos into notes.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "f6f094c872706e4a7a6a416064dbfcec16689c0b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the original author of obsidian-yt-transcript and a contributor to Video2Knowledge Companion through the code inherited from that project",
+   "plugin": "obsidian-yt-transcript",
+   "type": "fork"
+  },
+  {
+   "evidence": "Use a loopback-only Video2Knowledge service for local transcription.",
+   "plugin": "Video2Knowledge",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Insert an optional detailed DeepSeek summary after the transcript.",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Direct caption commands contact YouTube for player information and captions.",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Transcribe supported public YouTube and Bilibili videos through the local service.",
+   "plugin": "Bilibili",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Use the companion Web Clipper template in templates/ to create source-linked notes.",
+   "plugin": "Web Clipper",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Video2Knowledge",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "DeepSeek",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Video transcript plugin capturing YouTube and Bilibili transcripts via direct captions or a local Video2Knowledge service, with optional DeepSeek summaries.",
+ "tags": [
+  "youtube",
+  "bilibili",
+  "transcription",
+  "subtitles",
+  "whisper",
+  "deepseek",
+  "speech-to-text"
+ ],
+ "textHash": "ae68461d531f789c2d70a4eb25ca1c7fd78f31ac"
+}

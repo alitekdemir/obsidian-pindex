@@ -1,0 +1,70 @@
+{
+ "also": [
+  "formats"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export the current note to .hwpx saved next to the note",
+  "Batch export a folder to one ZIP or individual .hwpx files",
+  "Clean Obsidian wikilink, embed, highlight and comment syntax",
+  "Convert frontmatter YAML properties into a 2-column table",
+  "Write page margin and Korean font presets into the .hwpx"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: free unlimited single-note export with no daily cap; Pro is a one-time $3.90 lifetime license (no subscription) via Polar with 14-day refunds. Existing .hwpx files are never overwritten (a (2) suffix is added).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Obsidian cannot export notes to Hancom Hangul .hwpx, forcing manual Markdown-to-Hangul conversion for Korean word-processing workflows.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "264530433bbdd3d2ff16d6a6e119c91c349847da",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "produced by the unmodified NoteExport OWPML engine (byte-identical copies, SHA-256 checked at build time)",
+   "plugin": "NoteExport OWPML engine",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Payment is handled by Polar (merchant of record) on their checkout page",
+   "plugin": "Polar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Polar",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "license key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Offline exporter that turns Obsidian notes into real Hancom Hangul .hwpx (OWPML 1.x) documents.",
+ "tags": [
+  "korean",
+  "offline",
+  "freemium",
+  "batch-processing"
+ ],
+ "textHash": "eec0e5038d4c53d9f4ca80284484aa359c5d5d81"
+}

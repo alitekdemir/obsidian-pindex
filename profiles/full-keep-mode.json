@@ -1,0 +1,85 @@
+{
+ "also": [
+  "integrations",
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Recreate Google Keep's board of coloured cards with pins, labels, archive and reminders",
+  "Import Google Keep notes via Takeout or the export script, preserving order, colours, labels and sub-items",
+  "Apply Keep's checklist rules: ticked items drop below a divider, sub-items follow parents, drag and swipe to indent",
+  "Store notes as plain Markdown with keep_* properties and a keep-board Bases file",
+  "Offer Keep-style search, 'Take a note…', labels side menu, dark mode and phone support"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "The plugin makes no network connections and everything stays in the vault; reminders cannot reach a phone while Obsidian is closed because Obsidian does not let plugins schedule notifications.",
+ "intent": "alternative",
+ "intentEvidence": "It's just like Google Keep, but in Obsidian, with your notes as plain Markdown files that you own.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "New to Obsidian and only ever used Keep? This plugin is made for you.",
+ "primary": "interface",
+ "problem": "Google Keep users find Obsidian's default interface unfamiliar, and its notes lack Keep's board, colours, pins, labels and checklist rules.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "f509732ba2e2130b1b02ff05ce708d335edf4870",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It's just like Google Keep, but in Obsidian, with your notes as plain Markdown files that you own.",
+   "plugin": "Google Keep",
+   "type": "alternative"
+  },
+  {
+   "evidence": "with Obsidian Sync your board is the same on your phone and computer",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Google Takeout",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google Takeout",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Google Keep-style board of coloured cards, pins, labels, archive, reminders and Keep-exact checklists over plain Markdown notes, with full import from Keep.",
+ "tags": [
+  "google-keep",
+  "card-view",
+  "checkboxes",
+  "drag-and-drop",
+  "dark-mode",
+  "reminders",
+  "archiving"
+ ],
+ "textHash": "8acccb2f066d81515577f88033a5129d7e6f8765"
+}

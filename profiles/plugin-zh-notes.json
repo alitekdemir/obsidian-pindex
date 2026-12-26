@@ -1,0 +1,115 @@
+{
+ "also": [
+  "languages"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Display Chinese aliases and descriptions beside original plugin names in the sidebar and installed-plugins list",
+  "Search installed plugins by original or Chinese alias names",
+  "Group and sort installed plugins with custom groups and rules",
+  "Edit per-plugin custom aliases, notes, and groupings, restoring built-in defaults anytime",
+  "Translate missing plugin names and descriptions via free MyMemory or a configured AI service, and translate settings pages of select plugins"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a plugin store or installer: it only views and organizes already-installed plugins and never installs, updates, or uninstalls them.",
+ "extras": "Free plugin; optional AI translation and analysis may incur provider costs and need a configured API key stored via Obsidian SecretStorage. Chinese interface only; desktop Obsidian 1.14.5+ required, mobile unverified. Bundled translations may be inaccurate or outdated; compatibility with other plugins rewriting the same settings list is not guaranteed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian's installed-plugin list shows only original English names and descriptions, so Chinese users cannot recognize plugins, search by Chinese alias, or organize them in Chinese, and plugin settings pages stay untranslated.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "0dc7ae050af28844c77a2c3dc9ff7582df58f396",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "首批为 Calendar、Dataview、Templater、Advanced Tables、Outliner，共 82 条",
+   "plugin": "Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "首批为 Calendar、Dataview、Templater、Advanced Tables、Outliner，共 82 条",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "首批为 Calendar、Dataview、Templater、Advanced Tables、Outliner，共 82 条",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "首批为 Calendar、Dataview、Templater、Advanced Tables、Outliner，共 82 条",
+   "plugin": "Advanced Tables",
+   "type": "integrates"
+  },
+  {
+   "evidence": "首批为 Calendar、Dataview、Templater、Advanced Tables、Outliner，共 82 条",
+   "plugin": "Outliner",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The bundled Chinese reference dataset derives from miaoziguan/obsidian-chinese-plugin-market, fixed commit c14006e74c678cf63174ae4de72a2a8e9832e253",
+   "plugin": "miaoziguan/obsidian-chinese-plugin-market",
+   "type": "fork"
+  },
+  {
+   "evidence": "Ollama uses your local localhost service.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "MyMemory documents an anonymous allowance of 5,000 characters per day.",
+   "plugin": "MyMemory",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Copilot 的无语义设置标签仅在其自身设置根节点应用已核实的类名规则",
+   "plugin": "Copilot",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "AI provider account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "AI provider payment",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama local service",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Plugin index that displays Chinese aliases and descriptions for installed third-party plugins, with grouping, sorting, custom notes, translation, and settings-page translation.",
+ "tags": [
+  "plugin-management",
+  "chinese",
+  "translation",
+  "localization",
+  "llm",
+  "offline"
+ ],
+ "textHash": "43f496cb827b4d93c9f52d7f5e1712e294a64553"
+}

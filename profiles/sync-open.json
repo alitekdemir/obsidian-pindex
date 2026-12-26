@@ -1,0 +1,83 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open sync-open links to notes missing from the device",
+  "Wait for sync arrival with a timeout and a notice",
+  "Open at a heading or block subpath once indexed",
+  "Copy sync-open links to the active note or current heading",
+  "Show a read-only server copy while waiting (fast-pull)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a sync tool; it only waits for another sync tool to deliver a note before opening a link to it.",
+ "extras": "Optional fast-pull server shows a read-only copy of the note while waiting; its address and token are kept in local device storage and never written to the vault. The plugin must be installed on every device that opens these links. It makes no network requests unless a fast-pull server is configured.",
+ "intent": "improve",
+ "intentEvidence": "The core obsidian://open link resolves once, when it arrives, and fails with File not found.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Links to notes that have not yet reached the device fail with File not found, which happens often on phones where a tapped link runs before sync has pulled the note.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "2f0ff0259926a43bf2669eed4484db2a10cb352f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "opens by link text, which creates an empty note at the path",
+   "plugin": "Advanced URI",
+   "type": "alternative"
+  },
+  {
+   "evidence": "returns an error callback. No wait",
+   "plugin": "Actions URI",
+   "type": "alternative"
+  },
+  {
+   "evidence": "With Obsidian Sync, the plugin asks Sync to reconnect now.",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Any tool that writes into the vault folder works: Obsidian Sync, iCloud Drive, Syncthing, Remotely Save, Obsidian Git.",
+   "plugin": "Syncthing",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Any tool that writes into the vault folder works: Obsidian Sync, iCloud Drive, Syncthing, Remotely Save, Obsidian Git.",
+   "plugin": "Obsidian Git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Fast-pull server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "URI handler that opens obsidian://sync-open links to notes not yet synced, waiting until the file arrives, then jumping to the linked heading or block.",
+ "tags": [
+  "obsidian-uri",
+  "obsidian-sync",
+  "syncthing",
+  "icloud",
+  "apple-shortcuts",
+  "self-hosted",
+  "rest-api"
+ ],
+ "textHash": "5eb3e4440b8bbe3956efe6366da55a5c74e199d6"
+}

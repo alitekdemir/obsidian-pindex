@@ -1,0 +1,70 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Reads File Recovery snapshots and groups edits by note",
+  "Renders one dated review note with a per-day activity table and heading-aware diffs",
+  "Detects bulk-sync and renamed notes, folding in live content and dropping untouched notes",
+  "Generates hunks over 1/6/12/24-hour or 7/30-day windows via ribbon icon or command palette",
+  "Prepends an optional fill-in-the-blank prompt template with four placeholders"
+ ],
+ "coreOverlap": {
+  "features": [
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Runs entirely on-device with no network requests; by default excludes its output folder from Search, Quick switcher, Graph and backlinks; a standalone Python script in manual/ replicates it without the plugin.",
+ "intent": "improve",
+ "intentEvidence": "Obsidian's File Recovery core plugin quietly snapshots your notes as you edit. Microlite reads those snapshots",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "To focus a large language model's attention on what is most salient rather than overloading its finite context with entire files, most of which is irrelevant.",
+ "primary": "review",
+ "problem": "Obsidian's File Recovery history sits in raw snapshots, and pasting whole notes overloads an LLM's finite context with mostly irrelevant content.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ef25f8aa3cf4469264a835d62568ac685487519c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Obsidian's File Recovery core plugin quietly snapshots your notes as you edit. Microlite reads those snapshots",
+   "plugin": "File Recovery",
+   "type": "extends"
+  },
+  {
+   "evidence": "Obsidian's own Templates can't run a plugin command, so Microlite bakes this in instead",
+   "plugin": "Templates",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "File recovery",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude or ChatGPT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Review generator that turns Obsidian's File Recovery snapshots into one LLM-ready note of your edits, ready to paste into a chat.",
+ "tags": [
+  "llm",
+  "diff",
+  "version-history",
+  "journaling"
+ ],
+ "textHash": "9514921086ff837a902d2b69e12b26d4f84aee44"
+}

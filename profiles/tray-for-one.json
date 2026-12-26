@@ -1,0 +1,53 @@
+{
+ "also": [
+  "workspaces",
+  "hotkeys"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Share a single tray icon among open vault windows",
+  "Switch vaults in place from the tray menu or a hotkey",
+  "Restore hidden windows in reverse order on tray click",
+  "Toggle all windows with a global hotkey",
+  "Configure close-to-tray and taskbar hiding per vault"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a tray tool for a single vault; it coordinates one shared tray icon across several vault windows.",
+ "extras": "Desktop-only (uses Electron tray and global shortcuts). The original Tray plugin must be disabled in every vault for a stable single icon. Global settings live in tray-for-one/settings.json in the Obsidian user data directory; per-vault settings live in each vault's data.json. README is in Chinese. The author notes the icon is a simplified approximation of the Obsidian logo and that icon, name and community directory policy need checking before public release.",
+ "intent": "alternative",
+ "intentEvidence": "在每个库中停用原版 Tray，启用 Tray for One",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Each open vault window creates its own tray icon, and there is no single place to switch between vaults or show and hide all windows.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "f7498d6875a7852e3530c820eedaf3c3b3db6b05",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "在每个库中停用原版 Tray，启用 Tray for One",
+   "plugin": "Tray",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Desktop plugin that shares one system tray icon across multiple open vault windows, with ordered vault switching and global show/hide hotkeys.",
+ "tags": [
+  "multi-vault",
+  "system-tray",
+  "windows",
+  "macos"
+ ],
+ "textHash": "2ab15124a9f33e38e797fef3c52d5e233f289690"
+}

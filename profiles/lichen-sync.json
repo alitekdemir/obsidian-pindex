@@ -1,0 +1,68 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync a Lichen wiki with a vault folder in both directions",
+  "Add wikis by search or lichen.wiki link, or create new ones",
+  "Log in with an atmosphere account (e.g. Bluesky) to sync private wikis and edits",
+  "Sync jpg, png, gif and webp images between notes and Lichen",
+  "Keep conflicting edits in a conflicts folder and send deletions to trash"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a device-to-device vault sync; it only syncs vault folders with wikis hosted on lichen.wiki.",
+ "extras": "Ships a companion CLI (packages/cli) that syncs a folder with a wiki for scripts and agents; collects no telemetry and stores the login session in Obsidian's secret storage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Wikis hosted on lichen.wiki are normally edited in the browser, with no way to work on them as local markdown files inside a vault.",
+ "profiledAt": "2026-12-22",
+ "provider": "Decart",
+ "readmeHash": "3d2e65c1fc0e150c5129f4af191dcfb2916704b7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "lichen.wiki, to read and search wikis, download their images, and to bring your login back to Obsidian",
+   "plugin": "lichen.wiki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "log in with the handle of your atmosphere account, such as Bluesky",
+   "plugin": "Bluesky",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "lichen.wiki",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "atmosphere account (e.g. Bluesky)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Two-way sync that maps each Lichen wiki to a vault folder of markdown notes, moving edits, images and deletions between Obsidian and lichen.wiki.",
+ "tags": [
+  "wiki",
+  "two-way-sync",
+  "bluesky",
+  "conflict-resolution"
+ ],
+ "textHash": "745dbeb204da3dcfecfade03922674a764a0eaba"
+}

@@ -1,0 +1,102 @@
+{
+ "also": [
+  "tasks",
+  "finance"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Schedule events with day/week/month views, drag-and-drop, smart quick add, weather, and ICS subscriptions",
+  "Manage tasks with project tree, mini-kanban, custom Kanban boards, recurring tasks, and live timer",
+  "Log time against hourly or daily rates to auto-compute earnings and time logs",
+  "Track habits, goals, streaks, weight, budgets, income, and expenses with analytics and Excel summaries",
+  "Run local AI (Ollama/LM Studio/OpenAI-compatible) for task extraction, chat, voice input, and expense parsing"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not just a calendar; it also tracks tasks, Kanban, habits, time, finances, and runs local AI in one workspace.",
+ "extras": "Financial data in calendar-data/ is stored unencrypted (see docs/sync.md); AI features are desktop-only; detailed documentation lives in separate docs/ pages; a Russian README is available.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Tasks, calendar, time tracking, and finances usually live in separate apps; WorkLife Calendar connects them in Obsidian: task → calendar → timer → income → analytics and notes.",
+ "primary": "calendar",
+ "problem": "Tasks, calendar, time tracking, and finances usually live in separate apps, forcing users to juggle a dozen tools instead of keeping plans, time, and finances in one Obsidian window.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "424ceeab48bc47b776b990bdad13514f48f8b1dc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Runs locally by default (Ollama / LM Studio) or with OpenAI-compatible APIs",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Runs locally by default (Ollama / LM Studio) or with OpenAI-compatible APIs",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AI (Ollama / LM Studio / OpenAI)",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Local desktop reminders + scheduled phone push & daily digests via ntfy.sh",
+   "plugin": "ntfy.sh",
+   "type": "integrates"
+  },
+  {
+   "evidence": "includes built-in voice input (Vosk / Whisper)",
+   "plugin": "Vosk",
+   "type": "integrates"
+  },
+  {
+   "evidence": "includes built-in voice input (Vosk / Whisper)",
+   "plugin": "Whisper",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "LM Studio",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "ntfy.sh",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 1
+ },
+ "summary": "All-in-one Obsidian workspace combining calendar, tasks & Kanban, habits, time tracking, finances, and local AI in one plugin.",
+ "tags": [
+  "habit-tracking",
+  "budgeting",
+  "kanban",
+  "recurring-tasks",
+  "time-tracking",
+  "ollama",
+  "openai",
+  "whisper"
+ ],
+ "textHash": "63a24f15e297a9b5eab4818e6d035fa4ad01e035"
+}

@@ -1,0 +1,89 @@
+{
+ "also": [
+  "audio",
+  "video"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Fetch podcast and video metadata and covers",
+  "Save captures to shared logs, per-item notes or per-show files",
+  "Apply Markdown templates and configurable write rules",
+  "Log completed tasks with source link and timestamp",
+  "Sync Douban collections and WeRead highlights"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a screen or audio recorder; it saves podcast and video links as Markdown notes.",
+ "extras": "Core capture needs no account or API key; optional modules use their own credentials. Credentials can be synced across devices with AES-256-GCM encryption and a passphrase. A sample vault and wiki user guide are provided.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Getting a podcast episode or video into a vault means manually copying titles, channel metadata and cover images into a note.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "996443d70450e436197e8db5361e2ec97bf486a5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "For Tasks and Dataview queries, logging requires a unique match between the displayed text and an open task.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For Tasks and Dataview queries, logging requires a unique match between the displayed text and an open task.",
+   "plugin": "Tasks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Douban cookie",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "WeRead API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "TMDB Read Access Token",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "YouTube API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Amap Web Service Key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Saves podcast episodes and videos from Xiaoyuzhou, Apple Podcasts, Douban, YouTube and Bilibili as local Markdown notes with templates and write rules.",
+ "tags": [
+  "podcasts",
+  "youtube",
+  "bilibili",
+  "daily-notes",
+  "dataview",
+  "tmdb"
+ ],
+ "textHash": "fced82824bde5d4aef4eb4555c3e3fb8317aa292"
+}

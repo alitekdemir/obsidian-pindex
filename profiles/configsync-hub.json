@@ -1,0 +1,116 @@
+{
+ "also": [
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync configuration from Hub to vaults",
+  "Back up vault configuration before overwriting",
+  "Restore vault configuration from backup",
+  "Push and pull Hub snapshots to cloud remotes",
+  "Preview configuration differences before syncing"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "Themes and CSS snippets",
+   "Hotkeys"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Cloud credentials are stored in plain text in data.json, and an unrelated plugin named config-sync exists; this plugin's id is configsync-hub.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Setting up the same plugins, themes, hotkeys and settings separately in every vault is repetitive and error-prone.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "7f3ebca1ffe351190c2a4062a67ffedeed25e848",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "GitHub | Personal Access Token (repo scope)",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GitLab | Access Token (api scope) | Self-hosted instances supported",
+   "plugin": "GitLab",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Gitea | Access Token | Self-hosted instances supported",
+   "plugin": "Gitea",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google Drive | OAuth (your own Client ID) | Uses the hidden app data folder by default",
+   "plugin": "Google Drive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OneDrive | OAuth (Azure app registration) | Stored in the OneDrive app root",
+   "plugin": "OneDrive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "WebDAV | Account + app password | Nextcloud, ownCloud, etc.",
+   "plugin": "WebDAV",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "GitHub Personal Access Token",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitLab Access Token",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Gitea Access Token",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Google Drive OAuth Client ID",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "OneDrive OAuth (Azure app registration)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "WebDAV account and app password",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Cross-vault configuration sync tool that distributes plugins, themes, CSS snippets, hotkeys and settings from a central Hub to multiple vaults.",
+ "tags": [
+  "multi-vault",
+  "one-way-sync",
+  "github",
+  "gitlab",
+  "gitea",
+  "google-drive",
+  "onedrive",
+  "webdav"
+ ],
+ "textHash": "f054d3c62fac216c9834ba90ae36cfda9200c17d"
+}

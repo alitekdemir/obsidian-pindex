@@ -1,0 +1,90 @@
+{
+ "also": [
+  "calendar",
+  "project-management"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Group tasks by overdue / to do / done / unscheduled with tag filter and range switch",
+  "Show a day timeline of records and planned blocks with due-day tasks",
+  "Organize projects as files with ## milestones, pin, describe, sort and archive/restore",
+  "Compute team workload from person-day estimates against capacity",
+  "Serve tasks to AI agents through a built-in read-only MCP server"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Despite the gantt/kanban keywords there are no gantt bars or drag-and-drop board — schedules and grouped task states instead.",
+ "extras": "Fully offline with no outbound requests; MCP server off by default, loopback-bound and token-guarded, desktop only. Bilingual UI (中文/English). Sample-data generator never overwrites existing files.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Obsidian scatters task lines across notes with no timeline-first view of what happened hour by hour, what is still due, and who carries the load.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ec51647e5356513d25fc55ee6604c4d6fedf852c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It coexists with obsidian-tasks, dataview, kanban, calendar and friends",
+   "plugin": "obsidian-tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Want Claude Code / Codex / Hermes to query your tasks directly",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Want Claude Code / Codex / Hermes to query your tasks directly",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Want Claude Code / Codex / Hermes to query your tasks directly",
+   "plugin": "Hermes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A built-in read-only MCP server: outside agents can query tasks by project, milestone, date and person",
+   "plugin": "Cursor",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "MCP client (Claude Code, Codex, Hermes, Cursor)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Timeline-first workbench for tasks, schedule, project milestones, team workload and quick notes, all in plain Markdown inside the vault.",
+ "tags": [
+  "mcp",
+  "ai-agents",
+  "claude-code",
+  "codex",
+  "cursor",
+  "milestones",
+  "local-first",
+  "offline"
+ ],
+ "textHash": "8496e161ac2d94a923510b26c4155c91a4c69fa0"
+}

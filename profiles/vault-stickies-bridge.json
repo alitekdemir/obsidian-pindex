@@ -1,0 +1,79 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open the Vault Stickies app's board, new sticky, and stickies views via vaultstickies:// links",
+  "Badge the managed folder with a Stickies marker",
+  "Add Open-as-sticky actions to notes in the managed folder",
+  "Run Remotely Sync or Remotely Save sync when the apps' Sync button fires",
+  "Coordinate sync turns with the app to avoid conflict copies"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Beta plugin installed via BRAT from apoorvnema/vault-stickies-obsidian; enable it on each device since plugins don't travel with most sync tools.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian can't open the Vault Stickies app's boards and stickies from notes, mark the folder it manages, or sync that folder without conflicting with the app's own sync.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ad453223bd43b90121d5d3a14029e0b560655827",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connects Obsidian with the Vault Stickies app.",
+   "plugin": "Vault Stickies",
+   "type": "integrates"
+  },
+  {
+   "evidence": "runs the sync command of Remotely Sync (remotely-secure)",
+   "plugin": "Remotely Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "or of Remotely Save (remotely-save) when that is the one installed",
+   "plugin": "Remotely Save",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With BRAT (easiest, gets updates): install the BRAT community plugin.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Vault Stickies",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Remotely Sync",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Remotely Save",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Bridge between Obsidian and the Vault Stickies sticky-notes app: opens its boards and stickies, badges the managed folder, and triggers Remotely Sync or Remotely Save sync.",
+ "tags": [
+  "sticky-notes",
+  "conflict-resolution"
+ ],
+ "textHash": "32e596b33ffe9cab31e9502aed64f0917341ab98"
+}

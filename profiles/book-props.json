@@ -1,0 +1,81 @@
+{
+ "also": [
+  "integrations",
+  "bases"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Register and edit book notes, one per book, with editions, ownership, and wishes",
+  "Look up bibliographic data by ISBN or title through National Diet Library Search",
+  "Browse and filter the bookshelf; move editions between books; archive records; import and export JSON",
+  "Check ownership and wishes on supported Japanese bookstore pages via the companion browser extension and record purchases or wishes from its popup",
+  "Track reading status per book and generate a Bases book list with cover, author, publisher, and wish views"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "The interface is in Japanese. Plugin and extension run on Windows or Linux desktop only; mobile can read synced notes but neither runs there. Update plugin and extension together; with mismatched versions pairing still works but edition records cannot be checked or changed. No telemetry, ads, accounts, or payments.",
+ "intent": "improve",
+ "intentEvidence": "This Obsidian Bases file lists the books in your books folder in the views",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian has no way to keep book records with per-edition ownership and wish lists, or to check them while browsing Japanese bookstore pages.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "89d03bba1f72925a4dbfcaa26605c3eb61a9c008",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Book Props is an Obsidian plugin with a companion extension for Chrome and other Chromium-based browsers.",
+   "plugin": "a companion extension for Chrome and other Chromium-based browsers",
+   "type": "integrates"
+  },
+  {
+   "evidence": "When you look up a book by ISBN or title, the plugin sends what you typed",
+   "plugin": "National Diet Library Search",
+   "type": "integrates"
+  },
+  {
+   "evidence": "select 版元ドットコムで旧版のISBNを調べる (Look up earlier ISBNs on Hanmoto.com)",
+   "plugin": "Hanmoto.com",
+   "type": "integrates"
+  },
+  {
+   "evidence": "On supported product pages (Amazon.co.jp, Rakuten Books, VALUE BOOKS, BOOKOFF Online), the extension shows whether you own or want",
+   "plugin": "Amazon.co.jp, Rakuten Books, VALUE BOOKS, BOOKOFF Online",
+   "type": "integrates"
+  },
+  {
+   "evidence": "On Windows, the plugin runs the built-in Windows PowerShell to check that only your account can write",
+   "plugin": "Windows PowerShell",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Book Props browser extension from the Chrome Web Store, in Chrome or another Chromium-based browser on the same computer",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Book collection tracker keeping one note per book with editions, ownership, and wishes, checked on Japanese bookstore pages via a companion browser extension.",
+ "tags": [
+  "japanese",
+  "reading-tracker",
+  "isbn",
+  "browser-extension"
+ ],
+ "textHash": "217e86ba1a19053e5ee7e4a63176062d6937487d"
+}

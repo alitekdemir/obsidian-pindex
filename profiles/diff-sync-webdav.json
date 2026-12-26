@@ -1,0 +1,73 @@
+{
+ "also": [
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault across desktop devices",
+  "Transfer only changed content-defined chunks",
+  "Keep conflict copies on concurrent edits",
+  "Encrypt remote chunks end-to-end",
+  "Save local history before overwrites"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a text-diff or file-comparison tool; it syncs vault files by transferring only the chunks missing on the receiving side.",
+ "extras": "Desktop only (Obsidian 1.13.0+). OneDrive refresh token is stored in plain text in data.json; the built-in Azure app shares one request quota across all users. OneDrive simple uploads are limited to 250 MB. No telemetry; MIT licensed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Syncing a vault across devices usually re-uploads whole files, wasting bandwidth when only a small part of a file changed.",
+ "profiledAt": "2026-11-30",
+ "provider": "Baidu",
+ "readmeHash": "d778e35c70f38be2972efffcedae7ba30faf45a9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "synchronizes an Obsidian vault across desktop devices through WebDAV or Microsoft OneDrive",
+   "plugin": "Microsoft OneDrive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a WebDAV server you can read and write to, such as Nextcloud, ownCloud, Synology, or Nutstore",
+   "plugin": "Nextcloud",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "WebDAV server or Microsoft OneDrive account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Azure app registration (custom app ID)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Vault sync plugin that transfers only changed content-defined chunks over WebDAV or OneDrive and keeps conflict copies.",
+ "tags": [
+  "webdav",
+  "onedrive",
+  "two-way-sync",
+  "end-to-end-encryption",
+  "conflict-resolution",
+  "version-history"
+ ],
+ "textHash": "58145cfbabc98be549fa1e750abacc280b313a64"
+}

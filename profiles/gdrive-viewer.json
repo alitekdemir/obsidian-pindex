@@ -1,0 +1,75 @@
+{
+ "also": [
+  "import",
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "View Google Docs, Sheets, Slides, and Office files inside Obsidian",
+  "Convert Google Drive files to Markdown notes preserving formatting",
+  "Browse and search Google Drive documents",
+  "Create .gdoc/.gsheet/.gslides shortcut files in the vault",
+  "Open Google Drive links in Obsidian tabs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Private Google Drive files need a manual Google Cloud OAuth client setup; public and published-to-web files open without signing in. Mobile can reuse Desktop sign-in via synced plugin data.json.",
+ "intent": "improve",
+ "intentEvidence": "Uses Obsidian's built-in loadPdfJs() for pixel-perfect Google Slides decks",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Obsidian Mobile runs inside iOS WKWebView / Android WebView, where Google blocks account login inside <iframe> embeds and isolates third-party cookies, so the plugin renders documents natively instead of relying on iframes.",
+ "primary": "integrations",
+ "problem": "Obsidian cannot open Google Drive documents, and mobile WebViews block Google account login inside iframes, leaving Drive files unusable in the vault.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "061ce8b540b9635b96da1bed0ea1edafd93510d3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "powered by Google Drive API (for private & public files)",
+   "plugin": "Google Drive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install and enable the BRAT plugin in Obsidian.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google OAuth client ID and secret from Google Cloud Console",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Viewer that opens Google Docs, Sheets, Slides, and Office files inside Obsidian on desktop and mobile, and converts them to Markdown notes.",
+ "tags": [
+  "google-drive",
+  "google-docs",
+  "docx",
+  "pptx",
+  "excel",
+  "spreadsheet",
+  "oauth"
+ ],
+ "textHash": "7978da168c948e3fb663e764f3dd2a5bb91a150a"
+}

@@ -1,0 +1,70 @@
+{
+ "also": [
+  "charts",
+  "bases"
+ ],
+ "audience": [
+  "project managers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Draw Gantt charts from TaskNotes tasks",
+  "Reschedule tasks and create dependencies by dragging",
+  "Compute critical path, float and dependency conflicts",
+  "Show daily resource capacity and level overloads",
+  "Export charts to SVG, PNG, CSV or Mermaid"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "The headless CLI and MCP server are not part of the plugin download; they run with Node from a repository clone, edit frontmatter directly and do not maintain dateModified. The plugin ID and install folder changed in 0.3.0, so users upgrading from 0.2.0 or earlier need a one-time migration. Detailed guides live in separate documents linked from the README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "TaskNotes gives every task a note, real dates and real dependencies, and the author wanted a chart that draws the plan those fields already describe and lets you change it by dragging.",
+ "primary": "project-management",
+ "problem": "TaskNotes tasks already carry dates and dependencies, but nothing draws them as an editable timeline with capacity and critical-path analysis.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "8996fa1f287d8609ab6e6c264177c56516e5cd29",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "TaskNotes must be installed and enabled for editing. Without it the chart is read-only.",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Gantt chart view for TaskNotes projects with drag editing, critical path, resource capacity, baselines and export.",
+ "tags": [
+  "gantt",
+  "tasknotes",
+  "mcp",
+  "cli",
+  "mermaid",
+  "ai-agents"
+ ],
+ "textHash": "972709ee71625b60648d96d88c9d28e6bf690731"
+}

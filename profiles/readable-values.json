@@ -1,0 +1,63 @@
+{
+ "also": [
+  "dates"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Group raw numbers into digit groups next to currency codes",
+  "Copy the raw form of formatted numbers via icon buttons",
+  "Group phone numbers, IBANs and CLABEs by country code and check digits",
+  "Show dates, sizes and durations in user-chosen formats",
+  "Apply custom regex rules with show and copy forms scoped by folder, tag or property"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a note rewriter; it only changes how values are displayed while the note and every copy keep the raw value.",
+ "extras": "Documentation is an interactive demo vault browsable online, via the Open demo vault command on desktop, or as a downloadable zip from Releases; beta versions install via BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "formatting",
+ "problem": "Raw numbers like 5539000 MXN are hard to read, and formatted numbers like 1,234.56 copy wrong into calculators and spreadsheets.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "90713d625f4dfb258dcc71822f89d3ce69f6f005",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same idea for numbers: the note keeps the raw value, the reader sees a readable one",
+   "plugin": "Human Readable Dates",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Same render-versus-copy split, for masking; works only on opt-in code spans",
+   "plugin": "Secret Mask",
+   "type": "inspired"
+  },
+  {
+   "evidence": "install the latest beta with BRAT, by clicking Install via BRAT",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Display plugin that shows numbers, phone numbers, bank account numbers, dates, sizes and durations readably while the note keeps the raw value.",
+ "tags": [
+  "currency",
+  "date-format",
+  "regex",
+  "clipboard",
+  "localization"
+ ],
+ "textHash": "957eb943faba62024d6fdcc5b6a72435b69d1ea7"
+}

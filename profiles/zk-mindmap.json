@@ -1,0 +1,73 @@
+{
+ "also": [
+  "bases"
+ ],
+ "audience": [
+  "zettelkasten-users"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Render Zettelkasten ID hierarchies as an interactive mind map",
+  "Navigate branches with focus mode, search, and adjustable ancestor and descendant depth",
+  "Compare trees in a sortable overview with note counts, dates, and Base properties",
+  "Flag missing ancestors and duplicate IDs",
+  "Configure ID, title, and date property names, delimiters, and display options"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a standalone vault explorer or general mind-mapping tool; it works only as a view inside Bases and needs notes to have a configured ID property.",
+ "extras": "Desktop only; mobile is not yet supported. Requires Obsidian 1.10.3 or later. Not yet listed in the community directory, so installation is manual from a GitHub release. Makes no network requests and includes no analytics or telemetry. Accepts donations.",
+ "intent": "improve",
+ "intentEvidence": "Zettelkasten Mindmap adds two views to Obsidian Bases",
+ "lifecycle": "experimental",
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": "Inspired by obsidian-zettelkasten-navigation, the author wanted a way to follow the branch paths by which ideas develop in a Zettelkasten.",
+ "primary": "visualization",
+ "problem": "Obsidian has no built-in way to follow the branch structure created by Luhmann-style Zettelkasten IDs or to compare whole note trees side by side.",
+ "profiledAt": "2026-12-18",
+ "provider": "Decart",
+ "readmeHash": "69de7814d3d8391315b9119033ca8004508e2ed6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "obsidian-zettelkasten-navigation, which inspired me to develop Zettelkasten Mindmap.",
+   "plugin": "obsidian-zettelkasten-navigation",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Obsidian Bases, the foundation that provides note data, filtering and custom views for this plugin.",
+   "plugin": "Obsidian Bases",
+   "type": "extends"
+  },
+  {
+   "evidence": "Markmap, which provides the rendering tools used to draw the interactive mind map.",
+   "plugin": "Markmap",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Obsidian Bases core plugin",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Bases views that render Zettelkasten note IDs as an interactive mind map and a sortable tree overview of note branches.",
+ "tags": [
+  "zettelkasten",
+  "mind-map",
+  "duplicate-detection",
+  "sorting"
+ ],
+ "textHash": "87b2f327dfb169901dfdeb83088598c41d12c0e4"
+}

@@ -1,0 +1,75 @@
+{
+ "also": [
+  "outlining",
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes and attachments between vaults using incremental ZIP packages",
+  "Review incoming changes before writing to the receiving vault",
+  "Share restricted notes with selected devices using per-note encryption",
+  "Maintain a live index-only catalog of categories, subcategories, note names, and links",
+  "Edit headings with a clickable outline that moves child headings along"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": "Not a hosted relay service: there is no Vault Relay account or relay server; ZIPs are transferred through Baidu Netdisk or moved manually.",
+ "extras": "Free to use with voluntary sponsorship (爱发电); detailed Chinese usage docs and Q&A linked elsewhere; upgrading from vault-relay-v4 requires migrating settings before enabling; both endpoints must be updated before exchanging packages that include .attachments.",
+ "intent": "alternative",
+ "intentEvidence": "If you are upgrading from the original vault-relay-v4 ID, migrate your existing settings before enabling Vault Relay Mix.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Syncing notes and attachments across Windows, Android, iPhone, and iPad without an account, relay server, or paid membership, while reviewing incoming changes before they reach the receiving vault.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "067e34b503a7a1aced2e1a413efe5ce9876ca6fd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If you are upgrading from the original vault-relay-v4 ID, migrate your existing settings before enabling Vault Relay Mix.",
+   "plugin": "vault-relay-v4",
+   "type": "replaces"
+  },
+  {
+   "evidence": "The upload and download controls open Baidu Netdisk (pan.baidu.com) in your browser.",
+   "plugin": "Baidu Netdisk",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Baidu Netdisk",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Baidu account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Sync of notes and attachments between Obsidian vaults on Windows, Android, iPhone, and iPad using incremental ZIP packages, with change review before import.",
+ "tags": [
+  "zip",
+  "encryption",
+  "two-way-sync",
+  "multi-vault",
+  "android",
+  "ios",
+  "windows",
+  "chinese"
+ ],
+ "textHash": "47d3634370875c26ed52df4a592af6ecae56abfb"
+}

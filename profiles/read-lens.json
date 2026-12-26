@@ -1,0 +1,76 @@
+{
+ "also": [
+  "ai",
+  "annotation"
+ ],
+ "audience": [
+  "english-learners"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Explain hard sentences and key phrases with an LLM",
+  "Look up words in an offline ECDICT dictionary",
+  "Show highlights and explanation cards in a two-column reading view",
+  "Translate articles paragraph by paragraph",
+  "Collect vocabulary into a Canvas notebook"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Offline dictionary (about 17 MB, 770k entries) downloads automatically on first launch; MIT license; parts of the interface and settings are in Chinese; analysis results are cached in a .readlens folder inside the vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author built it after a session with MarginNote, keeping Chinese explanations out of the original text so the right column is there only when wanted.",
+ "primary": "languages",
+ "problem": "Reading English articles in Obsidian means leaving the note to look up words and hard sentences, and the vocabulary learned along the way ends up scattered.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "27bcb8794b60a46e5b6017e2969f0efea662f1c5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Built after a session with MarginNote.",
+   "plugin": "MarginNote",
+   "type": "inspired"
+  },
+  {
+   "evidence": "The notebook pushed to Anki as notes",
+   "plugin": "Anki",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible LLM endpoint (base URL, API key, model)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Anki",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "English reading assistant with a two-column reading view, LLM sentence explanations, offline ECDICT dictionary lookups, and a Canvas vocabulary notebook.",
+ "tags": [
+  "english",
+  "language-learning",
+  "vocabulary",
+  "dictionary",
+  "anki",
+  "llm",
+  "highlights"
+ ],
+ "textHash": "33c1384a1ea0952ec3bbfc924eb898b2d3d4dd6a"
+}

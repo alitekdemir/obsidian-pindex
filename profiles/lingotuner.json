@@ -1,0 +1,88 @@
+{
+ "also": [
+  "editing",
+  "writing"
+ ],
+ "audience": [
+  "neurodivergent users"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Rewrite text along four style dials",
+  "Stream answers from a local OpenAI-compatible server",
+  "Review and apply changes back to the note",
+  "Save and reuse dial presets",
+  "Expose a plugin API and command line commands"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a language-learning or translation tool; it rewrites the style of a text while keeping its language and information.",
+ "extras": "Needs Obsidian 1.16.2+; API keys are kept in Obsidian's keychain; replacing a note stores a snapshot in the plugin folder first; optional logbook and history write runs into the vault; ships a full German interface.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author describes neurodivergent and neurotypical styles as differing along a few well-described dimensions and built the plugin as an interpreter between them.",
+ "primary": "ai",
+ "problem": "Restating a text in a different communication register by hand is slow, and sending private notes to a hosted service exposes their content.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "e726975376715567094bd8c3bbcbd66a9e9277d5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With the Koda plugin installed, Continue in Koda carries the rounds into a chat there.",
+   "plugin": "Koda",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Every call is also reported to LLM Lab if that plugin is installed.",
+   "plugin": "LLM Lab",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With the LLM Endpoint Manager installed, allow it there.",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible local server (LM Studio, Ollama or MLX)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key for a hosted provider",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Koda",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Lab",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Panel that rewrites a text's communication style along four dials — directness, context, social nuance, semantics — using a local LLM.",
+ "tags": [
+  "llm",
+  "local-llm",
+  "prompts",
+  "ollama",
+  "lm-studio",
+  "openai-compatible"
+ ],
+ "textHash": "e68e70f5ba8c90d3d9421e929ee1278c0f11cdca"
+}

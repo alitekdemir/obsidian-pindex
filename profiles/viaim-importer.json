@@ -1,0 +1,73 @@
+{
+ "also": [
+  "import",
+  "audio"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "List viaim recordings marked new, imported or update available",
+  "Write one note per recording with summary, mind map, to-dos and transcript",
+  "Download recording audio into an assets folder and embed it",
+  "Sync new and changed recordings on a schedule",
+  "Name and file notes with templates"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, since it runs viaim's closed-source CLI from outside the vault; not made or endorsed by viaim; the plugin sends no telemetry, but the CLI connects to viaim's servers and reading a recording can mark it as read.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "viaim keeps recordings, transcripts and summaries in its own cloud with no public API, so they cannot be kept as notes in a vault.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "2e4f3c57a695702619f257a3a27f6ae64addbe2f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin reads your recordings through viaim's own command line tool, viaim-oversea-cli",
+   "plugin": "viaim",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "viaim-oversea-cli",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "viaim account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Importer that turns viaim recordings into notes with summaries, mind maps, to-dos, transcripts and optional audio.",
+ "tags": [
+  "transcription",
+  "speech-to-text",
+  "summarization",
+  "mind-map",
+  "voice-memos"
+ ],
+ "textHash": "c65cdb00f66dca39ee45f7fd0d7a19e5ca345acb"
+}

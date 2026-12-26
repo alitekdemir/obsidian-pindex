@@ -1,0 +1,87 @@
+{
+ "also": [
+  "canvas",
+  "developers"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run CLI coding agents in canvas-embedded terminals",
+  "Show live panels for agent steps, background work, file changes and session history",
+  "Notify you when an agent is waiting for input or finished",
+  "Let the agent drive a watched browser panel through a local MCP server",
+  "Send prompts composed as canvas blocks into a terminal"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an AI chat assistant for your notes; it runs external coding agent CLIs such as Claude Code in terminals embedded on a canvas.",
+ "extras": "Windows-only in this version (macOS/Linux show a notice and register nothing); free, no account, no telemetry. Agent features need your own agent CLI and whatever account or model provider that tool requires. Reads agent transcripts and config outside the vault, all disclosed in a detailed security and privacy section.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": "Built for long-running projects where the conversation scrolls away faster than you can follow it, so the panels keep the plan, progress and evidence in view while the agent works.",
+ "primary": "ai",
+ "problem": "In long-running coding agent sessions the conversation scrolls away faster than you can follow, so the plan, progress and evidence slip out of view while the agent works.",
+ "profiledAt": "2026-12-22",
+ "provider": "Decart",
+ "readmeHash": "8bd0d500c722d5d19e9d53ada22a1c971eb072ee",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claude Code, Codex and Pi are followed in the panels",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Start Claude Code, Codex, Pi or any CLI agent with one click",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The extension registers update_plan and the browser tools as Pi tools",
+   "plugin": "Pi",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Windows 10 or 11",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python 3 with pywinpty",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "A CLI coding agent (Claude Code, Codex or Pi)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Canvas-based workbench that runs CLI coding agents (Claude Code, Codex, Pi) in terminals with live panels for steps, file changes and an agent-driven browser.",
+ "tags": [
+  "ai-agents",
+  "claude-code",
+  "codex",
+  "terminal",
+  "mcp",
+  "webview",
+  "windows",
+  "python"
+ ],
+ "textHash": "1b4054df14df57572eccc1d4afa92388ee3adf64"
+}

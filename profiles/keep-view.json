@@ -1,0 +1,61 @@
+{
+ "also": [
+  "files",
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse notes as cards with Markdown or source previews",
+  "Filter with AND/OR/NOT tag expressions, folders, dates and literal full-text search",
+  "Select notes and bulk-edit frontmatter tags or move notes and folders",
+  "Export matching note paths as JSON or text",
+  "Import creation timestamps from Google Keep-style filenames"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Google Keep connector; it is a card view for browsing and organizing notes already in the vault, with an optional timestamp import for migrated Keep notes.",
+ "extras": "Requires Obsidian 1.8.7 or later. Search cache is stored unencrypted in device-local IndexedDB and must be cleared per device; moving and deleting are outside undo history; trash uses Obsidian's configured deletion behavior.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Obsidian has no card-based browser that combines Boolean tag and full-text filtering with bulk retagging and moving of the matching notes.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "4d20af0f075489ab2b1dd937acfc53dc8c85c6cc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Import creation timestamps from filenames of Markdown notes migrated from Google Keep.",
+   "plugin": "Google Keep",
+   "type": "integrates"
+  },
+  {
+   "evidence": "first import Markdown notes with Obsidian's Importer",
+   "plugin": "Obsidian's Importer",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Google Keep-style card view that browses, filters and bulk-organizes notes with Boolean tag queries, folders, dates and full-text search.",
+ "tags": [
+  "card-view",
+  "query-language",
+  "batch-processing",
+  "japanese"
+ ],
+ "textHash": "264dfbad64e3bfb15593826de23c500f8455a59a"
+}

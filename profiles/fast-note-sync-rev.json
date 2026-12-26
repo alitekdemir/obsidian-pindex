@@ -1,0 +1,67 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault notes, attachments and .obsidian configs with a companion server",
+  "Resolve conflicts with 3-way merge or a visual diff editor",
+  "Mirror notes one-way with push or pull",
+  "Compare and roll back file and config history",
+  "Connect through REST and MCP integrations"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Fork of Fast Note Sync by haierkeys; full speed and reliability features need the companion Altered server v3.9.0, and older servers fall back to the classic sync protocol. Uses plugin ID fast-note-sync-rev, so it can be installed alongside the upstream plugin. Donation links (Ko-fi, WeChat Pay) are included.",
+ "intent": "alternative",
+ "intentEvidence": "Because the original project has been updated infrequently, this Altered fork was created to keep improving daily usability.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Because the original project has been updated infrequently, this Altered fork was created to keep improving daily usability.",
+ "primary": "syncing",
+ "problem": "Keeping one vault in sync across desktop, tablet and mobile through a self-hosted server, without sync conflicts silently overwriting local edits.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "a9678b532b5970e95c0659a852687c6c7b407a13",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This project is a derivative work of Fast Note Sync by haierkeys under the Apache-2.0 License.",
+   "plugin": "Fast Note Sync",
+   "type": "fork"
+  },
+  {
+   "evidence": "Companion server: Fast Note Sync Service (Altered v3.9.0)",
+   "plugin": "Fast Note Sync Service",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Fast Note Sync Service (Altered) server",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Fork of Fast Note Sync that syncs an Obsidian vault in real time with a companion server, adding conflict resolution and one-way mirror sync.",
+ "tags": [
+  "obsidian-sync",
+  "self-hosted",
+  "conflict-resolution",
+  "one-way-sync",
+  "mcp",
+  "rest-api"
+ ],
+ "textHash": "622f4bba850a17b708d50582c16ef01089ac35ab"
+}

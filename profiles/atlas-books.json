@@ -1,0 +1,66 @@
+{
+ "also": [
+  "ttrpg",
+  "annotation"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Read PDF books in floating panels over the map",
+  "Search a book or the whole library",
+  "Highlight passages and attach Markdown notes",
+  "Crop monster art into tokens and maps into scenes",
+  "Show handouts to players and pin book pages to maps"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an ebook library or reading tracker; it reads TTRPG PDFs inside Atlas VTT and crops tokens, maps and handouts from their pages.",
+ "extras": "Desktop only (no phones or tablets); full guides with screenshots are hosted at atlas-vtt.dev. Bundles MuPDF 1.28.1 as WebAssembly (about 6 MB base64 in main.js) under AGPL-3.0, with a verification script. Password-protected PDFs are not opened.",
+ "intent": "improve",
+ "intentEvidence": "Requires Atlas VTT (installed and enabled) and Obsidian 1.8.7 or newer on desktop",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "TTRPG PDFs sit outside Obsidian, so game masters switch apps to look up rules, crop monster art or show handouts mid-session.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "c044d18ff78647cde513a1f137ee448caf57546f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Requires Atlas VTT (installed and enabled) and Obsidian 1.8.7 or newer on desktop",
+   "plugin": "Atlas VTT",
+   "type": "extends"
+  },
+  {
+   "evidence": "If you previously used the pre-release Atlas Statblock Importer, Atlas VTT - Books automatically copies your books",
+   "plugin": "Atlas Statblock Importer",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Atlas VTT",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "PDF reader for TTRPG rulebooks inside Atlas VTT that crops tokens and maps from pages and shows handouts to players.",
+ "tags": [
+  "highlights",
+  "annotations",
+  "maps",
+  "offline"
+ ],
+ "textHash": "0f782a33c7e57497048d881e6463342b537f9d28"
+}

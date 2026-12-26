@@ -1,0 +1,82 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Audit a note or folder for citation and quote problems",
+  "Verify verbatim quotes against vault PDFs and literature notes with inline diffs",
+  "Check page locators and flag wrong-page or unverified quotes",
+  "Detect missing and orphan references",
+  "Flag retracted sources and export audit certificates as Markdown or CSV"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Retraction checks send DOIs to Crossref/OpenAlex only on demand after a confirmation dialog; no telemetry, accounts, or API keys; Zotero and ZotFlow sources need the desktop apps.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "research",
+ "problem": "Obsidian cannot verify that quotations in academic drafts match their sources, cite the correct pages, or reference complete, unretracted works.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "485fa78cd29e9f4d86964984ba85cd7395760567",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Zotero local API (optional) at (Zotero 7 running on the same computer).",
+   "plugin": "Zotero 7",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ZotFlow cached PDFs (optional) from the local zotflow-dev IndexedDB files store",
+   "plugin": "ZotFlow",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Retraction, erratum, expression-of-concern, and preprint-to-journal links",
+   "plugin": "Crossref",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Retraction flag and published version of preprints",
+   "plugin": "OpenAlex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero 7",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "ZotFlow",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Auditor that checks academic drafts for verbatim quote accuracy, page locators, missing or orphan references, and retracted sources, offline by default.",
+ "tags": [
+  "citations",
+  "academic-writing",
+  "zotero",
+  "crossref",
+  "openalex",
+  "literature-notes"
+ ],
+ "textHash": "46e69cfd2c2bbc8ff2250da066dbabd408134fb3"
+}

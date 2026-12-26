@@ -1,0 +1,91 @@
+{
+ "also": [
+  "calendar",
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create one journal note per day with configurable sections",
+  "Browse journal entries via timeline, calendar, and search",
+  "Track prayer requests per person or topic in rounds",
+  "Record answered prayers and share impressions",
+  "Link events and external day logs to journal days"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Search",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Works offline with no telemetry; only the WhatsApp share menu opens an external link, on choice. iOS, iPadOS, macOS and Windows untested. Import tools are one-time Python scripts outside the plugin.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Obsidian has no built-in structured daily journal with sections, calendar and search, nor prayer tracking with rounds and answered prayers.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "34ca1c18568fb42f262b2efe32fd850c59270952",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "\"Record\" buttons in the journal and for impressions record a voice note and insert the transcript.",
+   "plugin": "Marked Transcript",
+   "type": "integrates"
+  },
+  {
+   "evidence": "new prayer notes can be added to the children of a folder note",
+   "plugin": "MOC Tree",
+   "type": "integrates"
+  },
+  {
+   "evidence": "share them (WhatsApp, copy text, system share where available)",
+   "plugin": "WhatsApp",
+   "type": "integrates"
+  },
+  {
+   "evidence": "import a JSON export of the Android app Diarium into journal notes",
+   "plugin": "Diarium",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a backup of Prayer Mate into prayer notes",
+   "plugin": "Prayer Mate",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Marked Transcript",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "MOC Tree",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Daily journal with sections, calendar and search, plus prayer lists with rounds and answered prayers, stored as plain Markdown notes.",
+ "tags": [
+  "journaling",
+  "daily-notes",
+  "bible",
+  "scripture",
+  "checkboxes",
+  "recurring-tasks",
+  "on-this-day"
+ ],
+ "textHash": "50e11256266bd6ee568c05a4842dd012a290a2fd"
+}

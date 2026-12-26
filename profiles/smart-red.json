@@ -1,0 +1,74 @@
+{
+ "also": [
+  "export",
+  "html"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Convert Markdown notes into Xiaohongshu 3:4 image cards with manual and automatic pagination",
+  "Compile paste-safe inline rich HTML for WeChat Official Account",
+  "Style output via 27 templates, semantic palettes, brand presets, and CJK reading rhythms",
+  "Render Obsidian Callouts, highlights, tables, code blocks, and task lists natively",
+  "Export cards as PNG or ZIP and copy HTML, with a pre-flight inspector"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Callouts"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a publishing tool: it renders and exports locally; notes are never uploaded or published automatically.",
+ "extras": "Desktop-only and fully local with no network telemetry or auto-publishing; the smart-red-typeset companion skill installs separately via npx skills or by copying skills/smart-red-typeset/ into an agent's skills directory.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "images",
+ "problem": "Obsidian cannot turn Markdown notes into Xiaohongshu-style 3:4 image cards or paste-ready WeChat Official Account HTML without external design tools.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "56fe2f15e063ba41c77d378685bcf0bac2504201",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "its data.json is stored separately and is not imported automatically; disable it after migrating to avoid duplicate preview panels",
+   "plugin": "smart-red-design-test",
+   "type": "replaces"
+  },
+  {
+   "evidence": "The official companion skill lets AI coding/writing agents (Claude Code, Codex, Antigravity, Cursor, OpenClaw) structure any Markdown draft",
+   "plugin": "Claude Code, Codex, Antigravity, Cursor, OpenClaw",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian desktop app",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "AI coding agent (Claude Code, Codex, Antigravity, Cursor, OpenClaw)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Desktop-only plugin that converts Obsidian Markdown notes into Xiaohongshu 3:4 image cards and paste-ready WeChat Official Account rich HTML.",
+ "tags": [
+  "xiaohongshu",
+  "wechat",
+  "cjk",
+  "chinese",
+  "color-palette",
+  "callouts",
+  "highlights"
+ ],
+ "textHash": "aecc92ba98da558612f370be9815294808dbda97"
+}

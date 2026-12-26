@@ -1,0 +1,140 @@
+{
+ "also": [
+  "tasks",
+  "graph"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Explore the vault from a card-catalogue home page",
+  "Browse folders as coloured drawers",
+  "Visualize links on a corkboard graph",
+  "Run project boards, timelines and task panels from folders and task notes",
+  "Answer questions from notes with search, a local model or Claude"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Graph view",
+   "Backlinks",
+   "Search",
+   "Bases",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, Obsidian 1.15.1 or later; Windows untried. Assistant settings and its last fifty answers stay on this computer, outside the vault, and are not synced. Tracking and Timetable are Kasten's official plugins built into this one; the others of Kasten's marketplace are for its site alone.",
+ "intent": "new",
+ "intentEvidence": "Kasten is a new way to explore an Obsidian vault.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Obsidian offers no single desk over the vault: today's daily note, orphans to file, monthly creation counts, recent and most-cited notes and chosen shelves are scattered or missing.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "64e3ae288a57f959149a8dff02757d91e8df8ec6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "a model on your computer, behind a server that speaks OpenAI's API, such as Ollama or llama.cpp",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a model on your computer, behind a server that speaks OpenAI's API, such as Ollama or llama.cpp",
+   "plugin": "llama.cpp",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code's claude program, on your own subscription",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "or to Anthropic through claude",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the data.json of Periodic Notes and of Dataview",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the data.json of Periodic Notes and of Dataview",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Git, if you named its program, is asked for the last commit",
+   "plugin": "git",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Both are Kasten's official plugins, built into this one.",
+   "plugin": "Tracking",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Both are Kasten's official plugins, built into this one.",
+   "plugin": "Timetable",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "llama.cpp",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "claude",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Claude",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Claude",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "git",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "MCP server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Card-catalogue desk over your vault: home page, folders, link graph, project boards and timelines, statistics, and an assistant that answers from your notes.",
+ "tags": [
+  "daily-notes",
+  "orphan-notes",
+  "backlinks",
+  "kanban",
+  "timeline",
+  "statistics",
+  "ollama",
+  "claude"
+ ],
+ "textHash": "24a6fbb539321a0e1472d5ea9146feae96eeb26f"
+}

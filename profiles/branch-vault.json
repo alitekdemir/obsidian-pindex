@@ -1,0 +1,72 @@
+{
+ "also": [
+  "git"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files and attachments with a GitHub branch",
+  "Pull incoming changes and push local edits",
+  "Review conflicts and keep the vault or GitHub version",
+  "Propagate deletions via Obsidian's trash (opt-in)",
+  "Run sync manually, on a timer, or with a hotkey"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Git client or vault-versioning tool; it syncs files with one existing GitHub branch.",
+ "extras": "Requires Obsidian 1.11.4+ and a branch with at least one commit; syncs visible files up to 20 MiB each, skips dotfiles, .obsidian, symlinks and submodules, and ignores .gitignore and Git LFS; no backend or telemetry, token kept in Obsidian's secret store.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Keeping a vault in sync with a GitHub branch normally requires a desktop Git client, leaving iPhone with no direct sync path.",
+ "profiledAt": "2026-12-22",
+ "provider": "Decart",
+ "readmeHash": "ce21b1c8449120c1b9ca3abd5d29e030ca6253cc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync your Obsidian notes and attachments with a GitHub branch from macOS or iPhone.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "disconnect that local vault from Obsidian Sync before running Branch Vault.",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub account with an existing repository and branch",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub fine-grained personal access token with Contents read and write",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Sync tool that synchronizes vault files with a GitHub branch directly from desktop and mobile, with conflict review and optional deletion syncing.",
+ "tags": [
+  "github",
+  "two-way-sync",
+  "ios",
+  "macos",
+  "api-key",
+  "conflict-resolution"
+ ],
+ "textHash": "525cd1ec02523160e001af0db262e9663149cba4"
+}

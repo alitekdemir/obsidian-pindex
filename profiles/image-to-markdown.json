@@ -1,0 +1,86 @@
+{
+ "also": [
+  "ai",
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Transcribe embedded images and PDF pages to Markdown",
+  "Stream model output live into a sidebar",
+  "Describe text-sparse images with category and tags",
+  "Refine transcripts with feedback rounds",
+  "Review, version and restore changes before overwriting"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Bundled pdf.js keeps PDF rendering offline; API keys are stored in Obsidian's keychain; read-only CLI commands; English/German UI; full documentation on a separate Diátaxis site.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Split out of the vault-rag plugin because image transcription is not RAG.",
+ "primary": "ocr",
+ "problem": "Images and PDFs embedded in notes are not searchable or editable text, and OCR tools often rewrite the source note or require a cloud service.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "60a1917409edd0a4071d097100e2aa00b78cea60",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Image to Markdown was split out of vault-rag 0.2.0 on 2026-06-21",
+   "plugin": "vault-rag",
+   "type": "fork"
+  },
+  {
+   "evidence": "If the LLM Endpoint Manager plugin is installed, the endpoints (and their keys) come from it instead",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a new note can be passed to a Vault Crews crew, which files or processes it",
+   "plugin": "Vault Crews",
+   "type": "integrates"
+  },
+  {
+   "evidence": "image transcription hands the image's vault path to your Shortcut instead of an endpoint",
+   "plugin": "Apple Shortcut",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible vision server (e.g. LM Studio)",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key for hosted endpoints",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Transcribes images and PDFs embedded in a note into Markdown notes using a local or hosted vision LLM, streaming into a sidebar.",
+ "tags": [
+  "transcription",
+  "vision-models",
+  "local-llm",
+  "lm-studio",
+  "openai-compatible",
+  "offline"
+ ],
+ "textHash": "864fdc253aa26c6f329f465c213481bf6e25b019"
+}

@@ -1,0 +1,93 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Present a note as slides",
+  "Turn wikilinks into citations and slide references",
+  "Show speaker notes on the presenter's screen",
+  "Preview slides and flag overflow",
+  "Export slides to PDF"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Slides"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires desktop Obsidian 1.13+ and pandoc 3.6.4+; citations need a .bib file from Zotero/Better BibTeX; free and open source under EUPL-1.2.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted a talk written in the vault, with citations as links and thoughts beside them, to be presented without retyping it in another program.",
+ "primary": "publishing",
+ "problem": "Talks written in Obsidian have to be retyped in slide software, where wikilinks and citations lose meaning and reference lists are manual.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "c2d98f6587110ec7e35318ce20a23a34ce757537",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It reads a note the same way Take the Floor does, with the same code.",
+   "plugin": "Due Credit",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Paper Trail turns your Zotero library into a reading queue, with a note for each paper.",
+   "plugin": "Paper Trail",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Loose Ends makes new notes from note templates.",
+   "plugin": "Loose Ends",
+   "type": "integrates"
+  },
+  {
+   "evidence": "In the Open publishes a note as a post on your own website",
+   "plugin": "In the Open",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install pandoc, which makes the slides",
+   "plugin": "pandoc",
+   "type": "integrates"
+  },
+  {
+   "evidence": "export a .bib file from Zotero with Better BibTeX",
+   "plugin": "Zotero",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "pandoc 3.6.4 or later",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Zotero with Better BibTeX",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Slide presenter that turns a note into slides, converts links to citations, and keeps speaker notes on the presenter's screen.",
+ "tags": [
+  "slides",
+  "citations",
+  "pandoc",
+  "zotero",
+  "bibtex"
+ ],
+ "textHash": "767092980fa8f48d121684497cec2c12f50a50c9"
+}

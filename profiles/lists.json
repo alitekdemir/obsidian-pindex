@@ -1,0 +1,66 @@
+{
+ "also": [
+  "bases",
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Write folder, tag and property lists into notes as Markdown links",
+  "Keep lists updated when notes are added, renamed or removed",
+  "Write out Bases views as tables or lists of links",
+  "Sort listed notes by a property",
+  "Warn about base filters it cannot read"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an interactive checklist or task list tool; it writes static Markdown links into notes.",
+ "extras": "Part of Raindown and disables itself when Raindown is enabled. Base filters it cannot parse produce a warning naming the filter, and formula columns are left out.",
+ "intent": "improve",
+ "intentEvidence": "They work together: Live Lists writes out the bases you already have.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "So AI agents, git and other Markdown apps read index notes and maps of content as real links rather than a query they cannot run.",
+ "primary": "data",
+ "problem": "Bases and Dataview results exist only inside Obsidian, so agents, git and other Markdown apps see a query instead of the notes it found.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "a6363bba608b17feb91271e7701affea1b278322",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "They work together: Live Lists writes out the bases you already have.",
+   "plugin": "Bases",
+   "type": "extends"
+  },
+  {
+   "evidence": "Raindown does everything Live Lists does and more, so Live Lists turns itself off when Raindown's enabled.",
+   "plugin": "Raindown",
+   "type": "alternative"
+  },
+  {
+   "evidence": "A Bases view or Dataview query shows its results in Obsidian. Everywhere else it's a code block",
+   "plugin": "Dataview",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Writes lists of notes from a folder, tag, property or Bases view into a note as plain Markdown links and keeps them current.",
+ "tags": [
+  "moc",
+  "ai-agents",
+  "github",
+  "claude-code",
+  "cursor"
+ ],
+ "textHash": "e1f348131d314f19fafedc3ac6ba69f02d2cac11"
+}

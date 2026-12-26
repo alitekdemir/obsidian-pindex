@@ -1,0 +1,85 @@
+{
+ "also": [
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Run multi-step LLM crews on vault notes",
+  "Validate model output against schemas and collected source material",
+  "Snapshot notes before writes and undo runs",
+  "Install example crews and log every run",
+  "Schedule recurring crew runs and expose a plugin API"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a team collaboration or note-sharing tool; it runs local LLM agent pipelines that edit vault notes.",
+ "extras": "Desktop only; requires a local LLM server with CORS enabled for streaming. API keys are kept in Obsidian's secret storage, secrets in notes are masked before reaching a model, and no telemetry is sent. Ships six example crews and a German/English UI.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Local models are treated as weak, unreliable executors, so the orchestrator decides flow, paths and writes while the model only produces content.",
+ "primary": "ai",
+ "problem": "Local LLMs are unreliable and cannot be trusted to edit vault notes directly, and there is no safe way to run autonomous agents on a vault.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "1d8cdeff01e353ad5e8d7e7dca4bc3c1bf3127a2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A local LLM server: LM Studio (default port 1234) or Ollama (default port 11434)",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A local LLM server: LM Studio (default port 1234) or Ollama (default port 11434)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If the LLM Endpoint Manager plugin is installed, the endpoint (and its API key and model) comes from there",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Task triage (reviews backlog TaskNotes, proposes metadata corrections on soft fields only)",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "LM Studio or Ollama",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Hosted OpenAI-compatible provider key",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Orchestrator-led pipeline that runs local LLM agent teams on a vault, with schema-validated writes and snapshot undo.",
+ "tags": [
+  "llm",
+  "local-llm",
+  "lm-studio",
+  "ollama",
+  "ai-agents",
+  "undo"
+ ],
+ "textHash": "74b7b8d11620690c231db87b431591d717bac991"
+}

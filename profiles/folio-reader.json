@@ -1,0 +1,89 @@
+{
+ "also": [
+  "integrations",
+  "links"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read reflowable EPUB books",
+  "Save highlighted passages as Markdown excerpts",
+  "Link back to exact text selections",
+  "Translate English–Chinese passages",
+  "Send flashcards to Anki via AnkiConnect"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Interface is in Simplified Chinese. Requires Obsidian desktop 1.8.7 or later. Supports DRM-free reflowable EPUB 2 and EPUB 3 only; scanned pages, DRM and fixed-layout content are unsupported.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "Obsidian has no built-in way to read reflowable EPUB books and save highlighted passages with clickable return links to the exact text.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "554062fba26488196de00291e82a9a35ba54f7d4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Anki data goes directly to local AnkiConnect.",
+   "plugin": "Anki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Each confirmed write verifies your membership online at /membership/status using the access token only.",
+   "plugin": "Books-Club",
+   "type": "integrates"
+  },
+  {
+   "evidence": "They go directly to the selected DeepSeek, Alibaba Cloud Qwen or custom HTTPS endpoint.",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Anki",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Books-Club",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "DeepSeek, Alibaba Cloud Qwen or custom HTTPS endpoint",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Books-Club VIP or SVIP",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "EPUB reader that saves highlighted passages as Markdown excerpts with backlinks and sends them to Anki.",
+ "tags": [
+  "anki",
+  "ebooks",
+  "backlinks",
+  "translation",
+  "chinese",
+  "english",
+  "local-first"
+ ],
+ "textHash": "be16ab16a3fb20cbbb94cd802db792a67242f047"
+}

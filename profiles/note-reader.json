@@ -1,0 +1,67 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read notes aloud using online Azure or local Web Speech API voices",
+  "Highlight spoken words in real time in Edit and Reading views",
+  "Control playback with play/pause, rewind, media keys, and jump-to-line",
+  "Filter frontmatter, code blocks, tables, tags, links, and emojis before reading",
+  "Generate MP3 audio files for notes and folders"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Community-store approval is pending; the README recommends manual installation if the plugin is not found in Browse. Local Web Speech API may be unavailable on some platforms, including some Android devices. Developer support links appear at the bottom of the plugin settings.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian has no built-in text-to-speech, so users who want to listen to notes or clipped articles while following highlighted words have no reader with playback controls.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "02bac7e72acc13d97d1594aeba56b93146e56cce",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Transform your notes (or articles via Obsidian Web Clipper) into an immersive audio experience",
+   "plugin": "Obsidian Web Clipper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "When Note Navigator is loaded, starts with the active Markdown note and continues in the Navigator sort order",
+   "plugin": "Note Navigator",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Provider: Choose Online (Azure Cognitive Services) or Local (browser's Web Speech API).",
+   "plugin": "Azure Cognitive Services",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Note Navigator",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Text-to-speech reader that reads notes aloud with word highlighting, progress tracking, and online or on-device voices.",
+ "tags": [
+  "text-to-speech",
+  "highlights",
+  "accessibility",
+  "web-clipper",
+  "reading-progress"
+ ],
+ "textHash": "caaa759019b6e0bc6ba6b4e8fb1390c6be9e2119"
+}

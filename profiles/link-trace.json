@@ -1,0 +1,95 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish notes as short links with attachments and up to 50 sub-pages",
+  "Record visits, device type, province, active time and reading progress per link",
+  "Show share stats: daily views, estimated visitors and agent visits over 7-30 days",
+  "Export notes as ZIP archives with linked notes at a chosen depth",
+  "Re-publish to the same address or stop sharing from the share panel"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a link checker or link-graph tracer; it publishes notes as short links and tracks who opened them.",
+ "extras": "Desktop only; Obsidian 1.13.0+. Warnings: keep data.json private because it holds cloud credentials, tell link recipients that pages record visits, and check pictures, embeds and query results for private information before sharing. MIT license; 简体中文 supported.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Obsidian can't tell you whether anyone opened a note you shared, or how far they read it.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "d8bf33136ff08aefc7eafb0ff961caf65d240ba4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Under Settings → Link Trace → Publish route, choose Aliyun OSS or Tencent COS.",
+   "plugin": "Aliyun OSS",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For COS, authorize CLS delivery in the Tencent Cloud console first.",
+   "plugin": "Tencent COS",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "GoatCounter",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Enable Dataview to export static query results.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Link Trace supports Image Cluster galleries and Bases tables and cards.",
+   "plugin": "Image Cluster",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Aliyun OSS or Tencent COS bucket",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OSS/COS cloud credentials",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "private log bucket for agent visits",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Publisher that shares notes as short web links and records visits, reading progress and agent traffic.",
+ "tags": [
+  "share-links",
+  "self-hosted",
+  "reading-progress"
+ ],
+ "textHash": "3684f1636275525b99fb0c6f1b30fb38a8a5d015"
+}

@@ -1,0 +1,93 @@
+{
+ "also": [
+  "navigation",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Control Dnarts theme palettes, typography, Hebrew fonts, and layout from the status bar and settings",
+  "Pinch to focus any pane full screen and two-finger swipe between panes",
+  "Dim text and media brightness 30–100% separately for light and dark modes",
+  "Attach files and quoted passages to Agent Client chat drafts",
+  "Toggle focus mode, reset brightness, and cycle palettes from the command palette"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Themes and CSS snippets"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Despite the name it is not only theme settings: it also adds trackpad Focus Mode gestures and Agent Client attachment controls.",
+ "extras": "Warns that the Agent Client integration uses internal APIs tested with Agent Client 0.13.3 and Vault HTML Browser 1.10.2; updating those plugins may affect compatibility, and embedded and floating chats are out of scope.",
+ "intent": "alternative",
+ "intentEvidence": "Full Dnarts Theme Settings (no Style Settings required)",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "theming",
+ "problem": "Obsidian has no trackpad gestures for full-screen pane focus or swiping between panes, and Dnarts theme settings normally need the Style Settings plugin.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "067b51e8bc01ce6e0fe1d026718c50f46ff38c7d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "plus compact status bar controls for the Dnarts Theme",
+   "plugin": "Dnarts Theme",
+   "type": "extends"
+  },
+  {
+   "evidence": "Works inside HTML viewer (<webview>) tabs via Vault HTML Browser (dnarts:pinch & dnarts:hswipe preload bridge)",
+   "plugin": "Vault HTML Browser",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It is on by default and requires Agent Client",
+   "plugin": "Agent Client",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Disable the earlier standalone Agent Client Documents plugin to use the built-in controls",
+   "plugin": "Agent Client Documents plugin",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Full Dnarts Theme Settings (no Style Settings required)",
+   "plugin": "Style Settings",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dnarts Theme",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Agent Client",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Vault HTML Browser",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Status bar and settings controller for the Dnarts theme: trackpad pinch/swipe Focus Mode, brightness slider, palettes, Hebrew fonts, and Agent Client attachments.",
+ "tags": [
+  "hebrew",
+  "typography",
+  "color-palette",
+  "focus-mode",
+  "touch",
+  "ai-agents"
+ ],
+ "textHash": "3dd03890665da90e437cf4df8a238ba81d8e6fc4"
+}

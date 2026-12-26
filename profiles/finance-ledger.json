@@ -1,0 +1,57 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render filterable transaction table from an hledger journal",
+  "Show balance, category and finance dashboards",
+  "Triage :tbc: transactions and assign accounts",
+  "Manage categorizer rules with snapshots and restore",
+  "Import bank CSVs and rebuild the journal"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Built-in CSV import replaces a companion Python importer; mobile support is implemented but not yet verified on a physical device; full documentation lives in the docs/ folder.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "finance",
+ "problem": "Obsidian has no built-in way to view, categorize or triage hledger journal transactions produced from bank CSV files.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "6f188db3f77fc45e925c37ab80512654206679b6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "renders hledger journals as filterable tables",
+   "plugin": "hledger",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "hledger journal files (journal.ledger)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Renders hledger journals as filterable transaction tables with balance and category dashboards, TBC triage and categorizer rules.",
+ "tags": [
+  "budgeting",
+  "dashboard",
+  "cli"
+ ],
+ "textHash": "6091270f60182cfe2a04897a4b293da22b8d54fd"
+}

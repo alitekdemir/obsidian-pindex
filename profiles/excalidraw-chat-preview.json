@@ -1,0 +1,83 @@
+{
+ "also": [
+  "ai",
+  "drawing"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Copy drawing as image to clipboard",
+  "Copy Markdown link to drawing",
+  "Show drawing preview in AI chat",
+  "Render drawing as PNG, SVG or HTML"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; the package also includes an agent skill, an exprev script, and a macOS link helper beyond the Obsidian plugin.",
+ "intent": "improve",
+ "intentEvidence": "Needs the Excalidraw plugin.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "When an agent creates or edits an Excalidraw drawing, the user receives only a file path or shell command instead of a preview in the AI chat.",
+ "profiledAt": "2026-12-12",
+ "provider": "Meta",
+ "readmeHash": "c0f270e1f596338c17c0d35b99b79f8a53bd3cb6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Needs the Excalidraw plugin.",
+   "plugin": "Excalidraw plugin",
+   "type": "extends"
+  },
+  {
+   "evidence": "Paste it into Claude, ChatGPT, Codex or anything else.",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Paste it into Claude, ChatGPT, Codex or anything else.",
+   "plugin": "ChatGPT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "An agent skill (skills/excalidraw-chat-preview/SKILL.md) that tells Claude Code and Codex when and how to use it.",
+   "plugin": "Codex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Excalidraw plugin",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Obsidian CLI",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Obsidian plugin and agent skill that copy Excalidraw drawings as images or links for AI chats and show previews in chat.",
+ "tags": [
+  "excalidraw",
+  "ai-chat",
+  "claude",
+  "codex",
+  "agent-skills",
+  "clipboard",
+  "obsidian-uri"
+ ],
+ "textHash": "bf65d0af5590558423e98fa3be6f48d2a5552fb8"
+}

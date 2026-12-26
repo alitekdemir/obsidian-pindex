@@ -1,0 +1,70 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files bidirectionally with a Synology NAS",
+  "Route transfers over LAN or the QuickConnect relay",
+  "Compute three-way diffs against a stored baseline index",
+  "Create conflict copies and run one-click recovery",
+  "Schedule sync on startup or at fixed intervals"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not Intel QuickSync video acceleration; it synchronizes vault files with a Synology NAS.",
+ "extras": "Bilingual English/Chinese README. Credentials and sessions are stored in the plugin's local data.json; sync skips the vault config folder and .git directories.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Syncing a vault to a Synology NAS otherwise requires WebDAV, Docker or a background service on the NAS, and Obsidian has no built-in way to do it.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "74e2b94208f50cc8d45f4e446755ac02c3464e33",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "100% utilizes native Synology DSM File Station Web API",
+   "plugin": "Synology DSM File Station Web API",
+   "type": "integrates"
+  },
+  {
+   "evidence": "routes through Synology's official secure HTTPS relay tunnel",
+   "plugin": "Synology QuickConnect",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Synology NAS running DSM",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Synology DSM user account with read/write access",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Three-way sync plugin that mirrors an Obsidian vault to a Synology NAS over a local network or QuickConnect relay.",
+ "tags": [
+  "nas",
+  "two-way-sync",
+  "conflict-resolution",
+  "self-hosted"
+ ],
+ "textHash": "309cf66efbcce657ea4765bd5f1417780e21739f"
+}

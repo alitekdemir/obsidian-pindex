@@ -1,0 +1,62 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync all books' highlights into notes in a folder",
+  "Sync a single book picked from a fuzzy list",
+  "Append one book's highlights to the active note",
+  "Match existing notes by readest-hash frontmatter",
+  "Copy book covers into the vault"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a highlighting tool; it only imports annotations already made in Readest.",
+ "extras": "Desktop Obsidian 1.13 or later only; reads the Readest folder read-only through Node's fs module and makes no network requests. Highlights made on other devices arrive only after the book has been opened once in Readest on the same computer. Not affiliated with Readest.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Readest keeps its annotations in local JSON files outside the vault, so they cannot be searched or linked with the rest of your notes.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "c377a6e301015e3a97f0975445c8b3c7648fd4eb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin reads those files and renders your highlights into your Obsidian vault",
+   "plugin": "Readest",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Readest",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Readest Cloud",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Imports Readest book highlights into one note per book, matching existing notes by a frontmatter hash field.",
+ "tags": [
+  "ebooks",
+  "highlights",
+  "annotations"
+ ],
+ "textHash": "9207cc980ab128853b14ddf526f7bffec13c7e78"
+}

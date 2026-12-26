@@ -1,0 +1,61 @@
+{
+ "also": [
+  "finance"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import Adakti JSON exports",
+  "Build a trading dashboard from journal data",
+  "Create one note per trading day",
+  "Store trades as plain text and searchable properties",
+  "Preserve user text outside import markers"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Works offline with local Adakti JSON exports; no network use.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Traders using Adakti must manually recreate their journal data in Obsidian because there is no native import for Adakti exports.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "0085a2aa4632936c1a0d7a3056611cf7fbb95c48",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "In Adakti, open Settings, then AI connectors, and download the export for your AI.",
+   "plugin": "Adakti",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Adakti",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Trading journal importer that pulls Adakti exports into Obsidian as daily notes and a dashboard.",
+ "tags": [
+  "dashboard",
+  "daily-notes",
+  "journaling",
+  "local-first"
+ ],
+ "textHash": "35008029e11006176dd8df4fb8356b29230419bb"
+}

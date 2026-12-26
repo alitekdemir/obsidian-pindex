@@ -1,0 +1,64 @@
+{
+ "also": [
+  "integrations",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read the open note aloud with Cartesia voices",
+  "Save a note as an MP3 without playing it",
+  "Resume interrupted generation by reusing finished parts",
+  "Browse and filter Cartesia voices by language or accent",
+  "Strip images, HTML, code blocks and frontmatter before synthesis"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an audio file manager or recorder; it converts note text to speech and stores the resulting MP3.",
+ "extras": "Free tier of 20,000 Cartesia credits per month, Pro plan $5/month for 100,000; the API key is stored per vault, per device in local storage rather than synced settings; MP3 is the only output format; iOS generation splits text into smaller parts and needs Obsidian kept open.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian has no built-in way to listen to a note read aloud or to keep an audio copy of it for offline listening.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "e30aa0c6a263509c9ed5b989f458bb41136f3558",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Generating audio requires your own Cartesia account and API key.",
+   "plugin": "Cartesia",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Cartesia",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Cartesia API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Text-to-speech plugin that reads the open note aloud through Cartesia and saves it as an MP3 for offline listening.",
+ "tags": [
+  "text-to-speech",
+  "offline",
+  "api-key",
+  "ios"
+ ],
+ "textHash": "d6ef8fce3ba1fcf5ba16a3672e48bafc499f5f86"
+}

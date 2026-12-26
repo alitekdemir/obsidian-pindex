@@ -1,0 +1,90 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Write journal entries inside Obsidian",
+  "Generate multi-perspective AI analyses from each journal entry across 262 frames",
+  "Continue live AI chat from an analysis perspective and save chats back into analysis notes",
+  "Turn analysis suggestions into editable goals with milestone notes and consolidation",
+  "Sync goals and milestones into Full Calendar and generate songs with optional ACE-Step vocals"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Despite the name, it does not measure or manage deletions; it is an AI journaling and multi-perspective analysis plugin.",
+ "extras": "README stresses it is not a medical device, diagnosis, or substitute for therapy or crisis support; the OpenAI API key is stored locally in plugin data unencrypted and AI context is sent to the chosen provider. AGPL-3.0 licensed, with possible MIT relicensing of future versions.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The author wondered what it would be like if theories of self and subjectivity could work as therapy, and built a form of theoretical therapy for anyone who wants to think with more than one framework at once.",
+ "primary": "ai",
+ "problem": "Obsidian journaling treats entries as mood tracking or productivity data, with no way to read them through philosophy, psychoanalysis, social theory, religion, and other traditions at once.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ec032bafbbd7bb20fc1a1989e5050f38e21ab36d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "optionally sync goals and milestones into the Full Calendar plugin",
+   "plugin": "Full Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI mode sends context to OpenAI.",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Local Ollama mode sends context only to the configured local endpoint",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If the optional ACE-Step vocal engine is selected, the generated song brief and lyrics are sent to its configured endpoint",
+   "plugin": "ACE-Step 1.5",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "ACE-Step 1.5",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Full Calendar",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "AI journaling plugin for deep self-discovery that analyzes entries through 262 philosophical frames, with reflective chat, goals, milestones, and optional sung songs.",
+ "tags": [
+  "openai",
+  "ollama",
+  "journaling",
+  "ai-chat"
+ ],
+ "textHash": "c52ca97930fae314ccc408c2b2bd94ec289e8d1a"
+}

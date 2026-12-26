@@ -1,0 +1,60 @@
+{
+ "also": [
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Load neighboring notes as you scroll",
+  "Edit notes in the normal editor",
+  "Search across notes in the page",
+  "Combine notes into one note",
+  "Follow file explorer sort order"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Search",
+   "Task lists",
+   "Backlinks",
+   "Outline",
+   "Bookmarks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Relies on Obsidian internal APIs for explorer sort order and how notes open; an Obsidian update could break these features.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Obsidian opens one note at a time, so reading a sequence of related notes requires switching between tabs instead of scrolling through them continuously.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "2b0ed062db7e2e84430606a28dc82ac3bfc003ed",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "offer to restore them from Obsidian's File recovery core plugin.",
+   "plugin": "File recovery",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Continuous reader that loads neighboring notes as you scroll in file explorer order and lets you click any note to edit it in place.",
+ "tags": [
+  "daily-notes",
+  "meeting-notes",
+  "file-explorer",
+  "local-first",
+  "privacy"
+ ],
+ "textHash": "4c018dae884fc323b26247fd8ffb289c250bf193"
+}

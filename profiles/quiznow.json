@@ -1,0 +1,75 @@
+{
+ "also": [
+  "review"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate exam questions from the current note",
+  "Take exams with configurable question count, types, and source",
+  "Review wrong answers with SM-2 spaced repetition",
+  "Track weak spots with one-click explanation generation",
+  "Back up and restore bank, papers, and settings to a single JSON file"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Older versions stored data under .obsidian/quiznow/; on first launch after upgrade everything migrates into the vault-root QuizNow/ folder, which uninstalling does not delete. AI features send the current note's content to your configured endpoint only when you explicitly click generate.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "flashcards",
+ "problem": "Obsidian has no built-in way to turn notes into exam questions and then review wrong answers with spaced repetition.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "9f376f00380d175a8317e01166938f9b2c4c0620",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Fill in an OpenAI-compatible endpoint in Settings → Community plugins → QuizNow → AI Generation (OpenAI, DeepSeek, Qwen, local Ollama, etc.)",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Fill in an OpenAI-compatible endpoint in Settings → Community plugins → QuizNow → AI Generation (OpenAI, DeepSeek, Qwen, local Ollama, etc.)",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Fill in an OpenAI-compatible endpoint in Settings → Community plugins → QuizNow → AI Generation (OpenAI, DeepSeek, Qwen, local Ollama, etc.)",
+   "plugin": "Qwen",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Fill in an OpenAI-compatible endpoint in Settings → Community plugins → QuizNow → AI Generation (OpenAI, DeepSeek, Qwen, local Ollama, etc.)",
+   "plugin": "local Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Exam and review plugin that generates exam questions from notes, quizzes you, and schedules wrong answers with SM-2 spaced repetition.",
+ "tags": [
+  "exam-prep",
+  "quizzes",
+  "spaced-repetition",
+  "sm-2",
+  "multilingual",
+  "openai-compatible"
+ ],
+ "textHash": "50cd0ef68b24acedf93aba8db3525b48f3d7b8d2"
+}

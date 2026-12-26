@@ -1,0 +1,84 @@
+{
+ "also": [
+  "search",
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Full-text search across agent prompts, replies, commands and edited files",
+  "Show live cards for running sessions with reply, approve, deny and stop controls",
+  "Resume a past session in Claude Code, Codex, OpenCode or Antigravity",
+  "Report tokens, active time, cache hits and estimated cost by agent and model",
+  "Run agents in terminal tabs that survive restarts, with colour groups and Agent Mail"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a note or knowledge-graph tool; it indexes and controls external AI coding agent sessions from inside Obsidian.",
+ "extras": "macOS 12+ and Obsidian 1.14.0+ only; runs a local server on 127.0.0.1:8787 shared by all vaults, which must run the same plugin version. No Atlas account or telemetry, MIT licence. Optional AI features send excerpts to Anthropic, OpenAI or the OpenCode model provider on the user's own plan after a preview; optional integrations edit Claude Code and Codex config files with backups. Antigravity lacks Agent Mail, AI jobs and cost estimates.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Agent sessions live in separate tools' local data, so finding a past session or watching and replying to a running one means leaving Obsidian.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "f10c1f27a8f976aaf03966f68472b2d6c9adb867",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Watch running Claude Code, Codex and OpenCode agents on live cards",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Resume with… to continue in Claude Code, Codex, OpenCode or Antigravity.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenCode needs exactly 2.3.2 for importing a conversation from another agent",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Antigravity (agy) supports search, agent settings, new tabs and Resume.",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "At least one agent: Claude Code, Codex, OpenCode 2 or Antigravity",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "python3 3.8+ with SQLite FTS5",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Searches, monitors and resumes Claude Code, Codex, OpenCode and Antigravity sessions, with live cards, usage stats and persistent agent terminal tabs.",
+ "tags": [
+  "claude-code",
+  "codex",
+  "ai-agents",
+  "antigravity",
+  "token-usage",
+  "terminal",
+  "macos"
+ ],
+ "textHash": "511a9a42a06d76e85faa191be261b0ca3ad5d62f"
+}

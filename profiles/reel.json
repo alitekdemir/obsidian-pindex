@@ -1,0 +1,141 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Log films and series as frontmatter notes with TMDB metadata",
+  "Browse a poster-grid library with filters, sorting and search",
+  "Rate titles, episodes and rewatches, with undo",
+  "Compute Up Next, diary and stats from frontmatter offline",
+  "Publish reviews to Trakt or Mastodon"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Warns that content flags under-report (no flags means nothing was tagged, not nothing is there; certification is the filter to lean on) and that undo snapshots overwrite concurrent edits to the same note; API keys encrypted at rest by default, threat model in SECURITY.md.",
+ "intent": "alternative",
+ "intentEvidence": "the whole reason to do this in Obsidian rather than in Letterboxd",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "So a viewing isn't a row in someone else's database but a note you can link to, write in, and back up — the reason to do this in Obsidian rather than Letterboxd.",
+ "primary": "video",
+ "problem": "Film and series viewing data lives in outside databases like Letterboxd instead of notes you can link to, write in and back up, and in-vault trackers built on Dataview feel sluggish on mobile.",
+ "profiledAt": "2026-12-25",
+ "provider": "PrimeIntellect",
+ "readmeHash": "e0b3ddd957b58bb8f800cd3449b6611a60a9c252",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the whole reason to do this in Obsidian rather than in Letterboxd",
+   "plugin": "Letterboxd",
+   "type": "alternative"
+  },
+  {
+   "evidence": "The index replaces Dataview.",
+   "plugin": "Dataview",
+   "type": "replaces"
+  },
+  {
+   "evidence": "This product uses the TMDB API but is not endorsed or certified by TMDB.",
+   "plugin": "TMDB",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the button beside it sends it to Trakt or Mastodon",
+   "plugin": "Trakt",
+   "type": "integrates"
+  },
+  {
+   "evidence": "sends it to Trakt or Mastodon — one review, one tap",
+   "plugin": "Mastodon",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "OMDb",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "DoesTheDogDie",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Needs an OpenRouter key and is off until you add one.",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A film you watch in ObsiTube shows in its diary, with your quotes.",
+   "plugin": "ObsiTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With the Clips plugin on, its Find and cite command searches your film quotes",
+   "plugin": "Clips",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Spaced Writing picks a film you watched and asks a question about it.",
+   "plugin": "Spaced Writing",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "TMDB API key",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "OMDb API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "DoesTheDogDie",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenRouter API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Trakt",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Trakt application you register yourself",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Mastodon",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Film and series tracker that logs titles as frontmatter notes with TMDB metadata, posters, ratings, rewatches and offline stats, built mobile-first.",
+ "tags": [
+  "tmdb",
+  "movies",
+  "offline",
+  "openrouter"
+ ],
+ "textHash": "a0e9dc63eec9b07f384e3a51c7eb973b62202ac6"
+}

@@ -1,0 +1,60 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Load map styles, glyphs, sprites, and tiles",
+  "Resolve POI search terms to place suggestions and coordinates",
+  "Read elevation for a coordinate",
+  "Load terrain DEM tiles for 3D relief"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a stand-alone map plugin; it must be installed alongside Places.",
+ "extras": "Usage examples are in the Places sandbox, not this README.",
+ "intent": "improve",
+ "intentEvidence": "Map provider for Places using MapTiler, with vector maps, POI search, elevation replacement, and 3D terrain.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Without a MapTiler provider, Places cannot render MapTiler vector maps, POI search, elevation, or 3D terrain.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "f31be3c0d75e91ab30c011b81c685073a10512a6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is not a stand-alone plugin, to use, install along side Places.",
+   "plugin": "Places",
+   "type": "extends"
+  },
+  {
+   "evidence": "Map provider for Places using MapTiler, with vector maps, POI search, elevation replacement, and 3D terrain.",
+   "plugin": "MapTiler",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Places",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Map provider for Places using MapTiler, with vector maps, POI search, elevation replacement, and 3D terrain.",
+ "tags": [
+  "maps",
+  "3d"
+ ],
+ "textHash": "8d8b8cfa76982931f840a9d1d64dc8fca0f000a3"
+}

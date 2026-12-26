@@ -1,0 +1,67 @@
+{
+ "also": [
+  "automation",
+  "dates"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Fill location placeholders in note text",
+  "Resolve the current place from coordinates, overrides, desktop rules, or IP",
+  "Convert coordinates to city and country names offline",
+  "Map monitors and DNS suffixes to cities",
+  "Insert a template and set location properties"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Bundled GeoNames snapshot (CC BY 4.0) and Natural Earth map units; place rules are saved per vault and checked locally on desktop, with Linux using NetworkManager for DNS and X11 for monitors. IP-based location is opt-in.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "templating",
+ "problem": "Obsidian has no way to record where a note was written, so daily notes and journal entries carry no location context.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "d1457f05b9cb1c77039021a777c52ee59b64bd4e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Coordinates in the note (for example, added on mobile through Obsidian Maps)",
+   "plugin": "Obsidian Maps",
+   "type": "integrates"
+  },
+  {
+   "evidence": "An estimate from your public IP address, if you enable GeoJS",
+   "plugin": "GeoJS",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GeoJS",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Fills location placeholders in notes with a city and country name taken from note coordinates, a device override, desktop rules, or IP geolocation.",
+ "tags": [
+  "maps",
+  "daily-notes",
+  "placeholders",
+  "offline",
+  "journaling"
+ ],
+ "textHash": "1558b358e13de07abb2dfb8f9dde483fd34b403f"
+}

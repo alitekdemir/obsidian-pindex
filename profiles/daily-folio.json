@@ -1,0 +1,92 @@
+{
+ "also": [
+  "editing",
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse daily notes in a continuous journal",
+  "Skim month, collage, and historical entries",
+  "Edit sections inline and create notes on save",
+  "Manage recent tasks and due dates",
+  "Sync vault files through optional GitHub sync"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates",
+   "Task lists",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Controls are currently in Chinese. Optional GitHub sync and live weather are off by default. Drafts and preferences stay on the device, and the plugin sends no telemetry.",
+ "intent": "improve",
+ "intentEvidence": "Daily Folio gives your Obsidian daily notes a continuous reading view.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Daily notes are separate files, making it hard to read a journal continuously, revisit past years, or write where you read.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "63bba39da7cee0b0f860801d6d1e01357a4c1e91",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "When the Tasks plugin is enabled, 用 Tasks 新建 opens its own editor with its configured settings",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Fields can be saved in Tasks Emoji or Dataview format.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Open-Meteo receives search terms and the selected city’s coordinates.",
+   "plugin": "Open-Meteo",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Enable Settings → Daily Folio → 启用 GitHub 同步 and select 开始配置 on each device.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Open-Meteo",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Continuous journal view for Obsidian daily notes with month, collage, history, inline editing, tasks, weather, and optional GitHub sync.",
+ "tags": [
+  "daily-notes",
+  "journaling",
+  "tasks-plugin",
+  "dataview",
+  "templater",
+  "github",
+  "weather"
+ ],
+ "textHash": "f9401620906a8c8229991c614d7e93dffa312b28"
+}

@@ -1,0 +1,116 @@
+{
+ "also": [
+  "editing",
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Answer questions grounded in vault notes with citations",
+  "Propose note edits as diffs with approval and checkpoints",
+  "Compute counts, totals, medians and date differences over notes",
+  "Build checked Plotly charts from CSV files and note tables",
+  "Run reusable skills, workflows and MCP or companion-plugin tools"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Daily notes",
+   "Templates",
+   "Bookmarks",
+   "Canvas",
+   "Note composer",
+   "Search",
+   "Graph view",
+   "Backlinks",
+   "Outline",
+   "Word count",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; interface and agent follow the app language (Korean or English). Downloads a database runtime from unpkg.com and a tokenizer table from tiktoken.pages.dev on demand unless the offline pack is used. ChatGPT plan sign-in is an OpenAI preview and may not be available in every region or workspace. Developed and tested mostly with open-weight tool-calling models. Includes model-free utilities (folder check, task collection, note comparison, article outline).",
+ "intent": "alternative",
+ "intentEvidence": "Verbex began as a fork of Smart Composer (MIT, Heesu Suh)",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Asking an AI about a vault usually means copying notes out and pasting edits back, with no grounding, review or undo.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "82059988e0bcdb373417b05c1c02093bcad3705c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Verbex began as a fork of Smart Composer (MIT, Heesu Suh)",
+   "plugin": "Smart Composer",
+   "type": "fork"
+  },
+  {
+   "evidence": "Verbex works with them in two directions.",
+   "plugin": "Obsidian Connectors",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Companion plugins expose their tools to the agent after you approve them",
+   "plugin": "Chart Hands",
+   "type": "integrates"
+  },
+  {
+   "evidence": "HWP Hands exposes only reading tools by default",
+   "plugin": "HWP Hands",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Companion plugins expose their tools to the agent after you approve them",
+   "plugin": "KorDoc Transform",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Companion plugins expose their tools to the agent after you approve them",
+   "plugin": "HWPX Exporter",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Model provider API key (OpenAI, Anthropic, Google Gemini, OpenRouter or an OpenAI-compatible endpoint)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "ChatGPT plan account (alternative to an API key, chat models only)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio local server",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Companion plugins (Chart Hands, KorDoc Transform, HWP Hands, HWPX Exporter)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "AI agent that chats over your vault, answers with cited notes, and applies file edits only after diff approval, with restore checkpoints.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "llm",
+  "mcp",
+  "embeddings",
+  "semantic-search",
+  "byok",
+  "diff"
+ ],
+ "textHash": "0043af6f46b0236ceea0544aa91edbb625d882fa"
+}

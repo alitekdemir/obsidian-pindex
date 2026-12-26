@@ -1,0 +1,59 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import Kindle, Kobo, KOReader and Readwise highlight exports",
+  "Re-sync a source folder, adding only new highlights",
+  "Adopt existing notes from the Kindle Highlights plugin",
+  "Convert exports to Markdown notes in a browser",
+  "Keep user edits via hidden marker lines"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a highlight viewer or manager; it only imports highlight exports into Markdown book notes.",
+ "extras": "Kindle notebook PDF import is marked BETA and untested on real exports. A separate static web converter does the same conversion without Obsidian. The README states the plugin makes no network requests and has no telemetry or account.",
+ "intent": "alternative",
+ "intentEvidence": "If that no longer works for you, run Adopt notes from the Kindle plugin",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Highlight exports from e-readers and Readwise arrive in device-specific formats, and re-importing them risks overwriting notes the user has already edited.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "7974a416a1b4eb4032cb76320af91967e49717b1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If that no longer works for you, run Adopt notes from the Kindle plugin",
+   "plugin": "Kindle Highlights plugin (hadynz/obsidian-kindle-plugin)",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Export the CSV (see above) and import it, with the plugin or the web converter.",
+   "plugin": "Readwise",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Imports Kindle, Kobo, KOReader and Readwise highlight exports into Markdown book notes, re-syncing only new highlights.",
+ "tags": [
+  "kindle",
+  "kobo",
+  "readwise",
+  "highlights",
+  "offline",
+  "local-first"
+ ],
+ "textHash": "42062fc96f31743f8ae21190ebf02c10669eb0e2"
+}

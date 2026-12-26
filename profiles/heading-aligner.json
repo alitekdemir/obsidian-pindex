@@ -1,0 +1,70 @@
+{
+ "also": [
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Rename notes from their first H1 on five trigger modes",
+  "Preview vault-wide renames with a dry run",
+  "Undo up to 20 renames in a session",
+  "Lock notes and exclude folders or filename patterns",
+  "Move inline tags into frontmatter (experimental)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a heading-level or Markdown formatting tool; it only renames files to match the first H1.",
+ "extras": "The tag-to-frontmatter mover is off by default and can modify note content, so the README recommends enabling File Recovery and testing on a backup first. Renames use Obsidian's renameFile so backlinks follow; undo is session-only and restores the filename only. Free, MIT-licensed, no network requests or telemetry.",
+ "intent": "alternative",
+ "intentEvidence": "Running plugins that also touch it invites rename loops and lost edits.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Note filenames drift away from their titles, and two-way title/filename sync plugins cause rename loops and lost edits.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "6da8011237dab11f5ac7a2135bb473a531a9e148",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Two-way sync — will fight H1Aligner on every trigger",
+   "plugin": "Filename Heading Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Also renames files from titles; overlapping responsibility",
+   "plugin": "File Title Updater",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Renames files from content; overlapping responsibility",
+   "plugin": "Auto Filename",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Disable its filename rules, or don't use H1Aligner",
+   "plugin": "Linter",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Renames notes so the filename matches the first H1, with five trigger modes, locks, dry-run preview and session undo.",
+ "tags": [
+  "filenames",
+  "rename",
+  "headings",
+  "batch-processing",
+  "undo"
+ ],
+ "textHash": "50eab9a97b8b20d5007de1867411a6da085773d2"
+}

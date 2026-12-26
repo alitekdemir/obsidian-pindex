@@ -1,0 +1,60 @@
+{
+ "also": [
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open prefixed WikiLinks in another vault",
+  "Map short prefixes to vault names in settings",
+  "Mark cross-vault links with a ↗ indicator",
+  "Resolve prefixed links in note properties",
+  "Forward file names, headings and block references via obsidian://open URLs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Outgoing links",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Wraps the internal workspace.openLinkText method, so an Obsidian update could break link opening; requires Obsidian 1.6.0+; tested only on Windows and Android; embeds, backlinks, graph view and link suggestions do not cover other vaults; makes no network requests.",
+ "intent": "improve",
+ "intentEvidence": "the plugin wraps the internal method workspace.openLinkText",
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Ordinary WikiLinks resolve only within one vault, so clicking a note name that lives elsewhere creates an empty note in the current vault.",
+ "profiledAt": "2026-12-22",
+ "provider": "Decart",
+ "readmeHash": "a14faf3fc655946f81f9ccc294cbdfa20fa02383",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "A second Obsidian vault, opened at least once on the same device",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Cross-Vault Links installed in the destination vault (only needed to link back)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Link handler that opens prefixed WikiLinks such as [[img:photo.jpg]] in another Obsidian vault.",
+ "tags": [
+  "wikilinks",
+  "multi-vault",
+  "obsidian-uri",
+  "block-references"
+ ],
+ "textHash": "ca899b4f86f1c25215b041f2ef89bbc117472045"
+}

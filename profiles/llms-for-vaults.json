@@ -1,0 +1,73 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with local Ollama or remote OpenAI-compatible models",
+  "Index vault notes into a vector store for semantic retrieval",
+  "Generate wiki pages from vault content",
+  "Let models search and read notes under approval policies",
+  "Connect external MCP and Obsidian subplugin tools"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a bundled model runner; it connects to Ollama or OpenAI-compatible providers and does not run models inside Obsidian.",
+ "extras": "Setup, storage, privacy and troubleshooting details live in separate linked guides; requires Obsidian desktop 1.11.4 or later; the optional SQLite backend runs a sqlite3 executable and loads a sqlite-vec extension from PATH or the plugin folder.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to ask language models about vault content or retrieve relevant notes semantically for chat context.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "b811f107a4233f6ffcc49e5a53b6b51003364656",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Chat with local Ollama models or remote OpenAI-compatible providers.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Use a built-in vector store or configure ChromaDB or SQLite.",
+   "plugin": "ChromaDB",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible provider",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Local-first plugin for chatting with local or hosted language models, semantic vault search with embeddings, and wiki page generation.",
+ "tags": [
+  "ollama",
+  "embeddings",
+  "semantic-search",
+  "rag",
+  "llm",
+  "mcp",
+  "local-first"
+ ],
+ "textHash": "310c467a9d3e28ecaeb373c8567460571e3737c5"
+}

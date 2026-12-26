@@ -1,0 +1,96 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Live-preview notes in 15 editorial styles and ink palettes",
+  "Push drafts to the WeChat Official Account Draft Box with a progress ledger",
+  "Copy formatted articles as rich text to the WeChat editor",
+  "Convert Obsidian syntax (wikilinks, callouts, images, highlights) for WeChat",
+  "Export Colophon proof slips as 2x PNG"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a WeChat messaging client; it publishes formatted articles to the WeChat Official Account Draft Box.",
+ "extras": "Desktop only, Obsidian 1.11.4+. Zero telemetry; secrets stored in Obsidian's secretStorage keychain. Same engine also ships as a DeepSeek Harness plugin, Antigravity MCP App, standalone CLI, and Chrome Extension; bug reports go to dsh-wechat-studio/issues.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Obsidian notes cannot go straight into the WeChat Official Account editor as polished articles; Markdown syntax, images, and styling need manual conversion before publishing.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "601918994aba78880d724f016badf8f5421573ee",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Auto-uploaded on copy with SHA-256 deduplication cache (note untouched)",
+   "plugin": "Cloudinary",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Transfer Feishu (if Cloudinary enabled)",
+   "plugin": "Feishu",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Push directly to your WeChat Official Account Draft Box",
+   "plugin": "WeChat Official Account",
+   "type": "integrates"
+  },
+  {
+   "evidence": "This plugin shares the exact layout & publishing engine with dsh-wechat-studio",
+   "plugin": "dsh-wechat-studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install BRAT → Add Beta plugin → enter lqshow/wechat-studio-obsidian",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "WeChat Official Account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "WeChat AppID & AppSecret",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Cloudinary API credentials",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Feishu",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Editorial publishing tool that turns Obsidian notes into WeChat Official Account articles with live preview, 15 styles, rich-text copy, and draft box push.",
+ "tags": [
+  "wechat",
+  "feishu",
+  "chinese",
+  "live-preview",
+  "clipboard",
+  "image-compression",
+  "secret-storage"
+ ],
+ "textHash": "68c0b539b25d3ebd153958efc9f5e6710e0994b1"
+}

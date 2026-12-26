@@ -1,0 +1,71 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Share all or part of a vault with multiple devices via Google Drive",
+  "Sync local changes to the group vault quickly, lazily on other devices",
+  "Resolve conflicts by merge, keep-newer, or keep-both",
+  "Propagate manual deletions to all devices",
+  "Exclude files and folders from sharing with glob-style rules"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "OAuth login depends on a maintainer-operated auth server (vault-share.bobhy.dev, a Cloudflare Worker); the README warns users they depend on these third parties for continued functioning. Share history is kept in IndexDB outside the vault, and the README recommends disabling core Sync to avoid a confusing status-bar icon. A TBD placeholder remains in the Settings section.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian vaults have no built-in way to stay in sync across multiple devices and users through Google Drive, with conflict handling and deletion propagation.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "c7a92904f3366ce806897525388acb7f2272f988",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin was inspired by obsidian-air-sync by Takehito Gondo (and Claude).",
+   "plugin": "obsidian-air-sync",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Share all or part of an Obsidian vault with multiple devices via Google Drive.",
+   "plugin": "Google Drive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "this plugin depends on an auth server (vault-share.bobhy.dev)",
+   "plugin": "vault-share.bobhy.dev",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Plugin that shares all or part of an Obsidian vault across devices and users through Google Drive.",
+ "tags": [
+  "google-drive",
+  "oauth",
+  "cloudflare",
+  "conflict-resolution",
+  "glob-patterns"
+ ],
+ "textHash": "0ad13690bb0a419e105b6750f8e3fde8943f2140"
+}

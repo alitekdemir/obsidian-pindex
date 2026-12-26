@@ -1,0 +1,101 @@
+{
+ "also": [
+  "backup",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Track word additions, sessions, streaks, goals and XP across days, weeks and months",
+  "Grow a clickable 3D orchard where each folder's tree scales with its tracked words",
+  "Back up selected notes to GitHub with health checks, restore timeline and note history",
+  "Run Pomodoro focus sessions with short and long breaks",
+  "Find duplicate, similar and unlinked notes and suggest links or archiving"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Word count",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free and MIT-licensed; requires Obsidian 1.11.4+; English and French interfaces; the orchard works offline while GitHub backup and the optional Ollama keyword feature are opt-in; weekly suggestions and guided cleanup are labelled preview features; data.json stores personal paths, session times and file hashes and should stay private.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Obsidian has no built-in view of how much and when you write, no goals or rewards to sustain a writing habit, and no selective GitHub backup for notes.",
+ "profiledAt": "2026-12-22",
+ "provider": "Decart",
+ "readmeHash": "7167b46fa62a8a345460f9764aa2209e1ae8aa9e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "back up selected notes to GitHub",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Desktop can use the installed GitHub CLI.",
+   "plugin": "GitHub CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "On desktop, the optional Ollama button lists models on localhost.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Keep the Rhythm supplies positive daily word changes, note paths, a word goal, week start",
+   "plugin": "Keep the Rhythm",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Calendar supplies a supported explicit week start and can convert words per dot to three heatmap thresholds",
+   "plugin": "Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub token (repository contents read/write)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "GitHub CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Writing tracker that grows a 3D orchard from your word counts, with goals, streaks, Pomodoro sessions, and selective GitHub backup of notes.",
+ "tags": [
+  "gamification",
+  "word-count",
+  "3d",
+  "github",
+  "pomodoro",
+  "heatmap",
+  "streaks",
+  "habit-tracking"
+ ],
+ "textHash": "9fc438d8ffe0cef93bc1b626641aeb5f24161cf7"
+}

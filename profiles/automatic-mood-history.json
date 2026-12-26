@@ -1,0 +1,72 @@
+{
+ "also": [
+  "data",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Analyze dated notes for mood signals",
+  "Chart mood, energy, connection, and intensity trends",
+  "Scan vault folders on demand or schedule",
+  "Export mood history to Markdown notes",
+  "Optionally send notes to cloud AI providers"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; manual installation by copying release files into .obsidian/plugins/. MIT license.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Users who keep dated journal notes in Obsidian have no built-in way to visualize mood trends across those notes over time.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "6ddf709093e515925f4696474e2f3b86ea5c8be5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The local analyzer uses Morning Pages Analytics 0.7.0 rules",
+   "plugin": "Morning Pages Analytics",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Groq | openai/gpt-oss-20b | GROQ_API_KEY",
+   "plugin": "Groq",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian Desktop",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Mood history dashboard that analyzes dated Obsidian notes locally and optionally via cloud AI to chart mood, energy, connection, and intensity over time.",
+ "tags": [
+  "mood-tracking",
+  "journaling",
+  "local-first",
+  "dashboard",
+  "groq",
+  "openai",
+  "offline"
+ ],
+ "textHash": "a459665538d4bb1022899fa4a856b87c8afbb550"
+}

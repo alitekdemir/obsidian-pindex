@@ -1,0 +1,67 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Edit Markdown notes together in the Obsidian desktop editor",
+  "Share a single note or a folder with collaborators",
+  "Invite collaborators via generated invitation links",
+  "Control access with shared access controls",
+  "Manage sharing from the folder context menu"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "The plugin interface is currently in Portuguese only; install manually from Releases and preserve data.json when updating. No client-side telemetry; plugin source is MIT while the hosted collaboration backend is maintained separately.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "collaboration",
+ "problem": "Obsidian keeps notes as local files with no built-in way to edit them together with others or control who can access shared folders.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "4090ffc448e4b8328c1dcc104d4f9ed18a849ca5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The service uses Vercel for the API",
+   "plugin": "Vercel",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Neon PostgreSQL to store shared Markdown content and collaboration metadata",
+   "plugin": "Neon PostgreSQL",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Resend for account-related emails",
+   "plugin": "Resend",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "collaboration service account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Collaborative Markdown editor that shares a note or folder with invited collaborators via invitation links and access controls.",
+ "tags": [
+  "share-links"
+ ],
+ "textHash": "deeb231d4ed84518d3c6f857cb41dc4d1616ffce"
+}

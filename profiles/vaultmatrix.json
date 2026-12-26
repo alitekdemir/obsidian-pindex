@@ -1,0 +1,73 @@
+{
+ "also": [
+  "bases",
+  "research"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Batch-extract a folder of PDFs into native Bases files and typed YAML notes",
+  "Verify verbatim quotes locally against each PDF's text layer with PDF.js",
+  "Generate clickable [[paper.pdf#page=N]] deep links per extracted field",
+  "Synthesize cross-paper consensus, contradictions, and coverage gaps",
+  "Skip unchanged PDFs via SHA-256 deduplication cache"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general vault-wide graph or matrix tool; it batch-extracts PDFs into paper matrices inside Bases.",
+ "extras": "Freemium: free trial of 10 PDFs, then paid Polar.sh tiers (Starter Pack $19 one-time, Pro $15/mo). New or changed PDFs (<=40 pages, <=20 MB) and the active schema JSON leave the device over HTTPS to the Google Cloud Run gateway, which forwards bytes in RAM to Google Vertex AI; SHA-256 dedup, size/page checks, and PDF.js quote verification stay local. Requires Obsidian 1.9.0+ for native Bases; install via BRAT before community directory approval.",
+ "intent": "improve",
+ "intentEvidence": "into native Obsidian Bases (.base + typed YAML notes), with local PDF.js verbatim-quote verification",
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "Manually extracting structured fields from a folder of research PDFs into Obsidian is slow, error-prone, and offers no way to check extracted quotes against the source.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "2eb6199d4a0c1ec77b5bf69f8b4920a14a9bcc92",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "compatible with Obsidian's built-in PDF viewer and PDF++",
+   "plugin": "PDF++",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Google Vertex AI (gemini-3.8-flash)",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Polar License Key",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "VaultMatrix cloud extraction gateway (Polar.sh)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Batch PDF extractor that turns a folder of PDFs into native Obsidian Bases with typed YAML notes, verified quotes, page deep links, and contradiction synthesis.",
+ "tags": [
+  "gemini",
+  "literature-notes",
+  "citations",
+  "academic-writing"
+ ],
+ "textHash": "fc0b9d2f7a5e4c8145902b7e7ca80b9dfe560a04"
+}

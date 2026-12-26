@@ -1,0 +1,83 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Connect vault folders to Ondaero lists",
+  "Preview changes before creating tasks, exporting notes, or syncing checkboxes",
+  "Create tasks with title, due date, tags, priority, and child steps, and export notes",
+  "Sync completion of linked tasks and steps",
+  "Link tasks back to notes and add a My Day report to Daily Notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Sync is manual; custom statuses and recurrence are outside this release; setup guide lives outside the README (English and Russian); requires Obsidian 1.11.4 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Task checkboxes in notes drift out of sync with Ondaero lists, and exporting notes or creating tasks without review risks sending wrong content.",
+ "profiledAt": "2026-12-19",
+ "provider": "PrimeIntellect",
+ "readmeHash": "5359c33a986f4a15ddcb43dd8deff53e732b26f9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect a folder in your vault to an Ondaero list.",
+   "plugin": "Ondaero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The Tasks plugin is optional. Its default emoji format and ordinary checkboxes are supported.",
+   "plugin": "Tasks plugin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Ondaero API key",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Ondaero",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "self-hosted Ondaero Hub",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Tasks plugin",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Connector between vault folders and Ondaero lists that previews changes before creating tasks, exporting notes, or syncing checkboxes.",
+ "tags": [
+  "tasks-plugin",
+  "checkboxes",
+  "daily-notes",
+  "api-key",
+  "secret-storage",
+  "self-hosted"
+ ],
+ "textHash": "24b16c08d47825cc79de51b10fbe2b0aaeb7297a"
+}

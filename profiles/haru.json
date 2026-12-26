@@ -1,0 +1,69 @@
+{
+ "also": [
+  "tasks",
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Records a PIN-locked journal entry for each day",
+  "Tracks daily goals and to-dos",
+  "Times focus sessions by type with breaks and adjustable Pomodoro lengths",
+  "Summarizes focus totals, streaks and top sessions on a dashboard",
+  "Shows same-day entries from other years and read-only iCloud calendar events"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Journal entries are encrypted with AES-256-GCM from the PIN, but goals, to-dos and sessions are stored unencrypted in the HARU folder; a forgotten PIN cannot be recovered. HARU does not sync by itself and relies on a vault sync service that copies .json files.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Obsidian has no single place to keep a day's journal entry, goals, to-dos and timed focus sessions together, and no way to lock private entries behind a PIN.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "30539b93374b36a7962f32cfe4329ed5e093d9b2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "iCloud Calendar (optional): your events on the timeline of each day, read only.",
+   "plugin": "iCloud Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "iCloud Calendar",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Apple account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "PIN-locked daily journal that also holds goals, to-dos and timed focus sessions on a 24-hour timeline, with a dashboard and a look back at other years.",
+ "tags": [
+  "journaling",
+  "time-tracking",
+  "pomodoro",
+  "encryption",
+  "icloud",
+  "daily-notes",
+  "goals"
+ ],
+ "textHash": "4d8b37474254348b42dabebaf7c4563542a6052a"
+}

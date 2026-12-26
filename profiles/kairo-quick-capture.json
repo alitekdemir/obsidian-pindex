@@ -1,0 +1,78 @@
+{
+ "also": [
+  "automation",
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Capture text locally",
+  "Deliver captures to an inbox or daily note",
+  "Run commands for selected note, text or files",
+  "Connect a Constance account",
+  "Purchase and track credits"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Account and billing use Constance and Paddle; error reports go to Datadog. Requires Obsidian 1.5.0 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Fleeting thoughts can be lost before they are saved to an inbox or daily note.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "c4defdc870048796387e6a6708faddaea9d0e66a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect your Constance account in plugin settings.",
+   "plugin": "Constance",
+   "type": "integrates"
+  },
+  {
+   "evidence": "New purchases use Paddle and USD.",
+   "plugin": "Paddle",
+   "type": "integrates"
+  },
+  {
+   "evidence": "automatic startup and plugin error reports sent to Datadog",
+   "plugin": "Datadog",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Constance",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Paddle",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Local text capture tool that delivers fleeting thoughts to a configured inbox or daily note.",
+ "tags": [
+  "quick-capture",
+  "daily-notes",
+  "inbox",
+  "note-creation",
+  "local-first",
+  "privacy"
+ ],
+ "textHash": "c3726f93f6d48fa2158ac6567ba4c9d5b8ec4e9d"
+}

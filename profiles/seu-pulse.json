@@ -1,0 +1,74 @@
+{
+ "also": [
+  "tasks",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Fetch Southeast University campus notices sorted by publish time",
+  "Search campus departments, faculty directory, Academic Affairs Office, and Graduate School through the campus assistant",
+  "Read public pages, PDF scans, and Office attachments with sourced answers",
+  "Generate Markdown tasks from notices with list and monthly calendar views",
+  "Chat with optional DeepSeek assistance using your own API key"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a health or fitness tracker; it surfaces Southeast University campus notices, policies, and tasks.",
+ "extras": "Requires desktop Obsidian 1.11.4+; no mobile or direct Windows Python support. Uninstall does not delete notes or backend data. README warns not to enter passwords, ID numbers, or student numbers into the assistant.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to follow Southeast University campus notices, policies, or the tasks they generate.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "e9932c1ec07e08e487dd2f2f41de595b810b2e7c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "DeepSeek is optional and requires your own paid API access.",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python backend",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "WSL Ubuntu",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "DeepSeek API key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "DeepSeek API",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Obsidian plugin that finds Southeast University notices, explores campus policies via an assistant, and manages tasks with optional DeepSeek AI.",
+ "tags": [
+  "deepseek",
+  "python"
+ ],
+ "textHash": "920341d1336c592282f6f5e7e7bbc2bb261de2ad"
+}

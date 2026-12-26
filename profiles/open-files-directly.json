@@ -1,0 +1,53 @@
+{
+ "also": [],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "open listed file types in default app",
+  "skip external-open confirmation prompt",
+  "limit direct opening to one folder",
+  "apply to links, embeds and file explorer"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; uses unpublished app.openWithDefaultApp API and falls back with a console warning if it is removed. No network requests or account; changes no files.",
+ "intent": "improve",
+ "intentEvidence": "The plugin wraps app.openWithDefaultApp and turns direct on for the listed types only.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "It was written for Chemistry Lab Notebook for Obsidian, a vault for organic-chemistry lab notebooks.",
+ "primary": "files",
+ "problem": "Since Obsidian 1.15, opening a link to a file Obsidian cannot display requires confirming 'Open file in another app?' and a second click.",
+ "profiledAt": "2026-12-13",
+ "provider": "Google",
+ "readmeHash": "003d65bef349207f88845d0747adc810b2f28c31",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "default app for listed file types",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "External file opener that opens listed file types in their default program with one click, skipping Obsidian's confirmation prompt.",
+ "tags": [
+  "file-extensions",
+  "external-links",
+  "chemistry",
+  "embeds"
+ ],
+ "textHash": "b1fbde026626c56b4ee1e4afd045a678f45a9e28"
+}

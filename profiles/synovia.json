@@ -1,0 +1,73 @@
+{
+ "also": [
+  "research",
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Ask a question over the current Markdown vault",
+  "Retrieve relevant notes and show quoted evidence, tensions and open questions",
+  "Save reviewed opinions under Wiki/Opinions",
+  "Turn selected note text into a new question",
+  "Organize generated material into Wiki subfolders"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Remote model and Zhihu requests are disabled by default and must be enabled in settings; API secrets use Obsidian Secret Storage. PDF and DOCX import and attachment snapshots are not implemented, and search or Zhihu results may be excerpts only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Turning scattered vault notes into a defensible opinion means gathering sources and quotes by hand, with no built-in way to see the evidence behind a conclusion.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "17ec72f2fadc1cbd71451183399a66fc50028853",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Optional integration used when comparing local notes against Zhihu viewpoints or running Zhihu search/hot/question workflows",
+   "plugin": "Zhihu",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI Chat Completions-compatible model endpoint",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "zhihu-cli",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Zhihu credentials or authenticated CLI session",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Local-first sidebar workbench that answers questions over a vault's notes and saves reviewed, evidence-backed opinion notes.",
+ "tags": [
+  "local-first",
+  "rag",
+  "llm",
+  "openai-compatible",
+  "zhihu",
+  "citations"
+ ],
+ "textHash": "07ccaf11f52dd819fdf8d256e9cce7dda4210143"
+}

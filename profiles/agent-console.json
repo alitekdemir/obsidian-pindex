@@ -1,0 +1,97 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Run several agent chats side by side in tabs",
+  "Mention notes and attach files as context",
+  "Approve or reject file edits and commands",
+  "Launch saved prompt notes from chips, search or links",
+  "Track helper sub-agents and search past chats"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a terminal emulator or developer console; it is a chat panel for running AI agents inside Obsidian.",
+ "extras": "Fork of Agent Client under Apache-2.0; can import agent definitions, defaults and usually API keys from Agent Client. Per-agent setup guides live on a separate docs site. Some Agent Client features were not carried over (floating chat windows, chats in the editor area, embedded live chats, prompt buttons in notes, Session Manager view, Wikilink Context).",
+ "intent": "alternative",
+ "intentEvidence": "Agent Console started as a fork of Agent Client, and it keeps most of what Agent Client does.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted agents to work from the notes already in the vault so the second brain grows as you work, instead of every chat starting from nothing.",
+ "primary": "ai",
+ "problem": "AI agents start each chat with no knowledge of your notes, and running several agent sessions at once in Obsidian is hard to track.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "d7010879ba7aa4e4ef11788ad565f6f6a61df046",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Agent Console started as a fork of Agent Client",
+   "plugin": "Agent Client",
+   "type": "fork"
+  },
+  {
+   "evidence": "Compared with Agent Client and Claudian",
+   "plugin": "Claudian",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Kiro CLI – Amazon’s agent; Agent Console runs its V3 engine, or V2 on older versions",
+   "plugin": "Kiro CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code – Anthropic’s coding agent",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Codex – the Agent Client Protocol Codex adapter",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Gemini CLI – Google’s earlier command-line agent (legacy)",
+   "plugin": "Gemini CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenCode – open-source agent; runs local models via ollama",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "An AI agent CLI such as Kiro CLI, Claude Code, Codex, OpenCode, Antigravity CLI or Gemini CLI",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "API keys the chosen agent needs",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Tabbed chat panel that runs Kiro CLI, Claude Code, Codex and other ACP agents inside your vault, with saved prompt notes and edit approval.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "claude-code",
+  "codex",
+  "gemini-cli",
+  "mcp",
+  "obsidian-uri",
+  "prompts"
+ ],
+ "textHash": "33e95aea98b5fffad4b28bf38f4e7306eeda6e47"
+}

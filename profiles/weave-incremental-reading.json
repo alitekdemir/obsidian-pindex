@@ -1,0 +1,90 @@
+{
+ "also": [
+  "calendar",
+  "tasks"
+ ],
+ "audience": [
+  "academics",
+  "students"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Capture sources as reading points with source locations",
+  "Group reading points into .irdeck topics",
+  "Schedule reading points on an incremental reading calendar",
+  "Jump back to source to resume reading",
+  "Track progress and adjust priority, suspend, or archive"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: core calendar and Markdown workflow are free; advanced features require a one-time Weave series license, not sold separately. Data stays local, and uninstalling does not delete reading data.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "review",
+ "problem": "Bookmarks and read-later folders store material but do not schedule when to revisit it or track where to resume.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "2c090158e58888449463c84ce54ccaf967230873",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "EPUB chapter location and jump-back: install and enable Weave Reader",
+   "plugin": "Weave Reader",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If Weave Review is already activated, this plugin can inherit authorization.",
+   "plugin": "Weave Review",
+   "type": "integrates"
+  },
+  {
+   "evidence": "PDF selection locations: use PDF++ selection / bookmark links with Add link",
+   "plugin": "PDF++",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Weave Reader",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Weave Review",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "PDF++",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Weave series activation code",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Standalone incremental reading plugin that turns Markdown, PDF, Canvas, web, and EPUB sources into traceable reading points scheduled on a calendar.",
+ "tags": [
+  "spaced-repetition",
+  "reading-tracker",
+  "scheduling",
+  "epub",
+  "local-first"
+ ],
+ "textHash": "1ae8ebbb2895ea0afa347540e0196649538317b5"
+}

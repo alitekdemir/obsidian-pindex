@@ -1,0 +1,94 @@
+{
+ "also": [
+  "markdown"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Clip web pages into clean Markdown notes from a pasted URL via ribbon icon or commands",
+  "Extract main content and strip ads, navigation, footers, comments, and popups",
+  "Convert HTML to Markdown preserving headings, lists, tables, images, and code blocks",
+  "Generate YAML front matter with title, source, author, date, and excerpt",
+  "Download article images to local attachments with per-site Referer headers"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a browser extension or external service; it clips entirely inside Obsidian by pasting a link.",
+ "extras": "Bilingual README (Chinese and English). Roadmap items not yet implemented: batch clipping, custom CSS-selector cleaning rules, templated Markdown output, proxy support. Only server-rendered HTML pages clip correctly; client-side rendered sites (e.g. Notion, GitHub Discussions) may fail. Re-clipping the same source URL overwrites the existing note in place by default.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The author built it because Obsidian lacked a good web clipper — existing solutions required external services, produced poor extraction quality, or simply didn't work, so a pure in-app solution was needed.",
+ "primary": "import",
+ "problem": "Obsidian lacks a good web clipper: existing solutions require browser extensions or external services, extract poorly, or simply don't work.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "30c42269181e8a3ee936f0a85bd9f98c0ed60ac4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Powered by Mozilla's Readability.js (same engine as Firefox Reader View)",
+   "plugin": "Readability.js",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Uses Turndown + GFM plugin to preserve headings, paragraphs, lists, tables, images, and more",
+   "plugin": "Turndown",
+   "type": "integrates"
+  },
+  {
+   "evidence": "calling the platform endpoints (YouTube / Bilibili / Xiaohongshu / Weibo",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The optional Bilibili SESSDATA is stored locally and sent only to Bilibili.",
+   "plugin": "Bilibili",
+   "type": "integrates"
+  },
+  {
+   "evidence": "calling the platform endpoints (YouTube / Bilibili / Xiaohongshu / Weibo",
+   "plugin": "Xiaohongshu",
+   "type": "integrates"
+  },
+  {
+   "evidence": "on desktop, Zhihu and Weibo are rendered with a local headless Chrome",
+   "plugin": "Weibo",
+   "type": "integrates"
+  },
+  {
+   "evidence": "on desktop, Zhihu and Weibo are rendered with a local headless Chrome",
+   "plugin": "Zhihu",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Chrome (headless mode)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Bilibili SESSDATA",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Web clipper that turns pasted URLs into clean Markdown notes inside Obsidian with zero external dependencies.",
+ "tags": [
+  "web-clipper",
+  "readability",
+  "html-to-markdown",
+  "clipboard",
+  "yaml"
+ ],
+ "textHash": "3a64557b82771377c614698e594d8a5e87e74856"
+}

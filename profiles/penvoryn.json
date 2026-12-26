@@ -1,0 +1,83 @@
+{
+ "also": [
+  "integrations",
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes and attachments between desktop and Android via Baidu Netdisk",
+  "Archive a desktop vault to Netdisk without syncing it to a phone",
+  "Restore archives and recovery points on the original or another computer",
+  "Authorize devices with Baidu app credentials and short authorization codes",
+  "Configure sync rules, exclusions, mobile data limits and automatic sync"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Warns to use test vaults only and keep an offline backup; cloud content, paths and vault names are not encrypted; never combine with Obsidian Sync, Baidu Vault Sync or another sync tool; interface is in Chinese; plugin ID changed from a private build in 0.8.39.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Syncing an Obsidian vault between desktop and Android through a personal Baidu Netdisk application, without Obsidian Sync or another sync tool.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "5e32f720cb339dbb33131f6b229c7700fccd0470",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync Obsidian notes between your computer and Android phone through your own Baidu Netdisk application.",
+   "plugin": "Baidu Netdisk",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Do not use Obsidian Sync, Baidu Vault Sync or another sync tool on the same vault at the same time.",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Baidu Vault Sync is a different plugin.",
+   "plugin": "Baidu Vault Sync",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Baidu Netdisk",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Baidu",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Baidu App Key and App Secret",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sync tool that moves Obsidian notes and attachments between desktop and Android via your own Baidu Netdisk app, plus desktop archiving.",
+ "tags": [
+  "android",
+  "chinese",
+  "oauth",
+  "secret-storage",
+  "archiving",
+  "two-way-sync"
+ ],
+ "textHash": "c05f710bb4059c9157fa2bebb3a08f1ffb60e67c"
+}

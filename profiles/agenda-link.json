@@ -1,0 +1,63 @@
+{
+ "also": [
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add clickable note link to Google Calendar event",
+  "Create new Google Calendar event linked to a note",
+  "List upcoming Google Calendar events",
+  "Append note name and link to event description"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires creating a Google Cloud project and publishing the app to avoid 7-day test expiry; vault name must match on all devices; client secret and refresh token stored in data.json in .obsidian folder.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Google Calendar on iPhone only makes https links clickable, so obsidian:// links to notes stay plain text and cannot be tapped from an event.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "fdb5135e30ad702d2d489f3d2cfee5885127ee1e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Agenda Link talks directly to Google Calendar with your own Google Cloud credentials.",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Cloud client ID and secret",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Google Calendar integration that adds a clickable link to an Obsidian note in an event description, or creates a new linked event.",
+ "tags": [
+  "google-calendar",
+  "obsidian-uri",
+  "tailscale",
+  "github-pages",
+  "self-hosted"
+ ],
+ "textHash": "b62a7846c526d3c74ca092fcfbd2ee2d89d15dfb"
+}

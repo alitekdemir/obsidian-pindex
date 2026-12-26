@@ -1,0 +1,88 @@
+{
+ "also": [
+  "ai",
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes and attachments across devices in seconds",
+  "Give ChatGPT, Claude, and Gemini access to your vault",
+  "Show who has a note open and who holds the edit lock",
+  "Merge conflicting edits, letting you choose what to keep",
+  "Keep daily backups in the cloud and on the device"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Warns to turn off other sync tools such as Obsidian Sync for the same vault so they do not write the same files twice; notes and attachments are sent to the Nimbus server and stored in a Google Drive folder it creates, with no telemetry; free account signed in with Google; releases built from tagged commits with provenance attestations.",
+ "intent": "alternative",
+ "intentEvidence": "Turn off other sync tools for the same vault, such as Obsidian Sync",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian vaults are local files that AI apps cannot read, and keeping every device in live sync with collaboration is not built in.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "089b5f6200286c4d0a27247084c1b8f905c2fc6b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Turn off other sync tools for the same vault, such as Obsidian Sync",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Give ChatGPT, Claude, Gemini, and other AI apps access to your vault through Nimbus",
+   "plugin": "ChatGPT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Give ChatGPT, Claude, Gemini, and other AI apps access to your vault through Nimbus",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Give ChatGPT, Claude, Gemini, and other AI apps access to your vault through Nimbus",
+   "plugin": "Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "stores them in a folder it creates in your Google Drive",
+   "plugin": "Google Drive",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Nimbus account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "an AI app such as ChatGPT, Claude, or Gemini",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Sync service that gives ChatGPT, Claude, and Gemini access to your vault and keeps devices in live sync with presence, edit locks, and conflict merging.",
+ "tags": [
+  "claude",
+  "gemini",
+  "openai",
+  "google-drive",
+  "conflict-resolution",
+  "two-way-sync"
+ ],
+ "textHash": "7be70eaa32830cf7f6f5f35fcd3c90b6a38b7b51"
+}

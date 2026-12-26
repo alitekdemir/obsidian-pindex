@@ -1,0 +1,60 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Dictate speech live into any note with automatic spacing and punctuation",
+  "Transcribe vault audio files offline into timestamped Markdown transcripts",
+  "Spell vault note titles, frontmatter aliases, and custom words when spoken",
+  "Expand spoken trigger phrases into reusable Markdown template blocks",
+  "Detect language automatically across 99 languages"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: free tier caps transcription at 10 minutes per file, 5 custom words, 10 note titles, and 3 voice templates; Yap Pro unlocks higher caps, wikilink auto-linking, unlimited-length transcription, and desktop/mobile apps. Plugin makes zero network requests by default; only a one-time SHA-256-verified model download and optional Pro sign-in touch the network.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian has no built-in voice dictation or audio transcription, and cloud-based options require API keys and upload audio off-device.",
+ "profiledAt": "2026-12-25",
+ "provider": "PrimeIntellect",
+ "readmeHash": "507772b9f5083a433711db78cb4c16bfb010c825",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Speech recognition runs on your own device with Whisper via WebAssembly",
+   "plugin": "Whisper",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Yap Pro",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Local on-device voice dictation and vault audio transcription using Whisper via WebAssembly, fully offline after a one-time model download.",
+ "tags": [
+  "whisper",
+  "speech-to-text",
+  "transcription",
+  "offline",
+  "privacy",
+  "multilingual"
+ ],
+ "textHash": "c5f711f5f6110052137f9b074edbe8804968ff55"
+}

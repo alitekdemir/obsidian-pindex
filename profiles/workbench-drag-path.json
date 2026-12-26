@@ -1,0 +1,89 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Drag files and folders as path text",
+  "Insert absolute or vault-relative paths",
+  "Copy path text to clipboard",
+  "Quote paths for shells",
+  "Support multiple selected paths"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; external terminal support depends on the receiving terminal accepting text/plain drops; may break if Obsidian's File Explorer DOM changes; no telemetry or network requests.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "Obsidian's file tree dragging is not optimized for terminal workflows, so passing a note or folder path into a shell command is awkward.",
+ "primary": "files",
+ "problem": "Obsidian's File Explorer drag data is not usable as a terminal path, making it awkward to pass vault files or folders into shell commands.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "7dc7fac5a3961b6cec8cf477ee8c259379363d1a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Designed for people who use Obsidian next to Terminal.app, iTerm2, Termy, Claude Code, Codex, Gemini CLI",
+   "plugin": "Terminal.app",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Designed for people who use Obsidian next to Terminal.app, iTerm2, Termy, Claude Code, Codex, Gemini CLI",
+   "plugin": "iTerm2",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Designed for people who use Obsidian next to Terminal.app, iTerm2, Termy, Claude Code, Codex, Gemini CLI",
+   "plugin": "Termy",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Designed for people who use Obsidian next to Terminal.app, iTerm2, Termy, Claude Code, Codex, Gemini CLI",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Designed for people who use Obsidian next to Terminal.app, iTerm2, Termy, Claude Code, Codex, Gemini CLI",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Designed for people who use Obsidian next to Terminal.app, iTerm2, Termy, Claude Code, Codex, Gemini CLI",
+   "plugin": "Gemini CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "terminal that accepts text drops, such as Terminal.app, iTerm2, or Termy",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Drag-and-drop utility that inserts File Explorer files and folders into terminals as absolute or vault-relative path text, with clipboard fallback.",
+ "tags": [
+  "drag-and-drop",
+  "clipboard",
+  "cli",
+  "macos",
+  "file-explorer",
+  "local-first"
+ ],
+ "textHash": "c4081e5e69e6821af37aa2e5c649996cc5224f6a"
+}

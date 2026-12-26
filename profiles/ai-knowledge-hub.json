@@ -1,0 +1,86 @@
+{
+ "also": [
+  "search",
+  "review"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Check vault health",
+  "Search notes by meaning",
+  "Apply safe bulk note actions",
+  "Review flashcards with spaced repetition",
+  "Configure optional AI providers"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Backlinks",
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Studio and the Excalidraw diagram generator are retired in v2.5.0; the header art still mentions editable diagrams but is historical. The plugin ID remains ai-knowledge-hub. Requires Obsidian 1.13.7 or newer.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "Obsidian lacks built-in semantic search, vault health checks, safe bulk note actions, and integrated spaced-repetition review in one tool.",
+ "profiledAt": "2026-12-08",
+ "provider": "Nvidia",
+ "readmeHash": "10c88a9956827d60384150232e53ba46f523a1a6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "local Ollama or a remote provider",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "openai/text-embedding-3-small",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "RouterAI uses cohere/rerank-5-fast",
+   "plugin": "Cohere",
+   "type": "integrates"
+  },
+  {
+   "evidence": "deepseek/deepseek-v4-pro-0813",
+   "plugin": "Deepseek",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "RouterAI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Vault health checker with semantic search, safe bulk edits, and FSRS flashcard review with optional AI.",
+ "tags": [
+  "semantic-search",
+  "spaced-repetition",
+  "embeddings",
+  "ollama",
+  "openai",
+  "fsrs",
+  "vault-health"
+ ],
+ "textHash": "d6bfdeed9996357da97873db65bdf5618c695949"
+}

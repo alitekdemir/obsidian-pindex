@@ -1,0 +1,91 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with local CLI agents, hosted model APIs or Ollama",
+  "Resume and search local CLI sessions",
+  "Search, read and write vault files under permission modes",
+  "Preview and undo AI edits",
+  "Save selected exchanges as Markdown notes with source links"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an astronomy or star-charting tool; it is an AI chat sidebar for working on notes.",
+ "extras": "Free and open source under MIT, no Astronote account needed; desktop only, tested on Windows 11, macOS and Linux untested. data.json can hold conversation excerpts, tool arguments and small images, so the README advises ignoring it in Git. Undo history is in-memory for up to eight operations and cannot intercept edits made directly by a CLI.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to run AI agents or resume terminal CLI sessions against vault notes while keeping answers linked to their sources.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "4ccaabdd4505f9bd964cae40d6666fd05f1fd8a7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Use an existing Codex, Claude Code, Antigravity or Kimi CLI installation.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Resume local Claude Code sessions (3.6.0+)",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect to Ollama and choose a model you have downloaded.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Resume agy sessions",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Resume conversations from Codex, Claude Code, Antigravity, or Kimi CLI.",
+   "plugin": "Kimi CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Codex, Claude Code, Antigravity or Kimi CLI (for local agent mode)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Provider API key (for hosted model APIs)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Provider account or paid plan (for some hosted providers)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sidebar chat that connects Obsidian to local CLI agents, hosted model APIs or Ollama, resumes sessions, and saves replies as notes with source links.",
+ "tags": [
+  "ai-chat",
+  "ai-agents",
+  "llm",
+  "ollama",
+  "claude-code",
+  "codex",
+  "local-llm"
+ ],
+ "textHash": "8906a0893f194a97eb78a698ab74b28bd1cff3f0"
+}

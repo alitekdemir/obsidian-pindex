@@ -1,0 +1,84 @@
+{
+ "also": [
+  "drawing"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Draw and edit chemical structures with bonds, rings, stereo, charges and abbreviations",
+  "Import and export SMILES, Molfile, SDF, RXN, CDXML, KET, CML, Mol2, XYZ and PDB files",
+  "Run ELN experiment blocks with stoichiometry, yields, spectra filing and attachments",
+  "Manage lab compounds, inventory, orders, equipment and protocols in a workspace",
+  "Plan syntheses with route maps, calculators, HTE plates and NMR prediction"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Asks users to cite it via CITATION.cff; each release is archived on Zenodo with its own DOI. Network access is on-demand only (OPSIN/PubChem lookups) with no telemetry.",
+ "intent": "alternative",
+ "intentEvidence": "Coming from ChemEdit 1.x (Ketcher)? Disable it first: both plugins register ```smiles blocks.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "science",
+ "problem": "Obsidian cannot draw or edit chemical structures, and Ketcher-based editors are multi-megabyte, slow to boot, and desktop-only.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "99f11d268d6041b114afcf75009350250e46ce7c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Coming from ChemEdit 1.x (Ketcher)? Disable it first: both plugins register ```smiles blocks.",
+   "plugin": "ChemEdit 1.x (Ketcher)",
+   "type": "replaces"
+  },
+  {
+   "evidence": "No Ketcher, no OpenChemLib, no iframes, no WASM.",
+   "plugin": "Ketcher",
+   "type": "alternative"
+  },
+  {
+   "evidence": "No Ketcher, no OpenChemLib, no iframes, no WASM.",
+   "plugin": "OpenChemLib",
+   "type": "alternative"
+  },
+  {
+   "evidence": "name → structure lookup (OPSIN, PubChem), when \"Online name lookup\" is on",
+   "plugin": "OPSIN",
+   "type": "integrates"
+  },
+  {
+   "evidence": "copy SMILES, Molfile, SVG or formula and MW, save as SVG, or search PubChem",
+   "plugin": "PubChem",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Canvas / Excalidraw | Draw, properties, copy SMILES, PubChem toolbars",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Offline chemical structure editor and lab workspace for Obsidian: draw and edit SMILES, Molfile and more on desktop and mobile.",
+ "tags": [
+  "chemistry",
+  "offline",
+  "ios",
+  "android",
+  "svg",
+  "png"
+ ],
+ "textHash": "b409bfcb6dd58efee62a7931ad8744e7eafafc8c"
+}

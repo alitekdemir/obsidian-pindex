@@ -1,0 +1,67 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "receive push notes from the Fleeting Notes app",
+  "sync notes bidirectionally with the Fleeting Notes app",
+  "write notes as Markdown files in the vault",
+  "save photos and voice recordings as attachments",
+  "encrypt and decrypt note content end-to-end"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not the relay server itself; it is the Obsidian client that receives notes relayed by the Fleeting Notes app.",
+ "extras": "Free app plan allows only 2 phone syncs per week; Obsidian send/receive is free and unlimited. The server relays only end-to-end encrypted ciphertext and stores no note content. Use one plugin instance per vault or sync data.json across devices.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Notes captured in the Fleeting Notes mobile app cannot natively appear in Obsidian or stay synchronized with edits made on either side.",
+ "profiledAt": "2026-12-02",
+ "provider": "Nvidia",
+ "readmeHash": "41457805346a87de91e5e53ab1f2711b4369fad3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin is the Obsidian side.",
+   "plugin": "Fleeting Notes",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Fleeting Notes",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Fleeting Notes account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Bidirectional sync plugin that brings Fleeting Notes app captures into Obsidian as Markdown files with end-to-end encryption.",
+ "tags": [
+  "end-to-end-encryption",
+  "two-way-sync",
+  "offline",
+  "privacy",
+  "voice-memos"
+ ],
+ "textHash": "3717046fbf5b5211ff968298001fcd84ea28ea88"
+}

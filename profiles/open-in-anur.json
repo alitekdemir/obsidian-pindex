@@ -1,0 +1,66 @@
+{
+ "also": [
+  "sidebar",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show the current note as an Anur mind map in the right sidebar",
+  "Edit headings through the map with undo in the note's own editor",
+  "Open the current note in Anur",
+  "Open the whole vault in Anur",
+  "Launch Anur from the ribbon, commands, or a note's file-explorer menu"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Outline"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not just a launcher for the Anur app: it also renders the current note as an editable mind map in a sidebar panel.",
+ "extras": "Desktop only (macOS or Windows); no network requests, accounts, ads or telemetry. Renaming a heading via the map does not update links to it from other notes.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian shows notes as linear text, so you can't think on them as a mind map or hand them to Anur's coding agent without leaving the vault.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "51d5cf37e076efed8e7dcca3aa8b729c5a9f2d7a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin hands the vault's folder, or the note's file, to the Anur app on your computer.",
+   "plugin": "Anur",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The map is @heyanurai/map, built from Anur's own code",
+   "plugin": "@heyanurai/map",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Anur",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Mind-map panel of the current note in the sidebar, plus commands to open the note or whole vault in the Anur app.",
+ "tags": [
+  "headings",
+  "folding",
+  "drag-and-drop",
+  "zoom"
+ ],
+ "textHash": "0fef6b871da24f40e12621b9c0aab8835a672cf9"
+}

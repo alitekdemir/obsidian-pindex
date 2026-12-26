@@ -1,0 +1,65 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Bundle a note with its linked notes",
+  "Estimate token count of the bundle",
+  "Detect sensitive data before copying",
+  "Mask secrets with reversible placeholders",
+  "Unmask AI replies to restore original values"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an AI chat client; it only assembles and masks text to paste into external AI chats.",
+ "extras": "Freemium: free core (MIT) with a $19 one-time Pro license; Pro features need a Gumroad license key verified at most once every 24 hours with a 7-day offline grace cache. Masking history (token-to-value maps, capped at 5 sessions) is stored in the plugin's data.json and can be cleared in settings.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Notes spread across linked files are tedious to gather for an AI chat, and pasting them risks leaking emails, keys and other secrets while exceeding token limits.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "2ed1785b33ca15921ba3f583c38e8e42c291e822",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "ChatGPT",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Claude",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "VaultPack AI Pro license (Gumroad)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Bundles a note and its linked notes into a token-counted context for AI chats, with sensitive-data detection and reversible secret masking.",
+ "tags": [
+  "ai-chat",
+  "token-usage",
+  "privacy",
+  "redaction",
+  "claude",
+  "openai"
+ ],
+ "textHash": "3e54cd308b06ba0d54c02f9a345c086c71c6b435"
+}

@@ -1,0 +1,62 @@
+{
+ "also": [
+  "project-management",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Shows open items in a dashboard with tabs and search",
+  "Ranks featured items by score",
+  "Draws item trees with roll-ups and typed links",
+  "Adds a read-only header and card to item notes",
+  "Embeds filtered item lists with a code block"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Graph view",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a business or DevOps operations tool; it is a read-only dashboard of open item notes.",
+ "extras": "Read-only: it never writes records. Some features depend on Work Journal and on schema files in open-items/; missing files degrade gracefully. Includes an undo script for schema 1 dashboards.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Open items are spread across notes, so there is no single view of what is due, waiting, or on you.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "9c2c50576aa4f87a9b7d56410d1b6ce07a1e5dae",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Work Journal's ranking: the open records with a score",
+   "plugin": "Work Journal",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Work Journal",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Read-only dashboard for open items that shows tabs, trees, cards, and typed links from note properties.",
+ "tags": [
+  "dashboard",
+  "read-only",
+  "wikilinks"
+ ],
+ "textHash": "99550169ee9978d1a6f4bfa7fb843f6b76c45a33"
+}

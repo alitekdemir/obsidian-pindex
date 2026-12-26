@@ -1,0 +1,82 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run the Claude Code CLI in a sidebar terminal",
+  "Ask one-shot questions in a quick-ask modal",
+  "Serve vault tools over a local authenticated MCP server",
+  "Open notes, split panes, and jump to headings from Claude",
+  "Create, read, and update Canvas files"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Formerly named Blackglass; the plugin ID stays blackglass so existing installs update. Windows terminal support needs pip install pywinpty. The README warns that read-only vault mode only hides MCP write tools and is not a security boundary, since Claude Code keeps full shell and file access, and that note content can carry prompt injection. Quick-ask runs in print mode, which Anthropic bills separately as Agent SDK credits. MIT licensed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Claude Code users had to leave Obsidian for a separate terminal, and Claude had no structured way to read, search, or edit vault notes, links, tags, or canvases.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "ba2d00f72b9e9949dd76c3b4511ba79e4b20f1f0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the actual Claude Code CLI running in a real terminal alongside your notes",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code CLI",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python 3",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Anthropic account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "tmux",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "pywinpty",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Runs the Claude Code CLI inside Obsidian with a sidebar terminal, a quick-ask modal, and a built-in MCP server giving Claude structured vault access.",
+ "tags": [
+  "claude-code",
+  "claude",
+  "mcp",
+  "terminal",
+  "ai-agents",
+  "tool-calling"
+ ],
+ "textHash": "46958ac3affceecca7dbd295f93c989247650820"
+}

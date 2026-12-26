@@ -1,0 +1,58 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Copy a note as a Markdown link with an obsidian:// URL",
+  "Copy multiple selected files as one link per line",
+  "Copy the active note from the command palette",
+  "Add context-menu items in the file explorer and Notebook Navigator"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Repository is generated from another repo — the author asks for issues, not pull requests. Copied links break if the target note is renamed or moved, and vaults with the same name are indistinguishable in the URL.",
+ "intent": "improve",
+ "intentEvidence": "Obsidian's own Copy path → Copy Obsidian URL gives the bare URL; this plugin adds the note name as link text.",
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Obsidian's built-in Copy Obsidian URL yields a bare URL without link text, so pasted links are unreadable in other apps.",
+ "profiledAt": "2026-12-20",
+ "provider": "Decart",
+ "readmeHash": "4aafd5c867bdc00b43b92c4161ff020b6c1f26c7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Works in Obsidian's file explorer and in Notebook Navigator.",
+   "plugin": "Notebook Navigator",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Notebook Navigator",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Context-menu and command that copy notes as Markdown links with obsidian:// URLs, opening them from other vaults or apps.",
+ "tags": [
+  "obsidian-uri",
+  "clipboard",
+  "context-menu",
+  "file-explorer",
+  "command-palette"
+ ],
+ "textHash": "c184404a647fcb1dfd1550bf91389d0271400cb9"
+}

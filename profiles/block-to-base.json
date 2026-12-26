@@ -1,0 +1,63 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add editor blocks to Bases databases via context menu, command palette, or Dragger handle menu",
+  "Create stub notes with source_block links and block embeds in a sibling folder",
+  "Merge database properties into a note's frontmatter from the file tree context menu",
+  "Reuse existing block IDs and inject new ones on trailing lines for tables, code blocks, quotes, callouts",
+  "Auto-detect .base databases and their filters, deduplicating repeat additions"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "UI labels and settings are currently Chinese; the repository is a one-way mirror of the obsidian-plugins monorepo, so changes belong there.",
+ "intent": "improve",
+ "intentEvidence": "Requires Obsidian 1.9.0 or later and the core Bases feature.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Adding an editor block to a Bases database means manually injecting block IDs and creating stub notes with embeds.",
+ "profiledAt": "2026-12-19",
+ "provider": "PrimeIntellect",
+ "readmeHash": "8b07ea480450dcf2eeba8660b989db3b22404fb4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "When Dragger 2.2.0 is enabled, the six-dot block handle menu offers add to database",
+   "plugin": "Dragger",
+   "type": "integrates"
+  },
+  {
+   "evidence": "recognizes SiYuan-style siyuan_av.contains(...) filters as well as standard Bases file.hasTag(...)",
+   "plugin": "SiYuan",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dragger",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Editor context-menu tool that adds blocks to Bases databases, creating stub notes with block embeds, plus optional Dragger actions.",
+ "tags": [
+  "block-references",
+  "embeds",
+  "context-menu",
+  "command-palette"
+ ],
+ "textHash": "d6e10f18f35df0142e9fe41d340cf0bed0ff8731"
+}

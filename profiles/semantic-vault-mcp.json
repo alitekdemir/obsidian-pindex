@@ -1,0 +1,74 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Serve vault access to AI clients over MCP",
+  "Search notes with query operators, regex and ranking",
+  "Read, create, edit, move, split and combine notes",
+  "Traverse links, backlinks and tags to find paths between notes",
+  "Run Dataview queries and query Bases, with permission controls"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Graph view",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a semantic search or embeddings plugin; it runs an MCP server that lets AI clients read, edit and traverse vault notes.",
+ "extras": "Per-tool documentation lives on external linked pages; the HTTPS server uses a self-signed certificate that clients must trust explicitly; web fetch and allowlisted command execution are off by default; beta builds can be installed via BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted AI to work across the vault as a connected whole instead of reading a single document at a time.",
+ "primary": "ai",
+ "problem": "AI assistants normally see one document at a time, so they miss the links and context that connect notes across a vault.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "769cc83f84a5703b0813f1bd4d5e2d1b8c51d737",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Execute DQL queries (if installed)",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "drop the .mcpb bundle onto Claude Desktop, paste your key, done",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "MCP-capable AI client (e.g. Claude Desktop, Claude Code, VS Code with GitHub Copilot)",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "In-Obsidian MCP server that gives AI assistants read, write, search and graph access to vault notes.",
+ "tags": [
+  "mcp",
+  "ai-agents",
+  "claude",
+  "claude-code",
+  "dataview",
+  "local-server"
+ ],
+ "textHash": "cd383166e35bc81189c22bd460dd7bc28c8bf6fd"
+}

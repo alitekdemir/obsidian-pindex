@@ -1,0 +1,96 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files two-way with OneDrive in App Folder or Full Access mode",
+  "Authenticate personal Microsoft accounts with zero config; work/school via own app registration",
+  "Resolve conflicts by last-write-wins, duplicate, or manual resolution",
+  "Optionally sync app settings, plugins, plugin data, CSS snippets, and bookmarks",
+  "Pull-only mode for read-only vaults or backup recovery"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Author works on the Microsoft OneDrive team but stresses the plugin is unofficial; upgrading from 1.0.x requires disconnecting and reconnecting to OneDrive in settings.",
+ "intent": "alternative",
+ "intentEvidence": "Why this over native OneDrive file sync?",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The author works on Microsoft's OneDrive team and built it because he needed it and wanted to share it, stressing it is unofficial.",
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in OneDrive sync, and native OneDrive file sync clutters the vault with workspace state files and relies on last-writer-wins conflict handling.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "813c71c250170e20d3ba3ba475dfe320c5bf8b5f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Install BRAT from Community Plugins",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Why this over native OneDrive file sync?",
+   "plugin": "OneDrive",
+   "type": "alternative"
+  },
+  {
+   "evidence": ".obsidian/workspace*.json — per-device UI state (Obsidian Sync excludes these too)",
+   "plugin": "Obsidian Sync",
+   "type": "inspired"
+  },
+  {
+   "evidence": null,
+   "plugin": "Carapace Obsidian toolset",
+   "type": "integrates"
+  },
+  {
+   "evidence": "when integrating these vaults with OpenClaw, so synced vault content can plug directly into your broader tool-driven workflow",
+   "plugin": "OpenClaw",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "OneDrive Personal/Consumer Microsoft account",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Microsoft 365 work or school (Entra ID) account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Azure AD app registration",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Bidirectional sync of an Obsidian vault with OneDrive Personal/Consumer, supporting work/school accounts and mobile device-code auth.",
+ "tags": [
+  "onedrive",
+  "two-way-sync",
+  "conflict-resolution",
+  "ios",
+  "android"
+ ],
+ "textHash": "4d6d4d2e19174f05e0c6612cd7c3dfc9c12d0766"
+}

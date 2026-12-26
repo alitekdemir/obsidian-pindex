@@ -1,0 +1,61 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show semantic matches alongside regular search results",
+  "Open a matched note at its matching heading",
+  "Provide a standalone semantic search sidebar view and command",
+  "Start the local Emberwick Runtime from a link",
+  "Follow Obsidian's language for English and German"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only and Windows only for now; manual install until it reaches the community directory. The search pane integration relies on Obsidian internals, so the section hides itself if they change while the sidebar view and command keep working. Search operators such as path:, tag: and -word are stripped for semantic search. No network access, telemetry, account or payment; the runtime keeps its index outside the vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Keyword search misses notes that cover the same idea in different words, so relevant notes stay hidden.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "10eeabf466279277cfc83b9734e8c28db9510e47",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The search runs locally in the Emberwick Runtime, an on-device AI runtime.",
+   "plugin": "Emberwick Runtime",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Emberwick Runtime",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Adds a semantic matches section to Obsidian's search pane, using the local Emberwick Runtime to find notes by meaning rather than words.",
+ "tags": [
+  "semantic-search",
+  "embeddings",
+  "local-first",
+  "privacy",
+  "windows"
+ ],
+ "textHash": "779a6bc86ac93c3757aad6ecb2614357496b151d"
+}

@@ -1,0 +1,62 @@
+{
+ "also": [
+  "git"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Scan vault notes for personal data (IBANs, tax IDs, credit cards, API keys, addresses, emails, phone numbers)",
+  "Redact findings in the current note with a single undo",
+  "Block Git commits containing findings via a pre-commit hook",
+  "List findings with masked previews from the status bar",
+  "Skip lines containing dsgvo-ignore and excluded folders"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a legal-compliance tool; it only pattern-matches personal data and is not legal advice.",
+ "extras": "Prototype (0.1.1); pattern matching is not legal advice; German manual in ANLEITUNG.md; desktop only because the Git hook uses Node.js APIs; redaction is permanent after the undo window, so keep a backup or use Git.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Built with German and EU data protection (GDPR, \"DSGVO\") in mind.",
+ "primary": "search",
+ "problem": "Personal data such as IBANs, tax IDs and API keys can sit unnoticed in vault notes and leak into Git commits or sync.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "496b77c64decdde9b76fcff00736d6f093e6ab09",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Privacy scanner that finds personal data (IBANs, tax IDs, credit cards, API keys) in vault notes, redacts it, and blocks risky Git commits.",
+ "tags": [
+  "privacy",
+  "api-key",
+  "offline"
+ ],
+ "textHash": "3ee7c98ef82dadd2bda1f3358b7eaa553921f2c7"
+}

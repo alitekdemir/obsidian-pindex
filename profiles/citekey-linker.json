@@ -1,0 +1,69 @@
+{
+ "also": [
+  "research",
+  "integrations"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Turn @Citekey mentions into links to literature notes",
+  "Link citekeys automatically while writing",
+  "Link citekeys in notes mentioning a new literature note",
+  "Link citekeys on demand in current or all notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Outgoing links"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Leaves Pandoc bracket citations, frontmatter, code, math and existing links unchanged; excluded folders are never changed.",
+ "intent": "improve",
+ "intentEvidence": "A small companion plugin for ZotLit.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Writing @Citekey mentions before a literature note exists would create broken links, and linking them later by hand is extra work.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "f5d9febd99866530e3b81925819f134c42ec831a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A small companion plugin for ZotLit.",
+   "plugin": "ZotLit",
+   "type": "extends"
+  },
+  {
+   "evidence": "exports it as [@Stachenfeld2017] with its Pandoc filter.",
+   "plugin": "Pandoc",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "ZotLit",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Companion plugin for ZotLit that turns @Citekey mentions into links to literature notes once those notes exist.",
+ "tags": [
+  "zotero",
+  "citations",
+  "pandoc",
+  "auto-linking",
+  "literature-notes",
+  "academic-writing"
+ ],
+ "textHash": "a5b3a1fc8f7beddec6a3bc3f0267b6652c2e2271"
+}

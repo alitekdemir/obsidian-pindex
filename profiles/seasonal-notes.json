@@ -1,0 +1,72 @@
+{
+ "also": [
+  "templating"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create a season note from a template",
+  "Open current, previous or next season by command",
+  "Show current season and progress in a sidebar panel",
+  "Add a season property to periodic notes",
+  "Provide a Base listing a season's monthly, weekly and daily notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Makes no network requests and only reads Periodic Notes and Daily notes settings. Offers a starter template in Templater and non-Templater versions, a previewed batch command to add the season property to existing notes, and a developer API for reading seasons and adding sections to the Now panel.",
+ "intent": "improve",
+ "intentEvidence": "If you use Periodic Notes or the core Daily notes plugin, your formats and folders are detected automatically.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "dates",
+ "problem": "Obsidian's periodic notes are organized by day, week, month and quarter, with no built-in way to plan or group them by season.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "c73331e29ef87e7a812e5533056808e22b740433",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If you use Periodic Notes or the core Daily notes plugin, your formats and folders are detected automatically.",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With Templater, if that plugin is on",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Periodic Notes",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Plugin that creates a note for each season, shows a sidebar panel tracking the current season, and adds a season property to daily, weekly and monthly notes.",
+ "tags": [
+  "periodic-notes",
+  "daily-notes",
+  "templater",
+  "date-format"
+ ],
+ "textHash": "5cdc87e2b9ae5e8af7bf67eb01a7c73db5b186d1"
+}

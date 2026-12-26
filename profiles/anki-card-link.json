@@ -1,0 +1,91 @@
+{
+ "also": [
+  "flashcards",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open Anki searches from note IDs, card IDs, text, or custom queries",
+  "Sync Markdown Basic, Cloze, and choice cards to Anki",
+  "Navigate from an Anki card back to its source note line",
+  "Mask answers in reading mode and the editor for tagged notes",
+  "Publish notes to Feishu and Youdao Cloud Note"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not only link creation: it also synchronizes Markdown cards into Anki and publishes notes to Feishu and Youdao Cloud Note.",
+ "extras": "Ships an optional .apkg package of Anki note types; setup and publishing guides live in separate documents; Feishu and Youdao credentials are stored in plugin data.json; the plugin sends no telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Notes and Anki cards live in separate apps, so there is no easy way to jump between a Markdown note and its Anki card or keep card content in sync.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "3b078b9dca74a30cbd48e372893ea58d61c7607d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Desktop synchronization and Anki search opening require Anki Desktop and AnkiConnect, add-on code 2055492159",
+   "plugin": "AnkiConnect",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Version 1.2.0 no longer requires Advanced URI for newly synchronized cards",
+   "plugin": "Advanced URI",
+   "type": "replaces"
+  },
+  {
+   "evidence": "The command Sync current note to Feishu publishes the active editor content to a Feishu Docx document",
+   "plugin": "Feishu",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Sync current note to Youdao Cloud Note creates or updates a published copy of the active Markdown note",
+   "plugin": "Youdao Cloud Note",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Anki Desktop",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "AnkiConnect",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Feishu app credentials",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Youdao Cloud Note",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Creates Obsidian-to-Anki search links, syncs Markdown Basic, Cloze and choice cards into Anki, and opens the source note from Anki.",
+ "tags": [
+  "anki",
+  "spaced-repetition",
+  "cloze",
+  "one-way-sync",
+  "feishu",
+  "youdao"
+ ],
+ "textHash": "fdf902b144e92d60cc5caca1004268ad60573874"
+}

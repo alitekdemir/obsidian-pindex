@@ -1,0 +1,70 @@
+{
+ "also": [
+  "annotation",
+  "languages"
+ ],
+ "audience": [
+  "bible-readers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Render EPUB books with paginated or scrolling layout",
+  "Preserve original book typography and footnote popovers",
+  "Highlight passages and attach comments",
+  "Convert text between Traditional and Simplified Chinese",
+  "Link Bible references to Bible Search and Reader"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a Bible study tool; it is an EPUB reader that links Bible references to a separate plugin.",
+ "extras": "Not listed in the official community plugin directory; installed via BRAT or manually. Fork of elton-reader with upstream branding, AI, text-to-speech, translation, Telegram and payment entry points removed. The manifest description still mentions Markdown books, while the README describes EPUB reading. Startup update check contacts GitHub and can be disabled.",
+ "intent": "alternative",
+ "intentEvidence": "Living Stone is a customized distribution derived from swayinfo/elton-reader (Book Reader, Copyright © 2026 Elton Labs, MIT License)",
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Obsidian has no built-in way to read EPUB books with their original layout, annotations and saved reading position.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "9c784e5f1d502df6afe136a828ad8bd454d75959",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Living Stone is a customized distribution derived from swayinfo/elton-reader (Book Reader, Copyright © 2026 Elton Labs, MIT License)",
+   "plugin": "swayinfo/elton-reader",
+   "type": "fork"
+  },
+  {
+   "evidence": "With Bible Search and Reader (BSAR) installed, opening an EPUB scans references such as \"John 3:16\"",
+   "plugin": "Bible Search and Reader",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bible Search and Reader",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "EPUB reader that renders books in Obsidian with original typography, highlights, notes, Chinese script conversion and Bible reference links.",
+ "tags": [
+  "epub",
+  "highlights",
+  "annotations",
+  "chinese",
+  "translation",
+  "reading-progress",
+  "bible",
+  "scripture"
+ ],
+ "textHash": "7c09e74a84a7e3bcd818c27932e311ddbc1bfd30"
+}

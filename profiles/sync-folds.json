@@ -1,0 +1,81 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync fold states of headings, lists and properties across devices",
+  "Store every fold in the plugin's data.json inside the vault",
+  "Apply folds saved by other devices automatically on load and on data.json changes",
+  "Export this device's folds from local storage to data.json",
+  "Import folds from data.json into local storage"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Versions before 1.1.0 stored folds as a single string and are converted automatically on first load; older plugin versions cannot read the new format, so update the plugin on every device. Requires Obsidian 1.5.7 or later; works on desktop and mobile.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian keeps fold states in each device's localStorage, so folds never leave the device they were made on; a note folded on a laptop opens fully expanded on a phone.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "3a698d184eb000408cabf88683138125ccfdc6b6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync Folds carries those folds to your other devices.",
+   "plugin": "Fold Properties",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Obsidian Sync: turn on Installed community plugins under Settings → Sync → Vault configuration sync.",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "so opening and closing notes doesn't show up as a change in your sync service or git",
+   "plugin": "Git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Sync Folds on every device that shares the vault",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "a sync service for the vault folder (iCloud, Dropbox, OneDrive, Google Drive, Git, Syncthing, Nextcloud or CouchDB)",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Obsidian Sync",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Sync Folds stores fold states in the vault's data.json so folded headings, lists and properties stay the same on every device.",
+ "tags": [
+  "obsidian-sync",
+  "icloud",
+  "dropbox",
+  "onedrive",
+  "google-drive",
+  "syncthing",
+  "nextcloud"
+ ],
+ "textHash": "079549496dd1e3e219f721138138cb602e39ddfa"
+}

@@ -1,0 +1,70 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Host vault on your own computer",
+  "Sync notes and attachments across devices",
+  "Pair devices using QR code and four-word confirmation",
+  "Encrypt sync records end-to-end",
+  "Merge nonoverlapping Markdown edits automatically"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Paid after a 7-day card-free trial (USD 4/month or USD 30/year). The host computer must be running for sync; mobile edits queue until it reconnects. Not a backup or permanent vault store. Local notes and recovery copies are not separately encrypted at rest by Helenite. Source is private; only built binaries are distributed.",
+ "intent": "new",
+ "intentEvidence": "Helenite was independently implemented and does not include or depend on the Obsidian LiveSync repository.",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian lacks a built-in self-hosted, end-to-end encrypted sync option, so users must rely on third-party clouds or manual transfers.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "f627bb21a846c13e264f9de1bc7a408c853667a4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Helenite was independently implemented and does not include or depend on the Obsidian LiveSync repository.",
+   "plugin": "Obsidian LiveSync",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Helenite desktop app",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Helenite account",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Helenite subscription",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "End-to-end encrypted sync plugin that hosts your Obsidian vault on your own Mac or Linux computer and syncs notes and attachments to paired devices.",
+ "tags": [
+  "end-to-end-encryption",
+  "self-hosted",
+  "local-first",
+  "cloudflare-workers",
+  "qr-code",
+  "freemium"
+ ],
+ "textHash": "feb7b30da7552674176a4dc91410d48a26d723ab"
+}

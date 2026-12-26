@@ -1,0 +1,93 @@
+{
+ "also": [
+  "tasks",
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Link yearly, quarterly, monthly, and weekly goal sheets",
+  "Show each today's task with the week, month, quarter, and year goals it leads to",
+  "Create and link period notes automatically from the yearly note down to day notes",
+  "Sync task check marks across the home view, daily note, and task note",
+  "Copy short-term goals down between sheets and compare recovery plans at month's end"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Interface is Japanese only, no English version yet; detailed view explanations live in README.ja.md. README advises checking main.js with an AI before installing and backing up the vault first. Sheet headings follow 'reward-sense planning' from the book 『ヤバい集中力』 by Yu Suzuki; not affiliated with the author or publisher.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "Obsidian has no built-in way to tie daily tasks to longer-term goals, so a task never shows which week, month, quarter, or year goal it serves.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "3d90b874010a1c671c011a66c380b36dd8ca27ac",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Reads and completes task notes. Set its field names as described in README.ja.md",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Folder and name format of the period notes",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Opens a weekly note from the week number",
+   "plugin": "Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Under Settings → Core plugins, turn on Daily notes and set it as follows.",
+   "plugin": "Daily notes",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Daily notes",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Periodic Notes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Calendar",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Goal-sheet planner that links yearly, quarterly, monthly, and weekly plans and shows today's tasks together with the goals they lead to. Japanese interface.",
+ "tags": [
+  "goals",
+  "daily-notes",
+  "tasknotes",
+  "periodic-notes",
+  "japanese"
+ ],
+ "textHash": "f692875ef7689072ffc2ae885b0aac04b8dca78a"
+}

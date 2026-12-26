@@ -1,0 +1,62 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [
+  "academics",
+  "researchers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Capture arXiv papers by link or identifier",
+  "Queue papers and track reading status",
+  "Group papers into projects with research questions",
+  "Record usefulness, takeaways and open questions",
+  "Sort papers by relevance to active projects"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Preview v0.1.0, desktop only, installed by building from source; captures arXiv papers only. Relevance sorting uses local word matching, not AI, and never assigns papers to projects automatically.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "research",
+ "problem": "Saved papers pile up in a vault with no workflow for deciding what to read next or tying them to research projects.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "a0cc88541e3e1fecf3a4541c4fee76bb27170a1a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Only Fetch metadata contacts arXiv, sending the paper identifier.",
+   "plugin": "arXiv",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "arXiv",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Research manager that captures arXiv papers as Markdown notes, queues reading, groups papers into projects, and records reviews.",
+ "tags": [
+  "arxiv",
+  "literature-notes",
+  "reading-tracker",
+  "reading",
+  "local-first"
+ ],
+ "textHash": "3e6fadaa5dede0e81479e8392d4da60a89810fc7"
+}

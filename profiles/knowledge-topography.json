@@ -1,0 +1,80 @@
+{
+ "also": [
+  "ai",
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render notes as 2D/3D topographic contour map",
+  "Compute embeddings and UMAP layout",
+  "Search notes semantically with ranked badges",
+  "Overlay wikilinks and timeline playback",
+  "Name semantic peaks with LLM"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Obsidian 1.8.7+); local offline mode downloads ONNX runtime from jsDelivr on first use; optional LLM summit naming; zero telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian's graph view shows links but not semantic similarity, so thematic clusters and knowledge peaks across a vault are hard to see.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "7f8682138372d4cbb4931592317407f6178da893",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supports OpenAI-compatible APIs and offline local ONNX models",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible embedding service or local Ollama",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key for online embedding or LLM service",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Semantic topographic map that renders vault notes as 2D/3D contour terrain using embeddings, UMAP and KDE, with search, timeline and wikilink overlays.",
+ "tags": [
+  "embeddings",
+  "semantic-search",
+  "3d",
+  "maps",
+  "knowledge-graph",
+  "timeline",
+  "wikilinks",
+  "local-llm"
+ ],
+ "textHash": "57391f50514ec5bbe97005c1741418be83f9b6d6"
+}

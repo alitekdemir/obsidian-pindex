@@ -1,0 +1,80 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with GitHub Copilot in a sidebar",
+  "Search and edit Markdown notes using protected vault tools",
+  "Review and approve proposed note changes in chat",
+  "Discover MCP servers from the Copilot configuration in ~/.copilot",
+  "Run Agent mode through the CLI's ACP interface"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Unofficial community plugin, not affiliated with or endorsed by GitHub; beta software may contain bugs; desktop only, Obsidian Mobile unsupported; release 0.2.1 wrote local diagnostic files outside the vault that current main does not delete.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in AI assistant, so Copilot users must leave the app to ask questions about their notes or have an agent edit them.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "d414a0bc70aeaf3f343d756700f3497c600ac10e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Chat with GitHub Copilot in Obsidian using the Copilot SDK and your local Copilot CLI.",
+   "plugin": "GitHub Copilot CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install BRAT, then choose Add beta plugin in its settings and enter JeffSteinbok/obsidian-github-copilot",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "GitHub Copilot CLI",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Copilot subscription",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Sidebar chat with GitHub Copilot that answers questions about notes, lets the agent edit the vault, and supports Copilot Fusion.",
+ "tags": [
+  "github",
+  "ai-chat",
+  "llm",
+  "mcp"
+ ],
+ "textHash": "d8b9778746880b319c5a8bfed92ef434c273c2f7"
+}

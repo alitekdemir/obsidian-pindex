@@ -1,0 +1,66 @@
+{
+ "also": [
+  "annotation",
+  "languages"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Translate hovered PDF paragraphs",
+  "Show source and translation side by side",
+  "Open translations in a card, split pane or separate window",
+  "Highlight, underline and strike out PDF text",
+  "Save notes and marks into the PDF file"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian Desktop 1.11.4 or later; hover translation needs a selectable text layer, so image-only scans must be OCR'd first. Saving or removing annotations changes the PDF file in the vault. Translation relies on LLM Translator's internal API (version 0.5.5 is the reference), which may change between versions. Install from GitHub releases until the community listing is available.",
+ "intent": "new",
+ "intentEvidence": "",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "Obsidian's PDF reader cannot translate a paragraph in place or let you mark up and annotate PDF text.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "515dd65f9c690a1e4f10739cb0a94e69dac7d46e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "For translation, separately install and enable LLM Translator.",
+   "plugin": "LLM Translator",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "LLM Translator",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Hover-translation and annotation tool for Obsidian's built-in PDF reader that shows source and translated text side by side.",
+ "tags": [
+  "pdf-annotation",
+  "translation",
+  "hover-preview",
+  "annotations",
+  "highlights",
+  "text-selection"
+ ],
+ "textHash": "d1bbdbf61c7a8df193e506dc30f7631c21ef0faa"
+}

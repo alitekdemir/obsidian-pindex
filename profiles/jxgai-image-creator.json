@@ -1,0 +1,60 @@
+{
+ "also": [
+  "ai",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate images from text prompts",
+  "Edit existing vault images with a prompt",
+  "Save images to a vault folder without overwriting",
+  "Insert generated images into the current note",
+  "Load and cache a relay's model list"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a chat assistant; it only generates and edits images through the GPT Image API.",
+ "extras": "The plugin interface is currently in Simplified Chinese only; the API key and settings are stored in the plugin's data file inside the vault, and the README notes that automated tests use mocked responses.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "images",
+ "problem": "Obsidian cannot generate or edit images itself, so users must leave the app, call an image API elsewhere, and move the resulting files into the vault by hand.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "66dbbc08fa2e1d8fb7cbcfd7261e5d22c718af12",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "works with the official OpenAI API and any OpenAI-compatible API relay",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI or OpenAI-compatible relay API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sidebar and command-palette tool that generates and edits images through the OpenAI GPT Image API and saves them into the vault.",
+ "tags": [
+  "openai",
+  "openai-compatible",
+  "image-generation",
+  "api-key",
+  "byok"
+ ],
+ "textHash": "8a325183cc6dccb8459e9ef84bfdcebeef4a0d1b"
+}

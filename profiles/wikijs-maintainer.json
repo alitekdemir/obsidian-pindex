@@ -1,0 +1,67 @@
+{
+ "also": [
+  "publishing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish notes from a sync folder to Wiki.js pages over GraphQL",
+  "Detect remote drift before every push with conflict dialogs and line diffs",
+  "Pull wiki changes back into the vault",
+  "Translate Obsidian Markdown to Wiki.js markup (wikilinks, callouts)",
+  "Import existing wiki pages as notes with snapshots"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Warns that on mobile a redirect can carry the API key to another server, and that devices still on version 0.6.0 or earlier can fall back to an older key; full getting-started and troubleshooting docs live in an external documentation index.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian notes stay local Markdown, so getting them into a Wiki.js wiki means manual copying with no drift detection, risking silent overwrites of remote changes.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "548a1672ee30a04b9034132b3985a7bc9dc6e0c0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "publishes and syncs notes from one folder of your vault to a Wiki.js 2.x instance over its GraphQL API",
+   "plugin": "Wiki.js",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Wiki.js 2.x instance reachable over HTTPS",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Wiki.js API key from a group with page write access",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Publishes and syncs notes from one vault folder to a Wiki.js 2.x instance over GraphQL, with drift detection before every push.",
+ "tags": [
+  "graphql",
+  "api-key",
+  "two-way-sync",
+  "conflict-resolution",
+  "wikilinks",
+  "callouts"
+ ],
+ "textHash": "725e43aef13220087e3604365155a501b951ae1d"
+}

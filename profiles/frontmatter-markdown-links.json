@@ -1,0 +1,67 @@
+{
+ "also": [
+  "properties"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render each link in multi-link property values separately",
+  "Make property links clickable in Source mode, Live Preview, and Reading",
+  "Resolve property links as backlinks",
+  "Handle wikilinks, markdown links, and embeds in properties",
+  "Steer link updates on rename to the renamed link alone"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is an interactive demo vault available online, via command on desktop, or as a downloadable zip from Releases; beta versions are offered via BRAT.",
+ "intent": "alternative",
+ "intentEvidence": "Supersedes Frontmatter Links: covers its link rendering",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Obsidian treats a property value holding several links as one broken link, so those links are not clickable and do not count as backlinks.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "1350de02cf77bdbbf756df73044d63b6c983775a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Supersedes Frontmatter Links: covers its link rendering",
+   "plugin": "Frontmatter Links",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Rename and delete handling itself belongs to Advanced Rename and Delete Handler since version 3.0.0",
+   "plugin": "Advanced Rename and Delete Handler",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Advanced Rename and Delete Handler",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Frontmatter link handler that makes each link in a property value clickable, resolvable, and counted as a backlink.",
+ "tags": [
+  "backlinks",
+  "wikilinks",
+  "embeds",
+  "broken-links",
+  "yaml"
+ ],
+ "textHash": "2cbaca8a89fcc281c3fbb7390a4189def2965073"
+}

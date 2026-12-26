@@ -1,0 +1,120 @@
+{
+ "also": [
+  "research",
+  "annotation"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Read academic PDFs in a pdf.js reader with theme-aware page colors",
+  "Annotate papers with highlights, underlines, sticky notes, text boxes, area images and ink",
+  "Turn citations into links that open cited papers or jump to the reference list",
+  "Import papers by arXiv id, DOI or link and build linked paper notes with references",
+  "Export annotated PDF copies and sync annotations across devices"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Graph view",
+   "Outline",
+   "Page preview",
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free, no account or payment; works offline except citation lookups, imports and reference refresh; phones untested; OpenReview links unsupported; the manifest's 'AI summaries' were written only by Paper+ 1.1.0 and earlier.",
+ "intent": "alternative",
+ "intentEvidence": "Paper+ opens PDFs in place of Obsidian's built-in viewer.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "Obsidian's built-in PDF viewer offers no annotation tools, citation resolution or linked paper library for reading academic papers.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "8555be19d1be59949380d6ff2832c687828fe083",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It has its own PDF reader built on pdf.js",
+   "plugin": "pdf.js",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The toolbar has Zotero's annotation tools, in Zotero's order",
+   "plugin": "Zotero",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Refresh references fills the note's References section from Semantic Scholar.",
+   "plugin": "Semantic Scholar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It looks the paper up on Semantic Scholar, arXiv and OpenAlex",
+   "plugin": "arXiv",
+   "type": "integrates"
+  },
+  {
+   "evidence": "send arXiv ids, DOIs and paper titles to arXiv, Semantic Scholar and OpenAlex",
+   "plugin": "OpenAlex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "send the reference text, and the open paper's arXiv id or DOI, to Semantic Scholar and Crossref",
+   "plugin": "Crossref",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A Google Scholar search, if nothing else matches.",
+   "plugin": "Google Scholar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenReview only lets web browsers in, so its links don't work.",
+   "plugin": "OpenReview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Annotations and ink are stored so that iCloud (or any sync that copies whole files) can't lose them",
+   "plugin": "iCloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Paper+ opens PDFs in place of Obsidian's built-in viewer.",
+   "plugin": "Obsidian's built-in viewer",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Semantic Scholar API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "iCloud",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Academic paper reader: a pdf.js PDF reader with Zotero-style highlights, notes and ink, citation links, paper notes, library import, export and cross-device sync.",
+ "tags": [
+  "pdf-annotation",
+  "citations",
+  "highlights",
+  "semantic-scholar",
+  "arxiv",
+  "openalex",
+  "crossref"
+ ],
+ "textHash": "da66d88b1436423277dee43a970a5684b2ba355f"
+}

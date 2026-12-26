@@ -1,0 +1,65 @@
+{
+ "also": [
+  "utilities",
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Record pass activations and count remaining uses",
+  "Show time left on the running pass and days to the deadline",
+  "Calculate the latest start that still fits every remaining use",
+  "Export .ics calendar reminders and show in-app alerts before a pass ends",
+  "Add a Countdown view to Bases and a pass-countdown code block"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general-purpose timer or Pomodoro clock; it tracks uses and deadlines of a multi-use pass.",
+ "extras": "Free and MIT licensed, makes no network requests and needs no account or key. One pass type per vault; in-app reminders only appear while Obsidian is open; calendar alerts require re-exporting the .ics after recording new passes. Needs Obsidian 1.10 or later. Agent skill files for Claude Code and Codex are included.",
+ "intent": "improve",
+ "intentEvidence": "Countdown view for Bases. In any base, switch the view to Countdown: one card per note",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The plugin started with a Japanese mobile data bundle (52 uses of 7-day unlimited data, to be activated by 24 August 2027).",
+ "primary": "dates",
+ "problem": "Prepaid bundles of fixed-length uses with a last activation date do not tell you how many uses remain or when the next one must be started.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "ef959002181d99f36c5461050931dda179b22077",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the data.json of the older tracker it grew out of (povo-7day-tracker)",
+   "plugin": "povo-7day-tracker",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Copy the folder into ~/.claude/skills/ for Claude Code",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Copy the folder into ~/.claude/skills/ for Claude Code or ~/.codex/skills/ for Codex",
+   "plugin": "Codex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Tracks a multi-use pass with a fixed length and activation deadline, counting remaining uses, time left and the latest start date.",
+ "tags": [
+  "countdown",
+  "reminders",
+  "ics",
+  "notifications"
+ ],
+ "textHash": "ac90947700e7e4373d07237da48579defc447a0c"
+}

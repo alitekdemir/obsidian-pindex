@@ -1,0 +1,70 @@
+{
+ "also": [
+  "formatting"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Format bare URLs into rich bookmarks with page title and favicon",
+  "Reformat, rename, or reset existing link labels",
+  "Insert a bookmark grid of favorite sites with drag-to-reorder",
+  "Adjust grid icon size, spacing, and colors",
+  "Look up titles and icons online via a Bookmarkify token"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bookmarks",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Each lookup sends the full URL, including query parameters, and your read-only token to Bookmarkify, which logs successful lookups against your account; keep data.json private because it holds the token. Token is free; Obsidian 1.13.0 or later on desktop or mobile required.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Bare URLs in a reading list give no clue which article they point to, so finding the right one means reopening every tab.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "b05f6516e783d0f1d2f51ce8fe848c7db178e7dd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "a free Bookmarkify token for online title and icon lookups",
+   "plugin": "Bookmarkify",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Move to another line to see the site icon and Obsidian Web Clipper.",
+   "plugin": "Obsidian Web Clipper",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Bookmarkify access token",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Bookmarkify",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Link formatter that turns bare URLs into rich bookmarks showing the site's favicon and title, plus a bookmark grid of favorite sites.",
+ "tags": [
+  "link-previews",
+  "bookmarks",
+  "web-clipper"
+ ],
+ "textHash": "0d3783b3364fc1f4e381299b8033899fe1473ae3"
+}

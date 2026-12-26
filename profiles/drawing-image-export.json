@@ -1,0 +1,57 @@
+{
+ "also": [
+  "images"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export tldraw drawings as SVG",
+  "Export tldraw drawings as PNG",
+  "Set a transparent, light or dark export background",
+  "Auto-export when a drawing is saved",
+  "Skip images changed outside the plugin using checksums"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; tested with Obsidian 1.15.1 and tldraw 1.35.1 on macOS. It relies on tldraw's internal live editor interface and may need updates when tldraw changes. Exports use the visible page, and a cleared page produces a 1 x 1 image. It makes no network requests and stores checksums in Obsidian's local storage.",
+ "intent": "improve",
+ "intentEvidence": "independent desktop companion for the tldraw community plugin",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Drawings made in the tldraw plugin exist only inside its editor, so there is no image file to embed or reuse without exporting each one by hand.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "49e69ab6378d0178fc13ee8129e1b1d83e6ba834",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "independent desktop companion for the tldraw community plugin",
+   "plugin": "tldraw",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "tldraw",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Desktop companion for the tldraw plugin that saves SVG and PNG copies of drawings next to their source notes.",
+ "tags": [
+  "svg",
+  "png",
+  "autosave"
+ ],
+ "textHash": "51520128ce36e652b97d1360891d014c21c7958a"
+}

@@ -1,0 +1,65 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with Gemini in a streaming sidebar agent",
+  "Read up to 15 notes in one tool call",
+  "Search filenames, note contents and tags locally",
+  "Apply search-and-replace edits to notes",
+  "Compress stale tool output and history"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a transcription or dictation tool; it is a Gemini chat assistant that reads and edits vault notes.",
+ "extras": "Connects directly to Google's Gemini API with no telemetry or third-party servers; distributed as a beta via BRAT. Optional AGENTS.md context injection and Markdown session logging.",
+ "intent": "alternative",
+ "intentEvidence": "Gemini Turbo Scribe is a clean-room rewrite focused on parallel tool calling, batch/diff tools",
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built as a clean-room rewrite of Gemini Scribe focused on parallel tool calling, batch/diff tools and minimal token and request overhead.",
+ "primary": "ai",
+ "problem": "Agent-style AI assistants in Obsidian spend many requests and tokens by rewriting whole notes and resending long conversation histories.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "5d714f8b18606c7910c749fcc9868191447cd395",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Inspired by Gemini Scribe by Allen Hutchison",
+   "plugin": "Gemini Scribe",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Install the BRAT community plugin in Obsidian.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Gemini API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Gemini chat assistant for the vault that runs parallel tool calls, batch reads and targeted edits, and compacts context to save tokens.",
+ "tags": [
+  "gemini",
+  "ai-chat",
+  "llm",
+  "tool-calling",
+  "api-key",
+  "image-generation"
+ ],
+ "textHash": "c652c4d2cad9a88ec41e1e95d5ae900ad31893ee"
+}

@@ -1,0 +1,63 @@
+{
+ "also": [
+  "visualization",
+  "data"
+ ],
+ "audience": [
+  "network administrators"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Record devices, ports, VLANs and addresses as notes",
+  "Draw a topology diagram from the notes",
+  "Run health checks with one-tap fixes",
+  "Calculate PoE and power budgets",
+  "Export dnsmasq, hosts, CSV and cable schedules"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Tags view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a network scanner or monitor; it only documents a network from notes and never touches the network itself.",
+ "extras": "Never accesses the network; imports read only pasted text. IPv6 addresses are recorded and shown but left out of the address map and checks. The README warns that reports hold customer data and advises keeping customers in a separate vault. MIT licensed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Network documentation kept as plain notes cannot draw itself, catch contradictions in addresses and cabling, or produce router and DNS config without hand work.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "489223498d3661d7e3d41af2891e25d95247b76f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Export: dnsmasq reservations and host-record lines, /etc/hosts",
+   "plugin": "dnsmasq",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Import: DHCP leases (dnsmasq, ISC dhcpd), nmap output, or a router's client table",
+   "plugin": "nmap",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Network documentation tool that stores devices and VLANs as notes and draws a topology diagram, checks for errors and exports DHCP/DNS config.",
+ "tags": [
+  "diagrams",
+  "svg",
+  "png",
+  "calculator"
+ ],
+ "textHash": "1b64b9890ab479699022ca944d267cda164cfc63"
+}

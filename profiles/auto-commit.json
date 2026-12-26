@@ -1,0 +1,65 @@
+{
+ "also": [
+  "backup",
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Commit vault changes every five minutes",
+  "Commit on demand from a command",
+  "Show the last commit time in the status bar",
+  "Skip rounds while Git is busy or locked",
+  "Push each commit to one remote when enabled"
+ ],
+ "coreOverlap": {
+  "features": [
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, tested on Linux; the vault folder must already be a Git repository. No history or diff view and no telemetry. Push is off by default and never forces or pulls.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built for people who keep their vault in Git as a safety net and want that history to grow by itself while they write, without syncing or extra panels.",
+ "primary": "git",
+ "problem": "Git history in a vault only grows when you remember to commit, so recent edits have no restore point.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "04f705da15fcfb93e60fd76413db91113b364508",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin runs the git program on your computer in the vault folder",
+   "plugin": "Git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "SSH key that needs no typing",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Commits vault changes to a local Git repository every five minutes or on demand, with an optional push to one remote.",
+ "tags": [
+  "autosave",
+  "version-history",
+  "ssh"
+ ],
+ "textHash": "f168d89d66005d8673c9c12c0c505aa0ea024ab4"
+}

@@ -1,0 +1,83 @@
+{
+ "also": [
+  "ai",
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Schedule note reviews with FSRS and SM-2",
+  "Generate AI multiple-choice questions from notes",
+  "Tutor notes through atomic learning objectives",
+  "Import, export, and sync Anki decks",
+  "Manage calendar events and Pomodoro sessions"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Warns users to preserve data.json on update because it contains review schedules and MCQ questions; local-first with no telemetry, and AI, TTS, web lookup, and Anki features are optional.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "flashcards",
+ "problem": "Obsidian notes have no built-in spaced repetition scheduling, quiz generation, or structured study sessions to support retention.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "21c60a348a9cf06ef7399de1bee833d8de357a67",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Import a .apkg from Anki with Import an Anki deck",
+   "plugin": "Anki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "which needs the AnkiConnect add-on",
+   "plugin": "AnkiConnect",
+   "type": "integrates"
+  },
+  {
+   "evidence": "We adapted parts of Aloud’s word timing, recognition point and media synchronization code under the MIT license.",
+   "plugin": "Obsidian Aloud TTS",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Anki",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "AnkiConnect",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Spaced repetition plugin that schedules note reviews with FSRS and SM-2, generates AI quizzes, and includes a tutor, timer, and calendar.",
+ "tags": [
+  "spaced-repetition",
+  "fsrs",
+  "sm-2",
+  "anki",
+  "pomodoro",
+  "quizzes",
+  "active-recall",
+  "llm"
+ ],
+ "textHash": "59785c2c2b1cf0d072ed0ed1bbb02190234d71ea"
+}

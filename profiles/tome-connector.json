@@ -1,0 +1,86 @@
+{
+ "also": [
+  "ttrpg"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Send statblocks, encounters, maps and props to Tome",
+  "Sync player characters and items to Tome",
+  "Compile folders into PDF references",
+  "Import folders as Storybook adventures"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Folder PDF export is desktop-only and always light theme; Storybook format is in docs/authoring-adventures.md, and 1.1.0 requires a Tome server from 11 September 2026 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "TTRPG content kept in Obsidian vaults is not available in a Tome server without manual transfer of statblocks, maps, characters and notes.",
+ "profiledAt": "2026-12-16",
+ "provider": "Google",
+ "readmeHash": "64de1a6f794491712b93ee326febc48034a90dfd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "sends selected note content to a Tome server",
+   "plugin": "Tome",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Fantasy Statblocks statblock YAML blocks",
+   "plugin": "Fantasy Statblocks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Encounter encounter YAML blocks",
+   "plugin": "Encounter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Map View zoommap and Leaflet leaflet YAML blocks",
+   "plugin": "Map View",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Map View zoommap and Leaflet leaflet YAML blocks",
+   "plugin": "Leaflet",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Tome server",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Tome API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Connector that sends statblocks, maps, props, encounters and characters to a Tome server and compiles folders into PDF references.",
+ "tags": [
+  "api-key",
+  "dnd-5e",
+  "statblocks",
+  "character-sheet",
+  "image-compression",
+  "secret-storage"
+ ],
+ "textHash": "ff8d34740bc5cb60f7fa6b14f2e357e9d0a3ed5f"
+}

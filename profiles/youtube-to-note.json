@@ -1,0 +1,112 @@
+{
+ "also": [
+  "video"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Fetch YouTube transcripts, metadata and thumbnails",
+  "Generate structured Markdown notes with a chosen AI provider and automatic fallback",
+  "Apply seven output formats with per-format prompt overrides",
+  "Process batches of URLs, retrying only failed videos",
+  "Transcribe caption-less videos from audio via Gemini"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Plugin itself is free; AI providers may charge for usage. API keys are stored in the plugin's data.json unless environment-variable mode is enabled. A separate user manual and AUDIT.md cover troubleshooting and deferred items.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Turning a YouTube video into a structured note means fetching its transcript and prompting an AI outside Obsidian, and summaries built from titles alone miss what was actually said.",
+ "profiledAt": "2026-12-19",
+ "provider": "PrimeIntellect",
+ "readmeHash": "5aeacd6f2df13bb07ea92d58970c8d2c7982e88a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "YouTube (youtube.com, and img.youtube.com for thumbnails) for the video's title, thumbnail, description and captions",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With Gemini, the YouTube link itself may also be sent so Gemini can watch the video",
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Fastest text generation",
+   "plugin": "Groq",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Access to Claude, GPT-4o, Gemini, Llama, etc.",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Free inference models",
+   "plugin": "Hugging Face",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cloud-hosted Ollama models",
+   "plugin": "Ollama Cloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "local Ollama needs no key",
+   "plugin": "Ollama (local)",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the plugin runs the yt-dlp program you have installed, which writes caption files to your system's temporary folder",
+   "plugin": "yt-dlp",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key (Gemini, Groq, OpenRouter, Hugging Face, or Ollama Cloud)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "AI provider account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "local Ollama server",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "yt-dlp",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Plugin that turns YouTube videos into structured Markdown notes from their transcripts using a chosen AI provider, with seven output formats.",
+ "tags": [
+  "youtube",
+  "gemini",
+  "openrouter",
+  "groq",
+  "ollama",
+  "hugging-face",
+  "transcription",
+  "summarization"
+ ],
+ "textHash": "5302068415fd4271dabc4fa87054915609abfb07"
+}

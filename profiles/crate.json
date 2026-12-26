@@ -1,0 +1,90 @@
+{
+ "also": [
+  "tasks",
+  "research"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault across desktop and mobile with file history and conflict copies",
+  "Store reminders as Markdown in the vault with phone and desktop notifications",
+  "Save links, articles and YouTube transcripts to a reading list with highlights in Markdown",
+  "Deploy the server to Cloudflare, your own computer, or Docker",
+  "Encrypt synced content end-to-end optionally"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Feature guides, hosting and privacy docs live outside this README; README warns sync is not a backup and that without encryption whoever runs the server can read synced content.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Built for people who want to own the infrastructure behind their vault sync, with no hosted service and no Crate account.",
+ "primary": "syncing",
+ "problem": "Obsidian users who want to own the infrastructure behind their vault sync have no self-hosted option, and reminders and read-it-later aren't built in.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ce3f93ec2a1c19b7ea4021d20b5f01e4f859cbfe",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The installation guide also covers pre-releases with BRAT and installing release files by hand.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Deploy it into your own Cloudflare account, or run the same server on your own computer or in Docker.",
+   "plugin": "Cloudflare",
+   "type": "integrates"
+  },
+  {
+   "evidence": "run the same server on your own computer or in Docker",
+   "plugin": "Docker",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Cloudflare",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Cloudflare",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Docker",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 3
+ },
+ "summary": "Self-hosted Obsidian vault sync, reminders and reading list on Cloudflare or your own server.",
+ "tags": [
+  "self-hosted",
+  "cloudflare",
+  "docker",
+  "reminders",
+  "read-later",
+  "end-to-end-encryption",
+  "youtube",
+  "notifications"
+ ],
+ "textHash": "9b1633f989ed1ff9457012dc34bacbf21fb3720b"
+}

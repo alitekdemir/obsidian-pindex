@@ -1,0 +1,65 @@
+{
+ "also": [
+  "csv",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open .xlsx workbooks in a tabbed sheet view from the file explorer",
+  "Edit cells by typing with formulas, undo/redo, and clipboard paste",
+  "Save only changed cells, keeping backups and refusing stale external changes",
+  "Hand selected ranges to Markdown, JSON or an AI agent",
+  "Find cells and aggregate selections into Markdown tables"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Node zlib unavailable on mobile); no auto-save, unsaved edits are lost when Obsidian quits; Korean explanation linked in the README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "tables",
+ "problem": "Obsidian has no way to open or edit .xlsx workbooks, so spreadsheet data must be handled outside the vault or converted, and careless editing can damage untouched parts of the file.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "3cae153213a60d3a24b0fa1c4f8c27a1690f2611",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With Verbex, an AI agent for Obsidian, you can ask about a workbook in plain words",
+   "plugin": "Verbex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ranges travel as tab-separated text, so they paste into Excel and other spreadsheets.",
+   "plugin": "Excel",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Verbex",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Spreadsheet view that opens .xlsx workbooks in a tab, edits cells, saves only changed cells, and hands ranges to Markdown or an AI agent.",
+ "tags": [
+  "excel",
+  "spreadsheet",
+  "clipboard",
+  "ai-agents",
+  "token-usage"
+ ],
+ "textHash": "97eb51ebca11cc020a9594949015a0b689b3a723"
+}

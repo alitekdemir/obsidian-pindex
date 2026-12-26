@@ -1,0 +1,137 @@
+{
+ "also": [
+  "automation",
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with notes and PDFs across Gemini, OpenAI, Anthropic, OpenRouter, Grok, OpenCode, local LLMs, and CLI agents",
+  "Automate multi-step tasks with a visual workflow builder, branching decisions, hotkeys, and event triggers",
+  "Search the vault by meaning with local RAG vector search, hybrid BM25, and reranking",
+  "Read, write, search, and edit notes through AI function calling with confirm-before-apply editing",
+  "Extend the AI with MCP servers, agent skills, web search, image generation, and live voice conversation"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Slash commands",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Discord bot support was split out into the separate LLM Connect Hub plugin; mobile support is experimental and CLI providers, stdio MCP, shell nodes, and external RAG indexes are desktop-only; forgetting the encryption password makes encrypted files unrecoverable.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in AI chat with your notes, meaning-based search, or multi-step automation, so users must juggle separate AI tools, providers, and services.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "3398c91fe149852b05b18bd8700bcffd2087af73",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "When both plugins are enabled, LLM Hub supplies Dashboard Hub with its configured AI models",
+   "plugin": "Dashboard Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "LLM Hub supplies Discussion Hub with its configured API, CLI, and local text models",
+   "plugin": "Discussion Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "LLM Connect Hub connects to Discord and Kakeratta, using the models, RAG, skills, and Vault tools exposed by LLM Hub",
+   "plugin": "LLM Connect Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Models contributed by Gemini Helper and Local LLM Hub can participate in the same discussion",
+   "plugin": "Gemini Helper and Local LLM Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Based on kepano/obsidian-skills",
+   "plugin": "kepano/obsidian-skills",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Install speech-popup and a microphone button appears above the send button",
+   "plugin": "speech-popup",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Access current information with source links through Tavily or Brave Search",
+   "plugin": "Tavily or Brave Search",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key (Gemini, OpenAI, Anthropic, OpenRouter, Grok, OpenCode)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "local LLM server (Ollama, LM Studio, vLLM, AnythingLLM, OpenCode)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "coding agent CLI (Antigravity CLI, Claude Code, Codex CLI)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "CLI provider account (Antigravity, Claude, Codex)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "speech-popup",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Tavily or Brave Search",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Dashboard Hub",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Discussion Hub",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Connect Hub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "AI assistant for Obsidian offering multi-provider chat with notes and PDFs, visual workflow automation, and local RAG semantic search.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "rag",
+  "semantic-search",
+  "mcp",
+  "agent-skills",
+  "tool-calling",
+  "gemini"
+ ],
+ "textHash": "6a83196b6052e5635039fe89c367471009fce0e2"
+}

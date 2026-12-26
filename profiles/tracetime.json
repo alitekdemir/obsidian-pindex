@@ -1,0 +1,58 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Track last-edited time per block",
+  "Show relative-time labels beside blocks",
+  "Restore timestamps on undo and redo",
+  "Migrate timestamps after external file changes",
+  "Configure display format rules with live preview"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a time-tracking or pomodoro tool; it records when each block of a note was last edited.",
+ "extras": "Stores one MessagePack record per Markdown file under the plugin folder, keeping only block hashes, short normalized text fragments and timestamps, never note content. README also documents the release workflow and how to add locales.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "Obsidian only shows a file-level modified date, so there is no way to see when an individual paragraph, heading, list or table was last changed.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "d43dc3556e70feedb9dfd249830c7c4f82bf903c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Install the BRAT plugin and add the repository QuincySx/obsidian-tracetime.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Tracks and displays the last-edited time of each block in a note, with labels aligned to the right of the document area.",
+ "tags": [
+  "timestamps",
+  "local-first",
+  "undo",
+  "touch"
+ ],
+ "textHash": "f18e10e141d5aeaff2f7317095e56767eb1e63fe"
+}

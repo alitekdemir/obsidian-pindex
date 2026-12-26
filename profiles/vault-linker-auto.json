@@ -1,0 +1,66 @@
+{
+ "also": [
+  "folders"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add ranked Related notes blocks to each note",
+  "Generate index pages per top-level folder plus a home page",
+  "Mine candidate topic terms from your vault",
+  "Detect external file changes by polling",
+  "Verify writes byte-for-byte and roll back on mismatch"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13.0 or later; older versions stay on the last compatible release (0.2.2).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Auto-link plugins write inline links into your text, rank nothing, and miss files changed outside Obsidian when no file event fires.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "399e1ff855ef0d9bc59c72cd65dbefcd49dfc950",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With BRAT (updates automatically): install the BRAT plugin, choose Add beta plugin, and enter goldenxingxing/obsidian-vault-linker.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "it reads templates.json, plugins/templater-obsidian/data.json and daily-notes.json from your Obsidian config folder",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Auto-link plugin that adds a ranked Related notes block to each note and an index page per top-level folder, in plain Markdown, without touching your text.",
+ "tags": [
+  "auto-linking",
+  "backlinks",
+  "wikilinks",
+  "moc"
+ ],
+ "textHash": "2c15169716fd33e9cb262f805303218553c8e146"
+}

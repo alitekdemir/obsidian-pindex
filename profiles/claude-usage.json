@@ -1,0 +1,75 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Show Claude plan and usage windows in the status bar",
+  "Read the Claude OAuth token from the credentials file or macOS keychain",
+  "Poll the Anthropic usage endpoint on a configurable interval",
+  "Display Gemini/Antigravity usage via the agy CLI when enabled",
+  "Back off exponentially and persist error state on API failures"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Independent community project, not affiliated with Anthropic; uses an undocumented Anthropic OAuth endpoint that may change or stop working at any time. Desktop only, Obsidian 1.13.0 or newer.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "status-bar",
+ "problem": "Obsidian has no way to show your Claude subscription usage, so you must check the Claude app or website to see how much of your 5-hour or weekly window is left.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "435bccae5d68787cc2358e6d20594f2029c860f5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claude Code installed and signed in via /login",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Antigravity CLI (agy) installed and signed in (agy login)",
+   "plugin": "Antigravity CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Claude",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Antigravity CLI (agy)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Status-bar plugin that shows Claude subscription usage (5-hour and weekly windows), with optional Gemini/Antigravity usage via the agy CLI.",
+ "tags": [
+  "claude",
+  "gemini",
+  "antigravity",
+  "oauth"
+ ],
+ "textHash": "bb9a8574a68a0d35a7184a7312a815e28d036acd"
+}

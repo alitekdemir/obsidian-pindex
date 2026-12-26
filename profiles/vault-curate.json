@@ -1,0 +1,87 @@
+{
+ "also": [
+  "graph",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search notes by meaning, merging keyword, semantic, and fuzzy title ranking",
+  "Draw semantic relation graphs, semantic paths, and expandable canvases around notes",
+  "Rediscover forgotten Cold notes through Hot/Cold tiering and Discover",
+  "Promote suggested unlinked edges to wikilinks or dismiss pairs forever",
+  "Write descriptions, tags, and topic-grouped MOCs with optional local LLM curation"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Canvas",
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an automatic AI note-rewriter; AI curation is off by default, and every connection is only a suggestion you approve.",
+ "extras": "Obsidian Developer Dashboard audit flags vault enumeration, bundled new Function, and filesystem access; disclosed as intentional. API keys are stored plain text in data.json — exclude from sync or git. Mobile refuses oversized indexes over 300 MB.",
+ "intent": "improve",
+ "intentEvidence": "invisible connections the native graph view can't show you",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The author built it because piled-up notes became unfindable without exact keywords, related notes stayed scattered, and years of notes turned into lost memories — and he refused an AI that mindlessly reorganizes all notes into a wiki.",
+ "primary": "search",
+ "problem": "Notes pile up until you cannot find them without the exact keyword you used, related notes stay scattered and unlinked, and old notes are never revisited.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "7d473f3adb49c1b2c9c181c3a779e1ef8a362323",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Optional: Ollama / any OpenAI-compatible endpoint for higher-end embedding or LLM models",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Obsidian 1.12+ ships an official CLI, and Vault Curate is scriptable through it",
+   "plugin": "Obsidian CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Via BRAT (optional, tracks GitHub releases)",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible server",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Local-first semantic search, relation graphs, semantic paths, and Hot/Cold rediscovery for Obsidian notes, strong on Chinese/CJK, with optional AI curation.",
+ "tags": [
+  "semantic-search",
+  "local-first",
+  "byok",
+  "embeddings",
+  "chinese",
+  "cjk",
+  "ollama",
+  "llm"
+ ],
+ "textHash": "4626c32b561bf9a5418fc64f78b5f196e4432a6c"
+}

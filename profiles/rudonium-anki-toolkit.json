@@ -1,0 +1,75 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Convert Markdown notes into Anki flashcards using custom card rules",
+  "Sync cards, fields, and media bidirectionally with per-change previews",
+  "Audit decks for missing links, duplicate fields, and sync errors",
+  "Create cloze and image-occlusion cards with drawn masks",
+  "Migrate existing card files from Obsidian_to_Anki and other plugins"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "GPL-3.0-only; development and support on GitFlic with a GitHub mirror for releases; full documentation, quick start, and a Russian wiki are linked from the README; no telemetry and no Rudonium account required.",
+ "intent": "alternative",
+ "intentEvidence": "Rudonium is based on Obsidian_to_Anki 3.6.0, by Pseudonium and the upstream contributors.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "flashcards",
+ "problem": "Obsidian has no built-in spaced-repetition flashcards, so notes must be copied into Anki by hand and edits drift apart between the two apps.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "a854a1aab4ad5ee0e440bfe3845431a6901f22e9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Rudonium is based on Obsidian_to_Anki 3.6.0, by Pseudonium and the upstream contributors.",
+   "plugin": "Obsidian_to_Anki",
+   "type": "fork"
+  },
+  {
+   "evidence": "Rudonium sends card fields, tags, deck names and linked media to the configured AnkiConnect endpoint.",
+   "plugin": "AnkiConnect",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Open desktop Anki on the computer where you use Obsidian.",
+   "plugin": "Anki",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Anki",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "AnkiConnect",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Flashcard toolkit that turns Markdown notes into Anki cards, syncs bidirectionally, previews changes, audits decks, and migrates existing card files.",
+ "tags": [
+  "anki",
+  "spaced-repetition",
+  "cloze",
+  "image-occlusion",
+  "migration",
+  "two-way-sync"
+ ],
+ "textHash": "2af4b534a45b627acd0d004497a4e9f430bae011"
+}

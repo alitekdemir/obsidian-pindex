@@ -1,0 +1,171 @@
+{
+ "also": [
+  "csv",
+  "charts"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Draft ledger entries from receipt photos and notes with AI, held as drafts until confirmed",
+  "Import bank and payment app statements (CSV) with on-device parsing and AI category suggestions",
+  "Record multi-currency expenses, refunds, transfers and income in monthly Markdown tables",
+  "Set monthly budgets per category with progress bars and charts",
+  "Export CSV, group by day, search and filter the ledger"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not double-entry bookkeeping: it records income but does not model account balances.",
+ "extras": "Free, MIT licence, no account or server of its own, no analytics; needs Obsidian 1.13 or later. Plugin id changed from ai-accounting-plugin to ai-accounting in 0.4.0 (old settings read once on first start).",
+ "intent": "improve",
+ "intentEvidence": "switch the view to Ledger: the total, the average and one bar per note",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "finance",
+ "problem": "Obsidian has no ledger: receipts and expenses stay scattered across notes, multi-currency amounts need converting by hand, and nothing checks an entry before it is recorded.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "c4350c165cf875fcef7c6a4cc4963495af23b85c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Providers: OpenAI, Anthropic and Gemini first, then DeepSeek, OpenRouter, Qwen, Kimi, Zhipu GLM, SiliconFlow, Ollama, LM Studio",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Providers: OpenAI, Anthropic and Gemini first, then DeepSeek, OpenRouter, Qwen, Kimi, Zhipu GLM, SiliconFlow, Ollama, LM Studio",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Providers: OpenAI, Anthropic and Gemini first, then DeepSeek, OpenRouter, Qwen, Kimi, Zhipu GLM, SiliconFlow, Ollama, LM Studio",
+   "plugin": "Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Providers: OpenAI, Anthropic and Gemini first, then DeepSeek, OpenRouter, Qwen, Kimi, Zhipu GLM, SiliconFlow, Ollama, LM Studio",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Providers: OpenAI, Anthropic and Gemini first, then DeepSeek, OpenRouter, Qwen, Kimi, Zhipu GLM, SiliconFlow, Ollama, LM Studio",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Providers: OpenAI, Anthropic and Gemini first, then DeepSeek, OpenRouter, Qwen, Kimi, Zhipu GLM, SiliconFlow, Ollama, LM Studio",
+   "plugin": "Qwen",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Providers: OpenAI, Anthropic and Gemini first, then DeepSeek, OpenRouter, Qwen, Kimi, Zhipu GLM, SiliconFlow, Ollama, LM Studio",
+   "plugin": "Kimi",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Providers: OpenAI, Anthropic and Gemini first, then DeepSeek, OpenRouter, Qwen, Kimi, Zhipu GLM, SiliconFlow, Ollama, LM Studio",
+   "plugin": "Zhipu GLM",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Providers: OpenAI, Anthropic and Gemini first, then DeepSeek, OpenRouter, Qwen, Kimi, Zhipu GLM, SiliconFlow, Ollama, LM Studio",
+   "plugin": "SiliconFlow",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Providers: OpenAI, Anthropic and Gemini first, then DeepSeek, OpenRouter, Qwen, Kimi, Zhipu GLM, SiliconFlow, Ollama, LM Studio",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Providers: OpenAI, Anthropic and Gemini first, then DeepSeek, OpenRouter, Qwen, Kimi, Zhipu GLM, SiliconFlow, Ollama, LM Studio",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Copy the whole folder into ~/.claude/skills/ for Claude Code or ~/.codex/skills/ for Codex",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Copy the whole folder into ~/.claude/skills/ for Claude Code or ~/.codex/skills/ for Codex",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code, Codex and Gemini through Antigravity (agy) on this computer can read note text and file statement rows",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Free, from frankfurter.app, cached in the plugin folder",
+   "plugin": "frankfurter.app",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Alipay, WeChat Pay, Japanese bank and card exports and plain Date / Description / Amount files are read on this device",
+   "plugin": "Alipay",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Alipay, WeChat Pay, Japanese bank and card exports and plain Date / Description / Amount files are read on this device",
+   "plugin": "WeChat Pay",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Report a problem and Suggest a feature at the bottom of the settings open a GitHub issue form",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "switch the view to Ledger: the total, the average and one bar per note",
+   "plugin": "Bases",
+   "type": "extends"
+  },
+  {
+   "evidence": "CSV export, optional copy to daily notes",
+   "plugin": "Daily notes",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code or Codex",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Multi-currency Markdown ledger where AI drafts receipt and note entries for your review before saving, with budgets, refunds, transfers, charts and CSV export.",
+ "tags": [
+  "budgeting",
+  "currency",
+  "wechat",
+  "chinese",
+  "japanese",
+  "openai",
+  "claude-code",
+  "antigravity"
+ ],
+ "textHash": "f32432a4b4fe075d1b485c2b067495de8ca3bf10"
+}

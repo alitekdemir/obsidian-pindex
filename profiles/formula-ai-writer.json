@@ -1,0 +1,77 @@
+{
+ "also": [
+  "ai",
+  "latex"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate LaTeX from a formula name",
+  "Insert inline or block math at the cursor",
+  "Convert selected text into a formula",
+  "Copy generated LaTeX to the clipboard",
+  "Switch between $...$ and $$...$$ delimiters after generation"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Math"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a spreadsheet formula tool; it generates LaTeX math from a formula name.",
+ "extras": "Sends the text typed in the input box and the API key to the configured endpoint; the key is stored in plain text in the plugin's data.json. TeX math must be enabled in Obsidian settings for formulas to render. Command names in the README are in Chinese.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "math",
+ "problem": "Writing LaTeX math by hand is slow and error-prone when you know a formula's name but not its syntax.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "9b1ed4f2091f3bb78bb605ce868eb32dd91a34dd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Any OpenAI-compatible endpoint works: OpenAI, DeepSeek, Zhipu, Qwen, Ollama, etc.",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Any OpenAI-compatible endpoint works: OpenAI, DeepSeek, Zhipu, Qwen, Ollama, etc.",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you use a local endpoint such as Ollama, nothing leaves your machine.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "API key for an OpenAI-compatible endpoint",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible API endpoint",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Modal that turns a formula name into LaTeX, inline or block, and inserts it at the cursor or copies it.",
+ "tags": [
+  "openai-compatible",
+  "byok",
+  "api-key",
+  "ollama",
+  "deepseek"
+ ],
+ "textHash": "f568ac290f2d72ed704971f45a30bf95adfbbb30"
+}

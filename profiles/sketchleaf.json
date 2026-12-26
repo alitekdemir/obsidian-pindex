@@ -1,0 +1,83 @@
+{
+ "also": [
+  "latex",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert inline drawing boards in Markdown notes from the command palette",
+  "Sketch and diagram with pressure-sensitive ink, highlighters, eraser and 14 templates with connected nodes",
+  "Export or copy boards and selections as PNG or SVG, backing up editable SVGs in the vault",
+  "Edit a shared board live on two paired devices over Wi-Fi with QR pairing and companion mode",
+  "Convert handwritten equations to LaTeX with Gemini, Qwen or OpenAI, correcting misreads in Formula Studio"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.8.7+. AI recognition sends handwriting images to the provider, which may charge for recognition and tests; keys use Obsidian secret storage and sync to paired devices over an encrypted connection. Pair only trusted devices, as either can edit boards across the vault. English and Chinese UI; MIT license; user guide, release notes and connection help linked elsewhere.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The author types most notes on a computer but prefers a pen for fractions, sketches and diagrams, and built Sketchleaf to keep typing on the computer while writing on an iPad in the same Obsidian note.",
+ "primary": "drawing",
+ "problem": "Obsidian has no way to sketch or handwrite inside a note, so fractions, sketches and diagrams must be drawn awkwardly with a mouse or kept outside the note.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "d362923d891ac3e30a2134d64bc6121a2507a9f8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "choose Gemini, Qwen or OpenAI, select a model, enter your API key and click Save",
+   "plugin": "Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "choose Gemini, Qwen or OpenAI, select a model, enter your API key and click Save",
+   "plugin": "Qwen",
+   "type": "integrates"
+  },
+  {
+   "evidence": "choose Gemini, Qwen or OpenAI, select a model, enter your API key and click Save",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Optional Cloudflare pairing (Beta) helps when the computer cannot host the local pairing service.",
+   "plugin": "Cloudflare",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Gemini, Qwen or OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Cloudflare pairing service",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Inline drawing boards in Markdown notes with pen sketching, SVG stroke export, live two-device editing over Wi-Fi, and AI handwriting-to-LaTeX conversion.",
+ "tags": [
+  "handwriting",
+  "device-pairing",
+  "qr-code",
+  "svg",
+  "whiteboard",
+  "gemini",
+  "qwen",
+  "openai"
+ ],
+ "textHash": "d80568242b0e7df2cf2983abc8404fff0e82693d"
+}

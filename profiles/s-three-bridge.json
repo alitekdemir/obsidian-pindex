@@ -1,0 +1,58 @@
+{
+ "also": [
+  "integrations",
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes and attachments through S3",
+  "Sync community plugin files and settings",
+  "Merge existing files on first connection",
+  "Keep conflict copies and recovery backups",
+  "Preview changes and test S3 connection"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No end-to-end encryption; S3 credentials stay local and are excluded from sync, but other plugins' settings may upload secrets. Do not use symlinks or junctions. Provider may charge; no automatic garbage collection. Actual device acceptance is still pending.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Keeping an Obsidian vault, attachments, plugin installations, and settings in sync across devices without relying on a single storage provider.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "ff7a44cc02e1fc311c646f5c3030d7b2b80a0058",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "S3-compatible storage service or self-hosted S3 server",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Two-way S3 sync plugin for Obsidian notes, attachments, community plugin files, and settings, with conflict copies and local recovery backups.",
+ "tags": [
+  "s3",
+  "two-way-sync",
+  "conflict-resolution",
+  "backups",
+  "self-hosted",
+  "version-history",
+  "plugin-management"
+ ],
+ "textHash": "b6c31e466d44bbffea4c8825789e29f8856e6c21"
+}

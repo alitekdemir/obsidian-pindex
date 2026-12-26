@@ -1,0 +1,78 @@
+{
+ "also": [
+  "editing",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render PlantUML and Mermaid diagrams",
+  "Edit diagram source in place",
+  "Keep persistent text drafts",
+  "Zoom and pan diagram views",
+  "Export static HTML or PDF"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a freehand drawing or handwriting tool; it renders and edits text-based PlantUML and Mermaid diagram source.",
+ "extras": "Desktop-only in v0.4.1; only macOS ARM64 is fully verified, other desktop platforms still need qualification, and mobile/tablet are unsupported. Native tools (PlantUML, Graphviz, a Chromium browser) must be installed manually; the plugin does not download or install them. Rendering is local with no account, payment, or telemetry.",
+ "intent": "improve",
+ "intentEvidence": "Display PlantUML and Mermaid diagrams in Obsidian's native reading view and Live Preview",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian lacks native PlantUML support and in-place diagram source editing, persistent drafts, zoom/pan navigation, and static diagram export.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "2da798ec7409dc3ffcbbcc4d0a3535db528a7f06",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Change the enabled plugin ID from crossnote-preview to diagram-ink",
+   "plugin": "crossnote-preview",
+   "type": "replaces"
+  },
+  {
+   "evidence": "A compatible native PlantUML 1.2026.10 executable",
+   "plugin": "PlantUML",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Native PlantUML 1.2026.10 executable",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Graphviz dot",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Chrome, Edge or Chromium",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Local PlantUML and Mermaid diagram renderer and editor with in-place source editing, persistent drafts, zoom/pan, and static HTML or PDF export.",
+ "tags": [
+  "mermaid",
+  "plantuml",
+  "graphviz",
+  "diagrams",
+  "live-preview"
+ ],
+ "textHash": "af0996b4480d8cb00eb7c6ce1833fb680114e709"
+}

@@ -1,0 +1,63 @@
+{
+ "also": [
+  "ai",
+  "search"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Search vir notes by title and content",
+  "Surface notes related to the open note",
+  "Approve or reject audit-flagged notes",
+  "Show daemon health in the status bar",
+  "Restyle the graph view by project and note type"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; needs the vir CLI and its background daemon, with some features requiring specific vir-cli versions. Graph styling relies on undocumented graph view internals and may break after Obsidian updates. Donation link (Ko-fi).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "So the right note finds you while you're writing, not three searches later.",
+ "primary": "integrations",
+ "problem": "Knowledge distilled from Claude Code sessions lives in a vault but is hard to find while writing, requiring repeated searches.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "49c6cdb1ce386225cddc65be8f7fdb61e4864221",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin is a thin client over the vir CLI — install and configure it first",
+   "plugin": "vir CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "vir CLI",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Sidebar client for the vir CLI that surfaces distilled Claude Code session notes: search, related notes, review queue, and a project-grouped graph.",
+ "tags": [
+  "claude-code",
+  "cli",
+  "ai-agents"
+ ],
+ "textHash": "828aaf3b84667601ab7649aec2eaac7d235a9c61"
+}

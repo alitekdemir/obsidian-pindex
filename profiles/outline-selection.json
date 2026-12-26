@@ -1,0 +1,55 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Draw rounded outlines around text selections",
+  "Toggle Box and Stair outline modes",
+  "Adjust corner radius, border width, and fill opacity",
+  "Hide Obsidian's default selection highlight",
+  "Outline gogoga Table cells while editing"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an outline pane or table of contents; it draws rounded borders around text selections.",
+ "extras": "Hides Obsidian's built-in selection highlight while active; requires Obsidian 1.13.1 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "appearance",
+ "problem": "Obsidian highlights every line of a selection separately, so users cannot see one continuous outline around the whole selection like in LibreOffice.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "9edafc266fb33f58f0998e5a58e75329610005e2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Table cells of gogoga Table are outlined too, while you edit them and in reading view",
+   "plugin": "gogoga Table",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the way LibreOffice does",
+   "plugin": "LibreOffice",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Editor plugin that draws one rounded outline around multi-line text selections instead of per-line highlights.",
+ "tags": [
+  "live-preview",
+  "popout-windows",
+  "mermaid",
+  "dark-mode"
+ ],
+ "textHash": "0516192b3f0a11cde9c13994389698a82a18b859"
+}

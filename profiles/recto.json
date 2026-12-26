@@ -1,0 +1,111 @@
+{
+ "also": [
+  "research",
+  "ocr"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Import Zotero papers with bibliographic metadata, PDF attachments, and collection hierarchy",
+  "Add papers by DOI, arXiv ID, title, or paper page link",
+  "Convert PDFs to Markdown with OCR preserving equations, tables, and illustrations",
+  "Translate papers for bilingual side-by-side reading with synchronized scrolling and PDF comparison",
+  "Copy citations in APA, IEEE, GB/T 7714, MLA 9 or export BibTeX, RIS, CSL-JSON"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter",
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Obsidian desktop only; mobile unsupported. Freemium: PDF conversion currently free, translation uses purchased page credits, AI Q&A has a free daily allowance. Privacy and data handling details live in a separate 'Privacy and data' section referenced by the README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Researchers with hundreds of Zotero papers read by switching between a PDF reader and a translation tool, losing equation and table formatting and leaving passages scattered outside a searchable note collection.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "231937a3d73f20d131ad9fabbbdd0e4d1a35d390",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Import reads Zotero without modifying its database or removing its files.",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Recto Quick Note companion for Zotero 10.0.x adds an editable quick note below the authors",
+   "plugin": "Recto Quick Note companion",
+   "type": "integrates"
+  },
+  {
+   "evidence": "queries OpenAlex, Unpaywall, Crossref, Semantic Scholar, and arXiv directly from your device",
+   "plugin": "OpenAlex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "queries OpenAlex, Unpaywall, Crossref, Semantic Scholar, and arXiv directly from your device",
+   "plugin": "Unpaywall",
+   "type": "integrates"
+  },
+  {
+   "evidence": "queries OpenAlex, Unpaywall, Crossref, Semantic Scholar, and arXiv directly from your device",
+   "plugin": "Crossref",
+   "type": "integrates"
+  },
+  {
+   "evidence": "queries OpenAlex, Unpaywall, Crossref, Semantic Scholar, and arXiv directly from your device",
+   "plugin": "Semantic Scholar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "queries OpenAlex, Unpaywall, Crossref, Semantic Scholar, and arXiv directly from your device",
+   "plugin": "arXiv",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Recto",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Recto translation credits",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Recto Quick Note companion for Zotero 10.0.x",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Zotero paper importer that converts PDFs to Markdown with OCR, translates them for bilingual side-by-side reading, and copies citations.",
+ "tags": [
+  "zotero",
+  "translation",
+  "citations",
+  "bibtex",
+  "arxiv",
+  "doi"
+ ],
+ "textHash": "e192f7bd29b734f8a6a3a5731e022eb3c2e6c4d0"
+}

@@ -1,0 +1,87 @@
+{
+ "also": [
+  "editing",
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Auto-indent and close brackets while typing in code blocks",
+  "Suggest names and expand live templates and postfix snippets",
+  "Check code as you type and offer quick fixes",
+  "Navigate with go to definition, sticky headers and folding",
+  "Format blocks and rewrite code with a local AI model"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a code runner; it edits and checks code inside notes' code blocks, while running code is left to the separate Tahoe Run plugin.",
+ "extras": "Desktop-only features run local tools and write code to temporary files; AI features talk only to Ollama on localhost. Developed and tested on macOS; Windows and Linux desktop support is untested. Other plugins can register completion providers through its API.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "code",
+ "problem": "Code blocks in notes are plain text areas with no indentation help, completion, error checking or navigation, so writing code in Obsidian is slow and error-prone.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "8d860da938a6192829021198e13407116d19e882",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With Tahoe Run: Python and MATLAB suggestions come from the note's running session",
+   "plugin": "Tahoe Run",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With Tahoe Intelligence: Apple Intelligence can be the model for ghost text, ⌘I and equation to code",
+   "plugin": "Tahoe Intelligence",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With Tahoe: suggestion lists, hover docs and problem cards appear as solid, readable cards",
+   "plugin": "Tahoe",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Language servers, checkers and formatters (clangd, Pyright, ruff, etc.)",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Tahoe Run",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Tahoe Intelligence",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "IDE-style editing inside Obsidian code blocks: smart Enter, autocomplete, live templates, diagnostics, quick fixes, formatting and local AI edits.",
+ "tags": [
+  "code-blocks",
+  "ollama",
+  "local-llm",
+  "python",
+  "syntax-highlighting"
+ ],
+ "textHash": "f80e29956d2f51bb13a7bf56364deedf75b8d9f5"
+}

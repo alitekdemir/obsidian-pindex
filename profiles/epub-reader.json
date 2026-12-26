@@ -1,0 +1,73 @@
+{
+ "also": [
+  "formats"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open .epub books in Obsidian on desktop and mobile",
+  "Render each book's own HTML, CSS, images and fonts one chapter at a time",
+  "Navigate pages and chapters with keys, swipe, tap, arrows and a slider",
+  "Search book contents, open footnotes in pop-ups, follow links and enlarge pictures",
+  "Save the reading place per book in the vault and adjust theme, page mode and text settings"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Reading place files live in .obsidian/plugins/epub-reader/progress/ and are deleted when the plugin is uninstalled; Obsidian Sync does not carry them unless a vault folder is set and Sync all other types is on. DRM-protected books cannot be opened and show a message. Details in PROGRESS-FORMAT.md and PACER.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "Obsidian cannot open EPUB books, so reading them means converting them to plain text or leaving the vault.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "e11345d6db80aa72707d41cff27415fd0055406f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "with the Read Faster plugin installed, a gauge button in the bottom bar starts a highlight",
+   "plugin": "Read Faster plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "with Obsidian Sync, also turn on Sync all other types",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "so it travels with a vault you sync by Git or a file sync",
+   "plugin": "Git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Read Faster",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "EPUB reader that opens .epub books in Obsidian on desktop and mobile, rendering the book's own HTML, CSS, images and fonts one chapter at a time.",
+ "tags": [
+  "epub",
+  "ebooks",
+  "reading",
+  "reading-progress",
+  "offline",
+  "privacy",
+  "android"
+ ],
+ "textHash": "fb9909c9aa6b42569531a78297d51dae75b0ca3a"
+}

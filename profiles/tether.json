@@ -1,0 +1,73 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync full vault to Google Drive",
+  "Pull Drive changes on startup and manually",
+  "Push local changes on interval and manually",
+  "Handle duplicate files and folders in Drive"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Sign-in redirects via a GitHub Pages callback page and requires copying the callback URL back into Obsidian; OAuth tokens are stored in local plugin data and pull mirrors remote deletions locally.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Built for people who want a self-managed sync workflow across desktop and mobile-compatible Obsidian setups without relying on shared credentials.",
+ "primary": "syncing",
+ "problem": "Users have no self-managed way to keep a vault in sync across desktop and mobile via Google Drive without shared credentials.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "d47aad8369b8ba61cf25883419aea696d323939b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "keeps your vault structure in sync using your own Google Cloud project",
+   "plugin": "Google Drive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Tether includes the hidden .handwriting folder and its JSON files in vault sync.",
+   "plugin": "Handwriting",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Cloud OAuth client ID and client secret",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google Drive",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Google Drive sync plugin that syncs the full vault, including .obsidian, using the user's own Google Cloud OAuth credentials.",
+ "tags": [
+  "google-drive",
+  "oauth",
+  "two-way-sync"
+ ],
+ "textHash": "1fe7d201802a06f636a892df228c90963a04f86e"
+}

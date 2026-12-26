@@ -1,0 +1,136 @@
+{
+ "also": [
+  "research",
+  "writing"
+ ],
+ "audience": [
+  "academics",
+  "students",
+  "instructors"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Import Zotero papers into literature notes",
+  "Sync Zotero highlights and comments as quotes",
+  "Look up author details from scholarly databases",
+  "Promote candidates into permanent and synthesis notes",
+  "Track writing projects and sessions"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates",
+   "Properties view",
+   "Tags view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a chat or dialogue tool; it manages literature notes, Zotero imports and writing projects.",
+ "extras": "Desktop only; free and open source under GPL-3.0; no account or payment; downloads pdfannots2json from GitHub; requires Zotero's 'Allow other applications to communicate with Zotero' setting.",
+ "intent": "alternative",
+ "intentEvidence": "Metalogue is the new name of the plugin previously called Writer's Cabin and, before that, Second Reader.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian lacks a built-in path from Zotero reading and highlights to literature, permanent and synthesis notes.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "d33b0819391041feb32a1573f25250b16d8a2ecd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Import a paper from Zotero into a structured literature note",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Requires Zotero 7 with the Better BibTeX plugin",
+   "plugin": "Better BibTeX",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Metalogue is the new name of the plugin previously called Writer's Cabin",
+   "plugin": "Writer's Cabin",
+   "type": "replaces"
+  },
+  {
+   "evidence": "previously called Writer's Cabin and, before that, Second Reader",
+   "plugin": "Second Reader",
+   "type": "replaces"
+  },
+  {
+   "evidence": "copies the import formats and other settings from the community Zotero Integration plugin",
+   "plugin": "Zotero Integration",
+   "type": "replaces"
+  },
+  {
+   "evidence": "OpenAlex finds the paper by its DOI",
+   "plugin": "OpenAlex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ORCID is read through the ORCID iD that OpenAlex lists",
+   "plugin": "ORCID",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Wikidata is matched by ORCID iD or OpenAlex ID",
+   "plugin": "Wikidata",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Semantic Scholar is asked for it by DOI",
+   "plugin": "Semantic Scholar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the publisher's Crossref record of the paper is checked",
+   "plugin": "Crossref",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Highlight sync and PDF import use pdfannots2json",
+   "plugin": "pdfannots2json",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero 7",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Better BibTeX",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "pdfannots2json PDF Utility",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Tesseract",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Reading-to-writing workflow that imports Zotero papers, syncs highlights, promotes notes and tracks projects.",
+ "tags": [
+  "zotero",
+  "literature-notes",
+  "citations",
+  "pdf-annotation",
+  "highlights",
+  "academic-writing",
+  "openalex",
+  "orcid"
+ ],
+ "textHash": "6a53f61140e1825f6b09a9efbc242149f838d771"
+}

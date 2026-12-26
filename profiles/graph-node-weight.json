@@ -1,0 +1,52 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Color graph nodes by inbound backlink count",
+  "Read manual 1–5 weight markers from note bodies",
+  "Insert markers through autocomplete and a command",
+  "Configure marker syntax and multiple-marker conflict handling",
+  "Restore native node colors when disabled"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a node-size tool; it only recolors graph nodes and leaves node sizes to Obsidian's own graph settings.",
+ "extras": "Requires Obsidian 1.13.0+ for declarative settings; weight colors override graph group colors while enabled; white tier has low contrast in light themes; older node-size settings are ignored.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "graph",
+ "problem": "Graph view draws every note node in the same color, so heavily linked or deliberately prioritized notes are hard to pick out.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "2f1f85daf1691752aff6fdc0e4c79daf011c0bc0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Install the community plugin BRAT (Beta Reviewers Auto-update Tester).",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Colors graph view nodes in five tiers from white to red based on inbound backlink counts and manual 1–5 weight markers written in notes.",
+ "tags": [
+  "backlinks",
+  "color-coding"
+ ],
+ "textHash": "6c950fc64ba7103c80ca0669007a44c140fde62e"
+}

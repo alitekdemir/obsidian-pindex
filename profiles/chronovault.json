@@ -1,0 +1,64 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render inline ChronoCCG card references with syndicate colours, hover previews and click-to-open cards",
+  "Build and validate decks in chrono-deck blocks against game rules with energy curve and type/syndicate splits",
+  "Browse and filter the card pool in a page or sidebar pane",
+  "Log matches and view win rates, matchup grids and weekly charts in the match tracker",
+  "Create deck notes and tournament reports from templates with placeholders"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Unofficial fan project, not affiliated with or endorsed by Chronoverse Games Studio; mobile support untested; built with Claude Code per the README.",
+ "intent": "improve",
+ "intentEvidence": "The plugin adds a \"ChronoVault decks\" view type to bases",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "To keep decks and tournament reports in the vault with real cards instead of plain text.",
+ "primary": "ttrpg",
+ "problem": "Keeping ChronoCCG decks and tournament reports in a vault means plain text with no real cards, deck validation, or match stats.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "06afa3b029886d53dc8e7e324c63857da4a4fea0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The frontmatter works with Dataview.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Other placeholders (e.g. Templater's) are left as they are.",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Deck codes work both ways with the game and with deck sites that use the same format.",
+   "plugin": "ChronoCCG",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "ChronoCCG toolkit for Obsidian: inline card references, deck building and validation, card browser, match tracker, and tournament report templates.",
+ "tags": [
+  "card-view",
+  "hover-preview",
+  "dataview"
+ ],
+ "textHash": "e35a69cc9674a6e5b6619551f1fab11cff53af43"
+}

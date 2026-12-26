@@ -1,0 +1,63 @@
+{
+ "also": [
+  "audio"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate angel and devil banter about a note",
+  "Banter about selected text only",
+  "Save banter as quote block at end of note",
+  "Store character memos and impressions in vault notes",
+  "Read banter aloud with Gemini TTS voices"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Uses the user's own Gemini API key, with usage billed to the user especially for TTS, and sends note text and optionally images to Google. Memory and read aloud are off by default to limit spend; API key details are in docs/api-key.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian notes provide no conversational feedback or reflection on their content.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "08c2e97fb26e9cc1101e5a6f661ef8f66cdc0bf5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "data is sent to the Google Gemini API (generativelanguage.googleapis.com) using your own API key",
+   "plugin": "Google Gemini API",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Gemini API key",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "AI chat plugin that generates angel and devil banter about a note or selection, with optional memory and Gemini text-to-speech read aloud.",
+ "tags": [
+  "gemini",
+  "ai-chat",
+  "text-to-speech",
+  "llm"
+ ],
+ "textHash": "fc7b9042cd13881cbb63b15099f2347f4e8386ec"
+}

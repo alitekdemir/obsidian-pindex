@@ -1,0 +1,61 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Fetch tide predictions from the nearest NOAA station",
+  "Read sunrise, sunset, and twilight times for a coordinate",
+  "Read current, hourly, daily, and seasonal weather forecasts from Open-Meteo",
+  "Render NOAA map overlays with legends, caching, and point inspection",
+  "Output charts, tables, cards, templates, and map layers via Places providers"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a stand-alone plugin; it only works installed alongside Places.",
+ "extras": "Not stand-alone: install alongside Places; examples live in the Places sandbox. NOAA requests pause for at least 60 seconds after a service failure.",
+ "intent": "improve",
+ "intentEvidence": "Requires Places and map providers built for Places extension API 1.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in source for tides, solar events, weather forecasts, or NOAA map overlays to bring into notes, charts, and maps.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "c9bd88adb6a3e09412f88ec3c23b61c76b9b7a54",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Requires Places and map providers built for Places extension API 1.",
+   "plugin": "Places",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Places",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "map providers built for Places extension API 1",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Environmental data provider for Places: NOAA tides, solar events, Open-Meteo weather, and NOAA map overlays as charts, tables, cards, templates, and map layers.",
+ "tags": [
+  "weather",
+  "maps"
+ ],
+ "textHash": "a6e38f338d55ab277efcd6e36629d8a1c1a75615"
+}

@@ -1,0 +1,79 @@
+{
+ "also": [
+  "properties",
+  "bases"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create typed objects from templates",
+  "Restrict links by target type",
+  "Show note connections by field",
+  "Merge objects and update links",
+  "Edit object types and properties"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Daily notes",
+   "Page preview",
+   "Properties view",
+   "Backlinks",
+   "Outgoing links",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Beta: breaking updates may change notes after a backup prompt; works best with the free ICOR for Life folder and _System/schema.json, and makes no network connection.",
+ "intent": "improve",
+ "intentEvidence": "Bases that read like objects: in every base, each row's name has its type's icon in its colour",
+ "lifecycle": "experimental",
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "To show how the ICOR methodology works in Obsidian, with notes as connected typed objects.",
+ "primary": "links",
+ "problem": "Obsidian notes have no enforced type, folder, fields, or allowed link targets, so related notes are hard to create and connect consistently.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "87b6e4888cfc1cccc0e9335765dd7cbe339c928b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Objects asks the Planner to create it (the Planner writes the task or habit note).",
+   "plugin": "ICOR Planner",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Objects opens the Journal's own dialog (the Journal writes the entry)",
+   "plugin": "ICOR Journal",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "ICOR Planner",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "ICOR Journal",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Schema-driven object manager that creates typed notes from templates, restricts links by type, and shows connections.",
+ "tags": [
+  "wikilinks",
+  "backlinks",
+  "daily-notes",
+  "folder-structure",
+  "note-creation",
+  "agent-skills"
+ ],
+ "textHash": "b123c17858bca25d33e6ddad06dde97a8452e118"
+}

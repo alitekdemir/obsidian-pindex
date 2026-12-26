@@ -1,0 +1,66 @@
+{
+ "also": [
+  "dates"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show today's timeline and pending reviews in a sidebar",
+  "Confirm a review into the daily note",
+  "Ask Srijian a question and read the answer in the app",
+  "Search Srijian records and open the source day",
+  "Save a note selection into Srijian"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "The companion Srijian app is closed source and must be running for most commands; the plugin is MIT licensed, makes no network requests and has no telemetry. AI-written reviews and records older than 30 days need a paid Srijian plan. macOS desktop only; the plugin reads a local token file outside the vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Reviews and timeline entries produced by the Srijian Mac app can only be seen and confirmed inside that app, not from Obsidian.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "ed064ce31ae98151a58bec40977cde0401f86622",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Brings Srijian (a screen-diary app for Mac) into Obsidian.",
+   "plugin": "Srijian",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Srijian (macOS app)",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Srijian paid plan",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Sidebar panel that shows the Srijian Mac screen-diary timeline and pending reviews and writes confirmed reviews into the daily note.",
+ "tags": [
+  "macos",
+  "local-first",
+  "privacy",
+  "daily-notes",
+  "journaling"
+ ],
+ "textHash": "e958c6fa0fc71de7e46976bcf8ec03748a13e17c"
+}

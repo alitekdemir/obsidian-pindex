@@ -1,0 +1,59 @@
+{
+ "also": [
+  "workspaces"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open configured websites in workspace tabs",
+  "Switch to a note when the cursor leaves the page",
+  "Restore the page by hovering its tab header",
+  "Pause and mute page media when hidden",
+  "Expose a read-only API for external agents"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; the read-only agent API requires Obsidian 1.12+ with the CLI enabled.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Web pages opened in Obsidian stay in front and require manual tab switching when you want to return to notes.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "5d044e23c04c86972a83ab769aeea0c002982df7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "exposes app.plugins.plugins['moyu-mode'].api for Obsidian's official CLI",
+   "plugin": "Obsidian CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian CLI",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Opens configured websites in workspace tabs and switches back to a note when the cursor leaves the page.",
+ "tags": [
+  "webview",
+  "tabs",
+  "cli"
+ ],
+ "textHash": "26d2d06e9b4e54f638403a2eb1c724f1b19a99b0"
+}

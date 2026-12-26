@@ -1,0 +1,80 @@
+{
+ "also": [
+  "flashcards"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with an AI agent per note",
+  "Share notes and folders with the agent and revoke access",
+  "Show comments, suggestions and applied edits as cards beside the text",
+  "Generate and study flashcards from shared notes",
+  "Run optional web research per chat"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "README warns the plugin is still being tested and that a manual vault backup is mandatory, since bugs could damage or lose notes. All code and tests were written by an AI (Claude) under the author's direction, and the security audit was also done by AI rather than a human expert. Interface available in English and German; no telemetry or account of its own. Requires Obsidian 1.13 or later; older versions receive 1.0.1.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Most AI plugins can read your whole vault; the author built Tephra from the other end so the agent only knows the notes you hand it, putting isolation before convenience.",
+ "primary": "ai",
+ "problem": "AI assistants in Obsidian usually can read the whole vault, so users must trust an agent with notes they never meant to expose.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "37225cf7c89c3366bceb95c6cd1f85c252572781",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Use a local model (llama.cpp, LM Studio, Ollama, …) or a cloud provider",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "There are presets for llama.cpp, Anthropic, OpenRouter and other OpenAI-compatible servers.",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Optional web research per chat (DuckDuckGo, SearXNG, Brave, Tavily or Anthropic's server-side search)",
+   "plugin": "DuckDuckGo",
+   "type": "integrates"
+  },
+  {
+   "evidence": "models.dev, for hosted models whose server does not report the context size or prices.",
+   "plugin": "models.dev",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Model endpoint (local server such as llama.cpp, LM Studio or Ollama, or a cloud provider)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Cloud provider API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Sidebar AI agent that chats about notes you explicitly share, comments inline, and proposes or applies edits for review.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "local-llm",
+  "ollama",
+  "openai-compatible",
+  "privacy"
+ ],
+ "textHash": "5089d6266eb4d78d195b55d5f08d80f47c269108"
+}

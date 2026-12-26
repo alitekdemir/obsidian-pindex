@@ -1,0 +1,61 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read notes aloud with Edge neural voices",
+  "Highlight the sentence being read",
+  "Save a selection or whole note as MP3",
+  "Queue notes and folders for continuous reading",
+  "Localize pasted and web media next to notes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, because the Edge service requires a browser-like request header that mobile WebViews cannot set. Uses an unofficial Microsoft service that has changed without notice; falls back to system voices when it fails. No account, API key or Python needed. Optional media localization (images, audio, video) is off by default. README is bilingual (English and Chinese).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian has no built-in way to listen to notes read aloud, and notes mixing languages need a voice that switches per sentence.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "895b9b18ba964c25e11caa974185cebd0bdc7765",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "HanXun Aloud is the Obsidian companion of HanXun Reader",
+   "plugin": "HanXun Reader",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Microsoft Edge Read Aloud service (network access)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Text-to-speech plugin that reads notes aloud with Microsoft Edge neural voices, highlights the current sentence, and saves audio as MP3.",
+ "tags": [
+  "text-to-speech",
+  "multilingual",
+  "chinese",
+  "english",
+  "highlights",
+  "playlists",
+  "image-compression"
+ ],
+ "textHash": "4b2b40fbbd9a1e6e2063041fbd19eab14e7de568"
+}

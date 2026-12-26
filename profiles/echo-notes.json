@@ -1,0 +1,70 @@
+{
+ "also": [
+  "ai",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Transcribe audio files into Markdown transcripts",
+  "Generate AI analysis from transcripts with configurable templates",
+  "Insert transcript links back into source notes",
+  "Extract and review candidate memories from transcripts",
+  "Manage memory profiles, relations, and aggregations"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Echo Memory is disabled by default; real-time transcription requires Obsidian desktop and a local filesystem vault; provider API keys are stored in Obsidian SecretStorage and never written to settings, transcripts, or logs.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "To help actions, thoughts, and decisions continuously enter the user's personal knowledge system and become long-term context for a Personal Agent.",
+ "primary": "audio",
+ "problem": "Meeting recordings, transcripts, and AI analysis often stay in separate platforms instead of being linked inside the user's Obsidian vault, making later lookup and review difficult.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "e96bc95313d716c2b0faecf16527e265535d3896",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Obsidian's Audio recorder core plugin is used only by the offline workflow",
+   "plugin": "Obsidian Audio recorder",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Real-time mode continuously sends microphone PCM to Volcengine AgentPlan",
+   "plugin": "Volcengine AgentPlan",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "API key for a transcription or AI analysis provider such as Volcengine AgentPlan, Alibaba Bailian, or SiliconFlow",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Audio transcription plugin that creates Markdown transcripts and generates configurable AI meeting notes and analysis in Obsidian.",
+ "tags": [
+  "speech-to-text",
+  "meeting-notes",
+  "ollama",
+  "openai",
+  "local-llm",
+  "voice-memos",
+  "action-items",
+  "summarization"
+ ],
+ "textHash": "63fa773bcf2f5574e609e002ca9392fa1bc4f234"
+}

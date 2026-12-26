@@ -1,0 +1,68 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with WorkBuddy in a sidebar with streaming replies",
+  "Send the current note or selection as context",
+  "Let WorkBuddy read, search, create and edit vault notes",
+  "Switch permission modes, model and reasoning effort",
+  "Keep multi-tab chat history that resumes WorkBuddy sessions"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a task or project manager; it is a chat client for the WorkBuddy desktop AI agent.",
+ "extras": "Unofficial and not affiliated with Tencent; desktop only (Windows verified, macOS/Linux best-effort). Newer WorkBuddy versions keep the login encrypted, so users must sign in via the standalone CodeBuddy CLI or an API key, and the API key path is not yet confirmed against the service. Distributed via BRAT until listed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to talk to a local AI agent with the current note as context, so getting AI help means leaving the vault and copying text by hand.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "2ead494748256cff88ac9e1c14ee8af781b250a2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Chat with your locally installed WorkBuddy (Tencent's desktop AI agent) from inside Obsidian.",
+   "plugin": "WorkBuddy",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Standalone CodeBuddy Code CLI with its own login",
+   "plugin": "CodeBuddy Code CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "WorkBuddy desktop app (installed and signed in)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "CodeBuddy API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Sidebar chat client for the locally installed WorkBuddy desktop AI agent, sending note or selection context and letting it read and edit vault notes.",
+ "tags": [
+  "ai-chat",
+  "ai-agents",
+  "llm",
+  "claude-code"
+ ],
+ "textHash": "b6b384db78ce643149d293b7596f852422d5a765"
+}

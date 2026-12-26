@@ -1,0 +1,84 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show each backlink's folder path beside its note name in Backlinks pane rows, highlighting the file name",
+  "Show paths relative to chosen root folders or trimmed to a set depth",
+  "Read paths outwards, file name first",
+  "Add parent folders only where backlink names collide (shortest unique path)",
+  "Replace the file name with a note property such as title, or a folder note's folder name"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is an interactive demo vault browsable online or opened via the Backlink Full Path: Open demo vault command; beta versions install via BRAT.",
+ "intent": "improve",
+ "intentEvidence": "The plugin adds each note's folder path to its row, and highlights the file name within it.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Obsidian's Backlinks pane lists each backlink by note name alone, so same-named notes in different folders appear as identical rows.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "b0abff8524b1d086b2e8ead5c1f9486495033fc3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same path-context goal; labels each row with its path instead of grouping rows",
+   "plugin": "Backlinks Enhanced",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same disambiguation goal; targets the Backlinks pane instead of the graph",
+   "plugin": "Context Titles",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Covers part of it: a property as the shown name; adds the folder path, roots, trimming and folder-note names",
+   "plugin": "Front Matter Title",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same path-context goal; keeps the core Backlinks pane and adds paths to its rows",
+   "plugin": "Hierarchical Backlinks",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same path-display goal; targets the Backlinks pane instead of tabs",
+   "plugin": "Tab File Path",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same disambiguation goal; targets the Backlinks pane instead of tabs",
+   "plugin": "Unique Tab Labels",
+   "type": "alternative"
+  },
+  {
+   "evidence": "install the latest beta with BRAT, by clicking Install via BRAT",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Backlinks pane rows that show each note's folder path beside its name, with root-relative paths, trimming, shortest-unique-path mode, and title or folder-note names.",
+ "tags": [
+  "backlinks",
+  "folder-structure",
+  "filenames",
+  "folder-notes"
+ ],
+ "textHash": "f32cddc990da9f3b0b671be357bbdd33439a2b13"
+}

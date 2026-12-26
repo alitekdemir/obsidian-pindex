@@ -1,0 +1,87 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files to Supabase in real time",
+  "Live-edit the same note on multiple devices",
+  "Keep version history and restore deleted notes",
+  "Sync attachments to Supabase Storage",
+  "Sync settings, themes and plugins across devices"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Unofficial alternative to Obsidian Sync; README warns to use only one sync tool per vault and links to a separate self-hosting guide.",
+ "intent": "alternative",
+ "intentEvidence": "this is an unofficial way to sync and back up your notes. Obsidian Sync is the official option.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to sync a vault in real time through your own Supabase project, including offline edits and simultaneous editing on multiple devices.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "262f0e94bbf3de96bf1b51324bb384d770bb3af8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync your Obsidian vault with your own Supabase project.",
+   "plugin": "Supabase",
+   "type": "integrates"
+  },
+  {
+   "evidence": "this is an unofficial way to sync and back up your notes. Obsidian Sync is the official option.",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Each keystroke is merged with Yjs, so you can both type at the same time without overwriting each other.",
+   "plugin": "Yjs",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Supabase project",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Supabase anon key",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Supabase personal access token",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Supabase account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Supabase sync plugin that keeps a vault in sync in real time, with live co-editing, version history, and conflict copies.",
+ "tags": [
+  "supabase",
+  "two-way-sync",
+  "version-history",
+  "self-hosted",
+  "offline",
+  "conflict-resolution"
+ ],
+ "textHash": "57ecef2656fe5fa97a282a394a3f28c104196701"
+}

@@ -1,0 +1,92 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "novelists"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Generate books through a six-stage pipeline",
+  "Write, continue, rewrite and polish chapters",
+  "Manage characters, scenes, timelines and relationships",
+  "Detect typos and sensitive words",
+  "Track word counts and typing statistics"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Word count",
+   "Graph view",
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an article or blog writing tool despite its name; it is a long-form novel and fiction writing environment.",
+ "extras": "Extensive security/privacy disclosures (no telemetry, API key stored locally, vault enumeration bounded to 3 levels/500 entries). Retired the old WRITING_GUIDE.md system in v0.3.5+. Runs on desktop and mobile. Manual install by copying main.js, manifest.json, styles.css; reload required after updates.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Obsidian has no built-in workflow for long-form fiction: organizing manuscripts into volumes and chapters, tracking story state, or driving AI-assisted drafting.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "c6478afd87fac3a5b1c07179a262d37b1182aedc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "a local server such as Ollama / LM Studio / llama.cpp",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a local server such as Ollama / LM Studio / llama.cpp",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a local server such as Ollama / LM Studio / llama.cpp",
+   "plugin": "llama.cpp",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a provider API like DeepSeek or Qwen DashScope",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a provider API like DeepSeek or Qwen DashScope",
+   "plugin": "Qwen DashScope",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible LLM endpoint (Ollama, LM Studio, llama.cpp, DeepSeek, Qwen DashScope)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key for cloud LLM providers",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "AI-assisted novel-writing workshop turning a vault folder into a structured manuscript pipeline (worldview, outlines, chapters) via a configurable LLM.",
+ "tags": [
+  "fiction",
+  "llm",
+  "openai-compatible",
+  "worldbuilding",
+  "timeline",
+  "word-count",
+  "local-first"
+ ],
+ "textHash": "96f04bbb6b6d7941d05afceb3aa5c2f8ce8d78b9"
+}

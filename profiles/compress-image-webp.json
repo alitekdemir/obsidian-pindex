@@ -1,0 +1,57 @@
+{
+ "also": [
+  "images",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Convert pasted, dropped and uploaded images to WebP",
+  "Batch-convert existing vault images and rewrite internal links",
+  "Cap the longest image dimension and set WebP quality",
+  "Preserve excluded folders, small files and animated GIFs",
+  "Report converted, skipped and failed files with space saved"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "All processing runs locally through the Canvas API with no network requests; works on Android and iOS and can be installed via BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "attachments",
+ "problem": "Pasted screenshots and photos leave large PNG, JPEG and BMP files in the vault, and converting existing images by hand is slow and breaks links.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "cdd523583fc83af90723f55092752afbcb308d9a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "image compression and batch conversion work cleanly with media managed by Media Companion",
+   "plugin": "Media Companion",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Plugin that resizes and converts images to WebP on paste, drop, multi-upload and in batch, while preserving excluded folders, small files and animated GIFs.",
+ "tags": [
+  "image-compression",
+  "webp",
+  "gif",
+  "exif",
+  "batch-processing",
+  "drag-and-drop"
+ ],
+ "textHash": "8dd74e830c99a188c25119b939f30ae50f9aae6d"
+}

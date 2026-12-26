@@ -1,0 +1,66 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Send note messages to Vestaboard",
+  "Preview messages as tiles live",
+  "Validate and auto-fix messages",
+  "Log sends in a history table",
+  "Poll board for message changes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Stores API keys in plaintext in data.json; desktop only and unofficial, not affiliated with Vestaboard, Inc.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian notes cannot be sent directly to a Vestaboard split-flap display for preview and posting.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "e268d5479147f1a2916e0161b4bb813d53a31c4a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Compose a message in an Obsidian note and send it to your Vestaboard split-flap display",
+   "plugin": "Vestaboard",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Vestaboard",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Cloud Read/Write API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Local API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Vestaboard sender that composes messages in a note, previews them as tiles, and sends them to a Vestaboard display via cloud or local API.",
+ "tags": [
+  "api-key",
+  "rest-api",
+  "ribbon",
+  "command-palette"
+ ],
+ "textHash": "0196bdbd12939b1a8314d5d2570b4bd60ebf8032"
+}

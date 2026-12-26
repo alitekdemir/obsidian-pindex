@@ -1,0 +1,70 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Run agent sessions in a sidebar",
+  "Stream live run steps and steer or stop runs",
+  "Call MCP connectors named in a message",
+  "Attach notes, folders, selections and canvases as context",
+  "Write run transcripts and artifacts into the vault"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Plugin is MIT and free, but runs execute on a Vinkius plan; on mobile, tokens are stored in plaintext in data.json; updates require copying release files and restarting Obsidian; map and image-search features call external OpenStreetMap, OSRM and Openverse endpoints.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Most tools make you carry your notes to the agent; Vinkius carries the agent to your notes.",
+ "primary": "ai",
+ "problem": "AI chat tools make you copy notes out to a separate app, and the work leaves no record in the vault.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "e2eb885d45f49d52b1b3ce1614a984689416344a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the connector reaches Obsidian, Claude, Codex, ChatGPT and Grok",
+   "plugin": "Claude",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Vinkius account",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Vinkius plan",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Provider API keys",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "AI agent chat panel that runs Vinkius agents inside Obsidian, streams live runs, calls MCP connectors, and writes transcripts into the vault.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "mcp",
+  "llm",
+  "byok",
+  "tool-calling"
+ ],
+ "textHash": "fd6e7bbac2be1e24221c003dff6ec61c92e94677"
+}

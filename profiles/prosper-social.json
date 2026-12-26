@@ -1,0 +1,63 @@
+{
+ "also": [
+  "publishing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Send the current note as an article draft",
+  "Convert Obsidian syntax to article formatting",
+  "Remove private comments before sending",
+  "Report how many vault images were skipped",
+  "Store the API key in Obsidian's secret storage"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a social network or cross-posting tool; it only sends the current note as a draft to the Prosper Social publishing service.",
+ "extras": "Free to use, with a commission taken when content is sold to readers. Sending the same note again creates a new draft instead of updating the previous one. The README is also provided in French.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Notes written in Obsidian have to be copied and reformatted by hand before they can become drafts on a publishing platform.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "dd9d28b81423f8df05ce7205f82115558a40eeb3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin sends the note you are working on to Prosper Social as an article draft.",
+   "plugin": "Prosper Social",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Prosper Social account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Prosper Social API key (drafts-only scope)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Sends the current note to Prosper Social as an article draft, converting Obsidian syntax and skipping vault-hosted images.",
+ "tags": [
+  "articles",
+  "blog",
+  "api-key",
+  "secret-storage"
+ ],
+ "textHash": "47dd1c1a612e525b3eb3e64c98dcad72e0873799"
+}

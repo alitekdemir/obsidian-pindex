@@ -1,0 +1,102 @@
+{
+ "also": [
+  "utilities",
+  "data"
+ ],
+ "audience": [
+  "neurodivergent-users"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Award XP from ticked checkboxes, habits and weekly review flags in daily notes",
+  "Track streaks with monthly freeze tokens and tier bonuses",
+  "Grant deterministic loot drops on each level-up",
+  "Reveal lore fragments per level from importable packs",
+  "Show status in a sidebar panel, status bar item and kuro-status code block"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Optional companion chat is off by default and makes no network connection until enabled; it sends only the note extract shown in a live preview. CLI commands need Obsidian 1.12.2+ and the CLI switched on. Loot and lore packs ship in the repo's packs/ folder; the CRT aesthetic CSS is kept as a doc, not bundled. Docs are bilingual English/German.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author built it for ADHD and autism: freeze tokens absorb gaps, the XP curve is linear-quadratic, calculations are transparent, and every escalating feature is off by default.",
+ "primary": "tasks",
+ "problem": "Gamification plugins usually punish a missed day with hard streaks and nagging notifications, which works poorly for neurodivergent users.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "05f903c2fc9d36d61a67322497e99fe36031ead0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If TaskNotes is installed and configured differently, Kuro offers to adopt its configuration with one click.",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you have the LLM Endpoint Manager plugin installed, the chat takes its endpoints and model from there instead",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If the plugin Koda Agent is installed as well, two things are added",
+   "plugin": "Koda Agent",
+   "type": "integrates"
+  },
+  {
+   "evidence": "run the command through obsidian-shell run, which turns a failed answer into exit code 20",
+   "plugin": "obsidian-shell",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible LLM endpoint (e.g. LM Studio or Ollama)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key for the chat endpoint",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Koda Agent",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Gamification plugin that turns ticked checkboxes and habits in daily notes into XP, levels, freeze-token streaks, deterministic loot drops and lore.",
+ "tags": [
+  "habit-tracking",
+  "streaks",
+  "daily-notes",
+  "pomodoro",
+  "tasknotes",
+  "local-first",
+  "llm"
+ ],
+ "textHash": "62227a425a7fac173bbd85b784f3a2232b18d296"
+}

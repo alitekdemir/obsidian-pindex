@@ -1,0 +1,71 @@
+{
+ "also": [
+  "data",
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Track design decisions as Markdown questions with conditional dependencies across topics",
+  "Group questions into topics and filter them by YAML tags",
+  "Preserve answer revision history when decisions change",
+  "Insert topic questions into documents and answer them inline",
+  "Give external AI assistants read-only context, validation, conflict diagnostics, and change previews"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Tags view",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a design-file annotation tool; it records design decisions as structured Markdown questions with conditional dependencies.",
+ "extras": "Does not run an AI model, require API keys, or send vault notes to AI providers; the external assistant runs in its own terminal or editor. Current UI labels are Spanish.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "Design decisions scattered across notes lack structure: conditional dependencies between answers, revision history, and safe structured context for external AI assistants are hard to manage in plain Markdown.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "c02d48665d921410e762512e54bcb501a8b397d4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Dataview supplies queries, indexing, and events.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 22",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Markdown-based design decision tracker with conditional forms, dependency tracking, revision history, and read-only tooling for external AI assistants.",
+ "tags": [
+  "dataview",
+  "yaml",
+  "cli",
+  "spanish",
+  "version-history",
+  "ai-agents"
+ ],
+ "textHash": "020220f4a9261ae8c8423e87baa583d199761766"
+}

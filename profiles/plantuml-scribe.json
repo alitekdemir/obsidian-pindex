@@ -1,0 +1,85 @@
+{
+ "also": [
+  "code",
+  "export"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Edit .puml files in a CodeMirror split editor with live preview",
+  "Render PlantUML code blocks and .puml embeds offline with the bundled engine",
+  "Complete PlantUML keywords, skinparam keys, themes, includes and diagram symbols",
+  "Underline PlantUML syntax errors and static-check problems inline",
+  "Export diagrams as SVG or PNG and open them in a fullscreen viewer"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (isDesktopOnly); the bundled engine adds about 4.9 MB to main.js. Only one plugin should own .puml/.plantuml/.pu extensions at a time (toggle in settings). C4 stdlib data downloads on first use, then renders offline; other standard libraries are not available yet.",
+ "intent": "improve",
+ "intentEvidence": "```plantuml and ```puml fences are rendered in reading view and Live Preview, highlighted inside the editor",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian has no PlantUML support: .puml files open as plain text with no preview or completion, and rendering normally needs Java or a remote server.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "d58b3f3697709a5d0fa493620ae67018b471b2e7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Add Kulei007/obsidian-plantuml-scribe in BRAT.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Obsidian Sample Plugin (ISC, © Dynalist Inc.) — build scaffold this project started from.",
+   "plugin": "Obsidian Sample Plugin",
+   "type": "fork"
+  },
+  {
+   "evidence": "CodeMirror 6 (MIT) — editor framework, provided by Obsidian at runtime (not bundled).",
+   "plugin": "CodeMirror 6",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Rendering uses the official @plantuml/core engine bundled into the plugin — fully local, offline, no Java or server.",
+   "plugin": "@plantuml/core",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Viz.js (MIT, © Michael Daines) — Graphviz layout, bundled into main.js",
+   "plugin": "Viz.js",
+   "type": "integrates"
+  },
+  {
+   "evidence": "C4 standard library data (stdlib/c4.json, v2.14.0), downloaded on demand as plain JSON data",
+   "plugin": "C4-PlantUML",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Offline PlantUML editor and renderer for .puml files and Markdown code blocks: live preview, completion, highlighting, diagnostics, SVG/PNG export.",
+ "tags": [
+  "offline",
+  "local-first",
+  "graphviz",
+  "svg",
+  "code-blocks",
+  "syntax-highlighting"
+ ],
+ "textHash": "6d18fcde702e4a787916ff9f97167be6570dc960"
+}

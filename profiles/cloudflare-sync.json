@@ -1,0 +1,66 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Synchronise vault files automatically while Obsidian is open",
+  "Encrypt file contents with AES-256-GCM on the device before upload",
+  "Preserve sync conflicts as timestamped copies",
+  "Show connection state, last sync time, and errors in a settings card and status bar",
+  "Pause, resume, and trigger sync via status bar and command palette"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Worker and encryption passwords are stored in .obsidian/plugins/cloudflare-sync/data.json (keep vault configuration backups private); full Worker deployment reference is in worker/README.md; not affiliated with Obsidian or Cloudflare.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Keeping a vault synchronised across devices automatically, without exposing database administration or synchronisation internals.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "7c3a5f5aa54960848ba0e871efb1f593946b767c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plug-in connects to the Cloudflare Worker backend included in worker/.",
+   "plugin": "Cloudflare Worker",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Cloudflare Worker backend deployed from worker/",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Cloudflare",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Automatic, encrypted vault synchronisation through a self-hosted Cloudflare Worker, with AES-256-GCM encryption before upload.",
+ "tags": [
+  "cloudflare-workers",
+  "encryption",
+  "end-to-end-encryption",
+  "conflict-resolution",
+  "self-hosted"
+ ],
+ "textHash": "f380e6d82232fcb5903ef9f203bc65dc8e01e68e"
+}

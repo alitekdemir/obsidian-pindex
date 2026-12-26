@@ -1,0 +1,76 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault with Nextcloud bidirectionally",
+  "Detect file changes using content hashes",
+  "Track renames using Nextcloud file IDs",
+  "Resolve sync conflicts with merge strategies",
+  "Upload large files in resumable chunks"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Community plugin sync copies executable code to other devices and requires two confirmations; single files in the hundreds-of-MB range are beyond the v1 design target.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no native Nextcloud sync, and generic WebDAV plugins use modification times that can cause false re-uploads and lost updates during concurrent edits.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "72b166f9aa842b62ff9f4ac1008b1276ac00ffdb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "not Set up Obsidian Sync, which is Obsidian's own paid service",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Built and tested for Nextcloud",
+   "plugin": "Nextcloud",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Nextcloud server",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Nextcloud account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "app password",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Bidirectional sync plugin that keeps an Obsidian vault in sync with Nextcloud using hash-based change detection.",
+ "tags": [
+  "nextcloud",
+  "webdav",
+  "two-way-sync",
+  "conflict-resolution",
+  "version-history"
+ ],
+ "textHash": "3ffc2d74e53c3a3a3784caaa4ede1a3b8779d551"
+}

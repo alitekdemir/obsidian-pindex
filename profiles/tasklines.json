@@ -1,0 +1,76 @@
+{
+ "also": [
+  "bases",
+  "project-management"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show inline tasks in Bases table, board, calendar and timeline views",
+  "Filter, sort and group tasks by task and note fields",
+  "Tick, edit and add tasks in place",
+  "Bulk-edit selected tasks",
+  "Convert Dataview task queries into bases"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free with no account or task limits, and makes no network requests. Requires Obsidian 1.13 or newer with Bases enabled; older versions get Tasklines 1.0.2 with only the list view.",
+ "intent": "improve",
+ "intentEvidence": "Tasklines adds a view to Bases with one row per checkbox task in the notes a base selects",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Inline tasks are scattered across notes, and Obsidian's Bases cannot show or edit individual task lines as rows.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "bd44224a5a972785df83fdcedb576ddbfab5d771",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "when the Tasks plugin (7.2.0 or later) is enabled, Tasklines asks it to complete tasks",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Convert Dataview task query under cursor to a base",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Bases view plugin that shows inline checkbox tasks as a table, board, calendar or timeline and edits them in place.",
+ "tags": [
+  "tasks-plugin",
+  "dataview",
+  "eisenhower-matrix",
+  "gantt",
+  "kanban",
+  "inline-fields",
+  "checkboxes",
+  "drag-and-drop"
+ ],
+ "textHash": "e9826bd8af4215a2f72bce696e2738e851ca1a74"
+}

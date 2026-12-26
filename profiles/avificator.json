@@ -1,0 +1,63 @@
+{
+ "also": [
+  "attachments",
+  "formats"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Convert pasted or dropped images to AVIF with ImageMagick",
+  "Rename images using a note-title and date template",
+  "Update wiki embeds and Markdown image links after conversion",
+  "Strip EXIF and XMP metadata and shrink oversized images",
+  "Switch convert, rename-only, and off modes from the status bar or command palette"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only: requires Obsidian Desktop 1.13.0 or newer. Converted originals are deleted permanently, bypassing the trash, only after the link updates successfully.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "images",
+ "problem": "Obsidian pastes images in their original formats with generic names, leaving large files, EXIF metadata such as GPS location, and unhelpful filenames in the vault.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "6171b34ebe0c46242f66b799fcc006ee34474200",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "ImageMagick 7 must be installed with the magick command available in PATH",
+   "plugin": "ImageMagick",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "ImageMagick 7",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Image converter that converts pasted or dropped images to AVIF with ImageMagick and renames them using a note-title and date template.",
+ "tags": [
+  "image-compression",
+  "exif",
+  "privacy",
+  "rename",
+  "heic"
+ ],
+ "textHash": "5d64ddb2d0f002c7468c0274fe1c0cd27f3a2705"
+}

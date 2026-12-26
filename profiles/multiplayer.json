@@ -1,0 +1,66 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Share a note or folder as a live session",
+  "Merge on-disk writes from git, vim or scripts",
+  "Let browser guests join from a share link",
+  "Assign Editor, Propose or Read-only roles",
+  "Add AI agents through a CLI and MCP server"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "The default relay is a public demo, capped and with no uptime promise; self-hosting is documented. Version 0.2 devices cannot share with 0.1.x devices. No account, payment or telemetry. Canvas and Bases are merged per card and per key, not live.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "collaboration",
+ "problem": "Obsidian has no built-in live co-editing, so several people cannot type in the same note or folder at once, and file sync tools leave conflicts instead of merging.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "9fa2b8070a128eaacb111b0701f3ddaa697b85e8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin reads Sync's own settings.",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Anything that writes a shared file (git, vim, a script, another editor) is merged like a collaborator's typing",
+   "plugin": "Git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "relay server",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Live co-editing plugin for notes and folders, end-to-end encrypted, with browser guests, signed roles and a self-hostable relay.",
+ "tags": [
+  "crdt",
+  "end-to-end-encryption",
+  "self-hosted",
+  "mcp",
+  "ai-agents"
+ ],
+ "textHash": "fb4a8002d80edcaca6e55c5bebad7787b7f895e8"
+}

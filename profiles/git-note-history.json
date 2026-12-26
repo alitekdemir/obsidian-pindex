@@ -1,0 +1,76 @@
+{
+ "also": [
+  "sidebar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse a note's Git version timeline in the sidebar grouped by day",
+  "Compare any two versions side by side, as unified diff, rendered Markdown, or structure view",
+  "Restore one paragraph, a change block, or a whole version with preview and undo",
+  "Search old content to find when text appeared and when it was removed",
+  "Resolve Git merge conflicts in a note with three panes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Git client: it never commits, pushes, pulls or stages; it only reads history and writes the working file on confirmed restores.",
+ "extras": "Desktop only; lab tools (review inbox, knowledge tracing, provenance lens, annotations, history health, knowledge-graph playback, historical sandboxes, history sources) sit behind a setting and are off by default, with the full list in Chinese in docs/FEATURES_zh.md; community scorecard lists shell-execution and direct-filesystem warnings, both explained in the README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "git",
+ "problem": "Obsidian keeps no per-note version history, so finding when a sentence appeared or was removed, comparing versions, or restoring one paragraph means digging through Git in a terminal.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "7c0551a72660cda8fdba56b8f1ced419a3bf2833",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "New to Git? Obsidian Git can commit your vault on a schedule.",
+   "plugin": "Obsidian Git",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Copy the whole folder into ~/.claude/skills/ for Claude Code or ~/.codex/skills/ for Codex.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Copy the whole folder into ~/.claude/skills/ for Claude Code or ~/.codex/skills/ for Codex.",
+   "plugin": "Codex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Obsidian Git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sidebar timeline of a note's Git versions with diffs, side-by-side comparison, paragraph restore with undo, old-content search, merge-conflict resolution.",
+ "tags": [
+  "version-history",
+  "diff",
+  "undo",
+  "conflict-resolution",
+  "timeline"
+ ],
+ "textHash": "638e4e607d93d03f9ea388da2474c21f952e28df"
+}

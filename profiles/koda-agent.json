@@ -1,0 +1,121 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Searches and reads vault notes, Bases and Canvas files",
+  "Writes notes only with approval, reviewing changes one by one",
+  "Manages memory and skills as editable Markdown notes",
+  "Reads and generates images in chat",
+  "Compacts long conversations and exposes tools as CLI commands"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Bases",
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation lives in a separate index with getting-started and troubleshooting pages; local servers need CORS switched on; some tool output (list_notes, get_workspace) is German.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian offers no agentic assistant that searches and reads your notes and writes only with your approval while keeping your notes on your own machine.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "77bfe2f58ee7a05d90f3447313b393ab70fc6c69",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With Vault Retrieval installed, Koda adds search by meaning",
+   "plugin": "Vault Retrieval",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Image to Markdown for reading images with a model that cannot see them",
+   "plugin": "Image to Markdown",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Local Image Generator for the generate_image tool",
+   "plugin": "Local Image Generator",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude (Anthropic API) works through the LLM Endpoint Manager",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude (Anthropic API) works through the LLM Endpoint Manager",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "typically one on your own machine (LM Studio, Ollama)",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a local server (LM Studio, Ollama, …) or a hosted provider with an API key",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible chat endpoint with a tool-calling model (LM Studio, Ollama, or a hosted provider)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "hosted provider API key",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Vault Retrieval",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Image to Markdown",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Local Image Generator",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Agentic vault companion that chats with your notes: searches and reads them, writes only with your approval, and learns through a transparent memory note.",
+ "tags": [
+  "openai-compatible",
+  "local-llm",
+  "ollama",
+  "lm-studio",
+  "claude",
+  "tool-calling",
+  "ai-agents",
+  "agent-skills"
+ ],
+ "textHash": "0d4c5708a212aac80d1562eeb885198a07ac1e47"
+}

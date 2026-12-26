@@ -1,0 +1,86 @@
+{
+ "also": [
+  "visualization",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render Plotly charts from YAML or JSON blocks",
+  "Fit charts to note width and PDF pages",
+  "Provide read-only chart tools for LLM agents",
+  "Profile and analyze CSV and Markdown table data",
+  "Suggest and build checked chart blocks"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a hand-drawn chart tool; it renders Plotly charts from code blocks and provides read-only tools for LLM agents.",
+ "extras": "Fork of obsidian-plotly; agent tools require approval in Verbex; DataviewJS charts need Dataview with JavaScript queries enabled; HWPX export needs HWPX Exporter 0.9.36 or later.",
+ "intent": "alternative",
+ "intentEvidence": "It is a fork of obsidian-plotly by Dmitriy Shulha (MIT), updated to Plotly.js 4 and D3 7.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author forked obsidian-plotly to update it to Plotly.js 4 and D3 7 and add width fitting, PDF export support and agent tools.",
+ "primary": "charts",
+ "problem": "Obsidian has no native way to render interactive Plotly charts from code blocks, and LLM agents need checked, traceable chart blocks.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "ebdb030a41ec402980e83689c605deebc5964844",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It is a fork of obsidian-plotly by Dmitriy Shulha (MIT), updated to Plotly.js 4 and D3 7.",
+   "plugin": "obsidian-plotly",
+   "type": "fork"
+  },
+  {
+   "evidence": "Paired with Verbex, an AI agent for Obsidian, you describe the chart you need in plain words",
+   "plugin": "Verbex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "HWPX Exporter 0.9.36 or later draws both plotly and chart-hands-static blocks into the HWPX document as pictures.",
+   "plugin": "HWPX Exporter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "This needs the Dataview plugin with Enable JavaScript queries turned on in its settings.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Verbex",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "HWPX Exporter",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Plotly chart renderer that draws interactive charts from YAML or JSON code blocks and provides read-only tools for LLM agents to build and check them.",
+ "tags": [
+  "dataview",
+  "yaml",
+  "code-blocks",
+  "llm",
+  "ai-agents",
+  "tool-calling"
+ ],
+ "textHash": "da2a4e80669487cda3331f2d33798de6951488b1"
+}

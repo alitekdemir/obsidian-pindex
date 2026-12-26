@@ -1,0 +1,91 @@
+{
+ "also": [
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files across desktop and mobile",
+  "Encrypt file contents and file names on device",
+  "Merge concurrent edits and write conflict copies",
+  "Share a vault with invited people",
+  "Keep replaced file versions on the server for 30 days"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No free plan: one free day on Lite limits, then a paid plan bought outside the plugin by card or crypto; 14-day refund. Server implementation is closed-source and self-hosting is only planned. Version history exists on the server but there is no in-app restore screen. Prices quoted as of December 2026.",
+ "intent": "alternative",
+ "intentEvidence": "at a lower price per GB than the official Sync",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted hosted vault sync at a lower price per GB than the official Sync, with payment by card or crypto that works in more places.",
+ "primary": "syncing",
+ "problem": "Syncing a vault across devices normally means setting up storage or a server yourself, and the official Sync may be too costly or hard to pay for.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "8a73b5604e9da243e4e5d56c12ddb713b9210c49",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "at a lower price per GB than the official Sync",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "If you want free and don't mind setup, Syncthing, Remotely Save and Self-hosted LiveSync all work.",
+   "plugin": "Syncthing",
+   "type": "alternative"
+  },
+  {
+   "evidence": "If you want free and don't mind setup, Syncthing, Remotely Save and Self-hosted LiveSync all work.",
+   "plugin": "Remotely Save",
+   "type": "alternative"
+  },
+  {
+   "evidence": "If you want free and don't mind setup, Syncthing, Remotely Save and Self-hosted LiveSync all work.",
+   "plugin": "Self-hosted LiveSync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "transfers encrypted file data directly to Cloudflare R2 object storage via short-lived signed URLs",
+   "plugin": "Cloudflare R2",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Obsyncian account",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Obsyncian plan (Lite, Standard or Plus)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Telegram bot",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Paid managed end-to-end encrypted vault sync for desktop and mobile, with hosted storage, conflict handling and vault sharing.",
+ "tags": [
+  "end-to-end-encryption",
+  "encryption",
+  "conflict-resolution",
+  "version-history",
+  "cloudflare"
+ ],
+ "textHash": "692427fde4d12e9e7d19a10f2d7daab984a1de2d"
+}

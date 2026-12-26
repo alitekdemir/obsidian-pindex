@@ -1,0 +1,95 @@
+{
+ "also": [
+  "tasks",
+  "project-management"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Lay out tasks, events and notes by date across day, week, month, year and five-year views",
+  "Edit tasks, events, habits and moods in place and save changes to original notes",
+  "Plan time on a weekly timeline and run a focus timer",
+  "Track projects, media, photo stickers and export planner pages",
+  "Connect CalDAV calendars and import data from other planner plugins"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not just a daily-notes viewer; it is a multi-view planner that writes edits back to the original notes.",
+ "extras": "No account, payment, ads or telemetry; network use is limited to calendar sync, media search and covers, and optional sticker model or font downloads. Includes an optional LexDays Skill for AI agents.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Daily notes store tasks and events as Markdown, but Obsidian lacks a paper-style planner to view and edit them by day, week, month or year.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "7d74fbd3c7cf123f50faad79367e63cbb0032f75",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "LexDays reads Day Planner time entries",
+   "plugin": "Day Planner",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Tasks dates and repeats",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Thino quick notes",
+   "plugin": "Thino",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Periodic Notes weekly settings",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "You can preview Full Calendar events before importing them",
+   "plugin": "Full Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.13.0 or later",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "CalDAV calendar account or subscription link",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "AI tool supporting Agent Skills (for LexDays Skill)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Paper-style planner that lays out tasks, events, habits and moods from daily notes in day, week, month, year and five-year views.",
+ "tags": [
+  "daily-notes",
+  "habit-tracking",
+  "mood-tracking",
+  "time-blocking",
+  "recurring-events",
+  "caldav",
+  "timer"
+ ],
+ "textHash": "d75c2bf59de134d37312eec5f992cec54d185663"
+}

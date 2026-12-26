@@ -1,0 +1,112 @@
+{
+ "also": [
+  "integrations",
+  "canvas"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Embed seven local coding agents in the desktop sidebar behind one session model",
+  "Render claudian-ui programs as native Obsidian DOM widgets in chat and inside notes",
+  "Manage global Markdown memory via fenced claudian-memory directives with instant undo",
+  "Reference vault notes and folders, run Canvas node actions and editor AI commands",
+  "Enforce a three-tier sandbox per provider with persistent errors, retry, and redacted diagnostics"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, Obsidian 1.11.4+; installs by dropping release files into .obsidian/plugins/claudian-plus/; Codian-derived code retains AGPL-3.0 obligations; README is bilingual (简体中文 | English).",
+ "intent": "alternative",
+ "intentEvidence": "Claudian Plus stands on two upstream open-source projects",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian's AI plugins lock you to one vendor or API wrapper, cloud-index your histories, and fail silently with weak sandboxing.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "9acc099ca1093384091279bffecbab5a6f446e73",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claudian | Yishen Tu | MIT | Obsidian agent workspace, provider abstraction, session model",
+   "plugin": "Claudian",
+   "type": "fork"
+  },
+  {
+   "evidence": "Codian | BCS1037 / BCS | AGPL-3.0 | Live Composer, file browser actions, skills management, provider settings",
+   "plugin": "Codian",
+   "type": "fork"
+  },
+  {
+   "evidence": "Codex CLI | Enabled | codex app-server | Default model gpt-5.6-sol, native Windows/WSL target, plan mode, fork, turn steering, shared skills, images",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code | Enabled | Claude Agent SDK | Thinking-chain folding, plan mode, rewind, fork, slash commands, MCP tools, images",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Antigravity (Gemini) | Opt-in | agy CLI / ACP | CLI model catalog (agy models / agy acp), per-model reasoning effort",
+   "plugin": "Antigravity (Gemini)",
+   "type": "integrates"
+  },
+  {
+   "evidence": "DeepSeek Harness | Opt-in | HTTP Remote + WebSocket mux",
+   "plugin": "DeepSeek Harness",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Kimi | Opt-in | ACP | Model/command discovery, per-tool approval, MCP tools, image attachments",
+   "plugin": "Kimi",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenCode | Opt-in | ACP (isolated sidecar) | Plan mode, command discovery, shared skills, image attachments",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Pi | Opt-in | RPC (bundled TypeBox) | Zero external runtime dependency beyond Node built-ins, fork, turn steering, shared skills, images",
+   "plugin": "Pi",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "at least one supported agent CLI (Codex, Claude Code, Antigravity, DeepSeek Harness, Kimi, OpenCode, or Pi)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 24",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Sidebar workspace embedding seven local coding agents (Codex-first) with a shared session model, native UI widgets, and local-first memory.",
+ "tags": [
+  "codex",
+  "claude-code",
+  "antigravity",
+  "deepseek",
+  "kimi",
+  "opencode",
+  "ai-agents",
+  "local-first"
+ ],
+ "textHash": "9a8f5c6beb90d6c3ebbfd165c9d2087c1c060432"
+}

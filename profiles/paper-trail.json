@@ -1,0 +1,101 @@
+{
+ "also": [
+  "research",
+  "tasks"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Queue Zotero papers through triage, read, summary and assessment stages",
+  "Open papers in Zotero's reader and sync annotations into notes",
+  "Record drop and deferral reasons in note properties",
+  "Insert highlighted passages as quotes with page citations",
+  "Export dropped and deferred papers as a Markdown table"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a document history or audit-log tool; it runs a Zotero reading queue and keeps the decisions and notes for each paper.",
+ "extras": "Free under EUPL-1.2; source on Codeberg with a GitHub mirror; needs Obsidian 1.13+ on desktop; companion plugins by the same author (Due Credit, Tag Along, In the Open, Take the Floor); citation insertion and export moved to Due Credit in 2.0.0.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted the choosing itself tracked: papers judged in seconds are real decisions that otherwise live only in memory and have to be pieced together later for a supervisor or reviewer.",
+ "primary": "integrations",
+ "problem": "Reference managers collect papers and annotation tools help read them, but neither records why a paper was kept, deferred or dropped, so those decisions are forgotten.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "1f49ecd0781f361134681578a634f7f8663f3f42",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It only talks to Zotero, on your own computer.",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With it, notes are named after the citation key, which is what a citation links to.",
+   "plugin": "Better BibTeX",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Works well with Due Credit, which exports a note to Word, PDF or Markdown",
+   "plugin": "Due Credit",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Tag Along, which lets you browse your papers by reading status",
+   "plugin": "Tag Along",
+   "type": "integrates"
+  },
+  {
+   "evidence": "In the Open publishes a note as a post on your own website",
+   "plugin": "In the Open",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Take the Floor presents a note as slides, with your speaker notes on your own screen.",
+   "plugin": "Take the Floor",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero 7 or later, running, with local API access enabled",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Better BibTeX",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Due Credit",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Reading queue for Zotero papers that records triage decisions, writes notes with synced annotations, and exports a record of dropped papers.",
+ "tags": [
+  "zotero",
+  "citations",
+  "literature-notes",
+  "reading-tracker",
+  "bibtex",
+  "reading-progress"
+ ],
+ "textHash": "ebde91d2fde210ce46165ce605350a7a2a4bcfb1"
+}

@@ -1,0 +1,55 @@
+{
+ "also": [
+  "templating"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render frontmatter properties inline as {{variable}} tokens",
+  "Resolve cross-note and nested property references",
+  "Autocomplete variable names with fuzzy, name-first matching",
+  "Edit source properties by clicking rendered values",
+  "Copy resolved values instead of raw {{...}} syntax"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Maintenance-only by design: the README states there are no plans to add new features. Rendered values can be highlighted by overriding the .lv-live-text CSS class in a snippet.",
+ "intent": "alternative",
+ "intentEvidence": "Forked from HamzaBenyazid/Live-variables.",
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": "Forked Live-variables to refactor it onto a CodeMirror 6 ViewPlugin for Live Preview and a native EditorSuggest for autocomplete.",
+ "primary": "properties",
+ "problem": "Obsidian has no built-in way to reuse a note's frontmatter values as inline text in the same note or elsewhere in the vault.",
+ "profiledAt": "2026-12-22",
+ "provider": "Decart",
+ "readmeHash": "4fe038b933b592e289d90f8277958e2a6e239616",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Forked from HamzaBenyazid/Live-variables.",
+   "plugin": "HamzaBenyazid/Live-variables",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Inline variable substitution plugin that renders note frontmatter properties as {{variable}} tokens in Live Preview and Reading mode.",
+ "tags": [
+  "inline-fields",
+  "placeholders",
+  "live-preview",
+  "yaml",
+  "inline-editing"
+ ],
+ "textHash": "483b682c847304f8ca2907a08526720904b5efbc"
+}

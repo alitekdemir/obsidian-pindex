@@ -1,0 +1,64 @@
+{
+ "also": [
+  "charts"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Start bounded random N-card review sessions across decks via Spaced Repetition's native review modal",
+  "Sample cards with four policies and optional deck prefix filters",
+  "Log every Spaced Repetition review to append-only per-device monthly JSONL files",
+  "Open a statistics dashboard with KPIs, bar charts, answer breakdown, heatmap, and deck mastery table",
+  "Flag weak decks with one-click Study buttons"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Despite the Senior/Senhor pun, 'SR' means Spaced Repetition, not a senior-citizen or Portuguese-language tool.",
+ "extras": "Full architecture and roadmap live in docs/PLAN.md; beta testing via BRAT is the recommended install path.",
+ "intent": "improve",
+ "intentEvidence": "It delegates to your installed obsidian-spaced-repetition plugin at runtime behind a narrow, defensive adapter",
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "flashcards",
+ "problem": "Spaced Repetition reviews are bound to its global deck tree, leaving no way to run bounded random N-card sessions across decks without mutating that tree or patching main.js, and review logs clutter the vault and conflict across synced devices.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "714041360be10a25d57f751054ec0fb53141f79f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It delegates to your installed obsidian-spaced-repetition plugin at runtime behind a narrow, defensive adapter",
+   "plugin": "Obsidian Spaced Repetition",
+   "type": "extends"
+  },
+  {
+   "evidence": "Install the BRAT plugin from Obsidian Community Plugins.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Obsidian Spaced Repetition",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Companion plugin for Obsidian Spaced Repetition adding bounded random N-card review sessions and conflict-free per-device review statistics.",
+ "tags": [
+  "fsrs",
+  "sm-2",
+  "heatmap",
+  "streaks",
+  "local-first"
+ ],
+ "textHash": "744bee42a83f84bfb10aaee266c09a253ce4754a"
+}

@@ -1,0 +1,138 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Serve 22 MCP tools over dual loopback HTTP/SSE and stdio transports with Bearer auth",
+  "Read, write, edit, search, and delete vault files with broken-link linting and rename safety",
+  "Query Dataview, backlinks, frontmatter metadata, open tabs, and workspace files",
+  "Run Graph-RAG semantic search with multi-hop backlink graph expansion",
+  "Count LLM tokens via tokenizer-core with per-model tokenizers"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Backlinks",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only plugin (uses Node.js http, fs, crypto); previously named obsidian-opencode-mcp-plugin, old URL redirects to hardes11/obsidian-mcp.",
+ "intent": "alternative",
+ "intentEvidence": "Forked and expanded from iansinnott/obsidian-claude-code-mcp (0BSD license).",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian vaults stay locked inside the app, so AI coding agents like Claude Code cannot read or edit notes directly without external tooling.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "cf79fe55f2e96f1f3679ec6eef524ddac0870656",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Forked and expanded from iansinnott/obsidian-claude-code-mcp (0BSD license).",
+   "plugin": "iansinnott/obsidian-claude-code-mcp",
+   "type": "fork"
+  },
+  {
+   "evidence": "Dataview — required for query_dataview",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Vector Search (vector-search) + running Ollama — required for vault_semantic_search and vault_semantic_search_graph",
+   "plugin": "Vector Search",
+   "type": "integrates"
+  },
+  {
+   "evidence": "running Ollama — required for vault_semantic_search and vault_semantic_search_graph",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "agent memory (LLM wiki) for Claude Code, Claude Desktop, Cursor, Codex, OpenCode, Antigravity, and any standard MCP client.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "agent memory (LLM wiki) for Claude Code, Claude Desktop, Cursor, Codex, OpenCode, Antigravity, and any standard MCP client.",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "agent memory (LLM wiki) for Claude Code, Claude Desktop, Cursor, Codex, OpenCode, Antigravity, and any standard MCP client.",
+   "plugin": "Cursor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "agent memory (LLM wiki) for Claude Code, Claude Desktop, Cursor, Codex, OpenCode, Antigravity, and any standard MCP client.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "agent memory (LLM wiki) for Claude Code, Claude Desktop, Cursor, Codex, OpenCode, Antigravity, and any standard MCP client.",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "agent memory (LLM wiki) for Claude Code, Claude Desktop, Cursor, Codex, OpenCode, Antigravity, and any standard MCP client.",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  },
+  {
+   "evidence": "tokenizer-core fetches tokenizer metadata from HuggingFace and caches it",
+   "plugin": "HuggingFace",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js >= 18",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "an MCP client such as Claude Code",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Vector Search",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Embedded dual-transport MCP server exposing vault files, metadata, backlinks, Dataview, Graph-RAG, and LLM token counting to MCP clients.",
+ "tags": [
+  "mcp",
+  "claude-code",
+  "cursor",
+  "codex",
+  "opencode",
+  "antigravity",
+  "dataview",
+  "ollama"
+ ],
+ "textHash": "dd5ad84d965ac319a0dda5efe559e73683aff7c6"
+}

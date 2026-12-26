@@ -1,0 +1,122 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [
+  "mtg-players"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Track a physical MTG collection in lists with per-card finish, condition, language and grading",
+  "Manage decks with mainboard, sideboard, maybeboard, Commander bracket and deck statistics",
+  "Keep wantlists with mark-as-acquired and price alerts on cards and list totals",
+  "Search Scryfall for card data, prices, legalities and printings in any language",
+  "Import and export CSV and decklists, and recognise cards from photos"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.8.7 or later on desktop, iPhone/iPad or Android. Unofficial fan content; not affiliated with Scryfall or Wizards of the Coast. Card recognition and the Commander bracket rules are beta.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian has no way to track a physical Magic: The Gathering collection, decks and wantlists with card data and prices from Scryfall.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "b8c1c8ee80be01fc472a46e5d288a1e2dfb6c787",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Card data, images and symbols come from Scryfall.",
+   "plugin": "Scryfall",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The combos behind a Commander deck's bracket come from Commander Spellbook.",
+   "plugin": "Commander Spellbook",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The price history is built from MTGJSON (MIT License, © Zach Halpern)",
+   "plugin": "MTGJSON",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the data can be kept in a folder of a private GitHub repository of your own",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Card recognition reads a card's name with Tesseract.js and Tesseract OCR",
+   "plugin": "Tesseract.js",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Import and export: CSV and plain-text decklists (Moxfield, Archidekt, MTGO, Arena)",
+   "plugin": "Moxfield, Archidekt, MTGO, Arena",
+   "type": "integrates"
+  },
+  {
+   "evidence": "That is how you sync it with Syncthing, iCloud or any other tool you already use for the vault.",
+   "plugin": "Syncthing",
+   "type": "integrates"
+  },
+  {
+   "evidence": "That is how you sync it with Syncthing, iCloud or any other tool you already use for the vault.",
+   "plugin": "iCloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Card Kingdom's public pricelist",
+   "plugin": "Card Kingdom",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Mana Pool's public price list on a computer",
+   "plugin": "Mana Pool",
+   "type": "integrates"
+  },
+  {
+   "evidence": "TCGplayer, Card Kingdom and Mana Pool columns of Store prices",
+   "plugin": "TCGplayer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cardmarket column of Store prices",
+   "plugin": "Cardmarket",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub fine-grained access token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Magic: The Gathering collection tracker with decks, wantlists, Scryfall card data and prices, all stored in your own files.",
+ "tags": [
+  "tesseract",
+  "github",
+  "syncthing",
+  "icloud"
+ ],
+ "textHash": "8f2715ee4f29f3294c4ef017c52ee5fa8cf021f1"
+}

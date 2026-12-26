@@ -1,0 +1,98 @@
+{
+ "also": [
+  "export",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create ordered mind trees from notes",
+  "Render trees in five layouts and ten themes",
+  "Export trees to PNG, Markdown, and Canvas",
+  "Link nodes to files, web pages, and other trees",
+  "Run a local MCP server for AI clients"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Canvas",
+   "Search",
+   "Mermaid",
+   "Outline"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "API keys are stored in plain text in data.json; OAuth tokens are device-local and not synced. The MCP server is desktop-only and off by default.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian has no built-in offline-first mind map view that keeps tree structure and note content readable as plain Markdown.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "c89e782208a73c879e4211c31b40774e1060527a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "create a task note for an unlinked node through the TaskNotes runtime API",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Theme palettes and parts of the layout/connection behavior are adapted from the MIT-licensed Light Mindmap.",
+   "plugin": "Light Mindmap",
+   "type": "inspired"
+  },
+  {
+   "evidence": "MCP clients such as Claude Desktop and Cursor can read and write your mind trees",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "MCP clients such as Claude Desktop and Cursor can read and write your mind trees",
+   "plugin": "Cursor",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Model provider API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "OAuth provider account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Offline-first mind map plugin that builds ordered trees in .mtn.md files with five layouts, ten themes, and a readable Markdown outline.",
+ "tags": [
+  "mind-map",
+  "offline",
+  "local-first",
+  "mcp",
+  "mermaid",
+  "yaml",
+  "claude"
+ ],
+ "textHash": "221304ac939e707dbb44164f8ff53bd48bd7804e"
+}

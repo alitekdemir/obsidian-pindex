@@ -1,0 +1,73 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "ttrpg-game-masters",
+  "ttrpg-players"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Install SRD 5.2.1 rules notes into chosen vault folders",
+  "Browse spells, monsters, items and classes in Bases catalogs",
+  "Build and level up characters from the rules notes",
+  "Import characters from D&D Beyond by link or file",
+  "Roll characters into an Atlas VTT scene"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only: needs Obsidian 1.11.4 or later and does not run on phones or tablets. Unofficial and not endorsed by Wizards of the Coast or Atlas VTT. Notes are generated and about 94% of prose sentences match the SRD at 90% or better, so it is not a word-for-word copy. Makes two network requests: a D&D Beyond character fetch on import and an update check that can be switched off. Never deletes a note; edited notes are left alone on update.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Fifth edition rules are not available in Obsidian as linked, browsable notes, and characters built from them cannot be rolled into a virtual tabletop.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "326378b19c0e1406dd62e0b9e8edc0fad91009b0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Rolls go through the Atlas VTT plugin when it is installed.",
+   "plugin": "Atlas VTT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A character you play on D&D Beyond can become a character here",
+   "plugin": "D&D Beyond",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Atlas VTT",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "D&D Beyond",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Installs SRD 5.2.1 rules as linked notes with Bases catalogs, builds characters from them, and rolls them into Atlas VTT scenes.",
+ "tags": [
+  "dnd-5e",
+  "statblocks",
+  "character-sheet",
+  "dice-roller"
+ ],
+ "textHash": "eee189add743402943e9caf06057f274f0fcf89e"
+}

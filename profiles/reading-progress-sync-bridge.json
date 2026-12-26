@@ -1,0 +1,73 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Merge per-device reading positions by latest reading timestamp, even after moving backward",
+  "Export positions before Remotely Save syncs and verify records after it reports success",
+  "Restore cursor positions with Remember cursor position, optionally jump after sync",
+  "Back up the local position database before importing remote progress",
+  "Flag equal-timestamp conflicts and anomalous device records for manual handling"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a reading-tracker or progress-bar plugin; it only syncs cursor positions between computers via Remember cursor position and Remotely Save.",
+ "extras": "Settings and notices are Simplified Chinese only; desktop Markdown only, no mobile or PDF support; version 0.1.2 pinned to specific dependency versions.",
+ "intent": "improve",
+ "intentEvidence": "Sync Markdown reading positions across multiple computers by connecting Remember cursor position and Remotely Save.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Remember cursor position keeps reading positions on one computer only, so continuing a note on another device loses your place.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "cbfc2750da45245279841cb44bceb4824c8c1009",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Remember cursor position records and restores positions",
+   "plugin": "Remember cursor position",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Remotely Save handles cloud synchronization",
+   "plugin": "Remotely Save",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Remember cursor position",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Remotely Save",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "remote cloud storage service",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Bridge that syncs Markdown reading positions across computers by merging Remember cursor position records through Remotely Save.",
+ "tags": [
+  "reading-progress",
+  "two-way-sync",
+  "conflict-resolution",
+  "chinese"
+ ],
+ "textHash": "610f532c54d4677f177722f7188299518e5ab371"
+}

@@ -1,0 +1,99 @@
+{
+ "also": [
+  "review",
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Hold agent writes as pending requests with before/after diffs",
+  "Verify a SHA-256 hash at approval and refuse changed targets",
+  "Snapshot existing notes and roll back approved edits",
+  "Record a searchable timeline of calls, decisions and snapshots",
+  "Export audit bundles as JSON or CSV"
+ ],
+ "coreOverlap": {
+  "features": [
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a note-layering or knowledge-strata tool; its core job is gating and auditing AI agent writes into the vault.",
+ "extras": "Desktop-only. The README states approval hardening is a workflow aid, not a sandbox, and that agents with direct filesystem access can bypass it. Timeline and snapshot retention are bounded by default (500 calls, 200 snapshots) with auto-archiving to JSONL. The file bridge is experimental and off by default; memos, tasks, stats, focus timer and artwork are optional extensions.",
+ "intent": "alternative",
+ "intentEvidence": "Sediment does not try to be a chat client or a search engine.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted each agent write to become a durable local record — frozen preview, hash-bound approval, snapshot, timestamped decision and searchable timeline — because chat diffs do not survive a restart.",
+ "primary": "ai",
+ "problem": "Chat diffs vanish on restart, miss shell-level changes and never tell the agent a change was revoked, so there is no durable record of who wrote what and when.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "34a950cf9d0da9776e33ddd81f5ac9a2e661a497",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "its own docs call it a review aid, not a complete audit",
+   "plugin": "Copilot for Obsidian",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Auth and optimistic locking, but no approval queue, diff, rollback, or provenance",
+   "plugin": "mcp-obsidian",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Auth and optimistic locking, but no approval queue, diff, rollback, or provenance",
+   "plugin": "local-rest-api",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Read-only; no write path",
+   "plugin": "Smart Connections",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Approval previews exist, but no local model and no vault-level audit trail",
+   "plugin": "Notion AI",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Approval previews exist, but no local model and no vault-level audit trail",
+   "plugin": "Capacities",
+   "type": "alternative"
+  },
+  {
+   "evidence": "optional Ollama embeddings are loopback-only with automatic fallback",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "One-click client setup supports 14 clients: OpenCode, Qoder (+ CN), Claude Desktop, Claude Code, Cursor",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "MCP-capable agent client (e.g. Claude Code, Cursor, OpenCode)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Audit layer that holds AI agent writes for diff approval, verifies file hashes, snapshots notes and keeps a change timeline.",
+ "tags": [
+  "ai-agents",
+  "mcp",
+  "diff",
+  "version-history",
+  "provenance",
+  "local-first",
+  "privacy"
+ ],
+ "textHash": "49a9d8cf184babc0d846d99d69a602827e5d7d8c"
+}

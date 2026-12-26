@@ -1,0 +1,103 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files across devices in real time over WebSocket, desktop and mobile",
+  "Encrypt content, file names and folder names end-to-end before upload",
+  "Serve notes to AI agents over MCP with list, search, read, write, edit, move and delete tools",
+  "Queue offline edits and deletions and push them when the connection returns",
+  "Sync settings, themes, snippets and hotkeys between devices"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Free and open source under MIT, no hosted service or account: you run the Java server yourself. The cryptography has not had an independent audit, and turning AI access on puts the vault key in the server's memory.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Syncing a vault across devices in real time without a third-party cloud or subscription, and giving AI agents access to notes without Obsidian running on the agent's machine or a folder of plaintext notes.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "f56928caf9b2af5e518dabfc22d893431345b3fe",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Duq connects by the link: paste it into the chat, and Duq answers with the tools it got.",
+   "plugin": "Duq",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code takes the two parts of it:",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenClaw, Claude Code, Codex, Antigravity, Duq, Hermes or any other agent that speaks MCP",
+   "plugin": "OpenClaw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Any other agent that takes MCP servers by address (OpenClaw, Codex, Antigravity, Hermes and others) needs the same two values",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Any other agent that takes MCP servers by address (OpenClaw, Codex, Antigravity, Hermes and others) needs the same two values",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Any other agent that takes MCP servers by address (OpenClaw, Codex, Antigravity, Hermes and others) needs the same two values",
+   "plugin": "Hermes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The cipher-sync-mcp program and the connection key are gone: the server answers agents itself.",
+   "plugin": "cipher-sync-mcp",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "self-hosted Cipher Sync server from this repository",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "VAULT_SYNC_TOKEN server token",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "VAULT_SYNC_MCP_TOKEN agent token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Self-hosted sync server that mirrors your vault across devices in real time and opens it to AI agents over MCP, end-to-end encrypted.",
+ "tags": [
+  "mcp",
+  "self-hosted",
+  "end-to-end-encryption",
+  "ai-agents",
+  "two-way-sync",
+  "offline",
+  "conflict-resolution"
+ ],
+ "textHash": "d9ee5476ce17e79231cec82350f97ca63cd64db3"
+}

@@ -1,0 +1,77 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [
+  "academics",
+  "students"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Transcribe clipboard screenshots into Markdown with LaTeX math and tables",
+  "Detect image type and route it to text, pseudocode, figure or plain image",
+  "Transcribe images already embedded in notes",
+  "Paste AI chat answers with formulas kept as LaTeX",
+  "Fix AI chat Markdown formatting in pastes, selections or whole notes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not only image transcription: it also repairs Markdown and LaTeX pasted from AI chat pages, which works offline.",
+ "extras": "Desktop only. The API key is stored in plain text in the vault's data.json. Image requests go only to the configured base URL; chat-text pasting is fully offline. Supports OpenAI-compatible, Anthropic and Gemini API formats, an optional backup model, and a side-by-side check before inserting.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Screenshots of slides, formulas and diagrams cannot be turned into editable Markdown in Obsidian, and formulas copied from AI chats arrive as garbled text.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "bd3ceed463624f80a7c0ea74f073f094fc58610d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "a ```pseudo block for the Pseudocode Suite plugin",
+   "plugin": "Pseudocode Suite",
+   "type": "integrates"
+  },
+  {
+   "evidence": "redrawn as an editable figure in the Figure Suite plugin",
+   "plugin": "Figure Suite",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Vision model API key",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Pseudocode Suite",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Figure Suite",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Pastes screenshots as Markdown with LaTeX, pseudocode or figures through a vision API, and repairs formulas pasted from AI chats.",
+ "tags": [
+  "vision-models",
+  "screenshots",
+  "clipboard",
+  "openai-compatible",
+  "ollama"
+ ],
+ "textHash": "96f43ca1da38d11a5258c87019dbefc1f148a8c3"
+}

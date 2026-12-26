@@ -1,0 +1,69 @@
+{
+ "also": [
+  "data",
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse properties, values and notes in a tree",
+  "Filter notes by value, folder and search, and save views",
+  "Bulk-edit, rename, merge, split or delete property values with preview",
+  "Browse inline fields and convert them to YAML properties",
+  "Add, remove and reorder properties across folders"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Undo only restores the last successful YAML batch within a session and is cleared on reload; YAML comments and quoting may not restore exactly. Full documentation lives in an external user guide, and the plugin accepts donations.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted the metadata a vault already holds, such as reading status, active projects and topics, to be easy to explore and to clean up when values drift apart.",
+ "primary": "properties",
+ "problem": "Finding notes by their property values and fixing inconsistent metadata across many notes normally means opening and editing notes one at a time.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "1c9b027acddbe9f341a3c325e6d2a4521120b078",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Value filtering was inspired by RedPandaLi’s Scoped Properties idea.",
+   "plugin": "Scoped Properties",
+   "type": "inspired"
+  },
+  {
+   "evidence": null,
+   "plugin": "Dataview",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Search (core plugin)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Sidebar and tab browser that lists vault properties, their values and notes, with filtered bulk edits, previews and session undo.",
+ "tags": [
+  "yaml",
+  "batch-processing",
+  "find-and-replace",
+  "undo",
+  "dataview",
+  "file-explorer"
+ ],
+ "textHash": "c5747db75fed738ebecee91a7a4fe1501c0fa1b5"
+}

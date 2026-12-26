@@ -1,0 +1,53 @@
+{
+ "also": [
+  "math",
+  "ocr"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert LaTeX symbols from a clickable palette of about 250 symbols",
+  "Preview formulas live with MathLive rendering while editing source",
+  "OCR formulas from a dragged screen region or a clipboard image",
+  "Convert pasted \\(...\\) and \\[...\\] delimiters to $ and $$ in the editor",
+  "Keep a persisted history of past formulas for re-editing"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Math"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Ships with no default hotkeys, so users must bind the six commands themselves; OCR needs an external OCR service configured first, and adding custom symbols means editing symbols.ts in the source.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To let users type formulas faster by clicking symbols and by reading formulas from screenshots and clipboard images.",
+ "primary": "latex",
+ "problem": "Typing LaTeX formulas by hand in Obsidian is slow and error-prone, and formulas that only exist in images cannot be entered directly.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "a64fe884cf9c2222d781a847f2288616ae035d6c",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OCR service API key (endpoint, key and model name configured in settings)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "LaTeX formula input panel with a clickable symbol palette, live MathLive preview, and screenshot or clipboard OCR for inserting formulas into notes.",
+ "tags": [
+  "screenshots",
+  "clipboard"
+ ],
+ "textHash": "7a7f75e319fb5d47a64582a65f231df3edf81b11"
+}

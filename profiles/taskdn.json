@@ -1,0 +1,68 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render wikilinks to task files as interactive checklist widgets with status borders",
+  "Convert checklist items into Taskdn task files via right-click",
+  "Replace inline titles with task title frontmatter and sync filenames in kebab-case",
+  "Stamp completed-at and updated-at when task status changes to done or dropped",
+  "Style Notebook Navigator's file list with task status, due dates, and project progress"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13+, enabled wikilinks, and a tasks folder of files following the Taskdn spec; Notebook Navigator users should hide its status and due property pills to avoid seeing them twice.",
+ "intent": "improve",
+ "intentEvidence": "If you use the Notebook Navigator plugin, turn on \"Style Notebook Navigator's file list\" to show:",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Taskdn stores tasks as plain Markdown files with YAML frontmatter, but Obsidian renders wikilinks to them as plain links without status, dates, or completion toggling.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "59656f04fa661fe3595067a4f6d5d5a580b56b2c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If you use the Notebook Navigator plugin, turn on \"Style Notebook Navigator's file list\" to show:",
+   "plugin": "Notebook Navigator",
+   "type": "extends"
+  },
+  {
+   "evidence": "Show desktop app button – adds a button to open tasks in the Taskdn desktop app",
+   "plugin": "Taskdn desktop app",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Notebook Navigator",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Taskdn desktop app",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Interactive checklist widgets for wikilinks to Taskdn task files, with checklist-to-task conversion.",
+ "tags": [
+  "checkboxes",
+  "due-dates",
+  "yaml"
+ ],
+ "textHash": "2f7b5a93fc95b2e16223cf42badacf4214d26b97"
+}

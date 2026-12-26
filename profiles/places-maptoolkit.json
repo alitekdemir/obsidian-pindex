@@ -1,0 +1,66 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Load Maptoolkit vector map styles, fonts, sprites and tiles",
+  "Search points of interest by text, map bounds or coordinates",
+  "Request elevation samples and visible terrain tiles",
+  "Compute directions, route details and isochrones",
+  "Snap and match track coordinates to roads"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a stand-alone map plugin; it only supplies Maptoolkit map data to the Places plugin.",
+ "extras": "Not stand-alone; requires the Places plugin. Maps and overlays load from maptoolkit.org without a key, while search, elevation, routing and track matching use maptoolkit.net with the configured API key. The README points to a sandbox for examples.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "The Places plugin has no built-in Maptoolkit map source for vector maps, outdoor overlays, POI search, elevation and routing.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "9cf07eaf2681ada86698e8b706339dc0bbe06e45",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is not a stand-alone plugin, to use, install along side Places.",
+   "plugin": "Places",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Map provider for Places using Maptoolkit, with vector maps and outdoor overlays.",
+   "plugin": "Maptoolkit",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Places",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Maptoolkit API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Map provider that supplies Maptoolkit vector maps, outdoor overlays, search, elevation and routing to the Places plugin.",
+ "tags": [
+  "maps",
+  "api-key"
+ ],
+ "textHash": "57b61278ae5e8032d10081e0b8c74cc5cdfbc38f"
+}

@@ -1,0 +1,73 @@
+{
+ "also": [
+  "templating"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Write notes without choosing tags immediately",
+  "Track untagged notes in an inbox list",
+  "Define axes that every note must answer",
+  "File notes by answering missing axis questions",
+  "Maintain unfiled and inbox tags automatically"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Tags view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free; accepts donations via Liberapay. Runs entirely on the device and never connects to the internet.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "The author's old setup accepted any tag starting with an axis prefix, so hand-typed nested tags with typos quietly counted as filed until the tag tree became a mess.",
+ "primary": "tags",
+ "problem": "Users must decide folders and tags at the moment of capture, interrupting their flow and leaving notes unsorted.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "88ebd584e2d6c89b06af908d6a415e78ad63b80f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Works well with Tag Along, which shows your tags as a folder tree.",
+   "plugin": "Tag Along",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Take the Floor presents a note as slides, with your speaker notes on your own screen.",
+   "plugin": "Take the Floor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "if you use Linter, it has nothing to reorder the next time you save.",
+   "plugin": "Linter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "or with Templater or QuickAdd gets the unfiled tag too",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "or with Templater or QuickAdd gets the unfiled tag too",
+   "plugin": "QuickAdd",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Inbox-based tagging plugin that lets users write notes now and add required tags later, tracking untagged notes until they are filed.",
+ "tags": [
+  "inbox",
+  "nested-tags",
+  "local-first"
+ ],
+ "textHash": "a373e2cc6ccfebac3e9c2c48f02703b416f6283c"
+}

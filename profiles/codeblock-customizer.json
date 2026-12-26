@@ -1,0 +1,74 @@
+{
+ "also": [
+  "appearance",
+  "syntax"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Theme code blocks with built-in or custom themes and syntax themes",
+  "Highlight lines, text segments, and active lines with multiple definable colors",
+  "Fold code blocks via headers with default fold states and persistence",
+  "Display headers with filename, language name, icons, and line numbers with offsets and jumps",
+  "Group consecutive code blocks into tabbed interfaces and create styled terminal prompts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Donation button for supporting continued development; grouped code blocks ungroup when printing to PDF (noted limitation).",
+ "intent": "improve",
+ "intentEvidence": "Use PrismJS syntax highlighting in editor mode => Same syntax highlight in editor and reading mode",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "code",
+ "problem": "Obsidian renders code blocks inconsistently: syntax highlighting differs between editing and reading modes because CodeMirror 6 supports fewer languages than PrismJS, and code blocks offer few styling options.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "8d00896f292cf4c8ab42b3bfaf40c699367f6820",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The Plugin is compatible with Admonition and Execute Code plugins.",
+   "plugin": "Execute Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin also works with Admonitions in editing mode and reading mode as well.",
+   "plugin": "Admonition",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Execute Code",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Admonition",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Code block customizer that themes, highlights, folds, numbers, and annotates code blocks in editing and reading mode.",
+ "tags": [
+  "syntax-highlighting",
+  "code-blocks",
+  "line-numbers",
+  "folding",
+  "highlights",
+  "terminal",
+  "annotations"
+ ],
+ "textHash": "8f4581bce07b372bb1536d81d9243020928320da"
+}

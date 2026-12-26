@@ -1,0 +1,49 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Move or copy attachments when notes change folders",
+  "Handle shared attachments via skip, copy, or ask",
+  "Scan for and trash orphaned attachments",
+  "Find and relocate misplaced attachments",
+  "Apply the configured attachment layout vault-wide"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "All processing is local to the vault with no telemetry or cloud service; the operation log is in-memory only and resets on reload.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": "The author built it to automate the common cases of attachment drift while preserving control for edge cases such as shared files.",
+ "primary": "attachments",
+ "problem": "Moving a note in Obsidian leaves its attachments behind, so files drift away from their notes and folder structures become inconsistent.",
+ "profiledAt": "2026-12-17",
+ "provider": "Decart",
+ "readmeHash": "b2d9fabc5130171c0d9275d3ecb33ecda3feb815",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Attachment organizer that moves or copies a note's attachments when the note moves between folders, with destination rules and orphan scans.",
+ "tags": [
+  "vault-health",
+  "folder-structure",
+  "conflict-resolution",
+  "glob-patterns",
+  "trash"
+ ],
+ "textHash": "15fa699e960926ec3fc99d1e6d4b75a0a2c87b74"
+}

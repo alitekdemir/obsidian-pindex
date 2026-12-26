@@ -1,0 +1,74 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files two-way with a server folder over SSH/SFTP",
+  "Send changes shortly after typing stops and poll for changes from other devices",
+  "Apply renames, moves and deletions across all devices",
+  "Pair phones by QR code and route their SSH stream through a WebSocket relay",
+  "Guard deletions with permanent save, exclude patterns and a bulk-delete confirmation"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Not in the community plugin store yet; installed via BRAT or by copying files by hand. Formerly named Obsyncher and migrates old settings on first start. iOS is untested. The README warns against running it alongside another sync tool on the same vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To sync notes without cloud, subscription or third party: just your notes, your devices and your server.",
+ "primary": "syncing",
+ "problem": "Keeping a vault in step across devices usually means a cloud service or subscription, and Obsidian has no built-in way to sync with a folder on your own server.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "ec068f0c9d8ff5c594eca320d26c86a4faf12855",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "An equivalent alternative to this relay is websockify 8022 127.0.0.1:22.",
+   "plugin": "websockify",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "SSH server (OpenSSH)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Syncher relay (Python 3 and systemd)",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Two-way live sync of a vault with a folder on your own SSH/SFTP server, with a WebSocket relay for Android phones.",
+ "tags": [
+  "ssh",
+  "two-way-sync",
+  "self-hosted",
+  "android",
+  "windows",
+  "linux",
+  "encryption",
+  "local-first"
+ ],
+ "textHash": "d062c68ebf3044bf0c609153bd53b0176ab852ca"
+}

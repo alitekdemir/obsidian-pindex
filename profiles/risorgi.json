@@ -1,0 +1,65 @@
+{
+ "also": [
+  "syncing",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Markdown notes one-way from Obsidian into Risorgi",
+  "Auto-sync new, edited, and renamed notes after a 3-second pause",
+  "Update items in place and skip unchanged notes using SHA-256 hashes",
+  "Attach YAML frontmatter tags to synced notes",
+  "Include or exclude folders and move deleted notes to recoverable Risorgi Trash"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Uploads note content to Risorgi's remote MCP endpoint over HTTPS; the README includes a network and privacy disclosure stating no third-party analytics, ads, or telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian notes are not automatically available to the AI assistants you use, so those tools lack your personal context.",
+ "profiledAt": "2026-12-22",
+ "provider": "Decart",
+ "readmeHash": "0f6a26ef0b554d7954420bc1263534c3e5277c1b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin connects to the Risorgi remote MCP endpoint",
+   "plugin": "Risorgi",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Risorgi",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Risorgi connector key (rsg_)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "One-way sync that sends Obsidian Markdown notes to the Risorgi service so connected AI tools such as ChatGPT and Claude stay up to date with your writing.",
+ "tags": [
+  "one-way-sync",
+  "mcp",
+  "api-key",
+  "yaml",
+  "privacy"
+ ],
+ "textHash": "2a371826e474419190c84ce6099f8239f0625239"
+}

@@ -1,0 +1,71 @@
+{
+ "also": [
+  "tags",
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add created, modified and optional type properties to notes",
+  "Add a nested date tag such as date/2026/11/03 after tracked edits",
+  "Limit tracking to chosen folders and exclude others",
+  "Wait for Templater to finish before processing new notes",
+  "Delegate the modified timestamp to Linter"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general auto-tagging tool; it only writes date-based tags and timestamp properties to frontmatter.",
+ "extras": "Runs without network requests, accounts or telemetry; advises backing up the vault before enabling automatic frontmatter changes; reports malformed YAML instead of overwriting it.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "properties",
+ "problem": "Obsidian does not automatically record creation and modification timestamps or a dated tag history in note frontmatter as you edit.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "e005722f098f2de7f33ef48ab65ca1ea5ec1df82",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin waits for Templater's completion event when a matching folder or regex creation rule is enabled.",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If Linter manages modified timestamps, enable Delegate modified to Linter and configure Linter separately.",
+   "plugin": "Linter",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Linter",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Plugin that writes created and modified timestamps plus daily nested date tags into the frontmatter of notes in selected folders.",
+ "tags": [
+  "timestamps",
+  "auto-tagging",
+  "templater",
+  "yaml"
+ ],
+ "textHash": "796d452e983f2177d7872d89a418ef1476d78090"
+}

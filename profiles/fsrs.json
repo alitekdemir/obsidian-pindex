@@ -1,0 +1,50 @@
+{
+ "also": [
+  "review"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Turn notes into FSRS flashcards storing review history in frontmatter",
+  "Insert review buttons into notes for rating cards",
+  "Render customizable fsrs-table blocks with SQL-like filtering and sorting",
+  "Track review statistics and progress",
+  "Sync review history through any file sync via note frontmatter"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian v1.12.7+ and WebAssembly support; iOS and macOS untested (Android verified). Weight optimization on user statistics and a built-in migration importer are planned but not yet available; detailed guides live in external docs (Usage Guide, SQL parser, ABC of FSRS).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "flashcards",
+ "problem": "Obsidian has no built-in spaced repetition scheduling, so notes cannot be memorized with an optimized review algorithm.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "c83d7cbd9a43a73e9fbfb325aae27e8e3ec6773d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "implements FSRS-7 in Rust/WASM using the formulas from the reference fsrs-rs implementation",
+   "plugin": "fsrs-rs",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Spaced repetition scheduler that turns notes into FSRS-based flashcards with review buttons, tables, and statistics.",
+ "tags": [
+  "fsrs",
+  "spaced-repetition"
+ ],
+ "textHash": "988b5e8c315e4c40baa0c493b8df461cb00b6ef6"
+}

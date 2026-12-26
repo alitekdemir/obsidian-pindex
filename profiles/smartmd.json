@@ -1,0 +1,81 @@
+{
+ "also": [
+  "syncing",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish Markdown notes, folders, or whole vaults to SmartKeep with audience control",
+  "Sync vault files with OneDrive on Windows and Android, merging existing vaults",
+  "Review AI edits before applying them, with undo up to 72 hours after restart",
+  "Sync an external folder with the vault on Windows",
+  "Show sync status and items needing attention in the status bar"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "Publish",
+   "File recovery"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Warns against running other sync tools on the same vault ('Keep one sync tool in charge of a local vault'); free 200 MiB SmartKeep allowance covers notes and compressed still images; requires Obsidian 1.15.1 or later; HTTP sends requests and keys unencrypted.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to publish notes to SmartKeep, sync vault files with OneDrive across Windows and Android devices, or review AI edits before applying them.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "210aa15746e23598b538644800c6c05c6658094c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Select Sign in to SmartKeep and approve access in your browser.",
+   "plugin": "SmartKeep",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Sign in to a Microsoft account on each device.",
+   "plugin": "OneDrive",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "SmartKeep",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Microsoft",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible model API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Obsidian plugin that publishes Markdown to SmartKeep, syncs vault files with OneDrive on Windows and Android, and reviews AI edits before applying them.",
+ "tags": [
+  "onedrive",
+  "two-way-sync",
+  "conflict-resolution",
+  "android",
+  "windows",
+  "openai-compatible",
+  "web-search"
+ ],
+ "textHash": "7af79c5ac8920934d1019907e94bb25c6e1216ec"
+}

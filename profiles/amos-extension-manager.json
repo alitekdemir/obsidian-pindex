@@ -1,0 +1,88 @@
+{
+ "also": [
+  "utilities",
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add Chinese aliases, descriptions, and personal notes to installed plugins",
+  "Translate plugin and theme UI strings on demand with offline dictionaries",
+  "Look up words and sentences with dictionary, translation engines, and neural TTS",
+  "Browse GitHub release notes for outdated and historical plugin versions",
+  "Remember settings window size and render an ASCII shark background on empty tabs"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Despite the name, it does not install plugins itself; it annotates, translates, and organizes already-installed plugins.",
+ "extras": "Obsidian Desktop only, requires Obsidian 1.14.5+. Built-in offline directory covers 10,313 plugins; API keys stored via SecretStorage with only Secret IDs in data.json. Warns and pauses if the legacy fingertip-translation plugin is also enabled.",
+ "intent": "improve",
+ "intentEvidence": "Directly upgrades Obsidian's native Community Plugins list and left settings sidebar",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Obsidian's plugin ecosystem is English-first: plugin names, descriptions, and UI are untranslated, and there is no built-in Chinese dictionary lookup or way to annotate plugins with personal notes.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "586c70cc6170fa56c7780993bb5f75e4e53dadcb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Partially derived from miaoziguan/obsidian-chinese-plugin-market (MIT License).",
+   "plugin": "miaoziguan/obsidian-chinese-plugin-market",
+   "type": "fork"
+  },
+  {
+   "evidence": "UI Translation & Service Configuration Framework: Adapted from Tangerine-Cat888/chinese-ui-translator (MIT License).",
+   "plugin": "Tangerine-Cat888/chinese-ui-translator",
+   "type": "fork"
+  },
+  {
+   "evidence": "AST String Extraction: Powered by acorn (MIT License).",
+   "plugin": "acorn",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install and enable the BRAT community plugin in Obsidian.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "English words and short phrases (up to 48 characters and 3 words) query Youdao Dictionary",
+   "plugin": "Youdao",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI or machine-translation provider API key",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 1
+ },
+ "summary": "All-in-one suite for Chinese plugin aliases and notes, plugin/theme UI translation, fingertip dictionary lookup with TTS, release notes, and workspace extras.",
+ "tags": [
+  "chinese",
+  "plugin-management",
+  "translation",
+  "dictionary",
+  "text-to-speech",
+  "pronunciation",
+  "youdao",
+  "github"
+ ],
+ "textHash": "df76b1ab527b6f19f2e84748fdde9dd431922d4f"
+}

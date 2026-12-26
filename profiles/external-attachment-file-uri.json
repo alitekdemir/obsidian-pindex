@@ -1,0 +1,57 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Save pasted and dropped files to an external folder",
+  "Insert file:/// links and image embeds",
+  "Check the current note for broken external links",
+  "Move external attachments into the vault and rewrite links",
+  "Reveal, copy or trash external files from the context menu"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; file:/// links are absolute paths that break if the folder moves or on another computer. Formerly named External Attachment File URI, plugin id unchanged. Makes no network requests.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted large binaries to never enter the vault.",
+ "primary": "attachments",
+ "problem": "Attachments pasted into Obsidian land inside the vault, so large binaries inflate the vault and get carried along by sync and backups.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "111f7f3a8ce10b96ed9d33bf0c5d9b8896659ada",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "ripgrep (rg)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Saves pasted and dropped attachments to a folder outside the vault and links them with file:/// paths, with tools to check and move them back.",
+ "tags": [
+  "broken-links",
+  "drag-and-drop",
+  "clipboard",
+  "filenames",
+  "embeds",
+  "trash"
+ ],
+ "textHash": "6c9f7aed6a0be564e70c35374f60e786f8817c81"
+}

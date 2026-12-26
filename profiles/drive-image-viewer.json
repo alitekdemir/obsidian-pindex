@@ -1,0 +1,65 @@
+{
+ "also": [
+  "images",
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render a pasted Google Drive photo link inline in Live Preview",
+  "Open or edit the photo URL by clicking the image",
+  "Show a larger preview with a magnifying glass",
+  "Authenticate with Google using a selected JSON configuration file"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a local image gallery or attachment manager; it only displays photos hosted in Google Drive through pasted links.",
+ "extras": "Free plugin; viewing private photos needs an internet connection. The README warns that Google's read-only permission grants access to all Drive files the account can reach, not only photos, so it should be enabled only in trusted vaults.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Photos kept as vault attachments add files to sync, and private Google Drive photos cannot otherwise be shown inline in a note.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "8ed65370a14282d353485fcaa1c0b00dd2e0985b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Paste a Google Drive™ photo link into an Obsidian note to see the photo inline.",
+   "plugin": "Google Drive",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google Drive",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Embeds private Google Drive photos inline in notes from pasted links, keeping only the link in the vault.",
+ "tags": [
+  "google-drive",
+  "embeds",
+  "privacy",
+  "oauth"
+ ],
+ "textHash": "628b0dfedcdf47526035f8ed87e2be2056fcac22"
+}

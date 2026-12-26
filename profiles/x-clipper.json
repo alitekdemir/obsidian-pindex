@@ -1,0 +1,67 @@
+{
+ "also": [
+  "import",
+  "images"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Save X posts as Obsidian notes",
+  "Download post images and videos",
+  "Apply custom note templates",
+  "Suggest and remember tags",
+  "Size media placeholders in notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates",
+   "Embeds",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.7.2 or later; no X credentials or API key needed; existing notes and attachments are never bulk-renamed or migrated.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to save X (Twitter) posts as notes with their images and videos.",
+ "profiledAt": "2026-12-08",
+ "provider": "Nvidia",
+ "readmeHash": "4330bfa576f1f3d44983733edb78e8b2cec8b991",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "fetches public post data using FxTwitter",
+   "plugin": "FxTwitter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "with vxTwitter as a fallback",
+   "plugin": "vxTwitter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Save X (Twitter) posts as Obsidian notes",
+   "plugin": "X (Twitter)",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Clipper that saves X (Twitter) posts as Obsidian notes with optional local images and videos.",
+ "tags": [
+  "twitter",
+  "web-clipper",
+  "nested-tags",
+  "live-preview"
+ ],
+ "textHash": "4386ee1afd4c9b5500f31c7f7dca4deff3f8e12a"
+}

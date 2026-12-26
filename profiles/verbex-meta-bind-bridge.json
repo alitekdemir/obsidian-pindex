@@ -1,0 +1,72 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Check Meta Bind field declarations with Meta Bind's own parser",
+  "Read field bindings, stored values, allowed options, and computed VIEW results",
+  "Answer questions about how Meta Bind works with parser-checked examples",
+  "Check Meta Bind syntax shown in Verbex chat answers before they are final",
+  "List a note's Meta Bind fields and problems in a no-AI check panel"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a field renderer or editor: it never mounts fields, runs JavaScript, presses buttons, or writes notes.",
+ "extras": "Safety: the Bridge never writes notes or presses buttons; agent note edits go through Verbex's own edit tools with Diff approval. No network access, no settings of its own, and it must be approved once in Verbex like any plugin tool.",
+ "intent": "improve",
+ "intentEvidence": "It is a small provider for the agentinterop protocol (v1).",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Meta Bind silently drops broken field declarations and shows error boxes without explanation, so users and AI agents cannot tell why fields do not appear or what values they show.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "f1fbaaeac879a395ebdabfb350f6f8d9d5b4caf5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It is a small provider for the agentinterop protocol (v1).",
+   "plugin": "Verbex",
+   "type": "extends"
+  },
+  {
+   "evidence": "The Bridge calls Meta Bind's parsers (inputFieldParser, viewFieldParser, jsViewFieldParser, buttonParser) and api.parseBindTarget",
+   "plugin": "Meta Bind",
+   "type": "integrates"
+  },
+  {
+   "evidence": "builds Chart Hands charts from render_base numbers",
+   "plugin": "Chart Hands",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Verbex",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Meta Bind",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Bridge that lets the Verbex AI agent check Meta Bind fields with Meta Bind's own parser, read their values, and answer Meta Bind questions.",
+ "tags": [
+  "ai-agents",
+  "agent-skills",
+  "inline-fields"
+ ],
+ "textHash": "6a62e9cab0981f93927cd129ae62cc2a0c0d80fc"
+}

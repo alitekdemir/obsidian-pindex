@@ -1,0 +1,72 @@
+{
+ "also": [
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Manage nested to-do lists with colors and icons",
+  "Set optional start and due dates with times",
+  "Attach files and link notes to tasks",
+  "Show tasks and calendar events on a calendar page",
+  "Sync tasks with Google, Yandex and CalDAV calendars"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a gamified RPG quest tracker; it is a general to-do list manager with calendar sync.",
+ "extras": "Private lists are encrypted with AES-256-GCM and a forgotten password cannot be recovered; Google sign-in briefly listens on 127.0.0.1 on desktop; data is stored in a Quests folder in the vault and merged per task across devices; installable via BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Obsidian's built-in task lists are plain checkboxes with no list hierarchy, dates, attachments or connection to outside calendars.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "701e275761fb392cb930b5b2a5186cfb8a217b03",
+ "readmeSource": "README.md#English",
+ "relations": [
+  {
+   "evidence": "Tasks can be sent to CalDAV and Google calendars as events",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Yandex Calendar and other CalDAV servers (iCloud, Nextcloud, Fastmail)",
+   "plugin": "Yandex Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Calendar service account (Google, Yandex, iCloud, etc.)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google OAuth desktop client",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "To-do plugin with nested, password-protected lists, start and due dates, attachments, note links, a calendar page, and Google, Yandex and CalDAV sync.",
+ "tags": [
+  "caldav",
+  "google-calendar",
+  "ics",
+  "encryption",
+  "password-protection",
+  "drag-and-drop"
+ ],
+ "textHash": "9ce63e121eac205194f64d6ec7a4cfa7ef02e69e"
+}

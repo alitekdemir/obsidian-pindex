@@ -1,0 +1,67 @@
+{
+ "also": [
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render Mapbox vector maps and styles",
+  "Search points of interest and addresses",
+  "Build directions between waypoints",
+  "Generate isochrone reachability polygons",
+  "Snap recorded tracks to roads and paths"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Not standalone; must be installed alongside the Places plugin. The README points to a sandbox for examples and lists the network requests the plugin makes.",
+ "intent": "improve",
+ "intentEvidence": "This is not a stand-alone plugin, to use, install along side Places.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Places has no built-in map source, so this supplies Mapbox tiles, search, routing and terrain data for it.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "ac686dfddadfeaa9d1b2a4979a1bb2ebe543705c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is not a stand-alone plugin, to use, install along side Places.",
+   "plugin": "Places",
+   "type": "extends"
+  },
+  {
+   "evidence": "Map provider for Places using Mapbox, with vector maps",
+   "plugin": "Mapbox",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Places",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Mapbox",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 2,
+  "focus": 5
+ },
+ "summary": "Map provider plugin for Places that adds Mapbox vector maps, POI search, directions, isochrones, elevation and track snapping.",
+ "tags": [
+  "maps",
+  "mapbox",
+  "3d"
+ ],
+ "textHash": "7ec5ac3636c471aba90bb3ecd5203a31e07379f8"
+}

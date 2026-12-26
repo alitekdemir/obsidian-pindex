@@ -1,0 +1,107 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert any file type into notes via paste, drag-and-drop, command palette or ribbon",
+  "Preview Word, Excel, PowerPoint, HTML, CSV and iWork files inline as embeds with sizing and fragment syntax",
+  "Open supported files in full-height tabs with PDF-reader-style navigation, search, deep links and reading-position memory",
+  "Render unsupported formats as file cards that open with the system default app",
+  "Convert docx to Markdown and export as .md with images as separate files"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a viewer for Obsidian's native formats — images, audio, video, PDF, Markdown and Canvas are left to Obsidian itself; it targets office documents and other non-native types.",
+ "extras": "Free, MIT-licensed, fully offline with zero network requests; caveat: HTML embeds can load external URLs referenced by the embedded page, governed by Obsidian's CSP and the Allow scripts setting.",
+ "intent": "improve",
+ "intentEvidence": "Write ![[filename.ext]] in a note to preview it inline",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "formats",
+ "problem": "Obsidian natively renders only images, audio, video, PDF, Markdown and Canvas, so Word, Excel, PowerPoint, HTML and other files cannot be previewed inside notes.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "5deed0436e11af9af48dcff763409ff4cac907e3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "HTML sandbox approach adapted from mnaoumov/obsidian-embed-html",
+   "plugin": "mnaoumov/obsidian-embed-html",
+   "type": "inspired"
+  },
+  {
+   "evidence": "iWork format research builds on obriensp/iWorkFileFormat (format docs, protobuf dumps, type tables)",
+   "plugin": "obriensp/iWorkFileFormat",
+   "type": "inspired"
+  },
+  {
+   "evidence": "and dunhamsteve/iwork (index/render approach); table cell storage cross-checked against masaccio/numbers-parser",
+   "plugin": "dunhamsteve/iwork",
+   "type": "inspired"
+  },
+  {
+   "evidence": "table cell storage cross-checked against masaccio/numbers-parser",
+   "plugin": "masaccio/numbers-parser",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Research phase referenced obsidian-file-link, Styled MS Office Viewer and other community plugins",
+   "plugin": "obsidian-file-link",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Research phase referenced obsidian-file-link, Styled MS Office Viewer and other community plugins",
+   "plugin": "Styled MS Office Viewer",
+   "type": "inspired"
+  },
+  {
+   "evidence": "both can coexist — tabs for them, inline embeds for Any Viewer",
+   "plugin": "styled-ms-office-viewer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "leaving it to plugins like styled-ms-office-viewer or CodeSpace",
+   "plugin": "CodeSpace",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With Style Settings installed, its panel gains an Any Viewer group",
+   "plugin": "Style Settings",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Style Settings",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Obsidian desktop app",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Plugin that inserts and previews any file type (Word, Excel, PowerPoint, HTML, CSV) inside notes, with a file-card fallback for unsupported formats.",
+ "tags": [
+  "docx",
+  "excel",
+  "pptx",
+  "embeds",
+  "file-extensions",
+  "spreadsheet"
+ ],
+ "textHash": "479ebc588f706f71871bcb835de91a9ed8dfa8ed"
+}

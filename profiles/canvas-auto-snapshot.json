@@ -1,0 +1,71 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export a Canvas board to a static .snapshot.svg beside it (command, ribbon, or right-click)",
+  "Auto-regenerate the snapshot on every canvas save, gated by a structure hash (Pro)",
+  "Refresh open notes' snapshot embeds with cache-busting ?t= src reassignment (Pro)",
+  "Export PNG snapshots at 1× (free) and 2× (Pro) with style presets",
+  "Insert snapshot embed command and regenerate every canvas snapshot vault-wide (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an HTML export, PDF export or live canvas view; it writes one self-contained static .snapshot.svg image you embed in notes, unlike Canvas Live Snapshot's HTML/PDF of the rendered canvas DOM.",
+ "extras": "Freemium: core manual SVG/PNG 1× export is free and unlimited; Pro ($2.90 one-time Polar license) adds on-save auto snapshots, live embed refresh, vault-wide refresh, PNG 2× and style presets. README warns the plugin was exercised against a mock Obsidian API, not a real install, and auto-update, cache-bust and embed rendering should be sanity-checked in the desktop app; refunds within 14 days via the support page.",
+ "intent": "improve",
+ "intentEvidence": "Obsidian's built-in Canvas embed shows a blank frame — the text and shapes inside the embedded .canvas are not rendered.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Obsidian's built-in Canvas embed renders a blank frame, and manual image export must be re-inserted by hand every single time.",
+ "primary": "canvas",
+ "problem": "Obsidian's built-in Canvas embed shows a blank frame — text and shapes inside an embedded .canvas are not rendered, and exporting a canvas to an image is manual every time with the file re-inserted by hand.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "27df50c03981007cac343b44476da34e33ed6fd8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It is not the same as Canvas Live Snapshot (which saves HTML/PDF of the rendered canvas DOM).",
+   "plugin": "Canvas Live Snapshot",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Payment is handled by Polar (merchant of record) on their checkout page; the plugin never sees card details.",
+   "plugin": "Polar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Polar Pro license ($2.90 one-time)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Obsidian desktop app (PNG export only)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Exports a Canvas board to a static .snapshot.svg next to it, auto-updated on save (Pro), so notes can embed the board as an image with text included.",
+ "tags": [
+  "svg",
+  "png",
+  "embeds",
+  "freemium"
+ ],
+ "textHash": "9997afe5fe59d0ea6fea5daca9dae28d40a76758"
+}

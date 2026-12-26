@@ -1,0 +1,71 @@
+{
+ "also": [
+  "pdf",
+  "rtl"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export notes to Word (.docx) and PDF",
+  "Convert Markdown headings, lists, tables, callouts, code and footnotes to Word formatting",
+  "Embed local images and real Word footnotes",
+  "Preserve Arabic, Hebrew and Persian RTL order in mixed-language text and tables",
+  "Merge whole folders into one document with cover page, TOC, page numbers and templates (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: free tier exports one note at a time forever and never nags; Pro is $19 one-time (license key by email, 14-day money-back guarantee) for folder export, cover page, TOC, page numbers and Academic/Business/Book templates. License verification against Gumroad is the plugin's only network call and lives in open-source code. Honest limits: math kept as text, remote images become labelled placeholders, Mermaid/Dataview/embedded notes keep their source text, custom .docx templates unsupported.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Obsidian notes cannot be sent as Word or PDF documents without Pandoc, accounts or uploads, and most exporters break Arabic/RTL order.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "4ea8292ddc67eb44413514776de82cbdea4c2cd6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "No Pandoc, no account, no uploads — everything happens on your device.",
+   "plugin": "Pandoc",
+   "type": "alternative"
+  },
+  {
+   "evidence": "the key is checked once against Gumroad's license API",
+   "plugin": "Gumroad",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "DocReady Export Pro",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Pro license key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Offline exporter that converts Obsidian notes to Word (.docx) and PDF with correct Arabic/RTL order, no Pandoc or uploads.",
+ "tags": [
+  "docx",
+  "arabic",
+  "hebrew",
+  "persian",
+  "offline",
+  "freemium"
+ ],
+ "textHash": "4b34e4f5e20c88d523f62aa0ae4b5458c4344a05"
+}

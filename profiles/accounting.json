@@ -1,0 +1,116 @@
+{
+ "also": [
+  "csv"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Record and reconcile Beancount transactions with splits, templates, tags and links",
+  "View balance sheet, income statement, trial balance and other reports",
+  "Import bank statement CSVs with counterpart accounts and duplicate checks",
+  "Close the fiscal year and carry balances into next year's ledger",
+  "Check business rules with OKF ontologies and draft entries with AI plugins"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Native iOS and Android testing is still pending; the jp-tax-okf sample has not received professional tax review; Google Sheets export is available only in the KiokuFlow edition.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "finance",
+ "problem": "Obsidian has no double-entry bookkeeping, so Beancount users hand-edit files without forms, reports, bank imports, or business-rule checks.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ec883662ea1bfe684c927ebc6bd418ab80bd6b05",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Keep double-entry books in your Obsidian vault as plain-text Beancount files.",
+   "plugin": "Beancount",
+   "type": "integrates"
+  },
+  {
+   "evidence": "LLM Hub (desktop) supports API and local chat models.",
+   "plugin": "LLM Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Local LLM Hub (desktop) connects to a server such as Ollama or LM Studio.",
+   "plugin": "Local LLM Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Gemini Helper (desktop and mobile) uses your Gemini API key.",
+   "plugin": "Gemini Helper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Export freee CSV writes postings in the ledger's default currency for the fiscal year",
+   "plugin": "freee",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Extract jp-tax-okf-ontology.zip from the latest jp-tax-okf release into your vault.",
+   "plugin": "jp-tax-okf",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "LLM Hub",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Local LLM Hub",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Gemini Helper",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Gemini API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "LM Studio",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "jp-tax-okf",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Double-entry bookkeeping in plain-text Beancount files with transaction forms, reports, bank CSV import, year-end close, and OKF ontology rule checks.",
+ "tags": [
+  "japanese",
+  "plain-text",
+  "llm",
+  "local-llm",
+  "gemini",
+  "duplicate-detection",
+  "offline"
+ ],
+ "textHash": "3fc381c6f7791fb5cc7ad61cf8045f7e5e5e4979"
+}

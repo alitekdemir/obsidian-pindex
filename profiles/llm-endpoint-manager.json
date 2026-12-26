@@ -1,0 +1,122 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Store LLM endpoints with URL, protocol, capabilities, default model and on/off switch",
+  "Keep API tokens in the Obsidian keychain instead of data.json",
+  "Check endpoint reachability live with status indicators and reasons",
+  "List and configure models per endpoint (family, aliases, image support)",
+  "Share endpoints with other plugins through a small API"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an LLM chat or autocomplete plugin itself; it only stores and checks endpoints until another plugin asks it for one.",
+ "extras": "Security warning in README: any installed plugin can call resolve(\"chat\") and receive an endpoint together with its token without asking first; install only trusted plugins. Full documentation lives in a separate documentation index linked from the README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Several LLM plugins in one vault each ask for the same server address and API token, duplicating setup and scattering tokens across plugins.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "e69b75d9c3ef1f665d82c61d220f00ce4e7c91bd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "several do already, among them lingotuner, Koda, Slide Deck, Transmute, Settings Assistant and Image to Markdown",
+   "plugin": "lingotuner",
+   "type": "integrates"
+  },
+  {
+   "evidence": "several do already, among them lingotuner, Koda, Slide Deck, Transmute, Settings Assistant and Image to Markdown",
+   "plugin": "Koda",
+   "type": "integrates"
+  },
+  {
+   "evidence": "several do already, among them lingotuner, Koda, Slide Deck, Transmute, Settings Assistant and Image to Markdown",
+   "plugin": "Slide Deck",
+   "type": "integrates"
+  },
+  {
+   "evidence": "several do already, among them lingotuner, Koda, Slide Deck, Transmute, Settings Assistant and Image to Markdown",
+   "plugin": "Transmute",
+   "type": "integrates"
+  },
+  {
+   "evidence": "several do already, among them lingotuner, Koda, Slide Deck, Transmute, Settings Assistant and Image to Markdown",
+   "plugin": "Settings Assistant",
+   "type": "integrates"
+  },
+  {
+   "evidence": "several do already, among them lingotuner, Koda, Slide Deck, Transmute, Settings Assistant and Image to Markdown",
+   "plugin": "Image to Markdown",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Your Anthropic key goes into the keychain, and the request goes from your device straight to Anthropic",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Open WebUI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "from obsidian-kit's endpoint-source module, re-exported unchanged by src/vendor/kit-app/llm-endpoint-manager/core/api-types.ts",
+   "plugin": "obsidian-kit",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "a plugin that uses the manager's API",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "a reachable model server (LM Studio, Ollama, or a hosted OpenAI-compatible API)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "API token for hosted or cloud endpoints",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Central manager for LLM endpoints: URLs, protocols, capabilities, models and keychain-stored API tokens, shared with other plugins through a small API.",
+ "tags": [
+  "llm",
+  "local-llm",
+  "ollama",
+  "lm-studio",
+  "openai-compatible",
+  "anthropic",
+  "claude",
+  "secret-storage"
+ ],
+ "textHash": "be8b1fbe050e3688ce9c8dbab70f131b4ab848e2"
+}

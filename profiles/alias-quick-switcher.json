@@ -1,0 +1,118 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Resolve aliases in every path segment, mixing real names and aliases",
+  "Read folder aliases from folder notes via the Folder notes plugin",
+  "Match notes by title property and incoming link texts",
+  "Search note properties in core Search syntax in the switcher and [[ links",
+  "Replace the built-in Quick switcher so Mod+O opens it"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Quick switcher"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is an interactive demo vault, browsable online, via the Open demo vault command on desktop, or as a zip from Releases; beta versions install via BRAT.",
+ "intent": "alternative",
+ "intentEvidence": "Replace the built-in Quick switcher, which makes Mod+O open this one.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "navigation",
+ "problem": "Obsidian's built-in switcher matches a query against a note's path or one of its aliases, never a mix of the two, so paths like Alpha/Delta/Echo find nothing even when the note is aliased Echo.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ab4beb3a78d78de85330acc6b99b636bb1508117",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It asks to install Advanced Metadata Cache, which it needs, in one click.",
+   "plugin": "Advanced Metadata Cache",
+   "type": "integrates"
+  },
+  {
+   "evidence": "reads which note belongs to a folder from the live settings of the Folder notes plugin",
+   "plugin": "Folder notes plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Replace the built-in Quick switcher, which makes Mod+O open this one.",
+   "plugin": "the built-in Quick switcher",
+   "type": "replaces"
+  },
+  {
+   "evidence": "install the latest beta with BRAT, by clicking Install via BRAT",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Different matching: aliases can represent folders and appear after folder segments",
+   "plugin": "Another Quick Switcher",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different approach: a separate switcher rather than a re-ranking of the built-in one",
+   "plugin": "Emoji Insensitive Search",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different matching: aliases and titles in every path segment rather than pinyin readings of names",
+   "plugin": "Fuzzy Chinese Pinyin",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different matching: combines paths and aliases segment by segment",
+   "plugin": "Lemons Search",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different target: file paths and aliases rather than document contents",
+   "plugin": "Omnisearch",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Narrower switcher focus: alias-aware matching in every path segment",
+   "plugin": "Quick Switcher++",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal for the file half: an alias may also stand for a folder, through its folder note",
+   "plugin": "the-switcher",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Narrower: a switcher only; adds aliases and titles in every path segment",
+   "plugin": "Vault Spotlight",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Advanced Metadata Cache",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Folder notes plugin",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Quick switcher that resolves aliases in every path segment, folder aliases from folder notes included.",
+ "tags": [
+  "aliases",
+  "folder-notes",
+  "wikilinks",
+  "yaml"
+ ],
+ "textHash": "ffed57ea516263a05c8ad4f7c449bba72180576c"
+}

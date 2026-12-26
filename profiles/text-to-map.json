@@ -1,0 +1,128 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render embedded maps from place names",
+  "Create links to map services",
+  "Set map size with plain-language words",
+  "Use custom triggers for each service",
+  "Optionally geocode and draw maps with Leaflet"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general text-to-map converter; it only turns place names after @map into maps or map-service links.",
+ "extras": "Embedded maps rely on unofficial URLs that may stop working; place-name text is sent to external services when maps render; interface is English/Japanese only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian notes cannot show a place name on a map without leaving the note or using an external map service.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "b420aa33ff2f2b163c45add14e53482096b9ba7c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "@gmap | Google Maps | Map + link",
+   "plugin": "Google Maps",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Yandex Maps (only when written explicitly; @map never uses it)",
+   "plugin": "Yandex Maps",
+   "type": "integrates"
+  },
+  {
+   "evidence": "@bmap | Baidu Maps | Map + link",
+   "plugin": "Baidu Maps",
+   "type": "integrates"
+  },
+  {
+   "evidence": "@kmap | Kakao Map | Link",
+   "plugin": "Kakao Map",
+   "type": "integrates"
+  },
+  {
+   "evidence": "@applemap | Apple Maps | Link",
+   "plugin": "Apple Maps",
+   "type": "integrates"
+  },
+  {
+   "evidence": "@nmap | NAVER Map | Link",
+   "plugin": "NAVER Map",
+   "type": "integrates"
+  },
+  {
+   "evidence": "@amap | Amap | Link",
+   "plugin": "Amap",
+   "type": "integrates"
+  },
+  {
+   "evidence": "@yahoomap (@ymap) | Yahoo! Map (Japan) | Link",
+   "plugin": "Yahoo! Map",
+   "type": "integrates"
+  },
+  {
+   "evidence": "@2gis | 2GIS | Link",
+   "plugin": "2GIS",
+   "type": "integrates"
+  },
+  {
+   "evidence": "@bingmap | Bing Maps | Link",
+   "plugin": "Bing Maps",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Nominatim at nominatim.openstreetmap.org by default",
+   "plugin": "Nominatim",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Photon at photon.komoot.io",
+   "plugin": "Photon",
+   "type": "integrates"
+  },
+  {
+   "evidence": "map tiles are requested from the tile server (tile.openstreetmap.org by default)",
+   "plugin": "OpenStreetMap",
+   "type": "integrates"
+  },
+  {
+   "evidence": "draw it with Leaflet instead of an embedded page",
+   "plugin": "Leaflet",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.13.0 or later",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Plugin that turns place names written after @map into embedded maps or links to map services.",
+ "tags": [
+  "maps",
+  "external-links",
+  "embeds",
+  "live-preview",
+  "japanese",
+  "chinese",
+  "localization"
+ ],
+ "textHash": "a4a7509c9897f1694f63647f92dff5ae49cc9551"
+}

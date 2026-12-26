@@ -1,0 +1,67 @@
+{
+ "also": [
+  "canvas"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create and open .excalidraw drawings from the command palette or ribbon",
+  "Convert Mermaid text into editable Excalidraw shapes",
+  "Autosave drawings and embed pasted images as data",
+  "Preview and embed drawings in notes with adjustable width",
+  "Edit exported SVG or PNG files that contain an embedded scene"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "The bundled main.js is about 7.5 MB, above Obsidian Sync Standard's 5 MB per-file limit, so on that plan the plugin must be installed on each device; drawings sync separately and need \"Sync all other types\" enabled. Images over 10 MiB are rejected, and PNG exports are capped at 4096 pixels on the longest side.",
+ "intent": "alternative",
+ "intentEvidence": "The excellent Obsidian Excalidraw plugin by zsviczian offers extensive integrations and a large feature set for people who need them.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted Excalidraw's immediate, focused drawing experience inside an offline vault, without turning it into another complex workspace or feature race.",
+ "primary": "drawing",
+ "problem": "Obsidian has no built-in way to draw on a simple canvas that keeps each drawing as a self-contained, portable file.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "4bd7cf9161c5580bbe746c9489131dc9b8ca38e9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The excellent Obsidian Excalidraw plugin by zsviczian offers extensive integrations and a large feature set for people who need them.",
+   "plugin": "Obsidian Excalidraw",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Uses the official Excalidraw editor with sticky notes, a minimap and improved navigation for flowcharts.",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you need the advanced features this plugin intentionally leaves out, Excalidraw+ is the better fit",
+   "plugin": "Excalidraw+",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Local-first Excalidraw editor that creates and edits portable .excalidraw JSON drawings directly inside the vault.",
+ "tags": [
+  "excalidraw",
+  "mermaid",
+  "svg",
+  "png",
+  "local-first",
+  "offline",
+  "whiteboard"
+ ],
+ "textHash": "c3be8892641edafde9e1315f179556b7f83ae0c3"
+}

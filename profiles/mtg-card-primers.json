@@ -1,0 +1,88 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create card and deck primers from templates with Scryfall card data in frontmatter",
+  "Render decklists, sideboard plans, opening hands, combos, shared cards and game logs as Markdown blocks",
+  "Insert card text, art, full card images and mana symbols into notes",
+  "Export primers to Moxfield",
+  "Look up deck combos on Commander Spellbook"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Page preview",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Privacy: only card names, set codes and collector numbers are sent to Scryfall; notes never leave the device, and the plugin reads only its Primers and Deck primers folders. Per-feature documentation pages are linked from the README's tip.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Obsidian has no structured way to keep Magic: The Gathering deck study notes with card data, decklists, combos and sideboard plans.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "9a0ce6fed8ff7088e1625e8b7dfe38d5133d141b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "card data, images and symbols come from Scryfall",
+   "plugin": "Scryfall",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Copy a primer and paste it in the deck's Primer tab on Moxfield",
+   "plugin": "Moxfield",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Find combos looks up the combos of a deck on Commander Spellbook",
+   "plugin": "Commander Spellbook",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Paste a list from Moxfield, Arena or MTGO into an mtg-deck block",
+   "plugin": "Arena",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Paste a list from Moxfield, Arena or MTGO into an mtg-deck block",
+   "plugin": "MTGO",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Scryfall",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Commander Spellbook",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Note-taking plugin for Magic: The Gathering that writes card and deck primers as plain Markdown notes with Scryfall card data.",
+ "tags": [
+  "card-view",
+  "hover-preview",
+  "link-previews",
+  "statistics",
+  "wikilinks",
+  "badges"
+ ],
+ "textHash": "5e83c25778f40f27080e942806368cc0f9b293bd"
+}

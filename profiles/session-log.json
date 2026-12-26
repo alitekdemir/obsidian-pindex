@@ -1,0 +1,81 @@
+{
+ "also": [],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "log tabletop events with timestamps",
+  "create session notes linked to previous sessions",
+  "record Quick Initiative fights automatically",
+  "log Dice Tray rolls into session notes",
+  "log Tabletop Clocks ticks into session notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Tags view",
+   "Backlinks",
+   "Outgoing links",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general session logger; it records tabletop RPG session events.",
+ "extras": "MIT licensed. The plugin is free and works offline with no network, accounts, or data collection; the author also sells related paid tabletop tools separately or as a $20 bundle.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Recapping tabletop sessions is difficult when events, fights, rolls, and clocks are scattered across notes and memory.",
+ "profiledAt": "2026-12-05",
+ "provider": "Nvidia",
+ "readmeHash": "4e98565496d3fdcbd35fa07f99b37bf3e0dcce6c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Quick Initiative",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With Dice Tray installed, a roll you click goes into the log with the dice it showed:",
+   "plugin": "Dice Tray",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With Tabletop Clocks installed, every clock you tick goes into the log too:",
+   "plugin": "Tabletop Clocks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Quick Initiative",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Dice Tray",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Tabletop Clocks",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Session log plugin that records tabletop game events with timestamps, tags, and links into Obsidian session notes.",
+ "tags": [
+  "wikilinks",
+  "backlinks"
+ ],
+ "textHash": "b701207aecfb00cc643c88489a08ff74d22db334"
+}

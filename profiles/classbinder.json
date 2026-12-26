@@ -1,0 +1,66 @@
+{
+ "also": [
+  "tables",
+  "export"
+ ],
+ "audience": [
+  "teachers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Record grades per class and subject in weighted category tables",
+  "Calculate term grades with exact fractions and step-by-step explanations",
+  "Grade lessons and track participation with remarks",
+  "Keep dated Markdown notes per class, subject and student",
+  "Export grade sheets, grade overviews and statistics as PDF"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general class-notes binder; it is a grade book that also keeps dated notes per class, subject and student.",
+ "extras": "German-first documentation with a German user manual on GitHub; PDF export and files outside the vault are desktop only; grade data is plain JSON synced by the vault's sync with no automatic merge of conflicting copies; the teacher remains responsible for all grades.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "Teachers need a grade book that calculates term grades exactly, explains each result, and keeps student data local in the vault.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "377012bb8b06946806f8488e51aa7a416464bf12",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Student import from CSV (e.g. the Untis report \"Schüler*innen im Unterricht\")",
+   "plugin": "Untis",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the plugin starts the program Typst on your computer to typeset the PDF",
+   "plugin": "Typst",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Typst",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Local grade book for German vocational-school teachers: records grades per class and subject, computes term grades with exact fractions, keeps dated notes.",
+ "tags": [
+  "local-first",
+  "privacy",
+  "statistics",
+  "typst"
+ ],
+ "textHash": "a0d6d1edd280840fa183dad6308cfdd6cd3c5322"
+}

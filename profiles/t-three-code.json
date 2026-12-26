@@ -1,0 +1,79 @@
+{
+ "also": [
+  "ai",
+  "editing"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Send notes or selections to T3 Code agents",
+  "Stream agent replies into notes",
+  "Open agent threads in the right sidebar",
+  "Link folders to T3 projects",
+  "Let agents read and edit vault notes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a code editor or linter; it is a client that connects Obsidian notes to an external T3 Code agent.",
+ "extras": "Free plugin; T3 and model provider accounts or usage charges are separate. Requires Obsidian 1.13.0 or later. Agent note editing needs Python 3.10+ on the T3 computer. Includes its own update banner and installer.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to send notes to a coding agent and read its replies in the editor.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "bf7be8ee9a9ac017558859dd0d5722218da611c3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin connects to an existing T3 Code environment on this computer or another computer",
+   "plugin": "T3 Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "T3 Code with Orchestrator v2",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "T3 account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python 3.10+",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "model provider",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Plugin that connects Obsidian notes to a T3 Code agent, sending notes as prompts and streaming replies into the editor.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "claude-code",
+  "codex",
+  "cursor",
+  "opencode",
+  "mcp"
+ ],
+ "textHash": "22325ee34fd1357cfe09dca7bc70152f39decf91"
+}

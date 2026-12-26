@@ -1,0 +1,83 @@
+{
+ "also": [
+  "sidebar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Scan vault checkbox tasks into a sidebar list",
+  "Curate a hand-picked daily My Day focus list",
+  "Suggest overdue, due today, and due soon tasks",
+  "Browse tasks by calendar day with a daily note bridge",
+  "Group tasks by document or tag with parent/child nesting"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Search",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Part of the Weave plugin series but usable alone; README is bilingual (English and Chinese). Requires Obsidian 1.8.7 or later. No separate task database: task text and checkbox state stay in the notes, while settings and My Day live in plugin data.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To bring Microsoft To Do's My Day and suggestion rhythm to a narrow Obsidian sidebar while keeping Markdown notes as the single source of truth.",
+ "primary": "tasks",
+ "problem": "Tasks scattered across vault notes have no sidebar view that gathers them, suggests what is due, and lets you pick a small daily focus without a separate task database.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "1e54c29c4ea7a8c223f852eb7309ce17864ce08b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Interaction and information architecture are inspired by Microsoft To Do",
+   "plugin": "Microsoft To Do",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Tasks-compatible syntax without forcing a migration.",
+   "plugin": "Tasks",
+   "type": "extends"
+  },
+  {
+   "evidence": "Pinned memory decks with study counts; open study or the deck menu",
+   "plugin": "Weave Review",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Up to ~2 pinned book info cards; continue reading from the sidebar",
+   "plugin": "Weave Reader",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Weave Review",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Weave Reader",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Sidebar task manager that scans checkbox tasks in your notes, with a daily My Day list, smart suggestions, a calendar day view, and stats.",
+ "tags": [
+  "tasks-plugin",
+  "subtasks",
+  "due-dates",
+  "priorities",
+  "daily-notes"
+ ],
+ "textHash": "c1c9ba3e9fc92cb47f5194706bdf53947f10bba0"
+}

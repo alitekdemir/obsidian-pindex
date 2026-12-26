@@ -1,0 +1,74 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Share selected vault folders as rooms hosted on a LAN relay",
+  "Grant per-path read and write access to invited users and teams",
+  "Sync room files in real time with conflict copies and recovery",
+  "Co-edit Markdown notes live with CRDT merging and cursor presence",
+  "Revoke access per rule, team, user, or device"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a chat or virtual-space feature; a 'room' is a vault folder shared and synced with trusted people on the same local network.",
+ "extras": "Desktop-only and single-LAN (no mobile, NAT traversal, or cloud); no end-to-end encryption — the relay sees plaintext; CRDT live editing is the newest feature and still in a 'soak period', so keep backups; the only Internet traffic is an anonymous GitHub release version check.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "collaboration",
+ "problem": "Obsidian has no built-in way to share specific vault folders and collaborate on them with other people in real time without routing content through a cloud service.",
+ "profiledAt": "2026-12-23",
+ "provider": "Decart",
+ "readmeHash": "702755caa16dd9b95f2eba84123f66ace71e7ad4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A room can recommend companion plugins (Kanban, Tasks)",
+   "plugin": "Kanban",
+   "type": "integrates"
+  },
+  {
+   "evidence": "collaborate on Markdown-backed workflows like Kanban boards and Tasks",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Running the standalone relay in Docker",
+   "plugin": "Docker",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Docker",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "LAN folder-sharing tool that syncs selected vault folders in real time via a device-hosted relay, with per-path permissions, invites, and CRDT co-editing.",
+ "tags": [
+  "crdt",
+  "local-first",
+  "local-server",
+  "self-hosted",
+  "conflict-resolution",
+  "nas",
+  "docker",
+  "privacy"
+ ],
+ "textHash": "251fa0941b94434c48dcf31eeec5be0e8cdff7fc"
+}

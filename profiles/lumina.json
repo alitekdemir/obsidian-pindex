@@ -1,0 +1,128 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with cloud and local LLMs in a sidebar panel",
+  "Run terminal CLI agents (Claude Code, Antigravity, OpenCode, Codex) inside Obsidian",
+  "Index the vault for zero-config RAG and semantic search",
+  "Edit notes with inline AI quick actions, prompt bar, and ghost autocomplete",
+  "Run autonomous agents with bidirectional MCP and approval guardrails"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Graph view",
+   "Search",
+   "Audio recorder",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: core AI features free with your own API keys or local LLMs; one-time Lumina Pro license unlocks bulk scale, advanced automation, and Pro Agent/MCP tools. Desktop-only: CLI agents, local LLMs, external MCP servers, local embeddings, local Whisper, and shell execution; mobile uses cloud or deferred capture. Privacy: API keys stored via Obsidian SecretStorage, HITL approval cards and inline Diff for edits, no telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in AI, so chatting with LLMs, semantically searching notes, AI-assisted editing, and running external coding agents each require separate tools.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "33e79966991bdd45ec46368ac16289aacc6d7073",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Supported Agents: Anthropic Claude Code, Google Antigravity, OpenCode, and OpenAI Codex.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supported Agents: Anthropic Claude Code, Google Antigravity, OpenCode, and OpenAI Codex.",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supported Agents: Anthropic Claude Code, Google Antigravity, OpenCode, and OpenAI Codex.",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supported Agents: Anthropic Claude Code, Google Antigravity, OpenCode, and OpenAI Codex.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "expose your vault to external AI apps like Claude Desktop and Cursor",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "external MCP clients (Claude Code, Claude Desktop, Cursor) can trigger Pro workflows",
+   "plugin": "Cursor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "local LLMs via Ollama / LM Studio (Desktop) from a dedicated side panel",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "local LLMs via Ollama / LM Studio (Desktop) from a dedicated side panel",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect external MCP servers (GitHub, databases, web tools) inside Obsidian",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "using local Whisper (Desktop, optional WebGPU) or cloud STT",
+   "plugin": "Whisper",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "cloud AI provider API key (Gemini, OpenAI, Anthropic, Groq, OpenRouter, or OpenAI-compatible)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Terminal CLI agent (Claude Code, Antigravity, OpenCode, or Codex)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio local LLM server",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Lumina Pro license",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "All-in-one AI assistant: multi-LLM chat, terminal CLI agents, zero-config RAG, inline editor AI, autonomous agents, and bidirectional MCP.",
+ "tags": [
+  "mcp",
+  "rag",
+  "llm",
+  "claude-code",
+  "antigravity",
+  "opencode",
+  "codex",
+  "ollama"
+ ],
+ "textHash": "af18b9826c1a15a7dcf18d1e0505d87fa2b6e8ad"
+}

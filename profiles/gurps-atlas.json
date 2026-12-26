@@ -1,0 +1,67 @@
+{
+ "also": [
+  "calendar"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Manage GURPS character sheets with skills, attributes and modifiers",
+  "Move party tokens across maps and building floors with travel time",
+  "Run hex combat with turn order, manoeuvres and hit resolution",
+  "Plan quests, scenes and events on a campaign timeline",
+  "Import sheets and library entries from GMentor links and GCS files"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not just a map viewer; it also manages character sheets, combat turns, encounters and campaign planning.",
+ "extras": "Interface is in Russian only; installed manually by copying release files into the plugins folder; GMentor imports send the character ID over HTTPS; the player window shares the vault and has no separate access control; rulebooks and a full rules database are not included.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Running a GURPS campaign in Obsidian means juggling separate tools for maps, character sheets, combat turns, encounters and scheduling.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "af7d944a1ec4563c7cfcc36d2c42610e7f0a8b90",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Импорт из GMentor to import a viewable GMentor link",
+   "plugin": "GMentor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "copy entries from a local sheet, a viewable GMentor link or a GCS JSON file",
+   "plugin": "GCS",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GMentor",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "GURPS campaign toolkit with character sheets, interactive hex maps, turn tracking, dice rolls and a shared campaign timeline, all stored in the vault.",
+ "tags": [
+  "character-sheet",
+  "dice-roller",
+  "initiative-tracker",
+  "maps",
+  "timeline",
+  "russian"
+ ],
+ "textHash": "4bfd1fde589af3995e2675601c9c527fe760e6e8"
+}

@@ -1,0 +1,81 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Schedule full and incremental vault backups with flexible intervals",
+  "Back up vaults to local folders, mounted NAS, Alibaba Cloud OSS, or S3-compatible storage",
+  "Verify recovery points by SHA-256 and restore paths into a new folder outside the vault",
+  "Import and export backup plans with opt-in sensitive credentials",
+  "Clean up expired backups with retention and GC previews"
+ ],
+ "coreOverlap": {
+  "features": [
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a sync tool: it never two-way syncs, merges conflicts, or writes back to the live vault; restores go to a separate new folder.",
+ "extras": "Free and open source under MIT; optional Afdian coffee donation unlocks no features. S3-compatible storage is Beta—test on a non-critical bucket first. Not end-to-end encrypted; exports with opted-in credentials contain plain-text access tokens. Detailed guides (user guide, privacy policy) are linked externally.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "backup",
+ "problem": "Obsidian has no built-in scheduled, versioned backup of the whole vault, so users risk losing notes or old versions with no way to verify or restore them.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "71c0b04e25d7da3985490265e0df00fe101dd902",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "choose the native Alibaba Cloud OSS API or S3-compatible object storage (Beta)",
+   "plugin": "Alibaba Cloud OSS",
+   "type": "integrates"
+  },
+  {
+   "evidence": "target type also offers S3-compatible object storage (Beta)",
+   "plugin": "S3-compatible object storage",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OSS credentials stay in local Obsidian SecretStorage and are never written to plugin data.json",
+   "plugin": "Obsidian SecretStorage",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Alibaba Cloud OSS bucket",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Alibaba Cloud OSS AccessKey ID and Secret",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "S3-compatible storage credentials",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Scheduled backup plugin with full/incremental backups, versioned recovery points, verified restore, and local, NAS, Alibaba Cloud OSS, or S3-compatible targets.",
+ "tags": [
+  "scheduling",
+  "nas",
+  "s3",
+  "version-history",
+  "secret-storage"
+ ],
+ "textHash": "ff8bb3b0fcbdacddd8a71969715579db86046436"
+}

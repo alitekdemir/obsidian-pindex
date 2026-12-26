@@ -1,0 +1,67 @@
+{
+ "also": [
+  "sidebar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Display multiple Dataview queries in a dedicated sidebar",
+  "Configure query name, query string and enabled state in settings",
+  "Run TASK, LIST, TABLE and JavaScript queries",
+  "Refresh results automatically when settings change",
+  "Keep the sidebar view open across sessions"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian v0.15.0 or higher; the view opens in the right sidebar and can be launched from the ribbon or the command palette.",
+ "intent": "improve",
+ "intentEvidence": "Display configurable Dataview queries in a sidebar view.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "Dataview query results live inside notes, so there is no persistent place to keep several queries visible while working elsewhere in the vault.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "4835aee5cf68421174af39cbf8e5a280d1a0f13d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Dataview plugin installed and enabled",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "also needs the Dataview plugin (and optionally Tasks) installed and enabled",
+   "plugin": "Tasks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Sidebar view that runs configurable Dataview and Tasks queries and keeps their results visible while you work.",
+ "tags": [
+  "dataview",
+  "tasks-plugin",
+  "dashboard"
+ ],
+ "textHash": "c08afc73289cbaf3d7892664bb8bc7b6d9edcb17"
+}

@@ -1,0 +1,96 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Generate seeded town, region, dungeon, ship, building and outdoor battle maps in notes",
+  "Click numbered places for names, keepers, hooks and written place notes",
+  "Explore towns, dungeons and ships solo with fog of war, secret doors and random finds",
+  "Save maps as PNG pictures, print mats and posters",
+  "Export Universal VTT and Atlas VTT files with walls, doors and lights"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a real-world cartography or map-editing tool; it generates fictional TTRPG maps from seeds inside notes.",
+ "extras": "Freemium: free core, Mapsmith Pro is $6 one-time on itch for VTT exports. Not made, endorsed or supported by Atlas VTT or Atlas Online. Also runs in the browser with the same maps and saves.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Obsidian has no way to draw TTRPG maps inside notes, so campaign maps stay outside the vault or as static images unlinked to your notes.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "4ccaab787552ed01de887415e0c6d8ee11694b96",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Its hex notes put a mapsmith block in each town and ruin",
+   "plugin": "Hexwright",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It writes a collection (.atlas-collection.zip) that Atlas VTT opens with Asset manager",
+   "plugin": "Atlas VTT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Foundry reads it with the Universal Battlemap Importer module",
+   "plugin": "Foundry",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Roll20 takes it from Create Page, Upload Background",
+   "plugin": "Roll20",
+   "type": "integrates"
+  },
+  {
+   "evidence": "opens Zazzle's page for the mat in your browser, where you can order it",
+   "plugin": "Zazzle",
+   "type": "integrates"
+  },
+  {
+   "evidence": "which asks itch whether the key is real",
+   "plugin": "itch",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Mapsmith Pro key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Foundry, Roll20 or Atlas VTT",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "paid Roll20 plan",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "TTRPG map generator that draws seeded towns, regions, dungeons, spaceships and building plans in notes, with clickable numbered places for names, hooks and notes.",
+ "tags": [
+  "maps",
+  "worldbuilding",
+  "dnd-5e",
+  "freemium",
+  "print"
+ ],
+ "textHash": "c9197ee318b461d994857031347ffd02aef8983f"
+}

@@ -1,0 +1,66 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "language learners"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Insert Chinese explanations below selected English text",
+  "Analyze words, phrases, word comparisons, sentences and passages",
+  "Extract English text from screenshots for review",
+  "Choose which output items appear for each note type"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a grammar checker or spellchecker; it writes Chinese study notes below the selected English text.",
+ "extras": "Commands and output are in Chinese; API calls may incur costs; keys are stored in the local data.json without extra encryption; mobile is not verified on a real device.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Explaining English words or sentences usually means leaving the note for a dictionary or chat window, with nothing saved next to the text.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "bc7b940919dee08c941d04d4e65bdcc7cdc7af10",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Text analysis sends submitted text and instructions to DeepSeek.",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "DeepSeek API key",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Vision API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Inserts Chinese study notes below selected English text, using DeepSeek for definitions, word comparisons, grammar breakdowns and translation.",
+ "tags": [
+  "deepseek",
+  "chinese",
+  "translation",
+  "language-learning",
+  "vocabulary",
+  "byok"
+ ],
+ "textHash": "f5623d9c9f6e6eaa26c7e510c39c65df5001d043"
+}

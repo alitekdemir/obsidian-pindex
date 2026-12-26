@@ -1,0 +1,91 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with local, cloud or coding-agent models in a sidebar",
+  "Propose note edits and apply or reject them",
+  "Undo a whole request from a persistent change log",
+  "Generate overview, architecture and task notes from an external folder",
+  "Open a terminal in the vault folder"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a task or chore manager; it is an AI chat assistant that proposes and applies edits to your notes.",
+ "extras": "Desktop app only, Obsidian 1.11.4 or later. Coding agents run with the user's permissions and can touch files outside the vault; Undo does not cover files over 2 MB or non-text files. Last 30 chats are stored in chats.json and can be turned off; API keys are kept in Obsidian's secret storage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to ask an AI to read and edit notes while keeping every change reviewable and reversible.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "d9d66f8e69c91bf2bf4f8e765ab4b7b6009d31c8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Butler lists the models you installed with Ollama, even while Ollama is off",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cloud models | OpenAI, Anthropic, Google Gemini, OpenRouter, Groq, Mistral, DeepSeek, xAI",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Coding agents | opencode, pi, Claude Code, Codex, Gemini CLI, GitHub Copilot",
+   "plugin": "opencode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "pi, Claude Code and Codex also need a connector, and Butler shows the command for it",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama or another local model server",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "cloud model provider key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "cloud model service account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "coding agent such as opencode, pi, Claude Code or Codex",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Sidebar AI assistant that chats with local, cloud or coding-agent models and applies proposed note changes only after you approve them.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "local-llm",
+  "ollama",
+  "openai",
+  "claude-code",
+  "terminal"
+ ],
+ "textHash": "02fee547b5994544021563a5fca82fd085b1b058"
+}

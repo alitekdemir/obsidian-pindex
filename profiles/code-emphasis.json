@@ -1,0 +1,64 @@
+{
+ "also": [
+  "annotation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Highlight selected text inside code blocks from the command palette",
+  "Type ^^ markers manually around important code and comments",
+  "Hide markers in Live Preview until the cursor enters a highlight",
+  "Copy code without markers from the Reading view button",
+  "Configure highlight font color, background color, and plugin language"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "The highlight command currently works only in ordinary top-level fenced code blocks; special blocks such as Mermaid are excluded.",
+ "intent": "alternative",
+ "intentEvidence": "Upgrading from the old HTML plugin",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "code",
+ "problem": "Obsidian gives no way to mark important lines or comments inside code blocks so they stand out when revisiting notes.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "1c0308743f7634dc9fc978b3af34e20067154967",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "BRAT: add elfmedy/code-emphasis and enable Code Emphasis.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Upgrading from the old HTML plugin",
+   "plugin": "the old HTML plugin",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.13+",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Code highlighter that marks important code and comments inside fenced code blocks with ^^ markers, hidden in Live Preview and Reading view.",
+ "tags": [
+  "code-blocks",
+  "highlights",
+  "annotations"
+ ],
+ "textHash": "25c752c8c8d170ecc2703d6af01a366883fd5727"
+}

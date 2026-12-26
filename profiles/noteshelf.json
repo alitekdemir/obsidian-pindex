@@ -1,0 +1,79 @@
+{
+ "also": [
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse folders as collection cards",
+  "Search vault notes by title and content",
+  "Pin important notes to the top",
+  "Turn Markdown notes into Kanban boards",
+  "Connect AI assistants to boards over MCP"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "AI access over MCP is optional, desktop-only, and off by default; the plugin works alongside the File Explorer instead of replacing it.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "sidebar",
+ "problem": "Obsidian's File Explorer lacks card-based collections, pinned notes, and quick vault-wide search in a sidebar.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "07b1effab7187c59fcba81c0850bec12bcbd007d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Items other plugins add to folder and file menus, such as Shard Icons' Change icon…, appear there too.",
+   "plugin": "Shard Icons",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Any MCP client can connect, including Claude Code and Claude Desktop.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Any MCP client can connect, including Claude Code and Claude Desktop.",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "MCP client (e.g., Claude Code, Claude Desktop)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sidebar that displays vault folders as collection cards with search, pinned notes, and Kanban boards.",
+ "tags": [
+  "apple-notes",
+  "kanban",
+  "mcp",
+  "claude",
+  "claude-code",
+  "local-first",
+  "offline"
+ ],
+ "textHash": "0605e38524a21ca39d29536e04a462e241d34fb4"
+}

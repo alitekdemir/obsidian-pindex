@@ -1,0 +1,60 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Lock the whole vault window behind a password",
+  "Unlock with Touch ID, Windows Hello, Face ID or Android fingerprint",
+  "Auto-lock after inactivity or time in the background",
+  "Hide notes while Obsidian starts",
+  "Pair a phone helper app for biometric unlock"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Unofficial and not affiliated with Obsidian. It is a screen lock only, not encryption: files stay readable by other programs, and other plugins, obsidian:// links and widgets keep working while locked. It deliberately fails open if data.json is invalid or the plugin errors. The Android helper is not on Google Play or F-Droid, and the iOS helper must be built by the user and stops opening after 7 days with a free Apple ID. Linux fingerprint support is experimental and never run on real hardware. No network access or telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Written for one person's vaults and released publicly as an early 0.x version.",
+ "primary": "utilities",
+ "problem": "Anyone at an unlocked computer or phone can read the notes on screen, and Obsidian has no built-in way to lock the vault window.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "d6355d243c46c3a36dd6a8e7bbb821aa3b4709a3",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Bitjang for Obsidian helper app (Android APK or self-built iOS app)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Apple ID and Xcode to build the iOS helper",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Screen lock that covers the Obsidian window and requires a password or device biometrics to unlock the vault.",
+ "tags": [
+  "privacy",
+  "password-protection",
+  "android",
+  "ios",
+  "macos",
+  "windows",
+  "linux"
+ ],
+ "textHash": "10b3b6232e3b151d836b5fdd0ff1467079503bba"
+}

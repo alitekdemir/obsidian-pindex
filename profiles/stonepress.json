@@ -1,0 +1,59 @@
+{
+ "also": [
+  "images",
+  "video"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Compress images (JPG, PNG, WebP) via Canvas API or FFmpeg with optional resizing",
+  "Compress videos and audio with FFmpeg, with hardware encoder detection",
+  "Batch-compress media by note, folder, or entire vault",
+  "Back up originals to a .trash subfolder before replacing files",
+  "Convert JPG/PNG to WebP or WAV to MP3 and update vault links"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": null,
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "attachments",
+ "problem": "Obsidian has no built-in way to shrink embedded images, videos, and audio files, so vaults grow large with uncompressed media.",
+ "profiledAt": "2026-12-22",
+ "provider": "Decart",
+ "readmeHash": "fc0fb0f8e6875d964c83465695de38b9094bf9dc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Videos, Audio, and FFmpeg image mode: Requires FFmpeg installed on your system",
+   "plugin": "FFmpeg",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "FFmpeg",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Media compressor that shrinks images, videos, and audio in a vault via Canvas API or FFmpeg, with backups, smart skip, and link updates.",
+ "tags": [
+  "image-compression",
+  "ffmpeg",
+  "batch-processing",
+  "webp"
+ ],
+ "textHash": "13a1fc4ef9dd4cadcd610635fbc5655158812765"
+}

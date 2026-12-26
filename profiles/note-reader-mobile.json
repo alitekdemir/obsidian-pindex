@@ -1,0 +1,139 @@
+{
+ "also": [
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read notes, text-based PDFs and local HTML aloud on phones and tablets",
+  "Read selected passages, continue from a position, or read whole documents and sections",
+  "Navigate Markdown, HTML and PDF outlines by heading or bookmark and read by section",
+  "Control playback with pause, resume, chunk navigation, speed, volume, seeking and floating controls",
+  "Export online-engine readings as WAV and manage pronunciation rules and formula reading styles"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Outline"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Formerly Note and PDF Voice Reader for Mobile; same plugin, renamed without reinstall. Avoid enabling the desktop and mobile reader plugins together in one vault. Online speech and WAV export can incur provider charges; OCR is experimental and needs a separately installed resource pack.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian on phones and tablets has no built-in way to listen to notes, PDFs or local HTML with selectable voices and playback controls.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "3743db91b757b558871d0bd88aa1b9092b51d24d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "To browse and read local HTML files, install and enable HTML Reader as well.",
+   "plugin": "HTML Reader",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It requires a selection and an enabled Editing Toolbar plugin.",
+   "plugin": "Editing Toolbar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Auto hides our document-edge button when Floating TOC or another recognized floating-outline plugin is enabled",
+   "plugin": "Floating TOC",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Set API type to OpenAI Realtime (experimental).",
+   "plugin": "OpenAI Realtime",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Choose Multilingual v2, Flash v2.5, Eleven v4 or v4 Turbo, with Sarah as the default",
+   "plugin": "ElevenLabs",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Choose OpenRouter under Speech service, select your API secret, model and voice",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Azure Speech: Select your API secret and set the region and cloud for your Speech resource.",
+   "plugin": "Azure Speech",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Create a key in the MiMo console, select its Obsidian secret, and enable processing.",
+   "plugin": "Xiaomi MiMo",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Custom BYOK and remote CosyVoice requests use HTTPS, reject redirects, omit cookies and have no unsafe fallback.",
+   "plugin": "CosyVoice",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Choose OpenAI-compatible speech, ElevenLabs or MiniMax.",
+   "plugin": "MiniMax",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "HTML Reader",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Editing Toolbar",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "speech provider API secret",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "self-hosted HTTPS speech service",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OCR resource pack",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "OpenAI API credits",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Mobile read-aloud reader for Obsidian notes, PDFs and local HTML with voice options, playback controls, document outlines and WAV audio export.",
+ "tags": [
+  "text-to-speech",
+  "ios",
+  "android",
+  "pronunciation",
+  "openai",
+  "elevenlabs",
+  "openrouter",
+  "minimax"
+ ],
+ "textHash": "bc0561348985060a77fc8ceee9222ee881974f5a"
+}

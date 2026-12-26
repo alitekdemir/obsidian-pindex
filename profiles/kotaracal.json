@@ -1,0 +1,94 @@
+{
+ "also": [
+  "tasks",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Plan tasks on Month, Week, Day, Agenda and Today views",
+  "Link tasks to Markdown notes and create missing notes and parent-subtask links automatically",
+  "Sync tasks two-way with Dida365, CalDAV or WebDAV servers",
+  "Sync with the KotaraCal Android app through a shared list",
+  "Import Markdown checkboxes from notes into the calendar with two-way edits"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "The Android companion app is a debug-signed test build with pending device and live-account tests. Donations optional; all features free; keep credentials and private notes out of public issues.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Obsidian offers no calendar view for planning tasks and opening the Markdown notes behind them.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "5759374746ad085489dd23a0c70a7c25625b7724",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The KotaraCal plugin connects directly to your Dida365 account (滴答清单, China) or CalDAV or WebDAV server.",
+   "plugin": "Dida365",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Enter the same HTTPS task calendar URL, username and app password.",
+   "plugin": "CalDAV",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Each task uses a kotaracal-<UUID>.json file.",
+   "plugin": "WebDAV",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Dida365 API token",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Dida365 account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "CalDAV or WebDAV server",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "CalDAV or WebDAV server account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "KotaraCal Android app",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Calendar task planner that links tasks to Markdown notes and optionally syncs with Dida365, CalDAV, or WebDAV.",
+ "tags": [
+  "caldav",
+  "webdav",
+  "android",
+  "checkboxes",
+  "subtasks",
+  "two-way-sync",
+  "recurring-tasks"
+ ],
+ "textHash": "56fc14f6a3affb3005c3a9541da01f71ac4c714f"
+}

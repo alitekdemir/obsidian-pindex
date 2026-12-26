@@ -1,0 +1,59 @@
+{
+ "also": [
+  "drawing",
+  "export"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Paint hex maps with terrain, rivers, roads, borders and regions",
+  "Link existing notes to hexes or create notes from templates",
+  "Serve a read-only player map over a local web server",
+  "Reveal hexes with fog of war and line of sight",
+  "Roll encounters from region notes and log sessions"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a hexadecimal or code tool; \"hex\" refers to hex-crawl map tiles.",
+ "extras": "Desktop only (Windows, macOS, Linux) and needs Obsidian 1.13 or later; the player view runs a local web server on 127.0.0.1, ports 5174–5180, unless serving on the local network is enabled. Maps are stored as a .hexmap.md note plus JSON files in the vault; format-1 maps from the old desktop app open read-only. A user guide, technical manual and map format document live in the repository.",
+ "intent": "alternative",
+ "intentEvidence": "The desktop app is retired; this plugin now carries the project on its own.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built as the companion of the HexLore desktop app, whose map format, core logic and player page it ported; the desktop app is retired and the plugin now carries the project.",
+ "primary": "ttrpg",
+ "problem": "Game masters running hex crawls have no map that stays tied to their campaign notes and can be shown to players without exposing unexplored areas.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "3b4a3b047dd2706f16b7a7b08f79dc8680fd3d78",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The desktop app is retired; this plugin now carries the project on its own.",
+   "plugin": "HexLore desktop app",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Hex-crawl map builder that links hexes to campaign notes and serves players a live, fog-of-war map in a browser.",
+ "tags": [
+  "maps",
+  "worldbuilding",
+  "dice-roller",
+  "qr-code",
+  "local-server",
+  "offline"
+ ],
+ "textHash": "060d6e75d16f2d60f222dd43c44f9e5fdf5d1447"
+}

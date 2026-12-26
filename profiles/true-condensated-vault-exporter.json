@@ -1,0 +1,84 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export vault subsets to multiple file formats",
+  "Filter export scope by folders, tags, and exclusions",
+  "Clean frontmatter, comments, wikilinks, and Dataview queries",
+  "Sync exports to Google Drive for NotebookLM",
+  "Track export history and reveal outputs"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not just a vault compressor; it exports scoped notes to NotebookLM, HTML, Markdown, split files, and ZIP.",
+ "extras": "Installs via BRAT or manual release files; previous exporter outputs are automatically excluded from repeat runs, and outputs written back into the vault are protected from re-export.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Obsidian has no built-in way to export a vault, folder, or tagged subset into clean consolidated files for external readers or services.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "12d421b91b713d9a4422b0438d982c0dbac1500a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "render a supported subset of Dataview TABLE/LIST queries to static Markdown",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For Google Drive → NotebookLM without any terminal",
+   "plugin": "NotebookLM",
+   "type": "integrates"
+  },
+  {
+   "evidence": "choose a folder inside your Google Drive desktop folder",
+   "plugin": "Google Drive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "run a notebooklm-py script or custom post-export shell command",
+   "plugin": "notebooklm-py",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Google Drive",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "NotebookLM",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "notebooklm-py",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Vault exporter that converts Obsidian notes into NotebookLM, HTML, Markdown, split, or ZIP files with scope filtering and Drive sync.",
+ "tags": [
+  "notebooklm",
+  "google-drive",
+  "zip",
+  "wikilinks",
+  "dataview"
+ ],
+ "textHash": "4d7542c591af71ce00583100a832f5eb88bf4b9c"
+}

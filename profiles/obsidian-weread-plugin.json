@@ -1,0 +1,103 @@
+{
+ "also": [
+  "canvas"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Tencent Weread highlights, thoughts and book reviews into Markdown notes",
+  "Browse the bookshelf in card, cover and skeuomorphic views with search and filters",
+  "Review cached notes by calendar, on-this-day and full-text search",
+  "Organize starred favorites in a Canvas board with book and sentence cards",
+  "Show reading statistics, heatmap and book wall with PNG export"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an official Tencent client or ebook reader; it only syncs reading records one-way into Obsidian and does not download book content.",
+ "extras": "Unofficial plugin under MIT license; sync is one-way from Weread to Obsidian with no write-back, personal annotations should be kept in separate notes, and book content is not downloaded; donations welcome.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Built as an unofficial plugin to organize reading records accessible from the author's own Weread account.",
+ "primary": "integrations",
+ "problem": "Tencent Weread reading records stay locked inside the app, so highlights, thoughts and book reviews cannot be reviewed or organized in Obsidian.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "558ea78e198b09dd2d71d7f3d9d5a9a9f7cd8f56",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "收藏画布需要启用 Obsidian 内置的 Canvas 插件",
+   "plugin": "Canvas",
+   "type": "extends"
+  },
+  {
+   "evidence": "使用 Periodic Notes 时，应填写与其一致的格式",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "使用 Dataview 管理书籍",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "感谢 wereader、Kindle Plugin、Hypothesis Plugin、Obsidian Plugin Developer Docs、http-proxy-middleware 和 Nunjucks。",
+   "plugin": "Kindle Plugin",
+   "type": "inspired"
+  },
+  {
+   "evidence": "感谢 wereader、Kindle Plugin、Hypothesis Plugin、Obsidian Plugin Developer Docs、http-proxy-middleware 和 Nunjucks。",
+   "plugin": "Hypothesis Plugin",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Tencent Weread",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Tencent Weread API Key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Tencent Weread Cookie",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Canvas",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Daily Notes",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "One-way sync of Tencent Weread highlights, thoughts and book reviews into Markdown notes, with bookshelf, calendar, statistics and favorites Canvas views.",
+ "tags": [
+  "wechat",
+  "highlights",
+  "annotations",
+  "reading",
+  "bookmarks",
+  "statistics"
+ ],
+ "textHash": "4d472f7ccffa32346e9f54c38a88e49bed2d5a8d"
+}

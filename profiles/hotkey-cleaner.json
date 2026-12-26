@@ -1,0 +1,66 @@
+{
+ "also": [
+  "commands"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Find hotkey bindings whose command no longer exists",
+  "Explain why each stale binding cannot fire",
+  "Remove, keep or move a binding to a renamed command",
+  "Name the live command that shares the same keys",
+  "Warn at startup when stale bindings need review"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Hotkeys"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is an interactive demo vault available online, through an in-app command, or as a downloadable zip; beta builds install via BRAT. Nothing is written until Apply is pressed.",
+ "intent": "improve",
+ "intentEvidence": "Finds the bindings in hotkeys.json that the Hotkeys tab cannot show",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "hotkeys",
+ "problem": "Bindings left behind by uninstalled plugins or renamed commands stay in hotkeys.json, are invisible in the Hotkeys tab, and can still hold keys another command wants.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "5dcf7f8fb86071af3e8a174204d13787841ab08f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Complements it; removes or moves bindings whose command is gone instead of adding new ones",
+   "plugin": "Advanced Hotkeys",
+   "type": "extends"
+  },
+  {
+   "evidence": "sees bindings to commands that no longer exist, which Hotkey Helper never counts",
+   "plugin": "Hotkey Helper",
+   "type": "extends"
+  },
+  {
+   "evidence": "lists only the bindings that cannot fire, and removes or moves them",
+   "plugin": "Hotkeys Cheatsheet",
+   "type": "extends"
+  },
+  {
+   "evidence": "works on bindings whose command is gone, which its command index cannot see",
+   "plugin": "Keyboard Analyzer",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Finds hotkey bindings in hotkeys.json whose command no longer exists and lets you remove, move or keep each one.",
+ "tags": [
+  "command-palette"
+ ],
+ "textHash": "66f9e7433615a96156af4f8b913727e26ad5cf32"
+}

@@ -1,0 +1,61 @@
+{
+ "also": [
+  "thinking"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render vgl code blocks as styled SVG diagrams in reading view",
+  "Support 14 notations including IBIS, Concept Maps, Theory of Constraints trees, Causal Loop Diagrams and Timelines",
+  "Zoom rendered diagrams via hover buttons, pinch gestures or ctrl+scroll",
+  "Open a VGL syntax guide and insert notation examples from the command palette",
+  "Lay out diagrams offline using a bundled Graphviz WebAssembly engine"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Fully offline: the Swift-based rendering engine and Graphviz layout run in a bundled WebAssembly module, with no network calls and no file access outside the vault. The full VGL syntax reference and notation examples are external guides linked from the README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian cannot render structured diagram notations such as IBIS, Theory of Constraints trees or concept maps from text inside a note.",
+ "profiledAt": "2026-12-22",
+ "provider": "Decart",
+ "readmeHash": "db0978dff87016419389de24df886185ed56bf68",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The Vithanco rendering engine is compiled from Swift to WebAssembly and embedded in the plugin.",
+   "plugin": "Vithanco",
+   "type": "extends"
+  },
+  {
+   "evidence": "Graphviz (EPL-2.0) — layout engine, compiled into the WebAssembly module via SwiftGraphviz",
+   "plugin": "Graphviz",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Diagram renderer that draws Vithanco diagrams (IBIS, concept maps, causal loop diagrams, decision trees, timelines and more) from vgl code blocks.",
+ "tags": [
+  "diagrams",
+  "svg",
+  "code-blocks",
+  "graphviz",
+  "reading-view",
+  "offline"
+ ],
+ "textHash": "b3ef2201b73d27bfda19aa22634c426d6fe92f79"
+}

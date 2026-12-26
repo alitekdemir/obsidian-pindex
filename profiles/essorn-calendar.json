@@ -1,0 +1,88 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Display week, month and all-day timeline views",
+  "Create and reschedule Markdown tasks by dragging",
+  "Edit task details, labels, subtasks and recurrence",
+  "Track focus sessions with a Pomodoro timer",
+  "Generate daily, weekly, monthly and yearly notes from templates"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13.0 or later; works offline with no account. Includes bundled Chinese lunar and holiday data, imports some Wunderland Calendar settings, and can replace the standalone EssorN Pomodoro plugin.",
+ "intent": "improve",
+ "intentEvidence": "Daily note fields you haven't set in EssorN Calendar use the Daily Notes core plugin settings.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Obsidian's core daily notes and task lists do not provide a visual calendar for scheduling, rescheduling and tracking Markdown tasks by time.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "e7d5c7f2535bbc5e30f1c751a0056090077d712b",
+ "readmeSource": "README.en.md",
+ "relations": [
+  {
+   "evidence": "Migrating from Periodic Notes? Check the folders, filename formats and template paths in Journal templates.",
+   "plugin": "Periodic Notes",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Solid dots follow the Calendar plugin’s words-per-dot setting when available.",
+   "plugin": "Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "EssorN imports these choices from Wunderland Calendar if you haven't saved a prefix setting.",
+   "plugin": "Wunderland Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "finish your current session and disable the standalone plugin to keep one ribbon button.",
+   "plugin": "EssorN Pomodoro",
+   "type": "replaces"
+  },
+  {
+   "evidence": "No Tasks plugin or note conversion is required.",
+   "plugin": "Tasks",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Templater expressions run when Templater is enabled with Trigger Templater on new file creation.",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The timeline also reads Dataview-style [start:: 2026-12-16 09:30] and [due:: 2026-12-16 10:15] fields.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Calendar plugin with week, month and all-day timeline views that schedules Markdown tasks in daily notes and includes a sidebar Pomodoro timer.",
+ "tags": [
+  "daily-notes",
+  "time-blocking",
+  "scheduling",
+  "pomodoro",
+  "recurring-tasks",
+  "subtasks"
+ ],
+ "textHash": "00c8a5fe81886be75723be72816037b517e2d4cd"
+}

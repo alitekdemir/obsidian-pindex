@@ -1,0 +1,102 @@
+{
+ "also": [
+  "flashcards"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Turn lecture notes into timed mock exams with three question types",
+  "Grade free-text answers via copy-paste prompts for an AI agent",
+  "Practice weak topics with mixed exams, repeat mistakes, and topic filters",
+  "Push missed questions to Anki and pull review stats via AnkiConnect",
+  "Track exam dates and readiness in the Study Hub dashboard"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Formerly MD Study Engine; plugin ID and folder stay the same. AnkiConnect integration is off by default and desktop-only; mobile untested. The plugin never executes the validator CLI itself.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian stores lecture notes but offers no way to rehearse them as timed mock exams with AI grading, mistake-driven practice, and spaced-repetition follow-up.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "6bb5131faaeecc6baeb4f812ad5d12a84b21015f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "require Anki Desktop running with the AnkiConnect add-on installed",
+   "plugin": "AnkiConnect",
+   "type": "integrates"
+  },
+  {
+   "evidence": "In BRAT choose Add beta plugin and enter kenanwienberg/obsidian-md-study-engine",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "so compatible agents (Claude Code, Codex, Cursor, …) can load the full authoring, grading and drill workflow",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "so compatible agents (Claude Code, Codex, Cursor, …) can load the full authoring, grading and drill workflow",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "so compatible agents (Claude Code, Codex, Cursor, …) can load the full authoring, grading and drill workflow",
+   "plugin": "Cursor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "so compatible agents (Claude Code, Codex, Cursor, …) can load the full authoring, grading and drill workflow",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Anki Desktop",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "AnkiConnect",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "AI coding agent (Claude Code, Codex, Cursor, Antigravity)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 18.3+",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Mock exam engine that turns lecture notes into timed exams graded by your AI agent, with weak-topic practice and optional Anki sync.",
+ "tags": [
+  "exam-prep",
+  "anki",
+  "ai-agents",
+  "spaced-repetition",
+  "handwriting",
+  "claude-code"
+ ],
+ "textHash": "42608c9ac1afd9e61b9e1625ee475f2c5c999966"
+}

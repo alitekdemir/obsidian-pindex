@@ -1,0 +1,71 @@
+{
+ "also": [
+  "integrations",
+  "import"
+ ],
+ "audience": [
+  "remarkable-users"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Authenticate with the reMarkable Cloud using a one-time code",
+  "Download only changed documents on each sync",
+  "Render pen strokes, colors and page templates into PDFs",
+  "Merge annotations onto the background of annotated PDFs",
+  "Run automatic syncs on a set interval"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "One-way only: it downloads reMarkable documents as PDFs and never sends vault notes back to the tablet.",
+ "extras": "Unofficial and not affiliated with reMarkable AS; desktop-only. Auth tokens are stored outside the vault. Force re-sync rewrites every PDF, so other sync tools re-upload them all.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Notes and annotations made on a reMarkable Paper Pro stay in reMarkable's cloud, so they cannot be read or linked from Obsidian.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "dd1c0405dad7dc890f9995e358fd9f049463d07d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "based on / inspired by rmscene by Rick Lupton, originally written in Python",
+   "plugin": "rmscene",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Direct Cloud Sync - connects to reMarkable Cloud API",
+   "plugin": "reMarkable Cloud",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "reMarkable account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Obsidian desktop app",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Syncs reMarkable Paper Pro documents from the reMarkable Cloud into a vault subfolder as rendered PDFs.",
+ "tags": [
+  "annotations",
+  "handwriting",
+  "stylus",
+  "one-way-sync"
+ ],
+ "textHash": "dc548824ba1d37fcb3afa82970c8a644cab8644e"
+}

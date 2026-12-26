@@ -1,0 +1,60 @@
+{
+ "also": [
+  "writing",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render Markdown CV live in side pane",
+  "Check page fit and bottom margin",
+  "Export CV note as PDF via Chrome",
+  "Check CV format and keyword coverage",
+  "Apply CV theme per note"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; no network requests or telemetry, and export can write outside the vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "Obsidian does not render a Markdown CV as a paginated document or check whether it fits the intended pages before PDF export.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "b52d4eb822d5c64bb72848acfb2b2cc9f2679241",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Export launches a locally installed Chrome, Chromium, Edge, or Brave through child_process to print the PDF.",
+   "plugin": "Chrome",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Chrome, Chromium, Edge, or Brave",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Markdown CV editor that renders a live preview beside the note, checks page fit, and exports a PDF via headless Chrome.",
+ "tags": [
+  "live-preview",
+  "print",
+  "typography"
+ ],
+ "textHash": "4192002dfd02a410b98688f7084f743643b194d3"
+}

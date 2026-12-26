@@ -1,0 +1,59 @@
+{
+ "also": [
+  "editing",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Apply built-in emphasis styles to selected text",
+  "Define and manage custom styles in settings",
+  "Generate and maintain a vocabulary note of style meanings",
+  "Write an AI-readable semantic block into each note",
+  "Suggest annotations with an OpenAI-compatible model"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a bookmark manager or Markdown linter; it applies inline emphasis styles and semantic annotations to selected text.",
+ "extras": "AI annotation is off by default and needs an OpenAI-compatible endpoint; the API key is stored in plain text in data.json. The plugin renders the editor context menu as a DOM menu, overriding the macOS native menus setting for editor right-clicks.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Most text-styling plugins only make text look different; the author wanted styles to also carry meaning that an AI can read.",
+ "primary": "formatting",
+ "problem": "Text styling changes how a note looks but records nothing about what a style means, so an AI reading the raw Markdown cannot interpret it.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "80c39f8f137cfbf35c83b7bb0ad9bbcc0d541f0c",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible endpoint (e.g. Ollama)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Applies color, highlight, decoration, typography and animation styles to selected text, with AI-readable meaning annotations.",
+ "tags": [
+  "text-styling",
+  "highlights",
+  "color-coding",
+  "annotations",
+  "openai-compatible"
+ ],
+ "textHash": "31f0c1e2c15c90376d444bc9701f6b1211e772f4"
+}

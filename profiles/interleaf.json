@@ -1,0 +1,78 @@
+{
+ "also": [
+  "editing",
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "View .leaf Bible study annotations in a Canon Reading view with book/chapter grid and margin ledger",
+  "Edit .leaf files in Source mode with syntax highlighting, diagnostics, Fix actions, and Rust IntelliSense",
+  "Render leaf and interleaf fenced code blocks inside Markdown notes",
+  "Sync .leaf files with route.bible or a self-hosted Interleaf Worker, two-way or pull-only",
+  "Format .leaf documents with the Rust formatter"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Tags view",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Bible text reader; it only views and edits .leaf annotation files.",
+ "extras": "Offline by default with zero telemetry; remote sync and external Strong's lexicon links are opt-in network features.",
+ "intent": "improve",
+ "intentEvidence": "Mounted directly on Obsidian's built-in CodeMirror 6 editor with viewport-windowed .leaf syntax highlighting",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "Obsidian cannot open .leaf Bible study annotation files, so highlights, margin notes, cross-references, chains, rules, and reading logs stay locked outside the vault.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "285858da82f386eabbfcee01ef37ebb6526d86b8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Optional Remote Sync (route.bible / self-hosted Interleaf Worker): Opt-in live sync",
+   "plugin": "route.bible",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Mounted directly on Obsidian's built-in CodeMirror 6 editor with viewport-windowed .leaf syntax highlighting",
+   "plugin": "CodeMirror 6",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "route.bible",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Personal Access Token (sv2.*)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "self-hosted Interleaf Worker",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Offline-first viewer and editor for .leaf Bible study annotation files with optional route.bible sync.",
+ "tags": [
+  "scripture",
+  "annotations",
+  "highlights",
+  "cross-references",
+  "offline"
+ ],
+ "textHash": "784cbc1ff85a39880e67362c0ab7067a0c93dffd"
+}

@@ -1,0 +1,57 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "drag notes out of Obsidian",
+  "export attachments to desktop apps",
+  "reveal files in File Explorer",
+  "batch export multiple selected files",
+  "reject symlinks outside the vault"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Uses Obsidian's file explorer / dragManager internals and Electron's webContents.startDrag bridge; behavior may evolve with future Obsidian updates.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "By default, dragging a note out of Obsidian drops an obsidian://open URI link instead of the actual file, so external apps receive plain text rather than an attachment.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "5dd74b8db9ebea7c0c6e724c8461e1b97539b0be",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Windows File Drag or an earlier local macOS preview",
+   "plugin": "Windows File Drag",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian Desktop 1.15.1+",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "File exporter that drags real Markdown notes and attachments out of Obsidian's file explorer to desktop apps instead of URI links.",
+ "tags": [
+  "drag-and-drop",
+  "file-explorer",
+  "macos",
+  "windows",
+  "local-first"
+ ],
+ "textHash": "4250e3702df2128d16400eeb0f269a85819b8d3d"
+}

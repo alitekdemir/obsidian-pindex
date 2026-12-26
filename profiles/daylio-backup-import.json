@@ -1,0 +1,82 @@
+{
+ "also": [
+  "attachments"
+ ],
+ "audience": [
+  "daylio-users"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Convert Daylio backups into journal notes",
+  "Preview entries, photos, and conflicts",
+  "Attach backup photos to notes",
+  "Merge entries into daily notes",
+  "Filter by date and filename rules"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Properties view",
+   "Files",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Core import is free; Pro options require a GitHub Sponsors sponsorship. The README says only a synthetic version 15 Android backup was tested; real, iOS, HEIC, and live payment or sign-in flows were not.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Obsidian has no built-in way to turn a local Daylio backup into notes, so mood and activity history stays outside the vault.",
+ "profiledAt": "2026-12-07",
+ "provider": "Baidu",
+ "readmeHash": "350134bc92b151d9c60d7bd8dcf48b801bbde4b3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Export a local .daylio backup from Daylio on Android",
+   "plugin": "Daylio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Sign in uses the GitHub device flow.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Daylio",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors sponsorship of theluckystrike",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Importer that converts local Daylio version 15 backups into journal notes with moods, activities, photos, and optional daily-note lines.",
+ "tags": [
+  "android",
+  "journaling",
+  "mood-tracking",
+  "daily-notes",
+  "html-to-markdown",
+  "freemium"
+ ],
+ "textHash": "b33d84cafc0b6d6a58b1d0e3a533abd2dc7d2314"
+}

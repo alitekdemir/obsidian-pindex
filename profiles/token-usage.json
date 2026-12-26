@@ -1,0 +1,80 @@
+{
+ "also": [
+  "visualization",
+  "csv"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Read local Claude Code JSONL session logs",
+  "Display live token statistics by type, time range, and model",
+  "Show Anthropic-reported limit percentages and activity heatmap",
+  "Break down usage by vault and project",
+  "Export CSV, Markdown reports, and daily archives"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Command palette"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Official limit percentages are optional and require a Pro/Max subscription, Node.js, and a status-line or poll script; full docs are at langeatn.de/media/token-usage/.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "The author built it because understanding where Claude Code tokens go matters for cost awareness and workflow optimization, while existing solutions require API access or separate dashboards.",
+ "primary": "data",
+ "problem": "Users need local visibility into Claude Code token consumption and limit usage without API access or external dashboards.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "41992a73f66e4acc86141e0ddc8e2fe6b833fec1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "reads Claude Code's local JSONL files",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Claude Pro or Max subscription",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code CLI",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Obsidian plugin that reads local Claude Code session logs to track token usage, limit percentages, models, and per-vault project breakdowns.",
+ "tags": [
+  "claude-code",
+  "token-usage",
+  "local-first",
+  "dashboard",
+  "heatmap",
+  "statistics"
+ ],
+ "textHash": "6df22d4f54e7667f015f46fd53b7e4eaee1abd66"
+}

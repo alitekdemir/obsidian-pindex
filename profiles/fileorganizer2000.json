@@ -1,0 +1,113 @@
+{
+ "also": [
+  "audio",
+  "files"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Transcribe audio and video files, including large files",
+  "Transcribe YouTube videos with multi-language support",
+  "Chat with notes using vault context and @mentions of files, folders, and tags",
+  "Auto-organize and format notes with folder, tag, title, and template suggestions",
+  "Record meetings and enhance notes with transcript, discussion points, and action items"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Despite the name, this is not the separate Note Companion mobile capture app; it is the desktop Obsidian plugin.",
+ "extras": "Renamed from File Organizer 2000 (plugin id fileorganizer2000). Cloud service is paid with a 7-day free trial; self-hosting is free with your own provider keys. Desktop-only; mobile Obsidian unsupported. Separate Note Companion mobile app development is paused. Server-side PostHog error reports may include a short excerpt of a failed note.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Raw captures, recordings, and links pile up unprocessed in an Inbox, and turning them into clean, searchable notes is manual work.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "da5b22d4135762d8ba509f2286ec5bf230e8f429",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Note Companion API Server (cloud service): For AI-powered features including file classification, formatting, transcription, and chat",
+   "plugin": "Note Companion Cloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "YouTube API: For fetching video transcripts when processing YouTube links",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Multiple AI providers: OpenAI, Claude, Gemini, Groq, Ollama/local models, and custom base URLs",
+   "plugin": "OpenAI, Claude, Gemini, Groq, Ollama/local models",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Run Ollama locally",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Note Companion Cloud subscription",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "notecompanion.ai account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Note Companion license key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Note Companion self-hosted backend",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI provider API keys (OpenAI, Anthropic, Google, Groq)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Obsidian Catalyst",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "AI-powered note organizer that transcribes audio and YouTube, chats with vault context, and auto-organizes messy captures into clean notes.",
+ "tags": [
+  "openai",
+  "claude",
+  "gemini",
+  "groq",
+  "ollama",
+  "youtube",
+  "transcription",
+  "meeting-notes"
+ ],
+ "textHash": "515b20bfbc3490d15c6bd31790c9bc0acfd66806"
+}

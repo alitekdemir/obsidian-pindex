@@ -1,0 +1,88 @@
+{
+ "also": [
+  "links",
+  "autocomplete"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Answers built-in backlink lookups from a live link index, Canvas files included",
+  "Speeds the [[ autocomplete from the Names module's index of names and aliases",
+  "Finds notes by a title property in the Quick switcher and, optionally, the autocomplete",
+  "Exposes ready-made indexes (properties, dates, tags, link texts, external links, heading times, block metadata) for other plugins",
+  "Switches each index module on or off independently, unloading switched-off modules completely"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Quick switcher"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is an interactive demo vault (browsable online, via the Open demo vault command on desktop, or advanced-metadata-cache-demo-vault.zip from Releases); derived caches stay per device while heading history and registered property names sync through ordinary vault files; betas install via BRAT.",
+ "intent": "improve",
+ "intentEvidence": "Answers the built-in backlink and link-suggestion lookups from an index kept current, instead of scanning every note on every call.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "Obsidian answers backlink and link-suggestion lookups by scanning every note on every call, so the Backlinks pane and [[ autocomplete slow down as the vault grows.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "7b7c12e4de4725b4c600ae68239cbb387d96e6a5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Supersedes Backlink Cache: includes its backlink index; adds: names, titles, headings, properties, unlinked mentions, link texts, tags, external links",
+   "plugin": "Backlink Cache",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Same suggestion goal; keeps core suggester/order; indexed lookup instead of vault walks",
+   "plugin": "Boost Link Suggestions",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different integration: accelerates core calls and their consumers; no query language",
+   "plugin": "Datacore",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different integration: core calls and startup-loaded property lookups; no query language",
+   "plugin": "Dataview",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different integration: external-link index as a plugin API for other plugins; no suggester or views",
+   "plugin": "External Link Autocomplete",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same approach for different core lookups: metadata calls, not full-text search",
+   "plugin": "Indexed Search",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Alternative index access: in-memory core calls and plugin API; no export file",
+   "plugin": "Vault Map",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Index cache that answers Obsidian's built-in backlink and link-suggestion lookups from maintained indexes instead of scanning every note on every call.",
+ "tags": [
+  "backlinks",
+  "wikilinks",
+  "aliases",
+  "unlinked-mentions",
+  "external-links",
+  "headings"
+ ],
+ "textHash": "cfe28f1a555c65cfced548807917f902b9cf11ce"
+}

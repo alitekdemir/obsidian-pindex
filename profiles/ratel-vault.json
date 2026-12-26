@@ -1,0 +1,81 @@
+{
+ "also": [
+  "search",
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search notes by meaning, keywords and link relationships",
+  "Answer questions with citations that open the source notes",
+  "Edit, move or copy notes under tool permissions",
+  "Keep memory and long-running goals as local Markdown",
+  "Install and configure plugin workflows through skills"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, requires Obsidian 1.13.1+. Main plugin file is about 9.2 MiB, so it is not synced by Obsidian Sync Standard. Built-in tools default to Allow, including writing, deleting notes and changing plugins; Safe mode still permits tools set to Allow. Optional sponsorship via Afdian and Ko-fi.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Pulling answers out of a large vault means manual searching, and general chat assistants cannot read the notes, cite them, or act on them.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "f7e74345d45af2ac48f507d916eaeeafceb21e0d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Ratel's built-in diary skill installs Templater, Dataview, and Day Planner, writes daily and monthly templates",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ratel's built-in diary skill installs Templater, Dataview, and Day Planner, writes daily and monthly templates",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ratel's built-in diary skill installs Templater, Dataview, and Day Planner, writes daily and monthly templates",
+   "plugin": "Day Planner",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "DeepSeek or Claude API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "AI agent that searches notes by meaning, keywords and links, answers with openable citations, and edits notes under tool permissions.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "semantic-search",
+  "llm",
+  "ollama",
+  "deepseek",
+  "claude",
+  "mcp"
+ ],
+ "textHash": "52e807c919901a2888f6c8ae0c0b35a7d709d102"
+}

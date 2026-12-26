@@ -1,0 +1,74 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Scan indexed vault paths for portability risks",
+  "Group findings by rule and filter by rule or folder",
+  "Open flagged files from the report",
+  "Copy the report as Markdown",
+  "Preview and apply rename suggestions (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a sync or migration tool; it only reports path names that may fail on another device and never renames, edits or deletes files on its own.",
+ "extras": "Free tier includes the full scan, file opening and Markdown copying; Pro ($29 lifetime or $9/mo) adds applying rename suggestions, automatic scans with a status-bar count and export to a note. The scan only covers paths already indexed by Obsidian, so hidden, excluded or unindexed files and NFC/NFD collisions are not detected.",
+ "intent": "alternative",
+ "intentEvidence": "Safe Filename Linter replaces illegal and link-breaking characters, with automatic and bulk renames available for free.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Names that work on one file system can collide or be rejected on another, and Obsidian gives no warning before a vault is copied to a different device.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "7aa29d2b16b1037d3b33d34a8bf40c05a020b0e5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Vault Path Portability offers a read-only report, case-fold collision groups, Windows reserved names and length checks.",
+   "plugin": "Safe Filename Linter",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Pro features need a GitHub Sponsors sponsorship of theluckystrike",
+   "plugin": "GitHub Sponsors",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The tab and settings card suggest other NoteMods plugins and Zovo Chat",
+   "plugin": "Zovo Chat",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "NoteMods Pro via GitHub Sponsors",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Read-only scanner that reports vault file and folder names likely to break when a vault is moved between Windows, macOS, Linux, iOS and Android.",
+ "tags": [
+  "filenames",
+  "migration",
+  "vault-health",
+  "windows",
+  "unicode"
+ ],
+ "textHash": "73644e2356e10e89545ad6af131d8e0d5e35ea64"
+}

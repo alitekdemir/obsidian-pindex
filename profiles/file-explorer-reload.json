@@ -1,0 +1,94 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Reload the whole File Explorer pane from a command or header button",
+  "Reload one folder or a folder with its subfolders from the context menu",
+  "Add, remove and re-read files changed on disk",
+  "Follow symlinked folders and junctions",
+  "Report what changed in a notice after each reload"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an app restart; it rebuilds only the File Explorer file list.",
+ "extras": "Desktop only. Detailed documentation lives in a separate interactive demo vault; beta builds are installable via BRAT.",
+ "intent": "improve",
+ "intentEvidence": "Follows symlinked folders and junctions, which Obsidian's own file watcher does not see.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author notes that Reload app without saving discards the whole session to refresh one pane and is slow on a large vault.",
+ "primary": "files",
+ "problem": "The File Explorer pane falls behind when files are added, removed or changed outside Obsidian, and the only built-in remedy is Reload app without saving, which discards the whole session.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "03dee750f3bfc492c8adc609badb6c7c0097eac7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same goal, other trigger: reloads only on request, but any folder or the whole vault",
+   "plugin": "Auto Refresh Explorer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps it: with it installed, the pane already keeps up on a local disk",
+   "plugin": "External Rename Handler",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Narrower than it: refreshes the file list only; leaves hidden folders hidden",
+   "plugin": "Rebuild Vault Index",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Wider, on request only: re-reads every changed file in the reloaded folders, open or not",
+   "plugin": "Reload Current File",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal, other trigger: reloads only on request; one folder, shallow or recursive, or the whole vault",
+   "plugin": "SMB Rescan",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal: reads folders from disk instead of renaming anything",
+   "plugin": "Symlink Refresh Button",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal: reads folders from disk on request instead of renaming on a timer",
+   "plugin": "Symlink Refresher",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal, other trigger: reloads only on request; one folder, shallow or recursive, or the whole vault",
+   "plugin": "Vault File Refresh",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal: also reloads one folder, shallow or recursive; no ribbon button",
+   "plugin": "Vault Refresh",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Command and header button that rebuild the File Explorer pane from disk, for the whole vault or a single folder.",
+ "tags": [
+  "file-explorer",
+  "symlinks",
+  "context-menu",
+  "command-palette"
+ ],
+ "textHash": "b6495548cacb098a6443d52793b88e161737fbc3"
+}

@@ -1,0 +1,80 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes and attachments with Baidu Netdisk per device direction",
+  "Preview sync changes and review bulk deletions before running",
+  "Archive and resolve conflicting versions between devices",
+  "Exclude private files per device via local scope view",
+  "Store SecretKey and authorization tokens in Obsidian keychain"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Plugin is free but requires your own Baidu developer app; paid Netdisk membership does not replace developer authorization. Files upload unencrypted with no end-to-end encryption; secrets are kept in Obsidian's keychain. Interface is Simplified Chinese with an English quick start; detailed setup guides are external links. Independent community project, not affiliated with Baidu or Obsidian.",
+ "intent": "alternative",
+ "intentEvidence": "用过自用测试版 baidu-sync 的用户，请先按迁移说明停用旧版",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Syncing Obsidian notes and attachments across devices through Baidu Netdisk requires a developer app; WebDAV servers or intermediary relays are otherwise needed, and paid Netdisk membership does not replace developer authorization.",
+ "profiledAt": "2026-12-25",
+ "provider": "PrimeIntellect",
+ "readmeHash": "8853a860fad9b75fb5c0ed505e2c4382c2eb4fdb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "PanBridge syncs notes and attachments through your own Baidu Netdisk developer app.",
+   "plugin": "Baidu Netdisk",
+   "type": "integrates"
+  },
+  {
+   "evidence": "用过自用测试版 baidu-sync 的用户，请先按迁移说明停用旧版",
+   "plugin": "baidu-sync",
+   "type": "replaces"
+  },
+  {
+   "evidence": "基于 Obsidian 示例插件开发，采用 0BSD 许可",
+   "plugin": "Obsidian 示例插件",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Baidu account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Baidu Netdisk developer app",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "AppKey and SecretKey",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Sync plugin connecting Obsidian notes and attachments to Baidu Netdisk via your own developer app, with per-device two-way, upload-only or download-only sync.",
+ "tags": [
+  "two-way-sync",
+  "one-way-sync",
+  "conflict-resolution",
+  "chinese"
+ ],
+ "textHash": "9e201415bdc132faca4441447892ec34c745e79e"
+}

@@ -1,0 +1,65 @@
+{
+ "also": [
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open a chosen note on startup by weekday and time rules",
+  "Create and open today's daily note from its template",
+  "Support all-day rules and overnight time windows",
+  "Run rules on demand via a command",
+  "Export and import rules as YAML frontmatter"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Rules are evaluated once at startup and the first matching rule wins; if no rule matches, Obsidian restores the previous session normally.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "automation",
+ "problem": "Obsidian restores the previous session on startup and has no built-in way to automatically open a specific note or today's daily note on a schedule.",
+ "profiledAt": "2026-12-22",
+ "provider": "Decart",
+ "readmeHash": "d6f90dbaf95bdbf9644512350bb99081f2cc9d87",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If Periodic Notes is enabled, its daily note settings are used.",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Requires daily notes to be enabled in Obsidian: the Daily notes core plugin, or the Periodic Notes community plugin.",
+   "plugin": "Daily notes core plugin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Daily notes core plugin or Periodic Notes",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Rule-based startup launcher that opens a chosen note or today's daily note when Obsidian starts, matching weekday and time-of-day rules.",
+ "tags": [
+  "start-page",
+  "daily-notes",
+  "scheduling",
+  "periodic-notes"
+ ],
+ "textHash": "4594143093cc506fe04e062731dd55c8b576f49b"
+}

@@ -1,0 +1,70 @@
+{
+ "also": [
+  "editing",
+  "autocomplete"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show grey ghost-text suggestions for the rest of the current line",
+  "Accept or dismiss suggestions with Tab, Right arrow and Escape",
+  "Send requests to a chosen local LLM endpoint in chat or fill-in-the-middle mode",
+  "Replace private keys, e-mail addresses and tokens with a marker before sending",
+  "Exclude folders, files and notes by pattern or property"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, Obsidian 1.16.2+; API keys are held in Obsidian's keychain by the LLM Endpoint Manager, not by Ghostline. A BRAT beta install channel is offered alongside the community plugin listing. Full settings reference, privacy notes and troubleshooting live in separate documentation.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in inline completion, so finishing a line means typing it out or leaving the editor for another tool.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "fa598a561d75107d1ee350e1274acc0d742a6346",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Endpoints, keys and the model list come from the LLM Endpoint Manager",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A local LLM server with a model loaded, for example LM Studio.",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "local LLM server (e.g. LM Studio)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Inline ghost-text completion for the current line from a local LLM endpoint, with Tab to accept and Escape to dismiss.",
+ "tags": [
+  "ghost-text",
+  "llm",
+  "local-llm",
+  "lm-studio",
+  "privacy"
+ ],
+ "textHash": "861c1fddef567075949946cbb62ab10265b8d3cc"
+}

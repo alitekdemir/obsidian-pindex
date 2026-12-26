@@ -1,0 +1,75 @@
+{
+ "also": [
+  "research",
+  "canvas"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search by username, email, phone, domain or IP",
+  "Save results as canvas board",
+  "List past searches",
+  "Open past searches as boards"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free plan has a daily limit; paid plans raise limits. Connects only to ariadne-osint.bothost.tech, sending the key and search target there. No telemetry or ads; for lawful research of publicly available information only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no way to run an OSINT lookup by username, email, phone, domain or IP and view findings as a connected board.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "684da30142cbb1a53e41c9394478780b5c942fcc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The ARIADNE Telegram bot gives it to you in the «Ключ» menu.",
+   "plugin": "ARIADNE Telegram bot",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "ARIADNE account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "ARIADNE personal key",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Telegram",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "ARIADNE paid plan",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "OSINT search tool that runs username, email, phone, domain or IP lookups via ARIADNE and saves results as a canvas board.",
+ "tags": [
+  "api-key",
+  "telegram",
+  "web-search",
+  "russian"
+ ],
+ "textHash": "14b35a26ea46e10eaa284edd1419dd606259308e"
+}

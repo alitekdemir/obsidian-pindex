@@ -1,0 +1,88 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Log spending and income entries",
+  "Post recurring bills automatically",
+  "Track budgets by category",
+  "Report net worth and goals",
+  "Export entries and receipts as zip"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Records only, never moves real money; optional AES-256-GCM encryption where losing password and recovery code loses the figures, and exports are unencrypted .zip files.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "finance",
+ "problem": "Obsidian has no built-in way to log spending against budgets, track recurring bills, and see net worth and upcoming costs.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "4824cfde7889baca7d0635b0f5d34184420888d1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "pick a Brewin Habits habit in settings, and logging anything today ticks it",
+   "plugin": "Brewin Habits",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A Brewin Planner reminder can be added; it doesn't name the bill.",
+   "plugin": "Brewin Planner",
+   "type": "integrates"
+  },
+  {
+   "evidence": "one line with what Brewin Inventory says you paid for what you own",
+   "plugin": "Brewin Inventory",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Prices come from gold-api.com (see Network use), in pounds converted from dollars at the rate it gives",
+   "plugin": "gold-api.com",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Brewin Habits",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Brewin Planner",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Brewin Inventory",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "gold-api.com",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Manual money tracker that logs spending against budgets, posts recurring bills, and reports net worth, goals, and upcoming months from plain notes.",
+ "tags": [
+  "budgeting",
+  "goals",
+  "encryption",
+  "password-protection",
+  "local-first",
+  "plain-text"
+ ],
+ "textHash": "aba7d7cf1c6b5b7ef70028705ab61f265028ea79"
+}

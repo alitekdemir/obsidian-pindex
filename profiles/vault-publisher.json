@@ -1,0 +1,78 @@
+{
+ "also": [
+  "export",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render notes through Obsidian into static HTML",
+  "Publish Dataview, Bases and Mermaid output",
+  "Publish HTML prototypes and assets as-is",
+  "Encrypt published sites with a password",
+  "Add comment and edit overlays to previews"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only and requires Obsidian 1.7.2+; publishing targets GitHub Pages; password protection is a shared secret, not access control; scale is unproven.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted Dataview, Datacore, Bases and Mermaid output to survive publishing, which only a running Obsidian can render.",
+ "primary": "publishing",
+ "problem": "Publishers that convert Markdown outside Obsidian cannot preserve Dataview, Bases or Mermaid output, and often leave static-site setup to the user.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "a0899b43f04c3e938d82d434ca30e12ed594b791",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With Terminus installed, the preview can open there as well as in your system browser",
+   "plugin": "Terminus",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin commits the built site through the Git Data API and points GitHub Pages at the branch.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Terminus",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Static-site publisher that renders notes through Obsidian so Dataview, Bases and Mermaid output survives.",
+ "tags": [
+  "github-pages",
+  "static-site",
+  "dataview",
+  "mermaid",
+  "password-protection",
+  "comments"
+ ],
+ "textHash": "5b9f66893bf8f72cc08658c78de1b2975cf8a434"
+}

@@ -1,0 +1,79 @@
+{
+ "also": [
+  "editing",
+  "code"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Edit JSON values and structure in a tree view",
+  "Preserve comments and formatting when editing .jsonc files",
+  "Render JSON code blocks and embedded JSON files as collapsible trees",
+  "Validate a file against a companion JSON Schema",
+  "Repair invalid JSON with a configured LLM endpoint"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Registers as the editor for the .json extension, so it conflicts with other plugins that claim .json (JSON Viewer, JSON Collapsible, Data Files Editor); the file view is disabled on conflict but code-block rendering keeps working. Schema validation is off by default because auto-loading vault files is a trust decision. The optional LLM repair sends the broken block to the configured endpoint; secrets in known forms are replaced by placeholders first. Also adds command-line commands, a German README, and a known limitation where tree edits can reorder integer-like object keys.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built for personal use and released because it might be useful to others.",
+ "primary": "json",
+ "problem": "Obsidian has no built-in way to open, browse or edit JSON files, and JSON code blocks in notes show up as unreadable walls of text.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "da9325f5249370b0118d3842e9e95cb37203747d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With the LLM Endpoint Manager plugin installed, the endpoint, its API key and the model come from there",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AnySource Sideloader installs and updates Obsidian plugins from any git forge.",
+   "plugin": "AnySource Sideloader",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Known examples: JSON Viewer (read-only viewer), JSON Collapsible, and Data Files Editor.",
+   "plugin": "JSON Viewer",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible LLM endpoint (LM Studio, Ollama, hosted provider) or Anthropic",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "LLM endpoint API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Views and edits .json and .jsonc files in a tree or source view, and renders JSON code blocks in notes as collapsible trees.",
+ "tags": [
+  "code-blocks",
+  "llm",
+  "openai-compatible",
+  "undo"
+ ],
+ "textHash": "d44706e31df471aa253eed40a8ebd2c6f69eaf35"
+}

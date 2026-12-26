@@ -1,0 +1,88 @@
+{
+ "also": [
+  "project-management"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Shows project totals and tasks by status",
+  "Lists the review queue and recent activity",
+  "Appends a new owner::me task to a project note",
+  "Reads project.md ledgers, logs and notes from the vault",
+  "Displays each task's run details and trace to evidence"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "The Obsidian board is optional and only writes the Add task button; the agent-side skills, scripts and Hermes plugin are installed separately with install.sh. A demo vault with fictional projects is included. Limits: no queries across projects and no concurrent writers, one agent per file.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author runs agents all day across Claude Code, Codex and Hermes, and each one leaves a trace in a terminal that is closed afterwards, so the work happened but the record did not survive.",
+ "primary": "tasks",
+ "problem": "Agent runs leave their trace in a terminal that gets closed, so a week later there is no record of what was asked or what was actually done.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "64d6ecf0e46ac11e524ced73efa1f0af8eaa8104",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the full loop: /medha-init, /medha-run, /medha-done, /medha-daily",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "skills and scripts; you drive the run yourself",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The agent side ships as a Hermes plugin in hermes/",
+   "plugin": "Hermes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "gentle-ai brings the flow; Medha keeps the receipt.",
+   "plugin": "gentle-ai",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Hermes",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Task board that reads per-project Markdown ledgers in the vault and shows totals, tasks by status, a review queue and recent agent activity.",
+ "tags": [
+  "ai-agents",
+  "agent-skills",
+  "claude-code",
+  "codex",
+  "provenance"
+ ],
+ "textHash": "063344ae5ac96676c77c2ea8c115b98f2bf1d965"
+}

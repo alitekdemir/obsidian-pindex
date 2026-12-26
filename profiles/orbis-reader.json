@@ -1,0 +1,93 @@
+{
+ "also": [
+  "audio",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read ebooks in the vault",
+  "Annotate passages and add notes",
+  "Listen with on-device text-to-speech",
+  "Download books from OPDS catalogs",
+  "Export books and annotations"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Search",
+   "Bookmarks",
+   "Format converter",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Full documentation is in a separate User Guide; CBZ support is limited to opening files, with no annotations, search, listening or export.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "Obsidian has no built-in way to read, annotate and listen to ebook files inside the vault or link passages to notes.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "8b58568ce7acb51fde1059bce27906fa6d14748e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "export them as cards for the Spaced Repetition plugin.",
+   "plugin": "Spaced Repetition plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Browse, search and download books from Project Gutenberg (built in)",
+   "plugin": "Project Gutenberg",
+   "type": "integrates"
+  },
+  {
+   "evidence": "your own Calibre server",
+   "plugin": "Calibre",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The open-source projects Orbis Reader builds on, such as foliate-js and lamejs",
+   "plugin": "foliate-js",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Spaced Repetition plugin",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Calibre server",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Kokoro server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 2
+ },
+ "summary": "Ebook reader that opens EPUB, MOBI, AZW3, FB2 and CBZ files in the vault for reading, annotation, listening and export.",
+ "tags": [
+  "ebooks",
+  "epub",
+  "text-to-speech",
+  "annotations",
+  "spaced-repetition",
+  "offline",
+  "reading-progress"
+ ],
+ "textHash": "f499d3eaa03dd4eba80de83dbbae763e9a2fa71e"
+}

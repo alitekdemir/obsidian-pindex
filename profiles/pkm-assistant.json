@@ -1,0 +1,77 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create and run multiple AI agents with editable prompts",
+  "Inspect and edit each prompt section with token counts",
+  "Delegate research and strategy to sub-agents",
+  "Connect built-in and external MCP tool servers",
+  "Keep per-agent memory, skills and session archives"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a note-organizing or PKM workflow tool; it runs configurable AI agents with memory, skills and tools inside the vault.",
+ "extras": "Early-stage solo project with rough edges; phone support under development; API keys are stored in the vault's .pkm-assistant/settings.json; no telemetry; GPL-3.0.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted agents whose prompts, memory and tools are fully visible and editable, with no hidden middle layer.",
+ "primary": "ai",
+ "problem": "AI chat tools hide what is sent to the model, and agents cannot keep their own memory, skills and tools across sessions inside a vault.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "9077b4bcd81d1a0bddb7f3b8ae3cd282d4e0d272",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "chat and embeddings via Ollama or LM Studio",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Reads one file outside the vault: Claude Desktop's claude_desktop_config.json",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "ChatGPT account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Plugin that runs configurable AI agents inside the vault, with editable prompts, persistent memory, skills, sub-agents and MCP tools.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "mcp",
+  "llm",
+  "local-llm",
+  "ollama",
+  "tool-calling",
+  "agent-skills"
+ ],
+ "textHash": "ca970d669481b87afc4a16eb7d09bf19de4b84b5"
+}

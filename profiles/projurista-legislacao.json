@@ -1,0 +1,82 @@
+{
+ "also": [
+  "writing",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Look up provisions (article, paragraph, inciso, alínea, item) by reference or text search and insert ready-to-paste citations",
+  "Verify all statutory citations in a note or selection: existence, word-for-word transcription, repealed wording, revoked device",
+  "Serve four MCP tools (obter_dispositivo, buscar_legislacao, listar_diplomas, verificar_citacoes_legislacao) to Claude Desktop and Claude Code over a local token-protected server",
+  "Install chosen statutes as vault notes with literal text and sha256 verification hash",
+  "Render a legis code block whose displayed text always comes from the embedded base"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Base is a snapshot (version 2026.12.19: 72 statutes, 11,818 articles) — recent amendments not reflected; revoked statutes and state/municipal laws are absent. main.js is about 11 MB because the base is embedded as readable text. Desktop only; interface in Brazilian Portuguese. Not yet in the official community plugin directory; install via BRAT or manually.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The author's stated idea: an article's text is not written from memory; it is copied from a verified base.",
+ "primary": "research",
+ "problem": "Obsidian notes lack a verified source of Brazilian statutory text, so legal citations risk being written from memory or paraphrased instead of copied from a checked base.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "d2bd0095d5516f63ba8418b3f9985a31e0b0dcdc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "É o irmão do Projurista MCP, que faz o mesmo com súmulas e precedentes qualificados.",
+   "plugin": "Projurista MCP",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Claude Desktop: \"Conectar ao Claude Desktop\" grava a conexão no arquivo de configuração (com cópia de segurança)",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code: \"Copiar comando do Claude Code\" e cole no terminal.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Desktop",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Brazilian legislation embedded as literal text to look up, cite and verify statutory provisions deterministically, in notes and via a local MCP server for Claude.",
+ "tags": [
+  "citations",
+  "claude",
+  "claude-code",
+  "mcp",
+  "local-server"
+ ],
+ "textHash": "59bd038282382dfc6579add601d1ed911b556539"
+}

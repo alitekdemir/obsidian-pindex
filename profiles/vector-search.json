@@ -1,0 +1,94 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search notes by meaning with local embeddings",
+  "Show related notes in a sidebar panel",
+  "Insert links to related notes",
+  "Find notes similar to a text selection",
+  "Index the vault automatically in the background"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Page preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "The embedding index is stored inside the vault at .obsidian/plugins/vector-search/index.json; no telemetry is sent, but pointing the plugin at a cloud embedding service sends note text to that provider. Changing the embedding model requires rebuilding the index.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Obsidian's built-in search only matches keywords, so notes that phrase a topic differently are hard to find, and nothing shows which notes are semantically related.",
+ "profiledAt": "2026-12-22",
+ "provider": "Decart",
+ "readmeHash": "6917eb932439cffb85ccaf1cfb78805bb81104d5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Everything runs locally through Ollama or LM Studio, so your notes never leave your computer.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Use Ollama, or any OpenAI-compatible server such as LM Studio or llama.cpp.",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Use Ollama, or any OpenAI-compatible server such as LM Studio or llama.cpp.",
+   "plugin": "llama.cpp",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama (default), or OpenAI-compatible for LM Studio, llama.cpp, LocalAI, vLLM or a cloud service.",
+   "plugin": "LocalAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama (default), or OpenAI-compatible for LM Studio, llama.cpp, LocalAI, vLLM or a cloud service.",
+   "plugin": "vLLM",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you point it at a cloud service (such as OpenAI)",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama (or another OpenAI-compatible embedding server such as LM Studio)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key for cloud embedding services",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Semantic search plugin that finds notes by meaning and surfaces related notes using local embeddings from Ollama or any OpenAI-compatible server.",
+ "tags": [
+  "semantic-search",
+  "ollama",
+  "embeddings",
+  "local-llm",
+  "lm-studio",
+  "openai-compatible",
+  "offline"
+ ],
+ "textHash": "2d52355f16f97c89b4c5a02ed9acc7838858ce29"
+}

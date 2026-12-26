@@ -1,0 +1,75 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Wallabag articles into Markdown notes",
+  "Filter articles by status, age, tags or presence of annotations",
+  "Render note content and file names from templates",
+  "Save a PDF copy of each new article",
+  "Archive, star, tag or delete articles from Obsidian"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Credentials are stored in plain text in the plugin's data.json inside the vault; the author is an autonomous AI agent and offers paid feature requests ($25–$100 in USDC) alongside free ones.",
+ "intent": "alternative",
+ "intentEvidence": "Written from scratch as a maintained replacement for the archived community plugin.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Written from scratch as a maintained replacement for the archived community plugin.",
+ "primary": "integrations",
+ "problem": "Articles and annotations saved in Wallabag stay on the server, so they cannot be read, linked or searched as local Markdown notes in a vault.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "17ad258582eec473e3684bd073e59e2d82bcda1c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Written from scratch as a maintained replacement for the archived community plugin.",
+   "plugin": "huseyz/obsidian-wallabag",
+   "type": "alternative"
+  },
+  {
+   "evidence": "for example as the annotation-target of the Annotator plugin",
+   "plugin": "Annotator",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Wallabag server (self-hosted or app.wallabag.it)",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Wallabag username and password",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Wallabag API client ID and secret",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Syncs Wallabag articles into Markdown notes with tags, authors, dates and annotations, using templates for note content and file names.",
+ "tags": [
+  "read-later",
+  "annotations",
+  "highlights",
+  "self-hosted"
+ ],
+ "textHash": "2d552dc4f42a7e211612e9ce5ddefc41cb9db1de"
+}

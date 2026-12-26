@@ -1,0 +1,82 @@
+{
+ "also": [
+  "git"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync a vault with a remote git repository over HTTPS without a git program",
+  "Fetch large repository files in byte ranges and skip oversized local files",
+  "Resolve files changed on both sides with line-by-line comparison",
+  "Revert changed, new, or removed files to their last sync state",
+  "Manage branches and automatic timed syncs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a full git client; it syncs a vault with one branch of a remote repository and does not run git commands.",
+ "extras": "No telemetry; token stored in Obsidian secret storage; settings kept on device; README warns to try on a copy first and notes limited real-device testing.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built to sync a vault with a git repository on a phone, where no git program is available and memory is limited.",
+ "primary": "syncing",
+ "problem": "Obsidian vaults on phones cannot easily sync with git repositories because mobile devices lack a git program and memory for large repositories.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "2d9169857c72d03c130e2ba68986437ea8e9b729",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "For a repository on github.com it also asks api.github.com for the sizes of the files",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GitHub and GitLab take it under any name.",
+   "plugin": "GitLab",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a plugin that keeps its settings in mind and writes them back whenever a folder goes",
+   "plugin": "Iconize",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "git repository host",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "git host token",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "git host account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Git-protocol sync plugin that moves vault files to and from a remote repository in small batches, designed for phones without a git program.",
+ "tags": [
+  "github",
+  "gitlab",
+  "android",
+  "ios",
+  "conflict-resolution",
+  "offline"
+ ],
+ "textHash": "15ab263f92ee68439c940de9c53ea56532b8e74b"
+}

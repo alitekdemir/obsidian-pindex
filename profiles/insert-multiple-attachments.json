@@ -1,0 +1,90 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert many attachments at once through one multi-select picker",
+  "Save each chosen file to the vault's attachment folder and embed it at the cursor",
+  "Run from Command Palette, ribbon, editor right-click menu, or mobile toolbar button",
+  "Optionally replace Obsidian's Insert attachment command",
+  "Configure prefix, delimiter, and suffix text around the embeds"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Full documentation is an interactive demo vault, browsable online or opened in-app via a command; beta versions install via BRAT.",
+ "intent": "improve",
+ "intentEvidence": "Optionally let it replace Obsidian's Insert attachment, so that command's hotkey and toolbar button open the multi-file picker too.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "attachments",
+ "problem": "Obsidian's Insert attachment command takes one file at a time, so inserting several attachments means repeating it file by file.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "f99e12f6052172027c70d97749a5b6bd35e4e666",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Optionally let it replace Obsidian's Insert attachment, so that command's hotkey and toolbar button open the multi-file picker too.",
+   "plugin": "Obsidian's Insert attachment",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Same batch-insert goal; configurable link prefix, delimiter and suffix",
+   "plugin": "Add Attachment",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal of importing many files at once; inserts at the cursor rather than appending or creating notes",
+   "plugin": "Bulk Image to File Importer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Covers part of it: inserts the picked files at the cursor as plain embeds, not into a gallery block",
+   "plugin": "Media Viewer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Narrower than it: only batch attachment insertion; adds configurable text around the links",
+   "plugin": "Mobile UX",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Broader than it: any file type, not only images; follows link-format settings; configurable surrounding text",
+   "plugin": "Simple Image Inserter",
+   "type": "alternative"
+  },
+  {
+   "evidence": "install the latest beta with BRAT, by clicking Install via BRAT",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Multi-file attachment inserter that saves chosen files to the vault's attachment folder and embeds them at the cursor with configurable link formatting.",
+ "tags": [
+  "embeds",
+  "multi-select",
+  "batch-processing"
+ ],
+ "textHash": "cd6c5f895d72d545537852cb701c333053c32595"
+}

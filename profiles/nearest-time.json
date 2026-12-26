@@ -1,0 +1,70 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert the current time rounded to 1, 5, 10, 15, 30 or 60 minutes",
+  "Round nearest, down or up via a /now menu picked with Enter or tap",
+  "Insert via commands, hotkeys or the mobile toolbar",
+  "Apply custom Moment.js time format, prefix and suffix",
+  "Insert at every cursor, replace selected text, undoable in one step"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Slash commands"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "100% local: it changes only the note you are typing in, and only when you ask; needs Obsidian 1.13.1 or later; development docs in AGENTS.md and docs/spec.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Made for logs, meeting notes and timesheets so a meeting starts at 09:15 rather than 09:13; other time insertion plugins are similar, 'but this one works for me'.",
+ "primary": "dates",
+ "problem": "Typing raw timestamps into logs, meeting notes and timesheets leaves awkward times like 09:13 instead of clean 09:15.",
+ "profiledAt": "2026-12-19",
+ "provider": "PrimeIntellect",
+ "readmeHash": "2ba31dc0f277032fb9862c4555d5bcf22a3d32bd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With Obsidian's Slash commands plugin on, its menu shows while you type /n and /no",
+   "plugin": "Slash commands",
+   "type": "integrates"
+  },
+  {
+   "evidence": "add 27escape/nearest-time-obsidian to the BRAT plugin",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Slash commands",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Time inserter that rounds the current time to 1, 5, 10, 15, 30 or 60 minutes (nearest, down or up) with custom format, prefix and suffix.",
+ "tags": [
+  "timestamps",
+  "date-format",
+  "slash-menu",
+  "meeting-notes"
+ ],
+ "textHash": "700cef4acfc7eaa3eaf6c935486180c32cd80202"
+}

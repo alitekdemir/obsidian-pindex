@@ -1,0 +1,69 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Make file:// links and #L line jumps clickable",
+  "Open local paths in a chosen code editor at the given line",
+  "Detect inline code paths and web URLs in notes and plugin views",
+  "Route vault Markdown and canvas links to Obsidian tabs",
+  "Offer right-click actions to reveal, copy or open paths"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not about Obsidian's own editor; it opens links in an external code editor or the browser.",
+ "extras": "Zero runtime dependencies; the whole plugin lives in main.js so it can be audited before enabling. Web links yield automatically when the Web Viewer core plugin is enabled.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author uses AI coding agents inside Obsidian and found that clicking local file links failed for three separate reasons.",
+ "primary": "links",
+ "problem": "Local file links in notes and third-party plugin views do not open: plugin views skip link interception, Obsidian mangles #L fragments, and OS handlers have no code editor registered.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "1ca9266434924041d25914746ceadfa322503994",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "clickable across Obsidian notes and third-party plugin views (such as Claudian)",
+   "plugin": "Claudian",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install the BRAT plugin.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Code editor such as VS Code, Cursor, Windsurf, Antigravity or Zed",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Intercepts file:// links, #L line jumps, inline code paths and web URLs in notes and plugin views, opening them in a code editor or browser.",
+ "tags": [
+  "vscode",
+  "cursor",
+  "antigravity",
+  "claude-code",
+  "external-links",
+  "line-numbers"
+ ],
+ "textHash": "60f95119e08453be2a91cbc8a22a284a6d87972e"
+}

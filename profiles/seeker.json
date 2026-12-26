@@ -1,0 +1,56 @@
+{
+ "also": [
+  "ai",
+  "ocr"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search notes, Bases and Canvas with blended semantic and keyword ranking",
+  "Narrow results with tag, folder, property, date and file-type filters",
+  "Draw results and similar notes as a relevance map",
+  "Extract searchable text from images with OCR",
+  "Save custom search commands to the command palette"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Downloads the ~100 MB embedding model, transformers.js runtime and OCR data once per device from Hugging Face and CDNs, then works offline; writes diagnostic logs to local files inside the vault. Indexing uses WebGPU when available and falls back to a slower CPU path.",
+ "intent": "alternative",
+ "intentEvidence": "Seeker is a fork of Obsidian-Seek by Ryan Manor",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The fork was started to add Canvas and image OCR support and to flag clearly when indexing is not using the GPU.",
+ "primary": "search",
+ "problem": "Keyword search misses notes when you cannot recall the exact wording, and cloud-based semantic search would mean sending note content off the device.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "839c2d60d7c71b6878cfa0968a921099f1a3910f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Seeker is a fork of Obsidian-Seek by Ryan Manor",
+   "plugin": "Obsidian-Seek",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Hybrid semantic and keyword search over notes, Bases and Canvas using an on-device embedding model, with filters, a result map and image OCR.",
+ "tags": [
+  "semantic-search",
+  "embeddings",
+  "tesseract",
+  "local-first",
+  "offline"
+ ],
+ "textHash": "2ca3c9df2da0166ebf15f9c41ecc983a8285ba72"
+}

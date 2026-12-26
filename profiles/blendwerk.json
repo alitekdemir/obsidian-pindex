@@ -1,0 +1,86 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [
+  "3d-designers",
+  "mechanical-engineers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Assign part numbers to Blender objects",
+  "Sync dimensions, volume, weight and previews into notes on save",
+  "Show assembly structure tree and 3D view with exploded view and clash check",
+  "Export parts lists and drawings as PDF and CSV",
+  "Compare part versions and freeze baselines"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Windows only; the plugin alone is not enough, a separate installer package sets up Python scripts and a Blender extension. Vault folders, field names and status values are German in every language. No account, payment, advertising or telemetry. A handbook is included as PDF and as a note in the vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Blender projects have no place in Obsidian to track part numbers, assemblies, drawings and revision changes next to notes.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "837b7134a428b44bfdcd594ba8274d66b07e0bbe",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "when you save in Blender, dimensions, volume, weight and preview are updated in the note",
+   "plugin": "Blender",
+   "type": "integrates"
+  },
+  {
+   "evidence": "if you turn on the GitHub copy for a project, Git sends its files to your own private repository",
+   "plugin": "Git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Blender 4.2 or later",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python 3.10 or later",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Microsoft Edge",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Git and Git LFS",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "GitHub CLI",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Connects Obsidian to Blender projects, giving each part a numbered note with a structure tree, 3D views, PDF drawings and parts lists.",
+ "tags": [
+  "3d",
+  "github",
+  "python",
+  "version-history"
+ ],
+ "textHash": "b4142785712904b0907147b89afa049a07af7e23"
+}

@@ -1,0 +1,76 @@
+{
+ "also": [
+  "appearance"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add cover images, banners and icons to notes",
+  "Color property values and tags",
+  "Hide selected properties from the metadata block",
+  "Set custom date formats and relative date colors",
+  "Render number properties as progress bars"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Formatting templates are described as experimental; progress bars are not supported in bases; the banner feature can be turned off to avoid conflicts with other banner plugins.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "properties",
+ "problem": "Obsidian's metadata block is plain and takes up space, with no way to visually distinguish, hide or reformat individual properties.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "611fa7a756ad7ec03a7d7eaeffa8496287aad7c4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "you can do it using the Templater plugin with the Pretty Properties API",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you are using some other banner plugin, like Pixel Banner or Simple Banner, it may conflict",
+   "plugin": "Pixel Banner",
+   "type": "alternative"
+  },
+  {
+   "evidence": "If you are using some other banner plugin, like Pixel Banner or Simple Banner, it may conflict",
+   "plugin": "Simple Banner",
+   "type": "alternative"
+  },
+  {
+   "evidence": "you can enable sync the property colors of two plugins",
+   "plugin": "Notebook Navigator",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Plugin that restyles note properties with cover images, banners, icons, colors, hidden fields, custom date formats and progress bars.",
+ "tags": [
+  "banner",
+  "cover-art",
+  "color-coding",
+  "yaml"
+ ],
+ "textHash": "cd256f344846b595e705836567056d2655cd0824"
+}

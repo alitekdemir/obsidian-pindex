@@ -1,0 +1,61 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "academics",
+  "researchers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Look up DOIs in Europe PMC with Crossref fallback",
+  "Process newline-separated DOI lists with progress reporting",
+  "Extract DOIs from publisher URLs",
+  "Look up arXiv IDs and bioRxiv DOIs",
+  "Create templated notes and replace identifiers with wiki-links"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a search tool for finding DOIs in the vault; it looks up selected identifiers online and creates paper notes from them.",
+ "extras": "Desktop only, requires Obsidian 1.16.1 or later; mobile unsupported. Every command needs network access, and the README lists exactly what is sent to Europe PMC, Crossref, arXiv and bioRxiv. Migration steps from the old Genes plugin ID are included.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "research",
+ "problem": "Turning a DOI, arXiv ID or publisher URL into a literature note means manually copying metadata into a new file and linking it.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "fda40641a063aef476552ca86f5df0e30a140c92",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "DOI Search was previously called Genes (plugin ID obsidian-genes).",
+   "plugin": "Genes",
+   "type": "replaces"
+  },
+  {
+   "evidence": "The gene lookup commands now live in the separate Gene Search plugin.",
+   "plugin": "Gene Search",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Creates paper notes from selected DOIs, DOI lists, publisher URLs, arXiv IDs and bioRxiv DOIs, filling a template and linking the new note.",
+ "tags": [
+  "doi",
+  "crossref",
+  "arxiv",
+  "literature-notes",
+  "citations"
+ ],
+ "textHash": "360ea240cb80f7d65587ca61cd4188d0ac41f7d9"
+}

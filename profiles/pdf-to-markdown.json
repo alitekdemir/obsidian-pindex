@@ -1,0 +1,63 @@
+{
+ "also": [
+  "pdf",
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Convert PDFs to Markdown notes",
+  "Move or copy PDFs into a resources folder",
+  "Create notes with a source property linking back to the PDF",
+  "Extract images from PDFs and embed them in the note",
+  "OCR scanned PDFs and convert all PDFs in bulk"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Obsidian 1.8.7+); conversions run offline and fail until Check setup is run once, which downloads about 100 MB (about 200 MB with OCR) from PyPI. PyMuPDF and pymupdf4llm are AGPL-3.0 or commercially licensed. The bundled pdf2md.py can also be run standalone.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "PDFs in a vault cannot be read, searched or linked as Markdown text, so their content stays outside the note system.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "e605ec784658b28e950d3a7123e1d592591b9965",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "converts it to Markdown with PyMuPDF (pymupdf4llm), run through uv",
+   "plugin": "PyMuPDF",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin uses Node.js's child_process to start uv",
+   "plugin": "uv",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "uv",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Converts PDFs in a vault into Markdown notes with PyMuPDF via uv, and files the original PDFs in a resources folder.",
+ "tags": [
+  "python",
+  "local-first",
+  "cli"
+ ],
+ "textHash": "5d37a8d6a99cb90f72b2dd2d0bc09944bb2af883"
+}

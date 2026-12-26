@@ -1,0 +1,66 @@
+{
+ "also": [
+  "latex"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Load TeX macro definitions from one vault file into MathJax",
+  "Reload macros manually or automatically after saving the macro file",
+  "Insert a macro from the active preamble at the cursor",
+  "Manage named macro libraries and preview definitions with errors (Pro)",
+  "Reject files containing package commands before loading"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Math"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a LaTeX compiler or package manager; it only loads macro definitions into Obsidian's MathJax engine.",
+ "extras": "Core features are free; named libraries and preview are Pro through GitHub Sponsors. Package commands are rejected, Live Preview refresh is not supported, and removed definitions remain until Obsidian restarts.",
+ "intent": "improve",
+ "intentEvidence": "Shared TeX Preamble loads TeX commands from one file in your vault into the math engine of Obsidian.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "math",
+ "problem": "Obsidian math notes cannot share custom TeX macros across notes without repeating definitions or editing each note.",
+ "profiledAt": "2026-12-07",
+ "provider": "Baidu",
+ "readmeHash": "9471de7414b861ed250c93ef093cb77a287f432c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Pro features need a GitHub Sponsors sponsorship of theluckystrike",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors sponsorship of theluckystrike",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Macro loader that reads TeX definitions from one vault file into Obsidian's MathJax engine for shared math commands.",
+ "tags": [
+  "macros",
+  "freemium",
+  "command-palette"
+ ],
+ "textHash": "cca4b6a5cf30ec29ad9aac9e07305102c15d09c0"
+}

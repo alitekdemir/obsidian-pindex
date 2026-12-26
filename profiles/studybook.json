@@ -1,0 +1,82 @@
+{
+ "also": [
+  "flashcards",
+  "annotation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Display folders as two-page books",
+  "Tick headings to track progress",
+  "Annotate pages and add bookmarks",
+  "Ask Claude about chapters and passages",
+  "Match studied topics to job listings"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Embeds",
+   "Canvas",
+   "Bookmarks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Feature-by-feature guide is elsewhere; notes are never moved or written to, job market is off by default, and nothing from the vault is sent.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Obsidian shows notes as separate files without a book layout or a visible record of which headings have been studied.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "7757bd14e45c0ddf2ad95a40105ab386676f66be",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Ask runs the Claude command-line tool installed on your own machine",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "When you connect Todoist in the Job tab and turn its sync on, StudyBook uses your token",
+   "plugin": "Todoist",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude command-line tool",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Todoist",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Adzuna or JSearch",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 3
+ },
+ "summary": "Book reader that displays a folder of notes as one- or two-page spreads with heading ticks to track studied progress.",
+ "tags": [
+  "reading-view",
+  "reading-progress",
+  "active-recall",
+  "annotations",
+  "claude",
+  "todoist",
+  "ios"
+ ],
+ "textHash": "de2912b5ce55a6d7f0f5c29b4f9b42b635c92546"
+}

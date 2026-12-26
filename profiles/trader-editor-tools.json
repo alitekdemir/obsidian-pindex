@@ -1,0 +1,83 @@
+{
+ "also": [
+  "images",
+  "audio"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "keep block spacing consistent",
+  "resize images by dragging",
+  "annotate and crop images",
+  "apply text color, highlight and underline",
+  "read notes aloud with sentence highlighting"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a code editor or WYSIWYG replacement; it only adjusts spacing and adds inline styling while keeping native Markdown editing.",
+ "extras": "Interface is primarily Chinese; formerly named Trader Editor Tools and 猛人obsidian编辑插件; image editing overwrites originals without backup; no telemetry, accounts, payments or ads.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "formatting",
+ "problem": "Obsidian lacks consistent block spacing, drag image resizing, inline text styling, and read-aloud sentence highlighting while preserving native Markdown editing.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "ce4503b56989db4833c5632177cc20b4ab80f109",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Images inside Markdown tables, with escaped pipes and checked column counts, and Excalidraw drawings are supported.",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "and it flashes where it lands, as in wolai.",
+   "plugin": "wolai",
+   "type": "inspired"
+  },
+  {
+   "evidence": "装了 Dragger 等同类插件时请二选一",
+   "plugin": "Dragger",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Baidu uses the read-aloud audio of Baidu Translate",
+   "plugin": "Baidu Translate",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Excalidraw",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Baidu Translate",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Block-spacing editor that resizes images by dragging, annotates images, adds text color, highlight and underline, reads notes aloud, and keeps native Markdown editing.",
+ "tags": [
+  "live-preview",
+  "reading-view",
+  "text-styling",
+  "highlight",
+  "text-to-speech",
+  "image-editing"
+ ],
+ "textHash": "7938359ecf7ca938e27f484b64051d508b300368"
+}

@@ -1,0 +1,92 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Design interfaces on an infinite canvas with frames, shapes, text, auto layout and smart guides",
+  "Build reusable components, variants, tokens, shared styles and shader fills with light and dark modes",
+  "Prototype screens with links, triggers, transitions, flows and overlays",
+  "Export frames as PNG, PDF, SVG, HTML or JSX with CSS and copy them to code",
+  "Run a local MCP agent server so coding agents can read, edit and design alongside you"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a freeform drawing or whiteboard plugin; it designs interfaces with frames, auto layout, components and tokens.",
+ "extras": "Version history needs the desktop app and Git installed; the agent server is off until turned on, listens only on 127.0.0.1 and needs a changeable token. A welcome design is offered on first run but only added to the vault if opened.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Your context stays with the design: the brief, the research, the meeting notes and the decisions already live in your vault, so designs should sit beside them and version with Git.",
+ "primary": "canvas",
+ "problem": "Obsidian has no interface design tool, so designs live in separate apps, away from the notes, briefs and decisions they belong with.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "8b874360093e54959150ba1f3d2ffb2d8d4be747",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With the Terminus plugin, a note can become a design, and one design can have a team of agents.",
+   "plugin": "Terminus",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With Vault Publisher, notes that embed a frame publish with the picture in place",
+   "plugin": "Vault Publisher",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A design's history comes from Git.",
+   "plugin": "Git",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The agents start as Claude Code sessions in a new Terminus group.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Terminus",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Interface design tool on an infinite canvas inside Obsidian: frames, auto layout, components, tokens, shader fills and effects, saved as plain .design files.",
+ "tags": [
+  "mcp",
+  "ai-agents",
+  "claude-code",
+  "agent-skills",
+  "version-history",
+  "svg",
+  "typography",
+  "embeds"
+ ],
+ "textHash": "19e14d305659064a20e14bf3eff503ae8585d1f4"
+}

@@ -1,0 +1,85 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run brok search from inside Obsidian via the Brokspace: Search command",
+  "Open vault notes that brok finds through Obsidian's vault API",
+  "Show paths of results outside the vault for copying elsewhere",
+  "Configure brok token and port and check that brok is ready in the workspace"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not the vault-mirroring shard; the Obsidian plugin itself only runs brok search and opens the notes it finds.",
+ "extras": "Plugin not yet in Obsidian's community store; install via BRAT or manual files until listed. Desktop only (isDesktopOnly: true). The same repository also ships the brok-obsidian shard that mirrors a remote vault read-only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "brok's search over code, decisions and notes lives outside Obsidian, so you must leave the vault or use the CLI or VS Code to search it.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "9d367022e24205d70789647c22a370166e8b24e7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It runs brok search on this computer and opens the notes it finds.",
+   "plugin": "brok",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The Brokspace VS Code extension and the Obsidian plugin talk to the same brok and the same workspace",
+   "plugin": "Brokspace VS Code extension",
+   "type": "integrates"
+  },
+  {
+   "evidence": "install the community Local REST API plugin and copy its API key",
+   "plugin": "Local REST API",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "brok",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "brok daemon token",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Obsidian42 - BRAT",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Local REST API",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Plugin that runs brok search on this computer from inside Obsidian and opens the notes it finds.",
+ "tags": [
+  "offline",
+  "privacy",
+  "rest-api"
+ ],
+ "textHash": "640c1d09eaf4d2b853cf7ce35b8470999cb17a73"
+}

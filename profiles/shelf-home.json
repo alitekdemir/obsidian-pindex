@@ -1,0 +1,98 @@
+{
+ "also": [
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show a home screen with Today, Study, Library and Assistant tabs",
+  "Turn tags, folders or topic notes into books on a shelf",
+  "Resurface today's daily note, an older note and neglected topics",
+  "Render topic notes as designed pages with source links",
+  "Answer questions from notes with Claude and save answers"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Core home screen, bookshelf and topic pages are free and offline; the assistant needs a Claude API key, while Google Drive sync and scheduled tasks are set up with separate tools (GSync, the Claude app) as described in the README. Requires Obsidian 1.11.4 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Obsidian has no built-in home screen that brings back the daily note, older notes and neglected topics, so users have to dig through the file list themselves.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "177370560f62f076d2581d6be68874a54637a9a1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It uses GSync, a free plugin by someone else.",
+   "plugin": "GSync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Obsidian Web Clipper is Obsidian's free browser extension. With this template, articles land in your vault",
+   "plugin": "Obsidian Web Clipper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It answers questions from your notes, using Claude.",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "install the Style Settings plugin and pick another accent under Folio and Rag",
+   "plugin": "Style Settings",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Claude API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude desktop app",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Paid Claude plan",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "GSync",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Home screen that turns topics into books on a shelf and surfaces today's note, forgotten notes and study ideas, with an optional Claude assistant.",
+ "tags": [
+  "dashboard",
+  "start-page",
+  "daily-notes",
+  "claude",
+  "ai-chat",
+  "api-key"
+ ],
+ "textHash": "c283a26dcdd387023921f5791ef8cc406237873f"
+}

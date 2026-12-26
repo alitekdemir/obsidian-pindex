@@ -1,0 +1,112 @@
+{
+ "also": [
+  "visualization",
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "View any note's sections as cards, one per heading, across many layouts",
+  "Edit, reorder, nest, pin, and delete sections graphically in place",
+  "Embed sections from other notes with tag, text, task, and date rules",
+  "Fill day cards from iCal calendar feeds (Google, Outlook, iCloud)",
+  "Flip cards as flashcards and float cards as stickies"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates",
+   "Task lists",
+   "Canvas",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Despite the name it is not single-file-only: it works on any note, and sections can be embedded across notes.",
+ "extras": "Warning: a calendar feed's secret iCal address is stored as plain text in .obsidian/plugins/single-file-section-cards/data.json and travels with synced or copied vaults — remove the feed before sharing a vault. The Links canvas loads live pages in a sandboxed frame, so sites see visits; everything else works offline with no telemetry or account.",
+ "intent": "improve",
+ "intentEvidence": "The single-file stand-in for the core Daily notes plugin's \"Open today's daily note\"",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "To keep one big note's advantages — whole context readable in one go by an AI agent, structure not locked into a plugin, editable by any Markdown app — without the excessive scrolling that is its usual price.",
+ "primary": "interface",
+ "problem": "One big note's sections are buried behind endless scrolling; this plugin shows them as cards so you land on the section you want without scrolling for it.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "99ef76eaf4e2130e51646bdd592c7374b868bff1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "it pairs nicely with Single File Daily Notes as well as Tasks",
+   "plugin": "Single File Daily Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Plays with the Tasks plugin. Ticking a checkbox uses its toggle (recurring tasks recur)",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With the Style Settings plugin installed, Settings → Style Settings → Single File Section Cards offers visual knobs",
+   "plugin": "Style Settings",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Both Tasks-style 📅 2026-09-10 dates and Dataview [due:: 2026-09-10] fields count.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "add jordanlong121/singlefilesectioncards as a beta plugin in BRAT",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The single-file stand-in for the core Daily notes plugin's \"Open today's daily note\"",
+   "plugin": "Daily notes",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Any calendar that publishes an iCal address works: Google, Outlook, iCloud.",
+   "plugin": "Google, Outlook, iCloud",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Style Settings",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Single File Daily Notes",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "calendar service publishing an iCal address (Google, Outlook, iCloud)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Card wall view of one note's sections — one card per heading — with in-place editing, drag reordering, nesting, flips, and many layouts.",
+ "tags": [
+  "card-view",
+  "sticky-notes",
+  "tasks-plugin",
+  "daily-notes",
+  "embeds",
+  "brainstorming"
+ ],
+ "textHash": "d30099f46a742c08bce6d46bf02ff615637bc12c"
+}

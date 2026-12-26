@@ -1,0 +1,76 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync a vault folder with Apple Notes in both directions",
+  "Pull remote changes and push local edits on demand",
+  "Run scheduled pull-then-push at a set interval",
+  "Show connection and pending-change status in the status bar",
+  "Reauthenticate or disconnect the Apple ID binding"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; warns that it is an unofficial integration that reverse-engineers a private CloudKit service, that pushes write to a live Notes account and data loss is possible, and advises keeping the synced folder under version control. First sign-in downloads a Chromium browser (~150 MB). Advanced Data Protection likely must be disabled on the Apple ID.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Apple Notes content stays outside the vault, so notes taken there cannot be edited or kept alongside vault notes.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "83456cf06c44282b0d38fe19cb8ede88e237dc03",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin is a thin Obsidian front-end for the icloud-md CLI",
+   "plugin": "icloud-md",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Sync a folder in your Obsidian vault with your Apple Notes, in both directions",
+   "plugin": "Apple Notes",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "icloud-md CLI",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 20+",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Apple ID",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Thin Obsidian front-end for the icloud-md CLI that syncs one vault folder with Apple Notes in both directions.",
+ "tags": [
+  "apple-notes",
+  "icloud",
+  "two-way-sync",
+  "cli",
+  "macos",
+  "windows",
+  "linux"
+ ],
+ "textHash": "afd1b1dd114c5478f28592c70b7695c3ee625a09"
+}

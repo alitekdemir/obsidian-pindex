@@ -1,0 +1,74 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Display translations beneath original paragraphs in Reading View",
+  "Toggle the translation layer with a frog button or command",
+  "Load translations lazily as the user scrolls",
+  "Choose among Google, Microsoft Edge, Bilibili Index-Translate, and OpenAI-compatible engines",
+  "Protect code, formulas, link destinations, and hard line breaks from translation"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "API keys are stored in plain text in the vault's data.json; Google uses anonymous public endpoints that can be throttled; requires Obsidian 1.8.7 or later; the frog button has no selection-translation or secondary menu.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Reading foreign-language notes in Obsidian normally means leaving the app or editing the note, and this plugin shows translations in place without touching the Markdown files.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "33be97e7bf611b44a92ebb19fe1340e0dbe630ae",
+ "readmeSource": "README.md#English",
+ "relations": [
+  {
+   "evidence": "Supports Google, Microsoft Edge, Bilibili Index-Translate, and OpenAI-compatible cloud or local models.",
+   "plugin": "Google",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supports Google, Microsoft Edge, Bilibili Index-Translate, and OpenAI-compatible cloud or local models.",
+   "plugin": "Microsoft Edge",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supports Google, Microsoft Edge, Bilibili Index-Translate, and OpenAI-compatible cloud or local models.",
+   "plugin": "Bilibili Index-Translate",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supports Google, Microsoft Edge, Bilibili Index-Translate, and OpenAI-compatible cloud or local models.",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible engine API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Adds a toggleable translation layer beneath text in Reading View, using Google, Microsoft Edge, Bilibili, or OpenAI-compatible engines.",
+ "tags": [
+  "translation",
+  "reading-view",
+  "openai-compatible",
+  "google-translate",
+  "local-llm"
+ ],
+ "textHash": "ce5ba83b964401b9f6111a7fa87be3393a9f5d4a"
+}

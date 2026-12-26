@@ -1,0 +1,68 @@
+{
+ "also": [
+  "images"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Explore image connections up to three steps in a whole-vault graph workspace",
+  "Mark rectangle and polygon regions inside images",
+  "Connect images and regions with labeled relations and arrows",
+  "Find visually similar twins and suggested connections from notes",
+  "Export editable Canvas files and visual snapshots"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a graph of note links; it graphs images, their regions, and connections stored in its own files.",
+ "extras": "Connections sync across devices only after enabling Sync all other types in Obsidian Sync settings; tested on desktop and in phone emulation, not on a real phone.",
+ "intent": "improve",
+ "intentEvidence": "If the Image Annotation plugin is installed, its regions appear on their images with a dashed outline.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "graph",
+ "problem": "Obsidian offers no visual way to browse an image vault, mark regions on images, or record and explore relationships between images and their regions.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "c6df26698ba5a5c3d31c7486c01c2d987503dc74",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The graph reads its index and never writes to it.",
+   "plugin": "Image Annotation",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Arrows between images on a Canvas become connections, with their words.",
+   "plugin": "Canvas",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Image Annotation",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Whole-vault graph workspace to explore images, mark regions, connect images and regions with labeled relations, and find visually similar twins.",
+ "tags": [
+  "annotations",
+  "duplicate-detection",
+  "sidecar-files",
+  "thumbnails",
+  "knowledge-graph",
+  "obsidian-sync"
+ ],
+ "textHash": "30e2e8628b6ec1404abb7e4aaaece516640c39c3"
+}

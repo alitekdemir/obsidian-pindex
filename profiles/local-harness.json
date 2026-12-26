@@ -1,0 +1,64 @@
+{
+ "also": [
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "read and write vault notes",
+  "preview diffs before confirming writes",
+  "resume interrupted agent tasks",
+  "search notes by keyword, tag, frontmatter, and links",
+  "call OpenAI-compatible model APIs"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Runs entirely inside the plugin with no Node.js, shell, git, or ripgrep; vector search intentionally deferred; ships with no built-in model provider.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "To let an AI agent read and write an Obsidian vault on mobile without copy-pasting into a chat box, avoiding standalone app vault-access restrictions.",
+ "primary": "ai",
+ "problem": "Mobile Obsidian users cannot easily let an AI agent read and write their vault without copy-pasting into a chat box, and standalone apps face Android vault-access restrictions.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "787f1f6abe94a1160465f06adac0722cc07ae868",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "works with DeepSeek, Kimi, and other direct endpoints",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "works with DeepSeek, Kimi, and other direct endpoints",
+   "plugin": "Kimi",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible endpoint API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Local AI agent that runs inside Obsidian, reads and writes vault notes through tool calls with diff previews and resume support.",
+ "tags": [
+  "ai-agents",
+  "openai",
+  "privacy",
+  "android",
+  "read-only"
+ ],
+ "textHash": "7588c82e362df84cfbf3d9cedaba0987ade91458"
+}

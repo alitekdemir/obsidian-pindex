@@ -1,0 +1,72 @@
+{
+ "also": [
+  "navigation",
+  "vim"
+ ],
+ "audience": [
+  "vim-users"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Numbers each wrapped display row in the editor gutter",
+  "Counts rows relative to the cursor row",
+  "Switches between relative, hybrid, absolute and dual modes",
+  "Shows document line numbers and row distances in two columns",
+  "Highlights the cursor row and shows Vim motion hints (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Vim mode"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free core with Pro features ($29 once or $9/mo via GitHub Sponsors, shared across NoteMods plugins); Pro needs GitHub sign-in and rechecks sponsorship, working offline up to 14 days. Requires Obsidian 1.13.4+ and turning off the core \"Show line numbers\" setting. After updates it opens a \"What's new\" tab that suggests other NoteMods plugins and Zovo Chat.",
+ "intent": "improve",
+ "intentEvidence": "turn off \"Show line numbers\". Two gutters of numbers would show together.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Obsidian's built-in line numbers count document lines only, so wrapped rows go unnumbered and a counted Vim motion like 5gj does not land on the row the gutter shows.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "08d72e2ba415cfee044ed3f5b63d6067de42679b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With Vimrc Support, add nmap j gj and nmap k gk to your vimrc file.",
+   "plugin": "Vimrc Support",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Vimrc Support",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors (NoteMods Pro)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Editor gutter that numbers every wrapped display row, with relative, hybrid, absolute and dual modes for counted Vim motions.",
+ "tags": [
+  "line-numbers",
+  "cursor",
+  "freemium"
+ ],
+ "textHash": "e1f5872fa4ac24e9a16d5348ab5bfa1f40bdd37a"
+}

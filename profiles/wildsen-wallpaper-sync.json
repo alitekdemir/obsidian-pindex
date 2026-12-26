@@ -1,0 +1,67 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Pair the plugin with a wallpaper using a local code",
+  "Read checkbox tasks from today's daily note",
+  "Toggle tasks from the wallpaper or from Obsidian",
+  "Open a synchronized task editor from the command palette",
+  "Serve requests only on localhost with a bearer credential"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a wallpaper manager or a cross-device sync tool; it only connects today's daily note checkboxes to one Wallpaper Engine wallpaper on the same PC.",
+ "extras": "Manual install: copy main.js and manifest.json into the plugin folder. Windows desktop only, Obsidian 1.5+; no Android app. The README states the security design is not a formal audit and real-world cross-device sync was not independently verified.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Tasks in today's daily note can only be seen and ticked inside Obsidian, not from the desktop wallpaper the user already looks at.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "f41c2e2ae894acfbc82572375b18e23874e79c12",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Optional local bridge for WILDSEN | Daily HUD in Wallpaper Engine.",
+   "plugin": "Wallpaper Engine",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Wallpaper Engine with WILDSEN | Daily HUD",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Daily Notes (core plugin)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Local bridge that reads and updates today's daily note checkboxes from a WILDSEN Daily HUD wallpaper in Wallpaper Engine on the same Windows PC.",
+ "tags": [
+  "wallpaper",
+  "checkboxes",
+  "daily-notes",
+  "local-server",
+  "windows"
+ ],
+ "textHash": "7f176393bbe16e52ae4abc134e919d34ef647627"
+}

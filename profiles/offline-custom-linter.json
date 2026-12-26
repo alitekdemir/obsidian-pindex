@@ -1,0 +1,63 @@
+{
+ "also": [
+  "formatting",
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Detect typos, formatting slips and mixed spellings with text, regex and consistency rules",
+  "Fix flagged issues with one-click replacements, including capture group references",
+  "Lint live while typing or on demand over a chosen scope",
+  "Edit, import and export rule files as Markdown, JSON, CSV or TSV",
+  "Fetch community rule packs and merge updates rule by rule"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Spellcheck"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a code linter and not an AI proofreader; it checks prose against user-defined text, regex and consistency rules.",
+ "extras": "Network access is used only when manually fetching community rules; custom catalogs must be https (http only for localhost/LAN) and are validated for path safety, ReDoS-prone regex and size limits. Proofreading runs only in Live Preview or Source mode, and documents with 100,000+ issues may feel sluggish.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted a simple, old-fashioned rule-based linter that has everything needed for their own writing, without AI or cloud services.",
+ "primary": "editing",
+ "problem": "Obsidian has no built-in way to enforce a writer's own spelling, formatting and style rules, and AI or cloud proofreaders send note text off the device.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "6b83dfd54d562d06a2eb08cb114cd0b3029e01a0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Source: WorksApplications/SudachiDict (synonyms.txt)",
+   "plugin": "SudachiDict",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Source: akiomik/textlint-rule-ja-hiraku",
+   "plugin": "textlint-rule-ja-hiraku",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Rule-based proofreading plugin that flags typos, formatting and spelling inconsistencies offline using custom text, regex and consistency rules.",
+ "tags": [
+  "proofreading",
+  "regex",
+  "spellcheck",
+  "offline",
+  "local-first",
+  "japanese",
+  "english"
+ ],
+ "textHash": "8eebfa322a22bafb0190df6003972d4a53534801"
+}

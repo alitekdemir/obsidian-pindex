@@ -1,0 +1,67 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Record voice notes and meetings",
+  "Insert clickable timestamps in notes",
+  "Play audio in sidebar player",
+  "Transcribe audio with timestamps",
+  "Summarize transcripts with action items"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: recording, timestamps and player are free; transcription and summaries require E:LAB Pro after a free daily trial ($4/month or $29/year).",
+ "intent": "improve",
+ "intentEvidence": "Voice notes and meeting recordings for Obsidian, with timestamps you can click.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian records audio but does not let you mark moments in a note and jump back to them by clicking a timestamp.",
+ "profiledAt": "2026-12-10",
+ "provider": "Google",
+ "readmeHash": "29d0228ef48e06bf7f50aa299d4116f067a3efcc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the same key unlocks Pro in Tapescript and in Vault Tidy (AI tag cleanup).",
+   "plugin": "Vault Tidy",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Speech recognition is done by Cloudflare Workers AI (Whisper).",
+   "plugin": "Cloudflare Workers AI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "E:LAB Pro",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Voice recorder and audio player that inserts clickable timestamps in notes for replaying moments, with optional Pro transcription and summaries.",
+ "tags": [
+  "voice-memos",
+  "transcription",
+  "speech-to-text",
+  "summarization",
+  "timestamps",
+  "action-items"
+ ],
+ "textHash": "b2c6e4b6bc1b831b359a89fdbb81143ef2ec894e"
+}

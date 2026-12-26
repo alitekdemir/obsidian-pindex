@@ -1,0 +1,54 @@
+{
+ "also": [
+  "search",
+  "bases"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Reveal hidden dot-folders and dotfiles",
+  "Keep revealed folders synced via a recursive watcher",
+  "Filter indexed files by extension allowlist",
+  "Skip excluded folder names like node_modules",
+  "Reveal or hide folders from command palette pickers"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Search",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a file-hiding or dotfile manager; it only changes what Obsidian indexes and never modifies anything on disk.",
+ "extras": "Desktop only: it patches undocumented FileSystemAdapter methods, installed only while a folder is revealed and restored on unload. Revealing .env makes its contents searchable and visible to sync. Two display toggles (extension-to-markdown-view mapping, and claiming the empty extension) are app-wide and undocumented; changing them forces a full conceal-and-re-reveal.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Obsidian does not index hidden dot-folders or dotfiles, so files like .claude, .github, or .env stay invisible to the explorer, search, and Bases.",
+ "profiledAt": "2026-11-30",
+ "provider": "Baidu",
+ "readmeHash": "653c25e926d1bc1f34e818c387427285c98ff3c2",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Plugin that reveals hidden dot-folders and dotfiles in the file explorer, search, and Bases with live updates and file-type filters.",
+ "tags": [
+  "dotfiles",
+  "file-explorer",
+  "file-extensions",
+  "glob-patterns",
+  "local-first"
+ ],
+ "textHash": "a7ea32cf736e6213fa9fd62dd49f3cc634b583a4"
+}

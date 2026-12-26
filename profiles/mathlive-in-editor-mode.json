@@ -1,0 +1,64 @@
+{
+ "also": [
+  "editing",
+  "latex"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Edit LaTeX equations visually by clicking them in Live Preview",
+  "Choose display modes for block and inline equations",
+  "Navigate between the note and equation fields with arrow keys",
+  "Define MathLive macros, inline shortcuts and keybindings",
+  "Sync custom macros to MathJax previews"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Math",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Some features rely on non-public Obsidian, CodeMirror and MathJax APIs and on DOM/CSS structure that can change between releases; macro sync is off by default and touch input can be unreliable on some devices.",
+ "intent": "improve",
+ "intentEvidence": "In Live Preview, click the rendered equation and edit it in the MathLive field.",
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "math",
+ "problem": "Obsidian renders LaTeX math but provides no visual way to edit an equation; you must edit the raw LaTeX source by hand.",
+ "profiledAt": "2026-12-22",
+ "provider": "Decart",
+ "readmeHash": "3f2b7cd4aeef63708865781bbacd6598ca9edacb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Edit equations visually in Obsidian with MathLive.",
+   "plugin": "MathLive",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "MathJax",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Visual equation editor that adds MathLive fields to Live Preview, letting you edit rendered LaTeX formulas by clicking them.",
+ "tags": [
+  "live-preview",
+  "wysiwyg",
+  "macros",
+  "keyboard-navigation",
+  "touch"
+ ],
+ "textHash": "ea10229ef96830507e4b79175266441b81364a26"
+}

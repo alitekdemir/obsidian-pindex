@@ -1,0 +1,83 @@
+{
+ "also": [
+  "drawing",
+  "science"
+ ],
+ "audience": [
+  "chemists"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Draw structures and reactions in Obsidian tabs",
+  "Create search queries for Reaction Structure Search",
+  "Insert editable scheme pictures into notes",
+  "Save drawings as CDXML files",
+  "Open .rdraw, .reactio, .cdxml, .mol, .rxn, .sdf and .smi files"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; makes no network requests except Reactio Draw's Check for updates and Search PubChem buttons, and ChemDraw .cdx reaction files are not opened in Obsidian.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "Written for Chemistry Lab Notebook for Obsidian, a vault for organic-chemistry lab notebooks.",
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to draw and edit chemical structures and reactions inside a note.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "a3b6b59c6f39991c3bb05fe5ec4e77f65566984f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "reactio/reactio.html is Reactio Draw's web version with one change",
+   "plugin": "Reactio Draw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the search dialog of Reaction Structure Search (1.7 or later) opens with the drawing as the query",
+   "plugin": "Reaction Structure Search",
+   "type": "integrates"
+  },
+  {
+   "evidence": "CDX Scheme Image then draws A_122 scheme.svg from it",
+   "plugin": "CDX Scheme Image",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Reaction Structure Search",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "CDX Scheme Image",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Reactio Draw app",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Chemistry drawing plugin that embeds Reactio Draw in Obsidian to draw structures and reactions, make search queries, and insert editable schemes in notes.",
+ "tags": [
+  "chemistry",
+  "svg",
+  "offline",
+  "embeds"
+ ],
+ "textHash": "02b914232eb3c7adc4cf414fc587e67c194e12d9"
+}

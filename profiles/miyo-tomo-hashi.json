@@ -1,0 +1,80 @@
+{
+ "also": [
+  "ai",
+  "automation"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Attach to Tomo Docker container chat",
+  "Send active file and selection context",
+  "Execute Tomo instruction files with preview",
+  "Fix failed actions and re-run them",
+  "Log instruction runs to Markdown files"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only (Obsidian 1.14.4+); macOS primary, Linux experimental, Windows user-contributed. Hooks run with full plugin privilege after disclosure. Detailed docs are in separate documents listed in the README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "To turn Tomo's review output into one-click local vault edits with preview and idempotent re-runs.",
+ "primary": "integrations",
+ "problem": "Tomo's generated vault edits and suggestions require manual application in Obsidian, with no live chat or editor context inside the app.",
+ "profiledAt": "2026-12-14",
+ "provider": "Google",
+ "readmeHash": "82105c17afae98c7d5326cca2f8c75fe756e7483",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A live chat tab that attaches to a running MiYo Tomo (called Tomo further) Docker container.",
+   "plugin": "MiYo Tomo",
+   "type": "integrates"
+  },
+  {
+   "evidence": "gives Claude Code in your Tomo container live ambient context",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "MiYo Tomo",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Docker",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "MiYo Kado",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Bridge plugin that connects Obsidian to the Tomo Claude Code agent for chat, editor context, and executing its vault-edit instructions.",
+ "tags": [
+  "claude-code",
+  "claude",
+  "docker",
+  "ai-agents",
+  "ai-chat",
+  "terminal"
+ ],
+ "textHash": "00ef45f0ac37e54eb93abf9eedd0c416cb600fa8"
+}

@@ -1,0 +1,151 @@
+{
+ "also": [
+  "folders",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Merge notes, folders and selections into one file",
+  "Extract selections, headings or ranges into new notes and split notes by headings into nested folder trees",
+  "Reorder, re-nest, sort, rename and number headings",
+  "Smart cut and paste marked text between notes",
+  "Flatten, move, reorder, renumber and bulk rename folders and notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Note composer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is an interactive demo vault browsable online, opened via the Open demo vault command, or downloaded from Releases; per-command guides live on the demo vault website rather than in the README. Beta versions install via BRAT.",
+ "intent": "improve",
+ "intentEvidence": "makes the core Note composer commands, their hotkeys and their menu items hand over to this plugin",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "The core Note composer breaks links when merging, splitting or extracting notes, and offers no bulk rename or folder reorganization.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "36301f035f5354820f24936a32d880a53391ac1e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Replace the built-in Note composer: an opt-in setting on the UI page",
+   "plugin": "Note composer",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Overlaps on folder merging; subfolders become headings; the result stays a vault note",
+   "plugin": "Advanced Merger",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps on splitting by heading; any heading level or the whole hierarchy; no map",
+   "plugin": "Dualyze Structure",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps on splitting; link, embed or nothing in place of each part",
+   "plugin": "Index Note Splitter",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Covers part of it: heading and block links follow every split, extract and merge automatically",
+   "plugin": "Link Maintainer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps on merging; also folders and property merge strategies; no AI suggestions",
+   "plugin": "Merge And Open Target",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps on merging; links keep the old name as text too; does not add an alias",
+   "plugin": "Merge as Alias",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Broader merge scope: folders, property merge strategies and attachments",
+   "plugin": "Merge Notes",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Broader editing scope: also merges, swaps and moves notes, folders and selections",
+   "plugin": "Note Refactor",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Broader editing scope: also merges, swaps and moves",
+   "plugin": "Note Refactor Next",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps on extraction; one extraction configuration; also merges, swaps and moves",
+   "plugin": "Note Refactor Plus",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative splitting: headings; optional recursive folder tree",
+   "plugin": "Note Splitter",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative merge inputs: notes, folders and selections",
+   "plugin": "Notes Merger",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps on merging; also extracts, splits and swaps",
+   "plugin": "Power Merge Notes",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative merge inputs: notes, folders and selections; the merge moves content rather than compiling a copy",
+   "plugin": "SimpleMerge",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps on splitting by heading; also a recursive folder tree; merges back one note at a time",
+   "plugin": "Split by Heading",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps on splitting and extraction; also merges, swaps and moves; no AI",
+   "plugin": "Splitsmith",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps on moving text under a picked heading, which Move selection under heading... ports; no daily-note destination",
+   "plugin": "Text Mover",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps on text moves; also handles whole notes, headings and folders",
+   "plugin": "Text Transporter",
+   "type": "alternative"
+  },
+  {
+   "evidence": "install the latest beta with BRAT, by clicking Install via BRAT",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Note composer that merges, splits and extracts notes, folders and selections without breaking links, and bulk renames and reorganizes folders.",
+ "tags": [
+  "find-and-replace",
+  "rename",
+  "folder-structure",
+  "headings",
+  "block-references"
+ ],
+ "textHash": "39094520a88a03ec5bc1ab30208de4ac2c9fab7b"
+}

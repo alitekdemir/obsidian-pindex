@@ -1,0 +1,69 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with notes through citation-backed RAG",
+  "Read, search, create, edit, move and delete notes via an agent with an undo stack",
+  "Decompose large requests into a step list approved before execution",
+  "Build an incremental keyword plus vector index over the vault",
+  "Store durable facts and episodic memory across sessions"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Ships no bundled keys, telemetry or remote code; index, history and API keys stay in the plugin folder. Bilingual Chinese/English interface, no native dependencies, works on mobile. Manual install is described as the beta channel.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to ask questions of your notes with cited sources, let an AI edit files safely, or keep a local semantic index.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "7d0d85f5232a01a746f7a941a85cbf401ce82092",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Ollama (local) | | model list auto-discovered",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI- or Anthropic-compatible provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Local gateway such as Ollama or LM Studio",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 1
+ },
+ "summary": "All-in-one AI sidebar combining citation-backed RAG chat, a tool-using note-editing agent with undo, task orchestration and a hybrid vector index.",
+ "tags": [
+  "rag",
+  "llm",
+  "ai-chat",
+  "embeddings",
+  "semantic-search",
+  "openai-compatible",
+  "local-first",
+  "ollama"
+ ],
+ "textHash": "af309886838a9d7209f5edfd15cdc9c67c6f2487"
+}

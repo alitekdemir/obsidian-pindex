@@ -1,0 +1,83 @@
+{
+ "also": [
+  "calendar",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render tasks in Day, Week, Month, Year, Tasks and Gantt views from one task index",
+  "Edit tasks by drag, resize, complete or in-place edit, writing changes back to the Markdown source",
+  "Read Tasks emoji and Dataview inline-field task syntax, separately or together",
+  "Show cross-note parent-child task hierarchy with rollups and progress",
+  "Sync tasks with Feishu bidirectionally with conflict handling (opt-in)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an events calendar; it schedules and manages tasks stored as Markdown checkboxes in notes.",
+ "extras": "Feishu sync is opt-in with desktop-only OAuth; the README warns to back up the vault and test with an isolated account first, and cross-device sync reliability is still under active development. Mobile screenshots use desktop emulation, not physical devices; full documentation lives outside the README.",
+ "intent": "improve",
+ "intentEvidence": "Use Tasks emoji, Dataview inline fields or both, with priorities, tags, custom statuses and recurring tasks.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Tasks sit as checkboxes scattered across notes with no calendar, Gantt or mobile overview, and editing them means hunting through each note by hand.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "74e1903d5156fb737761ae75369ac8b160edcb8f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Use Tasks emoji, Dataview inline fields or both, with priorities, tags, custom statuses and recurring tasks.",
+   "plugin": "Tasks",
+   "type": "extends"
+  },
+  {
+   "evidence": "Dataview inline fields (start::, scheduled::, due::, created::, completion::, cancelled::) can be used separately or together.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It supports import, export and bidirectional sync with push filters, field-level conflict handling and retry-safe pending writes.",
+   "plugin": "Feishu",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Feishu",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Visual task manager that renders Tasks plugin and Dataview tasks in calendar, Gantt and mobile views, writing edits back to their Markdown lines.",
+ "tags": [
+  "tasks-plugin",
+  "dataview",
+  "gantt",
+  "feishu",
+  "recurring-tasks",
+  "drag-and-drop"
+ ],
+ "textHash": "35accf1ef4ebcb55a78c270eba06d59e7af136b7"
+}

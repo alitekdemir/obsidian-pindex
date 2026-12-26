@@ -1,0 +1,99 @@
+{
+ "also": [
+  "links",
+  "images"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Clip links, images, videos and PDFs from any app",
+  "Download every picture and video into the vault",
+  "Sort clippings into grids and folders on a visual wall",
+  "Search clippings by title, tags and article or PDF text",
+  "Write AI summaries and categories into clipping frontmatter"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bookmarks",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free and open source, no server, analytics or telemetry; the only request not going straight to the site is api.fxtwitter.com for X video addresses, switchable in settings; full policy in PRIVACY.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Because links rot, posts get deleted, and a folder of clippings is a list of names, Goko keeps the pictures and video you saved things for and copies them into the vault so they outlive the page.",
+ "primary": "visualization",
+ "problem": "Saved links rot when posts are deleted, and a folder of clippings is just a list of names with no pictures.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "6b86005d6d34cff6d3ea7bfac6cdd6458ef1c7c2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Already using the Obsidian Web Clipper? Its notes appear on the wall as they are.",
+   "plugin": "Obsidian Web Clipper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The video file itself, downloaded into your vault",
+   "plugin": "yt-dlp",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A still pulled from it, so the card has a picture",
+   "plugin": "ffmpeg",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code | The CLI already on your machine, with no key and no second subscription",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "yt-dlp",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "ffmpeg",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Visual wall that collects links, images, videos and PDFs as clippings, sorts them into grids and folders, and keeps every picture and video in the vault.",
+ "tags": [
+  "web-clipper",
+  "instagram",
+  "twitter",
+  "threads",
+  "youtube",
+  "read-later"
+ ],
+ "textHash": "126ebb28271924ae6af25ae7aa73aad6637e7c98"
+}

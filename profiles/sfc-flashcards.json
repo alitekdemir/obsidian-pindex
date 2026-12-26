@@ -1,0 +1,67 @@
+{
+ "also": [
+  "review"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create flashcards from selected passages or the card studio in seven question types",
+  "Review cards on an FSRS-5 schedule with Again/Hard/Good/Simple grades and interval previews",
+  "Auto-grade choice, fill-in-the-blank, true/false, and short-answer cards during review",
+  "Browse a card library, saved lists, wrong-answer review, streaks, heatmap, and mastery charts",
+  "Draft cards with an optional local DSH agent and review on phones via a LAN page"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Interface and command names are currently Simplified Chinese; screenshots show synthetic demo cards. The LAN review server is on by default on desktop, binds to the local network, plain HTTP is unencrypted, and the HTTPS certificate is self-signed; do not use on public or untrusted Wi-Fi.",
+ "intent": "alternative",
+ "intentEvidence": "This local DSH workflow supersedes the older AI Host companion integration for flashcard drafting.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "flashcards",
+ "problem": "Notes you already write stay passive; Obsidian has no built-in spaced repetition to turn them into active-recall cards reviewed at the right moment.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ee365c9820804f9735e557468af1c0ae4f744429",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "an optional bridge from your vault to a locally installed DeepSeek Harness (DSH) CLI",
+   "plugin": "DeepSeek Harness (DSH) CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "This local DSH workflow supersedes the older AI Host companion integration for flashcard drafting.",
+   "plugin": "AI Host companion integration",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "DeepSeek Harness (DSH) CLI",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Flashcards from your notes with FSRS-5 spaced repetition: seven question types, automatic grading, wrong-answer review, analytics, and optional AI card drafts.",
+ "tags": [
+  "fsrs",
+  "spaced-repetition",
+  "active-recall",
+  "cloze",
+  "deepseek",
+  "streaks",
+  "heatmap",
+  "chinese"
+ ],
+ "textHash": "2f4e6cea2200b583a12524f8187def4b94ab264b"
+}

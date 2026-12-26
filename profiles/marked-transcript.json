@@ -1,0 +1,83 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Record voice notes and review them before inserting",
+  "Transcribe audio through Mistral, Groq or a custom endpoint",
+  "Apply a note-based word replacement list to transcripts",
+  "Insert time-marked links that play audio from that point",
+  "Transcribe existing audio files in the vault"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Recording, the word list, jump markers and the thought dump work without a provider; transcription sends audio to the chosen online service. Tested on Linux and Android, other platforms untested. Exposes a small versioned API so other plugins can open the review window and receive the text.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian has no built-in way to record voice notes, turn them into editable text, and link that text back to the exact point in the audio.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "96428123527bf0c2294e1178bd40576b9e51e625",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "One button per configured provider: Mistral (Voxtral Mini), Groq (Whisper large v3 turbo) or any OpenAI-compatible endpoint.",
+   "plugin": "Mistral",
+   "type": "integrates"
+  },
+  {
+   "evidence": "One button per configured provider: Mistral (Voxtral Mini), Groq (Whisper large v3 turbo) or any OpenAI-compatible endpoint.",
+   "plugin": "Groq",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Mistral API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Groq API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Mistral or Groq account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Mistral active plan",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Voice note recorder that transcribes audio through online providers, applies a custom word replacement list, and inserts time-marked jump links into the transcript.",
+ "tags": [
+  "transcription",
+  "speech-to-text",
+  "whisper",
+  "mistral",
+  "groq",
+  "timestamps",
+  "voice-memos"
+ ],
+ "textHash": "ab82664c558e23b76eef5175bdd74dfb7e4cc592"
+}

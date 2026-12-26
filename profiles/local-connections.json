@@ -1,0 +1,63 @@
+{
+ "also": [
+  "search",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show related notes, matching paragraphs, and surprising pairs in a side panel",
+  "Search notes and paragraphs by meaning with typed sentences",
+  "Right-click selected text to search semantically",
+  "Show how well a note's title fits its paragraphs and recurring gravity notes",
+  "Pause re-indexing while writing and catch up on resume"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Windows, macOS, Linux; no mobile); installed manually from GitHub releases; index saved as vectors.bin in the plugin folder, with old vectors.json converted automatically on upgrade; first full indexing of a large vault can take a while.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The most popular semantic-similarity plugin triggered a graphics bug/freeze on the author's MacBook forcing reboots, so they built a free, minimalist, fully local plugin with no data collection.",
+ "primary": "ai",
+ "problem": "Obsidian only connects notes through links, so related notes that never link stay hidden, and the popular plugin for semantic similarity froze the author's MacBook.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "827a7906e0d46a71dfa82808b9a2152673aa94e5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It runs on your own computer through Ollama, so your notes never leave your machine",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama with the bge-m3 model",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Side panel showing notes related to the current one by meaning, plus semantic search, powered by a local Ollama embedding model.",
+ "tags": [
+  "ollama",
+  "embeddings",
+  "semantic-search",
+  "local-llm",
+  "offline",
+  "privacy"
+ ],
+ "textHash": "a6fd4ecbde8cd8b4313998e1435ef199224d9918"
+}

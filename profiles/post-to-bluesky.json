@@ -1,0 +1,69 @@
+{
+ "also": [
+  "publishing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Post composed text, selected text, or entire notes to Bluesky",
+  "Split posts into threads with --- lines and mention people with @handle",
+  "Attach up to 4 images from the vault or device",
+  "Post draft notes marked type: bluesky-draft in frontmatter",
+  "Keep unsent drafts and automatic post history notes linked to notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "App password is stored in the Obsidian keychain (OS-encrypted at rest), shared with other plugins and not synced between devices; use an app password, never the main account password, and revoke it if compromised. Full documentation lives in separate Japanese and English READMEs linked from this one.",
+ "intent": "improve",
+ "intentEvidence": "Obsidian Bases integration (save posts and hashtags)",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian cannot publish notes or selected text to Bluesky, so users must copy content out of the vault to post it elsewhere.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "d7fb4bab0eb5b2608dfe757062a36baaf62a2810",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Post to Bluesky from Obsidian",
+   "plugin": "Bluesky",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Obsidian Bases integration (save posts and hashtags)",
+   "plugin": "Obsidian Bases",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Bluesky",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Bluesky app password",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Bluesky poster for Obsidian that posts notes, selected text, threads, mentions, and images, keeping drafts and post history.",
+ "tags": [
+  "bluesky",
+  "threads",
+  "drafts"
+ ],
+ "textHash": "02a820aa7de9e23b8cfbf5a4a615c0b47a614ee9"
+}

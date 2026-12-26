@@ -1,0 +1,66 @@
+{
+ "also": [
+  "properties"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search YES24 by note title",
+  "Pick an edition (paper or e-book) from the results",
+  "Fill frontmatter with title, author, publisher, pages, ISBN, cover, category and YES24 link",
+  "Rename the note to the book title",
+  "Toggle reading fields and custom frontmatter fields"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Re-running on a note that already has book info overwrites myRate, status, dates and tags; the API key is kept in Obsidian's keychain and must be added once per device (5,000 searches a day per key).",
+ "intent": "alternative",
+ "intentEvidence": "This plugin was inspired by Korean Book Search, which fills in book info from the Aladin API, and built anew",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Inspired by Korean Book Search, which fills book info from the Aladin API, the author built a YES24 version that lets you pick the edition from a list instead of auto-filling the first search result.",
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to look up Korean books and fill their details into a note's frontmatter, so book metadata must be entered by hand.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "27b1f57241f4df41d971a8b0bc8895ef3b0eb287",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin was inspired by Korean Book Search, which fills in book info from the Aladin API",
+   "plugin": "Korean Book Search",
+   "type": "inspired"
+  },
+  {
+   "evidence": "A search sends the note name and your API key to the YES24 Open API (apis.yes24.com)",
+   "plugin": "YES24 Open API",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "YES24 API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Plugin that searches YES24 for the book in a note's title, lets you pick the edition, and fills the note's frontmatter with its details.",
+ "tags": [
+  "korean",
+  "isbn",
+  "ebooks",
+  "reading-tracker",
+  "api-key"
+ ],
+ "textHash": "9c8bf38385085151c5241891734043c1cef21e71"
+}

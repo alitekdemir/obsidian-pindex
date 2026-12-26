@@ -1,0 +1,61 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Dictate text into the current note",
+  "Add punctuation and drop filler words",
+  "Detect the spoken language among 14 supported languages",
+  "Run the speech model locally without sending audio off the device",
+  "Offer a larger, slower Full model for fewer mistakes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Downloads a 256 MB speech model from Hugging Face on first use; on phones it takes over the swipe-down gesture (changeable in settings); models must be deleted manually in settings before uninstalling; with Obsidian Sync the plugin may need to be installed on each device.",
+ "intent": "alternative",
+ "intentEvidence": "a speech model that gets about 30% fewer English words wrong than OpenAI's largest Whisper",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author built it after Cohere released a speech model with about 30% fewer English errors than Whisper that is small enough to run on a phone.",
+ "primary": "audio",
+ "problem": "Typing on a phone or computer is slow, and cloud dictation sends your voice to a server.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "0548dbfb69fc596ab64d97191fcb6938506fe91e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "a speech model that gets about 30% fewer English words wrong than OpenAI's largest Whisper",
+   "plugin": "Whisper",
+   "type": "alternative"
+  },
+  {
+   "evidence": "It goes online only to download its speech model (256 MB) from Hugging Face.",
+   "plugin": "Hugging Face",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Offline speech-to-text plugin that turns your voice into punctuated note text using a local model, on desktop and mobile.",
+ "tags": [
+  "speech-to-text",
+  "transcription",
+  "offline",
+  "whisper",
+  "local-first",
+  "privacy"
+ ],
+ "textHash": "5c602a993605b87d77604c70bd9a188a349b5663"
+}

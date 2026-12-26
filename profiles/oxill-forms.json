@@ -1,0 +1,74 @@
+{
+ "also": [
+  "editing",
+  "properties"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Build forms with typed fields, defaults and validation",
+  "Create notes from answers using placeholders in names, folders and templates",
+  "Edit the current note's properties or insert text at the cursor",
+  "Attach images and files to the vault from form fields",
+  "Import and export form definitions as JSON"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Dataview query fields run JavaScript and are disabled by default; on phones and tablets fields are reordered with arrow buttons instead of dragging.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "templating",
+ "problem": "Creating notes with consistent properties means editing templates or typing frontmatter by hand each time.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "80ff3b4a84e815640fb53cccd20b89614f8a513d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Dataview: query results can supply options and depend on other form answers.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Templater: enable Process templates with Templater.",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Form builder that opens a modal to collect answers and then creates notes, edits note properties, or inserts text at the cursor.",
+ "tags": [
+  "templater",
+  "dataview",
+  "placeholders",
+  "note-creation",
+  "multilingual",
+  "yaml"
+ ],
+ "textHash": "1ca5bfcb3f7db7fdcf53d447803cbbb598b51bb5"
+}

@@ -1,0 +1,88 @@
+{
+ "also": [
+  "research",
+  "pdf"
+ ],
+ "audience": [
+  "researchers",
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Zotero libraries",
+  "Extract PDF text and OCR",
+  "Run local semantic search",
+  "Annotate PDFs with dual-layer highlights",
+  "Connect AI agents via MCP"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Search",
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Licensed CC BY-NC-SA 4.0 (non-commercial use); community store submission pending, install via BRAT or manual release files; desktop only and requires Obsidian >= 1.11.4.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "To unify Zotero libraries, PDF reading, and AI-assisted research memory in one local-first Obsidian workbench without fragile scripts or cloud lock-in.",
+ "primary": "integrations",
+ "problem": "PDF highlights stay trapped inside files, Zotero sync requires fragile scripts, and AI summaries lack verifiable page-coordinate grounding.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "974dda9e619598ce640e0ba764d5a345b3d31a87",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connects directly to zotero.sqlite via read-only online backup snapshots",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "PaperForge integrates paperforge_ocr through a thin adapter",
+   "plugin": "PaperForge-ocr",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Local Ollama embeddings",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "PaddleOCR",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "EasyScholar",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Zotero literature pipeline that syncs PDFs, runs OCR, and enables AI-assisted deep reading inside Obsidian.",
+ "tags": [
+  "zotero",
+  "semantic-search",
+  "mcp",
+  "ai-agents",
+  "local-llm",
+  "local-first"
+ ],
+ "textHash": "335a00315d30d4544f4f3908ac4bb8d7b9b29abd"
+}

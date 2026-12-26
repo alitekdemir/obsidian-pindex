@@ -1,0 +1,105 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync recent activities from Strava or Garmin Connect",
+  "Import FIT files from Garmin, COROS, Wahoo, Polar, Suunto and other devices",
+  "Import Strava bulk export CSV files for historical activities",
+  "Template imported activities with Handlebars.js",
+  "Add customizable front matter properties for Dataview integration"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a data backup or a replacement for the Garmin or Strava apps; it only creates activity notes inside Obsidian.",
+ "extras": "Strava API sync requires a paid Strava subscription (since June 2026); without it use Garmin, FIT files, or a Strava bulk export instead. Secrets are kept in Obsidian's secret storage per device and aren't synced with the vault. The plugin isn't in the community plugin directory yet—install via BRAT.",
+ "intent": "alternative",
+ "intentEvidence": "It started as a fork of Strava Sync by Howard Wilson, and is released under the same MIT license.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "To allow activities to be more easily referenced, tracked and visualized within Obsidian, especially through Dataview integration, rather than staying in the Garmin or Strava apps.",
+ "primary": "integrations",
+ "problem": "Obsidian has no way to bring workout and activity data from Garmin Connect, Strava, or device FIT files into notes, so activities can't be referenced, tracked, or visualized in the vault.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "bc977825c3a27405e1cb8755345fa26db15f0597",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It started as a fork of Strava Sync by Howard Wilson, and is released under the same MIT license.",
+   "plugin": "Strava Sync",
+   "type": "fork"
+  },
+  {
+   "evidence": "especially through integration with existing plugins like Obsidian Dataview",
+   "plugin": "Obsidian Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the ability to use the Charts plugin to visualize historical activity data",
+   "plugin": "Charts",
+   "type": "integrates"
+  },
+  {
+   "evidence": "This example requires that the Contribution Graph plugin first be installed and enabled.",
+   "plugin": "Contribution Graph",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Per-sport icons for use with Iconize",
+   "plugin": "Iconize",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install it with the BRAT plugin",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Strava API application client ID and client secret",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Strava subscription",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Strava account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Garmin Personal API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Garmin Connect account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Imports workouts and activities as notes from Garmin Connect, Strava, FIT files, or Strava bulk export CSV, with Handlebars templates.",
+ "tags": [
+  "fitness",
+  "dataview",
+  "api-key",
+  "oauth",
+  "secret-storage",
+  "zip"
+ ],
+ "textHash": "7119ebeface211d0ddbc52c5578a8fbb2374aa09"
+}

@@ -1,0 +1,77 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Select notes by ticks, path patterns, or property rules",
+  "Build a static site as a zip archive or folder",
+  "Render notes in reading view with search, graph, backlinks, and outline",
+  "Encrypt the site with a password",
+  "Build from saved settings or the command line"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Graph view",
+   "Backlinks",
+   "Outline",
+   "Page preview",
+   "Files",
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "The password is stored in the plugin settings file data.json as typed, so that file should be kept out of shared material. A lost password cannot be recovered. Archives are limited to 4 GB and 65,535 files. Canvases and bases are excluded. The generated site targets Chromium 123+ and Safari 18+.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Sharing a selected set of notes as a browsable, read-only site without a server, while keeping private notes and files out and optionally encrypting the result.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "1a55163158dc07077e9142cad65b19adf9701587",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The same files also work on a web server or on GitHub Pages as they are.",
+   "plugin": "GitHub Pages",
+   "type": "integrates"
+  },
+  {
+   "evidence": "To build from the command line, and for the tests: owpr 0.5.0",
+   "plugin": "owpr",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "owpr",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Builds chosen notes into a read-only static website, as a zip or folder, that opens from a file and can be password-locked.",
+ "tags": [
+  "static-site",
+  "github-pages",
+  "encryption",
+  "password-protection",
+  "offline"
+ ],
+ "textHash": "0031990db6ccada666e11aaeb554e972e49f549a"
+}

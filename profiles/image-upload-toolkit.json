@@ -1,0 +1,76 @@
+{
+ "also": [
+  "export",
+  "publishing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Upload local note images to a configured remote storage service",
+  "Copy Markdown with public image URLs to the clipboard",
+  "Compress and resize images locally before upload",
+  "Convert Mermaid diagrams to images during publish",
+  "Download and re-upload web images to prevent link rot"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an image importer or downloader; it uploads images out of the vault to a remote host and rewrites the Markdown links.",
+ "extras": "Desktop only; mobile is not supported. The manifest description names four providers (Imgur, Aliyun OSS, ImageKit, AWS S3) while the README lists ten. Credentials are stored in the plugin's local data.json; the README states no telemetry is sent.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author was inspired by the Markdown editor MWeb Pro and by existing Obsidian image-upload plugins.",
+ "primary": "integrations",
+ "problem": "Notes with locally embedded images cannot be published to a static site until each image is moved to a public host and its link rewritten by hand.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "de5a50d25562315050c30b2f3ee5efdb0005efc2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin was inspired by the powerful markdown editor MWeb Pro",
+   "plugin": "MWeb Pro",
+   "type": "inspired"
+  },
+  {
+   "evidence": "obsidian-imgur-plugin - Reference implementation for Imgur upload functionality",
+   "plugin": "obsidian-imgur-plugin",
+   "type": "inspired"
+  },
+  {
+   "evidence": "obsidian-image-auto-upload-plugin - Inspiration for additional features",
+   "plugin": "obsidian-image-auto-upload-plugin",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Credentials for the chosen storage service (e.g. Imgur Client ID, S3/OSS/R2 keys, GitHub token)",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Account with the chosen storage provider",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Command that uploads a note's local images to a remote image host and copies Markdown with public image URLs for static-site publishing.",
+ "tags": [
+  "image-hosting",
+  "image-compression",
+  "static-site",
+  "mermaid",
+  "s3",
+  "cloudflare"
+ ],
+ "textHash": "a8e372fba22cca4ebecee041c79e17e74c9056ee"
+}

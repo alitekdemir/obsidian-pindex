@@ -1,0 +1,55 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Route pasted, dropped, and saved attachments of shared-folder notes into a per-folder attachment folder inside the shared tree",
+  "Review and move existing attachments into the shared folder, updating links without Obsidian's per-file prompt",
+  "Merge inner attachments back to the vault default when unsharing a shared folder",
+  "Configure shared folders and per-folder attachment folder names in settings",
+  "Catch attachments written by other tools once a shared note links them"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general shared-vault toolkit; it only routes attachments of notes in shared folders and moves existing ones in.",
+ "extras": "Desktop and mobile; tested on Obsidian 1.5.8 and latest, and under Obsidian's mobile emulation.",
+ "intent": "improve",
+ "intentEvidence": "This plugin wraps that resolver, saveAttachment itself, and the public FileManager.getAvailablePathForAttachment helper that other plugins use",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "attachments",
+ "problem": "When part of a vault is co-located with someone else via iCloud, Syncthing or a shared drive, pasted images land in the private vault-wide attachment folder where the other person can't see them.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "3011c89e8b67dd3a028d82d12695dc3132269366",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "When part of your Obsidian vault is co-located with someone else (iCloud, Syncthing, a shared drive, …)",
+   "plugin": "iCloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "When part of your Obsidian vault is co-located with someone else (iCloud, Syncthing, a shared drive, …)",
+   "plugin": "Syncthing",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Routes attachments of notes in shared folders into an attachment folder inside that shared folder, and moves existing ones in with updated links.",
+ "tags": [
+  "icloud",
+  "syncthing"
+ ],
+ "textHash": "264507bd23e48695adcfdb2827e407bec17a11de"
+}

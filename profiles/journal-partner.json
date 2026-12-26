@@ -1,0 +1,86 @@
+{
+ "also": [
+  "audio",
+  "sidebar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Highlight HH:MM timestamps in Journal sections with customizable colors, scope, and regex",
+  "Capture notes, images, audio, and tasks from a sidebar into today's daily note",
+  "Record audio with real-time speech-to-text transcription via an OpenAI-compatible API",
+  "Browse a bubble timeline with infinite scroll, favorites, random review, and search",
+  "Show year heatmaps and writing statistics over Daily Notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Recommended install via BRAT beta channel; speech-to-text needs an OpenAI-compatible API key or recording falls back to audio-only; ships a separate jp CLI (Node.js 22+) sharing the same parsing logic.",
+ "intent": "improve",
+ "intentEvidence": "基于 Daily Notes：自动写入今天日记的 ## Journal 区段",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Obsidian's Daily Notes offer no timestamp highlighting, quick capture of thoughts, images and audio into today's entry, or year-over-year review of journaling.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "e743d04c65f16a8ff5213a8541b33df5405d9263",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "依赖 Obsidian 内置「Daily Notes」核心插件",
+   "plugin": "Daily Notes",
+   "type": "extends"
+  },
+  {
+   "evidence": "录音转文字使用 OpenAI 兼容的 /audio/transcriptions 接口",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "搭配 iPhone Action Button：在 iOS Shortcuts 里创建一个捷径",
+   "plugin": "iOS Shortcuts",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Daily Notes",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible transcription API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 22+ (for the jp CLI)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Journaling companion that highlights timestamps in Journal sections, captures notes, images and audio from a sidebar, transcribes speech, and shows year heatmaps.",
+ "tags": [
+  "journaling",
+  "daily-notes",
+  "quick-capture",
+  "speech-to-text",
+  "whisper",
+  "voice-memos",
+  "heatmap",
+  "timestamps"
+ ],
+ "textHash": "83cee18b9cbe095ec2c656dbc7c3735466692047"
+}

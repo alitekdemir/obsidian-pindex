@@ -1,0 +1,62 @@
+{
+ "also": [
+  "files",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search the local Everything index from a docked sidebar",
+  "Import a result into a chosen vault folder",
+  "Locate and highlight an existing vault copy in the file explorer",
+  "Open files, folders, or the containing folder",
+  "Copy a file's full path"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a search over vault notes; it queries the Windows Everything file index and can import results into the vault.",
+ "extras": "Windows desktop only (Obsidian 1.5.7+). Import is a one-time copy, not a sync, and handles single files only. An optional embedded webpage mode exists but the result list is recommended. README is bilingual English and Chinese and includes a feedback email.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Files stored outside the vault on Windows are hard to find from Obsidian and must be copied in manually.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "cf19f7a4ce9569884c19589f529085e2298bd701",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It connects to Everything through the local Everything HTTP Server JSON interface.",
+   "plugin": "Everything",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Everything for Windows with HTTP Server enabled",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Sidebar that queries the local Everything file index on Windows and imports or locates results in the vault.",
+ "tags": [
+  "windows",
+  "local-server",
+  "file-explorer",
+  "drag-and-drop"
+ ],
+ "textHash": "d2945769183612c8f43418b79cfe252b35475016"
+}

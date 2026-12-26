@@ -1,0 +1,72 @@
+{
+ "also": [
+  "sidebar",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Navigate File Explorer nodes with Vim-like keys (j/k/h/l/g/G)",
+  "Open files in new tabs, splits, windows, and in the background",
+  "Create, rename, clone, and delete files and folders by key",
+  "Preview files, toggle context menus, and search within folders",
+  "Navigate search toolbar results with the same keys"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Page preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Despite the name, it currently covers only the File Explorer and its search toolbar; other sidebar tool windows are planned but not implemented.",
+ "extras": "Mappings for destructive actions (e.g. delete note/folder) are disabled by default; single-key bindings reflect the en_US QWERTY layout and are subject to change.",
+ "intent": "improve",
+ "intentEvidence": "Obsidian plugin to enable keyboard based workflow(Vim-like) in the native File Explorer.",
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "To fill the gap for users who rely on a keyboard-based workflow, since Obsidian's Vim mode does not cover tool windows like the File Explorer.",
+ "primary": "navigation",
+ "problem": "Obsidian's Vim mode works only in the editor, leaving tool windows like the File Explorer unusable for keyboard-only users.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "1f54b22e51f239ccbdf0198265ee9d1a9ef63240",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "NERDTree - A tree explorer plugin for Vim.",
+   "plugin": "NERDTree",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Neo-tree - Neovim plugin to manage the file system and other tree. like structures.",
+   "plugin": "Neo-tree",
+   "type": "inspired"
+  },
+  {
+   "evidence": "This plugin is indented to be used with the core File Explorer plugin.",
+   "plugin": "File Explorer",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "File Explorer",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Vim-like keyboard navigation for the native File Explorer, enabling mouse-free file browsing, opening, and editing.",
+ "tags": [
+  "file-explorer",
+  "context-menu",
+  "hover-preview",
+  "split-view"
+ ],
+ "textHash": "51f0bcf30998b89980971a53bfdb7c4abae3df62"
+}

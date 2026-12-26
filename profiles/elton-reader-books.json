@@ -1,0 +1,89 @@
+{
+ "also": [
+  "annotation",
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read EPUB, FB2 and PDF books",
+  "Highlight passages with coloured comments",
+  "Sync reading progress as vault files",
+  "Export highlights grouped by chapter",
+  "Ask AI about the current passage"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Works fully offline; optional AI, voice and translation features need API keys; no account, telemetry or ads; MIT license.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "formats",
+ "problem": "Obsidian lacks a built-in way to read EPUB, FB2 and PDF books while keeping highlights, notes and reading progress as vault files.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "47cdc533de4cdd3c64125d2af9f2ccc4fe6b5e99",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "rides whatever you already use to sync (Obsidian Sync, iCloud, Google Drive, Remotely Save…)",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A natural Elton AI voice reads the selection or the book from the current page",
+   "plugin": "Elton AI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Use your own OpenRouter or OpenAI key, the Elton AI proxy, or a local Ollama / LM Studio",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Translate a selection | Google Translate (translate.googleapis.com)",
+   "plugin": "Google Translate",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Reading progress in the book note's properties, so Bases can chart and sort it.",
+   "plugin": "Bases",
+   "type": "extends"
+  },
+  {
+   "evidence": "BRAT → Add beta plugin → swayinfo/elton-reader",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Elton AI, OpenRouter or OpenAI key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "E-book reader that opens EPUB, FB2 and PDF books inside Obsidian with highlights, notes and vault-synced reading progress.",
+ "tags": [
+  "highlights",
+  "reading",
+  "reading-progress",
+  "local-llm",
+  "e-ink",
+  "offline"
+ ],
+ "textHash": "b665fab511499f3668d4301fd7255102820ea022"
+}

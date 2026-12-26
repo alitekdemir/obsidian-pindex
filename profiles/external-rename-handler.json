@@ -1,0 +1,68 @@
+{
+ "also": [
+  "folders"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Detect external renames by inode",
+  "Track moved files and folders",
+  "Recognize offline renames on startup",
+  "Report renames instead of delete and create"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; documentation is a demo vault available online, by command, or as a zip download, and detection requires a preserved inode.",
+ "intent": "alternative",
+ "intentEvidence": "Same goal, different detection: pairs by inode; catches renames made while Obsidian was closed",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Obsidian sees a file renamed outside the app as a delete followed by a create, closing its open tab and losing its identity.",
+ "profiledAt": "2026-12-10",
+ "provider": "Meta",
+ "readmeHash": "2dea603ae53a013a88541f6681eccae5bd8d8180",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Links to the old name are rewritten by Advanced Rename and Delete Handler, which this plugin offers to install.",
+   "plugin": "Advanced Rename and Delete Handler",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Same goal, different detection: pairs by inode; catches renames made while Obsidian was closed",
+   "plugin": "Link Keeper",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal, different detection: pairs by inode; finds offline renames by itself; covers notes too",
+   "plugin": "Resource Link Refactor",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Advanced Rename and Delete Handler",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "External rename handler that detects files renamed or moved outside Obsidian by inode and reports them as renames.",
+ "tags": [
+  "rename",
+  "file-explorer",
+  "folder-structure"
+ ],
+ "textHash": "78ed6617ec8798bc22bcf50bbe76c8e0959b34c9"
+}

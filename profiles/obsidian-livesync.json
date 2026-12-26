@@ -1,0 +1,83 @@
+{
+ "also": [],
+ "audience": [
+  "developers",
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Synchronise vaults to CouchDB servers",
+  "Synchronise vaults to object storage",
+  "Synchronise peer-to-peer via WebRTC",
+  "Merge simple conflicts automatically",
+  "Synchronise settings, snippets, themes and plug-ins"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Warns not to run alongside Obsidian Sync or iCloud, to back up before installing, and points to external documentation for setup and troubleshooting; community hosting listings are not endorsed.",
+ "intent": "alternative",
+ "intentEvidence": "This plug-in is not compatible with the official \"Obsidian Sync\" and cannot synchronise with it.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in self-hosted sync option, so users cannot keep vaults synchronized across devices on servers they control.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "5dc3099d975d8ed56e52f6dc188bdb0be245dd31",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Do not enable this plug-in alongside another synchronisation solution (including iCloud and Obsidian Sync).",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Do not enable this plug-in alongside another synchronisation solution (including iCloud and Obsidian Sync).",
+   "plugin": "iCloud",
+   "type": "alternative"
+  },
+  {
+   "evidence": "It leverages robust server solutions such as CouchDB or object storage systems",
+   "plugin": "CouchDB",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "CouchDB",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Object Storage (S3, R2, or MinIO)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "WebRTC signalling relay",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Self-hosted sync plugin that synchronizes vaults via CouchDB, object storage, or WebRTC peer-to-peer with end-to-end encryption.",
+ "tags": [
+  "couchdb",
+  "s3",
+  "end-to-end-encryption",
+  "self-hosted",
+  "two-way-sync",
+  "privacy"
+ ],
+ "textHash": "d43bdf71bb923500fc939501451ba626846f6fa3"
+}

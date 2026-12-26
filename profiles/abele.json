@@ -1,0 +1,117 @@
+{
+ "also": [
+  "tasks",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Manage tasks, logs and journals as linked notes",
+  "Track finances and time entries",
+  "Run AI agents with scoped vault access",
+  "Run JavaScript scripts and automations",
+  "Build charts, galleries and templates"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is inside the plugin (Open documentation command); development is largely agent-driven; sync requires a self-hosted server; keys and tokens are stored in Obsidian's keychain.",
+ "intent": "alternative",
+ "intentEvidence": "The time tracker is my replacement for Toggl",
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted to consolidate all the functionality they need into a single plugin, independent of other plugins.",
+ "primary": "utilities",
+ "problem": "Obsidian users had to stitch together separate plugins and outside apps for tasks, journals, finance, time tracking and templates, with no shared linking between them.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "1b41c1bb84c6938805a05a46c4acbd9e70921336",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "I used to use Templater, which is powerful, but I didn't find it convenient",
+   "plugin": "Templater",
+   "type": "alternative"
+  },
+  {
+   "evidence": "The time tracker is my replacement for Toggl",
+   "plugin": "Toggl",
+   "type": "replaces"
+  },
+  {
+   "evidence": "I used to use Firefly III, but I missed the linking Obsidian gives you",
+   "plugin": "Firefly III",
+   "type": "replaces"
+  },
+  {
+   "evidence": "This Obsidian Bases view can plot financial records, time entries or other measurements",
+   "plugin": "Obsidian Bases",
+   "type": "extends"
+  },
+  {
+   "evidence": "the tools of any MCP server reachable over HTTP",
+   "plugin": "MCP",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GitHub issues, pull requests with their diffs, discussions, comparisons and files opened from links in notes",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google, iCloud or Outlook by their secret calendar link, or any CalDAV account",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI model provider key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub token",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "CalDAV or calendar account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "self-hosted abele-sync server",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Brave Search key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "All-in-one productivity plugin that turns tasks, transactions, time entries and logs into linked notes, with journals, charts, AI agents and scripts.",
+ "tags": [
+  "ai-agents",
+  "dataview",
+  "templater",
+  "journaling",
+  "time-tracking",
+  "daily-notes",
+  "javascript",
+  "mcp"
+ ],
+ "textHash": "4d94734a947bb43df1a20abeb8ddfb42972ee54d"
+}

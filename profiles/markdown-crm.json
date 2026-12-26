@@ -1,0 +1,94 @@
+{
+ "also": [
+  "files",
+  "tables"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Define custom classes via YAML configuration with rich property types, validation, and inheritance",
+  "Manage CRM records (contacts, organizations, places, projects, activities) in plain markdown files",
+  "Import JSON datasets as data tables with create-on-demand and merge into records",
+  "File records automatically into folders under their parents with sorting and parent materialization",
+  "Render timelines, maps, charts, and dynamic tables with a smart multi-field search modal"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; the three network features (Ollama AI, DuckDuckGo web search, Thunderbird email bridge) are opt-in and user-configured; full documentation lives in the Markdown CRM docs site.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "Obsidian has no built-in CRM: contacts, organizations, places, projects, and activities end up as scattered notes with no structure, relationships, or automatic filing.",
+ "profiledAt": "2026-12-19",
+ "provider": "PrimeIntellect",
+ "readmeHash": "f6fbf1f067f00f9343022d9595455e0602cee3eb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Built on the Markdown CRM library.",
+   "plugin": "Markdown CRM library",
+   "type": "extends"
+  },
+  {
+   "evidence": "AI assistance (Ollama) — calls the Ollama API at the URL you configure",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the AI chat view can query DuckDuckGo when you ask it to search",
+   "plugin": "DuckDuckGo",
+   "type": "integrates"
+  },
+  {
+   "evidence": "an optional local HTTP server (localhost only) that the bundled Thunderbird extension calls to send emails",
+   "plugin": "Thunderbird",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "DuckDuckGo",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Thunderbird",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Offline-first CRM plugin: YAML-configured classes, records, timelines, maps, data tables, and automatic folder-note filing in plain markdown.",
+ "tags": [
+  "yaml",
+  "contacts",
+  "folder-notes",
+  "offline",
+  "timeline",
+  "maps"
+ ],
+ "textHash": "9ec7626759295de10fbef328eecee632bdcf7d5a"
+}

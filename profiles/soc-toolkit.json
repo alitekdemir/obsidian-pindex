@@ -1,0 +1,73 @@
+{
+ "also": [
+  "formatting"
+ ],
+ "audience": [
+  "soc-analysts",
+  "cybersecurity-professionals"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Check IP, domain and URL reputations with VirusTotal and AbuseIPDB",
+  "Defang or refang IPs, domains and URLs in a note or selection",
+  "Cache reputation results locally to minimise API calls",
+  "Skip private, reserved and user-listed domains in lookups",
+  "Trigger checks via command palette, hotkeys, or right-click menu"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Free VirusTotal and AbuseIPDB APIs are for non-commercial use; commercial use may need licensed keys. Requires Obsidian 1.11.4 or later. Roadmap items (URLhaus provider, file hash analysis) are not yet implemented.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Investigation notes fill up with IOCs, and copying each one into VirusTotal and AbuseIPDB then pasting the verdict back gets old fast.",
+ "primary": "integrations",
+ "problem": "Manually copying IOCs from investigation notes into VirusTotal and AbuseIPDB and pasting the verdicts back is tedious.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "b0d3fa5c477bc3cb6034a5a29167c57c8fa11773",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Checks IPs with VirusTotal and AbuseIPDB, and domains and URLs with VirusTotal.",
+   "plugin": "VirusTotal",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Get a VirusTotal API key and an AbuseIPDB API key.",
+   "plugin": "AbuseIPDB",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "VirusTotal API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AbuseIPDB API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Toolkit for SOC analysts that checks IP, domain and URL reputations with VirusTotal and AbuseIPDB and defangs or refangs IOCs in notes.",
+ "tags": [
+  "api-key",
+  "secret-storage",
+  "privacy",
+  "command-palette",
+  "context-menu",
+  "text-selection"
+ ],
+ "textHash": "be4e35446336d193f6d33f00b410e6d99437faae"
+}

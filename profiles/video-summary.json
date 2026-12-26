@@ -1,0 +1,128 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Summarize video links, local recordings and pasted transcripts into notes",
+  "Transcribe videos without captions via speech-to-text in a self-hosted Docker backend",
+  "Play the video beside its transcript with click-to-seek",
+  "Generate flashcards and questions with a local review schedule",
+  "Search transcripts and evidence across videos and build claim matrices"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; needs Obsidian 1.11.4+. Plugin and backend are free, but the summary model provider bills per token and SiliconFlow requires a small one-time top-up despite its free model. Command IDs changed in 2.6.0, so hotkeys set on a manually installed 2.4.1 need setting again.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "video",
+ "problem": "Obsidian has no built-in way to turn watched videos into structured notes, so summaries, transcripts and key points must be captured by hand while watching.",
+ "profiledAt": "2026-12-19",
+ "provider": "PrimeIntellect",
+ "readmeHash": "93c0a57e929cf9ae56982dff2d49331e1b42a8b5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "skills/video-summary/ contains instructions for using this plugin from an agent.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Copy the whole folder into ~/.claude/skills/ for Claude Code or ~/.codex/skills/ for Codex.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "agy (Antigravity) also watches the picture at 720p, and the note is written from both",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  },
+  {
+   "evidence": "add the Speech-to-text key below the model: a SiliconFlow key (China site)",
+   "plugin": "SiliconFlow",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Backend hosting | n8n with yt-dlp and ffmpeg in Docker on your own computer, started by the script",
+   "plugin": "n8n",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The generated .base library views need Obsidian 1.9.10 with the Bases core plugin.",
+   "plugin": "Bases",
+   "type": "extends"
+  },
+  {
+   "evidence": "pick Ollama or LM Studio and choose or type a model you have downloaded under Model",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "pick Ollama or LM Studio and choose or type a model you have downloaded under Model",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "summary model API key (provider of choice)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Docker Desktop or OrbStack",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "SiliconFlow speech-to-text key",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Bases core plugin",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Video Summary Capture browser extension (Chromium)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Bilibili account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Antigravity (agy)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Video-to-note converter that turns video links, local recordings and transcripts into notes with a summary, timestamped transcript and key points.",
+ "tags": [
+  "youtube",
+  "bilibili",
+  "tiktok",
+  "xiaohongshu",
+  "docker",
+  "speech-to-text",
+  "summarization"
+ ],
+ "textHash": "d40e27cee49d43e45f78f6a1789c32f85f330126"
+}

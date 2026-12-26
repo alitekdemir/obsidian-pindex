@@ -1,0 +1,65 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import Wave AI recordings as Markdown notes",
+  "Mirror Wave folders and sub-folders as vault folders",
+  "Include summaries, action items and folded transcripts",
+  "Sync new recordings on a schedule, on focus or on demand",
+  "Rebuild notes to apply changed content options"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an AI writing assistant inside Obsidian; it imports recordings made in the separate Wave AI app.",
+ "extras": "Sync is one-way only: the plugin reads from Wave with a read-only token and sends nothing from the vault back. Notes edited, moved or deleted in Obsidian are left alone. Support contact is support@wave.co.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Recordings, transcripts and action items stay inside Wave AI, so they cannot be searched, linked or filed alongside the rest of a vault's notes.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "4f4f35abdc13beafd90c981345bf3bc0442dfa4e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Action items as a task list (with 📅 due dates the Tasks plugin understands)",
+   "plugin": "Tasks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Wave AI",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Wave AI API token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Syncs Wave AI recordings into the vault as Markdown notes with summaries, action items, transcripts and mirrored folders.",
+ "tags": [
+  "action-items",
+  "meeting-notes",
+  "transcription",
+  "tasks-plugin",
+  "one-way-sync",
+  "voice-memos"
+ ],
+ "textHash": "4010d9439382bb6fcf58ecd10397b214e06c42f8"
+}

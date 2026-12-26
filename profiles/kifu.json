@@ -1,0 +1,92 @@
+{
+ "also": [
+  "bases",
+  "import"
+ ],
+ "audience": [
+  "go-players"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Draw print-style Go boards in notes as SGF",
+  "Edit positions with stones, marks, labels, arrows, highlights and territory",
+  "Build interactive problems with saved lines and verdicts",
+  "Import games and problems from OGS, goproblems.com, Sensei's Library and Josekipedia",
+  "Show notes as playable boards in a custom Base view"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Needs Obsidian 1.13 or later; non-English UI languages are AI translations and may have mistakes; the What's new window loads animations from the plugin's GitHub page unless turned off.",
+ "intent": "improve",
+ "intentEvidence": "A base can show its notes as Kifu boards: choose it in the base's view menu",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "drawing",
+ "problem": "Obsidian has no way to show Go boards, so players cannot keep games, problems, or print-style diagrams in their notes.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "06b9bc55e54f38713e55c68029dc03d5dda403f7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Run Kifu: Import a game or puzzle from online-go.com",
+   "plugin": "OGS",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Run Kifu: Import a problem from goproblems.com",
+   "plugin": "goproblems.com",
+   "type": "integrates"
+  },
+  {
+   "evidence": "run Kifu: Import a joseki from Josekipedia",
+   "plugin": "Josekipedia",
+   "type": "integrates"
+  },
+  {
+   "evidence": "run Kifu: Import a diagram from Sensei's Library",
+   "plugin": "Sensei's Library",
+   "type": "integrates"
+  },
+  {
+   "evidence": "(or in Notebook Navigator) and choose New SGF (under New base)",
+   "plugin": "Notebook Navigator",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Bruno Bouzy's dilations and erosions, as GNU Go uses them",
+   "plugin": "GNU Go",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "goproblems.com API token",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Notebook Navigator",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Go (baduk, weiqi) board plugin that draws print-style diagrams in notes: positions, numbered figures, interactive problems, and SGF files.",
+ "tags": [
+  "diagrams",
+  "svg"
+ ],
+ "textHash": "61f9dc8065f4458e5548dc360246e7cd43ad757e"
+}

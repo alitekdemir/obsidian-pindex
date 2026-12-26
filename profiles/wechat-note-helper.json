@@ -1,0 +1,80 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "sync WeChat content to Obsidian",
+  "convert articles and documents to Markdown",
+  "download images and attachments to the vault",
+  "apply templates and front matter to synced notes",
+  "run manual, startup, or timed syncs"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general vault sync tool; it only imports notes from a WeChat service account.",
+ "extras": "Offers a free quota plus paid VIP tiers; began as an Omnivore fork; shows static promotion QR codes in settings and marks files to block Templater execution.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian lacks a native way to collect and import articles, media, and files shared through WeChat into the vault.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "9e60b8e5e27a5e1e73aa43afd65c733f1ab30764",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "笔记同步助手 (Note Sync Helper)",
+   "type": "integrates"
+  },
+  {
+   "evidence": "this plugin began as an Omnivore fork",
+   "plugin": "Omnivore",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "WeChat",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Note Sync Helper service account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Note Sync Helper API key",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Note Sync Helper VIP tiers",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "WeChat-to-Obsidian sync client that pulls articles, media, and files forwarded to a WeChat service account into the vault.",
+ "tags": [
+  "api-key",
+  "templates",
+  "web-clipper",
+  "xiaohongshu",
+  "bilibili",
+  "twitter"
+ ],
+ "textHash": "f1eccee4a08f3fc656dbc267692e124abad5ada5"
+}

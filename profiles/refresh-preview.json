@@ -1,0 +1,68 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Re-render any view in place via a refresh button or commands for the active, visible, or all open views",
+  "Preserve scroll position across refreshes",
+  "Auto-refresh views on a timer or on file change, with per-note opt-out or opt-in property",
+  "Pause or resume auto refresh by command or status-bar click",
+  "Show and copy a view's type for include and exclude lists"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Formerly Refresh Preview; the old id refresh-preview is kept internally so settings and hotkeys stay the same. Documentation is an interactive demo vault, browsable online or via the Open demo vault command.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian renders a view once when it opens, so stale content such as Dataview queries or embedded notes only updates by closing and reopening the tab, losing your place.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "a515121119bcdea3fff2bdf392979e73db8a71de",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Broader refresh scope: whole views, regardless of content provider",
+   "plugin": "Dataview Toggle",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Re-renders views from what Obsidian already knows; does not poll the disk for missed outside changes",
+   "plugin": "Reload Current File",
+   "type": "alternative"
+  },
+  {
+   "evidence": "install the latest beta with BRAT, by clicking Install via BRAT",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "View refresher that re-renders any view in place without reopening it, preserving scroll position, with manual, automatic, and pauseable refresh.",
+ "tags": [
+  "dataview",
+  "embeds",
+  "timer",
+  "scrolling"
+ ],
+ "textHash": "ebf5ab0dd10f9680353688f0405a002a20f644b2"
+}

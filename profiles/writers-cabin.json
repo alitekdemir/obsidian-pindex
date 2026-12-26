@@ -1,0 +1,117 @@
+{
+ "also": [
+  "integrations",
+  "writing"
+ ],
+ "audience": [
+  "academics",
+  "students"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Import Zotero papers into literature notes",
+  "Sync Zotero highlights as page-numbered quotes",
+  "Promote checked candidates into permanent notes",
+  "Generate synthesis notes per topic",
+  "Time and log writing sessions in project metalogs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (macOS, Windows, Linux); no mobile support. Free and open source under GPL-3.0, no account or payment. Renamed from Second Reader; on first start imports settings from Second Reader and the Zotero Integration plugin. Talks to Zotero locally and downloads pdfannots2json from GitHub with a SHA-256 checksum check; otherwise makes no network connections and collects no usage data.",
+ "intent": "alternative",
+ "intentEvidence": "Writer's Cabin is the new name of the Second Reader plugin",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "research",
+ "problem": "Obsidian provides no built-in path from Zotero reading to permanent notes and a writing log, so the reading-to-writing loop must be assembled from separate tools.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "233627ebe78f1475a36f6995951deac1ece7cddc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Import a paper from Zotero into a structured literature note",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin talks to Zotero's Better BibTeX plugin",
+   "plugin": "Better BibTeX",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Writer's Cabin is the new name of the Second Reader plugin",
+   "plugin": "Second Reader",
+   "type": "replaces"
+  },
+  {
+   "evidence": "copies the import formats and other settings from the community Zotero Integration plugin",
+   "plugin": "Zotero Integration plugin (obsidian-zotero-desktop-connector)",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Highlight sync and PDF import use pdfannots2json, a program by mgmeyers",
+   "plugin": "pdfannots2json",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It also runs Tesseract, if you've installed it",
+   "plugin": "Tesseract",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A template that uses Templater is run through Templater",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero 7",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Better BibTeX",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "pdfannots2json (PDF Utility)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Tesseract",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Zotero reading-to-writing plugin: imports papers into literature notes, syncs highlights as quotes, promotes candidates to permanent notes, logs sessions.",
+ "tags": [
+  "zotero",
+  "literature-notes",
+  "highlights",
+  "academic-writing",
+  "citations",
+  "time-tracking",
+  "pdf-annotation"
+ ],
+ "textHash": "6454d59200ec1f448b9e3882824f3a1bc2307e1d"
+}

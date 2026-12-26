@@ -1,0 +1,80 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes and attachments both ways via WebDAV or S3",
+  "Sync manually or automatically on desktop, Android and iOS",
+  "Pause sync on conflicting edits so you can choose which version to keep",
+  "Store files in content-addressed packs, reusing unchanged blocks when an attachment changes",
+  "Overwrite the remote file with the current file from the command palette"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": "The remote directory is a private sync store, not a folder of Markdown files you can edit directly.",
+ "extras": "Free and requires no account with the plugin developer; sends no analytics or telemetry. No end-to-end encryption — use HTTPS, since HTTP exposes credentials and content in transit. Back up the vault first: deleting a synced file also deletes unchanged copies on other devices and the plugin keeps no recovery copies. Skips hidden paths, the Obsidian configuration directory and files larger than 16 MiB. Mobile support has been tested in isolated simulations only; S3 signature headers, WebDAV method forwarding, redirects, TLS, memory use, key storage, file permissions and background behavior still need testing on physical devices.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian gives users with their own WebDAV server or S3 bucket no built-in way to sync notes and attachments both ways across devices.",
+ "profiledAt": "2026-12-19",
+ "provider": "PrimeIntellect",
+ "readmeHash": "8be25b7da37778f744276e15e4826790a2fc78ae",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "syncs notes and attachments both ways through your own WebDAV server or S3-compatible storage",
+   "plugin": "WebDAV",
+   "type": "integrates"
+  },
+  {
+   "evidence": "You need access to a WebDAV server or S3 bucket.",
+   "plugin": "S3",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "WebDAV server or S3-compatible storage",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "S3 Access Key ID and Secret Access Key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "WebDAV username and password",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "storage provider charges for storage, requests or data transfer",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Two-way sync of notes and attachments through your own WebDAV server or S3-compatible storage, manual or automatic on desktop, Android and iOS.",
+ "tags": [
+  "webdav",
+  "s3",
+  "two-way-sync",
+  "conflict-resolution",
+  "android",
+  "ios"
+ ],
+ "textHash": "015400ab44378ca07f09bdd2d28ccfa92e6fd84b"
+}

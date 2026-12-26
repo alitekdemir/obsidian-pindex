@@ -1,0 +1,93 @@
+{
+ "also": [
+  "annotation",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Highlight, underline, and comment on PDF text",
+  "Explain, translate, and annotate selections with AI",
+  "Pin sticky notes and draw stylus ink on PDF pages",
+  "Capture screenshots and extract text with local OCR or a vision model",
+  "Export all annotations to an Obsidian note"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Bilingual English/Chinese docs; MIT-licensed; no telemetry, with API keys kept in Obsidian's system keychain (SecretStorage) by default; local OCR and cross-device annotation sync are opt-in, and sync copies piggyback on the user's existing sync tool.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "Obsidian has no built-in way to highlight, underline, or comment on PDFs — especially CJK text — or to export those annotations as notes.",
+ "profiledAt": "2026-12-20",
+ "provider": "Decart",
+ "readmeHash": "aa0ae94ae72c79cb8eb0a8998edbae5f08c4f1df",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Choose your AI provider (DeepSeek, OpenAI, or Custom)",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supports any OpenAI-compatible API (DeepSeek, OpenAI, etc.)",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "travels with whatever sync you already use (Remotely Save, iCloud, …)",
+   "plugin": "Remotely Save",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the built-in dictionary sources (Youdao Dictionary / dictionaryapi.dev, which receive only the word being looked up)",
+   "plugin": "Youdao Dictionary",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ruler (pen bar → ruler icon, Apple Notes style)",
+   "plugin": "Apple Notes",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Local OCR (tesseract.js, Apache-2.0, see THIRD-PARTY-NOTICES.md) runs entirely on your machine",
+   "plugin": "tesseract.js",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "API key for an OpenAI-compatible endpoint (DeepSeek, OpenAI, Zhipu, Moonshot, or custom)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "An existing vault sync tool (e.g. Remotely Save, iCloud) for the optional cross-device annotation sync",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "PDF reader and annotator with WYSIWYG highlights, underlines, comments, sticky notes, stylus ink, OCR, and AI explain/translate/annotate features.",
+ "tags": [
+  "pdf-annotation",
+  "highlights",
+  "annotations",
+  "cjk",
+  "translation",
+  "openai-compatible",
+  "handwriting",
+  "tesseract"
+ ],
+ "textHash": "e12e018ecc20ede23473b488264802065f01175f"
+}

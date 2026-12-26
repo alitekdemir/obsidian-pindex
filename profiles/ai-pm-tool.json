@@ -1,0 +1,98 @@
+{
+ "also": [
+  "ai",
+  "integrations"
+ ],
+ "audience": [
+  "product-managers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Show a live project overview from requirement-note frontmatter",
+  "Sync, compare, and commit SVN snapshots via the svn CLI",
+  "Track milestone progress and edit requirement fields",
+  "Draft, send, and archive milestone emails via LLM and SMTP",
+  "Generate requirement notes from free-text descriptions with LLM and Templater"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only (no mobile). Runs the system svn CLI via child_process.execFile with input validation, never bundled or downloaded; no telemetry; LLM output is analysis only and nothing is written back without human confirmation.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": "To offload PM busywork to an LLM, with nothing written back until a human confirms.",
+ "primary": "project-management",
+ "problem": "Obsidian has no built-in way to view requirement and project status across notes, version them in SVN, or notify stakeholders at milestones.",
+ "profiledAt": "2026-12-23",
+ "provider": "Decart",
+ "readmeHash": "77e084808c77cfabb3c3a59cd38f24eaa9034cfd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "calls the Templater plugin's API (only if you have it installed & enabled)",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "calls the system svn command-line client via Node child_process.execFile",
+   "plugin": "SVN",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Configure SMTP in Settings to actually send",
+   "plugin": "SMTP",
+   "type": "integrates"
+  },
+  {
+   "evidence": "add an OpenAI-compatible provider (base URL, model, API key — stored in the system keychain via Obsidian SecretStorage)",
+   "plugin": "OpenAI-compatible providers",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "svn command-line client",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible provider API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "SMTP account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Project-management workspace that turns requirement notes into a live overview, syncs SVN snapshots, and drafts milestone emails with an LLM.",
+ "tags": [
+  "llm",
+  "openai-compatible",
+  "email",
+  "milestones",
+  "templater",
+  "secret-storage",
+  "conflict-resolution",
+  "yaml"
+ ],
+ "textHash": "143da5fc88237f780ff8fcb1e9b46e6008decf41"
+}

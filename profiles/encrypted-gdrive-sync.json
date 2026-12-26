@@ -1,0 +1,67 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Encrypt files with AES-256-GCM before upload",
+  "Sync changes, deletions and renames both ways with Google Drive",
+  "Encrypt file and folder names optionally",
+  "Back up the encryption key to Drive under a password",
+  "Run periodic auto-sync in the background"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, requires Obsidian 1.13.0 or later; the encryption password cannot be recovered; turning on name encryption needs a new empty Drive folder and blocks older plugin versions from syncing it.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Syncing a vault to cloud storage leaves note contents readable by the storage provider unless files are encrypted before they leave the device.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "be58e91ca5763c9dd580fa8559d6a30387c410cc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync your Obsidian vault with Google Drive using AES-256-GCM encryption",
+   "plugin": "Google Drive",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google Cloud OAuth client (client ID and secret)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Two-way sync plugin that encrypts vault files with AES-256-GCM before uploading them to Google Drive.",
+ "tags": [
+  "google-drive",
+  "encryption",
+  "end-to-end-encryption",
+  "two-way-sync",
+  "oauth",
+  "conflict-resolution"
+ ],
+ "textHash": "5e4b90261e0102c634f2525f7e205dd2b1938626"
+}

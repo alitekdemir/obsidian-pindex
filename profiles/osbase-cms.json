@@ -1,0 +1,86 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Write pages and posts as notes",
+  "Schedule posts and restrict them to members",
+  "Preview the live page beside the note",
+  "Theme the site with presets, colours and fonts",
+  "Check content readiness and keep old links working"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Unofficial plugin, not affiliated with Obsidian or Supabase; needs Obsidian 1.13.2 or newer; the free Supabase plan is enough; full documentation lives on the project's own website; the preview downloads a web app from GitHub releases and runs a local server on computers; BRAT install mentioned for prereleases.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Publishing vault notes as a website usually needs a rebuild and republish step, so edits, drafts and scheduled posts only reach readers after a manual export.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "272c8dd48647537cf0a5d7cf164c616e1459a71c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The SupaBase Jump plugin syncs them to your own Supabase project",
+   "plugin": "SupaBase Jump",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Bases CMS shows the dashboard as cards and lets you publish many notes at once.",
+   "plugin": "Bases CMS",
+   "type": "integrates"
+  },
+  {
+   "evidence": "You need Folder notes for posts with several pages.",
+   "plugin": "Folder notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Pretty Properties shows a note's cover, banner and icon at the top of the note.",
+   "plugin": "Pretty Properties",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Front Matter Title shows each note's title instead of its file name.",
+   "plugin": "Front Matter Title",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "SupaBase Jump",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Supabase account and project",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Turns an Obsidian vault into a website editor, syncing pages, posts and menus to a Supabase project so a live site updates without republishing.",
+ "tags": [
+  "supabase",
+  "static-site",
+  "blog",
+  "cloudflare",
+  "github"
+ ],
+ "textHash": "4c5e4442252913eb883c7f84c2c821ff1d82c8be"
+}

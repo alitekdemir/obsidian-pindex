@@ -1,0 +1,77 @@
+{
+ "also": [
+  "backup",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes, plugins, themes, CSS snippets and settings to Google Drive across Windows, macOS, Linux, iOS and Android",
+  "Encrypt files locally with AES-256-GCM before upload",
+  "Commit and push the vault to a Git remote automatically on desktop",
+  "Pair mobile devices via a copied setup bundle or QR code",
+  "Keep both copies on conflicts and move deletions to Google Drive's 30-day Trash"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Open source (MIT) with zero telemetry; includes a standalone offline decryptor script for E2EE backups; Git backup is desktop-only because mobile OSes cannot run git; Google OAuth tokens expire every 7 days unless the consent screen is published to production.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian users who want their entire setup—notes plus plugins, themes and settings—kept in sync across desktop and mobile through their own cloud storage, with encryption and versioned backup, have no built-in way to do it.",
+ "profiledAt": "2026-12-22",
+ "provider": "Decart",
+ "readmeHash": "9940a2164def5884dbfae5fa02d0de97222c39bd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Direct sync to your own Google Drive via atomic multipart/related uploads—no third-party sync servers.",
+   "plugin": "Google Drive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Automatically maintains a safe .gitignore (excluding OAuth tokens and E2EE passwords), commits, and pushes to your Git remote.",
+   "plugin": "Git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Drive OAuth client ID and secret (self-created in Google Cloud Console)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Git CLI (desktop only)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sync and backup plugin that syncs notes, plugins, themes and settings to your own Google Drive with optional AES-256-GCM encryption and desktop Git backup.",
+ "tags": [
+  "google-drive",
+  "end-to-end-encryption",
+  "oauth",
+  "github",
+  "gitlab"
+ ],
+ "textHash": "af258a1ca132b2312d1197c98077c4ecd5230178"
+}

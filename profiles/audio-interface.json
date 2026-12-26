@@ -1,0 +1,82 @@
+{
+ "also": [
+  "export",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read notes aloud with system voices, with pause/resume and stop",
+  "Export notes or selections as WAV with downloadable Piper voices",
+  "Transcribe audio files into notes with the audio embedded",
+  "Dictate text live into the note at the cursor",
+  "Turn notes into spoken-word files via Apple Shortcut on mobile"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an audio-hardware or sound-device interface; it reads notes aloud and turns them into audio files.",
+ "extras": "Apple Shortcut setup, limits and troubleshooting live in linked docs rather than this README; transcription and dictation depend on the separate audio-ui companion program on Apple Silicon.",
+ "intent": "improve",
+ "intentEvidence": "The plugin adds commands to Obsidian's command line interface",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian offers no way to read notes aloud or turn them into audio files without cloud services, accounts, or external Python tools.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "8b806f0667e959b976b283d0c9eae699dc3c4ea9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The companion program is audio-ui — speech recognition (Parakeet) running locally on Apple Silicon.",
+   "plugin": "audio-ui",
+   "type": "integrates"
+  },
+  {
+   "evidence": "on iOS/iPadOS, an Apple Shortcut transcribes audio files and turns text into a spoken-word file",
+   "plugin": "Apple Shortcut",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Synthesis worker (Piper pipeline, eSpeak-NG phonemizer as WASM, English + German dictionaries)",
+   "plugin": "Piper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "They run as obsidian <command> or through obsidian-shell run, work against the running desktop app",
+   "plugin": "obsidian-shell",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "audio-ui",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Apple Shortcut",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Text-to-speech interface that reads notes aloud with system voices, exports them as WAV with downloadable Piper voices, and transcribes audio locally — no cloud or account.",
+ "tags": [
+  "text-to-speech",
+  "speech-to-text",
+  "transcription",
+  "apple-shortcuts",
+  "ios"
+ ],
+ "textHash": "84039f764954b11a2fc8213271f2d2bfcc343ef6"
+}

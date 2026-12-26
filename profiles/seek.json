@@ -1,0 +1,67 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search vault notes with hybrid semantic and keyword retrieval",
+  "Index and embed the vault locally inside Obsidian",
+  "Filter results inline with autosuggestions",
+  "Sync the search index across devices for mobile support",
+  "Log diagnostics locally inside the vault"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Embedding model weights (Jina AI jina-embeddings-v5-text-nano-retrieval, int4 build) are CC BY-NC 4.0, non-commercial use only, and not covered by the plugin's MIT license; the user guide and relevance evaluation are linked outside this README.",
+ "intent": "improve",
+ "intentEvidence": "It combines dense semantic embeddings with lexical (keyword) search to find exactly what you're looking for",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Plain keyword search struggles to find buried information in large and complex Obsidian vaults.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ad38dc96c31ac15223d327157f4a6f2fc3709c29",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "transformers.js (Apache-2.0) — on-device model inference.",
+   "plugin": "transformers.js",
+   "type": "integrates"
+  },
+  {
+   "evidence": "jina-embeddings-v5-text-nano-retrieval by Jina AI (CC BY-NC 4.0) — the embedding model.",
+   "plugin": "jina-embeddings-v5-text-nano-retrieval",
+   "type": "integrates"
+  },
+  {
+   "evidence": "MiniSearch (MIT) — lexical (BM25) search.",
+   "plugin": "MiniSearch",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Hybrid semantic and keyword search for Obsidian vaults that runs fully locally, fusing a local embedding model with BM25 lexical ranking.",
+ "tags": [
+  "semantic-search",
+  "embeddings",
+  "offline",
+  "privacy",
+  "multilingual",
+  "mobile",
+  "hugging-face"
+ ],
+ "textHash": "fa9baa6dc8d85b2ee8984abb6d92ff9ebd96711f"
+}

@@ -1,0 +1,85 @@
+{
+ "also": [
+  "annotation",
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Write and erase stylus ink on fixed-size notebook pages",
+  "Snap drawn strokes into shapes and select ink with a lasso",
+  "Import PDFs and write over their pages",
+  "Recognize handwriting on the device for search and links",
+  "Record audio while writing and export pages as PDF"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Audio recorder",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Markdown note formatter; it adds stylus handwriting notebooks and single pages stored as files in the vault.",
+ "extras": "Free with no subscription; handwriting, OCR, speech and translation models are downloaded once on first use and run on the device. Optional AI features send page images or audio only to the service you configure. The README warns not to run InkedMark in the same vault.",
+ "intent": "alternative",
+ "intentEvidence": "The purpose of this plugin is to be a complete alternative to those note-taking apps.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author was tired of paid note-taking apps such as Goodnotes and Notability, of Apple Notes' performance, and of notes held in a company's cloud, and wanted a complete alternative that runs inside Obsidian.",
+ "primary": "drawing",
+ "problem": "Obsidian has no paginated handwriting surface, and paid tablet note apps keep notes in their own cloud instead of as plain vault files.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "fd077446746ac79f96e809e981d4e3b1fd8bfd78",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The purpose of this plugin is to be a complete alternative to those note-taking apps.",
+   "plugin": "Goodnotes",
+   "type": "alternative"
+  },
+  {
+   "evidence": "The purpose of this plugin is to be a complete alternative to those note-taking apps.",
+   "plugin": "Notability",
+   "type": "alternative"
+  },
+  {
+   "evidence": "FineNotes began as a fork of InkedMark by Pascal Crausaz, and has since been rewritten",
+   "plugin": "InkedMark",
+   "type": "fork"
+  },
+  {
+   "evidence": "Coming from GoodObsidian? Your settings carry over the first time FineNotes starts.",
+   "plugin": "GoodObsidian",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Tools for lined paper, after Stylus Labs Write",
+   "plugin": "Stylus Labs Write",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI service key (Anthropic, OpenAI, Google, OpenRouter or custom endpoint)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Stylus handwriting notebooks with fixed-size pages, shape snapping, PDF annotation, on-device handwriting search and optional AI.",
+ "tags": [
+  "handwriting",
+  "stylus",
+  "pdf-annotation",
+  "transcription",
+  "whisper",
+  "ios"
+ ],
+ "textHash": "16cbe0c856f8a4b460580f4525047eb4f29be328"
+}

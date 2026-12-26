@@ -1,0 +1,60 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Route new attachments into token-patterned folders",
+  "Name attachments from note name, date and properties",
+  "Collect existing attachments into configured folders",
+  "Delete attachments that nothing links to",
+  "Move attachments with their note on rename, move or delete"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not only a folder setting: it also renames attachments, collects existing ones and deletes unused ones.",
+ "extras": "Documentation is an interactive demo vault hosted separately; beta builds install via BRAT; the original author's repository is archived and the project is now maintained by a new maintainer.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "attachments",
+ "problem": "Obsidian's single attachment folder setting gives pasted files generic names and leaves existing attachments scattered and unlinked.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "321659dd6df01f1249686eacb736b00effe28add",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It asks for its companion, Advanced Rename and Delete Handler, and installs it in one click.",
+   "plugin": "Advanced Rename and Delete Handler",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Advanced Rename and Delete Handler",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 3
+ },
+ "summary": "Token-pattern plugin that chooses attachment folders and names, then collects, renames or deletes existing attachments.",
+ "tags": [
+  "rename",
+  "filenames",
+  "placeholders",
+  "batch-processing"
+ ],
+ "textHash": "f495025e6b41deb4ee8e2f7a21e217b84d13f7b3"
+}

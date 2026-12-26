@@ -1,0 +1,110 @@
+{
+ "also": [
+  "research",
+  "automation"
+ ],
+ "audience": [
+  "venture capital and private equity analysts",
+  "equity research analysts"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Generate cited answers from Perplexity, Claude, Gemini, Perplexica/Vane or LM Studio",
+  "Enhance selected text and replace, insert or preview the result",
+  "Fill notes from directory templates, for one file or a whole folder",
+  "Retrieve company facts and funding rounds through Exa and Fireround",
+  "Fetch product screenshots and convert unlinked mentions into links"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, requires Obsidian 1.13 or later; most providers need a paid API key, while Gemini and Exa offer free tiers. The plugin sends nothing automatically, collects no telemetry and does not self-update.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Perplexity writes well but retrieves badly on companies, so the author split retrieval (Exa) from writing instead of letting one model do both jobs.",
+ "primary": "ai",
+ "problem": "Cited research has to be assembled by hand from chat windows, and search models often cite the wrong company for a given name.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "df9574ba60b078bd45c598b1b08fe5fccf23384d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Exa finds and verifies the source material, and the writing model writes from it.",
+   "plugin": "Exa",
+   "type": "integrates"
+  },
+  {
+   "evidence": "you must install and run it yourself before the \"Ask Perplexica / Vane\" command will work",
+   "plugin": "Perplexica / Vane",
+   "type": "integrates"
+  },
+  {
+   "evidence": "appends a # Sources footer in the format cite-wide can convert to hex citations",
+   "plugin": "cite-wide",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Fireround adds a company's rounds to the note, with the raw data under your funding heading",
+   "plugin": "Fireround",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Perplexity API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic Claude API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Gemini API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Exa API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Firecrawl account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Perplexica / Vane",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "LM Studio",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "AI research generator that writes source-cited content into notes using Perplexity, Claude, Gemini, Perplexica/Vane or LM Studio.",
+ "tags": [
+  "perplexity",
+  "llm",
+  "citations",
+  "claude",
+  "gemini",
+  "local-llm",
+  "web-search"
+ ],
+ "textHash": "0fcb7aabbadf711f1184a49feec3dccf3cabedf7"
+}

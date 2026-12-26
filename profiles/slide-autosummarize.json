@@ -1,0 +1,89 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Summarize PDF slide decks into Markdown class notes",
+  "Extract LaTeX equations from slides",
+  "Crop and embed LLM-picked figures",
+  "Ground notes in reference books with page citations",
+  "Auto-summarize new PDFs added to the vault"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Math"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not for Obsidian's Slides core feature; it summarizes PDF slide decks into notes, not Markdown presentations.",
+ "extras": "API keys are stored in the plugin's data.json inside your vault — use a restricted key. Interrupted runs resume within 7 days; the cost estimate uses provider list prices from 2026-12-25.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "PDF slide decks sit in the vault as raw files, and turning them into study notes means transcribing slides, equations, and figures by hand.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "b77be5c6eaff9d2b7008c994e7360009727168a1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Provider: Google Gemini → paste the key.",
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Provider: OpenAI → paste your sk-… key.",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Provider: Anthropic Claude → paste your sk-ant-… key.",
+   "plugin": "Anthropic Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama (local, no API key)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Every page is sent to Google as an image and indexed once",
+   "plugin": "Google",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "LLM provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Auto-summarizer that turns PDF slide decks into study-ready Markdown class notes with LaTeX equations and LLM-picked figure crops.",
+ "tags": [
+  "llm",
+  "gemini",
+  "openai",
+  "anthropic",
+  "ollama",
+  "vision-models",
+  "embeddings"
+ ],
+ "textHash": "71c98ca388913cabfd8eb4dbf49a4fd01bfed7fc"
+}

@@ -1,0 +1,67 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render full Markdown bodies and photos of matching notes as click-to-edit posts in one scrollable feed",
+  "Edit posts inline via Live Preview with auto-save on blur or Esc",
+  "Generate smart post titles from headings, filenames, or quiet IDs with switchable modes",
+  "Show timestamps (ctime/mtime) in Moment.js formats and bottom properties/tags strips",
+  "Group, sort, filter, and clamp streams using native Bases toolbars with collapsible headers"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian v1.10.2 or later with the Bases core plugin enabled; MIT licensed.",
+ "intent": "alternative",
+ "intentEvidence": "Stream for Bases started as a fork of edrickleong/obsidian-feed-bases (which hasn't been updated since late 2025)",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Bases queries can't show what's inside matching notes without opening files one by one, and existing feed plugins either truncate previews or add heavy standalone UI, so the author rewrote the stalled Feed Bases fork as a lightweight native Bases view focused on speed, native Bases support, and mobile usability.",
+ "primary": "bases",
+ "problem": "Built-in Bases views (Table, Cards, List) only show filenames and frontmatter, never note contents, so reading notes means clicking into each file one by one.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "9b95ced2387450a469ae00d0bbd5319822d39aba",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Stream for Bases started as a fork of edrickleong/obsidian-feed-bases (which hasn't been updated since late 2025)",
+   "plugin": "edrickleong/obsidian-feed-bases",
+   "type": "fork"
+  },
+  {
+   "evidence": "Add in BRAT (Add beta plugin)",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Editable Stream view for Obsidian Bases rendering full note bodies as a scrollable, click-to-edit feed with smart titles and timestamps.",
+ "tags": [
+  "daily-notes",
+  "timestamps",
+  "inline-editing",
+  "live-preview",
+  "headings",
+  "filenames",
+  "sorting"
+ ],
+ "textHash": "afc8c8fdd115730d09d074f5151e2df1e0c78232"
+}

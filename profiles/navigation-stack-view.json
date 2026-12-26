@@ -1,0 +1,44 @@
+{
+ "also": [
+  "sidebar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show back, current and forward entries in a sidebar panel",
+  "Jump to any history entry in one click",
+  "Toggle between the current note and the previous one",
+  "Update renamed notes and drop deleted ones",
+  "Route core back/forward commands through the plugin's stack"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a file version history; it only records the order in which you visited Markdown notes.",
+ "extras": "Formerly named Navigation Stack View; the plugin id is unchanged. The stack is kept in memory only and cleared when Obsidian restarts. The optional core-command override replaces handlers of app:go-back and app:go-forward at runtime, which is not part of the public plugin API, and is skipped if those commands are renamed.",
+ "intent": "improve",
+ "intentEvidence": "Obsidian's own Navigate back and Navigate forward commands, and the hotkeys bound to them, go through this plugin's stack",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "navigation",
+ "problem": "Obsidian's back and forward commands move one step at a time and give no visible list of where you can go back or forward to.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "25cb7dea1268bb7469c72c1d3be8e39d9a5c54ad",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Sidebar panel that lists your back/forward navigation history as a clickable stack, letting you jump to any entry or toggle between the last two notes.",
+ "tags": [
+  "tabs",
+  "keyboard-navigation"
+ ],
+ "textHash": "4d11a3cd43c7c0ed05408306211a9ef7d2c0602c"
+}

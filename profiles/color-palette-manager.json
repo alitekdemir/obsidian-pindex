@@ -1,0 +1,82 @@
+{
+ "also": [
+  "theming"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Store named color palettes in YAML",
+  "Emit live CSS custom properties from palettes",
+  "Render interactive swatches in notes",
+  "Add a named-swatch tray to Style Settings pickers",
+  "Import and export palettes in multiple formats"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Themes and CSS snippets",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Bundles Flexoki colors by Steph Ango under MIT; palettes live outside the plugin directory so updates or uninstalls never delete them.",
+ "intent": "improve",
+ "intentEvidence": "adds a named-swatch tray inside Style Settings color pickers",
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "css",
+ "problem": "Obsidian has no single source of named colors shared across CSS snippets, themes, notes, and Style Settings pickers.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "6811eeb525549e6ad8a07463e9b551640b0df29f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "adds a named-swatch tray inside Style Settings color pickers",
+   "plugin": "Style Settings",
+   "type": "extends"
+  },
+  {
+   "evidence": "Install the BRAT community plugin.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Export any palette or all palettes as CSS :root, Excalidraw palette JSON",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Import from a Coolors URL, CSS custom properties, JSON or W3C Design Tokens",
+   "plugin": "Coolors",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Style Settings",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Color palette manager storing palettes in YAML, emitting live CSS variables, rendering swatches in notes, and adding a swatch tray to Style Settings pickers.",
+ "tags": [
+  "color-palette",
+  "color-picker",
+  "style-settings",
+  "yaml",
+  "excalidraw"
+ ],
+ "textHash": "a10b16be41c53a40e7f8d2f46a8e485210f406a3"
+}

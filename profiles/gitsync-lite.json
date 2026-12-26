@@ -1,0 +1,82 @@
+{
+ "also": [
+  "git"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Push vault changes to GitHub with add, commit, and force push",
+  "Pull remote changes with fetch, reset --hard, and clean -fd",
+  "Show changed files and added/removed lines after each sync",
+  "Trigger Push and Pull from floating buttons, ribbon icons, status bar, or command palette",
+  "Push on Ctrl/Cmd+S save, optional"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Pull is destructive: reset --hard and clean -fd discard local changes and delete untracked files not on GitHub. The token is stored in the plugin's local data.json and is not synchronized; credentials are passed only to the git command, never written to .git/config. The manifest description claims mobile support, but the README states desktop only (isDesktopOnly: true), not available on iOS or Android.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Syncing an Obsidian vault with a GitHub repository requires running git commands by hand.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "3429656cb2c6b201922930119638ce314b88ece8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Install the BRAT plugin in Obsidian.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you leave it empty, Git uses Git Credential Manager instead.",
+   "plugin": "Git Credential Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "syncs your vault with a GitHub repository using your local git command",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A lightweight Obsidian plugin that syncs your vault with a GitHub repository using your local git command.",
+   "plugin": "git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "git",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub personal access token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Lightweight Obsidian plugin that syncs a vault with a GitHub repository using the local git command; desktop only.",
+ "tags": [
+  "github"
+ ],
+ "textHash": "76598e76f3be63fc979895156cfe4579041c7f12"
+}

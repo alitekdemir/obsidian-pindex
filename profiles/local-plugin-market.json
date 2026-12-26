@@ -1,0 +1,54 @@
+{
+ "also": [
+  "automation"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Scan QR codes with camera or webcam",
+  "Read install links from clipboard",
+  "Download and verify plugin files",
+  "Install, update, reinstall, or downgrade plugins",
+  "Back up and roll back plugin installs"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a local plugin marketplace itself; it installs plugins from a separate local market server.",
+ "extras": "The market server is a separate project with no authentication by default and is intended for a trusted LAN or tailnet; installing plugins runs arbitrary code, and the installer never updates itself.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian has no built-in way to install plugins from a local market server by QR code or clipboard link.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "1981a1a393a6f0788d2946409dd280941ada8057",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "local market server",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Installer plugin that reads a QR code or clipboard link, downloads a plugin from a local market, verifies files, and installs or updates it in the vault.",
+ "tags": [
+  "plugin-management",
+  "qr-code",
+  "local-server",
+  "clipboard"
+ ],
+ "textHash": "a99a4180e6bc9dbc1288c9f48762ec2952fa970a"
+}

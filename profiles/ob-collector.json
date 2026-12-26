@@ -1,0 +1,82 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Deploy Cloudflare Worker, D1, and R2 backend",
+  "Sync notes and attachments across devices",
+  "Generate per-device connection credentials",
+  "Restore file history and conflict copies",
+  "Revoke device access"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "No end-to-end encryption; not a backup; Cloudflare usage may incur charges; interface currently Chinese; 256 MiB single-file limit; 10 GiB history quota per cloud vault.",
+ "intent": "alternative",
+ "intentEvidence": "It is a community project, separate from Obsidian Sync.",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Users who want to sync Obsidian vaults across devices must rely on Obsidian Sync or third-party services instead of their own Cloudflare backend.",
+ "profiledAt": "2026-12-08",
+ "provider": "Nvidia",
+ "readmeHash": "a152cdf8f0df83f73562e0a5287cdb1a4c93d77b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It is a community project, separate from Obsidian Sync.",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Deploy the complete backend in your own Cloudflare account",
+   "plugin": "Cloudflare",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Cloudflare",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Self-hosted Cloudflare sync plugin that syncs Obsidian notes and attachments across devices with conflict copies and version history.",
+ "tags": [
+  "cloudflare",
+  "self-hosted",
+  "two-way-sync",
+  "version-history",
+  "conflict-resolution",
+  "local-first"
+ ],
+ "textHash": "7508dd97f5a55e85212588b34a28ab40222b3338"
+}

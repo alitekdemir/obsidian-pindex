@@ -1,0 +1,123 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse daily notes as a monthly calendar with photo covers, mood markers, weather icons, and entry badges",
+  "Search and filter the journal timeline by date, source, mood, favorite, location, tag, and media type",
+  "Track moods with five color levels, notes, labels, trends, reports, and CSV/JSON export",
+  "Show On This Day memories with summaries, a photo wall, and configurable sidebar or header placement",
+  "Embed writing stats, past memories, and mood-calendar heatmap blocks into any Markdown note"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Privacy-forward defaults: EXIF GPS reverse geocoding and weather location are opt-in, no remote media is needed, and the device location is read once on tap. The HEIC thumbnail cache defaults to a hidden folder that Obsidian Sync does not sync. Migrates settings from an earlier dayline installation or Calendar Sidebar 1.x without rewriting notes or mood metadata.",
+ "intent": "improve",
+ "intentEvidence": "built for vaults that already use Daily Notes",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Daily notes pile up as plain Markdown files with no visual overview, so past days, moods, and memories are hard to browse or recall.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "a9a1619eecd78101f7e1609828ad9d30ad54cb79",
+ "readmeSource": "README.en.md",
+ "relations": [
+  {
+   "evidence": "create the missing note from your Daily Notes template (Templater supported)",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Dayline migrates settings from an earlier dayline installation or Calendar Sidebar 1.x.",
+   "plugin": "Calendar Sidebar 1.x",
+   "type": "replaces"
+  },
+  {
+   "evidence": "first use Day One Importer or Obsidian Importer, then add the output folder as a Journal source",
+   "plugin": "Day One Importer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "first use Day One Importer or Obsidian Importer, then add the output folder as a Journal source",
+   "plugin": "Obsidian Importer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For Day One or Apple Journal imports, first use Day One Importer or Obsidian Importer",
+   "plugin": "Day One",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For Day One or Apple Journal imports, first use Day One Importer or Obsidian Importer",
+   "plugin": "Apple Journal",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Weather is optional and uses Open-Meteo without an API key.",
+   "plugin": "Open-Meteo",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Send EXIF GPS coordinates to OpenStreetMap Nominatim to show place names.",
+   "plugin": "OpenStreetMap Nominatim",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Day One Importer",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Obsidian Importer",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Open-Meteo",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenStreetMap Nominatim",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Visual journal that turns Markdown daily notes into a browsable calendar, timeline, mood tracker, and On This Day memory wall.",
+ "tags": [
+  "journaling",
+  "daily-notes",
+  "timeline",
+  "on-this-day",
+  "heatmap",
+  "exif",
+  "heic"
+ ],
+ "textHash": "5eed1c5389ed8c5e5542acda2a950e4fa47d70b7"
+}

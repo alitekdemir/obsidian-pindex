@@ -1,0 +1,50 @@
+{
+ "also": [
+  "latex"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Toggle four Live Preview math modes (On, Off, Tables only, Inline only) per note, folder, tag, or vault default",
+  "Guard non-math $ patterns automatically with Smart Math Guard and preset packs",
+  "Show hover/cursor popover previews of LaTeX even when math preview is off",
+  "Copy or escape non-math $ safely without modifying notes",
+  "Audit unescaped $ with line numbers and selectively escape them"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview",
+   "Math"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Warns that its Live Preview integration uses Obsidian's bundled HyperMD with math: false, an internal integration rather than a public API, so future Obsidian updates may affect its behavior; no network requests or telemetry; README also available in Korean.",
+ "intent": "improve",
+ "intentEvidence": "Live Preview integration uses Obsidian's bundled HyperMD mode with math: false for editor tokenization",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "math",
+ "problem": "In Obsidian's default Live Preview, unescaped $ characters—prices, shell variables, localization specifiers—trigger unintended math parsing that merges adjacent lines, breaks Markdown tables mid-row, or hides table rows.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "44fd3e80e78854b4334349d868bac0b361c1fa69",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Dollar-delimited LaTeX/MathJax preview control for Live Preview with 4 modes, Smart Math Guard, and note/folder/tag rules—without modifying note content.",
+ "tags": [
+  "live-preview",
+  "hover-preview",
+  "regex",
+  "glob-patterns",
+  "nested-tags"
+ ],
+ "textHash": "6a19d776853ed3723b65eca66fde2c2e8c4b51cb"
+}

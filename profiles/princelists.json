@@ -1,0 +1,83 @@
+{
+ "also": [
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Turn notes into drag-and-drop todo lists",
+  "Add sections, text blocks and per-item Markdown notes",
+  "Show dated items in a schedule calendar",
+  "Sync dated items to external calendars",
+  "Filter, sort, tag and bulk-edit items"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Calendar sync is off by default; the README documents privacy, data sent during sync, and limits such as repeating items staying ticked in the file until they return and Obsidian Sync conflict behavior. Tested by hand on macOS, Windows, iOS and Android only.",
+ "intent": "improve",
+ "intentEvidence": "Works alongside the Tasks plugin: uses Tasks' ⏳ scheduled dates and leaves other Tasks fields intact",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Plain Markdown checkboxes give no drag-and-drop ordering, sections, per-item notes, reminders or alerts outside Obsidian.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "95b8e8f9d3f0b6ac4c5e9eeb7661fd6d87028eb7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Works alongside the Tasks plugin: uses Tasks' ⏳ scheduled dates",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "connect Google Calendar, Apple iCloud, Fastmail, Nextcloud or a custom CalDAV account",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "connect Google Calendar, Apple iCloud, Fastmail, Nextcloud or a custom CalDAV account",
+   "plugin": "Apple iCloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "connect Google Calendar, Apple iCloud, Fastmail, Nextcloud or a custom CalDAV account",
+   "plugin": "Nextcloud",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Google Calendar, Apple iCloud, Fastmail, Nextcloud or CalDAV account",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Calendar account for sync",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Turns plain Markdown notes into drag-and-drop todo lists with sections, per-item notes, a schedule calendar and optional calendar sync.",
+ "tags": [
+  "tasks-plugin",
+  "google-calendar",
+  "caldav",
+  "icloud",
+  "nextcloud",
+  "drag-and-drop",
+  "checkboxes"
+ ],
+ "textHash": "83456248664e65d1d12027bd0b35d8a10d4cdbeb"
+}

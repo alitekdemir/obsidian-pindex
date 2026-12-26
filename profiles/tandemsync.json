@@ -1,0 +1,63 @@
+{
+ "also": [
+  "collaboration",
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes, images, PDFs and other files in real time with a self-hosted server",
+  "Co-edit the same note with a coloured cursor and a badge per person",
+  "Queue offline edits, deletes and renames until the device reconnects",
+  "Merge conflicting changes line by line or keep both versions",
+  "Preview and restore version history, including deleted notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "The server operator can read stored data, so the README advises using your own or a trusted server. Read-only devices need plugin 0.1.5 or newer. Step-by-step guides are linked in English and Português, and a roadmap lives in ROADMAP.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Keeping a vault in real-time sync across devices, with live co-editing, conflict handling and version history, on a server the user runs themselves.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "ef084bcbb4fd285cb9bae1e257164b0596d20299",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It installs Docker if needed, the server, HTTPS with Caddy and the management screen",
+   "plugin": "Docker",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "TandemSync server (self-hosted on a VPS with a domain)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Real-time sync of a vault to a self-hosted server, with live co-editing, version history and conflict-safe merging.",
+ "tags": [
+  "self-hosted",
+  "docker",
+  "version-history",
+  "conflict-resolution",
+  "privacy"
+ ],
+ "textHash": "b431e5d4886bc8ff4d52e365bf3532d2d604b7ca"
+}

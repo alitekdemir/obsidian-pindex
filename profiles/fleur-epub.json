@@ -1,0 +1,92 @@
+{
+ "also": [
+  "annotation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read EPUB books with adjustable layout, typography, paging and paper themes",
+  "Highlight, underline and comment with CFI-anchored annotations listed in a sidebar",
+  "Ask AI to explain, translate or comment on selected passages",
+  "Translate paragraphs inline and look up words with popup dictionary and WordWise hints",
+  "Read aloud sentence-by-sentence with system or cloud voices and export annotations to Markdown"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "No telemetry; network calls only on demand. API keys default to the system keychain (Obsidian 1.11.4+), with a clear-text data.json fallback and explicit warning if the keychain fails; keys are bound to the confirmed endpoint host. EPUB content is treated as untrusted: scripts, event handlers, remote resources and form actions are stripped and book documents run under a restrictive CSP.",
+ "intent": "improve",
+ "intentEvidence": "the FleurPDF experience for e-books",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "formats",
+ "problem": "Obsidian cannot read EPUB e-books, so reading with highlights, comments and AI assistance happens outside the vault.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "af1ff3ce191d9c4cd9f2904570919dfdcbffec50",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the FleurPDF experience for e-books",
+   "plugin": "FleurPDF",
+   "type": "extends"
+  },
+  {
+   "evidence": "Optional sync with FleurDict; without it, a standalone notebook is used and everything still works",
+   "plugin": "FleurDict",
+   "type": "integrates"
+  },
+  {
+   "evidence": "An EPUB reader plugin for Obsidian, built on foliate-js",
+   "plugin": "foliate-js",
+   "type": "integrates"
+  },
+  {
+   "evidence": "translations are embedded right under the original paragraphs — WeChat-Reading style",
+   "plugin": "WeChat Reading",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Kindle-style inline hints drawn above vocabulary words while you read",
+   "plugin": "Kindle",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "FleurDict",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "cloud TTS provider API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "EPUB reader for Obsidian with adjustable layout, highlights and comments, AI annotations, paragraph translation, dictionary lookup and read-aloud.",
+ "tags": [
+  "epub",
+  "ebooks",
+  "annotations",
+  "highlights",
+  "translation",
+  "dictionary",
+  "text-to-speech",
+  "vocabulary"
+ ],
+ "textHash": "51954c8aeb27a33220298db8e30279c43d5bdffe"
+}

@@ -1,0 +1,65 @@
+{
+ "also": [
+  "formats"
+ ],
+ "audience": [
+  "authors"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Export a note, book note or folder as EPUB3",
+  "Assemble chapters from a book note's embeds or a folder tree",
+  "Reorder chapters and write the order back into the note",
+  "Consolidate a book note into a folder of chapter files",
+  "Run exports and frontmatter insertion from the command line"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Builds the EPUB inside the plugin without an external library, so it works on mobile and offline; adds command line commands (epub-exporter:export, :chapters, :consolidate and others) with dry-run and JSON output; metadata fields accepted in German or English; further documentation, getting started and troubleshooting pages are linked outside the README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted the book note itself to be the single source of truth, with no separate project file that could drift out of sync.",
+ "primary": "export",
+ "problem": "Obsidian notes cannot be turned into a reflowable ebook on their own, and assembling chapters into one book usually needs a separate project file that drifts out of sync with the notes.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "2b15d621551e4912b8be952e01a49050a5e35770",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Generate a cover from the book note when the Local Image Generator plugin is installed.",
+   "plugin": "Local Image Generator",
+   "type": "integrates"
+  },
+  {
+   "evidence": "When the Settings Assistant shares a themes folder, that one applies",
+   "plugin": "Settings Assistant",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Local Image Generator",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Exports a single note, a book note with embedded chapters, or a folder as an EPUB3 book with metadata, themes and a nested table of contents.",
+ "tags": [
+  "epub",
+  "ebooks",
+  "cover-art",
+  "cli"
+ ],
+ "textHash": "987b6fdd39bfd4abb43c9a47dc166c885a67a251"
+}

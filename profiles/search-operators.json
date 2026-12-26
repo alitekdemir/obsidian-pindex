@@ -1,0 +1,73 @@
+{
+ "also": [
+  "links",
+  "dates"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Filter notes by created and modified dates",
+  "Find notes that link to or from a note",
+  "Match link targets with wildcard patterns",
+  "Filter by tag, path, file name and link counts",
+  "Write results into a note as a link list"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a change to Obsidian's core search syntax; it is a separate modal with its own operators and commands.",
+ "extras": "Free features cover the full vault; Pro adds OR, NOT, property operators, saving results to a note and saved searches, and needs a GitHub Sponsors payment of $29 once or $9 a month that unlocks Pro in all NoteMods plugins. Only Markdown notes are searched, not PDFs or canvas files.",
+ "intent": "improve",
+ "intentEvidence": "Search Operators adds them in its own modal.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Two Obsidian forum requests asked for creation/modification date operators and for link, backlink and forward link operators.",
+ "primary": "search",
+ "problem": "Obsidian's core search has no operator for a note's creation or modification date and none for links, so those queries cannot be expressed.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "c44b0fa23a0c780b85c541691d07e20dd02fc6e9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Use Omnisearch to find a note by its words, and Search Operators when you know when you wrote it",
+   "plugin": "Omnisearch",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Dataview can list notes by date and by link, but you write each query in a code block",
+   "plugin": "Dataview",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "NoteMods Pro via GitHub Sponsors",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Search modal that filters notes by created and modified date, links to and from a note, tags and paths, with a preview line for each result.",
+ "tags": [
+  "backlinks",
+  "orphan-notes",
+  "query-language",
+  "date-format",
+  "wikilinks",
+  "freemium"
+ ],
+ "textHash": "f49a51dcf0f4f8824041db6093d1fbfd1d77782d"
+}

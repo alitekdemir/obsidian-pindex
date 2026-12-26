@@ -1,0 +1,62 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with Codex in a sidebar panel",
+  "Reference the active note, selection, and daily notes in prompts",
+  "Attach files and images or pull in web content",
+  "Preview and apply suggested rewrites as diffs",
+  "Search, resume, archive, and save conversations as notes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a code editor or snippet panel; it is a chat panel that drives the Codex CLI agent.",
+ "extras": "Desktop only (Obsidian 1.14.4+); relies on the experimental Codex app-server API and tracks CLI compatibility by minor version (verified with Codex CLI 0.180.0). Linked Obsidian secrets are exposed as environment variables to the Codex processes it starts.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "People using the Codex CLI had to leave Obsidian to prompt it, without easy access to the open note, selection, or daily notes as context.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "a69f699b68a6be53cc8214c9924d5a2c13710d01",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Codex Panel brings Codex into Obsidian, so you can work with it alongside your notes",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Codex CLI",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Sidebar panel that connects Obsidian to the Codex CLI for chatting about notes, with note references, attachments, and diff previews.",
+ "tags": [
+  "codex",
+  "ai-chat",
+  "ai-agents",
+  "cli",
+  "mcp",
+  "tool-calling"
+ ],
+ "textHash": "69e3a87949574a27abeae518814db093c0b8b181"
+}

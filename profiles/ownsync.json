@@ -1,0 +1,65 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes and attachments between devices in real time",
+  "Encrypt every edit on device before it leaves",
+  "Merge offline edits when back online",
+  "Keep earlier versions and recently deleted notes",
+  "Take daily encrypted vault snapshots on your Worker"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Work in progress; keep a vault backup while trying it. Plaintext backups and desktop exports of unsent notes sit in hidden .ownsync-backup-* folders at the vault root — exclude them from other sync tools. Setup guide, security and cost docs live at ownsync.dev. Built with AI assistance.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "I wanted my notes on my laptop and my phone, in sync as I type, without handing them to anyone.",
+ "primary": "syncing",
+ "problem": "Keeping notes in sync across devices in real time without handing them to anyone else's service.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "746589055da793a75dc2b7beb2b04030692238e6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Ownsync runs on a free Cloudflare Worker in your own account.",
+   "plugin": "Cloudflare",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Cloudflare",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Cloudflare Workers Paid",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "End-to-end encrypted, real-time sync between your own devices through your own Cloudflare Worker.",
+ "tags": [
+  "cloudflare-workers",
+  "end-to-end-encryption",
+  "offline",
+  "self-hosted",
+  "device-pairing",
+  "version-history"
+ ],
+ "textHash": "d659b680b3f80cd6af8a714894350c28f002c572"
+}

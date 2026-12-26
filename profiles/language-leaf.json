@@ -1,0 +1,67 @@
+{
+ "also": [
+  "languages"
+ ],
+ "audience": [
+  "language-learners"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Look up selected words and sentences in Markdown notes",
+  "Capture vocabulary as flashcards inside the same note",
+  "Expand captured context with neighboring sentences",
+  "Review cards with a built-in FSRS engine",
+  "Merge repeated captures into an existing card"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires desktop Obsidian 1.14.4 or later. Review state is stored as append-only events under LinguaLeafData/review/ and must be synced as a whole folder. Notes, vocabulary and settings from the old Language Learner plugin are not migrated automatically. Enabled dictionaries receive the selected text, and online pronunciation uses dictionary recordings or Youdao audio.",
+ "intent": "alternative",
+ "intentEvidence": "This project is derived from Language Learner by the_tree, retains dictionary and Vue panel code",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "flashcards",
+ "problem": "Looking up vocabulary while reading means leaving the note, and saved words lose their source sentence and review schedule.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "dfb578af06f6b335d4cb135dea403ddfcd45a5d8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This project is derived from Language Learner by the_tree, retains dictionary and Vue panel code",
+   "plugin": "Language Learner",
+   "type": "fork"
+  },
+  {
+   "evidence": "Optional context translation sends captured original paragraphs, including expanded neighboring context, to Youdao",
+   "plugin": "Youdao",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Youdao",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Reads Markdown notes, looks up selected words and sentences, and saves them as FSRS spaced-repetition flashcards in the same note.",
+ "tags": [
+  "spaced-repetition",
+  "fsrs",
+  "vocabulary",
+  "language-learning",
+  "dictionary",
+  "translation"
+ ],
+ "textHash": "727fd9e20e388124eec21ea4843a3abc1275182e"
+}

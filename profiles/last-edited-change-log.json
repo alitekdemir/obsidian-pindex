@@ -1,0 +1,73 @@
+{
+ "also": [
+  "properties",
+  "tables"
+ ],
+ "audience": [
+  "teams"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Set the last edited property on edited notes",
+  "Append dated, versioned rows to a history table",
+  "Describe each change from headings and text",
+  "Track approval status steps and review dates",
+  "List and find changes across all notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Bases",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "All processing is local with no AI; the approval name list is a reminder, not a lock; the user's name is stored per device; notes created by Obsidian mobile apps get only the date by default.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "automation",
+ "problem": "Note dates and history tables go stale because they are updated by hand, so they cannot be trusted.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "e01e876f8206432825ca6b7f33f684f89f3a6b96",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If Update modified date, Update time on edit or Linter writes the same property",
+   "plugin": "Update modified date",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If Update modified date, Update time on edit or Linter writes the same property",
+   "plugin": "Update time on edit",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If Update modified date, Update time on edit or Linter writes the same property",
+   "plugin": "Linter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Template folders set in Obsidian or Templater are skipped.",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Automatically sets a note's last-edited property and adds a dated, versioned row to its history table when the note is edited.",
+ "tags": [
+  "timestamps",
+  "version-history",
+  "daily-notes"
+ ],
+ "textHash": "5e1e18bf40f94853ef702e57a03188e2b9049872"
+}

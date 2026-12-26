@@ -1,0 +1,70 @@
+{
+ "also": [],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Expose Omnisearch search as a REST route",
+  "Expose Omnisearch search as an MCP tool",
+  "Return relevance-ranked results with excerpts",
+  "Report indexing and availability state"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not Local REST API or Omnisearch itself; it bridges Omnisearch search into Local REST API routes and MCP tools.",
+ "extras": "Omnisearch's own HTTP server can stay off; the plugin calls Omnisearch's JavaScript API inside Obsidian.",
+ "intent": "improve",
+ "intentEvidence": "adds Omnisearch search to Local REST API with MCP",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Omnisearch search results cannot be queried through Local REST API or external MCP clients.",
+ "profiledAt": "2026-12-07",
+ "provider": "Nvidia",
+ "readmeHash": "8420ce55244348977cbe1bd9282b4b610ee871b2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "adds Omnisearch search to Local REST API with MCP",
+   "plugin": "Local REST API with MCP",
+   "type": "extends"
+  },
+  {
+   "evidence": "calls Omnisearch's JavaScript API inside Obsidian",
+   "plugin": "Omnisearch",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Local REST API with MCP",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Omnisearch",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Local REST API host API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "REST bridge that exposes Omnisearch vault search as a Local REST API route and MCP tool.",
+ "tags": [
+  "mcp",
+  "rest-api"
+ ],
+ "textHash": "770b9bf5c572156a89fa88bd169ee1d7aceecac2"
+}

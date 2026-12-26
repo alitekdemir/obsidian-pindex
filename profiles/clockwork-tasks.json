@@ -1,0 +1,73 @@
+{
+ "also": [
+  "automation",
+  "dates"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate daily task lists from level-6 headings",
+  "Rotate cyclic lists so each task gets a turn",
+  "Move completed tasks under a Done heading",
+  "Stamp done and cancelled dates on tasks",
+  "Insert due dates from a typing menu"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Makes no network requests and collects no telemetry; settings and run state are stored locally in data.json. Done dates and the due-date menu step aside automatically while the Tasks plugin is enabled.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author built it for habits, chores and self-improvement lists that come back every day or week, and uses it with the Tasks plugin himself.",
+ "primary": "tasks",
+ "problem": "Recurring routines like habits and chores have to be retyped or copied into a note each day, and Obsidian has no built-in way to roll them over and tidy finished ones.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "7294ce16ce223a04dba88272c46247f784bd72e0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The format is the emoji format used by the Tasks plugin, so nothing breaks if you use both.",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Clockwork Tasks writes 📅 due dates and ✅ / ❌ completion dates, and Taskscape reads exactly those",
+   "plugin": "Taskscape",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Taskscape",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Generates recurring and rotating task lists from Markdown headings into a note, with done and cancelled date stamps and a due-date menu.",
+ "tags": [
+  "recurring-tasks",
+  "tasks-plugin",
+  "due-dates",
+  "timestamps",
+  "habit-tracking"
+ ],
+ "textHash": "b44fcc24bf6da84b6345c2c508afa7ff7bc000cd"
+}

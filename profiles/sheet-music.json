@@ -1,0 +1,77 @@
+{
+ "also": [
+  "audio",
+  "import"
+ ],
+ "audience": [
+  "musicians",
+  "guitarists"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Render ABC notation with playback and transposition",
+  "Render strumming patterns and chord sheets",
+  "Analyze chord progressions with Roman numerals",
+  "Capture MIDI and open score files",
+  "Import chord sheets from links or text"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Score files use alphaTab and have no settings; network requests occur only for lyrics translation and link-based song import.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "music",
+ "problem": "Obsidian notes cannot display playable music notation, chord diagrams, or practice scores without leaving the app.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "bdae269c9710c870f2371506fb76a6ef788d8365",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "turn a chord page link (Ultimate Guitar, GuitarTuna) or chords-over-lyrics text pasted from any site into a ready-made chords note",
+   "plugin": "Ultimate Guitar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "turn a chord page link (Ultimate Guitar, GuitarTuna) or chords-over-lyrics text pasted from any site into a ready-made chords note",
+   "plugin": "GuitarTuna",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Translation uses Google Translate (internet connection required) with automatic source-language detection.",
+   "plugin": "Google Translate",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "MIDI keyboard",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google Translate",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Plugin that renders ABC notation, strumming patterns, chord sheets, and progressions, and opens MIDI or score files with playback.",
+ "tags": [
+  "guitar",
+  "lyrics",
+  "translation",
+  "roman-numerals"
+ ],
+ "textHash": "6ef8be7ccda212284fdde42fabefd42975e6f08b"
+}

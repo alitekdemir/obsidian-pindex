@@ -1,0 +1,91 @@
+{
+ "also": [
+  "integrations",
+  "audio"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Record microphone audio",
+  "Transcribe audio with Whisper, Deepgram, or AssemblyAI",
+  "Generate Claude-written meeting recaps",
+  "Fill note properties with meeting metadata",
+  "Draft follow-up emails from meeting notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Computer audio recording is experimental and desktop only; macOS requires BlackHole. Requires Obsidian 1.12.3 or later. No server, telemetry, or ads.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no native way to record meetings, transcribe audio, and generate structured recaps with action items and properties.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "90d748417cd2f504749b2552e5db603fcf76fc57",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "add an Anthropic API key",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Transcribes with OpenAI Whisper, Deepgram or AssemblyAI.",
+   "plugin": "Deepgram",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Transcribes with OpenAI Whisper, Deepgram or AssemblyAI.",
+   "plugin": "AssemblyAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Transcribes with OpenAI Whisper, Deepgram or AssemblyAI.",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a virtual audio device such as BlackHole",
+   "plugin": "BlackHole",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Anthropic",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Transcription service (OpenAI, Deepgram, or AssemblyAI)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Meeting recorder and transcriber that writes Claude-generated recaps with summaries, decisions, and action items into vault notes.",
+ "tags": [
+  "claude",
+  "deepgram",
+  "assemblyai",
+  "openai",
+  "whisper",
+  "meeting-notes",
+  "summarization",
+  "action-items"
+ ],
+ "textHash": "65ce5ccf6be6c30f3347279f4b11481a3edb2893"
+}

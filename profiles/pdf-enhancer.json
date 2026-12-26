@@ -1,0 +1,62 @@
+{
+ "also": [
+  "annotation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Highlight PDF selections with five semantic color categories via keyboard pens",
+  "Comment on highlights in a sidebar with inline Markdown and LaTeX editing",
+  "Capture high-res PNG snapshots of equations, figures, and tables, stitching across page breaks",
+  "Pack selected highlights into existing notes under headings or new topic cards",
+  "Sync PDF scrolling bidirectionally with linked Markdown notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Hotkeys",
+   "Command palette"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a PDF editor or converter; original PDF files are never modified—highlights are non-destructive overlays.",
+ "extras": "Node.js 18+ is required only for development; detailed technical design lives in docs/ARCHITECTURE.md.",
+ "intent": "improve",
+ "intentEvidence": "built on top of Obsidian's native PDF viewer",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "Obsidian's native PDF viewer cannot annotate, and forcing every highlight into a separate note or dumping raw excerpts into one endless file clutters the vault.",
+ "profiledAt": "2026-12-25",
+ "provider": "PrimeIntellect",
+ "readmeHash": "f188f27eb9dbbcf3d1922ea1d3dc1330daf26f81",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Highlights are rendered as zoom-independent overlays directly over Obsidian's native PDF.js viewer",
+   "plugin": "PDF.js",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.6.0+",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Two-stage PDF highlighting and annotating workbench with keyboard pens, snapshots, batch topic-card packing, and bidirectional scroll sync.",
+ "tags": [
+  "pdf-annotation",
+  "highlights",
+  "comments",
+  "screenshots",
+  "callouts"
+ ],
+ "textHash": "7b3727dc1019e29da8ef0017d05e1f31bef36f8b"
+}

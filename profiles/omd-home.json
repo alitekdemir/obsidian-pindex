@@ -1,0 +1,206 @@
+{
+ "also": [
+  "review",
+  "research"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Capture webpages, PDFs, documents, images and audio as Markdown notes in your vault",
+  "Review captured notes in one Inbox with proposal-only link and tag suggestions",
+  "Ask read-only vault questions with inline source citations via the omnibox",
+  "Create and sync Markdown events with selected calendars",
+  "Track capture progress, failures and retries with recovery actions"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder",
+   "Search",
+   "Command palette"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not the OMD converter itself; it is Obsidian's interface, and capture needs the separately installed OMD CLI backend.",
+ "extras": "Desktop-only (no Obsidian Mobile); capture needs the separately installed OMD CLI backend, and AI, OCR, transcription and Calendar need their own optional tools and models. Optional GitHub Sponsorship; hosted AI providers may charge their own usage fees.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The project focuses on bringing source capture and note review into your own Markdown vault, with optional tools you choose to enable.",
+ "primary": "import",
+ "problem": "Readers and researchers save sources but still need to work through them, with capture and review disconnected from their own vault.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "201507482249680b6e610258f79cfaba211d6834",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Pair the plugin with the separately installed OMD CLI 0.3.0b6 beta for Capture and optional DeepSeek.",
+   "plugin": "OMD CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OMD Home supports explicit answer-provider setup for local Ollama on this computer",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama Cloud requires an Ollama account and whatever cloud billing or usage rules Ollama applies",
+   "plugin": "Ollama Cloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For OpenAI API, Anthropic API, or DeepSeek API, configure a developer API key",
+   "plugin": "OpenAI API",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Anthropic API billing stays separate from Claude subscriptions",
+   "plugin": "Anthropic API",
+   "type": "integrates"
+  },
+  {
+   "evidence": "DeepSeek API uses the same OMD 0.3.0b6 installation as Capture",
+   "plugin": "DeepSeek API",
+   "type": "integrates"
+  },
+  {
+   "evidence": "MarkItDown and the relevant converters.",
+   "plugin": "MarkItDown",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Tesseract OCR and the selected language packs.",
+   "plugin": "Tesseract",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Local Whisper, its model, and ffmpeg must be installed",
+   "plugin": "Whisper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A local Whisper installation, its model, and ffmpeg",
+   "plugin": "ffmpeg",
+   "type": "integrates"
+  },
+  {
+   "evidence": "including yt-dlp for video URLs",
+   "plugin": "yt-dlp",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Apple Calendar integration needs macOS 14+ and a separately installed EventKit helper.",
+   "plugin": "EventKit helper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Apple Calendar integration needs macOS 14+ and a separately installed EventKit helper.",
+   "plugin": "Apple Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google Calendar and Outlook Calendar can participate when they have already been added to macOS Calendar",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google Calendar and Outlook Calendar can participate when they have already been added to macOS Calendar",
+   "plugin": "Outlook Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the bundled plugin bridge automatically reads the original post from Reddit's official public embed",
+   "plugin": "Reddit",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Save articles and highlights with the official browser extension, then review them in OMD Inbox",
+   "plugin": "Web Clipper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "leaves conversion ownership with Markdown Everything",
+   "plugin": "Markdown Everything",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OMD CLI 0.3.0b6",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Whisper",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Tesseract",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "ffmpeg",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "yt-dlp",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "EventKit helper",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python interpreter",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "DeepSeek API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Ollama Cloud account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "A capture-and-review hub that converts webpages, PDFs, documents, images and audio into Markdown notes in your vault and reviews them in one Inbox.",
+ "tags": [
+  "web-clipper",
+  "read-later",
+  "transcription",
+  "citations",
+  "ollama"
+ ],
+ "textHash": "211372b6accc6cbd574621fa4c74954b9ade55d8"
+}

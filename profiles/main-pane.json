@@ -1,0 +1,59 @@
+{
+ "also": [
+  "navigation",
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Designate a pane as the main working area",
+  "Redirect file opens from links, search, explorer and other surfaces into the main pane",
+  "Toggle redirect mode from the status bar",
+  "Collapse and restore the right split with a divider handle or command",
+  "Keep related views and outline aligned with the main pane's note"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Workspaces"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a new pane type or editor; it only designates an existing pane and redirects file opens to it.",
+ "extras": "Routing relies on Obsidian 1.13+ behavior; the main pane is saved by a semi-internal leaf id, so after a full restart it may report Not set. Drag-and-drop, hover previews and directly created pop-out windows bypass the redirect. Desktop is the primary target.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "workspaces",
+ "problem": "When the workspace is split to keep reference views beside working notes, every link, search result or new note opens in the wrong pane and has to be moved by hand.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "1b63cdbf2a2c8b2ff510e7b5a859d2d8eaf32d57",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "this plugin picks which pane hosts the tab, OTS picks how tabs are created/duplicated",
+   "plugin": "Open Tab Settings",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If upgrading from the standalone Related Base Follow Main plugin, disable that plugin and restart Obsidian",
+   "plugin": "Related Base Follow Main",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Designates one pane as the main working area and redirects file opens from links, search, explorer and other surfaces into it.",
+ "tags": [
+  "tabs",
+  "split-view",
+  "popout-windows"
+ ],
+ "textHash": "2bc451e12763d7ed3773f341afd2cc03933ca706"
+}

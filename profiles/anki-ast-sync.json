@@ -1,0 +1,91 @@
+{
+ "also": [
+  "flashcards"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Parse Obsidian notes into an AST via unified/remark to extract flashcards safely",
+  "Sync Basic, Reversible, Typed, Cloze, and custom note models to Anki via AnkiConnect",
+  "Splice non-destructive tracking IDs by byte offset without reformatting Markdown",
+  "Resolve block transclusions and upload embedded images, audio, video, and PDFs to Anki",
+  "Render live preview badges with diagnostics and manage orphaned and duplicate cards"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Bundles AI authoring guides (Docs/For_AI/AI_GUIDE_QUICK.md, AI_GUIDE_FULL.md) meant to be attached to AI chats when creating cards; beta installable via BRAT repo zunaidFarouque/Obsidian-Anki-AST-Engine.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Regex-based flashcard sync tools break on nested code blocks, LaTeX, callouts, and transclusions, and re-serialize Markdown, destroying custom formatting.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "5302f10ebdcb3dd5b54674efcf8d6c7481201200",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "AnkiConnect Add-on installed in Anki Desktop (Code: 2055492159)",
+   "plugin": "AnkiConnect",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Anki Desktop (v2.1.54 or newer) running locally during sync.",
+   "plugin": "Anki Desktop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install the BRAT plugin, select Add Beta plugin, and enter zunaidFarouque/Obsidian-Anki-AST-Engine.",
+   "plugin": "BRAT plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "parsing your Obsidian notes into an Abstract Syntax Tree (AST) via the unified / remark engine",
+   "plugin": "unified / remark engine",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Anki Desktop",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "AnkiConnect",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "AnkiConnect API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Bun",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "AST-powered flashcard sync plugin that parses Obsidian notes with unified/remark and syncs cards to Anki via AnkiConnect without reformatting Markdown.",
+ "tags": [
+  "anki",
+  "cloze",
+  "spaced-repetition",
+  "block-references"
+ ],
+ "textHash": "d8b891bc4104e01753e2ccaac324f7b42b338cb2"
+}

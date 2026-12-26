@@ -1,0 +1,91 @@
+{
+ "also": [
+  "export",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read Markdown notes and PDFs aloud with real-time sentence/word highlighting",
+  "Clean Markdown syntax (frontmatter, tags, links, code blocks) before speaking",
+  "Resume playback per document, even after restarting Obsidian",
+  "Cache synthesized audio on disk and export documents or selections to MP3/WAV",
+  "Switch among five TTS backends: Edge Neural, Readify AI, OpenAI, DashScope, Web Speech"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires desktop Obsidian 1.13.0+ (Node APIs for cache and proxy). Default Edge Neural TTS backend is free with no account; no telemetry, ads, or self-update code. Bilingual English/Chinese UI.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian has no built-in text-to-speech, so listening to notes lacks follow-along highlighting, per-document resume, and audio export.",
+ "profiledAt": "2026-12-22",
+ "provider": "Decart",
+ "readmeHash": "3330e18b7a2170324e845571ce03a402d2c68e37",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "OpenAI TTS (gpt-4o-mini-tts, 13 voices)",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Alibaba DashScope",
+   "plugin": "DashScope",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Readify AI speech gateway (300+ voices, no login required)",
+   "plugin": "Readify AI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Edge Neural TTS sends the text of each segment to Microsoft's public Edge TTS endpoint for synthesis.",
+   "plugin": "Edge Neural TTS",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "pdf-plus",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "DashScope API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Readify AI login (for personal cloned voices)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Multi-engine text-to-speech reader that reads Markdown notes and PDFs aloud with word highlighting, a floating player, resume, and MP3/WAV export.",
+ "tags": [
+  "text-to-speech",
+  "openai",
+  "byok",
+  "api-key",
+  "offline",
+  "chinese"
+ ],
+ "textHash": "88b7954ac3b2fd1743465039db1798bd9e9c902b"
+}

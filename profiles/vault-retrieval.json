@@ -1,0 +1,98 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Rank related notes offline from a local index",
+  "Search notes by meaning via an embedding endpoint",
+  "Chat with the vault grounded in retrieved notes",
+  "Reformat selections and restructure notes into templates",
+  "Expose retrieval to MCP clients and other plugins via API"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not just retrieval: it also grounds chat in your vault, reformats selections, applies Smart Apply templates, and serves retrieval to MCP clients and other plugins.",
+ "extras": "Full guides live in docs/ (tutorial, how-to, reference, troubleshooting, explanation); a handful of diagnostic strings are still German. API keys are stored in Obsidian's keychain and do not travel with settings sync.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Obsidian's search matches keywords rather than meaning, and related-note discovery or chatting with your vault otherwise means sending your notes to a cloud service.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "2b38b5b5fb62013c5db707059386248654a86b6b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If the LLM Lab plugin is installed, Vault Retrieval reports its LLM calls to it",
+   "plugin": "LLM Lab",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin's embedding index doubles as a retrieval backend for MCP clients (Claude Code, OpenClaw, …)",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin's embedding index doubles as a retrieval backend for MCP clients (Claude Code, OpenClaw, …)",
+   "plugin": "OpenClaw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "an OpenAI-compatible server, local such as Ollama",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "an OpenAI-compatible LLM endpoint — a local server such as LM Studio",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "obsidian-shell run -- <command> if you use obsidian-shell",
+   "plugin": "obsidian-shell",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible embedding server (e.g. Ollama)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible LLM server (e.g. LM Studio)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "hosted provider API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Local retrieval over your vault: related notes offline, semantic search, grounded RAG chat, reformatting and Smart Apply through local LLM endpoints.",
+ "tags": [
+  "rag",
+  "semantic-search",
+  "embeddings",
+  "offline",
+  "local-llm",
+  "ollama",
+  "mcp"
+ ],
+ "textHash": "568638bc3b4b9c839f8f861e708d8b281a33ce03"
+}

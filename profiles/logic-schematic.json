@@ -1,0 +1,73 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Build executable logic graphs from five template groups with auto or incremental layout",
+  "Use note properties and task completion as inputs to simulate confidence changes across connected diagrams",
+  "Infer condition changes with AND/OR operators",
+  "Embed logic graphs in notes and export PDF, PNG, JPG on desktop",
+  "Query, simulate and edit graphs via optional MCP and ask AI agents to assess evidence"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Task lists",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an electronics circuit schematic tool; it builds executable decision-logic graphs over notes.",
+ "extras": "Desktop only, requires Obsidian desktop 1.5.0+. Free to install and use, but redistribution requires permission. MCP and signal documentation lives outside this README. AI-agent runs send task and connected inputs to a configured OpenAI-compatible endpoint; review inputs first, and the provider may charge. WebSocket output and MCP are off by default; MCP credentials sit outside the vault in ~/.logic-schematic-mcp.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "thinking",
+ "problem": "Obsidian stores note properties and task progress, but nothing wires them into executable logic diagrams that show how a conclusion's confidence shifts.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "b66e28bce82520af12c5bf12ab0c3382a1ba91fc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Dataview is optional for advanced queries.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible AI endpoint",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "MCP bearer token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Executable decision-support logic graphs that map causal relationships, track task completion, and simulate confidence changes across linked notes.",
+ "tags": [
+  "diagrams",
+  "dataview",
+  "mcp",
+  "ai-agents",
+  "openai-compatible"
+ ],
+ "textHash": "8b582b38bee4500d0b7cc9cb990254e37981d8c3"
+}

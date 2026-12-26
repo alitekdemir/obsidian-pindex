@@ -1,0 +1,74 @@
+{
+ "also": [
+  "tables"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render MultiMarkdown tables with captions, colspan, rowspan and alignment",
+  "Render fenced divs, columns, definition lists and page breaks as blocks",
+  "Render math, cross-references, citations, index and MyST directives",
+  "Render block transclusion ![[Note#^id]] including non-ASCII anchors",
+  "Show live-preview block widgets with construct labels and faint VL markup"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview",
+   "Math",
+   "Embeds",
+   "Callouts"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Markdown editor or exporter; it only renders VL Markdown constructs in reading view and live preview, with building and printing staying in VaultLine.",
+ "extras": "Submission to the Obsidian Community Plugins directory is still being prepared; until published, install via BRAT beta channel or manually. README is bilingual (English/Russian) with a test vault in docs/etc/test-vault.",
+ "intent": "improve",
+ "intentEvidence": "replaces Obsidian's GFM render with a correct one",
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "So the author sees the document the same way VaultLine builds it; building and printing stay in VaultLine.",
+ "primary": "markdown",
+ "problem": "Obsidian doesn't render VL Markdown constructs out of the box, so the author can't see the document the way VaultLine builds it.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "505521b3dfe9f0828bde1e57c3373d0b4fce44a4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "so the author sees the document the same way VaultLine builds it",
+   "plugin": "VaultLine",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The markdown-it pipeline uses markdown-it-myst-extras ((label)=, ::: fences, % comments, +++)",
+   "plugin": "markdown-it-myst-extras",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "VaultLine",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Renderer for VL Markdown constructs in reading view and live preview, the way VaultLine builds them: MultiMarkdown tables, fenced divs, math, cross-references.",
+ "tags": [
+  "cross-references",
+  "citations",
+  "embeds",
+  "block-references",
+  "callouts"
+ ],
+ "textHash": "2b127e3f993c981d9b7993debad765874e1582b3"
+}

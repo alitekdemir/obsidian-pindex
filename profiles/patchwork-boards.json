@@ -1,0 +1,76 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Compose fixed-size pages from live references to note sections, PDF regions, images, text boxes and trackers",
+  "Export boards as print-ready PDF, PNG images or .canvas files with page ranges, booklets, bleed and crop marks",
+  "Crop PDF regions with a crop editor that shows PDF contents and searches its text",
+  "Follow renamed and moved vault files and freeze notes as snapshots",
+  "Switch to Use mode for clickable checkboxes, trackers and links"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Windows, macOS, Linux); Obsidian 1.6.7 or later. No network access, telemetry or account; files stay inside the vault. The detailed user guide, changelog, technical manual and spec are separate documents linked from the README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "Obsidian cannot lay out notes and PDF regions on fixed-size pages for print-ready handouts, screens or posters without copying content out of the vault.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "660f39bb6cf0875be76a67faa9ba721d947eb976",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "@cantoo/pdf-lib (MIT) for assembling exported PDFs",
+   "plugin": "@cantoo/pdf-lib",
+   "type": "integrates"
+  },
+  {
+   "evidence": "PDF rendering uses the copy of PDF.js that ships with Obsidian.",
+   "plugin": "PDF.js",
+   "type": "integrates"
+  },
+  {
+   "evidence": "calls Chromium's printToPDF through @electron/remote",
+   "plugin": "@electron/remote",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Electron",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Board of fixed-size pages composed from live references to notes, PDF regions, images and text, exportable as print-ready PDF, PNG or .canvas.",
+ "tags": [
+  "print",
+  "png",
+  "bookmarks",
+  "table-of-contents",
+  "checkboxes",
+  "block-references",
+  "drag-and-drop",
+  "dashboard"
+ ],
+ "textHash": "f6eae3b6e5d65de0284af2636c442b51790400b0"
+}

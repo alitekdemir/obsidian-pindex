@@ -1,0 +1,64 @@
+{
+ "also": [
+  "templating"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Embed notes, headings and text ranges",
+  "Substitute dates and weekday offsets in note names and headers",
+  "Render Quoth code blocks",
+  "Add source attribution footers and quote styling",
+  "Auto-refresh embeds at a set interval"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Quoth must be uninstalled before its code blocks can be rendered; checkboxes and Tasks plugin checkboxes inside embeds are display-only; links inside embed blocks are not real links, so renaming the target breaks them; requires Obsidian 1.15 or later; README links to a Ko-Fi support page and external docs/videos.",
+ "intent": "alternative",
+ "intentEvidence": "Full Quoth replacement. Dynbedded renders Quoth code blocks directly",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Created partly to pair with plugins like Dataview and Buttons, so embedded content such as tasks and buttons works for real in the current note.",
+ "primary": "links",
+ "problem": "Core embeds cannot target date-based note names or partial ranges, and embedded dynamic content runs in the embedded note's context rather than the active note's.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "8da0b2a50c09d6d3652249e869ba2360352019f2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Full Quoth replacement. Dynbedded renders Quoth code blocks directly",
+   "plugin": "Quoth",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Based on the general idea from Dynamic Embed.",
+   "plugin": "Dynamic Embed",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Dataview will not only be able to show information referenced from the current note",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Plugin that embeds notes, headings and text ranges, substituting dates in names and running embedded dynamic content in the current note's context.",
+ "tags": [
+  "embeds",
+  "wikilinks",
+  "dataview",
+  "date-format"
+ ],
+ "textHash": "ff605de34b99f1e6dc7e58f8475ea87f87adb75e"
+}

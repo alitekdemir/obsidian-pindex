@@ -1,0 +1,133 @@
+{
+ "also": [
+  "flashcards"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat about notes and edit them, with permission levels and one-step undo",
+  "Turn photos, scans and PDFs into Markdown notes with LaTeX formulas",
+  "Test you on your notes with spaced repetition, partial credit and exams",
+  "Run on Grill Cloud, Claude Code, Codex, opencode, your own API key or Ollama",
+  "Use MCP servers, Agent Skills and web search in chat"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Search",
+   "Embeds",
+   "Properties view",
+   "Themes and CSS snippets"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: Grill Cloud starts with free daily credits, then a $7.99/month plan or credit packs; Claude Code, Codex, opencode, your own API key or Ollama avoid it. With Grill Cloud, notes, images and answers pass through the author's server to Anthropic. Detailed docs live in docs/features.md, docs/cloud.md, docs/models.md and docs/troubleshooting.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The author takes a lot of notes to learn new material and needed a way to learn them more deeply.",
+ "primary": "ai",
+ "problem": "Notes taken to learn material sit unread, and photos, scans and PDFs must be transcribed by hand before they can be used.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ce67d86d72a211703abfeef4472ba761c91d43aa",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Chat can run on the Claude Code or Codex already installed on your computer.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Chat can run on the Claude Code or Codex already installed on your computer.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "opencode is an open-source program of the same kind that works with many models.",
+   "plugin": "opencode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Spaced Repetition's ==cloze== and ::/? cards and Anki's {{c1::…}} clozes are used as they are.",
+   "plugin": "Spaced Repetition",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Anki's {{c1::…}} clozes are used as they are.",
+   "plugin": "Anki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Draw it from memory: optional, with the Excalidraw plugin.",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It works in Claude Code, Codex, Cursor and the other agents that read Agent Skills.",
+   "plugin": "Cursor",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "opencode",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic, OpenAI, Google, DeepSeek or OpenAI-compatible API key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Grill Cloud monthly plan",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Excalidraw",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "AI agent for your vault: it chats about and edits notes, turns photos, scans and PDFs into notes, and tests you with spaced repetition.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "spaced-repetition",
+  "fsrs",
+  "anki",
+  "excalidraw",
+  "mcp",
+  "claude-code"
+ ],
+ "textHash": "3c7487eb3b12f6ada26ecce65a206149ef646d34"
+}

@@ -1,0 +1,73 @@
+{
+ "also": [
+  "utilities",
+  "visualization"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Scan computer disk usage",
+  "Map disk contents as a treemap",
+  "Suggest safe items to clear",
+  "Move selected items to Trash",
+  "Restore moved items from history"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only and never loads on mobile; reads outside the vault, makes no network requests, and Empty Trash empties the whole Trash or Recycle Bin after confirmation.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Obsidian provides no way to see what fills the computer disk outside the vault or which files are safe to clear.",
+ "profiledAt": "2026-12-16",
+ "provider": "Google",
+ "readmeHash": "0b05ee48cfdd34e3c1b03c2421d5fa62cae8738f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "On macOS it asks docker system df, docker buildx ls and docker buildx du",
+   "plugin": "Docker",
+   "type": "integrates"
+  },
+  {
+   "evidence": "To judge git worktrees it runs read-only git commands in them",
+   "plugin": "git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Docker",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Disk usage scanner that maps files filling the computer disk, suggests safe items to clear, and moves selected items to Trash or Recycle Bin.",
+ "tags": [
+  "docker",
+  "claude-code",
+  "trash",
+  "macos",
+  "windows",
+  "linux"
+ ],
+ "textHash": "1328304ce7c01ec5dccefdd8ea9de8e7ec860c93"
+}

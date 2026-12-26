@@ -1,0 +1,69 @@
+{
+ "also": [
+  "import",
+  "charts"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import Export.zip or Export.xml as a stream",
+  "Show metric tiles, time series and workouts in a dashboard",
+  "Merge overlapping sleep intervals and chart sleep stages",
+  "Embed charts, values and tables in notes with a code block",
+  "Write health values into daily note properties"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a live health tracker or HealthKit integration; it only reads Apple Health export files you import yourself.",
+ "extras": "Desktop only (isDesktopOnly); no network calls; health-cache.json in the plugin folder holds health data and should be added to .gitignore; requires Obsidian 1.16.2 or newer; CLI commands need Obsidian 1.12.2 or newer and are cut to a limit because answers contain health data.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Apple's Export.xml can reach several gigabytes and ordinary XML parsers load all of it into memory and crash, so the author parses it as a stream and keeps only compact daily aggregates.",
+ "primary": "integrations",
+ "problem": "Apple Health exports are multi-gigabyte XML files that ordinary parsers cannot load, and the data has no way to be viewed or queried inside Obsidian.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "8c014f913158cf42666f8f23a987f7d253bebbff",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "so Bases and Dataview can combine them with the rest of your vault",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "obsidian-shell run turns such an answer into exit 20",
+   "plugin": "obsidian-shell",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Apple Health export (Export.zip or Export.xml from the iPhone Health app)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Imports Apple Health export files and shows health metrics, sleep stages and workouts in a dashboard with charts and tables.",
+ "tags": [
+  "privacy",
+  "offline",
+  "local-first",
+  "cli",
+  "daily-notes",
+  "svg"
+ ],
+ "textHash": "a4605c3e04cf75ef027fbe94b0bccf59a7ef6779"
+}

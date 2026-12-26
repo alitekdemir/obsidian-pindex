@@ -1,0 +1,80 @@
+{
+ "also": [
+  "editing",
+  "links"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Register external Markdown and HTML files and folders",
+  "Browse and search documents in a shelf",
+  "Edit registered Markdown and HTML wording in place",
+  "Copy exact source-line permalinks",
+  "Track read/unread status and pin documents"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Ships as both an Obsidian plugin and a separate local web app; no telemetry or account requirement; desktop beta, with Windows and Linux not yet verified.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted project notes, design documents, and agent-generated reports to stay beside the work they describe while still being easy to find and read.",
+ "primary": "files",
+ "problem": "Project docs and agent reports live in repositories outside the vault, making them hard to find, read, and discuss by exact line.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "893c9d52e4f28f41132a51e74ff0b13035dc8892",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A Claude Code hook does this after every edit Claude makes",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "published Claude Artifacts use claude.ai and resources loaded by that page",
+   "plugin": "Claude Artifacts",
+   "type": "integrates"
+  },
+  {
+   "evidence": "similar to GitHub permalink",
+   "plugin": "GitHub",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js 24 or newer",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Shelf that registers external Markdown and HTML files, reads and edits them in place, and copies exact source-line links.",
+ "tags": [
+  "claude",
+  "ai-agents",
+  "agent-skills",
+  "claude-code",
+  "local-first"
+ ],
+ "textHash": "4c915fd072a5f44a2e6e846c7a9977ac4490cc59"
+}

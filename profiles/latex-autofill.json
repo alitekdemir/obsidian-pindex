@@ -1,0 +1,59 @@
+{
+ "also": [
+  "math"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "search LaTeX formulas by meaning",
+  "insert LaTeX commands into math blocks",
+  "navigate inserted placeholders with Tab",
+  "maintain a personal formula dictionary in Markdown",
+  "wrap commands in inline math outside math blocks"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a LaTeX document compiler or PDF exporter; it only suggests and inserts LaTeX commands inside math blocks.",
+ "extras": "Requires Obsidian 1.7.2 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "autocomplete",
+ "problem": "Obsidian has no built-in way to search LaTeX commands by meaning or navigate placeholders after inserting them into math blocks.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "78f652369aba041699d502248bc2b2eaffd89a7f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plain command list comes from Completr by tth05",
+   "plugin": "Completr",
+   "type": "integrates"
+  },
+  {
+   "evidence": "LaTeX Suite expands short triggers into snippets; LaTeX Autofill finds formulas by meaning. They work well together.",
+   "plugin": "LaTeX Suite",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "IDE-style LaTeX autocomplete that searches formulas by meaning in English or Chinese and navigates inserted placeholders.",
+ "tags": [
+  "chinese",
+  "pinyin",
+  "offline",
+  "local-first",
+  "command-palette",
+  "ribbon"
+ ],
+ "textHash": "f75093b5541975f71774f6978dbfd3ea24615f99"
+}

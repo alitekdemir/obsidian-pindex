@@ -1,0 +1,72 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Write daily Markdown journal entries",
+  "Track moods across custom timeframes",
+  "Log three-state micro-habits with streaks",
+  "Surface AI semantic echoes from past entries",
+  "Export journal data as CSV or JSON"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Bilingual in English and Simplified Chinese; released under the MIT License; original Markdown files are never modified.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Obsidian lacks a private journaling workspace that connects daily entries through moods, micro-habits, and explainable echoes from past writing.",
+ "profiledAt": "2026-12-08",
+ "provider": "Nvidia",
+ "readmeHash": "d7ccb4e2a8d616d88c76ad4c6a61a8443012ff64",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "connecting your own AI model (or local Ollama)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Create an Apple Shortcut using URL obsidian://echo-journal?action=write-today",
+   "plugin": "Apple Shortcuts",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key (DeepSeek, Moonshot/Kimi, Qwen, OpenAI, Claude, Gemini, or Custom)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "A private Markdown journaling plugin for Obsidian that tracks moods, micro-habits, and AI-powered echoes from past entries.",
+ "tags": [
+  "journaling",
+  "mood-tracking",
+  "habit-tracking",
+  "offline",
+  "local-llm",
+  "daily-notes"
+ ],
+ "textHash": "69f2f3ad2cc290182b1b46a5ca98ea465c497421"
+}

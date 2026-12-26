@@ -1,0 +1,72 @@
+{
+ "also": [
+  "code"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render GLB, glTF, STL and other 3D files inline in notes",
+  "Orbit, zoom and pan models and save camera angles into blocks",
+  "Edit glTF/GLB top-level nodes without modifying originals",
+  "Generate or modify models from text prompts in a side panel",
+  "Play glTF/GLB animations and run GLSL shaders"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Full reference, guides and troubleshooting live in a separate documentation index; a German README (README.de.md) exists; Draco-compressed files cannot be read.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The author built it to keep 3D output in place next to its note: regenerate the file and the view updates without a restart.",
+ "primary": "visualization",
+ "problem": "Generated 3D output usually lives next to the note that discusses it, but you have to leave Obsidian to look at it.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "82adc401bcc6be37390b998a2b93753bef358510",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "or a Claude entry of the LLM Endpoint Manager",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "your prompt (and, for a change, the current parts of the model) goes to Anthropic",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible language model endpoint",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Viewer that renders GLB, glTF, STL and other 3D model files inline in notes with orbit, zoom and pan.",
+ "tags": [
+  "3d",
+  "animation",
+  "llm",
+  "openai-compatible",
+  "claude"
+ ],
+ "textHash": "6926beac5465e908faef3320f73d07af0375041a"
+}

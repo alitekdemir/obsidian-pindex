@@ -1,0 +1,65 @@
+{
+ "also": [
+  "attachments",
+  "formats"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Convert PNG and JPEG images to WebP",
+  "Update safe note references after conversion",
+  "Process selected note, text, or files",
+  "Detect animated PNG chunks",
+  "Preserve Markdown code and valid image links"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Account and billing use the Constance v2 service, with a free allowance and purchased balance; error reports are sent to Datadog, while image processing stays local.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "images",
+ "problem": "Converting images to WebP can break existing note links and references.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "8aa796eb84cccd9737c6cd72ec67e40270d128af",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect your Constance account in plugin settings.",
+   "plugin": "Constance",
+   "type": "integrates"
+  },
+  {
+   "evidence": "automatic startup and plugin error reports sent to Datadog",
+   "plugin": "Datadog",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Constance",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Plugin that converts PNG and JPEG images to WebP locally and updates safe note references.",
+ "tags": [
+  "webp",
+  "png",
+  "jpeg",
+  "image-compression",
+  "local-first"
+ ],
+ "textHash": "2944402ee8673d0283c0a52017557f6408fe6aed"
+}

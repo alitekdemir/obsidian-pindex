@@ -1,0 +1,70 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish a note as a Nostr long-form article",
+  "Sign each publish through a NIP-46 remote signer",
+  "Upload embedded and feature images to a Blossom server",
+  "Save an article as an encrypted private draft",
+  "Update a published article and record its identifiers in note properties"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general Nostr client; it only publishes notes as long-form articles and encrypted drafts.",
+ "extras": "Renamed from Obstrlish in 0.2.2; the plugin id and vault folder remain obstrlish. Versions before 0.2.0 stored a pasted private key unencrypted in data.json and now require a remote signer instead. Published articles carry a public client tag naming Nostrlish.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Writers who keep their work in Obsidian have no way to publish it to Nostr under their own identity without copying it into another client.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "11f46c7283c48d37175f9ab57794f4c62b577b4c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Install and enable the BRAT community plugin.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "NIP-46 remote signer (such as Bancwr, Symudol, Amber or nsec.app)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Blossom server",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Nostr relay list (NIP-65) with at least one write relay",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Publishes Markdown notes to Nostr as long-form articles, signing through a remote signer, uploading images to Blossom and saving encrypted drafts.",
+ "tags": [
+  "blog",
+  "articles",
+  "encryption",
+  "image-hosting"
+ ],
+ "textHash": "c9c4a4992e43facc8f745e861693604db4012aaf"
+}

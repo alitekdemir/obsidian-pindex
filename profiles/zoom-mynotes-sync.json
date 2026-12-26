@@ -1,0 +1,75 @@
+{
+ "also": [
+  "syncing",
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Deploy a bundled Python/Playwright sync backend",
+  "Register a recurring background sync job per OS",
+  "Sync Zoom My Notes into Markdown files with YAML frontmatter",
+  "Backfill the full My Notes history",
+  "Generate missing Zoom AI summaries on request"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general Zoom integration or two-way sync; it only pulls Zoom My Notes into the vault.",
+ "extras": "The Python backend is bundled and installed under the vault config folder. It reads Zoom's undocumented internal My Notes API, with ZOOM_LEGACY_UI=1 falling back to the old page scraper. Opt-in summary generation may use Zoom AI credits. Not yet in the community plugin directory; install via BRAT or manually.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Zoom AI Companion notes and transcripts stay inside Zoom, so getting them into a searchable vault means copying them by hand.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "d3c74bf31a18246e4dc949874da2db42b4445e77",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "sync Zoom AI Companion / My Notes (summaries, participants, tags and speaker-attributed transcripts) into your vault",
+   "plugin": "Zoom",
+   "type": "integrates"
+  },
+  {
+   "evidence": "BRAT installs plugins directly from GitHub releases.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Zoom account with My Notes",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python 3.11+",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Web browser (Edge, Chrome or Chromium)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Desktop plugin that deploys a Python/Playwright backend to pull Zoom My Notes summaries, participants, tags and transcripts into vault Markdown files.",
+ "tags": [
+  "meeting-notes",
+  "transcription",
+  "scheduling",
+  "python",
+  "yaml"
+ ],
+ "textHash": "7597764654125565fe2576a9b4c4a8511f40df0e"
+}

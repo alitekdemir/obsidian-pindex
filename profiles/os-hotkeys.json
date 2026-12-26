@@ -1,0 +1,50 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Stores a separate hotkey file for Windows, macOS and Linux",
+  "Switches the active hotkey file automatically by operating system",
+  "Shows a per-OS hotkey table in the settings",
+  "Copies another OS's hotkey setting to the current one",
+  "Restores default hotkeys per command"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Hotkeys"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not system-wide or global hotkeys; it only splits Obsidian's own hotkey settings per operating system.",
+ "extras": "Relies on undocumented Obsidian internals (app.hotkeyManager, vault.readConfigJson, vault.writeConfigJson), so an Obsidian update may require a plugin update; README also available in Korean.",
+ "intent": "improve",
+ "intentEvidence": "Obsidian keeps custom hotkeys in a single file, .obsidian/hotkeys.json.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "hotkeys",
+ "problem": "Obsidian stores Command and Ctrl as the same modifier, so a shortcut set on macOS turns into Ctrl on a synced Windows machine.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "74424debcc5484ea7406d16af198071a08a7b7a5",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Hotkey manager that keeps a separate hotkey file for Windows, macOS and Linux and switches to the right one automatically.",
+ "tags": [
+  "macos",
+  "windows",
+  "linux",
+  "obsidian-sync",
+  "syncthing",
+  "icloud"
+ ],
+ "textHash": "5ed8088a8af2e2af34a407b2973698a4167feac4"
+}

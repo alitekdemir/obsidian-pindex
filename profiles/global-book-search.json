@@ -1,0 +1,90 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search several book catalogues at once",
+  "Merge fields from multiple sources by per-field priority",
+  "Create notes from a frontmatter and body template",
+  "Save cover images into the vault",
+  "Bulk import ISBN lists and browse a Calibre library"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a search across your own vault; it searches external book catalogues and writes book notes from the results.",
+ "extras": "StoryGraph access is an unofficial client using two browser cookies and may break; StoryGraph login and Hardcover/LibraryThing tokens are kept in Obsidian's secret storage per device, while the Google Books key is stored in data.json. LibraryThing Common Knowledge fields come from Wayback Machine copies of book pages. Donations via Ko-fi.",
+ "intent": "improve",
+ "intentEvidence": "It builds on obsidian-book-search-plugin by anpigon.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to gather book metadata from catalogues, so book notes have to be assembled by hand.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "876820c7ff3a50f3e6a3e0d7c59c0e5ee2da21fa",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It builds on obsidian-book-search-plugin by anpigon.",
+   "plugin": "obsidian-book-search-plugin",
+   "type": "extends"
+  },
+  {
+   "evidence": "the plugin runs it on each new note, so Templater commands in your template work",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Your Calibre library, searched or browsed by author, series and tag.",
+   "plugin": "Calibre",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Calibre content server",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "StoryGraph",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Hardcover API token",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "LibraryThing API token",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Books API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Book note builder that searches Goodreads, Google Books, Open Library, StoryGraph, Hardcover, LibraryThing and Calibre, then writes a templated note.",
+ "tags": [
+  "google-books",
+  "open-library",
+  "apple-books",
+  "isbn",
+  "templater",
+  "literature-notes"
+ ],
+ "textHash": "d0d8b69eced69f92eb0b1db86009cac106278cd4"
+}

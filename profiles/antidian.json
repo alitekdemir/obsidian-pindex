@@ -1,0 +1,80 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with an AI agent about vault notes",
+  "Propose in-place edits with accept or reject review",
+  "Undo and redo applied changes from snapshots",
+  "Run slash commands, skills and AGENTS.md instructions",
+  "Connect MCP servers and show a trace of tool calls"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Free with Google sign-in on Antigravity's free plan; desktop only, no mobile; no telemetry; detailed settings and API documented in an external user guide.",
+ "intent": "alternative",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted an agent built for notes that works through Obsidian rather than around it, so edits respect links, trash and rendering.",
+ "primary": "ai",
+ "problem": "Coding agents brought into Obsidian work on raw files, bypassing Obsidian's link handling, trash settings and rendered previews.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "31e5413cbdc712129bb82370048e1c87cfc133ca",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Coming from Anti-dian? See the guide.",
+   "plugin": "Anti-dian",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Coding agents such as Claude Code, Codex, or Gemini CLI can work in a vault folder",
+   "plugin": "Claude Code",
+   "type": "alternative"
+  },
+  {
+   "evidence": "MCP servers such as the Excalidraw MCP companion plugin",
+   "plugin": "Excalidraw MCP companion plugin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Google Antigravity CLI (agy)",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Excalidraw MCP companion plugin",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Sidebar AI agent that searches, reads and edits vault notes through Obsidian, with reviewable edits and undo.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "gemini",
+  "antigravity",
+  "mcp",
+  "agent-skills"
+ ],
+ "textHash": "0fc1771cf9ede468a86775a2a0daa499dca5b558"
+}

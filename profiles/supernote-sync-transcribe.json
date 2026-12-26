@@ -1,0 +1,93 @@
+{
+ "also": [
+  "syncing",
+  "ocr"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Supernote Cloud notebooks",
+  "Render notebook pages as vector ink",
+  "Transcribe handwriting to Markdown",
+  "Export notebooks to Markdown",
+  "Send files back to Supernote"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Unofficial plugin not affiliated with or endorsed by Ratta (Supernote); transcription requires a user-supplied Mistral OCR or OpenAI-compatible endpoint and API key.",
+ "intent": "alternative",
+ "intentEvidence": "Supernote Sync & Transcribe started from raaneem's supernote-cloud-sync and has since become its own plugin.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Supernote handwritten notebooks are not editable or searchable as Markdown in Obsidian without syncing and transcription.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "b8cff5eaa84af0b51017cb44f22cb79747da7863",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Supernote Sync & Transcribe started from raaneem's supernote-cloud-sync and has since become its own plugin.",
+   "plugin": "supernote-cloud-sync",
+   "type": "fork"
+  },
+  {
+   "evidence": "the inspiration for drawing notebook ink as vector strokes on a canvas for crisp, anti-aliased rendering.",
+   "plugin": "supernote-obsidian-plugin",
+   "type": "inspired"
+  },
+  {
+   "evidence": "supernote-typescript — the .note parsing library that decodes notebooks.",
+   "plugin": "supernote-typescript",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Sync your Supernote Cloud notebooks into Obsidian",
+   "plugin": "Supernote Cloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Mistral OCR — point at a Mistral-compatible /ocr endpoint (for example a Bifrost gateway) with model mistral-ocr-latest.",
+   "plugin": "Mistral OCR",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI — point at any OpenAI-compatible chat endpoint with a vision-capable model.",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Supernote Cloud",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Mistral OCR or OpenAI-compatible API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Supernote sync plugin that mirrors Cloud notebooks into a vault, renders pages as vector ink, and transcribes handwriting to Markdown with AI OCR.",
+ "tags": [
+  "transcription",
+  "handwriting",
+  "mistral",
+  "openai-compatible",
+  "vision-models"
+ ],
+ "textHash": "b324f649b311241253fe0138b61de9e3aefe8d90"
+}

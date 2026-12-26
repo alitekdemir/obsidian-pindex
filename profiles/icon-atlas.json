@@ -1,0 +1,79 @@
+{
+ "also": [
+  "appearance",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Assign icons to files, folders, tags and properties",
+  "Match icons automatically by folder name, file name or file type",
+  "Apply icon rules by folder, name pattern, tag or property",
+  "Store icons in note properties for AI agents to set",
+  "Import existing icons from Iconize and Iconic"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "About 4 MB because all icons are bundled; makes no network requests. Icons can be set by AI agents through note properties or Obsidian's command line interface. Icon choices are stored in data.json by file path.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "icons",
+ "problem": "Obsidian's file explorer shows the same plain icons for everything, so folders and file types are hard to tell apart at a glance.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "b05475c90fedb14fc9c9b6a857f54ff01ad2e7d2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Afterwards disable the other plugin and restart Obsidian, or its icons stay on screen next to these.",
+   "plugin": "Iconize",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Afterwards disable the other plugin and restart Obsidian, or its icons stay on screen next to these.",
+   "plugin": "Iconic",
+   "type": "replaces"
+  },
+  {
+   "evidence": "for example over the MCP server of Cipher Sync",
+   "plugin": "Cipher Sync",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Iconize",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Iconic",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Assigns icons to files, folders, tags and properties from twelve bundled icon packs, with automatic matching, rules and per-note properties.",
+ "tags": [
+  "icon-picker",
+  "file-explorer",
+  "color-coding",
+  "offline",
+  "ai-agents",
+  "svg",
+  "migration"
+ ],
+ "textHash": "abea44581f0f94a26bec13fde5078604a166efa0"
+}

@@ -1,0 +1,67 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Intercept window close and show a reflection prompt before quitting",
+  "Configure action buttons that cancel quit, close the app, open a note, run a command, or open a URL",
+  "Edit prompt title, Markdown body and buttons in a modal with live preview, inline or from a linked note",
+  "Intercept Android back-button minimize requests and ask before exiting",
+  "Write quit-attempt diagnostics to a vault file and a developer trace log"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview",
+   "Embeds",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Depends on Obsidian/Electron internals that a future release could change; registering a quit task breaks Reload app without saving — disable the plugin if you need that command.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "A chance to look at where you are before you leave.",
+ "primary": "utilities",
+ "problem": "Obsidian closes instantly on quit, giving no chance to pause and reflect before leaving the app.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "19f9f88551a4f172300f025e3badbc141943233b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The embedded Markdown editor in src/markdown-editor.ts is ported from EmbeddableMarkdownEditor by Fevol",
+   "plugin": "EmbeddableMarkdownEditor",
+   "type": "fork"
+  },
+  {
+   "evidence": "with the prototype-extraction technique originally from mgmeyers/obsidian-kanban",
+   "plugin": "mgmeyers/obsidian-kanban",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Meta Bind controls and task checkboxes all work inside it",
+   "plugin": "Meta Bind",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Quit interceptor that shows a reflection prompt with editable title, Markdown body and action buttons before the window closes.",
+ "tags": [
+  "android",
+  "embeds",
+  "wikilinks",
+  "checkboxes",
+  "reminders"
+ ],
+ "textHash": "0dbc7f9799040e6d52e449f2be364a70a6525f5d"
+}

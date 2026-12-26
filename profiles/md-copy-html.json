@@ -1,0 +1,45 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Convert the current note into a single self-contained HTML file",
+  "Apply inline light article styling to tables, code blocks, callouts and task lists",
+  "Embed note images as base64 data",
+  "Place the HTML file on the system clipboard",
+  "Delete older temp exports and clean up on unload"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a link-sharing or publishing service; it only writes a local HTML file and places that file on the clipboard.",
+ "extras": "Desktop only. LaTeX math stays as source text, Mermaid and Dataview blocks come out as static output, and internal wikilinks become plain text. Writes one HTML file to the OS temp directory and runs a local system command (osascript or PowerShell) to set the clipboard; no network access. README is bilingual English and Chinese.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted the exported HTML file on the clipboard so the next step is Cmd/Ctrl+V in a chat window, instead of leaving a file on disk to find.",
+ "primary": "export",
+ "problem": "Exported notes usually land on disk as a file to hunt for, or must be shared as a link, when the goal is simply to paste a formatted document into a chat window.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "10011b3381a7594c9d9ebcd8499c1a7ea15b06d4",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Command that turns the current note into a self-contained, inline-styled HTML file and puts the file itself on the clipboard for pasting into chat apps.",
+ "tags": [
+  "clipboard",
+  "wechat",
+  "telegram"
+ ],
+ "textHash": "504bfedb9c3347b5231b32e56dc46ec4423ddf63"
+}

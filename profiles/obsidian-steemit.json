@@ -1,0 +1,68 @@
+{
+ "also": [
+  "publishing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish the current note to Steemit as a post",
+  "Import a post from a URL",
+  "Check the stored posting key against the account",
+  "Read front-matter categories, tags and permlink",
+  "Exclude HTML-comment sections from the published post"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a Steemit reader or client; it publishes notes as posts and can import a post from a URL.",
+ "extras": "Security warnings: the posting key sits in Obsidian's Keychain where other plugins in the same vault can read it, only a posting key is accepted (never master, active or owner), it is device-local so it must be re-entered per device, and a footer linking to the plugin is appended to published posts; old data.json key copies may remain in backups, sync history or git.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to post a note to Steemit, so publishing means copying markdown out of the vault.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "bf5b4d4164ea7b827b83b6b2c22068470954d262",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Post directly to your Steemit from Obsidian.",
+   "plugin": "Steemit",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Dataview also reads the fields, tags and links inside comments.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Steemit",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Steemit private posting key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Steemit publisher that uploads the current note as a post, with front-matter metadata, HTML-comment exclusions, and posting-key checks.",
+ "tags": [
+  "blog",
+  "secret-storage",
+  "dataview",
+  "yaml"
+ ],
+ "textHash": "cf48c18249c105e65b3ec551ec1c7d2f9ba2b908"
+}

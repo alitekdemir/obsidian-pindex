@@ -1,0 +1,92 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Connect AI providers",
+  "Search vault notes",
+  "Draft Markdown notes",
+  "Review note changes",
+  "Export chat transcripts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only (no mobile); Windows tested live, macOS/Linux untested. Promotes the author’s paid MechApe Desktop via an optional sidebar link. MIT licensed; cloud-provider fees are separate.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to chat with AI models about vault notes and safely apply proposed Markdown changes from the sidebar.",
+ "profiledAt": "2026-12-04",
+ "provider": "Nvidia",
+ "readmeHash": "4db0d77a2f6b5026a0bb473c3fbfae265f1cdc9b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect Ollama, OpenRouter, Anthropic, or an OpenAI-compatible endpoint",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect Ollama, OpenRouter, Anthropic, or an OpenAI-compatible endpoint",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect Ollama, OpenRouter, Anthropic, or an OpenAI-compatible endpoint",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenRouter API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible server",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "MechApe Desktop",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Sidebar AI companion that connects Ollama, OpenRouter, Anthropic, or OpenAI-compatible models to search notes, draft content, and propose reviewed Markdown edits.",
+ "tags": [
+  "ollama",
+  "openrouter",
+  "anthropic",
+  "openai-compatible",
+  "ai-chat",
+  "local-llm"
+ ],
+ "textHash": "eb9cf77b4fff7e1f38bde8850a54f0874515e048"
+}

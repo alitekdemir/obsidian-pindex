@@ -1,0 +1,90 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Encrypt whole notes in place",
+  "Encrypt inline blocks and text selections",
+  "Unlock notes with password, TOTP, or recovery key",
+  "Auto-lock unlocked notes on focus loss",
+  "Decrypt notes offline without Obsidian"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Not yet listed in the community store (manual install for now). While a note is unlocked its plaintext is indexed and synced, and file names remain plaintext; decrypt all notes before uninstalling or they cannot be reopened by the plugin.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian has no built-in way to encrypt individual notes or fragments, so sensitive content stays exposed in a plain, indexed vault.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "c2fafa674a648ed919a0ebf2c16699ff8ac61ee4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Think of WPS's shadow file: present while editing, deleted on close.",
+   "plugin": "WPS",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Works with Obsidian Sync, Remotely Save, Git and similar sync schemes.",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Works with Obsidian Sync, Remotely Save, Git and similar sync schemes.",
+   "plugin": "Remotely Save",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Works with Obsidian Sync, Remotely Save, Git and similar sync schemes.",
+   "plugin": "Git",
+   "type": "integrates"
+  },
+  {
+   "evidence": "TOTP QR codes are generated locally (never networked) for Authy / Google Authenticator / 1Password.",
+   "plugin": "Authy",
+   "type": "integrates"
+  },
+  {
+   "evidence": "TOTP QR codes are generated locally (never networked) for Authy / Google Authenticator / 1Password.",
+   "plugin": "Google Authenticator",
+   "type": "integrates"
+  },
+  {
+   "evidence": "TOTP QR codes are generated locally (never networked) for Authy / Google Authenticator / 1Password.",
+   "plugin": "1Password",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Authenticator app (Authy, Google Authenticator, or 1Password)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Encryption plugin that seals chosen notes and inline blocks with password, TOTP, or recovery key, leaving the rest of the vault plain.",
+ "tags": [
+  "encryption",
+  "password-protection",
+  "secret-storage",
+  "privacy",
+  "offline",
+  "local-first"
+ ],
+ "textHash": "d431c8a1600ac4b0354f231c592c9abc72ab3931"
+}

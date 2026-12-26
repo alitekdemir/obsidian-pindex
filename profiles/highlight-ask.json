@@ -1,0 +1,76 @@
+{
+ "also": [
+  "sidebar",
+  "review"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Review highlights, questions, answers, and annotations as sidebar cards",
+  "Add personal annotations to highlighted passages with yellow highlights",
+  "Create question-and-answer cards on purple highlights and edit them in the sidebar",
+  "Ask follow-up questions by right-clicking selected card text",
+  "Search and filter cards by keyword or annotation type"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an AI chat plugin; reviewing highlights, annotating, and Q&A cards work locally with no AI service or account.",
+ "extras": "Warns that opening a note with the sidebar visible can change the file, that %%hqa:…%% comment data is unencrypted and travels with shared files, and that skill scans may send sensitive content to the model provider.",
+ "intent": "alternative",
+ "intentEvidence": "If you used obsidian-highlight-qa, disable that version first to avoid loading both plugins.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "Obsidian's highlight colors mark text but give no way to attach questions, answers, or personal notes to a highlight or review them together in one place.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "dbc9b830ee4d534226e8f4b914440094cb0d346e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If you used obsidian-highlight-qa, disable that version first to avoid loading both plugins.",
+   "plugin": "obsidian-highlight-qa",
+   "type": "replaces"
+  },
+  {
+   "evidence": "With both installed, the sidebar shows answers saved by the skill.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Codex then reads the specified note and writes questions and answers back to it",
+   "plugin": "obsidian-ask",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sidebar cards that turn Obsidian's built-in highlight colors into reviewable Q&A cards and personal annotations, with follow-up questions.",
+ "tags": [
+  "annotations",
+  "highlights",
+  "codex",
+  "agent-skills"
+ ],
+ "textHash": "268ab21bb036713e795f49f243ded50da80795ec"
+}

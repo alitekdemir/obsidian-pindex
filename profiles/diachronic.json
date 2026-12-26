@@ -1,0 +1,83 @@
+{
+ "also": [
+  "collaboration"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Mark edits as word-level insertions, deletions and replacements in CriticMarkup",
+  "Accept or reject suggestions one by one or all at once",
+  "Save, compare word by word, and restore note versions (stands)",
+  "Review changes and comment threads in a sidebar with replies and resolve",
+  "Send notes back and take over returned files as next rounds, with redline PDF export"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a linguistics or timeline tool; it tracks edits and versions in Markdown notes.",
+ "extras": "Full documentation lives in a separate index (getting started, how-tos, reference); README lists known limits, e.g. stands folders appear in search until excluded.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "review",
+ "problem": "Obsidian offers no way to review edits word by word or keep per-note versions, so reworking a received Markdown file loses track of what changed.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "3ab5f5dec38762c1ffae5abf1490fd38ac11f04e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Install the BRAT plugin, choose Add beta plugin and enter the repository johannes-kaindl/diachronic.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "one from LLM Endpoint Manager if it is installed, otherwise one from the list in Diachronic's settings",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With Koda installed, Diachronic offers it three tools: propose a revision of a tracked note",
+   "plugin": "Koda",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Koda",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "language model endpoint",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Track changes for Markdown notes: per-note versions, word-level suggestions you accept or reject, comments, and a review sidebar.",
+ "tags": [
+  "criticmarkup",
+  "diff",
+  "comments",
+  "version-history",
+  "llm",
+  "cli"
+ ],
+ "textHash": "9e754349ba4934079cc1e11962973f62b119e5f2"
+}

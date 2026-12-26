@@ -1,0 +1,61 @@
+{
+ "also": [
+  "tasks",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Draw Gantt timelines from task dates",
+  "Group recurring tasks into summary rows",
+  "Filter tasks by date range and count",
+  "Jump from chart bars to task lines",
+  "Color-code tasks by completion state"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Only top-level tasks are read; nested sub-tasks are ignored, and the plugin makes no network requests.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "charts",
+ "problem": "Markdown task lists do not show how long tasks stayed open, what repeats, or what slipped over time.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "99c7efbe4a29f996ceabdeab3f3c67a98ba0fedc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Taskscape reads lines in the emoji task format used by the Tasks plugin",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Taskscape can visualize the tasks Clockwork Tasks creates",
+   "plugin": "Clockwork Tasks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Gantt and summary visualization that reads Markdown tasks from a vault file and draws due-to-done timelines and grouped recurring-task rows.",
+ "tags": [
+  "gantt",
+  "tasks-plugin",
+  "recurring-tasks",
+  "habit-tracking",
+  "timeline"
+ ],
+ "textHash": "cef9278ae8004950534b99daae6a056c53f8f1f1"
+}

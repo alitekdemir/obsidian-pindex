@@ -1,0 +1,61 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Jump to files by name, alias or folder path",
+  "Search note lines with plain text or JavaScript regular expressions",
+  "Preview the note around each matching line",
+  "Replace matches in one line or in all notes with Vim-style groups",
+  "Hide paths with persistent regular-expression exclude patterns"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Quick switcher",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not only a file switcher: it also searches and replaces text across notes.",
+ "extras": "No settings; exclude patterns are stored in the plugin's data.json and dialog sizes are kept per device. Regular expressions that run too long are detected and skipped. Mobile behaviour differs: no preview on phones and no keyboard selection.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To bring IntelliJ IDEA's Go to File, Find in Files and Replace in Files dialogs to Obsidian.",
+ "primary": "search",
+ "problem": "Obsidian's quick switcher and search do not match aliases and folder paths together, and bulk regular-expression replacement across notes needs another tool.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "a855ef1704164de45589abff0f5e9a812e4ecb06",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Inspired by Go to File, Find in Files, and Replace in Files in IntelliJ IDEA.",
+   "plugin": "IntelliJ IDEA",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Some ideas for the query of Go to file come from Another Quick Switcher by Tadashi Aikawa.",
+   "plugin": "Another Quick Switcher",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Keyboard-driven pair of dialogs that jump to files by name, alias or folder and find or replace text across notes with regular expressions.",
+ "tags": [
+  "fuzzy-search",
+  "regex",
+  "find-and-replace",
+  "aliases",
+  "keyboard-navigation"
+ ],
+ "textHash": "7f06ad58a649cb215bee4002ab173eb0eec6d1cd"
+}

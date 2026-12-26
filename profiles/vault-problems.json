@@ -1,0 +1,53 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "suggest installing Vault Caretaker",
+  "prompt self-uninstallation",
+  "display successor notice",
+  "preserve legacy settings"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a vault checker; it only suggests installing Vault Caretaker and removing itself.",
+ "extras": "Settings remain in data.json so Vault Caretaker can import them on first start.",
+ "intent": "alternative",
+ "intentEvidence": "The same plugin under its new name",
+ "lifecycle": "deprecated",
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Users who install this deprecated plugin need to be redirected to Vault Caretaker because it no longer checks vaults.",
+ "profiledAt": "2026-12-08",
+ "provider": "Nvidia",
+ "readmeHash": "805dd281861ab2da92c790a249713a53f7eb4f36",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The same plugin under its new name",
+   "plugin": "Vault Caretaker",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": "Vault Caretaker",
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Vault Caretaker",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Deprecated plugin that only suggests installing Vault Caretaker and uninstalling itself.",
+ "tags": [
+  "plugin-management",
+  "migration"
+ ],
+ "textHash": "89a54f8285afc19a07baa6114772ff460331f7bb"
+}

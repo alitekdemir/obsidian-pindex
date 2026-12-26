@@ -1,0 +1,101 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Read, write, and search vault notes",
+  "Chat with AI providers in Obsidian",
+  "Connect external agents via MCP and CLI",
+  "Generate images, audio, and video",
+  "Search notes semantically and analyze data"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Mobile support is experimental; MCP, semantic search, and local providers are desktop-only, and detailed setup is in external guides.",
+ "intent": "alternative",
+ "intentEvidence": "Nexus is the successor to Claudesidian.",
+ "lifecycle": "experimental",
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way for AI agents or chat models to read, write, search, and automate vault notes in natural language.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "e44ef58d398dc615b53c776c623de93b02cdf87d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Nexus is the successor to Claudesidian.",
+   "plugin": "Claudesidian",
+   "type": "alternative"
+  },
+  {
+   "evidence": "From external agents like Claude Desktop, Claude Code, Codex CLI, Antigravity, Cursor, Cline, and other MCP clients",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "From external agents like Claude Desktop, Claude Code, Codex CLI, Antigravity, Cursor, Cline, and other MCP clients",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "From external agents like Claude Desktop, Claude Code, Codex CLI, Antigravity, Cursor, Cline, and other MCP clients",
+   "plugin": "Cursor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "configure a direct OpenAI or Anthropic API key in Nexus",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "configure a direct OpenAI or Anthropic API key in Nexus",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "MCP client such as Claude Desktop or Cursor",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "AI provider account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Agentic AI plugin that gives built-in chat and external MCP agents access to read, write, search, and manage vault notes.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "mcp",
+  "claude",
+  "claude-code",
+  "openai",
+  "gemini",
+  "semantic-search"
+ ],
+ "textHash": "510a62cb38f6eb3682c32aebe783e42feeb3b4cb"
+}

@@ -1,0 +1,129 @@
+{
+ "also": [
+  "interface",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Register folders as object types with icons, colors and default properties",
+  "Browse types, folders and files in a sidebar navigator",
+  "Show type pages and folder boards with Bases views",
+  "Add banners, icons, chips and properties to notes",
+  "Show a Home dashboard, calendar tasks and a new-tab search panel"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Search",
+   "Quick switcher",
+   "Daily notes",
+   "Bookmarks",
+   "Bases",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a typing or text-folding tool; it turns vault folders into object types with pages, boards and navigation.",
+ "extras": "Ships a demo vault; some companion plugins are by the same author; the README notes it wraps Obsidian internals (embed factory for .base files, File explorer reveal, New tab command) and undoes this when disabled. Weather is off by default and no other network requests are made.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted folder-based object types like those in object-based note apps.",
+ "primary": "navigation",
+ "problem": "Folders in Obsidian carry no notion of an object type, so there are no type pages, boards, banners or type-aware navigation built from them.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "8e074bfbd1dac394ba0f7839a25ea19fdd337192",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "a Notion-like search panel in every new tab",
+   "plugin": "Notion",
+   "type": "inspired"
+  },
+  {
+   "evidence": "With Folder notes, clicking a folder opens its folder note with a board of that folder's notes.",
+   "plugin": "Folder notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Lucide icons, your Iconize icon packs, emoji or an image",
+   "plugin": "Iconize",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Notion-style Board / List / Feed views for type pages and boards",
+   "plugin": "Extended Base",
+   "type": "integrates"
+  },
+  {
+   "evidence": "TaskNotes — one note per task; add them in natural language",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Tasks — the checkbox tasks the Tasks plugin tracks",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "List values show as chips you can colour (shared with Pretty Properties when installed)",
+   "plugin": "Pretty Properties",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Folder notes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Iconize",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Extended Base",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "open-meteo.com",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Turns folders into object types, adding a sidebar navigator, type pages, folder boards, a Home dashboard, calendar tasks and a new-tab search panel.",
+ "tags": [
+  "notion",
+  "folder-notes",
+  "file-explorer",
+  "dashboard",
+  "banner",
+  "daily-notes"
+ ],
+ "textHash": "e7f6783268aac06257ebf4ec291242eec215ed23"
+}

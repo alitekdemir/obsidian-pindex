@@ -1,0 +1,71 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Paste GPT responses as editable Markdown",
+  "Preserve LaTeX formulas, tables, and code",
+  "Preserve Mermaid diagrams",
+  "Copy images, SVG, and interactive charts from web pages",
+  "Run interactive figures from attached source code"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid",
+   "Math"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Full copy requires the free Answer Bridge Chrome extension; the auto-save three-angle feature shown in the screenshot is not yet released, and the published extension only replays states saved via Record Interaction when no source code is attached.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Copying GPT answers from ChatGPT web or Codex App can omit images, SVG, columns, interactive charts, and formatting such as headings, LaTeX, tables, and code.",
+ "profiledAt": "2026-12-13",
+ "provider": "Google",
+ "readmeHash": "29d2aafcc872df2f84f40add6fe01dfec2571ace",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "需要同时安装免费 Chrome 扩展 Answer Bridge",
+   "plugin": "Answer Bridge",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ChatGPT 网页和 Codex App 的原生复制可能遗漏这些内容",
+   "plugin": "ChatGPT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ChatGPT 网页和 Codex App 的原生复制可能遗漏这些内容",
+   "plugin": "Codex App",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Answer Bridge",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Obsidian plugin that pastes GPT responses as editable Markdown preserving headings, LaTeX, tables, code, and Mermaid diagrams.",
+ "tags": [
+  "ai-chat",
+  "openai",
+  "mermaid",
+  "clipboard"
+ ],
+ "textHash": "0716e4e7a4d9b404bf6d4d464943a2dd13ed39b1"
+}

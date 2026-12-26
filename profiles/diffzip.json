@@ -1,0 +1,64 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create differential ZIP backups",
+  "Restore selected file revisions",
+  "Sync backups to S3 or desktop folder",
+  "Encrypt and split ZIP outputs",
+  "Manage backup catalogue and settings"
+ ],
+ "coreOverlap": {
+  "features": [
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Anywhere backup destination is labeled bleeding edge and not safe; encrypted ZIPs require OpenSSL decryption; selective sync requires S3-compatible storage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "backup",
+ "problem": "Obsidian lacks built-in incremental ZIP backups that store only changed files and support restore from backup history.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "5fcebc7fa3fd2d01586cca09e13174b4a673f61a",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "S3-compatible bucket",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenSSL",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "7Z or compatible archiver",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Differential ZIP backup plugin that stores changed vault files in split, optionally encrypted ZIPs and restores revisions.",
+ "tags": [
+  "zip",
+  "s3",
+  "encryption",
+  "version-history"
+ ],
+ "textHash": "1a2e892eb86247f1500b4195412bd7fad08e8b0c"
+}

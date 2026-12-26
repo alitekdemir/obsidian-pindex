@@ -1,0 +1,89 @@
+{
+ "also": [
+  "project-management"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Run daily tasks with start/stop timers and configurable time slots",
+  "Create and run daily, weekly, and monthly routines",
+  "Link tasks to projects and open project board views",
+  "Review execution logs and yearly heatmap data",
+  "Hand tasks to AI CLIs in an embedded terminal (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "AI task features need a paid Pro license and desktop only; the plugin's only network use is license verification, and it reads CLI session and settings files outside the vault. Full documentation is on an external site.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built for execution-first task management: decide what to do now, run it, and keep a reliable log of what actually happened.",
+ "primary": "tasks",
+ "problem": "Task managers help you plan work but not carry it out, leaving no reliable record of what you actually did and when.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "3dab03fcf874b8e6034c58a18e5e3c3b31676872",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "hand off work to Claude Code, Codex, or Cursor and run it in a terminal",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "hand off work to Claude Code, Codex, or Cursor and run it in a terminal",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "hand off work to Claude Code, Codex, or Cursor and run it in a terminal",
+   "plugin": "Cursor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Export tasks to Google Calendar URL scheme.",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "TaskChute Pro license",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code, Codex, or Cursor CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js (macOS and Linux terminals)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Official TaskChute plugin that runs a daily task list with start/stop timers, time slots, routines, project boards, and execution logs.",
+ "tags": [
+  "time-tracking",
+  "time-blocking",
+  "routines",
+  "tasks-plugin",
+  "ai-agents",
+  "claude-code",
+  "google-calendar"
+ ],
+ "textHash": "575eee4203f1d247ede233abbeb549404375f939"
+}

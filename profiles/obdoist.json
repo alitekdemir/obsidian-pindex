@@ -1,0 +1,80 @@
+{
+ "also": [
+  "project-management",
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Capture tasks from natural-language input",
+  "Browse tasks in list, board, calendar and Gantt views",
+  "Track habits with streaks, completion rates and heatmaps",
+  "Link tasks and habits to goals with key results",
+  "Filter tasks with Todoist-style queries"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Todoist client or sync tool; it manages tasks stored as Markdown lines inside the vault.",
+ "extras": "Optional Obdoist Pro (36 € a year via Paddle, coming soon) adds email reminders and two-way Google Calendar or Outlook sync; the plugin shows a support request after a 7-day habit streak or 50 completed tasks. Detailed documentation lives in an external guide.",
+ "intent": "alternative",
+ "intentEvidence": "Todoist-style task management for Obsidian, built on plain Markdown.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted tasks to stay as readable Markdown lines in the vault, reuse the Obsidian Tasks emoji format, and keep tasks, habits and goals in one place.",
+ "primary": "tasks",
+ "problem": "Markdown checkboxes alone give no inbox, schedule, project, habit or goal views, so tasks spread across notes are hard to plan and review.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "a9c72ab328677004277db8acd6369939ca2476cd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It speaks the Obsidian Tasks format. Dates, priorities, recurrence and dependencies use the same emojis",
+   "plugin": "Obsidian Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It is inspired by the way Todoist organizes tasks",
+   "plugin": "Todoist",
+   "type": "inspired"
+  },
+  {
+   "evidence": "two-way sync with Google Calendar or Outlook",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "MCP client such as Claude or Cursor",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Obdoist Pro subscription",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Todoist-style task manager over plain Markdown lines, with Inbox, Today, projects, labels, habits, goals and list, board, calendar and Gantt views.",
+ "tags": [
+  "todoist",
+  "gantt",
+  "kanban",
+  "habit-tracking",
+  "goals",
+  "natural-language-dates",
+  "ics",
+  "mcp"
+ ],
+ "textHash": "3900799692c4c72320bb245c5e0b76094e61d71c"
+}

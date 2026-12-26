@@ -1,0 +1,106 @@
+{
+ "also": [
+  "import",
+  "formats"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export notes to Word, PDF, LaTeX, HTML, EPUB and many other formats through Pandoc templates",
+  "Import documents and convert them into notes with fine-grained reading and writing options",
+  "Install, update and remove Lua filters from an in-plugin store, or add filters of your own",
+  "Run Pandoc WASM inside Obsidian for export and import on mobile devices",
+  "Handle Obsidian syntax on export: embeds, Excalidraw drawings, Dataview queries, callouts and more"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Discloses network calls to api.github.com, raw.githubusercontent.com and cdn.jsdelivr.net for version checks, the filter store and Typst installs; Pandoc WASM takes about 56 MB in the plugin folder and syncs along with the vault; the full user guide is available inside the plugin via the command palette.",
+ "intent": "alternative",
+ "intentEvidence": "This plugin began as a fork of Enhancing Export by YISH (@mokeyish)",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The author, a Religious Studies scholar, built it for his own research and his university teaching of information technologies in scientific research.",
+ "primary": "export",
+ "problem": "Exporting notes to Word, PDF, LaTeX and other formats means leaving Obsidian for the Pandoc command line, and other export plugins mishandle Obsidian's syntax.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "9b62c7aeebb92aefa1ed10301f064fb4c96ef157",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin began as a fork of Enhancing Export by YISH (@mokeyish)",
+   "plugin": "Enhancing Export",
+   "type": "fork"
+  },
+  {
+   "evidence": "The plugin drives Pandoc, but Pandoc has to be installed first",
+   "plugin": "Pandoc",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Dataview queries are exported the way they look in the note",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Excalidraw drawings reach the document as pictures rather than as the JSON they are stored as",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Resolves Better BibTeX citekeys against a running Zotero",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Better BibTeX for the Zotero filter the catalogue also offers",
+   "plugin": "Better BibTeX",
+   "type": "integrates"
+  },
+  {
+   "evidence": "you can do that with BRAT plugin",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Pandoc",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "a LaTeX distribution (MiKTeX, TeX Live or TinyTeX)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Better BibTeX",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Graphical interface for Pandoc export and import: templates for Word, PDF, LaTeX, HTML, EPUB and more, a Lua filter store, and mobile support via Pandoc WASM.",
+ "tags": [
+  "pandoc",
+  "docx",
+  "epub",
+  "typst"
+ ],
+ "textHash": "41911a300a68abdfa1f77d7011d6d8862533aebd"
+}

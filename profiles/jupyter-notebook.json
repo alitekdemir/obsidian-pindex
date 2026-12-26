@@ -1,0 +1,80 @@
+{
+ "also": [
+  "editing",
+  "formats"
+ ],
+ "audience": [
+  "developers",
+  "academics",
+  "data scientists"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Edit and run .ipynb cells",
+  "Manage local Python environments and packages",
+  "Check missing imports while editing",
+  "Render and export notebook outputs",
+  "Index notebook Markdown for backlinks and Dataview"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Tags view",
+   "Graph view",
+   "Outline",
+   "Properties view",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; remote Jupyter servers and notebook widgets are not supported; relies on guarded internal Obsidian interfaces; enable Detect all file extensions to see .ipynb files; conflicts with other .ipynb viewers.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Run Python where you keep your notes and connect notebooks to your knowledge.",
+ "primary": "code",
+ "problem": "Obsidian cannot natively edit or execute Jupyter notebooks, so Python work and notes live in separate apps.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "453167b70c2cb2976c330b98013552b9f5482849",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "query saved values through optional Dataview integration",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Run a registered Jupyter kernel",
+   "plugin": "Jupyter",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Notebook editor that runs native .ipynb files in Obsidian with local Python environments, dependency checks, Markdown previews, and saved outputs.",
+ "tags": [
+  "python",
+  "notebook",
+  "dataview",
+  "local-first"
+ ],
+ "textHash": "a6a29e7e8961fcd2cc6a80a664ce264202e75388"
+}

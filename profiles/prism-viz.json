@@ -1,0 +1,79 @@
+{
+ "also": [
+  "charts",
+  "data"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Render sandboxed viz blocks",
+  "Build charts from tables, frontmatter and tasks",
+  "Create dashboards and widgets",
+  "Export blocks as PNG, SVG, CSV or HTML",
+  "Provide an agent skill and render CLI"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid",
+   "Math",
+   "Bases",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a syntax highlighter; it renders sandboxed charts, diagrams and dashboards from viz blocks.",
+ "extras": "Desktop app needed for the render CLI and page monitor; network access is off by default; optional Spotify playback on macOS; the agent skill install writes outside the vault only when run manually.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To let Claude Code and Codex render, check and fix the visualizations they write, using notes as the data source.",
+ "primary": "visualization",
+ "problem": "Obsidian notes lack a safe, offline way to turn tables, frontmatter and code into interactive charts and dashboards that AI agents can render and fix.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "dd9d4b498f2ecc1a8d2486f9f5f38bb9c52369db",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Convert Charts blocks: move the ```chart blocks of Obsidian Charts to Prism with one command.",
+   "plugin": "Obsidian Charts",
+   "type": "replaces"
+  },
+  {
+   "evidence": "built so Claude Code and Codex can render, check and fix what they write",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "built so Claude Code and Codex can render, check and fix what they write",
+   "plugin": "Codex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code or Codex",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Sandboxed, theme-aware renderer for interactive charts, diagrams, dashboards and formulas from viz code blocks, with an agent skill for AI coding tools.",
+ "tags": [
+  "dashboard",
+  "mermaid",
+  "ai-agents",
+  "claude-code",
+  "codex",
+  "agent-skills",
+  "javascript"
+ ],
+ "textHash": "05f082c7127c3cc46154f65e70f2f6113a4858d3"
+}

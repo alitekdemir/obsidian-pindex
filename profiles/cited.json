@@ -1,0 +1,75 @@
+{
+ "also": [
+  "research",
+  "search"
+ ],
+ "audience": [
+  "researchers",
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Answer questions about the vault with cited claims",
+  "Check each citation against Claude's tool-call transcript",
+  "Browse claim-grouped sources with highlighted passages",
+  "Scope a question to a folder, note or selection",
+  "Export an answer to a footnoted note"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a bibliography or reference manager; it answers questions about your vault and cites the notes Claude actually read.",
+ "extras": "Desktop only, since it needs direct filesystem access. Read-only except when you explicitly export to a note; conversation history is capped at 50 archived conversations.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted answers that can be trusted because every claim shows where it came from, instead of a black-box LLM answer.",
+ "primary": "ai",
+ "problem": "An LLM answer about a vault asserts claims without showing which notes back them, and citations it reports itself can be invented.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "9518db2a09ab3021e3f6f4c311d243778d9eec0e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "it runs your own claude CLI locally, read-only, against your own vault",
+   "plugin": "Claude CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Auto-detected via a login-shell PATH lookup (same approach as Terminus)",
+   "plugin": "Terminus",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "claude CLI",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Claude Code auth token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Vault question-answering tool that answers with claim-grouped citations verified against Claude's own file-read transcript.",
+ "tags": [
+  "claude",
+  "llm",
+  "citations",
+  "cli",
+  "ai-chat"
+ ],
+ "textHash": "eba902bbf28a02af6c0183e7f2560f08b3f67f07"
+}

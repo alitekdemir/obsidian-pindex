@@ -1,0 +1,66 @@
+{
+ "also": [
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render a circular year heatmap from daily-note fields",
+  "Draw several habits as concentric rings",
+  "Track habits to build or avoid with streaks, goals and slip limits",
+  "Zoom into a month and open a day's note on click",
+  "Render custom data from DataviewJS queries"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a scheduling or event calendar; it only draws habit data from daily-note fields as a circular heatmap.",
+ "extras": "The radial-year code block needs no other plugins; the DataviewJS path is optional. Version 0.1.x, in active development, with a published roadmap. The plugin never creates notes.",
+ "intent": "alternative",
+ "intentEvidence": "Coming from Heatmap Calendar? It takes the same data shape, so change renderHeatmapCalendar to renderRadialYear",
+ "lifecycle": "experimental",
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian has no built-in view for seeing a whole year of daily-note habit data at a glance, so runs of consistency and gaps stay hidden in individual notes.",
+ "profiledAt": "2026-12-20",
+ "provider": "Decart",
+ "readmeHash": "d6f568df71cfcddcbae8259cdfab161b822f4136",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Coming from Heatmap Calendar? It takes the same data shape, so change renderHeatmapCalendar to renderRadialYear",
+   "plugin": "Heatmap Calendar",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Optional: the Dataview plugin, with Enable JavaScript Queries turned on",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Circular year heatmap that renders daily-note fields as one ring per habit, with streaks, weekly goals and month zooming.",
+ "tags": [
+  "habit-tracking",
+  "heatmap",
+  "daily-notes",
+  "inline-fields",
+  "streaks",
+  "goals",
+  "dataview"
+ ],
+ "textHash": "45d5de9095268fe01727de169ede22d293684dcc"
+}

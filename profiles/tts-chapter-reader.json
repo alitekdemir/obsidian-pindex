@@ -1,0 +1,90 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read notes aloud with headings as chapters",
+  "Cache chapter recordings and re-record only edited chapters",
+  "Follow along highlighting the sentence being read",
+  "Export a note as one MP3 file",
+  "Read a reading list or linked notes in order"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only for now (Windows, macOS, Linux); GNU AGPL v3.0; recordings cached outside the vault with a 1 GB cap.",
+ "intent": "alternative",
+ "intentEvidence": "TTS Chapter Reader is its own code base and shares no code with it.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian has no built-in way to listen to notes aloud like an audiobook with chapter jumps, resume, cached recordings and follow-along highlighting.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "78807531f30318bd38a9feb01b41ec730367aeec",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The idea of reading Obsidian notes aloud with a floating player came from Obsidian Edge TTS",
+   "plugin": "Obsidian Edge TTS",
+   "type": "inspired"
+  },
+  {
+   "evidence": null,
+   "plugin": "Kokoro-FastAPI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "In the plugin settings choose OpenAI and add the key.",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "In the plugin settings choose Google Gemini and add the key.",
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Gemini API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "own voice server with the OpenAI speech API",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "voice server API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Audiobook-style text-to-speech reader: every heading is a chapter, chapters are recorded once and re-recorded only when edited.",
+ "tags": [
+  "text-to-speech",
+  "offline",
+  "openai",
+  "gemini",
+  "translation",
+  "hugging-face"
+ ],
+ "textHash": "b818a1c787f7e622dc89f0bea099c1f18d7553f2"
+}

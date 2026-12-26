@@ -1,0 +1,79 @@
+{
+ "also": [
+  "formats"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export notes and folders to HWPX",
+  "Apply HWPX template formatting to note elements",
+  "Inspect templates for markers and likely typos",
+  "Capture Mermaid, SVG and chart blocks as images",
+  "Expose export tools to AI agent hosts"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, using Node.js file system access; no network access or telemetry. Third-party code-block renderers are off by default because they run other plugins' code. agentinterop v1 is the author's own convention, not an official standard.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Obsidian notes cannot be delivered as Hangul (Hancom Office) documents, and styling that output requires a template rather than restyling each export by hand.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "a24ee3a89f27f84f6960819182ce9fb99a83d03b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The converter is derived from pypandoc-hwpx (MIT)",
+   "plugin": "pypandoc-hwpx",
+   "type": "fork"
+  },
+  {
+   "evidence": "with Chart Hands 0.15.0 or later, plotly and chart-hands-static charts are drawn into the document as pictures",
+   "plugin": "Chart Hands",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Verbex is currently the only agent host that implements agentinterop v1",
+   "plugin": "Verbex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Hangul (Hancom Office) or another HWPX viewer",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Chart Hands",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Verbex",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Exports Markdown notes and folders to Hangul HWPX documents using editable HWPX templates, with an API for AI agent plugins.",
+ "tags": [
+  "korean",
+  "templates",
+  "mcp",
+  "ai-agents",
+  "mermaid"
+ ],
+ "textHash": "27298264f6d9bc3cd4e2716541922e9b85857dae"
+}

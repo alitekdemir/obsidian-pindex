@@ -1,0 +1,101 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Run Claude Code CLI in a chat panel",
+  "Manage conversation tabs and past sessions",
+  "Switch models, context sizes, and permission modes",
+  "Attach files and render markdown responses",
+  "Track Claude plan usage and context window"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a standalone AI agent; it is a chat front end for the Claude Code CLI.",
+ "extras": "Requires a paid Claude plan; optional voice and dictation features can send audio to OpenAI or ElevenLabs; mobile access is off by default and uses Tailscale.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "To let users use Claude Code inside Obsidian without a terminal and without a separate app or pay-per-use API key.",
+ "primary": "ai",
+ "problem": "Obsidian lacks a built-in way to run Claude Code's agent capabilities without leaving the vault for a terminal.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "1e2682ecba6afd22cc7e17a9802353c1ea9c5a1e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Hyo runs Claude Code CLI as a background process and streams the conversation into Obsidian.",
+   "plugin": "Claude Code CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The Claude Code CLI connects to Anthropic with your existing Claude login.",
+   "plugin": "Anthropic (Claude)",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI (optional voice calls and dictation). Off by default.",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ElevenLabs (optional dictation). Off by default.",
+   "plugin": "ElevenLabs",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Tailscale carries it privately to your phone.",
+   "plugin": "Tailscale",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Claude account (Pro, Max, Team, or Enterprise)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code CLI",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Tailscale",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "ElevenLabs API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Chat front end for the Claude Code CLI inside Obsidian, with conversation tabs, model switching, permissions, file attachments, and usage tracking.",
+ "tags": [
+  "claude-code",
+  "ai-chat",
+  "ai-agents",
+  "mcp",
+  "slash-menu",
+  "tailscale",
+  "token-usage"
+ ],
+ "textHash": "b589d7eaba839becaf3053be0acc649e29edb73f"
+}

@@ -1,0 +1,71 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync all collectives of an account into top-level vault folders",
+  "Create, rename, move and delete pages and collectives in both directions",
+  "Keep conflict copies and ask which version to keep instead of overwriting",
+  "Sync page emoji, tags, wikilinks and attachments both ways",
+  "Open the current note's page in the browser"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Writes in both directions and warns to back up the vault and server before the first sync; the app password is kept in Obsidian's secret storage; the full user manual is hosted separately; a Ko-fi link appears in the settings.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Collectives pages live in the browser while notes live in the vault, so keeping the two in step means copying content by hand.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "7b1d38eb3ecb0b9d3d32006e89bc7f42ac978139",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "syncs all Nextcloud Collectives of a Nextcloud server with your vault, in both directions",
+   "plugin": "Nextcloud Collectives",
+   "type": "integrates"
+  },
+  {
+   "evidence": "BRAT installs plugins straight from the GitHub repository (releases).",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Nextcloud server with the Collectives app",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Nextcloud account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Two-way sync between Nextcloud Collectives and an Obsidian vault, where each collective becomes a folder and each page a note.",
+ "tags": [
+  "nextcloud",
+  "two-way-sync",
+  "conflict-resolution",
+  "webdav",
+  "wikilinks"
+ ],
+ "textHash": "c88de7a7838869ae8e054ca8a0d22b022d86010a"
+}

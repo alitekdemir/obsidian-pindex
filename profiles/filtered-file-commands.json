@@ -1,0 +1,79 @@
+{
+ "also": [
+  "links",
+  "sidebar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Define note types with templates, save folders, and custom frontmatter fields",
+  "Create typed notes from selection, inline trigger, or slash menu",
+  "Style wikilinks per note type, stack adjacent links, and show hover preview cards",
+  "Manage bidirectional relations between notes via frontmatter",
+  "Filter files through palette commands, a sidebar widget, and Obsidian CLI commands"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates",
+   "Slash commands",
+   "Page preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No telemetry; the only plugin-initiated network request is the optional Fetch page title from URL setting (off by default), and hover preview cards may load web-hosted images the same as any embedded web image.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "templating",
+ "problem": "Obsidian has no built-in way to define structured note types, so notes lack shared templates, save folders, frontmatter fields, and type-scoped commands and pickers.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "f1e53390760d74eeeea4a55f36a477aff14c9cde",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the separate Canvas Plus plugin, which reads your note types and relations from this one",
+   "plugin": "Canvas Plus",
+   "type": "integrates"
+  },
+  {
+   "evidence": "leave blank to auto-detect from the core Templates plugin",
+   "plugin": "core Templates plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With Obsidian's CLI (1.12.2+) the plugin adds these commands, each returning JSON",
+   "plugin": "Obsidian's CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Canvas Plus",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Obsidian CLI 1.12.2+",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Custom note types with creation commands, filtered file pickers, hover previews, styled wikilinks, and a sidebar widget, all driven by frontmatter.",
+ "tags": [
+  "wikilinks",
+  "yaml",
+  "hover-preview",
+  "cross-references",
+  "cli"
+ ],
+ "textHash": "050eecbecf4032a81846ad0e20ce0fcf7da167a6"
+}

@@ -1,0 +1,130 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run ten local CLI coding agents in one unified workspace",
+  "Mention notes with @ and attach files, folders, or PDF pages as context",
+  "Review file diffs and quoted passages inline with comments",
+  "Edit selected note text inline with original-vs-proposed comparison",
+  "Save replies as Markdown notes and hand off chats between agents"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Properties view",
+   "Files",
+   "Bases",
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not Claude-only despite the name; it runs ten different local CLI coding agents, not just Claude Code.",
+ "extras": "Free and MIT-licensed fork of Claudian; setup, privacy, and troubleshooting details live in docs/troubleshooting.md rather than the README.",
+ "intent": "alternative",
+ "intentEvidence": "Oh My Claudian is an independently maintained fork of Claudian by Yishen Tu, licensed under the MIT License.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to chat with local CLI coding agents while keeping vault context, reviewing diffs, and editing notes in place.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "48d9068d4980ac263931ebbf9685c5c0e11590d6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Oh My Claudian is an independently maintained fork of Claudian by Yishen Tu, licensed under the MIT License.",
+   "plugin": "Claudian",
+   "type": "fork"
+  },
+  {
+   "evidence": "Set up one agent in your terminal (Claude Code, Codex, or the provider setup guide).",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Set up one agent in your terminal (Claude Code, Codex, or the provider setup guide).",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Antigravity users should read the account restrictions first.",
+   "plugin": "Antigravity CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cursor Agent | ✓ | — | — | —",
+   "plugin": "Cursor Agent",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Grok Build | ✓ | ✓ | ✓ | ✓",
+   "plugin": "Grok Build",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenCode | ✓ | v1 full · v2 checkpoint | v2 | v2",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Oh My Pi (OMP) | — | ✓ | — | —",
+   "plugin": "Oh My Pi (OMP)",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Pi | — | ✓ | — | ✓",
+   "plugin": "Pi",
+   "type": "integrates"
+  },
+  {
+   "evidence": "DeepSeek Harness | — | ✓ | — | ✓",
+   "plugin": "DeepSeek Harness",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Hermes Agent | — | Full session | — | —",
+   "plugin": "Hermes Agent",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "at least one supported local CLI agent (Claude Code, Codex, Antigravity CLI, Cursor Agent, Grok Build, OpenCode, Oh My Pi, Pi, DeepSeek Harness, or Hermes Agent)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "provider API key (e.g. ANTHROPIC_API_KEY)",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "model subscription for the chosen agent",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Obsidian workspace that runs ten local CLI coding agents with @-mentions, inline diff review, and replies saved as Markdown notes.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "local-first",
+  "claude-code",
+  "codex",
+  "cursor",
+  "opencode",
+  "deepseek"
+ ],
+ "textHash": "1cc97aac5f5704ae8b2303bf63cbf344896f742a"
+}

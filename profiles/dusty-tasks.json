@@ -1,0 +1,68 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Track undone task age",
+  "Mark tasks with dust levels",
+  "Clean tasks when ticked",
+  "List dusty tasks by age",
+  "Preserve dust across note moves"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Includes Dusty Notes and a Spring clean feature for both tasks and notes.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Undone tasks lose visibility over time because Obsidian does not show how long they have sat unfinished.",
+ "profiledAt": "2026-12-07",
+ "provider": "Nvidia",
+ "readmeHash": "8752772cd661461d24e626c67a0148e482f41997",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "as the Tasks plugin's ➕ 2026-03-01 or Dataview's [created:: 2026-03-01].",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Dataview's [created:: 2026-03-01].",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Task tracker that marks undone tasks with age-based dust and cleans them when ticked.",
+ "tags": [
+  "tasks-plugin",
+  "dataview",
+  "recurring-tasks",
+  "daily-notes"
+ ],
+ "textHash": "80ba81954e2f4da85ab12ed0401480b624ffeeb1"
+}

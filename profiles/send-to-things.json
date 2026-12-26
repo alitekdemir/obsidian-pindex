@@ -1,0 +1,62 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Send open to-dos from a note or selection to Things 3",
+  "Turn indented sub-to-dos into Things checklist items",
+  "Convert YYYY-MM-DD dates in to-dos into deadlines",
+  "Attach a link back to the source note",
+  "Reduce wiki and markdown links to plain text"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No settings and no network requests; the note is never modified, so sending twice creates the to-dos twice. Install instructions describe it as a beta plugin available through BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "To-dos written in Obsidian have to be retyped into a task manager, and the copy loses any connection to the note it came from.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "681d25de204e41e537142d4355de438c39320b81",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It builds a Things URL scheme things:///json link and opens it.",
+   "plugin": "Things 3",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Things 3",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "One-click sender that pushes the open to-dos in a note or selection into Things 3, each with a link back to the note.",
+ "tags": [
+  "action-items",
+  "gtd",
+  "due-dates",
+  "checkboxes",
+  "macos",
+  "ios"
+ ],
+ "textHash": "940ba4374e24a4cf38e5863063b6b096fdbeaa4f"
+}

@@ -1,0 +1,61 @@
+{
+ "also": [
+  "files",
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Rewrite image links vault-wide on rename or move in File Explorer",
+  "Save clipboard-pasted images as standard Markdown links instead of wiki-links",
+  "Move files via right-click Cut & Paste with automatic link updates",
+  "Repair links after OS-level moves by detecting delete+create events",
+  "Normalize bare and relative image paths to vault-root absolute paths on demand"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Windows, macOS, Linux); clipboard paste interception works only in Editing mode, not Reading mode.",
+ "intent": "alternative",
+ "intentEvidence": "Several plugins tackle overlapping problems. Here is an honest summary to help you pick the right tool.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Obsidian does not update image links by default when image files are renamed or moved, so reorganizing a vault silently breaks every Markdown image link and leaves blank images in notes.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "463bd7c9d05d3a201b7ce91345ba01210cb6e650",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Choose Consistent Attachments and Links if: you need to migrate an entire existing vault from wiki-links to relative Markdown links",
+   "plugin": "Consistent Attachments and Links",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Clipboard paste → Markdown link | ✅ | ❌ | ✅ (with rename dialog)",
+   "plugin": "Paste Image Rename",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Automatic image-link updater that rewrites broken image links vault-wide when image files are renamed or moved, and saves pasted images as Markdown links.",
+ "tags": [
+  "wikilinks",
+  "clipboard",
+  "context-menu",
+  "broken-links",
+  "filenames"
+ ],
+ "textHash": "4894e555fe805379cd715858dbc4180f579e27bf"
+}

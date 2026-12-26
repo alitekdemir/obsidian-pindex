@@ -1,0 +1,58 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [],
+ "basis": "stub",
+ "capabilities": [
+  "Resolve search terms to place suggestions and coordinates",
+  "Search OpenStreetMap points of interest",
+  "Resolve coordinates to addresses"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Not standalone; the README points to a sandbox for usage examples and lists a dependency on the places-shared library.",
+ "intent": "improve",
+ "intentEvidence": "This is not a stand-alone plugin, to use, install along side Places.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "The Places plugin needs a provider to turn a search term into place suggestions and coordinates, and a coordinate into an address.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "c4cdb4c933d59082ceca1db915ff6817f4c99389",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is not a stand-alone plugin, to use, install along side Places.",
+   "plugin": "Places",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Places",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Nominatim (OpenStreetMap)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 2,
+  "focus": 5
+ },
+ "summary": "Search provider that adds Nominatim and OpenStreetMap geocoding and POI search to the Places plugin.",
+ "tags": [
+  "maps"
+ ],
+ "textHash": "f4ede4d975e6db8e9cec8c2882187a126cf27d32"
+}

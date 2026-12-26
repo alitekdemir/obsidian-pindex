@@ -1,0 +1,64 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes and attachments between vaults",
+  "Compare files before syncing",
+  "Encrypt file names and contents on device",
+  "Preserve conflicting versions as separate copies",
+  "Enroll devices with one-time code"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Implementation has not been independently audited, and the master key cannot be restored through account password recovery.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian vaults on multiple devices need a self-hosted way to sync notes and attachments without exposing file names or contents to the server.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "7ebd74e096a690cd8dc40e966104985497761a8c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync notes and attachments between Obsidian vaults through your own Noterune server.",
+   "plugin": "Noterune server",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Noterune server",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Noterune server account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Self-hosted sync client that syncs notes and attachments between vaults through a Noterune server with pre-sync comparison and on-device encryption.",
+ "tags": [
+  "self-hosted",
+  "encryption",
+  "end-to-end-encryption",
+  "two-way-sync",
+  "conflict-resolution"
+ ],
+ "textHash": "d58c8bd1ca425cea20ffed9210c14c7579b26f39"
+}

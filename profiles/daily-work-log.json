@@ -1,0 +1,61 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Track time blocks in a grid timeline",
+  "Manage color-coded categories",
+  "Maintain to-do lists in markdown notes",
+  "Export days to printable HTML",
+  "View vault work insights and weekly dashboard"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Not published on the Community Plugins browser; manual installation only. The DayTime Tracker migration script exists only in the source repository, not in release downloads.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Daily notes have no native sidebar grid for visual time blocking or to-do tracking without YAML frontmatter.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "7ee3f9f6786e44c9fef12d89a6dc167bd1b81ab4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "That plugin stores its data as timeline-logs / timeline-todos YAML frontmatter properties instead of plain body text.",
+   "plugin": "DayTime Tracker",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Import Format from the Daily Notes Core Plugin copies the folder and format",
+   "plugin": "Daily Notes Core Plugin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Daily time-tracking and to-do plugin that parses plain markdown headings without YAML frontmatter.",
+ "tags": [
+  "time-tracking",
+  "daily-notes",
+  "checkboxes",
+  "korean",
+  "print"
+ ],
+ "textHash": "c3604dadfbe2f96440bf1f4081dda3681c3e6145"
+}

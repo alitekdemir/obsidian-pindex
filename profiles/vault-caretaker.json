@@ -1,0 +1,88 @@
+{
+ "also": [
+  "properties",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Detect broken links, embeds, property links and reference links as they break",
+  "Repair heading and block id edits and moves automatically with one-step Undo",
+  "List vault problems in one view with editor underlines and quick fixes",
+  "Validate frontmatter, JSON Schema properties and unclosed syntax",
+  "Check file names, attachments, community plugins and web addresses"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Outgoing links",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general vault cleanup or file-organizing suite; it checks links, properties and meaning-changing syntax and repairs only unambiguous breaks.",
+ "extras": "Full documentation is an interactive demo vault available as a website, an Open demo vault command, or a downloadable zip; beta builds install via BRAT; settings can be imported from Vault Problems and Consistent Attachments and Links.",
+ "intent": "alternative",
+ "intentEvidence": "Same goal as Broken Heading Links for headings and blocks; live instead of on demand",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Obsidian shows broken links only after the fact and offers no repair, and frontmatter or syntax errors that silently change a note's meaning go unnoticed.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "a26d9a44ec605ec79f76a2dfe4974bc320087a38",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same goal as Broken Heading Links for headings and blocks; live instead of on demand",
+   "plugin": "Broken Heading Links",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal as Broken Link Cleaner; live instead of on demand",
+   "plugin": "Broken Link Cleaner",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Covers every category of its consistency report live (broken links, path compatibility, misplaced attachments), from the same shared library",
+   "plugin": "Consistent Attachments and Links",
+   "type": "extends"
+  },
+  {
+   "evidence": "Same goal as Link Doctor; adds the change that caused each break, automatic repairs, quick fixes",
+   "plugin": "Link Doctor",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal as Persistent Links for moves; adds Markdown links, links in properties and reference links",
+   "plugin": "Persistent Links",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Coming from Vault Problems or Consistent Attachments and Links? Your settings carry over",
+   "plugin": "Vault Problems",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Advanced Metadata Cache",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 3
+ },
+ "summary": "Live checker that finds broken links, unparsable frontmatter and meaning-changing syntax, repairs unambiguous breaks and lists problems with quick fixes.",
+ "tags": [
+  "broken-links",
+  "wikilinks",
+  "yaml",
+  "vault-health",
+  "undo"
+ ],
+ "textHash": "849fd19c50162f09c8ce84e1365be96c423014e7"
+}

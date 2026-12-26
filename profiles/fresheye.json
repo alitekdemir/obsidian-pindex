@@ -1,0 +1,53 @@
+{
+ "also": [
+  "languages"
+ ],
+ "audience": [
+  "russian-writers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Detects accidental tautology (paronymy) in Russian text",
+  "Highlights suspicious word pairs in the editor as you type",
+  "Color-codes pairs by tint and brightness by similarity",
+  "Configures context size, threshold, proper-noun skipping, and highlight opacity",
+  "Toggles analysis per file via command or ribbon icon"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a spell or grammar checker; it only highlights suspicious word pairs and corrects nothing.",
+ "extras": "Detection algorithm is kept byte-for-byte compatible with the original Google Docs Code.gs (vendor source preserved in src/vendor/Code.js); several settings labels appear in Russian.",
+ "intent": "alternative",
+ "intentEvidence": "This is a port of Fresheye, the free add-on for Google Docs by Dmitry Kirsanov",
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Russian prose can accidentally repeat similar-sounding words near each other, and Obsidian has no built-in way to spot such stylistic faults.",
+ "profiledAt": "2026-12-22",
+ "provider": "Decart",
+ "readmeHash": "279a880b8c093848dbb9c369c69e3a8ce192b4ea",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is a port of Fresheye, the free add-on for Google Docs by Dmitry Kirsanov",
+   "plugin": "Fresheye",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Style checker that highlights accidental tautology (paronymy) in Russian text: phonetically or morphologically similar words placed close together.",
+ "tags": [
+  "russian",
+  "proofreading",
+  "live-preview"
+ ],
+ "textHash": "11e53263f9657c462a01c0e03b0243316a5f194b"
+}

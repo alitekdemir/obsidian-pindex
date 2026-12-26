@@ -1,0 +1,62 @@
+{
+ "also": [],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Update SVN working copy",
+  "Show change status tree",
+  "Stage and unstage files and folders",
+  "Commit staged changes",
+  "Detect conflicts and mark resolved"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only and requires Obsidian 1.13.0 or later; uses child_process.execFile and fs only on configured working copy paths, and is installed manually from release files.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "git",
+ "problem": "Obsidian has no built-in way to update, stage, and commit SVN working copies from inside the vault.",
+ "profiledAt": "2026-12-11",
+ "provider": "Google",
+ "readmeHash": "be4ad011bd21af27f17290596afe184e91523852",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "On Windows the plugin uses only TortoiseSVN's bundled svn.exe",
+   "plugin": "TortoiseSVN",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "SVN CLI",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "TortoiseSVN",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Desktop SVN client panel for managing working copies inside a vault, with status, staging, commit, and conflict handling.",
+ "tags": [
+  "version-history",
+  "cli",
+  "diff"
+ ],
+ "textHash": "df330e37693f3e28950254860639f732609bbef2"
+}

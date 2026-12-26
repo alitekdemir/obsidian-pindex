@@ -1,0 +1,72 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Adds an opening question to a new daily note",
+  "Draws questions into today's note from banks or your old writing",
+  "Generates follow-up questions from your answers via an AI model",
+  "Turns highlighted paragraphs and old notes into new questions",
+  "Schedules questions for later days and threads answers across days"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an AI that writes or continues your text; it asks questions in your daily notes and never edits or rewords your prose.",
+ "extras": "Early-stage plugin; needs Obsidian 1.13 or newer. A separate guide covers question sources, bank building, and reading the vault in graph view; API keys are saved in Obsidian secret storage on the device.",
+ "intent": "improve",
+ "intentEvidence": "Adds an opening question to a new daily note when a bank has unanswered questions.",
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Because a blank page stops writers where a question doesn't, the author built a vault that interviews you so you keep writing.",
+ "primary": "writing",
+ "problem": "A blank page stops writing before it starts; without prompts or follow-ups, daily journaling stalls and questions you asked yourself get lost in old notes.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "54639032eaa30ddede9295a6a358134c784862ca",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The default expects one already running on your device. For Ollama:",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "finds Ollama or LM Studio on this device",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible server (Ollama or LM Studio)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Daily question engine that puts a writing prompt in your daily note, follows up on your answers, and mines your old writing for new questions.",
+ "tags": [
+  "daily-notes",
+  "journaling",
+  "prompts",
+  "llm",
+  "ollama",
+  "lm-studio"
+ ],
+ "textHash": "069c410db7bc5093f856439a4e21a92743961835"
+}

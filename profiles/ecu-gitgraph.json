@@ -1,0 +1,60 @@
+{
+ "also": [
+  "developers",
+  "visualization"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Draw branch, merge and tag lanes for a repository",
+  "Mark unpushed commits and ahead/behind counts",
+  "Show commit details and per-file diffs",
+  "List repositories from configured paths and scanned folders",
+  "Fetch remotes and search commits by message, author, hash or branch"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not Obsidian's Graph view of linked notes; the graph here is a Git commit history.",
+ "extras": "Desktop only and read-only apart from the manual Fetch command; the Flatpak and Snap builds of Obsidian may not see Git or repositories outside the vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "git",
+ "problem": "Obsidian shows nothing about the Git state of a vault or other local repositories, so branch position, unpushed commits and file diffs are only visible from a terminal.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "1a3cb96096765650114f8a7ba89cc4d331f749c4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Commit and push there and the graph follows.",
+   "plugin": "ecu-terminal",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Git history viewer that draws branches, merges, tags and unpushed commits as colored lanes, with commit details and diffs, for any local repository.",
+ "tags": [
+  "diff",
+  "version-history",
+  "localization"
+ ],
+ "textHash": "e77440ab307982b199a552b2b44e0c48ef13c3ad"
+}

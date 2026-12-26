@@ -1,0 +1,86 @@
+{
+ "also": [
+  "visualization",
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add mindmap branching to canvas cards",
+  "Route freeform edges between cards",
+  "Link paragraph annotations to target cards",
+  "Export multi-card selections as PNG",
+  "Search and replace text on canvas"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a standalone canvas app; it extends Obsidian's native .canvas files.",
+ "extras": "References companion plugins Flexplorer, Hider, and Open in New Tab; includes an experimental read-only CodeMirror preview; built on a custom mytheme theme.",
+ "intent": "improve",
+ "intentEvidence": "transforms Obsidian's native .canvas into a OneNote-style freeform whiteboard and infinite canvas mind map",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "canvas",
+ "problem": "Obsidian Canvas lacks native mindmap branching, paragraph-level annotations, freeform edge routing, and OneNote-style freeform writing tools.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "b2aa48dfa84087fb6ea54aa8dd47e87112a13892",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Core plugin foundation: mindmap engine, overview mode, node/edge styling, collapsible groups, re-layout, and metadata compatibility.",
+   "plugin": "Canvas Enhance",
+   "type": "extends"
+  },
+  {
+   "evidence": "Directional green branch buttons, smooth edit transitions, and external rich-text/table paste-to-card creation.",
+   "plugin": "Canvas Authoring",
+   "type": "extends"
+  },
+  {
+   "evidence": "Embedded min-Director Canvas floating editor formatting toolbar with font, size, and color palette controls.",
+   "plugin": "Director Canvas",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Format painter concept and text/paragraph style transfer workflow in the floating editor bar.",
+   "plugin": "Awesome Format Bar",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Card numbering badges, split/merge cards, Markdown copy, card image export, card attribute manager, and canvas-wide Find & Replace.",
+   "plugin": "Canvas Loom",
+   "type": "extends"
+  },
+  {
+   "evidence": "Dragging table header dividers to resize and persist column widths inside cards.",
+   "plugin": "Table Width",
+   "type": "extends"
+  },
+  {
+   "evidence": "Visual foundation for the companion mytheme theme (menus, settings layout, and card appearance).",
+   "plugin": "OneNote Style",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Canvas plugin that adds iThoughts-style mindmap branching, OneNote-style freeform cards, paragraph annotations, and free edges to Obsidian Canvas.",
+ "tags": [
+  "mind-map",
+  "onenote",
+  "annotations",
+  "png",
+  "find-and-replace"
+ ],
+ "textHash": "7e4a35bff1dc727db5d87bd9b9730b64b8ac573d"
+}

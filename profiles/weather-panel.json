@@ -1,0 +1,57 @@
+{
+ "also": [
+  "status-bar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Display current weather conditions",
+  "Show hourly and 7-day forecasts",
+  "Report air quality and pollutants",
+  "Provide clothing and lifestyle advice",
+  "Refresh weather data manually"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Credentials are stored as plain text in data.json inside the vault; do not share the vault or that file if it contains credentials.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "sidebar",
+ "problem": "Users must leave Obsidian to check current weather, forecasts, air quality, and clothing advice.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "c2603395fd35ad85ed7f249736cb094e02c0ee38",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Weather data is provided by QWeather.",
+   "plugin": "QWeather",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "QWeather",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Sidebar weather panel that displays current conditions, forecasts, air quality, and clothing advice from QWeather.",
+ "tags": [
+  "api-key",
+  "widgets",
+  "dark-mode"
+ ],
+ "textHash": "d5f1c1a09b898419f5005fbdc046edac3dec1167"
+}

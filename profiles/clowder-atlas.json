@@ -1,0 +1,73 @@
+{
+ "also": [
+  "ai",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Explore linked notes on an interactive 3D star chart",
+  "Trace note sources in a Provenance Lens with incoming and outgoing link excerpts",
+  "Collect excerpts from multiple notes into a tray for AI chat or seminars",
+  "Compare AI passage revisions and replace the original text",
+  "Quote Cat Cafe conversations and Air memories with tracked sources"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Backlinks",
+   "Outgoing links",
+   "Canvas",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "The interface uses Chinese labels with English command names. Requires desktop Obsidian 1.14.5 or newer; mobile is not certified. No client-side telemetry, but failed messages, attachment text and unsent quotes are stored unencrypted in the plugin's local data.json. Exact network behavior is documented in PRIVACY.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "graph",
+ "problem": "Obsidian shows that notes link to each other but not the paragraphs behind a link, whether a recorded source has changed, or any way to discuss selected passages with an AI.",
+ "profiledAt": "2026-12-23",
+ "provider": "Decart",
+ "readmeHash": "a481cb48a8541228aa934a0c8dfd3a0b98a46574",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Chat and passage revision use a separately running Clowder AI Air or classic Clowder AI instance.",
+   "plugin": "Clowder AI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Clowder AI Air or classic Clowder AI instance",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Model accounts configured on the Clowder AI instance",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Provenance explorer that maps linked notes on a 3D star chart, traces note sources, and connects to Clowder AI companions to discuss or revise passages.",
+ "tags": [
+  "3d",
+  "knowledge-graph",
+  "provenance",
+  "ai-chat",
+  "ai-agents",
+  "citations",
+  "local-server"
+ ],
+ "textHash": "67ee76129438d6fb9248534bc2877a649c76f5d9"
+}

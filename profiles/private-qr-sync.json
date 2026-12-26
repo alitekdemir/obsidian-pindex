@@ -1,0 +1,66 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Pair devices with a short-lived QR code or pairing link",
+  "Transfer selected notes or folders one time in either direction",
+  "Sync selected paths continuously with a per-device direction policy",
+  "Encrypt requests and file bodies with AES-256-GCM",
+  "Back up overwritten or deleted content before the target changes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a QR code generator; the QR code is only a ten-minute, single-use pairing credential for LAN sync.",
+ "extras": "Free and open source under MIT; README states the plugin is in public beta and advises starting with a backup or test vault. Host computer must stay awake with Obsidian open, .obsidian is excluded, files over 20 MB are skipped by default, and Android is not validated. The LAN endpoint uses HTTP with encrypted payloads and must not be exposed to the public internet.",
+ "intent": "alternative",
+ "intentEvidence": "Using it as a free Obsidian Sync alternative",
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Moving notes between your own devices normally needs a paid cloud service, and Obsidian offers no built-in way to copy only chosen notes directly over a local network.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "d3e8a7aa64b2dbc4935bb8d6a5f39c17ccae83e0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Using it as a free Obsidian Sync alternative",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "use Tailscale or ZeroTier to create a private virtual LAN",
+   "plugin": "Tailscale",
+   "type": "integrates"
+  },
+  {
+   "evidence": "LAN Vault Sync, MIT: desktop-host/mobile-client topology and Obsidian protocol QR pairing.",
+   "plugin": "LAN Vault Sync",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "LAN sync plugin that pairs devices with a short-lived QR code and transfers or syncs selected notes with AES-256-GCM encryption.",
+ "tags": [
+  "qr-code",
+  "device-pairing",
+  "encryption",
+  "local-first",
+  "conflict-resolution",
+  "ios"
+ ],
+ "textHash": "7e0f8bbd4bce8090eeede218e22fd32f71fc1ee7"
+}

@@ -1,0 +1,61 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse PDF books in watched folders",
+  "Open PDFs in built-in viewer",
+  "Search and sort books",
+  "Edit book details and ISBNs",
+  "Share catalog across vaults"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only and requires Obsidian 1.14.2 or newer; the shared catalog is stored in .obsidian-desktop-shelf in the home folder by default.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "PDF books stored outside the vault cannot be browsed or opened alongside notes without copying them into the vault.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "4594355c6f506a9a02630643449a4207bfd68696",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This sends ISBNs to Open Library for metadata and to Google Books for covers.",
+   "plugin": "Open Library",
+   "type": "integrates"
+  },
+  {
+   "evidence": "This sends ISBNs to Open Library for metadata and to Google Books for covers.",
+   "plugin": "Google Books",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "PDF bookshelf that browses and opens books from folders outside the vault without copying them, shared across vaults on the same computer.",
+ "tags": [
+  "isbn",
+  "ebooks",
+  "reading",
+  "multi-vault",
+  "open-library",
+  "google-books"
+ ],
+ "textHash": "b4fdee29a84122401504c5cac38e61c6f860ac7d"
+}

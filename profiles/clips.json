@@ -1,0 +1,101 @@
+{
+ "also": [
+  "writing",
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Surface relevant clips beside the current note",
+  "Insert or cite clips using templates",
+  "Track where and how often clips are used",
+  "Search clips by text, meaning, or AI",
+  "Manage a clip library and tidy duplicates"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Search",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a video-clip or clipboard manager; it manages saved highlights and quotes.",
+ "extras": "Optional AI and meaning search; the meaning model downloads from Hugging Face, and AI keys are stored in Obsidian's key store.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "research",
+ "problem": "Highlights saved across reading apps and notes are hard to find and reuse while writing.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "bae32aa22d85ef187496684ab9650488c410bab0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Clips reads what Obsidian's free Web Clipper browser extension saves",
+   "plugin": "Obsidian Web Clipper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It works with the clips from ObsiTube, ObsiRead, ObsiLearn, Obsi Bible, Readest",
+   "plugin": "ObsiTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It works with the clips from ObsiTube, ObsiRead, ObsiLearn, Obsi Bible, Readest",
+   "plugin": "ObsiRead",
+   "type": "integrates"
+  },
+  {
+   "evidence": "your film quotes from Reel and your topics from Spaced Writing",
+   "plugin": "Reel",
+   "type": "integrates"
+  },
+  {
+   "evidence": "your film quotes from Reel and your topics from Spaced Writing",
+   "plugin": "Spaced Writing",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Obsidian Web Clipper",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Obsi apps (ObsiTube, ObsiRead, ObsiLearn, Obsi Bible)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI service key (OpenRouter, Anthropic, OpenAI, Google Gemini, Groq, Mistral, DeepSeek, xAI)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Local AI model app (Ollama, LM Studio, Jan, GPT4All, llama.cpp)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Plugin that surfaces saved highlights as clips beside the note you write, counts their use, and brings back forgotten ones.",
+ "tags": [
+  "highlights",
+  "citations",
+  "quotes",
+  "semantic-search",
+  "web-clipper",
+  "block-references",
+  "local-llm"
+ ],
+ "textHash": "529e9383c1b5a75cd232854176f56803d00fc6e6"
+}

@@ -1,0 +1,95 @@
+{
+ "also": [
+  "backup",
+  "publishing"
+ ],
+ "audience": [
+  "self-hosters",
+  "homelab users",
+  "security-minded users"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files across devices",
+  "Encrypt file contents and names end-to-end",
+  "Merge concurrent edits and resolve conflicts",
+  "Restore file versions and earlier vault states",
+  "Share folders and publish static websites"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "Publish"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Free and open source (MIT), no account, no telemetry; requires Obsidian 1.13.1 or later; iOS tested, Android not yet; no independent security audit; keep backups.",
+ "intent": "alternative",
+ "intentEvidence": "Coffer is for people who want their vault in storage that they control.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built for people who want their vault in storage they control, without running a server.",
+ "primary": "syncing",
+ "problem": "Obsidian users who want their vault synced across devices without relying on a hosted sync service or running a server need a way to use storage they control.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "9fea02b3b56a08181e4dd905b349f0c7597e8e22",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Coffer is for people who want their vault in storage that they control.",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Remotely Save supports more storage services, such as Dropbox and OneDrive.",
+   "plugin": "Remotely Save",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Self-hosted LiveSync syncs in real time (with CouchDB, or peer-to-peer while both devices are online).",
+   "plugin": "Self-hosted LiveSync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "iCloud Drive is built into Apple devices and needs no plugin.",
+   "plugin": "iCloud Drive",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Obsidian Git gives full Git history and diffs with any Git host.",
+   "plugin": "Obsidian Git",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "S3-compatible bucket or WebDAV server",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Storage access key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "End-to-end encrypted sync plugin that keeps a vault in your own S3-compatible bucket or WebDAV server, with merge, history, sharing, and static publishing.",
+ "tags": [
+  "end-to-end-encryption",
+  "s3",
+  "webdav",
+  "cloudflare",
+  "nextcloud",
+  "version-history",
+  "static-site",
+  "conflict-resolution"
+ ],
+ "textHash": "8b4855dd627c8eb32abc9865405df357f0f14481"
+}

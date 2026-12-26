@@ -1,0 +1,60 @@
+{
+ "also": [
+  "dates"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show notes from multiple folders on a calendar",
+  "Color-code each note source per day",
+  "Open or create a day's note by clicking its indicator",
+  "Build path templates with moment-style date formats",
+  "Import calendar views from nested vaults"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a collaboration or shared-notes tool; it only displays and creates notes from folders you configure.",
+ "extras": "Holiday highlighting is optional and fetches data by year, falling back to weekend rules if requests fail. Settings can be exported and imported as JSON, and views from nested vaults can be linked live or copied once.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author keeps personal daily notes and AI-generated notes in separate folders and wanted to compare the same day across both without blurring which record came from whom.",
+ "primary": "calendar",
+ "problem": "Daily notes are tied to a single folder, so notes kept in separate folders cannot be compared day by day on one calendar.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "dafbe6fd522ad29635ebbfc2788c1ac629f2d4e0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "China uses holiday-cn, including public holidays and adjusted workdays.",
+   "plugin": "holiday-cn",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Other countries use nationwide public holidays from Nager.Date.",
+   "plugin": "Nager.Date",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Calendar plugin that shows notes from several folders as color-coded per-day indicators and opens or creates the note on click.",
+ "tags": [
+  "daily-notes",
+  "date-format",
+  "color-coding",
+  "multi-vault",
+  "chinese"
+ ],
+ "textHash": "21cebccd75f1d740f790ce7f2c3e8ddd3192c50e"
+}

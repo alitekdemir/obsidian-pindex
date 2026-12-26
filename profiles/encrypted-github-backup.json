@@ -1,0 +1,69 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Encrypt note contents, attachments, filenames and paths locally",
+  "Push encrypted snapshots to a configured GitHub repository",
+  "Deduplicate encrypted blobs across devices",
+  "Restore backups through a browser decryptor or terminal CLI",
+  "Pin the format fingerprint to detect repository resets"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Passphrase cannot be recovered if lost; the GitHub token and passphrase are stored in the plugin's data.json for unattended scheduled backups; a hosted browser decryptor and a separate offline CLI handle recovery.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "backup",
+ "problem": "Backing up a vault to GitHub would otherwise expose note contents, attachments, filenames and folder paths in plaintext.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "bd9eed97f6c202defb11d1bfb79ff8072a7672a7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "push snapshots directly to GitHub",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Use the standalone offline recovery CLI (obsidian-encrypted-github-backup-cli)",
+   "plugin": "obsidian-encrypted-github-backup-cli",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub account with a backup repository",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Fine-grained GitHub personal access token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Encrypts vault files locally and pushes encrypted snapshots to a GitHub repository, with browser and terminal recovery tools.",
+ "tags": [
+  "github",
+  "encryption",
+  "end-to-end-encryption",
+  "privacy",
+  "local-first"
+ ],
+ "textHash": "aadf729d26bf3f4a54313b4e8aec3d2ca0f1cd31"
+}

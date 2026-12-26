@@ -1,0 +1,96 @@
+{
+ "also": [
+  "tasks",
+  "drawing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Query notes with a Dataview-like language",
+  "Plan and complete tasks",
+  "Calculate table formulas",
+  "Draw diagrams on local canvases",
+  "Create boards from task queries"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Canvas",
+   "Search",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Boards use .opalcanvas, not Obsidian's native .canvas format. Mobile behavior is unverified. Integrations rely on internal Obsidian interfaces. No telemetry; the local index can be cleared.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "Users need to leave the vault or juggle separate tools to query notes, plan tasks, calculate table formulas and draw diagrams.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "c53c8426a0b47ae7f6c3818b67abedae95bd75e2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The query engine adapts parts of Michael Brenan's Dataview under the MIT license.",
+   "plugin": "Dataview",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Use opal-dataview and opal-tasks to select Opal explicitly alongside Dataview or Tasks.",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "checks whether Dataview, Tasks and Waypoint are enabled, reads Waypoint's data.json for its marker",
+   "plugin": "Waypoint",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Table formulas use Advanced Tables.",
+   "plugin": "Advanced Tables",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.8.7 or later",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Waypoint",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 2
+ },
+ "summary": "Local toolkit for querying notes, planning tasks, calculating table formulas and drawing diagrams in Obsidian.",
+ "tags": [
+  "dataview",
+  "tasks-plugin",
+  "query-language",
+  "diagrams",
+  "local-first",
+  "privacy"
+ ],
+ "textHash": "8817ccd6592e3147f295d4d8eaf0ea7e4171257e"
+}

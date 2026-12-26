@@ -1,0 +1,65 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [
+  "ttrpg-game-masters",
+  "ttrpg-players"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Roll dice: expressions inline in notes and from a sidebar panel",
+  "Pick random sections, table rows and lines from a note",
+  "Roll on notes that share a tag",
+  "Write persistent results into the note with dice+ and dice-mod",
+  "Throw animated dice for clicked rolls and expose a plugin API"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not only a sidebar dice tray: it also evaluates inline expressions and picks random sections, table rows and tagged notes.",
+ "extras": "Free and offline; the README also advertises the maker's paid tools (DM Screen, Mapsmith Pro, Tabletop Toolkit) and a fixed link to them at the bottom of the settings tab.",
+ "intent": "alternative",
+ "intentEvidence": "reads the same notation as the Dice Roller plugin's dice: blocks, so notes written for that plugin keep working",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Notes that record dice rolls need a roller that keeps existing Dice Roller expressions working while also picking random content out of the vault.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "15a0b08f27e9feac09e39df0ef4dbaebcdeffcd7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "reads the same notation as the Dice Roller plugin's dice: blocks, so notes written for that plugin keep working",
+   "plugin": "Dice Roller",
+   "type": "alternative"
+  },
+  {
+   "evidence": "With Session Log installed, a roll you click lands in your session log with the dice it showed",
+   "plugin": "Session Log",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Session Log",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Dice roller that evaluates dice: expressions inline in notes, on note sections, table rows and tags, with animated dice and a sidebar panel.",
+ "tags": [
+  "dice-roller",
+  "random-tables",
+  "animation"
+ ],
+ "textHash": "dde2423e8c82f1ab1e3f1186c93a7036d8fa343d"
+}

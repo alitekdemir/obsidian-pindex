@@ -1,0 +1,134 @@
+{
+ "also": [
+  "integrations",
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Run ready-made AI actions on selected text and notes",
+  "Chat with Claude Code, Codex, API gateways or local LLMs",
+  "Write AI conversations into Markdown notes",
+  "Build memory, context and note atlas from conversations",
+  "Use connectors, voice input, formulas, tasks and charts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer",
+   "Canvas",
+   "Bases",
+   "Task lists",
+   "Math"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Formerly Claude Note CLI; desktop only (macOS verified, Windows/Linux unverified); no telemetry; not affiliated with Anthropic, OpenAI, OpenRouter, Ollama or LM Studio.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in AI actions or chat, and AI conversations are usually left outside the vault instead of becoming searchable notes.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "8d268a88c93d9441027bf044f35cff767bb43ecc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Runs the Claude Code and Codex programs you installed and signed in to",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Codex uses codex app-server. Sign in with codex first.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Choose the provider OpenRouter, then pick the service you use in Settings → Connection → API gateway",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "start Ollama or LM Studio with a model (for example ollama pull qwen3:4b)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "start Ollama or LM Studio with a model (for example ollama pull qwen3:4b)",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The checklist of Manage tasks is written in the Tasks plugin’s format",
+   "plugin": "Tasks plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The Dataview format ([due:: 2026-12-10]) can be chosen instead.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "question::answer lines for Spaced Repetition",
+   "plugin": "Spaced Repetition",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenRouter or API gateway API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "ffmpeg",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "yt-dlp",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "whisper.cpp",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "AI assistant suite that runs ready-made actions on notes, chats with Claude Code, Codex, API gateways or local LLMs, and saves conversations as Markdown.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "claude",
+  "codex",
+  "openrouter",
+  "ollama",
+  "mcp",
+  "transcription"
+ ],
+ "textHash": "8dfd0497c37174ee298daef9f9e2b611561aafba"
+}

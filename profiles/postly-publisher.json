@@ -1,0 +1,70 @@
+{
+ "also": [
+  "integrations",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish a note and its staged images to a GitHub content branch",
+  "Update a tracked article, reusing its original dated path",
+  "Withdraw a published article from the branch",
+  "Strip YAML frontmatter and add an H1 from the filename",
+  "Reject updates when the remote article differs from the recorded revision"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a social-media poster; it commits notes to a GitHub branch that a separate site build turns into blog pages.",
+ "extras": "The GitHub token is stored in the vault's plugin settings, which the README says to keep private. Images are limited to 10 MiB each and 30 MiB per publication. Publication mappings must be kept when reinstalling or moving to another device, and the site build must rerun to remove a withdrawn article's page, RSS entry and sitemap entry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Obsidian has no built-in way to push notes and their images to a GitHub-based static blog and keep track of which articles were published.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "7e46549839eae2bd1e78629d24cf0275e3473288",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Publish selected notes from Obsidian to a GitHub content branch.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Postly builds the public site from that branch.",
+   "plugin": "Postly",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Fine-grained GitHub token with Contents read/write",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Publishes selected notes and their images to a GitHub content branch, then updates or withdraws the tracked articles.",
+ "tags": [
+  "github",
+  "blog",
+  "static-site"
+ ],
+ "textHash": "cf10d24d92457cf21119e50052be47bf99d795cd"
+}

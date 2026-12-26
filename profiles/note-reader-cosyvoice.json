@@ -1,0 +1,141 @@
+{
+ "also": [
+  "pdf",
+  "integrations"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Read notes, text PDFs, local HTML files and web pages aloud",
+  "Highlight the current passage in notes, PDFs, HTML and web pages",
+  "Navigate chapters via mini outline, docked outline and reading toolbar",
+  "Export whole document, selection or remaining text as one audio file",
+  "Read saved Copilot conversations and OCR scanned PDFs and images"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer",
+   "Outline"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a CosyVoice-only TTS wrapper; it reads notes, PDFs, HTML and web pages with system, local and many online voices.",
+ "extras": "Desktop-only reader; a separate note-reader-mobile plugin shares its core. OCR helper is packaged and validated on Windows x64 only; macOS/Linux builds are untested by the project.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian cannot read notes, PDFs or web pages aloud, so users must export text or use external tools to listen.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "c99881362bc8b4c31d5ad69c3ac3b0a3d90f5288",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "first install and enable HTML Reader from Settings -> Community plugins -> Browse",
+   "plugin": "HTML Reader",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install and enable the Copilot community plugin in Obsidian to create and save conversations.",
+   "plugin": "Copilot",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For a floating speaker icon, separately install and enable the optional Editing Toolbar community plugin.",
+   "plugin": "Editing Toolbar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "This can replace a basic floating chapter navigator, not every advanced TOC feature.",
+   "plugin": "Floating TOC",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Formerly Note and PDF Voice Reader. Existing settings and updates are preserved; no reinstall is needed.",
+   "plugin": "Note and PDF Voice Reader",
+   "type": "replaces"
+  },
+  {
+   "evidence": "edge-tts is a third-party Python package published on PyPI that calls Microsoft Edge's online text-to-speech service.",
+   "plugin": "edge-tts",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Already running a speech server such as Kokoro-FastAPI on this computer? In 2.0.1 you can connect to it directly.",
+   "plugin": "Kokoro-FastAPI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian desktop",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "HTML Reader",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Copilot",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Editing Toolbar",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "edge-tts",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Local CosyVoice runtime, model and wrapper script",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenRouter API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Azure Speech key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Xiaomi MiMo API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Text-to-speech reader that reads notes, PDFs, HTML files and web pages aloud with local or online voices, highlighting, outline navigation and audio export.",
+ "tags": [
+  "text-to-speech",
+  "openai",
+  "openrouter",
+  "elevenlabs",
+  "gemini",
+  "highlights"
+ ],
+ "textHash": "67a013af01e3c72637f3620c805a9c7147239baf"
+}

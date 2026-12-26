@@ -1,0 +1,72 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Monitor remote Hermes Agent profiles over SSH",
+  "Display profiles on a canvas with activity sparklines",
+  "Manage kanban boards with live updates",
+  "Chat with profiles in a side panel",
+  "Toggle skills and cron jobs"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only because it runs the system's ssh program; SSH alias must use key login without password prompt and host key must be in known_hosts.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian cannot monitor or manage remote Hermes Agent profiles, boards, skills, cron jobs or chat over SSH.",
+ "profiledAt": "2026-12-10",
+ "provider": "Meta",
+ "readmeHash": "d6810fcc8cad17f572334c202a1c36595a9bf42e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Monitor and manage remote Hermes Agent profiles over SSH: kanban boards, a profile canvas, skills, cron jobs and chat.",
+   "plugin": "Hermes Agent",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Hermes Agent",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "ssh",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "sqlite3",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Remote Hermes Agent manager over SSH with profile canvas, kanban boards, skills, cron calendar and chat.",
+ "tags": [
+  "ai-agents",
+  "ssh",
+  "kanban",
+  "ai-chat",
+  "sqlite",
+  "scheduling"
+ ],
+ "textHash": "9822e0962623167aad9bdeb76dcdf39137bdff59"
+}

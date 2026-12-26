@@ -1,0 +1,65 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes from Dedao Brain into Obsidian",
+  "Upload selected Markdown notes to Dedao Brain",
+  "Search Dedao Brain from a sidebar",
+  "Download images, audio, video, and documents",
+  "Organize files with date paths and prefixes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Despite the getnote-importer plugin ID, it does two-way sync and upload, not one-way import only.",
+ "extras": "OpenAPI feature access and limits depend on account tier (free vs member) and platform availability. Web-mode session tokens can expire and require re-login; automatic renewal is mainly desktop. Manual upload is create-only and deletions never propagate. Full version history and some guides live on GitHub.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Notes in Dedao Brain (GetNote) stay locked in that service and cannot be organized, searched, linked, or kept locally in Obsidian.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "56c3ab2cac72345ade7cf892c57c9be86b164353",
+ "readmeSource": "README_EN.md",
+ "relations": [
+  {
+   "evidence": "Sync your notes, highlights, links, recordings, and AI summaries between Dedao Brain",
+   "plugin": "Dedao Brain",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Dedao Brain",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Dedao Brain API Key (OpenAPI mode)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Two-way sync plugin that moves notes, highlights, links, recordings, and AI summaries between Dedao Brain and Obsidian as local Markdown.",
+ "tags": [
+  "two-way-sync",
+  "scheduling",
+  "local-first"
+ ],
+ "textHash": "5c504a823b98830dc18811dd09edc4aacd916875"
+}

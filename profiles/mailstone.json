@@ -1,0 +1,94 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync an allowlist IMAP folder into Markdown notes",
+  "Store .eml originals and rebuild notes from them",
+  "Send mail and iMIP calendar invitations over SMTP",
+  "Browse inbox and move or archive messages",
+  "Import .eml files from a vault folder"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop required for sync, sending and inbox; mobile only reads already-synced notes. Requires Obsidian 1.16.2+. No OAuth; app password and TLS required. Pseudonymization tested only against a stand-in.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Mail that matters is scattered across a mail server and cannot be triaged into a local Markdown vault without a rules engine or marking messages read.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "a35efaa5e93876f92091015d007caf5071300cec",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "delivers iMIP calendar invitations on behalf of the sister plugin calendar-notes",
+   "plugin": "calendar-notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "once TaskNotes is installed — Create task",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "hand every new mail to a separate plugin, pseudonymizer, before the note is written",
+   "plugin": "pseudonymizer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "names cleaned by the file name rules, or by the Filename Sanitizer plugin if installed",
+   "plugin": "Filename Sanitizer",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "IMAP/SMTP mail account with app password",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "pseudonymizer",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "calendar-notes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Filename Sanitizer",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Turns a designated IMAP folder into Markdown notes with .eml originals, and sends mail over SMTP.",
+ "tags": [
+  "ics",
+  "tasknotes",
+  "privacy"
+ ],
+ "textHash": "05e31b712afbdcc8c7445af1b74055c116e5d416"
+}

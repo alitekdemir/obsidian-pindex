@@ -1,0 +1,76 @@
+{
+ "also": [
+  "ai",
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Archive Xiaohongshu favorites into the vault",
+  "Browse saved posts, images, videos and comments",
+  "Search archived posts locally by keyword",
+  "Ask an AI provider questions with source citations",
+  "Share archived content with connected MCP clients"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general bookmark or link manager; it archives Xiaohongshu favorites and their media into the vault.",
+ "extras": "Windows x64 preview only, interface primarily in Chinese. First setup downloads uv, Python and a local backend (several hundred MB) and runs PowerShell. The plugin can read files outside the vault and run commands; API keys are stored in data.json and may travel with vault backups. AI features may incur provider charges.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Favorites saved on Xiaohongshu stay inside the app, so they cannot be browsed, searched, or cited from notes.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "7d98b34df80a8cfaa2c4427685e2dcabaf5eadd5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync contacts Xiaohongshu or, optionally, Bilibili and their media servers.",
+   "plugin": "Xiaohongshu",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Sync contacts Xiaohongshu or, optionally, Bilibili and their media servers.",
+   "plugin": "Bilibili",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Xiaohongshu account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Windows x64 desktop",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 3
+ },
+ "summary": "Archives Xiaohongshu favorites into an Obsidian vault for browsing, local search, and optional AI questions with citations.",
+ "tags": [
+  "xiaohongshu",
+  "bilibili",
+  "ai-chat",
+  "mcp",
+  "citations",
+  "local-first"
+ ],
+ "textHash": "a95066f1d3ffae761e261cbf542e055f893a3efc"
+}

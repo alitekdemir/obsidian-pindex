@@ -1,0 +1,65 @@
+{
+ "also": [
+  "research",
+  "images"
+ ],
+ "audience": [
+  "academics",
+  "librarians"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Import IIIF manifests and collections as notes",
+  "Cut out image regions as fragment notes",
+  "Insert page images and declared transcripts",
+  "Copy citations and export W3C web annotations",
+  "Refresh notes from the institution and check fragments"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an image viewer; it imports IIIF manifests as notes and cuts out citable regions, handing deep zoom to an external viewer.",
+ "extras": "Not in the community plugin list yet; install manually or via BRAT. The plugin identifier changed after version 1.0.0 (old folder obsidian-iiif). Images only: audio, video and 3D are ignored, and IIIF Authentication is unsupported. No account or telemetry; contacts only the institutions whose addresses you give it.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Digitized manuscripts, maps and archives live on institutional IIIF servers, with no way to keep a citable, offline-readable reference to one passage inside a vault.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "39faf80e11013c8c23de161c88d16b30c1fbe2d5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "For deep zoom it opens the object in Mirador, Universal Viewer, Theseus or a viewer of your own.",
+   "plugin": "Mirador",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For deep zoom it opens the object in Mirador, Universal Viewer, Theseus or a viewer of your own.",
+   "plugin": "Universal Viewer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For deep zoom it opens the object in Mirador, Universal Viewer, Theseus or a viewer of your own.",
+   "plugin": "Theseus",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Imports IIIF manifests from libraries and museums as notes, cuts out citable image regions as fragments, and exports web annotations.",
+ "tags": [
+  "citations",
+  "annotations",
+  "provenance"
+ ],
+ "textHash": "eee29b522aa2ee1e0f3b85dba194f703fea87c66"
+}

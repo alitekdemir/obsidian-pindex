@@ -1,0 +1,65 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Page large Markdown tables in Reading view and Live Preview",
+  "Cut extra rows before Obsidian renders them",
+  "Navigate with first, previous, next, last, page number box and Show all",
+  "Override page size, threshold or paging per note in properties",
+  "Hand a table back to Obsidian's editor with Edit table"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is an interactive demo vault, available as a website, via the Open demo vault command, or as a downloadable zip; beta builds install through BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tables",
+ "problem": "Obsidian renders an entire Markdown table at once, so a note holding a table of thousands of rows takes many seconds to open.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "98db0dce47ccdb98018448e82bd85ed867f1225d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same idea for a different source; pages native Markdown tables instead of query results",
+   "plugin": "Dataview Pagination",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Works in Reading view too, where Better Markdown Tables leaves Obsidian's own tables",
+   "plugin": "Better Markdown Tables",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Narrower in features; pages every big table with no setup, in Live Preview too",
+   "plugin": "Enhanced tables",
+   "type": "alternative"
+  },
+  {
+   "evidence": "speeds up the note itself rather than a separate view, by cutting the rows before Obsidian renders them",
+   "plugin": "Qing Shan Workbench",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Adds a pager to large Markdown tables in Reading view and Live Preview, showing 50 rows at a time so notes with big tables open fast.",
+ "tags": [
+  "live-preview",
+  "reading-view"
+ ],
+ "textHash": "0300dc6afc8daa0d06fa702c745e74b647345804"
+}

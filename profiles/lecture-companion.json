@@ -1,0 +1,110 @@
+{
+ "also": [
+  "ai",
+  "integrations"
+ ],
+ "audience": [
+  "students"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Record lectures with live transcription",
+  "Pull slides from Canvas or Moodle",
+  "Summarize lectures with a local model",
+  "Link transcript paragraphs to slides",
+  "Create flashcards and exam review notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only and fully local with no telemetry; whisper.cpp is installed separately and started by the plugin, and bulk moves and renames back up affected notes first.",
+ "intent": "alternative",
+ "intentEvidence": "Lecture Companion is the choice when the audio must not leave your computer",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian does not record lectures with live transcription, pull course slides, or produce timestamped summaries in course notes.",
+ "profiledAt": "2026-12-08",
+ "provider": "Google",
+ "readmeHash": "ce74d9bce1038273afb8df0d680aa513431e2c02",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "plugins such as Whisper, Scribe and Obsidian Transcription record or take an audio file",
+   "plugin": "Whisper",
+   "type": "alternative"
+  },
+  {
+   "evidence": "plugins such as Whisper, Scribe and Obsidian Transcription record or take an audio file",
+   "plugin": "Scribe",
+   "type": "alternative"
+  },
+  {
+   "evidence": "plugins such as Whisper, Scribe and Obsidian Transcription record or take an audio file",
+   "plugin": "Obsidian Transcription",
+   "type": "alternative"
+  },
+  {
+   "evidence": "opens Local Vault Agent's chat about the lecture note",
+   "plugin": "Local Vault Agent",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Slides come from Canvas (personal access token) or Moodle (web service token)",
+   "plugin": "Canvas",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Slides come from Canvas (personal access token) or Moodle (web service token)",
+   "plugin": "Moodle",
+   "type": "integrates"
+  },
+  {
+   "evidence": "transcription through whisper.cpp, summaries through Ollama",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "transcription through whisper.cpp, summaries through Ollama",
+   "plugin": "whisper.cpp",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "whisper.cpp",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Canvas access token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Lecture recording plugin that transcribes live with local whisper.cpp, pulls slides from Canvas or Moodle, and summarizes with a local model.",
+ "tags": [
+  "whisper",
+  "ollama",
+  "speech-to-text",
+  "transcription",
+  "local-first",
+  "spaced-repetition"
+ ],
+ "textHash": "9eab6b5efeb1be0dbb8477bbb03b5c739f535156"
+}

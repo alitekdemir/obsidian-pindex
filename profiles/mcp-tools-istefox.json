@@ -1,0 +1,113 @@
+{
+ "also": [
+  "ai",
+  "search"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Expose vault tools to MCP clients",
+  "Search notes semantically and by text",
+  "Read, create, edit and delete vault files",
+  "Manage tasks, properties, tags and canvas nodes",
+  "Run templates and gated Obsidian commands"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Files",
+   "Tasks",
+   "Properties view",
+   "Canvas",
+   "Daily notes",
+   "Templates",
+   "Command palette"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a client for consuming external MCP servers; it exposes the vault to MCP clients.",
+ "extras": "Command execution is off by default; the shared broker trusts whichever local process owns port 27200. A headless Node server is also available.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way for external AI clients to read and act on a vault through a standard protocol.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "f5d3dcfb73297835b96ba6a65016992ff6b8e732",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claude Desktop, Claude Code, Cursor, Cline, Continue, Windsurf and VS Code all connect to the same endpoint.",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code on the token's row copies this command; run it in a terminal",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cline copies the same entry with \"type\": \"streamableHttp\"",
+   "plugin": "Cline",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Codex is configured like any other client",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "or Smart Connections if you already use it",
+   "plugin": "Smart Connections",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Templater templates as tool calls.",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Works with core Daily Notes and with Periodic Notes.",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "MCP-compatible client",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "MCP server that runs inside Obsidian and exposes vault files, search, tasks, properties, canvas and commands to AI clients over a local endpoint.",
+ "tags": [
+  "mcp",
+  "ai-agents",
+  "claude",
+  "claude-code",
+  "semantic-search",
+  "local-first",
+  "llm"
+ ],
+ "textHash": "4d371c83919b3b94fd75e9eb4fe97196ea816683"
+}

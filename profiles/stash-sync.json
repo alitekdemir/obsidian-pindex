@@ -1,0 +1,79 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Push Web Clipper notes to the Stash app on a Kobo",
+  "Merge read state and added tags into note frontmatter",
+  "Sync on a set interval, at startup, or on demand",
+  "Skip notes over 1 MiB and edits that conflict with device changes",
+  "Remove notes deleted from the folder on the reader"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general vault sync or backup tool; it only syncs a Web Clipper folder with the Stash app on a Kobo e-reader.",
+ "extras": "Desktop only, since it shells out to the kobo CLI; the required kobo stash sync command and Stash app may still be in beta. All traffic stays on the local Wi-Fi network, and the plugin edits frontmatter on disk outside the vault API.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted readers to mark articles read and tag them on the Kobo and have that flow back into the exact notes in the vault, with nothing to copy or reconcile by hand.",
+ "primary": "syncing",
+ "problem": "Reading a clipping backlog on an e-reader otherwise means copying notes across by hand and manually reconciling read state and tags back into the vault.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "a3a1347f32c4b4676dbf22e69b7ce11d39dfcf12",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Notes clipped with Obsidian Web Clipper.",
+   "plugin": "Obsidian Web Clipper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "pushes your Obsidian Web Clipper notes to the Stash app on a Kobo e-reader",
+   "plugin": "Stash",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A Kobo e-reader running Cobalt, with the Stash app installed on it.",
+   "plugin": "Cobalt",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Kobo e-reader running Cobalt with the Stash app",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "kobo command-line tool (Cobalt) with kobo stash sync",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Obsidian Web Clipper",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Syncs Obsidian Web Clipper notes to the Stash app on a Kobo e-reader running Cobalt and merges read and tag changes back into frontmatter.",
+ "tags": [
+  "kobo",
+  "web-clipper",
+  "read-later",
+  "two-way-sync",
+  "e-ink"
+ ],
+ "textHash": "1a4b553d3313a61ffd9359caa8badce98e93f1fc"
+}

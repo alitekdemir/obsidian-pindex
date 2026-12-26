@@ -1,0 +1,61 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Turn note frontmatter and Markdown body into a DIN 5008 or Modern business letter",
+  "Export the letter as PDF on desktop via Obsidian's built-in browser engine, falling back to a vector PDF",
+  "Build a text-selectable vector PDF on iPhone/iPad and share it via the system share sheet",
+  "Print the letter through the operating system's print dialog",
+  "Scaffold letter frontmatter fields, preview paginated A4 sheets, and run exports from the obsidian CLI"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a stationery or letterhead designer; it formats complete business letters from note frontmatter and exports them as PDFs.",
+ "extras": "Full reference docs live in docs/reference/*.md outside the README; releases 1.6.5 and 1.6.6 lack Sigstore build attestation and ship checksums.sha256 instead; web content inside a letter's body (http/https images, embeds) triggers network requests when previewed, printed or exported.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Obsidian notes cannot be turned into professionally formatted, DIN 5008-correct business letters with PDF export without leaving the app.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "55d53603c7f3ab862898e46b42a7bf4e65c10702",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "AnySource Sideloader installs and updates plugins from any git forge, independent of the Community Store.",
+   "plugin": "AnySource Sideloader",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js and npm",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Business-letter formatter that turns note frontmatter and Markdown body into DIN 5008 or modern letters and exports them to PDF.",
+ "tags": [
+  "print",
+  "yaml",
+  "multilingual",
+  "cli",
+  "ios"
+ ],
+ "textHash": "7604ccb88cac39cb6bac78d310d2ef9b422e7c3f"
+}

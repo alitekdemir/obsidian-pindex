@@ -1,0 +1,85 @@
+{
+ "also": [
+  "drawing",
+  "formats"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Edit JSON Canvas boards with cards, groups, connectors, and nested sub-canvases",
+  "Open, edit, and save Excalidraw and .excalidraw.md drawings preserving frontmatter, links, and metadata",
+  "Render Markdown cards with zero-iframe CodeMirror Live Preview plus offline LaTeX, Mermaid, and PDF embeds",
+  "Run mind-mapping mode with five directions, subtree collapse, and Markdown outline export",
+  "Autosave with built-in version history snapshots and undoable rollback"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Live Preview",
+   "Bases",
+   "Embeds"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Also distributed as a Morz plugin, standalone web app, and native Windows app; requires Obsidian >= 1.7.2; full plugin details live in obsidian/README.md.",
+ "intent": "alternative",
+ "intentEvidence": "Optional \"Open .canvas files with Rune Canvas by default\" setting with loop-free handoff back to Obsidian's built-in Canvas.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "canvas",
+ "problem": "Obsidian's built-in Canvas and Excalidraw plugins slow down on large boards (0.26–7.9 FPS at 20,000 cards) and lack live Markdown preview, mind-mapping, and cross-format editing in one tool.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "c301a4e97aa736e77e5dde0e9495fa28b6c7e208",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "loop-free handoff back to Obsidian's built-in Canvas",
+   "plugin": "Obsidian's built-in Canvas",
+   "type": "alternative"
+  },
+  {
+   "evidence": "existing file associations for built-in Canvas and Excalidraw remain intact",
+   "plugin": "Excalidraw",
+   "type": "alternative"
+  },
+  {
+   "evidence": "delegating directly to templater-obsidian's WASM parser when enabled with a built-in fallback",
+   "plugin": "templater-obsidian",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Add Quorafind/rune-canvas in the BRAT plugin.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "targeting Obsidian (Desktop & Mobile), Morz (Native SDK v1.30), Web, and native Windows",
+   "plugin": "Morz",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "templater-obsidian",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "High-performance infinite canvas for editing JSON Canvas and Excalidraw drawings with live Markdown, LaTeX, Mermaid, PDF pages, autosave, and version history.",
+ "tags": [
+  "excalidraw",
+  "mind-map",
+  "mermaid",
+  "templater",
+  "wikilinks"
+ ],
+ "textHash": "243f407e44dc4eaa09adba1674f8d5fa144380fa"
+}

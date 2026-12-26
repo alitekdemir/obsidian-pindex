@@ -1,0 +1,72 @@
+{
+ "also": [
+  "sidebar",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Map note connections into quadrants",
+  "Visualize bidirectional wikilink relationships",
+  "Collapse and expand graph branches",
+  "Inherit styles from Re-Supercharged Links",
+  "Filter notes with custom blacklist rules"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "100% local and offline with zero network requests; uses vault.getMarkdownFiles() as a read-only fallback, which can trigger a Vault Enumeration notice.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "Built as a personal experiment inspired by spatial outliners TheBrain and ExcaliBrain to blend semantic structure into any Obsidian workflow.",
+ "primary": "graph",
+ "problem": "The built-in Obsidian graph is too minimal to read at a glance, while full-screen canvases take over the workspace.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "1b88c42e5809769fc1cfdace3574aa34f5a6ef4a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "inspired by classic spatial outliners like TheBrain and ExcaliBrain",
+   "plugin": "TheBrain",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Zsolt Viczián for ExcaliBrain and inspiring the Obsidian community around structured visual thinking.",
+   "plugin": "ExcaliBrain",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Automatically picks up your tag-based colors, background tints, borders, and icons from Re-Supercharged Links.",
+   "plugin": "Re-Supercharged Links",
+   "type": "integrates"
+  },
+  {
+   "evidence": "your settings migrate automatically to Related Nodes when both are installed.",
+   "plugin": "myBrain",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Sidebar graph view that maps active note connections into Parents, Children, Friends, and Siblings quadrants using wikilinks and frontmatter properties.",
+ "tags": [
+  "wikilinks",
+  "knowledge-graph",
+  "local-first",
+  "offline",
+  "aliases",
+  "yaml"
+ ],
+ "textHash": "e64aa8ecc0769c7c0a10af4b4b7e3544ba94ffdd"
+}

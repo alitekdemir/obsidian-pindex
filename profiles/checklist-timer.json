@@ -1,0 +1,59 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Times each step of a tagged checklist",
+  "Writes a per-run timing note with a slowest-first summary",
+  "Pauses, resumes and stops the active timer from the status bar or commands",
+  "Lists vault checklists in a sidebar for ticking, resetting and jumping to steps",
+  "Writes run metadata as frontmatter for Dataview queries"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Pomodoro timer or a billable-hours tool; it records how long each step of a repeatable checklist takes.",
+ "extras": "Desktop only; no session persistence, so an in-progress timer is lost if Obsidian closes or crashes mid-run. Nested checklist items are not rolled up into their parent's time.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To show which steps in a recurring process are actually eating the time.",
+ "primary": "tasks",
+ "problem": "Repeatable checklists leave no record of which steps take the most time, so bottlenecks in a recurring process stay hidden.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "ad5c3c798481b31e62bb51dcfe3794277bfcb8ca",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Each run note has frontmatter properties that Dataview can query directly, with no DataviewJS needed",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Both commands can be bound to a hotkey in Obsidian's Hotkeys settings, or to a button with the Commander plugin",
+   "plugin": "Commander",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Times each step of a tagged checklist, writes a per-run note with a slowest-first summary, and lists vault checklists in a sidebar.",
+ "tags": [
+  "time-tracking",
+  "checkboxes",
+  "dataview",
+  "timestamps"
+ ],
+ "textHash": "e9225afe8a6275784a201761a1963038cce55af5"
+}

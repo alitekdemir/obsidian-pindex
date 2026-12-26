@@ -1,0 +1,70 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Mirror docs folders of many repositories one-way into a small vault",
+  "Build a sync plan before writing and wait for confirmation on first run, many deletions, changed settings, size limit, or conflicts",
+  "Overwrite and delete only files the plugin mirrored, per its per-device record",
+  "Skip symbolic links, dot folders, oversized files, and unlisted file types",
+  "Pseudonymize personal data in Markdown files while mirroring when the Pseudonymizer plugin is present"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only plugin (reads source folders with Node.js, isDesktopOnly). Full documentation lives in the plugin's docs/ folder following the Diátaxis scheme. Mirror into one vault from one device only; each device keeps its own record, so two devices would overwrite each other's files.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Documentation lives in repositories outside Obsidian, so reading it in a vault means risky manual copying with no sync plan, conflict handling, or protection for local edits.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "3f81cbc3eb84b713b95dab9dc54d827d49c3b356",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Needs the Pseudonymizer plugin in this vault.",
+   "plugin": "Pseudonymizer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "On your phone, read the vault through Obsidian Sync; the plugin does not run there.",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Pseudonymizer",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Obsidian Sync",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "One-way mirror that copies the docs folders of many repositories into a small Obsidian vault for reading on desktop and phone.",
+ "tags": [
+  "one-way-sync",
+  "cli",
+  "conflict-resolution",
+  "redaction"
+ ],
+ "textHash": "42160c38ba587fdee849ac254f3e705030acf27c"
+}

@@ -1,0 +1,62 @@
+{
+ "also": [
+  "backup",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export full vault snapshots as .lsave files",
+  "Compute and apply diff bundles from a full snapshot",
+  "Verify checksums and show a change report before applying",
+  "Move replaced and deleted files to a trash folder",
+  "Schedule automatic export and apply, optionally over git"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an autosave or local backup tool; it transfers vault snapshots and diffs between machines through bundle files.",
+ "extras": "Interface is in Chinese; desktop only, requires Obsidian 1.7+; no network requests unless the optional git transport is enabled; full Chinese guide in README.zh-CN.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Vaults on machines without network access or a cloud sync service have no simple way to carry changes across and keep both sides identical.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "f7a5cc1490d66c20ee5537679ac2fb1fa921f5d4",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "git",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "ssh",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Desktop-only plugin that syncs a vault between machines by exporting full snapshots and diff bundles as .lsave files and applying them.",
+ "tags": [
+  "local-first",
+  "one-way-sync",
+  "two-way-sync",
+  "trash",
+  "ssh"
+ ],
+ "textHash": "ad223e56329490cbfcef72a399acc94773f922c6"
+}

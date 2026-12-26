@@ -1,0 +1,68 @@
+{
+ "also": [
+  "markdown"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Fetch a web page URL and convert its main article to Markdown",
+  "Strip navigation, ads, scripts, and sidebars from the page",
+  "Save the note with YAML frontmatter (title, source, clipped_at)",
+  "Batch clip up to 50 URLs from clipboard or a pasted list",
+  "Generate Outline and Links sections with custom frontmatter templates and filename patterns"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: core plugin free and open source (MIT) with unlimited single-URL clipping; Pro ($19 one-time lifetime license) gates batch clipping, advanced metadata (OGP, Twitter Card, JSON-LD), Outline/Links sections, custom frontmatter template, custom folder/filename pattern, and hybrid extraction. Verified Pro license cached 7 days offline with 24-hour background re-checks; refunded or disputed purchases lock immediately. No account required for Free features; no telemetry or analytics.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Obsidian has no built-in way to capture web pages as clean Markdown notes; copying pages by hand drags in navigation, ads, and scripts.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "0b3339d3de06d9f43b7e02239bf11275469d8221",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "License verification uses Gumroad's public License API",
+   "plugin": "Gumroad",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Optional hybrid extraction (off by default)",
+   "plugin": "Web Extract API",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "ClipMark Pro license via Gumroad ($19 one-time lifetime)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "RapidAPI key for Web Extract API hybrid extraction",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Web clipper that fetches any URL, strips navigation, ads, scripts, and sidebars, converts the main article to Markdown, and saves it as a note with YAML frontmatter.",
+ "tags": [
+  "web-clipper",
+  "html-to-markdown",
+  "yaml",
+  "batch-processing"
+ ],
+ "textHash": "62c4aacf60351e1c631a0b7862d0c3b2612d0f1e"
+}

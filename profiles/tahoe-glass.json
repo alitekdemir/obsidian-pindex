@@ -1,0 +1,71 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render refraction lenses for floating glass surfaces",
+  "Add chromatic dispersion, rim light and pointer highlight",
+  "Switch to lighter glass on battery or low power mode",
+  "Add header cards to settings pages",
+  "Copy and paste glass settings as JSON"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a theme itself; it requires the Tahoe theme and only adds refraction effects and settings-page extras on top of it.",
+ "extras": "Desktop only and made on macOS; the battery saver runs the local pmset -g command once a minute; the slow-moments report is written to ~/Library/Caches/tahoe-glass/; no network use, telemetry, ads, accounts or payments.",
+ "intent": "improve",
+ "intentEvidence": "Real refraction for the Tahoe theme's glass.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "CSS can blur what's behind a surface, but it can't bend it, so the plugin draws a lens for each floating surface.",
+ "primary": "appearance",
+ "problem": "CSS can blur what is behind a surface but cannot bend it, so themed glass surfaces look flat instead of like real glass.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "15dfff4e8790e72ff6a42c1fd35166ca154bedb8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It needs the Tahoe theme: with another theme there's no glass for it to bend.",
+   "plugin": "Tahoe",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With Tahoe Run: the ▶ Run capsules on code blocks get the same glass.",
+   "plugin": "Tahoe Run",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The bend across the rim follows Liquid Glass Studio by Charles Yin (MIT)",
+   "plugin": "Liquid Glass Studio by Charles Yin",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Tahoe theme",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "macOS",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Companion to the Tahoe theme that adds refraction, dispersion, glare and pointer highlights to glass surfaces, plus settings header cards.",
+ "tags": [
+  "macos",
+  "animation"
+ ],
+ "textHash": "92ba8cdfce13f2a4e98c499b5a539f7ab6a016d3"
+}

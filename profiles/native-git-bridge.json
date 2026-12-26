@@ -1,0 +1,99 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Review changes and stage lines, files, or folders",
+  "Recover edits from a note's history",
+  "Commit offline and push when reconnected",
+  "Resolve merge conflicts block by block",
+  "Create, switch, and merge branches and work with submodules"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Warning: a repository that tracks .obsidian/ can replace plugins and settings during clone, pull or sync; only use repositories you trust. iOS is unsupported; the plugin sends no telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "git",
+ "problem": "Obsidian has no built-in Git version control, so reviewing changes, committing offline, and syncing a vault with Git requires leaving the app or manual command-line work.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "deeecac0123f371796c29b279084b06f57e7927a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Windows, macOS and Linux use Git installed on your computer.",
+   "plugin": "Git",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Android needs Termux and Git Bridge Companion.",
+   "plugin": "Termux",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install the Git Bridge Companion APK from the release matching your plugin version.",
+   "plugin": "Git Bridge Companion",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Browser sign-in contacts GitHub or GitLab and briefly listens on 127.0.0.1 for the callback.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Browser sign-in contacts GitHub or GitLab and briefly listens on 127.0.0.1 for the callback.",
+   "plugin": "GitLab",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install Termux from F-Droid and open it once.",
+   "plugin": "F-Droid",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Termux",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Git Bridge Companion",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Git client for Obsidian that reviews changes, commits offline, and syncs vaults with native Git on Android and desktop.",
+ "tags": [
+  "github",
+  "gitlab",
+  "android",
+  "termux",
+  "offline",
+  "version-history",
+  "conflict-resolution"
+ ],
+ "textHash": "a4939326362955e156480677cdfb281e79c0684d"
+}

@@ -1,0 +1,70 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Page through PDFs one screen at a time",
+  "Split tall PDF pages into screen-sized stops",
+  "Resume PDF and EPUB reading position",
+  "Save bookmarks and reading-time logs",
+  "Read EPUBs with single-screen pagination"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Uses Obsidian's internal PDF.js viewer and may need a compatibility update after Obsidian updates; EPUB support is scoped to ordinary non-DRM reflowable EPUBs, with colour highlighting not yet integrated.",
+ "intent": "improve",
+ "intentEvidence": "It works in Obsidian's existing PDF tab rather than importing or rewriting the PDF.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "Obsidian's continuous PDF scrolling makes page-by-page reading on mobile landscape difficult and loses in-page position.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "430e67e8ead4ab8c7ecb5f8aba224c97cd3edadf",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Lets users choose any vault-relative records folder for Syncthing, Obsidian Sync, or another vault sync tool.",
+   "plugin": "Syncthing",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Lets users choose any vault-relative records folder for Syncthing, Obsidian Sync, or another vault sync tool.",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Syncthing",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Obsidian Sync",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "PDF and EPUB reader that pages one screen at a time, splits tall pages on mobile landscape, and syncs position, bookmarks, and reading logs.",
+ "tags": [
+  "epub",
+  "reading-progress",
+  "reading-time",
+  "bookmarks",
+  "offline",
+  "focus-mode"
+ ],
+ "textHash": "70d3822866a270b3c177fb43bcb584bc15e54abf"
+}

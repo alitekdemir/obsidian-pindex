@@ -1,0 +1,60 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read selected Markdown and PDF text aloud",
+  "Clone voices from MP3 files or YouTube clips",
+  "Control playback speed, volume, and segment skipping",
+  "Install and repair a local Python speech runtime",
+  "Unload and reload the speech model to free memory"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Setup downloads several gigabytes of runtime and models (checks for 10 GB free space) into a folder outside the vault; desktop only, macOS Apple silicon and Windows x64. Voice samples stay outside the vault and are not synced. YouTube voice clips require network access and permission to download.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian has no built-in way to read notes or PDFs aloud offline using speech synthesis that runs on the local machine.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "dded4a6bc83fad3e7510ac2c265ba15336f48038",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "You can use voxtream-tts alongside the original narrator plugin. They have separate IDs and settings.",
+   "plugin": "narrator",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Reads selected Markdown and PDF text aloud using a local VoXtream3 speech model, with built-in voices and voice cloning.",
+ "tags": [
+  "text-to-speech",
+  "offline",
+  "local-first",
+  "python",
+  "youtube",
+  "multilingual"
+ ],
+ "textHash": "1cb9f04ebf2012b11fea2effd121878e9a3124aa"
+}

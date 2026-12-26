@@ -1,0 +1,77 @@
+{
+ "also": [
+  "sidebar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "chat with Gemini through sidebar",
+  "edit Markdown, Canvas, and binary vault files",
+  "view line-by-line diffs and rollback file changes",
+  "attach images, documents, and external files to chats",
+  "export chat history to Markdown notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only (Obsidian Desktop v1.5.0+); spawns the local agy binary and makes no direct network requests.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Users cannot chat with Gemini inside Obsidian or have an AI agent directly edit Markdown, Canvas, and binary vault files without managing API keys themselves.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "932e00316583b72f923fd1426c7760ab7cde91e5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Chat with Gemini and edit Markdown, Canvas, and binary files directly in your vault via Antigravity CLI",
+   "plugin": "Antigravity CLI (agy)",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Antigravity CLI (agy)",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "pdftotext (Poppler)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Sidebar agent that chats with Gemini and edits Markdown, Canvas, and binary files in an Obsidian vault through the local Antigravity CLI.",
+ "tags": [
+  "antigravity",
+  "gemini",
+  "ai-chat",
+  "context-menu",
+  "popout-windows"
+ ],
+ "textHash": "8134484d0258992c43c5eb044aac8382d76ea68d"
+}

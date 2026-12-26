@@ -1,0 +1,88 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse vault folders as Are.na-style channels and blocks",
+  "Drag files from the desktop into channels and blocks between channels",
+  "Open files by clicking blocks",
+  "Import Are.na channels and refresh covers",
+  "Create URL bookmarks with Open Graph metadata, cover art, and optional screenshot previews"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a browser for Are.na itself; it browses your vault's folders as Are.na-style channels and blocks.",
+ "extras": "Makes outbound network requests to Are.na, bookmarked URLs, Spotify/SoundCloud oEmbed, and optionally Apify; no analytics, telemetry, or tracking collected or transmitted.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Obsidian's default file explorer offers no visual channels-and-blocks interface for referencing and organizing files.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ce65cbfc0cd16213f3a0951143d3862c88ff9e30",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Browse your vault with Are.na inspired channels and blocks",
+   "plugin": "Are.na",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Are.na imports and cover refreshes — the plugin requests channel or block data from api.are.na",
+   "plugin": "Are.na",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Spotify & SoundCloud cover art — for links from open.spotify.com and soundcloud.com, the plugin calls the platform's public oEmbed endpoint",
+   "plugin": "Spotify & SoundCloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the plugin sends the bookmark URL and your token to Apify to generate a screenshot",
+   "plugin": "Apify",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Are.na",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Are.na access token",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Apify API token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Visual browser that maps vault folders to Are.na-style channels and blocks for referencing and organizing files.",
+ "tags": [
+  "bookmarks",
+  "drag-and-drop",
+  "thumbnails",
+  "folder-structure",
+  "spotify",
+  "screenshots",
+  "link-previews"
+ ],
+ "textHash": "68353bcc9bf6ced07b1417e44c82bfb2f34891c4"
+}

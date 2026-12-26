@@ -1,0 +1,61 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import open Taskade tasks as checklist",
+  "Send selected note lines as tasks"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Token is stored unencrypted in data.json and will be included if the vault is synced or kept in Git; API rate limit is about 40 requests per 60 seconds per IP.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian notes and Taskade projects are separate, so open tasks must be copied manually between them.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "fb7a8e3fb34c834a0214c19b589fa63bb1c10238",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Import the open tasks of a Taskade project into a note as a Markdown checklist",
+   "plugin": "Taskade",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Taskade account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Taskade personal access token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Taskade integration that imports open project tasks as a Markdown checklist and sends note lines to Taskade as tasks.",
+ "tags": [
+  "api-key",
+  "checkboxes",
+  "wikilinks"
+ ],
+ "textHash": "27a1417b1fdfa5884cff1a3438ef9c4ecfd31792"
+}

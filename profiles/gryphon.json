@@ -1,0 +1,127 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with Claude, GPT, or Gemini in a sidebar or main tab with streaming responses",
+  "Read, write, edit, and search vault files through a tool-use loop with the vault as working directory",
+  "Run shell commands gated by permission modes and approval modals with diff previews",
+  "Guard dangerous file paths and commands with approval modals even in YOLO mode",
+  "Load .md skills as slash commands, persist sessions across reloads, and auto-compact at 95% context"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Renamed from Hermes v1.0.0 (historical repo archived at polleoai/hermes); not affiliated with Anthropic, OpenAI, or Google; CLI-subprocess modes require compliance with each product's terms; known multi-window same-vault races in provenance.json and chat-history.json.",
+ "intent": "improve",
+ "intentEvidence": "Other Claude-for-Obsidian plugins defer entirely to Claude Code's permission modes — Gryphon adds a dedicated guardrail",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Convenience modes silence prompts for routine operations so Claude can iterate quickly, while a separate rule set guards dangerous ones so users can't accidentally YOLO away their vault, git history, or shell.",
+ "primary": "ai",
+ "problem": "Obsidian has no built-in AI chat that can read and edit vault files, and existing Claude integrations defer entirely to Claude Code's permission modes, leaving dangerous paths and commands unprotected in permissive modes.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "0b837356db23bc6ff108dd955aba246e9a65b004",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin was briefly published as Hermes at v1.0.0 and renamed to Gryphon",
+   "plugin": "Hermes",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Spawns a locally-installed claude binary as a subprocess and streams JSON over stdin/stdout",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code's own permission modes. Gryphon adds a curated layer on top",
+   "plugin": "Claude Code",
+   "type": "extends"
+  },
+  {
+   "evidence": "Same pattern for OpenAI's codex CLI",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Same pattern for Google's gemini CLI",
+   "plugin": "Gemini CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The protection hooks it registers with the Antigravity command-line tool",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Brave Search API key | Enables WebSearch in any API mode",
+   "plugin": "Brave Search",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Anthropic API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "claude CLI (Claude Code)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "codex CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "gemini CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "agy (Antigravity CLI)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Brave Search API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "AI chat panel connecting your vault to Claude, GPT, or Gemini via API or local CLI, with runtime security guardrails.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "claude",
+  "openai",
+  "gemini",
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "textHash": "591451ad3c9e569ad5a33c248753778c5735fab7"
+}

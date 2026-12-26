@@ -1,0 +1,101 @@
+{
+ "also": [
+  "attachments",
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Clip links, images and videos into markdown notes",
+  "Lay clippings out on a pannable, zoomable masonry wall",
+  "Download remote media into the attachment folder",
+  "Group clippings into grids and folders",
+  "Label clippings with AI-written categories, captions and picture text"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Command palette",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Describe and Sort need Claude Code, an Anthropic API key, or the $3/month Power-Up subscription; Revisit is desktop only; X and Instagram media rely on optional community resolvers that send URLs to public mirrors.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The name is Japanese: an oriko is a weaver, and weaving scattered inspiration into a single wall is the whole idea.",
+ "primary": "images",
+ "problem": "Clippings saved from the web lose their pictures when the source page disappears, and once there are many they sink out of sight in a folder.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "6ce93047c08a0381bfee957e6840490d974174d8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "They appear on the wall, and their remote media is downloaded in the background",
+   "plugin": "Obsidian Web Clipper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Describe runs the Claude Code you installed and signed into.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "yt-dlp fetches the full video of a clipped post",
+   "plugin": "yt-dlp",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ffmpeg renders previews for formats the app cannot play",
+   "plugin": "ffmpeg",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic API key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Power-Up subscription",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "yt-dlp",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "ffmpeg",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Masonry wall of web clippings that downloads each clipping's images and videos locally so they survive link rot.",
+ "tags": [
+  "web-clipper",
+  "gallery",
+  "image-viewer",
+  "thumbnails",
+  "yt-dlp",
+  "ffmpeg",
+  "claude-code",
+  "vision-models"
+ ],
+ "textHash": "97112ce7a1bfff4b26b86fd1fe35336f7453f270"
+}
