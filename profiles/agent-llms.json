@@ -1,0 +1,105 @@
+{
+ "also": [
+  "search",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with AWS Bedrock, Gemini, OpenAI or Ollama in a sidebar",
+  "Search the vault with Graph RAG, hybrid and filtered search",
+  "Generate and maintain wiki notes in a Second Brain folder",
+  "Clip, translate and summarize web pages into notes",
+  "Run MCP server tools with per-call approval"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a framework for building AI agents; it is a chat sidebar that runs tools against your vault.",
+ "extras": "MCP servers are desktop-only; the Second Brain layer is off by default; the settings screen and update notice load a sponsor image from cdn.buymeacoffee.com; the vault index file can be tens of MB.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to ask an AI about your notes, and outside chat tools cannot read, search or cite the vault.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "38e7e4acfd5900f2bcdc61df45afbf2034e1bc92",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Bedrock — AWS Bedrock (Claude and other Bedrock-hosted models)",
+   "plugin": "AWS Bedrock",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Gemini — Google Gemini. Requires an API key from Google AI Studio.",
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI — OpenAI or any OpenAI-compatible endpoint",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama — A local Ollama server",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install the BRAT plugin",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Google AI Studio API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "AWS Bedrock credentials",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama server",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "MCP servers (uvx or Docker)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "AI chat sidebar with four LLM backends that answers from your vault through Graph RAG search and can write wiki notes.",
+ "tags": [
+  "llm",
+  "ai-chat",
+  "rag",
+  "mcp",
+  "ollama",
+  "openai",
+  "gemini",
+  "semantic-search"
+ ],
+ "textHash": "803575a2aac18a80d7f0f1312e3269cc761af4aa"
+}

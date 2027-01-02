@@ -1,0 +1,85 @@
+{
+ "also": [
+  "hotkeys"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create notes from frontmatter recipes",
+  "Ask for values with typed prompts (text, number, natural date, note, folder, dropdown, yes/no, multi-select)",
+  "Fill new notes from template notes with prompt values inserted",
+  "Make notes for other notes using path, name, and tag rules",
+  "Share recipes vault-wide as common recipes with per-recipe commands and hotkeys"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Recipes appear in Obsidian's Properties view, which makes them impossible to edit; the README tells users to switch properties to source mode to edit them.",
+ "intent": "improve",
+ "intentEvidence": "CNT extends fields into Prompts.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "templating",
+ "problem": "Making a note forces you to re-decide its folder, name, and contents every time, and plain templates cannot ask for values or make notes for other notes.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "576a78bb66d9b42d390d68c873860331614c3b11",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "CNT extends fields into Prompts.",
+   "plugin": "Note from template",
+   "type": "extends"
+  },
+  {
+   "evidence": "Instead of creating hotkeys (commands) for each template, this plugin creates commands for each recipe.",
+   "plugin": "Hotkeys for templates",
+   "type": "alternative"
+  },
+  {
+   "evidence": "They are compatible and complementary together.",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Filter sets are saved in the Filtered opener plugin, so it has to be installed and enabled first.",
+   "plugin": "Filtered opener",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A natural date prompt needs the Natural language dates plugin. Install it and try again.",
+   "plugin": "Natural language dates",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Filtered opener",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Natural language dates",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Frontmatter recipes that create notes with templates, value prompts, and variations, for any note in the vault.",
+ "tags": [
+  "yaml",
+  "prompts",
+  "note-creation",
+  "templater"
+ ],
+ "textHash": "2d0d184e45d3cc231dc0a4c2f600fe9b9838364a"
+}

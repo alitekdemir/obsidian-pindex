@@ -1,0 +1,73 @@
+{
+ "also": [
+  "audio"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Transcribe vault audio and video files",
+  "Transcribe YouTube links",
+  "Sync completed transcripts into vault",
+  "Search and import NiceScribe transcripts",
+  "Include timestamps, speaker labels, and AI summaries"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Quick switcher"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13.0 or newer; works on free NiceScribe accounts within quota, with optional paid Pro and Max plans for higher limits.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to transcribe vault audio or video files or YouTube links into timestamped Markdown notes.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "d9b5cf98c783b906a2d11f2cb224f9f752dfc8df",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect your NiceScribe account directly from plugin settings",
+   "plugin": "NiceScribe",
+   "type": "integrates"
+  },
+  {
+   "evidence": "submit a public YouTube video link",
+   "plugin": "YouTube",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "NiceScribe account",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "NiceScribe Pro or Max plan",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Transcription plugin that uploads vault audio/video or YouTube links to NiceScribe and syncs timestamped transcripts with speaker labels and AI summaries.",
+ "tags": [
+  "transcription",
+  "speech-to-text",
+  "youtube",
+  "timestamps",
+  "speaker-diarization",
+  "summarization",
+  "oauth"
+ ],
+ "textHash": "4fbb602cdf46bf377f4ed4ed57d6fee0299a121c"
+}

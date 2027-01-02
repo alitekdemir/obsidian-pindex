@@ -1,0 +1,81 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "sync Docmost spaces with vault folders",
+  "pull Docmost pages as Markdown notes",
+  "push local note edits to Docmost",
+  "download and upload images and attachments",
+  "detect and flag sync conflicts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Not yet tested on iOS and iPadOS; MFA or SSO-enforced accounts cannot use email/password login.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no native way to keep Docmost spaces, pages, images and attachments synchronized with a local vault folder in both directions.",
+ "profiledAt": "2026-12-04",
+ "provider": "Nvidia",
+ "readmeHash": "22a15d2db55f00ef33adb52c021ca28ae062a9bf",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Docmost",
+   "type": "integrates"
+  },
+  {
+   "evidence": "loads the Draw.io editor from embed.diagrams.net",
+   "plugin": "Draw.io",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Docmost",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Docmost account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Docmost API key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Docmost Enterprise license",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Two-way sync plugin that mirrors Docmost spaces, pages, images and attachments as Markdown notes in an Obsidian vault.",
+ "tags": [
+  "drawio",
+  "diagrams",
+  "two-way-sync",
+  "api-key",
+  "email"
+ ],
+ "textHash": "fed7cc8797b9b3dfc169b0181fa80291cc015f83"
+}

@@ -1,0 +1,69 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render virtual links for note titles, aliases and headers",
+  "Jump directly to target headers",
+  "Convert virtual links to real links from the context menu",
+  "Exclude keywords, files, folders and tags from matching",
+  "Copy and follow obsidian://adv-uri line links"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a link checker or broken-link finder; the links are rendered only in the editor and never written to the note.",
+ "extras": "Fork of Virtual Linker / Glossary (Apache 2.0). The toggle command cannot fully disable rendering in Canvas and tables. If the line-jump feature is enabled, the Advanced URI plugin must be disabled because only one plugin can register the obsidian://adv-uri protocol.",
+ "intent": "alternative",
+ "intentEvidence": "This plugin is a fork of Virtual Linker / Glossary.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The original Virtual Linker / Glossary plugin was no longer actively maintained and some features broke after Obsidian API updates in 2025.",
+ "primary": "links",
+ "problem": "Manually creating Markdown links to glossary terms clutters notes and goes stale as the vault grows.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "e3590a47022860afb19c8d3691b652d0590079d9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin is a fork of Virtual Linker / Glossary.",
+   "plugin": "Virtual Linker / Glossary",
+   "type": "fork"
+  },
+  {
+   "evidence": "the recommended way is to install the Advanced URI plugin and use its \"Copy URI\" command",
+   "plugin": "Advanced URI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Or use a QuickAdd script to toggle FakeLink.",
+   "plugin": "QuickAdd",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Advanced URI",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Fork of Virtual Linker that renders virtual links for matching note titles, aliases and headers without writing them into Markdown.",
+ "tags": [
+  "auto-linking",
+  "glossary",
+  "aliases",
+  "headings",
+  "wikilinks"
+ ],
+ "textHash": "64ffef1f75308c167e601b21877fdc366d42a665"
+}

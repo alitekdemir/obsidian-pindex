@@ -1,0 +1,145 @@
+{
+ "also": [
+  "search",
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Answer plain-language questions grounded in vault notes, files and documents, citing the notes used",
+  "Apply note edits only after diff review and approval, with checkpoints to restore the previous state",
+  "Calculate counts, totals, averages, medians, date differences and broken links from notes and properties",
+  "Read and edit Hangul HWP/HWPX documents as one approved plan with HWP Hands",
+  "Build checked Plotly charts from CSV files, tables in notes and note counts with Chart Hands"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Daily notes",
+   "Templates",
+   "Bookmarks",
+   "Canvas",
+   "Note composer",
+   "Search",
+   "Backlinks",
+   "Outline",
+   "Word count",
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; interface and agent follow the app language (Korean when Obsidian is Korean). API keys and ChatGPT sign-in tokens are kept in Obsidian's keychain. Disclosures cover network use, sandboxed script calculations (QuickJS, no network or writing), on-demand downloads and the offline pack; ChatGPT plan sign-in is an OpenAI preview that may change, and Claude subscriptions cannot be used this way. Some tools (folder check, collect tasks, compare notes, article outline) run without a model.",
+ "intent": "alternative",
+ "intentEvidence": "Verbex began as a fork of Smart Composer (MIT, Heesu Suh) and was redeveloped from there.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Notes, data files and documents sit in the vault with no plain-language way to query them together, and editing them risks unrecoverable changes without approval and rollback.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "9204b8e846603d38d92502583d5830d4dd8b2ed7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Verbex began as a fork of Smart Composer (MIT, Heesu Suh) and was redeveloped from there.",
+   "plugin": "Smart Composer",
+   "type": "fork"
+  },
+  {
+   "evidence": "the agent turns CSV files, tables in notes and counts of your notes into Plotly charts",
+   "plugin": "Chart Hands",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Reading HWP, HWPX, PDF and Office files",
+   "plugin": "KorDoc Transform",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Opening and editing Hangul HWP/HWPX documents",
+   "plugin": "HWP Hands",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Exporting notes to HWPX and reusing an existing document's formatting",
+   "plugin": "HWPX Exporter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "in .xlsx files through Excel Hands",
+   "plugin": "Excel Hands",
+   "type": "integrates"
+  },
+  {
+   "evidence": "such as Vocab Duet, can ask the model that your chat uses for one piece of text",
+   "plugin": "Vocab Duet",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a plugin whose Bridge offers a check (Meta Bind with Verbex Meta Bind Bridge 0.2.0)",
+   "plugin": "Meta Bind",
+   "type": "integrates"
+  },
+  {
+   "evidence": "(needs Dataview with JavaScript queries on)",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The Skill layout is compatible with Claude Code skills",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Obsidian Connectors are Obsidian's official skills for AI agents such as Claude Code, Codex and Antigravity",
+   "plugin": "Obsidian Connectors",
+   "type": "integrates"
+  },
+  {
+   "evidence": "An agent that uses the Obsidian CLI can then search Verbex's keyword index",
+   "plugin": "Obsidian CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "you can sign in with ChatGPT instead of using an API key",
+   "plugin": "ChatGPT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "model provider API key (OpenAI, Anthropic, Google Gemini, OpenRouter, Ollama, LM Studio or any OpenAI-compatible endpoint)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "ChatGPT plan account for sign-in instead of an API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Obsidian CLI with command line interface turned on, for keyword search by outside agents",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "AI agent for document work that uses your vault as its workspace: grounded answers, tool-based facts, and edits you approve and can restore.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "rag",
+  "tool-calling",
+  "mcp",
+  "llm",
+  "diff",
+  "claude-code"
+ ],
+ "textHash": "9c57f7bb73203ad83f259b792326f042a60994a6"
+}

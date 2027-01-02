@@ -1,0 +1,61 @@
+{
+ "also": [
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes and attachments with a self-hosted server",
+  "Detect new, changed and missing files",
+  "Review both versions of a conflicting file and pick one",
+  "Recover local backups",
+  "Run automatic upload and polling on timers"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.11.4+ and a separately downloaded FSync server; the plugin does nothing without it. The README warns that file paths, contents, hashes and revision data go to the server, which can read file history. Support is offered by email and GitHub Issues; licensed GPLv3.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Users who want their vault synced to their own server have no built-in way to push changes there, detect server-side changes, and settle conflicting versions.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "f56023b6714059b10b709c391040033abbf2dfec",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "FSync server",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "API token or setup code",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Syncs vault notes and attachments with a self-hosted FSync server, reviews file conflicts, and recovers local backups.",
+ "tags": [
+  "self-hosted",
+  "conflict-resolution",
+  "two-way-sync",
+  "api-key",
+  "local-server"
+ ],
+ "textHash": "671a0bbcb9c0e74bab0a614fd7820c0f91346a44"
+}

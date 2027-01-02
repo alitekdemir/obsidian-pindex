@@ -1,0 +1,65 @@
+{
+ "also": [
+  "ttrpg"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Read PDF books in floating panels over the map",
+  "Search within a book or across the whole library",
+  "Highlight passages and attach Markdown notes",
+  "Crop monster art into tokens and maps from pages",
+  "Pin book pages to maps and show handouts to players"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general ebook or reading-list manager; it reads PDFs and turns their pages into tokens, maps and handouts for Atlas VTT.",
+ "extras": "Desktop only (Windows, macOS, Linux), no phone or tablet support. Free, open source and fully offline with no accounts or network requests; bundles MuPDF 1.28.1 as WebAssembly (about 6 MB base64 in main.js) under AGPL-3.0. Full guides with screenshots and clips are hosted at atlas-vtt.dev/docs/guides/books.",
+ "intent": "improve",
+ "intentEvidence": "Read your tabletop RPG PDFs right inside Atlas VTT.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "Game masters keep their rulebooks and adventures in PDFs outside Obsidian, so they switch apps to read rules, crop monster art or show handouts mid-session.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "ce3c28a3e158a9770520459268bdf2f23f632a26",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Requires Atlas VTT (installed and enabled) and Obsidian 1.8.7 or newer on desktop",
+   "plugin": "Atlas VTT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you previously used the pre-release Atlas Statblock Importer, Atlas VTT - Books automatically copies your books",
+   "plugin": "Atlas Statblock Importer",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Atlas VTT",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "PDF reader for tabletop RPG books inside Atlas VTT, with token and map cropping, highlights, notes and player handouts.",
+ "tags": [
+  "pdf-annotation",
+  "highlights",
+  "maps",
+  "offline"
+ ],
+ "textHash": "40312964f6626167471652cc98db2a92857a0c6e"
+}

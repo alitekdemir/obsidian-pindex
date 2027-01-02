@@ -1,0 +1,61 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render the current Markdown note as an editable mind map beside the editor",
+  "Write map edits back to the same note as minimal text changes",
+  "Store map-only styling (colours, layouts, connectors) in an emm code block inside the note",
+  "Apply radial, tree, hierarchy, process-tree and timeline layouts per branch",
+  "Add calendar structures (week to full year) as nodes or a calendar table with Korean holiday highlights"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (isDesktopOnly: true) and not yet verified on mobile; the bundled plugin file exceeds 5 MB so Obsidian Sync Standard-plan vaults cannot sync it; full Korean guide lives in README.ko.md; source is Apache-2.0 with vendored EasyMindMap core patches documented in vendor/README.md.",
+ "intent": "alternative",
+ "intentEvidence": "the same side panels as the EasyMindMap web app, hosted inside Obsidian",
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian has no mind-map view of a note, and copying the note to a separate map file or server would split editing away from the single source of truth.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "2abdd34b73d42a39a44e1f89fec19526386bc5f5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Vendored code comes from the open-source EasyMindMap core",
+   "plugin": "EasyMindMap core",
+   "type": "fork"
+  },
+  {
+   "evidence": "the same side panels as the EasyMindMap web app, hosted inside Obsidian",
+   "plugin": "EasyMindMap web app",
+   "type": "alternative"
+  },
+  {
+   "evidence": "the sandboxed Mermaid preview renderer (about 5.2 MB)",
+   "plugin": "Mermaid",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Mind-map view beside the editor that turns headings and list items into nodes and writes map edits back to the same note.",
+ "tags": [
+  "mind-map",
+  "korean",
+  "mermaid"
+ ],
+ "textHash": "e39e7957c15b0db7ebd3813cca7ec266fc2acfec"
+}

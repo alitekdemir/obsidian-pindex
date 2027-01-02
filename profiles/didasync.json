@@ -1,0 +1,59 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync tasks two-way with Dida365 or TickTick",
+  "Link Markdown checkboxes and Canvas text cards to tasks",
+  "Manage subtasks, reorder tasks and move them across projects",
+  "Insert filtered to-do blocks and create summary notes",
+  "Expose a local MCP service for AI tools"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Canvas",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general vault or file sync tool; it syncs tasks and notes with a Dida365 or TickTick account.",
+ "extras": "OAuth tokens, MCP token and a local task cache are stored in the plugin's data.json, which the README warns not to sync between devices; the MCP service runs on desktop only and binds to 127.0.0.1.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted the same task linked in a daily note and a project plan, checked off once to update both, and a way to plan the day in the sidebar or beside a note.",
+ "primary": "integrations",
+ "problem": "Tasks captured on a phone in Dida365 or TickTick and tasks written in Obsidian notes stay separate, so checking one off does not update the other.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "db26a35c3c00422dccbaaae8f2cf12fdaddd5314",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Dida365 or TickTick account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Two-way sync between Obsidian tasks and Dida365 or TickTick, with sidebar task views, calendars, note integration and an optional MCP service.",
+ "tags": [
+  "ticktick",
+  "two-way-sync",
+  "mcp",
+  "oauth",
+  "subtasks",
+  "pomodoro",
+  "daily-notes"
+ ],
+ "textHash": "1f42a3e1da9911672876c06f90c9d95744e0d77b"
+}

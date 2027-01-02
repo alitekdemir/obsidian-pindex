@@ -1,0 +1,91 @@
+{
+ "also": [
+  "charts",
+  "csv"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Log workout sets to a CSV file",
+  "Show set tables and progress charts",
+  "Show dashboard, PRs and muscle heat map",
+  "Run rest timers and guided sessions",
+  "Import sets from Strong or Hevy exports"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Warns of conflict with Workout Block plugin: both register workout-log blocks and use workout_logs.csv, so disable one. Timer screen-awake and vibration cues are best-effort and not yet verified on physical devices.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "Obsidian notes have no built-in way to log workout sets and see progress over time.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "524726f86d1a6ee4b2c1b6a019e3a782d2de20f5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Every set in one plain CSV file, readable from Dataview and Templater",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "In a Templater template, to start a note with your latest numbers",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Add the sets of a Strong or Hevy CSV export to the log",
+   "plugin": "Strong",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Add the sets of a Strong or Hevy CSV export to the log",
+   "plugin": "Hevy",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code can read your log with the plugin's own rules",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Workout Planner MCP server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Workout tracker that logs sets to a CSV file and shows tables, charts, timers, a dashboard, and a muscle heat map in notes.",
+ "tags": [
+  "fitness",
+  "dataview",
+  "templater",
+  "heatmap",
+  "dashboard",
+  "timer"
+ ],
+ "textHash": "0a1b4f2fb0e7c2b52619e8defd6e823aa5263f9a"
+}

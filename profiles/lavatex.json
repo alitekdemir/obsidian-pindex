@@ -1,0 +1,91 @@
+{
+ "also": [
+  "latex",
+  "pdf"
+ ],
+ "audience": [
+  "academics",
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Export notes to LaTeX and PDF",
+  "Assemble multi-chapter projects",
+  "Resolve citations and cross-references",
+  "Convert callouts and TikZ blocks",
+  "Register live math macros"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Math",
+   "Callouts",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Docs at fabsch225.github.io/LavaTex; mobile supports only pandoc-free commands; remote compilation is disabled in released builds.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Obsidian has no built-in way to export notes and multi-chapter projects to production-ready LaTeX or PDF with shared numbering, bibliographies, and cross-references.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "03c485c9c7b43a5162d1095d33e61b334df80317",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "All real export logic sits on top of pandoc + pandoc-crossref",
+   "plugin": "pandoc",
+   "type": "integrates"
+  },
+  {
+   "evidence": "All real export logic sits on top of pandoc + pandoc-crossref",
+   "plugin": "pandoc-crossref",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the same plain syntax the community obsidian-tikzjax plugin renders live via TikZJax",
+   "plugin": "obsidian-tikzjax",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the same technique the community \"Extended MathJax\" plugin uses for its preamble.sty feature.",
+   "plugin": "Extended MathJax",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "pandoc",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "pandoc-crossref",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "LaTeX engine (latexmk or Tectonic)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Obsidian plugin that exports notes and multi-chapter projects to LaTeX and PDF through pandoc and pandoc-crossref.",
+ "tags": [
+  "pandoc",
+  "cross-references",
+  "citations",
+  "tikz"
+ ],
+ "textHash": "7c4034c0b137aec601f5047bb094754c782c129f"
+}

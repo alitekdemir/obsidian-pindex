@@ -1,0 +1,96 @@
+{
+ "also": [
+  "import",
+  "annotation"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Browse Zotero library in a configurable table view",
+  "Generate and update literature notes from templates",
+  "Import Zotero PDF highlights and annotations into notes",
+  "Export the library view as a Markdown table note",
+  "Expose library and notes to AI agents through an MCP server"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not only a read-only library viewer; it also generates and updates literature notes and ships an MCP server for external AI agents.",
+ "extras": "README states the plugin is vibe coded and requires Obsidian 1.13.0 or newer. The MCP server is a standalone file (mcp-server.cjs) inside the plugin folder, rebuilt with npm run build:mcp. Upgrading from an older version requires copying data.json into .obsidian/plugins/zotero-lib-view/.",
+ "intent": "alternative",
+ "intentEvidence": "This project is a major enhancement of the original bibnotes project by Stefano Pagliari",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "The author wanted a library-first workflow so references can be found without switching apps, building on bibnotes rather than starting over.",
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to browse a Zotero bibliography or turn references and their PDF annotations into notes without leaving the app.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "64ce68875f0380b80c2b383372397f78335ba9c0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin is a fork of bibnotes by Stefano Pagliari.",
+   "plugin": "bibnotes",
+   "type": "fork"
+  },
+  {
+   "evidence": "This plugin was previously known as bibnotes and later Zotero Library View.",
+   "plugin": "Zotero Library View",
+   "type": "replaces"
+  },
+  {
+   "evidence": "install within Zotero the plugin \"Better BibTex for Zotero\"",
+   "plugin": "Better BibTex for Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect external AI agents (Claude Desktop, Cursor, Antigravity, Claude Code) directly to your Zotero library",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Better BibTex for Zotero",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Zotero integration that imports Better BibTeX JSON to generate literature notes and adds a searchable library table view.",
+ "tags": [
+  "zotero",
+  "bibtex",
+  "citations",
+  "literature-notes",
+  "annotations",
+  "pdf-annotation",
+  "mcp"
+ ],
+ "textHash": "d7a47da2a73dc56e5657b3b4cd97bdfe805cee64"
+}

@@ -1,0 +1,121 @@
+{
+ "also": [
+  "research",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Ingest URLs, papers, GitHub repos, screenshots, and videos into immutable raw sources",
+  "Synthesize structured wiki pages (Key Findings, Methods, Quotes, Relevance) with a chosen LLM",
+  "Cross-reference pages bidirectionally via frontmatter and Connections sections",
+  "Chat with the knowledge base through the bundled Gryphon chat panel",
+  "Manage the KB with kb commands: search, organize hubs, soft-delete with rollback, lint"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Obsidian 1.0.0+); community-plugin submission still pending at README time; LLM calls send page contents to the configured provider; not affiliated with Anthropic, OpenAI, Google, or Obsidian.",
+ "intent": "improve",
+ "intentEvidence": "Frontmatter related: for graph view and search; body ## Connections section for human navigation",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian stores notes but offers no pipeline to capture web sources and have an LLM synthesize them into structured, cross-referenced wiki pages you can chat with.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "de6d928a3848bed52d82be6551d76cd27508939d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Athena bundles Gryphon for the chat surface",
+   "plugin": "Gryphon",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Web Clipper drops, terminal kb add, and Athena's own kb capture-deep (Playwright-based) all flow into the same ingest path",
+   "plugin": "Web Clipper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Via BRAT (for early access to release candidates)",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "with Claude Code, Codex or Gemini CLI, Prompt, Plan and Safe only read",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Codex can read any file on your computer, not just the vault",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Gemini CLI only edits files there",
+   "plugin": "Gemini CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "is the only mode Antigravity starts in",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A locally-installed claude CLI, version 2.1.326 or newer",
+   "plugin": "claude CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Anthropic / OpenAI / Google Gemini API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "claude CLI 2.1.326+ or another LLM CLI (Claude Code, Codex, Gemini CLI)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python 3.11+",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Obsidian Web Clipper",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Second-brain knowledge base that ingests URLs, papers, repos, screenshots and videos, LLM-synthesizes wiki pages, and chats with your vault via Gryphon.",
+ "tags": [
+  "llm",
+  "ai-chat",
+  "claude",
+  "openai",
+  "gemini",
+  "web-clipper",
+  "arxiv",
+  "github"
+ ],
+ "textHash": "db1042a19c34e1ebd361661876e20c82e9df767b"
+}

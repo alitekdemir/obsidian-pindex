@@ -1,0 +1,67 @@
+{
+ "also": [
+  "collaboration",
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "List Compound pages in the sidebar",
+  "Edit notes live with other people's carets",
+  "Share pages and copy Compound links",
+  "Open Compound version history",
+  "Sync vault pages and files with Compound"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a tool for combining or merging notes; it links a vault to Compound workspaces.",
+ "extras": "On phones it needs Obsidian 1.11.4 or later and a new vault holding only the welcome note; it refuses vaults in iCloud, with Obsidian Sync on, or set up by the Mac app. On a Mac it makes no network calls. Pages and files are stored on Compound's servers on Google Cloud in the United States. Full source and build instructions are included.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Notes and files in Compound workspaces can't be edited from Obsidian, and Obsidian has no built-in way to work live with other people on those pages.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "94a4840e7e1fc40a5d2c301809ac7284ddfbe9cc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "On a Mac: the Compound Mac app, installed and signed in. It keeps the vault in step with Compound.",
+   "plugin": "Compound Mac app",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Compound account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Compound Mac app",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Connects an Obsidian vault to Compound workspaces, listing pages in the sidebar with live collaborative editing, sharing and version history.",
+ "tags": [
+  "share-links",
+  "version-history",
+  "macos",
+  "ios",
+  "android"
+ ],
+ "textHash": "30a67352e4eaeed9dd8db6d191b6e87ee9a57364"
+}

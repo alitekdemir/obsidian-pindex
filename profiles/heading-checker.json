@@ -1,0 +1,48 @@
+{
+ "also": [
+  "formatting",
+  "outlining"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Detect lines that look like headings but aren't, with the reason",
+  "Flag headings that skip a level, can't be linked to, or are empty",
+  "Preview and apply fixes one at a time or all at once",
+  "Mark headings as fine to skip them in future checks",
+  "Show a per-note problem count in the status bar"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Makes no network requests and has no telemetry; the status bar count is desktop only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "markdown",
+ "problem": "A small slip like a missing space after # silently turns a heading into plain text, and skipped levels, duplicate names and empty headings break outlines and links.",
+ "profiledAt": "2026-12-31",
+ "provider": "Decart",
+ "readmeHash": "74b1c8d8dd5d3d96619056aa052032ccb371af21",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Checker that finds malformed, level-skipping, duplicate and empty Markdown headings across the vault and fixes them from a report.",
+ "tags": [
+  "headings",
+  "vault-health",
+  "broken-links",
+  "cjk",
+  "unicode"
+ ],
+ "textHash": "bc07cc7ab9f72c44b05e7e3fd835da1bcdffef46"
+}

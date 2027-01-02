@@ -1,0 +1,78 @@
+{
+ "also": [
+  "research"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Look up Bible verses",
+  "Display verses inline",
+  "Compare translations side by side",
+  "Bake verses into Markdown",
+  "Show Strong's lexicon data"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview",
+   "Callouts"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free translations need no account or API key; ESV requires a free api.esv.org key. Works on desktop and mobile; requires Obsidian 1.4.0 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to look up, display, compare, or bake Bible verses and Strong's lexicon data directly inside notes.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "c8e78cc75661fb41e6ef4a42a9aa14debb120e22",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Text for the free translations comes from the HelloAO Bible API.",
+   "plugin": "HelloAO Bible API",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ESV text comes from the ESV API with your own key",
+   "plugin": "ESV API",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Strong's numbers, transliterations and definitions come from the STEPBible lexicon",
+   "plugin": "STEPBible",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Bible website links to BibleGateway, BibleHub, Blue Letter Bible or Bible.com.",
+   "plugin": "BibleGateway",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "ESV API key from api.esv.org",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Bible Verse looks up and displays Bible verses inline in notes using free translations, code blocks, comparison views, and optional baking into Markdown.",
+ "tags": [
+  "scripture",
+  "api-key",
+  "live-preview",
+  "reading-view",
+  "code-blocks",
+  "callouts"
+ ],
+ "textHash": "6db035d6fdf22366ff0e82c8327f73db18cb5bb0"
+}

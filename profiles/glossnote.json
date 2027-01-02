@@ -1,0 +1,84 @@
+{
+ "also": [
+  "annotation",
+  "flashcards"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Ask AI about selected text in a floating window",
+  "Pin Q&A as collapsed callouts in the note",
+  "Add paragraph, heading, full-note, or multi-fragment context",
+  "Ask about PDF selections with page citations",
+  "Export pinned annotations to Anki CSV"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Callouts"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a glossary or vocabulary manager; it asks an AI about selected text and pins the Q&A as callouts.",
+ "extras": "Desktop only; mobile untested. PDF page detection relies on the built-in viewer's DOM. API keys use SecretStorage on Obsidian 1.11.4+ and remain plaintext on older versions.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To keep each Q&A as plain Markdown inside the note itself, so annotations remain readable, searchable, and Git-friendly after uninstalling the plugin.",
+ "primary": "ai",
+ "problem": "AI chat panels keep answers in a separate history or plugin data file, so explanations are not stored beside the passage they explain.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "7e49230cb8950acc95c2880ecc14e4b5999a540d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Export annotations to Anki flashcards",
+   "plugin": "Anki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "DeepSeek, Ollama (local), OpenAI, etc.",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "One-click presets for DeepSeek, OpenAI and local Ollama",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Local Ollama",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible AI endpoint",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key for the chosen endpoint",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "AI reading companion that answers questions about selected text in a floating window and pins the Q&A as collapsed callouts in the note.",
+ "tags": [
+  "ai-chat",
+  "annotations",
+  "callouts",
+  "anki",
+  "vision-models",
+  "openai-compatible",
+  "deepseek"
+ ],
+ "textHash": "da8cbdc5952874e5e3e03792b161f014fd1deace"
+}

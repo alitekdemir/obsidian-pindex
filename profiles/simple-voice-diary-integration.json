@@ -1,0 +1,65 @@
+{
+ "also": [
+  "audio"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show a day's voice notes in daily notes",
+  "Build filtered lists of voice notes for dashboards",
+  "Search and insert a voice note at the cursor",
+  "Play recordings from the server with speed control",
+  "Copy recordings into the vault as attachments"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a voice recorder; it only shows and plays recordings made in the separate Simple Voice Diary app.",
+ "extras": "Read-only access: the plugin can never change or delete diary entries. Requires Obsidian 1.16.2 or newer; tested on macOS and Android only. Copying recordings into the vault is off by default because of storage use, and day/list blocks show nothing if the plugin is removed, so snapshots are recommended.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Voice notes recorded in a separate diary app are not visible or playable inside Obsidian notes.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "7c9c4bf0b36b04fb78b6313815996066007ed7ea",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A plugin for Obsidian and your own Simple Voice Diary server.",
+   "plugin": "Simple Voice Diary",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Simple Voice Diary server (version 0.1.10 or newer)",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Simple Voice Diary account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Connects Obsidian to a self-hosted Simple Voice Diary server to list, search, insert and play voice notes in notes.",
+ "tags": [
+  "voice-memos",
+  "daily-notes",
+  "self-hosted"
+ ],
+ "textHash": "266d1c256bf0eb3029fcb2dedeebb56be59fda7d"
+}

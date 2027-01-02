@@ -1,0 +1,62 @@
+{
+ "also": [
+  "languages"
+ ],
+ "audience": [
+  "vedic-chant-transcribers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Wrap selected verses in mantra-svara fenced blocks",
+  "Toggle or insert mantra blocks from the context menu and command palette",
+  "Render svara marks with embedded fonts chosen per script",
+  "Set a per-block font size in the opening fence line",
+  "Preserve spaces, blank lines and literal Markdown inside blocks"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an audio or recitation player; it formats selected verses into fenced blocks with embedded fonts.",
+ "extras": "Fonts are embedded and work offline, so no system font or CSS snippet is needed; the plugin is built with Python 3 and Node.js 20+ from source. Existing notes are left unchanged until edited, and old inline spans still display.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "formatting",
+ "problem": "Ordinary fonts cannot draw svara marks after Devanagari or Bengali letters, and styling verses with per-block font sizes otherwise needs manual CSS or snippets.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "70973c03635385279ed5e5937408e40525400e82",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "use the Mantra Svara keyboards for Keyman to type svaras",
+   "plugin": "Keyman",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Keyman",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Wraps selected verses in fenced mantra blocks that render svara marks with embedded Devanagari, Bengali and transliteration fonts.",
+ "tags": [
+  "scripture",
+  "typography",
+  "unicode",
+  "code-blocks",
+  "multilingual",
+  "offline"
+ ],
+ "textHash": "db31bf335beddf0612cd295227fd9c2a58d487ec"
+}

@@ -1,0 +1,87 @@
+{
+ "also": [
+  "csv",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open .xlsx/.xlsm workbooks read-only and .csv/.tsv files as editable tables with search, sort and column summaries",
+  "Import a spreadsheet as a Markdown table at the cursor or in a new note",
+  "Import rows as one note per row with typed properties and a Base, re-import updating properties without touching writing (Pro)",
+  "Paste spreadsheet cells from Excel, Google Sheets, Numbers or LibreOffice as Markdown tables keeping links",
+  "Export the table at the cursor, all tables in a note, or a folder of notes to .xlsx or .csv"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: free features unlimited; one-time US$9 Pro (not sold in Japan, license via Polar, one key up to 5 devices, 7-day offline grace) adds row notes with Base, re-import, all sheets at once, folder-wide export/import. Everything runs on-device: no Excel, account or upload needed. Known limits: untested on phone, macOS, Windows and Excel-saved files; 250,000 filled cells per file; no old .xls, .numbers or .ods.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Obsidian cannot open Excel and CSV files as tables, and spreadsheet rows locked inside .xlsx lose dates, percentages, TRUE/FALSE and links when brought in as Markdown.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "9b7eb7e842a37d4aac844b96282d34418742d131",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "export tables back to Excel",
+   "plugin": "Excel",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Copy cells in Excel, Google Sheets, Numbers or LibreOffice and paste into a note.",
+   "plugin": "Google Sheets",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Copy cells in Excel, Google Sheets, Numbers or LibreOffice and paste into a note.",
+   "plugin": "Numbers",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Copy cells in Excel, Google Sheets, Numbers or LibreOffice and paste into a note.",
+   "plugin": "LibreOffice",
+   "type": "integrates"
+  },
+  {
+   "evidence": "are sent to Polar (api.polar.sh) to activate and validate the key",
+   "plugin": "Polar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Sheetwise Pro",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Sheetwise Pro license key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Spreadsheet tool opens Excel and CSV as tables, imports sheets as Markdown tables or one note per row with a Base, pastes cells as tables, exports to Excel.",
+ "tags": [
+  "excel",
+  "spreadsheet",
+  "tsv",
+  "freemium"
+ ],
+ "textHash": "71738ac27e799b97a351270e903b3195cf17036a"
+}

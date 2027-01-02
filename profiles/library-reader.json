@@ -1,0 +1,83 @@
+{
+ "also": [
+  "files",
+  "search"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Catalogues PDFs and other files by parsing author and title from file names",
+  "Opens a book with its Markdown source note side by side",
+  "Searches text in one book, an author folder or the whole library",
+  "Gathers books into project folders with desk pages",
+  "Backs up the whole vault to a folder outside it"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a standalone ebook reader; it catalogues files and opens PDFs in Obsidian's own PDF viewer.",
+ "extras": "Desktop only, and the library folder must be the vault root. The whole-library text index can take hours and several GB of local storage. Three features rely on undocumented Obsidian internals and fall back quietly. The Archivo font is optional. Notes from version 0.2 can be converted with a command.",
+ "intent": "improve",
+ "intentEvidence": "Its note opens in Obsidian's own editor beside it, in the same source-note format CORE uses.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "A vault holding thousands of PDFs has no catalogue, no per-book notes and no way to search inside the books themselves.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "bcc2ce05c1469960754690c892775b23762a7906",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Its note opens in Obsidian's own editor beside it, in the same source-note format CORE uses.",
+   "plugin": "CORE",
+   "type": "extends"
+  },
+  {
+   "evidence": "Ask opens a new Claude chat, filled in but not sent, with the desk's background.",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If the dictat or kodex plugins are enabled, Search dictat and Search kodex appear in the same menu.",
+   "plugin": "dictat",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If the dictat or kodex plugins are enabled, Search dictat and Search kodex appear in the same menu.",
+   "plugin": "kodex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Web viewer",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Keyboard-first catalogue for a vault of PDFs that opens each book beside its Markdown source note, with full-text search and a reference desk.",
+ "tags": [
+  "keyboard-navigation",
+  "reading",
+  "claude"
+ ],
+ "textHash": "a4f37a8e1fae01372d82efdb482bda672d23d721"
+}

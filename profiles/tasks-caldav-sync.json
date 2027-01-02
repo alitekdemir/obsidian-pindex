@@ -1,0 +1,85 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync tasks bidirectionally with CalDAV servers",
+  "Map task fields to VTODO items",
+  "Sync multiple calendars by tag and category",
+  "Detect conflicts and deletions",
+  "Preview changes with dry-run mode"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Uses the internal obsidian-tasks getTasks() API, which is not part of the official public API and could break in future updates.",
+ "intent": "improve",
+ "intentEvidence": "Works with the obsidian-tasks plugin",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian tasks stored in vault notes do not sync with CalDAV servers or other task clients.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "4358677d13e7cba9098cda2ca1dc243327f0e072",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Works with the obsidian-tasks plugin",
+   "plugin": "obsidian-tasks",
+   "type": "extends"
+  },
+  {
+   "evidence": "Bidirectional sync between obsidian-tasks and any CalDAV server (Nextcloud, Radicale, Baïkal, Fastmail, etc.).",
+   "plugin": "Nextcloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Bidirectional sync between obsidian-tasks and any CalDAV server (Nextcloud, Radicale, Baïkal, Fastmail, etc.).",
+   "plugin": "Radicale",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Bidirectional sync between obsidian-tasks and any CalDAV server (Nextcloud, Radicale, Baïkal, Fastmail, etc.).",
+   "plugin": "Baïkal",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Bidirectional sync between obsidian-tasks and any CalDAV server (Nextcloud, Radicale, Baïkal, Fastmail, etc.).",
+   "plugin": "Fastmail",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "obsidian-tasks",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "CalDAV server",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "CalDAV sync plugin that bidirectionally syncs obsidian-tasks tasks with CalDAV servers as VTODO items.",
+ "tags": [
+  "caldav",
+  "tasks-plugin",
+  "two-way-sync",
+  "nextcloud",
+  "conflict-resolution",
+  "recurring-tasks"
+ ],
+ "textHash": "fd296cbbc3b07f3179f76ca00fc833f2ca6ae470"
+}

@@ -1,0 +1,67 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Create typed items with fields, images and prices",
+  "Give items to characters or the party inventory",
+  "Split and pass stacks between characters",
+  "Equip items in worn slots or the bag",
+  "Publish items to Atlas through Bases tables"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general item database for Obsidian notes; it feeds items into Atlas VTT's asset manager and inventories.",
+ "extras": "Community extension not made or supported by Atlas VTT; relies on Atlas's interface, so Atlas updates can affect it. Tested only on Windows with Atlas VTT 0.25.0; macOS, Linux and Atlas Online are untested. Each item is stored as a Markdown note, and inventories are capped at 200 units.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Atlas VTT campaigns need a way to author custom items and distribute them to character sheets and a shared party inventory from inside Obsidian.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "f7674083505c72f26eb799752df9b18ca7e75197",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "You need Obsidian on a computer and Atlas VTT 0.25.0 or later enabled in the same vault.",
+   "plugin": "Atlas VTT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Atlas VTT 0.25.0 or later",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Community extension that creates custom items in Atlas VTT's asset manager and hands them to player and party inventories.",
+ "tags": [
+  "inventory",
+  "character-sheet",
+  "multilingual",
+  "offline"
+ ],
+ "textHash": "42618fbd526cf4c3a2e4868afd9510211bedde0b"
+}

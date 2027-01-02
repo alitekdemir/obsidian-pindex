@@ -1,0 +1,96 @@
+{
+ "also": [
+  "folders",
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Declare bundles in file properties",
+  "Move and rename bundled files together",
+  "Duplicate and delete bundled files together",
+  "Hide locked bundle files in File Explorer",
+  "Create sidecar notes for non-Markdown files"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is an interactive demo vault available online, by desktop command, or as a downloadable zip; beta versions are offered via BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Files that belong with a note or other file stay behind when the main file is moved, renamed, duplicated or deleted, and clutter the File Explorer.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "25b1aa12b4531f20d075f9c560c855fdc0539ab7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Different scope: bundle file operations and locked visibility; no metadata extraction",
+   "plugin": "Att Meta Map",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different direction: the declared group follows its main file; no metadata or automatic sidecars",
+   "plugin": "Attachments Library",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Broader grouping: any file can declare any set of files/folders",
+   "plugin": "Custom Attachment Location",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different effect: moves and deletes the declared files themselves",
+   "plugin": "Depends",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Broader grouping: arbitrary declared files/folders; no fixed layout or new-attachment capture",
+   "plugin": "Documents Bundle",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different grouping: the sidecar declares a group of files; file operations act on the group",
+   "plugin": "Media Sidecar Tools",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative UI: keeps File Explorer; declared grouping controls its rows",
+   "plugin": "Nested Notes",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Broader grouping: any declared files/folders; moves, renames and deletes them with the main file",
+   "plugin": "Note Companion Folder",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative grouping: declarations, not matching names; any number of files/folders",
+   "plugin": "Sidecars",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "File bundle manager that moves, renames, duplicates and deletes declared files and folders together with their main file.",
+ "tags": [
+  "file-explorer",
+  "sidecar-files",
+  "relative-paths",
+  "folder-structure",
+  "rename"
+ ],
+ "textHash": "21f326d9add81c08a178a4b5d4b5812fc08ea62e"
+}

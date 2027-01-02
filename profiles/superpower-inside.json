@@ -1,0 +1,118 @@
+{
+ "also": [
+  "search",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with vault notes and documents using a chosen AI provider",
+  "Search the vault through a local keyword index",
+  "Answer questions with verified citations and source links",
+  "Compare sources and flag missing evidence",
+  "Connect external MCP tool servers"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free and open source (MIT); desktop only (Obsidian 1.11.4+), no mobile; bring-your-own AI provider; local keyword index with no embedding model; default Context7 MCP server runs npx and needs Node/npx and network.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted AI answers grounded in what the user already wrote, with sources that can be opened and checked.",
+ "primary": "ai",
+ "problem": "Answers are buried across years of notes and documents, and general AI chat gives confident answers without showing where they came from.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "68f0adfa30471c5fe82e04c95d3d5a6effef67ce",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect ChatGPT, Gemini, Claude, OpenCode, Ollama, OpenRouter, OpenAI API, Command Code, or a custom endpoint.",
+   "plugin": "ChatGPT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect ChatGPT, Gemini, Claude, OpenCode, Ollama, OpenRouter, OpenAI API, Command Code, or a custom endpoint.",
+   "plugin": "Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect ChatGPT, Gemini, Claude, OpenCode, Ollama, OpenRouter, OpenAI API, Command Code, or a custom endpoint.",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect ChatGPT, Gemini, Claude, OpenCode, Ollama, OpenRouter, OpenAI API, Command Code, or a custom endpoint.",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect ChatGPT, Gemini, Claude, OpenCode, Ollama, OpenRouter, OpenAI API, Command Code, or a custom endpoint.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect ChatGPT, Gemini, Claude, OpenCode, Ollama, OpenRouter, OpenAI API, Command Code, or a custom endpoint.",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect ChatGPT, Gemini, Claude, OpenCode, Ollama, OpenRouter, OpenAI API, Command Code, or a custom endpoint.",
+   "plugin": "OpenAI API",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect ChatGPT, Gemini, Claude, OpenCode, Ollama, OpenRouter, OpenAI API, Command Code, or a custom endpoint.",
+   "plugin": "Command Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A default Context7 entry runs npx -y @upstash/context7-mcp at startup",
+   "plugin": "Context7",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "AI provider (ChatGPT, Gemini, Claude, Ollama, OpenRouter, OpenAI API, OpenCode, Command Code, or custom endpoint)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Provider API key (not needed for ChatGPT browser sign-in, Gemini account sign-in, or local Ollama)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Provider account or plan",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Provider usage costs or subscription",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "AI chat and vault search plugin that answers questions from notes and documents with verified citations.",
+ "tags": [
+  "ai-chat",
+  "rag",
+  "citations",
+  "ollama",
+  "mcp",
+  "local-first"
+ ],
+ "textHash": "bf10c8f22c66af6a96b21899d8651329487d00cf"
+}

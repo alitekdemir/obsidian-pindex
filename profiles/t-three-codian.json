@@ -1,0 +1,84 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Connect to a T3 Code server over WebSocket RPC",
+  "Attach notes, selections, and @-mentioned notes as context",
+  "Stream agent replies and approve or deny tool calls",
+  "Review and apply structured note edits through diffs",
+  "Manage multi-tab sessions, history, and drafts"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an AI agent runtime; it is a sidebar client that connects to an existing T3 Code server.",
+ "extras": "Plugin UI is currently in Chinese; remote T3 Code mode is experimental; free and open source (MIT); no telemetry; directory entry notes it has not been manually reviewed by Obsidian staff.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To keep agents and tokens on the user's machine, use notes as context instead of copy-paste, and require approval for writes.",
+ "primary": "ai",
+ "problem": "Obsidian users working with local coding agents lack a way to send note context, review tool calls, and apply agent edits without leaving the vault.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "d66b3da766d88e17ce4778d89da2b92ff8009c21",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "T3-Codian is an Obsidian bridge for an already running T3 Code server.",
+   "plugin": "T3 Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "drives the T3 Code instance and agents already signed in on your computer — Codex, Claude Agent, Antigravity",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "drives the T3 Code instance and agents already signed in on your computer — Codex, Claude Agent, Antigravity",
+   "plugin": "Claude Agent",
+   "type": "integrates"
+  },
+  {
+   "evidence": "drives the T3 Code instance and agents already signed in on your computer — Codex, Claude Agent, Antigravity",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "T3 Code",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "AI agent provider account (e.g. OpenAI/Codex or Anthropic/Claude)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sidebar client that connects Obsidian to a local or remote T3 Code server, letting coding agents use notes as context and propose approved edits.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "codex",
+  "claude",
+  "antigravity",
+  "local-first",
+  "tool-calling",
+  "diff"
+ ],
+ "textHash": "4ff8453ef9311577cd63484f05bcaa1e44829f10"
+}

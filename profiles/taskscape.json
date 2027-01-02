@@ -1,0 +1,67 @@
+{
+ "also": [
+  "tasks",
+  "charts"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render Markdown task lists as interactive Gantt timelines with per-task bars",
+  "Group repeating tasks into summary rows with counts, dates, and completion states",
+  "Filter charts by calendar date ranges, fixed start and end dates, and last-N tasks",
+  "Configure charts through an inline form with live preview",
+  "Jump from bars and rows to the source task in its note"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a task manager or editor; it only visualizes existing task files and never creates tasks.",
+ "extras": "Makes no network requests and collects no telemetry; settings and the last-picked note are stored locally in the plugin's data.json. Only top-level task lines are read; indented sub-tasks are ignored.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian task lists are flat checkboxes with no timeline, so it is hard to see how long tasks stayed open, what slipped, and what repeats.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "43bfce23e0ab11b417daf46f444def7a20e63908",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Taskscape reads lines in the emoji task format used by the Tasks plugin",
+   "plugin": "Tasks plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Taskscape can visualize the tasks Clockwork Tasks creates",
+   "plugin": "Clockwork Tasks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Clockwork Tasks",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "A chart plugin that turns Markdown task lists into interactive Gantt timelines and grouped summaries inside Obsidian.",
+ "tags": [
+  "timeline",
+  "tasks-plugin",
+  "recurring-tasks",
+  "habit-tracking",
+  "due-dates"
+ ],
+ "textHash": "40f9ab86510df8bb249afee1cc1555b8622325b6"
+}

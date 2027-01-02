@@ -1,0 +1,81 @@
+{
+ "also": [
+  "graph"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Navigate nested tags across notes and documents in list or folder view",
+  "Visualize connections by common tags in a graph with hover highlighting",
+  "Build subject collections in Markdown where a document can join several collections",
+  "Edit tags and Office keywords with # in DOCX, XLSX and PPTX",
+  "Read and edit PDF tags through the PDF Marcacoes catalog"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Tags view",
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Portuguese-only interface; no telemetry and no content sent to servers; warns to back up before batch tag edits; GPL-3.0-only, development with AI assistance.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "tags",
+ "problem": "Notes, PDFs and Office documents are hard to find by subject once you forget which folder they are in.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "208bfc0d1b1f88025c0e60c4aca0177c24650cc0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A edição exige o PDF Marcacoes ativo e compatível.",
+   "plugin": "PDF Marcacoes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Quando instalado e ativo, permite abrir projetos diretamente pelo painel.",
+   "plugin": "Grafô",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A busca BDAG só aparece quando encontra um localizador ou transcrições locais compatíveis.",
+   "plugin": "Léxico",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "PDF Marcacoes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Grafô",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Léxico",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Vault panel that finds notes, PDFs and Office documents by subject through tag browsing, a tag graph, and Markdown collections.",
+ "tags": [
+  "nested-tags",
+  "docx",
+  "xlsx",
+  "pptx"
+ ],
+ "textHash": "6edd978971bf43503383306c79bbf4df2f421d87"
+}

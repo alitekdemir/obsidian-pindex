@@ -1,0 +1,90 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Kindle and KOReader highlights and notes into vault notes",
+  "Format synced notes with customisable templates",
+  "Append only new highlights, skipping ones already present",
+  "Create per-tag notes or add tags to frontmatter",
+  "Pull content from Unearthed Online or self-hosted Unearthed Local"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Unearthed Local is a one-time paid self-hosted app; mobile sync to Unearthed Local goes over Tailscale. The plugin, browser extension and KOReader plugin are open source.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Highlights and notes made on Kindle or KOReader stay in those apps, and moving them into Obsidian by hand means repeated exports and duplicate cleanup.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "a7922cf739fa2284175b856b1fea622ad9649b0e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Works with both Unearthed Online and Unearthed Local!",
+   "plugin": "Unearthed Online",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Unearthed Local is a self-hosted, no-cloud version of Unearthed that you buy once",
+   "plugin": "Unearthed Local",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Highlights and notes made in the KOReader app can now also be sent to Unearthed",
+   "plugin": "KOReader",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Only the books visible in your Kindle notebook at Amazon Kindle Notebook will be synced.",
+   "plugin": "Kindle",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Unearthed Online account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Unearthed API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Unearthed Local",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Unearthed KOReader plugin",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Syncs Kindle and KOReader highlights, notes, saved articles and Daily Reflections from Unearthed into Obsidian notes via templates.",
+ "tags": [
+  "kindle",
+  "kobo",
+  "highlights",
+  "reading",
+  "rss",
+  "articles"
+ ],
+ "textHash": "fb42c76675072579b6d69c784042367d1619b8ce"
+}

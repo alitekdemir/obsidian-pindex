@@ -1,0 +1,66 @@
+{
+ "also": [
+  "links",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create and pick tag notes with an @ suggester",
+  "Show a tag tree with direct and subtree counts",
+  "Convert existing #tags into tag notes after a preview",
+  "Export a tag subtree as a Bases filter",
+  "List notes linking a tag and one of its descendants"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Tags view",
+   "Properties view",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a plugin for listing notes by #tag; here each tag itself becomes a note that notes link to.",
+ "extras": "Documentation is an interactive demo vault available online, via a command or as a downloadable zip; beta builds install through BRAT; a read-only API is declared for plugin developers; debug messages are hidden by default.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tags",
+ "problem": "Obsidian's #tags are flat strings with no description, aliases or parent-child structure, so a tag's meaning and hierarchy cannot be stored in the vault.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "c4e3125d03a127990492fad69078714eedc9ff9a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "its drag and drop, Ctrl to add a parent, is ported to the tag tree",
+   "plugin": "Link Structure",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Inverse direction: its tag page describes a #tag that stays the source of truth",
+   "plugin": "Tag Wrangler",
+   "type": "alternative"
+  },
+  {
+   "evidence": "the hierarchy lives in the tag notes' own broader links, not in a plugin file",
+   "plugin": "Tag Ontology",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 3,
+  "focus": 3
+ },
+ "summary": "Turns each tag into a note linked from a tags property, with a broader-link hierarchy, a counted tag tree, an @ suggester and a converter for existing #tags.",
+ "tags": [
+  "wikilinks",
+  "yaml",
+  "migration"
+ ],
+ "textHash": "ec9d7d7ad4526ebaf6ee53db0b114c802330fde2"
+}

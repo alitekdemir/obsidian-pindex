@@ -1,0 +1,74 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "recognize German words from textbook photos",
+  "extract vocabulary details and translations",
+  "edit recognized vocabulary before import",
+  "import vocabulary into Anki decks",
+  "organize textbook photos into book collections"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general German translator or dictionary; it extracts vocabulary from textbook images and sends it to Anki.",
+ "extras": "Sends textbook images and prompts to the Google Gemini API; the README warns against uploading sensitive or personal information.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Learners cannot easily extract German vocabulary from textbook photos or send it to Anki without manual transcription.",
+ "profiledAt": "2026-12-02",
+ "provider": "Nvidia",
+ "readmeHash": "9b0e8e83e906b212683a19b28f74d68e1f8d3303",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "import vocabulary into your Anki decks using AnkiConnect.",
+   "plugin": "Anki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "recognize underlined German words and expressions from textbook photos using Google Gemini.",
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Google Gemini API key",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Anki Desktop",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "AnkiConnect",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "AI-powered German vocabulary assistant that recognizes underlined words from textbook photos via Google Gemini and imports them into Anki decks.",
+ "tags": [
+  "anki",
+  "gemini",
+  "language-learning",
+  "vocabulary",
+  "translation"
+ ],
+ "textHash": "1469587006f166dbc723db109ac7edbd1a434cd4"
+}

@@ -1,0 +1,71 @@
+{
+ "also": [
+  "integrations",
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Organize and filter posts by status, language and taxonomy",
+  "Create posts from Hugo archetypes and quick diary entries",
+  "Preview pages with the Hugo theme beside the editor",
+  "Check the site for build errors, broken links and Obsidian syntax",
+  "Publish selected files through a Git push"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Needs Obsidian 1.16.0 or later; on phones and tablets preview, moving posts and publishing are unavailable. Publishing needs a Git branch connected to a remote that pushes without a password. The plugin looks for a Hugo config file in folders above the vault, so Hugo may read and commit files outside the vault. No telemetry, account or advertising.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "A Hugo site is a folder of Markdown files, which makes Obsidian a good place to write one. What is missing is everything around the writing.",
+ "primary": "publishing",
+ "problem": "Writing a Hugo site in Obsidian leaves drafts, translations, previews, link checks and publishing to separate tools.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "f35cf58d5122ad434f167bb24bbc0974e7d978bf",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin runs hugo and git on your computer, and nothing else.",
+   "plugin": "Hugo",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin runs hugo and git on your computer, and nothing else.",
+   "plugin": "Git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Hugo 0.160.0 or later",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Manages a Hugo site from Obsidian: organizes posts, checks links and build errors, previews with the theme, and publishes via Git.",
+ "tags": [
+  "static-site",
+  "multilingual",
+  "wikilinks",
+  "live-preview"
+ ],
+ "textHash": "61b195031cfbec11a9115210507b812d09f2a3c1"
+}

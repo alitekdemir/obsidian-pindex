@@ -1,0 +1,55 @@
+{
+ "also": [
+  "pdf",
+  "annotation"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Import Sioyek highlights into one note per PDF",
+  "Read highlight text from the PDF itself",
+  "Give each highlight its own block ID",
+  "Set the destination sync folder"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a two-way sync; it only imports highlights from Sioyek into Obsidian and never sends changes back.",
+ "extras": "Requires Obsidian 1.13.1 or later on Linux; makes no network requests and reads Sioyek's databases and PDFs without changing them. Known limits: page headers and footers appear in multi-page highlights, code block indentation is lost, deleted highlights remain in notes, and renaming a note causes a new one on the next import.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Highlights made in the Sioyek PDF reader stay inside the reader and cannot be searched, linked or organized in the vault.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "249583e2258ea8a30501789be9a5bca75e270860",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Sioyek",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Imports PDF highlights from the Sioyek reader into one Obsidian note per book, with block IDs for linking.",
+ "tags": [
+  "pdf-annotation",
+  "highlights",
+  "annotations",
+  "linux",
+  "offline"
+ ],
+ "textHash": "07044d6f2e951c36fb0e98e7c344803511021d85"
+}

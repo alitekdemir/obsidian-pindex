@@ -1,0 +1,87 @@
+{
+ "also": [
+  "tags",
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Suggest tags for the current note in a review dialog",
+  "Apply matched tags to a note without review",
+  "Bulk-tag selected notes and folders in the background with undo",
+  "Score candidate tags from vault vocabulary or a supplied tag list",
+  "Define general guidance and per-tag definitions, including linked notes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13.0+ and paid provider credits; general chat models are not supported, only decision models. Optional Node CLI for agent workflows, installed separately from the plugin. API keys are stored in Obsidian Secrets per device and do not sync.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted tagging to work from only existing or provided tags so the vocabulary stays consistent and tag creation stays with the user.",
+ "primary": "ai",
+ "problem": "Tagging notes one at a time with a generative model produces overlapping labels and an inconsistent, bloated tag vocabulary.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "69056ca485ec315ac9805e3d4fa1a9161dc753f1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "an account with TypeSafe, OpenRouter, OpenAI, or Gemini",
+   "plugin": "TypeSafe",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenRouter routes requests to a hosting provider.",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI | gpt-6-luna | OpenAI Decisions API models",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Gemini | gemini-decision-2 | Gemini Decision models",
+   "plugin": "Gemini",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Provider API key (TypeSafe, OpenRouter, OpenAI or Gemini)",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Account with the chosen provider",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Paid credits with the chosen provider",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "AI tag-matching plugin that scores candidate tags against a note with decision models and applies them to one note or in bulk.",
+ "tags": [
+  "auto-tagging",
+  "openai",
+  "gemini",
+  "openrouter",
+  "byok",
+  "cli",
+  "batch-processing"
+ ],
+ "textHash": "f8e9c48c2d626046ef92f911da9e58864a0d95a3"
+}

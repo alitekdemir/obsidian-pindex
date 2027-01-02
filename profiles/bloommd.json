@@ -1,0 +1,73 @@
+{
+ "also": [
+  "outlining",
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Map note headings as editable nodes",
+  "Write structural edits back to the Markdown file",
+  "Map all notes of a folder onto one canvas",
+  "Browse the vault in a navigator side view",
+  "Review and approve AI agent proposals"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Outline",
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Markdown formatter or a separate note format; it renders existing headings as a map and rewrites the same .md file.",
+ "extras": "Public desktop beta distributed via BRAT; the plugin adds one HTML comment per heading to store node IDs, keeps layout in the plugin's data.json, and stores learning progress in .bloommd/learning/. Collaboration is opt-in per note and needs a BloomMD access token kept in Obsidian's secret storage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted to see an Obsidian note as an editable Markdown map without moving files into a new format.",
+ "primary": "visualization",
+ "problem": "Restructuring a note's heading hierarchy normally means leaving Markdown or keeping a separate outline in sync by hand.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "587e8ee8a18c10f20ebf58261558775a084859d9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "opens the note in BloomMD Desktop at the selected node",
+   "plugin": "BloomMD Desktop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If an AI agent such as OpenClaw files notes into this vault through bloommd-wiki agent mcp",
+   "plugin": "bloommd-wiki agent mcp",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "BloomMD Desktop",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "BloomMD workspace",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Turns a note's headings into an editable mind map and writes structural changes back to the Markdown file.",
+ "tags": [
+  "mind-map",
+  "headings",
+  "spaced-repetition",
+  "mcp",
+  "crdt"
+ ],
+ "textHash": "fddb24c284119dd746bea338a7f837f391de9974"
+}

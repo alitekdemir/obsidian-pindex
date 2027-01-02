@@ -1,0 +1,105 @@
+{
+ "also": [
+  "review"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render vault notes as records on a zoomable, day-by-day timeline",
+  "Edit files directly on the timeline (drag dates, edit summaries, rename, move, delete)",
+  "Filter, fuzzy-search, mark, and pin timeline records",
+  "Track file edit history and Draft/Reviewed/Hidden review states",
+  "Generate AI summaries, Epochs, similarity groupings, and ICS calendar sync (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: core timeline free; Epochgram Pro (paid license key, cloud license validation, email and telemetry per TERMS) gates AI summaries, Epochs, similarity, calendar sync, recurring events, and tracked changes. AI bridge is desktop-only; vault data stays local except cloud summarization mode.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Quick capture notes pile up until you lose the thread and can't reconstruct the story or see themes, slow stretches, or bursts of activity.",
+ "profiledAt": "2026-12-23",
+ "provider": "PrimeIntellect",
+ "readmeHash": "bb5374266ea6ecf207d28f992965c82f74f3d39d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Uses ⛭ Daily notes core plugin settings for that date: date format, location, and template.",
+   "plugin": "Daily notes",
+   "type": "extends"
+  },
+  {
+   "evidence": "If Obsidian Sync is enabled, this data should synchronize between devices as long as",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google Calendar: Settings → Integrate calendar → copy the Secret address in iCal format.",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "supports {{secret_key}} from Secret Storage",
+   "plugin": "Secret Storage",
+   "type": "integrates"
+  },
+  {
+   "evidence": "embeddings/topic models and runtime files may be downloaded on first use via @huggingface/transformers (for example from Hugging Face)",
+   "plugin": "Hugging Face",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Chrome's built-in Gemini Nano currently officially supports English, German, Spanish, French, and Japanese",
+   "plugin": "Gemini Nano",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Epochgram Pro",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Secret Storage",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Chrome",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "cloud summarization provider",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Timeline that turns vault notes into an AI-powered interactive timemap: browse day by day, spot patterns, and edit records directly on it.",
+ "tags": [
+  "daily-notes",
+  "recurring-events",
+  "semantic-search",
+  "embeddings",
+  "summarization",
+  "llm",
+  "gemini",
+  "hugging-face"
+ ],
+ "textHash": "18bed2ccd5e5b35e424146ad90f0c700464c3e59"
+}

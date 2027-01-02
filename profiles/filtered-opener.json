@@ -1,0 +1,55 @@
+{
+ "also": [
+  "commands"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open notes and folders from filter-defined sets via the 'Pick note' command",
+  "Define filter sets by filename, pathname, tags, and regex",
+  "Create per-set open commands with assignable hotkeys",
+  "Browse matches with flat and recursive pickers",
+  "Expose an API for other plugins to query sets and build settings UI"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Command palette",
+   "Hotkeys"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Warns that special characters and emojis in Filter Set names can merge and overwrite generated commands after Obsidian's name normalisation, and lookalike Unicode characters can break references to Filter Sets by name in other plugins.",
+ "intent": "improve",
+ "intentEvidence": "The core of the API was developed for the Local Template Configuration Plugin which was then extended",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "navigation",
+ "problem": "Obsidian cannot open notes from sets defined by filters (filename, pathname, tags, regex) with pickers and hotkeys.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "fec0700c262a09e58fd8453f2f59e8d9211fe047",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The core of the API was developed for the Local Template Configuration Plugin which was then extended",
+   "plugin": "Local Template Configuration Plugin",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Opener for notes and folders chosen from sets defined by filters such as filename, pathname, tags, and regex.",
+ "tags": [
+  "regex",
+  "filenames",
+  "command-palette",
+  "unicode"
+ ],
+ "textHash": "20609356780d59cb3587be5230669f2492915394"
+}

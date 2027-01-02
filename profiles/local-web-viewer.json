@@ -1,0 +1,58 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Preview local HTML, HTM and XHTML files in an Obsidian tab",
+  "Refresh the preview automatically when the page or its assets change",
+  "Open the current page in the system browser from desktop",
+  "Run or pause page scripts on mobile with a tap",
+  "Serve supported files over a local HTTP server on desktop"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not the core Web viewer for online pages; it previews local HTML and XHTML files stored in the vault.",
+ "extras": "Security warning: open only trusted files, since pages can run JavaScript and the preview cannot guarantee isolation from the network; Traditional Chinese documentation is linked in the README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "html",
+ "problem": "Obsidian has no built-in live preview for local HTML files, so HTML reports, lessons and saved pages must be opened outside the app or reloaded by hand.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "47453c64387e8a9b66331b9b8b01701dc0ebd127",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The viewer uses Node.js and Electron, including the remote bridge and debugger",
+   "plugin": "Node.js",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The viewer uses Node.js and Electron, including the remote bridge and debugger",
+   "plugin": "Electron",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Preview local HTML and XHTML files in an Obsidian tab, refreshing automatically when the page or its assets change.",
+ "tags": [
+  "webview",
+  "xml",
+  "javascript",
+  "local-server",
+  "privacy"
+ ],
+ "textHash": "8d36b8c3f0e68627a54b112cf7b6b2cfe4370c86"
+}

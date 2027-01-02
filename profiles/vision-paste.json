@@ -1,0 +1,79 @@
+{
+ "also": [
+  "ai",
+  "markdown"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Transcribe clipboard screenshots into Markdown with LaTeX math and tables",
+  "Detect image type and route it to Markdown, pseudocode, figure or plain image",
+  "Transcribe or redraw images already embedded in notes",
+  "Convert algorithm screenshots into pseudocode blocks for Pseudocode Suite",
+  "Paste AI chat answers with formulas intact and fix chat Markdown formatting"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only. The API key is stored in plain text in the vault's data.json. Pseudocode and figure output need the author's other plugins; pasting from AI chats works offline without an API.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ocr",
+ "problem": "Screenshots of slides, formulas and diagrams cannot become editable notes, and formulas copied from AI chats arrive as garbled text.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "414915c35d346fc0843e53f258c04bb43c050305",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "a vision model API, and the Pseudocode Suite plugin to render the ```pseudo blocks",
+   "plugin": "Pseudocode Suite",
+   "type": "integrates"
+  },
+  {
+   "evidence": "redrawn as an editable figure in the Figure Suite plugin",
+   "plugin": "Figure Suite",
+   "type": "integrates"
+  },
+  {
+   "evidence": "select an answer in ChatGPT, DeepSeek, Claude, Gemini, Qwen, Doubao or Zhihu",
+   "plugin": "ChatGPT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Vision model API key",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Pseudocode Suite",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Figure Suite",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Pastes screenshots as Markdown with LaTeX, pseudocode or figures through a vision API, and pastes AI chat answers with formulas intact.",
+ "tags": [
+  "screenshots",
+  "ai-chat",
+  "vision-models",
+  "clipboard"
+ ],
+ "textHash": "2865716704cbda6896a2e4f9c7488b3bfb92c102"
+}

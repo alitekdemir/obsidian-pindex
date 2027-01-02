@@ -1,0 +1,90 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Markdown notes in real time via Yjs CRDT character-level merging",
+  "Sync binary attachments asynchronously on a separate content-addressed blob lane",
+  "Reconcile offline edits, deletions, and renames without duplicates or zombie files",
+  "Self-host the sync server with Docker and manage it via web console",
+  "Mirror notes to plaintext Markdown with scheduled Git backup"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not multi-user collaborative editing; it is single-owner sync of one person's notes across their own devices.",
+ "extras": "Not end-to-end encrypted: the server stores unencrypted Yjs document states in SQLite to maintain a readable plaintext Markdown mirror; always deploy behind HTTPS/WSS.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian lacks self-hosted real-time sync: concurrent edits across devices silently overwrite, offline changes resurrect deleted files, and large attachments stall note syncing.",
+ "profiledAt": "2026-12-31",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ea1276ba1846071b17fd54b73091c055916ac27b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Concurrent edits across desktop and mobile merge automatically via Yjs Y.Text with direct CodeMirror 6 editor patching",
+   "plugin": "Yjs",
+   "type": "integrates"
+  },
+  {
+   "evidence": "direct CodeMirror 6 editor patching (preserving cursor position, Live Preview, and Properties UI)",
+   "plugin": "CodeMirror 6",
+   "type": "integrates"
+  },
+  {
+   "evidence": "lightweight self-hosted sync server (server/) with a built-in Web Management Console and one-command Docker deployment",
+   "plugin": "Docker",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the server/ bundle includes built-in Caddy auto-HTTPS and free sslip.io support",
+   "plugin": "Caddy",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Generate an Ed25519 key inside the console and copy the public key directly into GitHub Deploy Keys.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "self-hosted Yjs sync server (Docker)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Sync Token",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub (for Git backup)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Self-hosted Yjs CRDT real-time sync plugin and server that merges concurrent Markdown edits and syncs attachments across desktop and mobile.",
+ "tags": [
+  "self-hosted",
+  "two-way-sync",
+  "conflict-resolution",
+  "docker",
+  "sqlite",
+  "android"
+ ],
+ "textHash": "756e985a15d66c89807b539256eba39809d634a6"
+}

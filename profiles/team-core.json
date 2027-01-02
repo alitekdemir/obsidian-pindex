@@ -1,0 +1,91 @@
+{
+ "also": [
+  "collaboration",
+  "git"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync shared Markdown notes and plugin configuration through Git Smart HTTP",
+  "Store team attachments in S3-compatible storage or WebDAV with SHA-256 verification",
+  "Resolve sync conflicts with a three-way editor and merge commits",
+  "Browse commit history, dashboards, and diagnostics",
+  "Sync private notes to personal S3 or WebDAV storage"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "README discloses the plugin was developed entirely by AI (code, tests, docs, automation); human participation limited to requirements, product decisions, deployment authorization, and acceptance testing. Server setup guide is Chinese-only; sync is bidirectional with deletion warnings.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian lacks team synchronization for shared Markdown knowledge bases with Git history, conflict resolution, and attachment storage.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "b16d5835e9a868c25c06c35014a5ea7a532aa987",
+ "readmeSource": "README_EN.md",
+ "relations": [
+  {
+   "evidence": "inspired by and compatible with the Markdown board format and workflow of obsidian-kanban",
+   "plugin": "obsidian-kanban",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Batches, commits, fetches, merges, and pushes Markdown files through standard Git Smart HTTP",
+   "plugin": "Git",
+   "type": "integrates"
+  },
+  {
+   "evidence": "stores team attachments in S3-compatible storage or WebDAV",
+   "plugin": "S3",
+   "type": "integrates"
+  },
+  {
+   "evidence": "uploads team attachments as tc-sha256-<sha256>.<extension> to S3-compatible storage or WebDAV",
+   "plugin": "WebDAV",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git Smart HTTP repository with Basic authentication",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "S3-compatible bucket or WebDAV directory",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "personal S3 or WebDAV storage for private sync",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "companion inbox API",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Team knowledge-base sync for small teams: shared Markdown notes and plugin config via Git, attachments in S3-compatible storage or WebDAV.",
+ "tags": [
+  "s3",
+  "webdav",
+  "conflict-resolution",
+  "two-way-sync"
+ ],
+ "textHash": "f34cdb726393bb48564f99535b853d290b8778e7"
+}

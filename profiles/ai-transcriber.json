@@ -1,0 +1,75 @@
+{
+ "also": [
+  "ai",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Transcribe audio and video files through the OpenAI API",
+  "Save the transcript as a note in a chosen folder",
+  "Correct mistranscribed words with a custom dictionary",
+  "Remove silence locally with optional WebRTC VAD",
+  "Estimate cost and keep a bounded transcription history"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, Obsidian v1.8.7+; OpenAI API usage is billed per use and AI post-processing adds token charges; optional local VAD needs a manually downloaded fvad.wasm; file size and duration limits apply (128 MiB selection, 25 MB direct upload).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian can record audio but offers no built-in way to turn recorded audio or video files into text notes.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "81124350dbc76040d876429b68d84dd0746d71d7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "OpenAI API (api.openai.com): Used for audio transcription and text processing",
+   "plugin": "OpenAI API",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Download fvad.wasm from the echogarden project",
+   "plugin": "echogarden",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "OpenAI API",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "OpenAI API account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Transcribes audio and video files with OpenAI's GPT Transcribe API and saves the text as a note in a chosen folder.",
+ "tags": [
+  "transcription",
+  "speech-to-text",
+  "whisper",
+  "openai",
+  "api-key"
+ ],
+ "textHash": "7e78bad32a97d7ef42f454ffc46ddd2b12e29d87"
+}

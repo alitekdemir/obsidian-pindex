@@ -1,0 +1,82 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Log workouts by tapping routine slots and counting sets per muscle group",
+  "Track weekly routines, streaks, and week completion across routines",
+  "View training stats: streaks, activity calendar, body-part volume, and main lift PRs",
+  "Browse exercise library and rehab exercises with technique videos",
+  "Log cardio, custom workouts, and backdated sessions with durations"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Despite the Delayed Onset Muscle Soreness name, it does not track soreness; it logs workouts, routines and training stats.",
+ "extras": "Friends social mode is off by default and runs on a closed-source server (api.doms.fans) with device-side encryption; its recovery key is a vault note anyone with vault access can use, and Rehab content is general information, not medical advice.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Most workout apps optimise for logging detail; this one optimises for showing up, keeping training history as plain markdown the user owns.",
+ "primary": "utilities",
+ "problem": "Obsidian has no workout tracking, and workout apps lock training history in proprietary formats instead of plain markdown in your own vault.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "6606de52832febc1a5dbd77fd9b4e742a773d1be",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Flat frontmatter, so Dataview and Bases can query your training history without the plugin.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Flat frontmatter, so Dataview and Bases can query your training history without the plugin.",
+   "plugin": "Bases",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin registers a URL scheme, so an Apple Shortcut or Android shortcut can jump straight to logging",
+   "plugin": "Apple Shortcuts",
+   "type": "integrates"
+  },
+  {
+   "evidence": "From then on it connects to one address, api.doms.fans, a server run by SirHobby, who makes this plugin.",
+   "plugin": "api.doms.fans",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "D.O.M.S Friends account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Apple Shortcuts",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Opinionated mobile-first workout tracker that logs sets per muscle group as plain markdown notes in your vault.",
+ "tags": [
+  "fitness",
+  "streaks",
+  "habit-tracking",
+  "activity-log",
+  "routines",
+  "statistics",
+  "youtube",
+  "widgets"
+ ],
+ "textHash": "36122a70d79d7698c04788f58950fbf367873e4d"
+}

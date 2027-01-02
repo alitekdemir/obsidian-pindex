@@ -1,0 +1,71 @@
+{
+ "also": [
+  "formatting",
+  "export"
+ ],
+ "audience": [
+  "screenwriters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Cycle line types with Tab and Shift+Tab",
+  "Show an element-type badge at the caret and on hover",
+  "Renumber scenes",
+  "Export to Fountain, FDX, Word, PDF and other formats",
+  "Import Fountain, FDX, Word, RTF, ODT and HTML files"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Not yet in the community catalog; install manually or through BRAT. PDF export uses Obsidian's built-in exporter and PDF is not imported. The README notes the English UI has not been checked in-app yet.",
+ "intent": "alternative",
+ "intentEvidence": "Most screenplay plugins render their own format (Fountain and friends), and the document turns into a pile of symbols",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Most screenplay plugins render their own format, so the document becomes a pile of symbols outside the plugin; this one keeps the document as ordinary Markdown.",
+ "primary": "writing",
+ "problem": "Writing screenplays in Obsidian lacks a way to type screenplay elements quickly and to move scripts in and out of standard screenplay and document formats.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "842002476a5e2a07fbb890953eb73c54c76ab889",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Word, HTML, RTF, ODT and TXT use pandoc (set its path in settings)",
+   "plugin": "pandoc",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Legacy .doc uses LibreOffice if available (auto-detected, or set the soffice path in settings)",
+   "plugin": "LibreOffice",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "pandoc",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "LibreOffice",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Screenplay writing workflow that stores scene, character and dialogue elements as plain Markdown and imports or exports screenplay formats.",
+ "tags": [
+  "screenwriting",
+  "docx",
+  "pandoc",
+  "chinese"
+ ],
+ "textHash": "81c9223bd1e7156ce9c0a2c30a6e66fb24729e42"
+}

@@ -1,0 +1,77 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with a local Codex agent from a sidebar panel",
+  "Attach notes, selected text and images as context",
+  "Review and approve command, file, MCP and search operations",
+  "Create, reopen and export conversations",
+  "Dictate prompts through microphone transcription"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a note index or compendium of vault contents; it is a chat panel for a separately installed Codex agent.",
+ "extras": "Desktop only (Obsidian 1.13.7+); Windows and Linux builds are unverified on real machines. The plugin is free, but model use may incur provider charges, and dictation relies on a non-public ChatGPT transcription endpoint that requires a ChatGPT sign-in.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to converse with a local coding agent, hand it note context, or approve the file and command actions it wants to take.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "785220b1ba9610d16c75ad376d303cb55a687119",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Chat with local Codex from an Obsidian sidebar.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "enabling the setting prefers the Codex executable bundled with the ChatGPT desktop app",
+   "plugin": "ChatGPT desktop app",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Codex executable supporting codex app-server --listen stdio://",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Codex account and provider configuration",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "ChatGPT subscription or API credits",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sidebar chat client that connects to a locally installed Codex agent, attaches vault notes and images, and lets you approve the operations it proposes.",
+ "tags": [
+  "ai-chat",
+  "ai-agents",
+  "codex",
+  "openai",
+  "mcp",
+  "transcription"
+ ],
+ "textHash": "4f1e5f279a5164a78435eeda038004c47e1e3a92"
+}

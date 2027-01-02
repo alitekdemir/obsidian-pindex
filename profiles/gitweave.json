@@ -1,0 +1,90 @@
+{
+ "also": [
+  "git"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault folders or entire vaults with GitHub, GitLab, and Forgejo/Gitea repositories over HTTPS",
+  "Stage notes, preview dry-run diffs, and exclude oversized files via gitweave.ignore",
+  "Restore deleted notes and browse per-note commit history with signature verification",
+  "Share notes as secret gists or snippets, generate changelogs, and sync repository issues as Markdown notes",
+  "Encrypt file contents client-side and block leaked secrets before upload"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Full feature reference lives in docs/FEATURES.md and step-by-step setup in docs/QUICKSTART.md (German versions included); the plugin is free with no accounts of its own and requires Obsidian 1.13.0 or newer.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Syncing an Obsidian vault with Git forges normally requires a local git binary and shell access, which mobile and restricted environments lack.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "30b18ea14d9c83f177cfcf2220f9c24561228ae3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "GitWeave uses the GitHub Git Data API",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GitLab batch commits API",
+   "plugin": "GitLab",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Forgejo/Gitea batch contents API (1.20 or newer)",
+   "plugin": "Forgejo/Gitea",
+   "type": "integrates"
+  },
+  {
+   "evidence": "BRAT (1-click install and updates on desktop and mobile)",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Rewrite links for GitHub or Quartz/Astro",
+   "plugin": "Quartz/Astro",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub, GitLab, or Forgejo/Gitea",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "personal access token on GitHub, GitLab, or Forgejo/Gitea",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Atomic multi-forge Git sync that syncs vault folders or entire vaults with GitHub, GitLab, and Forgejo repositories over HTTPS.",
+ "tags": [
+  "github",
+  "gitlab",
+  "gitea",
+  "self-hosted",
+  "end-to-end-encryption",
+  "diff",
+  "version-history",
+  "issue-tracking"
+ ],
+ "textHash": "28c31044fe6ed1e95f638ad6a7d680efed345419"
+}

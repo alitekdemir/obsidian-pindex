@@ -1,0 +1,60 @@
+{
+ "also": [
+  "editing",
+  "formats"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render .html, .htm and .mhtml files inside Obsidian",
+  "Edit text in place by clicking it",
+  "Replace images with local files embedded as Data URLs",
+  "Save edits with a master-merge that keeps scripts and styles intact",
+  "Page through slide decks and intercept external links"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an HTML source editor or page generator; it edits the rendered page's text and images in place and merges those edits back into the file.",
+ "extras": "Unrestricted mode is the default and runs page scripts; the README states it is not a security sandbox and warns to open only trusted HTML. Editing and saving are desktop-only, and data.json should be kept when updating.",
+ "intent": "alternative",
+ "intentEvidence": "Based on obsidian-html-plugin by Nuthrash",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author notes that AI now produces good-looking HTML decks, reports and dashboards, but fixing one title before a meeting still means digging through tags.",
+ "primary": "html",
+ "problem": "Changing a single line of text in an HTML deck or report normally means editing raw tags, and re-saving risks breaking the page's scripts and styles.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "a44df65799632657c51247d062248b408ce737bb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Based on obsidian-html-plugin by Nuthrash",
+   "plugin": "obsidian-html-plugin",
+   "type": "fork"
+  },
+  {
+   "evidence": "Add this repo to BRAT and it will track releases for you.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Viewer and in-place visual editor for HTML files in Obsidian, covering slide decks, long pages and MHTML archives.",
+ "tags": [
+  "wysiwyg",
+  "inline-editing",
+  "slides",
+  "webview"
+ ],
+ "textHash": "5e813b32c817748118d975701abab17ec57d720f"
+}

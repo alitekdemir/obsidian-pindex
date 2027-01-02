@@ -1,0 +1,74 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show Today, Inbox, Upcoming, Completed, Cancelled and Kanban spaces of vault tasks",
+  "Check off, edit, reschedule and move tasks in place",
+  "Parse natural-language input when creating tasks",
+  "Write changes back in the note's existing Tasks or TaskNotes format",
+  "Embed a task space in any note with a taskforge code block"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Page preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Closed source; the plugin is free and complete on its own, but its own screens mention the separate TaskForge app, whose reminders, widgets and custom spaces are part of a paid Premium tier. No network use or telemetry. Requires Obsidian 1.8.7 or newer. A 'Not in this version' section lists missing features such as calendar events and editing spaces.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Tasks kept in notes as Tasks checkboxes or TaskNotes notes have no ready-made daily planning views without writing query blocks or building Bases views.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "4ca53b88a6c4f51bcc5b26485a0de4e89f817e48",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "TaskForge reads the tasks they already manage, picks up their settings, and leaves their files and views alone.",
+   "plugin": "Tasks",
+   "type": "extends"
+  },
+  {
+   "evidence": "From TaskNotes: task notes by your task tag or property, folder, renamed fields, statuses and priorities.",
+   "plugin": "TaskNotes",
+   "type": "extends"
+  },
+  {
+   "evidence": "If you also use the TaskForge app, the spaces you make there show here too.",
+   "plugin": "TaskForge app",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "TaskForge app",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sidebar, tab and in-note views (Today, Inbox, Upcoming, Kanban) for tasks already in the vault in Tasks or TaskNotes format.",
+ "tags": [
+  "tasks-plugin",
+  "tasknotes",
+  "kanban",
+  "dataview",
+  "natural-language-dates",
+  "recurring-tasks",
+  "subtasks"
+ ],
+ "textHash": "01b8aadc4ea48b3810b4f3740c41ec8199098fe7"
+}

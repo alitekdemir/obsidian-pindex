@@ -1,0 +1,73 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files bidirectionally with Nextcloud over WebDAV",
+  "Resolve concurrent edit conflicts with conflict copies or a visual diff",
+  "Schedule automatic, real-time, startup, resume, and reconnect syncs",
+  "Exclude paths and limit file size per device",
+  "Preview sync plans and inspect sync history"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13.2 or newer. iOS blocks self-signed TLS certificates. No telemetry; the Nextcloud app password is stored in Obsidian SecretStorage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian vaults need a way to sync with a self-hosted Nextcloud server across desktop and mobile without using Obsidian Sync.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "7db4f1880a3408fe98af2c5d254a729542fdd289",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Bidirectional Nextcloud WebDAV sync for Obsidian on Desktop, Android, and iOS.",
+   "plugin": "Nextcloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Nextcloud",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Nextcloud account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Bidirectional Nextcloud WebDAV sync plugin for Obsidian on desktop, Android, and iOS, with conflict handling, selective sync, and scheduled or real-time runs.",
+ "tags": [
+  "nextcloud",
+  "webdav",
+  "two-way-sync",
+  "conflict-resolution",
+  "self-hosted",
+  "android",
+  "ios"
+ ],
+ "textHash": "48a7ab52944e92ca7467032bb38312a49f3171be"
+}

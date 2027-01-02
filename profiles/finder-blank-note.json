@@ -1,0 +1,69 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create a blank Untitled.md beside the selected file",
+  "Number duplicate names as Untitled 2.md and so on",
+  "Open the new note in a new tab",
+  "Run a Finder Quick Action on a single vault folder",
+  "Validate one-time requests passed by obsidian:// link"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a standalone Finder extension: the main action is an Obsidian file-explorer command, and the Finder Quick Action is an optional add-on that only works on folders inside an open vault.",
+ "extras": "macOS only; manual installation from GitHub Releases; the optional Quick Action writes a short-lived request file into the plugin folder that sync tools may replicate; sponsor links (PayPal, WeChat Pay, Alipay).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Obsidian's built-in New note action only works on folders, so making a blank note next to an existing file, or from Finder, takes extra steps.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "dccbb67b6985f3c62d12877d19e6fc6ba817caa4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "请使用独立的 Finder New Markdown",
+   "plugin": "Finder New Markdown",
+   "type": "alternative"
+  },
+  {
+   "evidence": "在访达里右键点击库内的单个文件夹，选择「快速操作 → 新建 Markdown 文档」",
+   "plugin": "Finder",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "macOS with Obsidian for Mac 1.14.4 or later",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Finder Quick Action workflow (Automator)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "macOS-only plugin that creates a blank Markdown note in the same folder as a selected file, plus an optional Finder Quick Action for vault folders.",
+ "tags": [
+  "macos",
+  "note-creation",
+  "obsidian-uri"
+ ],
+ "textHash": "9b4d58b8dc08c3e13ed6effc161b42b5cba84b97"
+}

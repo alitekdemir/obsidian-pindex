@@ -1,0 +1,91 @@
+{
+ "also": [
+  "bases"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Docker Compose files read-only",
+  "Redact secrets in synced YAML",
+  "Generate Bases fleet dashboards",
+  "Audit duplicate stacks and orphan containers",
+  "Map fleet topology in Canvas and Mermaid"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Canvas",
+   "Mermaid"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: free for up to 2 Docker hosts; Pro features require a one-time Polar.sh license, verified online with a 14-day offline grace period.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Docker Compose files, container health, and port/volume mappings from multiple hosts are not available inside Obsidian notes and Bases dashboards.",
+ "profiledAt": "2026-12-12",
+ "provider": "Meta",
+ "readmeHash": "272b9d19ec644f101c97a98d5b7fc2cb53357daa",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Polls Dockhand, Portainer, and standalone Docker Engines",
+   "plugin": "Dockhand",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Polls Dockhand, Portainer, and standalone Docker Engines",
+   "plugin": "Portainer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "from Dockhand, Portainer, and Docker Engine directly into Markdown notes",
+   "plugin": "Docker Engine",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Optional What's Up Docker (WUD) & CVE Enrichment",
+   "plugin": "What's Up Docker (WUD)",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Dockhand, Portainer, or Docker Engine",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "What's Up Docker (WUD)",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Polar.sh Pro license",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Read-only Docker observability tool that syncs Compose files and container health from Dockhand, Portainer, and Docker Engine into notes and Bases dashboards.",
+ "tags": [
+  "docker",
+  "redaction",
+  "mermaid",
+  "local-first",
+  "dashboard",
+  "yaml"
+ ],
+ "textHash": "56c0e2a114490b6fa649743af96ba1a6c5efbee7"
+}

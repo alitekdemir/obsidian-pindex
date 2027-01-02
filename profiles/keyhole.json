@@ -1,0 +1,70 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Upload attachments to S3-compatible, WebDAV or Keyhole server storage",
+  "Embed stored files in notes with keyhole:// links",
+  "Encrypt uploads end-to-end with a vault key",
+  "Move existing vault attachments to storage and back",
+  "Mark and delete unused files in storage"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Mobile use is in beta and Android is untested; deleting marked files is a beta feature. Requires a private bucket or self-hosted server; no telemetry. Obsidian Publish cannot show Keyhole files.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "attachments",
+ "problem": "Attachments kept inside the vault make it large and sync-heavy, and users may not want their files held by a third-party service.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "eac0b598fda0efaa6e54102a0843586c4f9b2ccd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "keyhole-server: a small server of its own, no dependencies, Docker image",
+   "plugin": "keyhole-server",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "S3-compatible storage, WebDAV server or Keyhole server",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "S3-compatible storage provider (often paid beyond a free tier)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Stores note attachments on your own S3-compatible bucket, WebDAV or Keyhole server and embeds them in notes as keyhole:// links.",
+ "tags": [
+  "s3",
+  "webdav",
+  "end-to-end-encryption",
+  "privacy",
+  "image-compression",
+  "exif",
+  "offline",
+  "self-hosted"
+ ],
+ "textHash": "f8a54732a77b8eda36f17f778f46599fb5cc93cc"
+}

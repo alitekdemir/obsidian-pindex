@@ -1,0 +1,73 @@
+{
+ "also": [
+  "export",
+  "data"
+ ],
+ "audience": [
+  "freelancers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Start and stop timers on checkbox tasks",
+  "Show a live timer in the status bar",
+  "Browse, edit and delete sessions by day, week or date range",
+  "Filter history by client and project",
+  "Export sessions as generic, Toggl or Clockify CSV"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Pomodoro timer; it logs elapsed time per checkbox task and exports the sessions as CSV.",
+ "extras": "Full documentation is hosted separately; beta builds are installable via BRAT; importing into Clockify requires a paid plan or trial on Clockify's side; more export formats are planned.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author built it for personal use because they could not find a plugin that did what they wanted.",
+ "primary": "tasks",
+ "problem": "Obsidian has no native way to track time on tasks, and existing timers either use Pomodoro sessions or ignore the checkbox task format.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "03445ee1b55807620a6e7dd07ed0750fe566f54c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "compatible with the Tasks plugin format, with no external services involved at any point",
+   "plugin": "Tasks",
+   "type": "extends"
+  },
+  {
+   "evidence": "Plays nicely with Dataview, but never depends on it",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "matches the exact columns expected by Toggl's official importer",
+   "plugin": "Toggl",
+   "type": "integrates"
+  },
+  {
+   "evidence": "matches the exact columns expected by Clockify's Timesheets importer",
+   "plugin": "Clockify",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Local-first plugin that times checkbox tasks, keeps a session history with client and project filters, and exports CSV for Toggl or Clockify.",
+ "tags": [
+  "time-tracking",
+  "tasks-plugin",
+  "dataview",
+  "local-first",
+  "privacy"
+ ],
+ "textHash": "d8f09fada35bf3b9026582d0966f62bf13145a48"
+}

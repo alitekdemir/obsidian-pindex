@@ -1,0 +1,79 @@
+{
+ "also": [
+  "git",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Download repository files into the vault",
+  "Select repository, branch and subfolder",
+  "Switch between full-clone and throttled incremental modes",
+  "Filter files with glob exclusion rules",
+  "Preview and confirm remote deletions before moving them to trash"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a full Git client; it only performs one-way downloads into the vault and never uploads or manages commits.",
+ "extras": "One-way only; never uploads. Tokens are stored in data.json. Trash folder is not auto-cleaned; files over 20 MB are skipped in incremental mode.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built for the write-on-desktop, read-on-mobile one-way scenario.",
+ "primary": "syncing",
+ "problem": "Obsidian on phones and tablets lacks a simple way to fetch read-only notes pushed from a desktop Git repository without a Git client or bidirectional sync.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "88c46d30fd80f6cb2885d42b196b84521d8c400e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "downloads notes one-way from a GitHub / GitCode / Gitee repository",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "downloads notes one-way from a GitHub / GitCode / Gitee repository",
+   "plugin": "GitCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "downloads notes one-way from a GitHub / GitCode / Gitee repository",
+   "plugin": "Gitee",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GitHub, GitCode or Gitee repository",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "platform access token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "One-way puller that downloads files from a GitHub, GitCode or Gitee repository into a mobile vault, with full-clone and throttled incremental modes.",
+ "tags": [
+  "github",
+  "one-way-sync",
+  "glob-patterns",
+  "trash",
+  "read-only",
+  "android",
+  "ios"
+ ],
+ "textHash": "112219e8f56908755fa5bda5f0e52f11ea3397c0"
+}

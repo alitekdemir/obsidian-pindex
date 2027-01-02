@@ -1,0 +1,70 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Writes the open note path and cursor position to a shared JSON state file",
+  "Reports the current selection so pi receives the selected text",
+  "Connects and disconnects editors manually with /ide",
+  "Excludes files from automatic context using gitignore-style rules",
+  "Shows connection and selection status in the pi status line"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "The Obsidian plugin only writes editor state to /tmp/pi-ide/<pid>.json; the pi extension reads it. The JetBrains client is still awaiting Marketplace approval. Context rules are defaults, not a security boundary, and do not stop agent tools from reading files.",
+ "intent": "alternative",
+ "intentEvidence": "like Claude Code's IDE integration, but for Neovim, VS Code, Obsidian and JetBrains IDEs",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To bring Claude Code-style IDE integration to Neovim, VS Code, Obsidian and JetBrains IDEs.",
+ "primary": "integrations",
+ "problem": "Passing file paths and selected text to an AI agent means copy-pasting, and the agent has no idea which note or line you are working in.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "38903112ab667b19647b00534c3b5827c14baf62",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "like Claude Code's IDE integration, but for Neovim, VS Code, Obsidian and JetBrains IDEs",
+   "plugin": "Claude Code",
+   "type": "alternative"
+  },
+  {
+   "evidence": "With pi-starline 0.13 or newer it goes on the right end of the editor's top rule",
+   "plugin": "pi-starline",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "pi",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "pi-starline",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Obsidian client that reports the open note, cursor position and selection to the pi coding agent so each prompt carries editor context.",
+ "tags": [
+  "ai-agents",
+  "vscode",
+  "cli",
+  "cursor"
+ ],
+ "textHash": "2e63a1e40d03ac2b60c0205a57fb4e6db7d6a486"
+}

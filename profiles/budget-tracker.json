@@ -1,0 +1,57 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Reserve money for upcoming bills and debts",
+  "Track debts, bills, subscriptions and savings goals",
+  "Import bank transactions by CSV or SimpleFIN Bridge",
+  "Allocate surplus to debt reduction or savings goals",
+  "Export spending and debt data as Markdown notes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Data is stored as JSON in Budget/data/ and Budget/imports/; Obsidian Sync skips JSON by default, imported CSVs are deleted from Budget/imports/ after clean import, exports are read-only copies rewritten on next export, and figures are estimates not financial advice.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "finance",
+ "problem": "Bank balance does not show money available after upcoming bills, debt minimums and loan payments before next payday.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "d71616784344ea6876dfbcd8b1dfefc81892ae7c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Import a bank CSV, or sync automatically with SimpleFIN Bridge.",
+   "plugin": "SimpleFIN Bridge",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "SimpleFIN Bridge",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Per-paycheck budget dashboard that reserves money for upcoming bills, debts and savings to show safe-to-spend amount.",
+ "tags": [
+  "budgeting",
+  "dashboard",
+  "goals",
+  "local-first",
+  "offline"
+ ],
+ "textHash": "30981708838aa51438837152874615913f4f5dc6"
+}

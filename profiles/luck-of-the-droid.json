@@ -1,0 +1,61 @@
+{
+ "also": [],
+ "audience": [
+  "ttrpg-game-masters",
+  "ttrpg-players"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Build player characters and NPCs with XP and rank costs",
+  "Generate linked Markdown character sheets",
+  "Track gear, attachments, hard points and talent tweaks",
+  "Import and export OggDude XML, JSON and PDF",
+  "Import adversary stat blocks and rules datasets"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a dice roller or randomizer; it builds Star Wars RPG characters and NPCs and writes their sheets.",
+ "extras": "Formerly \"SWRPG Character Builder\" (id swrpg-chargen); notes made with that version work unchanged. Rules data is built in, with optional GM Vault notes for offline links and page previews. No network requests, telemetry or accounts; unofficial fan tool not affiliated with Lucasfilm or Fantasy Flight Games / Edge Studio.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Building Star Wars RPG characters by hand means tracking XP costs, talent tree paths and gear stats across scattered rules notes.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "378d5aa4360a66ad78ea93ebc887ad20c7426843",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Import OggDude dataset (a .zip export or a DataCustom folder; also in settings)",
+   "plugin": "OggDude's Character Generator",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OggDude XML, which is also what RPG Sessions imports.",
+   "plugin": "RPG Sessions",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Star Wars Adversaries (swa.stoogoff.com): import its data file (adversaries.json, about 1,350 adversaries)",
+   "plugin": "Star Wars Adversaries",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Character builder for the FFG/Edge Star Wars RPG that keeps characters in Markdown notes and writes linked sheets.",
+ "tags": [
+  "character-sheet",
+  "statblocks"
+ ],
+ "textHash": "b0936a90213f38c27743257788af7e49306a813f"
+}

@@ -1,0 +1,91 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sign in with the Glint Publish GitHub App using OAuth device flow",
+  "Create or reuse a site repository and configure GitHub Pages",
+  "Select notes, attachments, canvases, and bases with frontmatter and folder filters",
+  "Review changes and publish in one atomic commit, following the GitHub Actions deploy",
+  "Preview the site locally with the pinned Glint release and customize fonts, CSS, JavaScript, and icon"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Free plugin; GitHub Pages on private repositories requires a paid GitHub plan, and published notes are public when the repository or Pages site is public.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Getting selected notes online as a website requires manual git commits, GitHub Pages setup, and a static site build, while keeping the rest of the vault local.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "a9a693a3846ecb120ca97a6a8e47b473b080bfff",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "GitHub Actions builds the site with a pinned Glint release and deploys public/ to Pages.",
+   "plugin": "Glint",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin talks only to api.github.com and GitHub's OAuth endpoints.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Open Site features to turn search, graph, Excalidraw, Canvas, Bases, math and other parts of the site on or off.",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If an existing repository enables the explicit-publish plugin, Glint hides notes without publish: true.",
+   "plugin": "explicit-publish plugin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Glint Publish GitHub App",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Glint",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub paid plan for private repository Pages",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Publisher that commits selected notes, attachments, and site customizations to a Glint site hosted on GitHub Pages via a GitHub App.",
+ "tags": [
+  "github",
+  "github-pages",
+  "static-site",
+  "oauth",
+  "secret-storage"
+ ],
+ "textHash": "f746f56fd1337bcb3687ce4864995ca62f45bfcf"
+}

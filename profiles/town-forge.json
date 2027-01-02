@@ -1,0 +1,85 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Generate procedural fantasy maps (terrain, settlements, landmarks) deterministically from a seed",
+  "Preview and tune maps live in a side panel with density and landmark options",
+  "Embed reproducible maps in notes via town-forge code blocks or note Properties",
+  "Save rendered maps as PNG images into the vault",
+  "Export pinned interactive maps with per-place notes to TTRPG Tools: Maps"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Despite the name, it generates whole fantasy landscape maps — terrain, forests, mountains, roads — not just towns.",
+ "extras": "In beta, so BRAT install is recommended while in beta. Custom JS hooks arriving in pasted pin-type JSON are blocked until allowed, since a hook can read and change anything in your vault. The full Randomness/Templater walkthrough lives in docs/randomness-templater-setup.md, not the README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Obsidian has no way to generate fantasy maps for tabletop RPGs, so game masters must draw or import them outside the vault.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "7ea7fa41a2baed430ea99dd95ee97733504f76b3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "export it to the TTRPG Tools: Maps plugin as an interactive, pinned map",
+   "plugin": "TTRPG Tools: Maps",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Randomness — drives rich, correlated place names and note bodies from your templates.",
+   "plugin": "Randomness",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Any Randomness or Templater syntax in the template is left intact and resolves when the note is opened.",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "TTRPG Tools: Maps",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Randomness",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Procedural generator of fantasy landscape and settlement maps for tabletop RPGs from a seed, with live preview and optional pinned-map export.",
+ "tags": [
+  "worldbuilding",
+  "templater",
+  "png",
+  "javascript"
+ ],
+ "textHash": "7d430edb7294183b6fe4b9f3760e2f6b28f8dab8"
+}

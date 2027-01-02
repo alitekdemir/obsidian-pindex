@@ -1,0 +1,61 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Hold plugin and theme updates until they reach a configurable minimum release age",
+  "Verify GitHub artifact build attestations with Sigstore, including repository and owner checks",
+  "Review changelog, source diff, and shipped main.js or theme.css diff before installing",
+  "Gate Obsidian's Update and Update all buttons for plugins and themes",
+  "Check for updates on an interval, from the ribbon, status bar, and command palette"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a vault-wide security tool; it only gates community plugin and theme updates.",
+ "extras": "Wraps Obsidian's private methods because there is no public API for gating updates; mobile updates are blocked by default; the GitHub token is stored per device in secret storage and does not sync.",
+ "intent": "improve",
+ "intentEvidence": "It gates Obsidian's own Update and Update all buttons, for plugins and for themes.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "An Obsidian plugin update is new code with full access to your vault, and Obsidian installs the newest release the moment you click Update, with no age check, attestation check, or review.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "1d4cb94912b4f3bc9f9baf53181434118dd18217",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "api.github.com and github.com: releases, files, attestations and diffs for your installed community plugins and themes",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Airlock verifies GitHub's artifact attestations with Sigstore",
+   "plugin": "Sigstore",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "GitHub token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Airlock holds community plugin and theme updates until they are old enough, verifies their build attestations, and reviews changes before installing.",
+ "tags": [
+  "github",
+  "plugin-management",
+  "secret-storage",
+  "diff"
+ ],
+ "textHash": "0b22dd8fa5f082e858e6caec1601d6d6027df8c6"
+}

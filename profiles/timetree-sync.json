@@ -1,0 +1,65 @@
+{
+ "also": [
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync each day's TimeTree events into that day's daily note between %% timetree:start %% and %% timetree:end %% markers",
+  "Convert timezone-shifted entries keeping date and time, editing the real TimeTree calendar",
+  "Filter entries by timezone, dates, created date, calendar or title and preview changes before converting",
+  "Undo the last timezone change from the backup saved before each run",
+  "Sign in once per device with TimeTree email and password"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Unofficial plugin using TimeTree's private website API, so it could stop working if TimeTree changes it. Needs Obsidian 1.8.7 or later; manual install from the latest release. Password never saved; login session kept in Obsidian local storage outside the vault, while event notes and timezone backups inside the vault sync with it.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "TimeTree events never reach Obsidian daily notes, and entries made in another timezone keep wrong times on the shared calendar.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "87e19500235e9c21369a95a4e008b0e8376b05b7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Unofficial: not made or supported by TimeTree. It uses the same private API as their website",
+   "plugin": "TimeTree",
+   "type": "integrates"
+  },
+  {
+   "evidence": "src/recurrence.ts comes from TimeTree-MCP (MIT, see src/recurrence.LICENSE), which was also the reference for the API.",
+   "plugin": "TimeTree-MCP",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "TimeTree account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Unofficial TimeTree sync that shows calendar events in daily notes and fixes entries made in another timezone.",
+ "tags": [
+  "daily-notes",
+  "timezones",
+  "recurring-events",
+  "undo"
+ ],
+ "textHash": "ba73180141078da03d43b3749459b2a2f37b611e"
+}

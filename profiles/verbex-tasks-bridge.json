@@ -1,0 +1,80 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Compute Tasks check-off results for one task line via the toggle_done tool",
+  "Return the lines the Tasks plugin produces when a recurring task is checked off",
+  "Run a saved note's tasks code blocks through the Tasks plugin and report errors or task counts via check_note_queries",
+  "Report Tasks disabled, missing API, or thrown errors to the agent as non-retryable failures",
+  "Ship the Obsidian Tasks Guide Skill in English and Korean for Verbex"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a task manager or task sync tool; it only computes Tasks check-off results through the Tasks plugin and never writes files.",
+ "extras": "Never writes a file; the agent applies the returned text through Verbex's Diff approval, and the plugin has no commands, editor features, or network access.",
+ "intent": "improve",
+ "intentEvidence": "lets the Verbex AI agent compute Tasks check-off results, including recurrence, through the Tasks plugin",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "The Verbex AI agent cannot compute Tasks check-off results, including recurrence, through the Tasks plugin without writing files itself.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "f2ce36b98f747b0b956ea79e7451ce21733e9356",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It is a small provider for the agentinterop protocol (v1).",
+   "plugin": "Verbex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The Bridge calls its apiV1.executeToggleTaskDoneCommand(line, path)",
+   "plugin": "obsidian-tasks-plugin",
+   "type": "extends"
+  },
+  {
+   "evidence": "Listing is done with a Dataview TASK query (Verbex Dataview Bridge, when installed)",
+   "plugin": "Verbex Dataview Bridge",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Listing is done with a Dataview TASK query",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Verbex 0.2.0 or later",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "obsidian-tasks-plugin",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Bridge that lets the Verbex AI agent compute Tasks check-off results, including recurrence, through the Tasks plugin without writing files.",
+ "tags": [
+  "ai-agents",
+  "agent-skills",
+  "tasks-plugin",
+  "recurring-tasks"
+ ],
+ "textHash": "72bea0e98094b0a6492e25c84726b80c82b9e649"
+}

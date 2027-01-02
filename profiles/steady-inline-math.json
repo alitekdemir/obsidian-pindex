@@ -1,0 +1,59 @@
+{
+ "also": [
+  "math"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert temporary empty braces inside the active inline equation",
+  "Hide plugin-owned braces in the editor",
+  "Remove temporary braces when the caret leaves the equation",
+  "Skip code, display math, tables, headings, lists and callouts",
+  "Toggle the guard from the command palette"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Math",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a math renderer or LaTeX engine; it only guards inline math while you edit in Live Preview.",
+ "extras": "Free core guard, toggle command and boundary-space trim command; saved folder rules and the equation panel need a paid NoteMods Pro sponsorship. Temporary braces can be saved into the note if the tab closes mid-edit, and a crash can leave braces behind with no automatic recovery. No network requests until GitHub sign-in; notes are never sent. Tested on macOS only; Linux, Windows, physical mobile keyboards and other source-changing plugins were not tested.",
+ "intent": "improve",
+ "intentEvidence": "Use it in Live Preview when you edit short equations in notes.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "editing",
+ "problem": "A space typed next to a dollar sign in a paragraph breaks Obsidian's inline math parsing, so the equation stops being math while you edit it.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "97e7a0fc8b1d5ff072b25c9c73e3058a319b0bb5",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "NoteMods Pro via GitHub Sponsors",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Editor guard that keeps inline math in math mode while you type spaces next to dollar signs, using temporary hidden braces.",
+ "tags": [
+  "live-preview",
+  "inline-editing",
+  "freemium"
+ ],
+ "textHash": "9afa2edd8497aced0d15bcff1346762f41acdfa3"
+}

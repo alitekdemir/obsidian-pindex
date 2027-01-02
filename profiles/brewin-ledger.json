@@ -1,0 +1,83 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Log spending, income and transfers",
+  "Post recurring bills and plan upcoming costs",
+  "Track budgets, accounts, net worth and goals",
+  "Reconcile entries against bank CSV files and statements",
+  "Track precious metals, payslips and joint money"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a banking or payment tool; it only records money in plain notes and never moves real money.",
+ "extras": "Optional password encryption; losing both password and recovery code makes figures unrecoverable. Network access is only for metal prices from gold-api.com. It records money but never moves it.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "finance",
+ "problem": "Obsidian has no built-in way to track spending, budgets, bills and net worth in plain notes.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "e56b10940f849b81d62a46b4155e18c372a4e6b3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "pick a Brewin Habits habit in settings, and logging anything today ticks it.",
+   "plugin": "Brewin Habits",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A Brewin Planner reminder can be added; it doesn't name the bill.",
+   "plugin": "Brewin Planner",
+   "type": "integrates"
+  },
+  {
+   "evidence": "one line with what Brewin Inventory says you paid for what you own.",
+   "plugin": "Brewin Inventory",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Brewin Habits",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Brewin Planner",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Brewin Inventory",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "gold-api.com",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "Personal finance tracker that logs spending, bills, budgets, net worth and goals in plain Obsidian notes.",
+ "tags": [
+  "budgeting",
+  "goals",
+  "currency",
+  "encryption",
+  "privacy",
+  "local-first"
+ ],
+ "textHash": "749286a7c50c4a7bd06e0d03403d8dfc0f246e47"
+}

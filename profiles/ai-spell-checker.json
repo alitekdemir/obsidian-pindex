@@ -1,0 +1,93 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Fix spelling and grammar in selected text",
+  "Replace selected fragment with corrected text",
+  "Configure API URL, key, proxy and model",
+  "Select text language for correction without translation",
+  "Customize system prompt for corrections"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Spellcheck"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "API key is stored in plain text in data.json; selected text is sent to the configured API URL and leaves the device when a cloud API is used. Proxy works only on desktop.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Selected text with spelling and grammar errors has no built-in AI correction that replaces it in place in Obsidian.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "fad9990162859acd6bd252afe667a4929aad2dc1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It supports OpenAI-compatible APIs (OpenAI, LM Studio, Ollama, vLLM, LocalAI and others) and OpenRouter.",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It supports OpenAI-compatible APIs (OpenAI, LM Studio, Ollama, vLLM, LocalAI and others) and OpenRouter.",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It supports OpenAI-compatible APIs (OpenAI, LM Studio, Ollama, vLLM, LocalAI and others) and OpenRouter.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It supports OpenAI-compatible APIs (OpenAI, LM Studio, Ollama, vLLM, LocalAI and others) and OpenRouter.",
+   "plugin": "vLLM",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It supports OpenAI-compatible APIs (OpenAI, LM Studio, Ollama, vLLM, LocalAI and others) and OpenRouter.",
+   "plugin": "LocalAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It supports OpenAI-compatible APIs (OpenAI, LM Studio, Ollama, vLLM, LocalAI and others) and OpenRouter.",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible API endpoint or OpenRouter",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key for the selected API",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "AI spell checker that fixes spelling and grammar in selected text via an LLM and replaces the selection with corrected text.",
+ "tags": [
+  "spellcheck",
+  "proofreading",
+  "llm",
+  "openai",
+  "openrouter",
+  "ollama",
+  "lm-studio"
+ ],
+ "textHash": "574d1f4036ed17f66303b65f063656770c8e63a1"
+}

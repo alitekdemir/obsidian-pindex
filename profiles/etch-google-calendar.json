@@ -1,0 +1,77 @@
+{
+ "also": [
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Fetch a day's Google Calendar events",
+  "Write events into a fenced code block in a note",
+  "Resolve the date from the note title for daily notes",
+  "Authorize Google Calendar through OAuth in plugin settings"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, because it runs a small local server to complete the OAuth flow. Not yet in the community plugin list; the README suggests installing via BRAT until approved. Times use the calendar's Google Calendar timezone, and all-day events show as starting at 00:00.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author had been piping gcalcli output into daily notes by hand for years and wanted to automate that etching step in Obsidian.",
+ "primary": "integrations",
+ "problem": "Google Calendar events stay in the calendar, so getting a day's agenda into a note means copying and pasting it by hand.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "700e8639fe9e59b3676a9a2e6dbe339379f41bcb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "I've been using gcalcli to output a text agenda at the command line and then copy/pasting it",
+   "plugin": "gcalcli",
+   "type": "replaces"
+  },
+  {
+   "evidence": "This approach works great with the Periodic Notes and Calendar plugins.",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "This approach works great with the Periodic Notes and Calendar plugins.",
+   "plugin": "Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Google Calendar",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Google account with a Google Cloud project and Calendar API access",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google OAuth 2.0 client ID and client secret",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Plugin that fetches a day's Google Calendar events and writes them into a fenced code block in a local note for offline access.",
+ "tags": [
+  "google-calendar",
+  "daily-notes",
+  "oauth",
+  "offline"
+ ],
+ "textHash": "8f217e5fff24b1745b56514bbd4f5bb692068e27"
+}

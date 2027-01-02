@@ -1,0 +1,99 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes to Postgres via PostgREST",
+  "Merge local and remote changes",
+  "Embed notes for semantic search",
+  "Restore earlier note versions",
+  "Hold large deletion batches for confirmation"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Warns to use HTTPS outside trusted private networks because HTTP exposes note content and API keys; mobile cannot use servers that ask for client certificates.",
+ "intent": "alternative",
+ "intentEvidence": "Sync your Obsidian vault across devices using a self-hosted Postgres database instead of Obsidian Sync, iCloud, or a CouchDB setup.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian Sync, iCloud, and CouchDB setups do not provide a self-hosted Postgres store that also serves as a semantic search index.",
+ "profiledAt": "2026-12-09",
+ "provider": "Google",
+ "readmeHash": "54ebe7a8cabd360b18f45e28a449d0efc342c5fe",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "instead of Obsidian Sync, iCloud, or a CouchDB setup",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Obsidian Sync, CouchDB, Syncthing - none of that is needed",
+   "plugin": "CouchDB",
+   "type": "alternative"
+  },
+  {
+   "evidence": "A Postgres instance (with the pgvector extension available) reachable from every device you want to sync",
+   "plugin": "Postgres",
+   "type": "integrates"
+  },
+  {
+   "evidence": "PostgREST is what actually speaks HTTP to the plugin",
+   "plugin": "PostgREST",
+   "type": "integrates"
+  },
+  {
+   "evidence": "an embedding server that speaks the llama.cpp /embedding endpoint",
+   "plugin": "llama.cpp",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Postgres with pgvector",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "PostgREST",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "PostgREST API key",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "llama.cpp embedding server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Self-hosted Postgres sync plugin that syncs vault notes via PostgREST and optionally embeds them for semantic search.",
+ "tags": [
+  "embeddings",
+  "llama-cpp",
+  "rest-api",
+  "semantic-search",
+  "self-hosted",
+  "two-way-sync"
+ ],
+ "textHash": "98e55dbeed371127b09a55f91763e203c2657024"
+}

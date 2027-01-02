@@ -1,0 +1,85 @@
+{
+ "also": [
+  "integrations",
+  "attachments"
+ ],
+ "audience": [
+  "researchers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Save links, social posts and media files as notes",
+  "Download videos using yt-dlp and ffmpeg",
+  "Browse saved items in a table or a wall view",
+  "Highlight and annotate PDFs, EPUBs and web pages",
+  "Import bookmarks and export items to Zotero"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13 or newer. Saving from X and TikTok goes through api.fxtwitter.com and www.tnktok.com unless community media resolvers are turned on; AI descriptions are off by default and send items to Anthropic, OpenAI or Claude Code. Manual installs must be updated by hand.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Links and media saved across a vault have no single place to review, categorize, read or annotate them.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "c2250bb950e580b32960ef10a8cbc7b8ec821750",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "import bookmarks, export to zotero",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "obsidian web clipper: save to your clippings folder",
+   "plugin": "Obsidian Web Clipper",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "yt-dlp",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "ffmpeg",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic or OpenAI (for AI descriptions)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Read-later and clipping plugin that saves links, posts, videos, PDFs and EPUBs as plain notes, then lets you browse, read and annotate them.",
+ "tags": [
+  "read-later",
+  "web-clipper",
+  "youtube",
+  "epub",
+  "zotero",
+  "annotations"
+ ],
+ "textHash": "2d38f739d8e663f5c2d8ee6949ea39c479ad44a2"
+}

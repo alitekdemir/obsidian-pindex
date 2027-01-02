@@ -1,0 +1,78 @@
+{
+ "also": [
+  "integrations",
+  "research"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Convert Zotero annotation drags into Pandoc citations",
+  "Preserve deep links to Zotero annotations",
+  "Resolve citekeys via Better BibTeX or a .bib file",
+  "Strip Zotero links for export",
+  "Handle PDF, ePub, and snapshot annotations"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only. Better BibTeX mode sends local HTTP requests to 127.0.0.1 only; .bib mode reads a file outside the vault and matches by author surname + year (best-effort).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "To fill gaps left by Zotero Cite Link, which cannot convert annotation drag-and-drop output and works only with PDFs, not ePubs or snapshots.",
+ "primary": "formatting",
+ "problem": "Dragging a Zotero annotation into a note produces Zotero link markup rather than a real Pandoc citation, so Pandoc cannot render it on export.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "b03dea9533b2ccac1982c5bf6d4e389a3565decc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "converts an annotation copied or dragged from Zotero into a Pandoc citation",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the plugin talks to Zotero over Better BibTeX's local JSON-RPC API",
+   "plugin": "Better BibTeX",
+   "type": "integrates"
+  },
+  {
+   "evidence": "This plugin fills these gaps.",
+   "plugin": "Zotero Cite Link",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Better BibTeX",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Plugin that converts Zotero drag-and-drop annotation links into Pandoc citations that keep a deep link back to the annotation.",
+ "tags": [
+  "zotero",
+  "pandoc",
+  "citations",
+  "bibtex",
+  "epub",
+  "academic-writing"
+ ],
+ "textHash": "fc456bc91201b66e3c3801e07a8e5a22e629f743"
+}

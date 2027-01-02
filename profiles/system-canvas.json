@@ -1,0 +1,58 @@
+{
+ "also": [],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Render system design diagrams from sdflow code blocks",
+  "Simulate traffic to show where the system breaks",
+  "Pan and zoom diagrams inside notes",
+  "Open diagrams in the System Canvas web app for editing"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an Obsidian Canvas whiteboard tool; it renders system design diagrams from sdflow text code blocks.",
+ "extras": "Diagrams need an internet connection: the block source is sent to the System Canvas API to compile and simulate (no accounts or telemetry), and diagrams do not appear in PDF exports. The sdflow language reference lives on the System Canvas site, not in the README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian has no built-in way to render and simulate system architecture diagrams from text inside notes.",
+ "profiledAt": "2026-12-31",
+ "provider": "Decart",
+ "readmeHash": "33d240cc8a4a16acd98eea89ff9d1eab3416b32e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin is built on that product.",
+   "plugin": "System Canvas",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "System Canvas website (internet connection)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Diagram renderer that turns sdflow code blocks into interactive system design diagrams with live traffic simulation.",
+ "tags": [
+  "diagrams",
+  "code-blocks",
+  "webview"
+ ],
+ "textHash": "c3505fdf1f9bfd797a9f84e3ada2984eeb7f9be1"
+}

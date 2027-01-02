@@ -1,0 +1,92 @@
+{
+ "also": [
+  "integrations",
+  "sidebar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Run local AI CLIs in sidebar",
+  "Attach focused-note context to chats",
+  "Mark and attach text selections and patterns",
+  "Traverse vault using Obsidian CLI",
+  "Toggle ask and agent modes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a command-line vault tool; it is an Obsidian sidebar AI agent that runs local CLIs.",
+ "extras": "Desktop-only; spawns local CLI subprocesses and stores chat history in .obsidian/plugins/vault-cli-agent/data.json.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no native sidebar agent that uses locally installed AI CLIs with focused-note context and vault traversal without requiring separate API keys.",
+ "profiledAt": "2026-12-02",
+ "provider": "Nvidia",
+ "readmeHash": "e0fa36c15de4f660fa08b446a36ec938c0b94ff7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "claude (Claude Code)",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "codex (OpenAI Codex CLI)",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "agy (Antigravity CLI)",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  },
+  {
+   "evidence": "copilot (GitHub Copilot CLI)",
+   "plugin": "GitHub Copilot",
+   "type": "integrates"
+  },
+  {
+   "evidence": "opencode (OpenCode CLI)",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "obsidian CLI (search, backlinks, links, read, files, tags, properties, base:query)",
+   "plugin": "obsidian CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "claude, codex, agy, copilot, or opencode CLI",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "obsidian CLI",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Sidebar AI agent that runs local subscription CLIs (Claude Code, Codex, Antigravity, GitHub Copilot, OpenCode) with focused-note context and vault traversal in Obsidian.",
+ "tags": [
+  "ai-agents",
+  "claude-code",
+  "codex",
+  "antigravity",
+  "opencode",
+  "command-palette",
+  "frontmatter"
+ ],
+ "textHash": "186c4637a30c7463cbb169c91a906c708559c30b"
+}

@@ -1,0 +1,73 @@
+{
+ "also": [
+  "git"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault with a git repository over HTTPS",
+  "Use local git on computers when available",
+  "Sync without git on phones and computers",
+  "Resolve conflicting changes in a sidebar panel",
+  "Handle large and encrypted files"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general Git client; it only syncs the vault with one repository.",
+ "extras": "Warns to try on a copy; not tested on iPhone or iPad; UI is English only; token and settings stay on each device.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Syncing an Obsidian vault to a git repository is difficult on phones and on computers without git, especially with large files and conflicts.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "b681242f42d76b1cacc30eb4a1e3686e2e44da75",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "On a computer whose vault is a git repository, it lets git do the work",
+   "plugin": "git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "git",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "repository access token",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "git host account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Git-based vault sync that works on phones without a git program, with conflict resolution and large-file handling.",
+ "tags": [
+  "github",
+  "gitlab",
+  "conflict-resolution",
+  "encryption",
+  "ssh",
+  "android",
+  "version-history"
+ ],
+ "textHash": "20d3854a219b9ccb4b5f87e7ab80106a1489be35"
+}

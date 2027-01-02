@@ -1,0 +1,88 @@
+{
+ "also": [
+  "ttrpg",
+  "export"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Send statblocks, maps, props, encounters and characters to a Tome server",
+  "Sync notes by tag, folder or whole vault",
+  "Compile a folder of notes into a PDF reference",
+  "Import folders as Storybook adventures",
+  "Write Tome IDs back into note frontmatter and blocks"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Folder-to-PDF export is desktop only; other features work on mobile. Requires a Tome server from 11 September 2026 or later, with connector 1.0.4 needed for older servers. The API key is stored in Obsidian SecretStorage, and sends require explicit user action.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "TTRPG notes in Obsidian are not connected to a Tome campaign library, so statblocks, maps and characters must be re-entered by hand.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "dc25f6d1efbb969fa555e6aa11dcd89955702a01",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Tome Connector is an Obsidian plugin that sends selected note content to a Tome server.",
+   "plugin": "Tome",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Fantasy Statblocks statblock YAML blocks",
+   "plugin": "Fantasy Statblocks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Map View zoommap and Leaflet leaflet YAML blocks",
+   "plugin": "Map View",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Leaflet leaflet YAML blocks",
+   "plugin": "Leaflet",
+   "type": "integrates"
+  },
+  {
+   "evidence": "whether the folder came from ttrpg-convert-cli or was written by hand",
+   "plugin": "ttrpg-convert-cli",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Tome server",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Tome API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Obsidian plugin that sends TTRPG statblocks, maps, props, encounters and characters to a Tome server and compiles folders into PDF references.",
+ "tags": [
+  "dnd-5e",
+  "statblocks",
+  "maps",
+  "api-key",
+  "secret-storage",
+  "image-compression"
+ ],
+ "textHash": "e6ea01857d163f771286b91b0881282ef609a901"
+}

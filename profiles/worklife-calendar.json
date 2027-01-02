@@ -1,0 +1,93 @@
+{
+ "also": [
+  "tasks",
+  "project-management"
+ ],
+ "audience": [
+  "freelancers",
+  "students"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Shows day, week, and month calendars with drag-and-drop events and ICS subscriptions",
+  "Manages tasks, project trees, and Kanban boards with recurring tasks",
+  "Tracks habits, streaks, goals, and weight with analytics",
+  "Times work sessions into income and plans budgets and expenses",
+  "Chats with an AI assistant that searches the web, edits notes, and takes voice input"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not only a calendar: it also bundles tasks, Kanban, habits, time tracking, finance, and an AI assistant.",
+ "extras": "AI features are desktop-only; financial data in calendar-data/ is stored unencrypted; requires Obsidian 1.13.0+; detailed setup and feature docs live in a separate docs folder.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Tasks, calendar, time tracking, and finances usually live in separate apps; the author wanted them connected in Obsidian.",
+ "primary": "calendar",
+ "problem": "Tasks, calendar, time tracking, and finances usually live in separate apps, so plans, time, and money are hard to keep in one place.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "248e2cbd6b02823efd3629bcf91112ebb9d72daf",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Works with local models (Ollama / LM Studio)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Works with local models (Ollama / LM Studio)",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "cloud services (including Xiaomi MiMo and OpenAI)",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Local desktop reminders + scheduled phone push & daily digests via ntfy.sh",
+   "plugin": "ntfy.sh",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "ntfy.sh",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 1
+ },
+ "summary": "All-in-one Obsidian workspace combining calendar, tasks, Kanban, habits, time tracking, finance, and an AI assistant.",
+ "tags": [
+  "ics",
+  "weather",
+  "kanban",
+  "habit-tracking",
+  "time-tracking",
+  "budgeting",
+  "ai-chat",
+  "ollama"
+ ],
+ "textHash": "747950bb5e5652adeecf42953bbb4eab3318376a"
+}

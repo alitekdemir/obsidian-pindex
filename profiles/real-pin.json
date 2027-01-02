@@ -1,0 +1,62 @@
+{
+ "also": [
+  "css"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Confirm before closing a pinned tab via any close hotkey or command",
+  "Shrink pinned tabs to icon-only compact strip via pure CSS",
+  "Keep pinned tabs before all other tabs in every tab bar",
+  "Organize tabs into named, colored, collapsible Chrome-style groups",
+  "Save tab groups and reopen them from a sidebar panel"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not only pin protection — it also adds Chrome-style tab groups, a compact pinned-tab strip, and keep-pinned-first ordering.",
+ "extras": "Scope limits: middle-click, right-click → Close, and a tab's × button still close a pinned tab because they bypass the command; with protection off, closing a pinned tab by hotkey is blocked silently instead of confirmed.",
+ "intent": "alternative",
+ "intentEvidence": "Organize tabs into named, colored, collapsible groups inside the single tab bar — like Google Chrome's tab groups",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Obsidian lets you pin a tab, but pinning doesn't stop Close current tab (Cmd+W) from closing it, so one stray keystroke loses the tab; the tab bar also lacks Chrome-style tab groups.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "60237d8e225983ee2b3d61dcbc72440fca494729",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "For a row of distinct icons, assign them with an icon plugin such as Iconize.",
+   "plugin": "Iconize",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Organize tabs into named, colored, collapsible groups inside the single tab bar — like Google Chrome's tab groups",
+   "plugin": "Google Chrome",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Iconize",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Tab-bar plugin that guards pinned tabs against close hotkeys, shrinks pinned tabs to icons, and adds Chrome-style tab groups.",
+ "tags": [
+  "drag-and-drop",
+  "popout-windows",
+  "ribbon"
+ ],
+ "textHash": "07beda66acd15ac33d98adf7fd0c122562ab3636"
+}

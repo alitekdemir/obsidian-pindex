@@ -1,0 +1,72 @@
+{
+ "also": [
+  "audio",
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import audio recordings into vault",
+  "Convert transcripts to Markdown notes",
+  "Convert AI summaries to Markdown notes",
+  "Browse recordings in search modal",
+  "Sync all new recordings"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a transcription service itself; it imports recordings and transcripts from the external Audio Transcript app.",
+ "extras": "Subscription required to import; existing notes are never overwritten by default.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Recordings, transcripts, and AI summaries made in Audio Transcript are not available inside an Obsidian vault without manual downloading and conversion.",
+ "profiledAt": "2026-12-10",
+ "provider": "Google",
+ "readmeHash": "48eb4914e65dcc8639fcd47734082fe0d0434e54",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "you need an active subscription either via the audio-transcript.com website or through the Audio Transcript iOS or Android app.",
+   "plugin": "Audio Transcript",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Audio Transcript account",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Audio Transcript subscription",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Audio Transcript iOS/Android app",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Importer that brings Audio Transcript recordings, audio files, AI summaries, and transcripts into Obsidian vault notes.",
+ "tags": [
+  "transcription",
+  "speech-to-text",
+  "summarization",
+  "ios",
+  "android"
+ ],
+ "textHash": "562f0a74ad13e11550013aacec2f54b10a427705"
+}

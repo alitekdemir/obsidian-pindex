@@ -1,0 +1,71 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "compile manifest and chapter notes into a manuscript",
+  "export manuscript to EPUB and PDF",
+  "inline linked notes under manifest headings",
+  "convert Obsidian syntax to Pandoc-compatible Markdown",
+  "copy embedded images to output resources"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; pre-release/unstable; requires Pandoc and a PDF engine (Typst recommended); temp files stay outside the vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Obsidian has no native way to assemble multiple linked notes into a book and export it to EPUB or PDF.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "960fbb266718f412a6f7f6538ac567e022246eae",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "exports to EPUB and PDF via Pandoc",
+   "plugin": "Pandoc",
+   "type": "integrates"
+  },
+  {
+   "evidence": "writes a .hotreload marker for the Hot Reload plugin.",
+   "plugin": "Hot Reload",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Pandoc",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Typst",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Book-based exporter that compiles a manifest note and linked chapter notes into EPUB and PDF via Pandoc.",
+ "tags": [
+  "pandoc",
+  "epub",
+  "typst",
+  "citations",
+  "wikilinks",
+  "frontmatter",
+  "manuscript"
+ ],
+ "textHash": "c55bdd123a7a96b7bbf04c4bb00616cd57a0b035"
+}

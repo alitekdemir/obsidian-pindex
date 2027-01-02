@@ -1,0 +1,66 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with a model in the sidebar",
+  "Read, search and edit vault notes through visible tool calls",
+  "Show diffs and ask for approval before changing the vault",
+  "Revert changes with /undo",
+  "Connect to OpenRouter, Ollama or an OpenAI-compatible gateway"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13.0+; full documentation lives on an external site; Scripts and Auto mode are marked experimental; proxy support, localhost MCP OAuth and vault-folder plugin import are desktop-only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Getting AI help that can actually act on vault notes without a CLI, companion app, or giving an agent unchecked access to files.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "ad7375caa2eefdcc6cd39f7cce04523099ca104a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Vault tool, path-safety, exact-edit, search, and JSONL session patterns were adapted from lhr0909/pi-obsidian",
+   "plugin": "pi-obsidian",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenRouter API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Sidebar AI agent that reads, searches and edits vault notes through visible tool calls, using OpenRouter, Ollama or an OpenAI-compatible model.",
+ "tags": [
+  "ai-chat",
+  "ai-agents",
+  "llm",
+  "openrouter",
+  "ollama",
+  "mcp",
+  "byok"
+ ],
+ "textHash": "b3b498a0dc047ac3a4e4d63e1eb6ccb52de3872b"
+}

@@ -1,0 +1,69 @@
+{
+ "also": [
+  "tasks",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Draw planned and actual time blocks on an hour axis",
+  "Arrange and resize dashboard modules",
+  "Plan weeks and months with todos and goals",
+  "Track recurring rhythms and their progress",
+  "Add events from one-line text"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a journaling or diary-writing tool; it is a day, week and month planner built around a drawable timeline.",
+ "extras": "Model features (quick capture and todo review) are the only parts that use the network and are off until configured; Mobile layouts not tuned; The plugin ID changed from oneday to modular-diary, so upgrading from 0.1 is not an in-place update and both must not be enabled at once.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "A daily note holds text but not a picture of the day: planned versus actual time, todos and habits have no shared timeline or week and month view.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "c2f5dc25dce267ea3c8b86b0a2a3372fbdd0d8a6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It uses your own API key (any OpenAI-compatible provider) or a local Claude Code CLI",
+   "plugin": "Claude Code CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code CLI",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Daily planner with a drawable hour-axis timeline, rearrangeable modules, and week and month plans kept as plain Markdown notes.",
+ "tags": [
+  "time-blocking",
+  "daily-notes",
+  "dashboard",
+  "habit-tracking",
+  "timeline",
+  "quick-capture",
+  "llm"
+ ],
+ "textHash": "98922de7a65daeb1f67b9bec887a3cb001cffb5c"
+}

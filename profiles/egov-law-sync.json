@@ -1,0 +1,62 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [
+  "legal researchers",
+  "lawyers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Fetch statutes from the e-Gov Law API v2",
+  "Split a law into per-article Markdown notes with frontmatter",
+  "Write an index note and a _laws.json ledger",
+  "Resolve law names by official title, common name or abbreviation",
+  "Bulk-update synced laws when revisions change"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a device or vault sync tool; it downloads statutes from the e-Gov API and writes them as notes.",
+ "extras": "Bilingual English/Japanese README; notes are processed data, not official text, and each ends with a fixed attribution and disclaimer; falls back to the previous enforced revision with a warning when the current text is unpublished; manual install steps included.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Japanese statutes are not available in Obsidian as linkable per-article notes, and keeping them current when a new revision takes effect is manual work.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "2247c3e616c32efd97dbf976e8152b11f39fbe87",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "fetches Japanese statutes from the e-Gov Law Search API v2",
+   "plugin": "e-Gov Law Search API v2",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "e-Gov Law Search API v2",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Fetches Japanese statutes from the e-Gov Law API v2 and generates one Markdown note per article, plus an index note and a sync ledger.",
+ "tags": [
+  "japanese",
+  "rest-api",
+  "note-creation",
+  "batch-processing",
+  "aliases"
+ ],
+ "textHash": "1c0fdf0b12ce21bf037fe5088dc62d550b4ab79a"
+}

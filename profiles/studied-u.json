@@ -1,0 +1,70 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Extract learning goals from notes",
+  "Schedule FSRS daily study sessions",
+  "Create AI practice tasks",
+  "Train exam scope in Test-Prep sessions",
+  "Play quiz packs and podcast episodes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Accepting stats writes ^su-… block IDs into notes, so the README warns to back up the vault first; API keys are stored per device and never synced, and only one main device extracts stats and writes IDs.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "flashcards",
+ "problem": "Notes do not by themselves become a scheduled study plan with spaced repetition, practice tasks, and exam-scoped preparation.",
+ "profiledAt": "2026-12-15",
+ "provider": "Google",
+ "readmeHash": "19a45e0b612b889f4718c13217d64c28510361ac",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "DeepSeek API (api.deepseek.com): proposes stats from your notes, groups them into topics, writes and grades tasks",
+   "plugin": "DeepSeek API",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google Gemini API (generativelanguage.googleapis.com): the same jobs when DeepSeek is not set up or fails",
+   "plugin": "Google Gemini API",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "DeepSeek API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Gemini API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Study planner that extracts learning goals from notes and schedules FSRS daily practice tasks, exam prep, and quiz packs.",
+ "tags": [
+  "fsrs",
+  "spaced-repetition",
+  "exam-prep",
+  "deepseek",
+  "gemini",
+  "quizzes"
+ ],
+ "textHash": "1d8e14210f27dc730a5251730a272b5ea0d88f99"
+}

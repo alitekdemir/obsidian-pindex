@@ -1,0 +1,76 @@
+{
+ "also": [
+  "integrations",
+  "audio"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Turn speech into appended, rewritten or new notes",
+  "Run plain-language agent instructions with web search and URL reading",
+  "Queue vault writes, folder creation and moves for confirmation",
+  "Process PPT/PPTX, PDF and notes into study guides, timelines or flashcards",
+  "Crop and attach camera or library photos to notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free and MIT-licensed with no paid tier; the user pays DeepSeek per token. README states limits plainly: no streaming, no semantic search, no email access, no memory across sessions, and background PPT jobs depend on the plugin staying loaded. Support is by email and WeChat from a single maintainer.",
+ "intent": "alternative",
+ "intentEvidence": "The AI plugins already in the Obsidian ecosystem are desktop plugins.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted an AI note workflow that works on the phone you actually carry, with no server, bridge or companion app, since existing agent plugins are desktop-only.",
+ "primary": "ai",
+ "problem": "AI note tools either move notes into a cloud app or need a desktop with a local process, CLI or bridge, leaving phone users with no way to run an agent inside Obsidian.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "ced6c0ec5547e38c9738714915b35376057f7dac",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Copilot for Obsidian | Your vault | Yes, with BYO key on the free tier",
+   "plugin": "Copilot for Obsidian",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Design inspired by the MIT open-source project alchaincyf/nuwa-skill by Huashu",
+   "plugin": "alchaincyf/nuwa-skill",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "DeepSeek API key",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "DeepSeek API credit",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Mobile-first AI agent that turns speech or typed instructions into vault actions: web search, link reading, note and folder writes, with a confirmation queue.",
+ "tags": [
+  "ai-agents",
+  "deepseek",
+  "byok",
+  "speech-to-text",
+  "web-search",
+  "ios",
+  "android",
+  "pptx"
+ ],
+ "textHash": "dbdaa076c8878c4e1cc87bb12e0c950926cda74e"
+}

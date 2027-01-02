@@ -1,0 +1,76 @@
+{
+ "also": [
+  "ai",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse and manage boards in a gallery with live miniature covers",
+  "Give canvas nodes types, colours and edges a semantic relation",
+  "Generate a floating outline from the board's connections",
+  "Export a board to Markdown as headings or a nested list",
+  "Ask an AI about selected nodes and insert answers as nodes or notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Installed manually by copying main.js, manifest.json and styles.css into the plugin folder; no telemetry or background requests, and board files stay JSON Canvas-compatible so uninstalling leaves notes untouched.",
+ "intent": "improve",
+ "intentEvidence": "Nolis starts where Obsidian Canvas stops.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "canvas",
+ "problem": "Canvas nodes hold a link but do not know what they point to or how ideas relate, so the thinking cannot be read back as an outline or carried into writing.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "7c2d0e71cd6c008798d307cb90548bddc38abc5e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "enter an OpenAI-compatible / Anthropic Messages endpoint, model name and API key",
+   "plugin": "OpenAI-compatible",
+   "type": "integrates"
+  },
+  {
+   "evidence": "enter an OpenAI-compatible / Anthropic Messages endpoint, model name and API key",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.13.0 or newer, desktop only",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible or Anthropic endpoint",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Canvas workspace that adds a board gallery, typed semantic connections, an outline, Markdown export and an AI chat panel to Obsidian Canvas.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "openai-compatible",
+  "knowledge-graph"
+ ],
+ "textHash": "325ef591565ce9512e37cbcaca8a5be636fe8798"
+}

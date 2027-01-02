@@ -1,0 +1,77 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Syncs the iPhone vault with a GitHub repo through the GitHub REST API without git",
+  "Merges conflicting .md notes line by line and saves GitHub conflicts beside the phone copy",
+  "Moves GitHub-deleted files to .trash and stops syncs that would delete more than 20 files",
+  "Previews syncs and pulls from GitHub only without sending anything",
+  "Syncs .obsidian plugins and settings between devices, excluding .git, caches, and files over 25 MB"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a phone-to-phone sync or device backup tool; it syncs an Obsidian vault on iPhone with a GitHub repo through the REST API.",
+ "extras": "Free with no paid features or ads; the token is kept in Obsidian's secret storage and sent only to GitHub, with no telemetry. iOS cannot run plugins in the background, so changes made just before closing Obsidian sync on the next open.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Desktops sync the vault with a GitHub repo through Obsidian Git, but running git on an iPhone downloads the repo's history and is slow on a large vault.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "11c8e9eaff689f1e24ff1eff007537ca991be991",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "keeps the vault on an iPhone in sync with the same GitHub repo the desktops sync with through Obsidian Git",
+   "plugin": "Obsidian Git",
+   "type": "integrates"
+  },
+  {
+   "evidence": "install BRAT, choose Add beta plugin and enter WinADuel/obsidian-phone-sync",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub personal access token",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "iPhone vault sync with a GitHub repo via the GitHub REST API, without git, alongside Obsidian Git on desktop.",
+ "tags": [
+  "github",
+  "ios",
+  "rest-api",
+  "conflict-resolution",
+  "secret-storage",
+  "api-key"
+ ],
+ "textHash": "ca4fb760109833ed2d9e23a79a8ff250e794288f"
+}

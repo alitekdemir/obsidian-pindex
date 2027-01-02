@@ -1,0 +1,61 @@
+{
+ "also": [
+  "git"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Push and pull single notes or attachments to GitHub or Gitee",
+  "Preview whole-vault changes and select files before syncing",
+  "Restore previous versions from local recovery records",
+  "Clean up leftover empty folders on mobile",
+  "Test repository connection and store the token in secret storage"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Interface is in Simplified Chinese; requires Obsidian 1.11.4 or later; no scheduled sync; the last 15 operations are kept as unencrypted IndexedDB recovery records; 64 MiB limits per response, file and combined change; Git LFS, submodules, SSH and initializing empty repositories are unsupported.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Syncing a vault across devices through Git normally needs a separate Git installation and command-line work, with no per-note way to choose which edit to keep.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "94e5ca774e8ec90816449d69ad302f1ed542d48e",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub or Gitee account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "personal access token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Git-based sync plugin that pushes and pulls individual notes, attachments, or a whole vault to GitHub or Gitee, with change previews and version restore.",
+ "tags": [
+  "github",
+  "version-history",
+  "conflict-resolution",
+  "chinese",
+  "secret-storage"
+ ],
+ "textHash": "46623f3413cef1c781776fab792770313642569f"
+}

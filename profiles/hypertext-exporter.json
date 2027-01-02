@@ -1,0 +1,81 @@
+{
+ "also": [
+  "html"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export a folder of Markdown notes as one self-contained HTML page",
+  "Fold notes, callouts and sections into collapsible blocks",
+  "Search the page and open matching blocks with highlighted words",
+  "Build overview tables and summary lines from front matter fields",
+  "Check exports by rebuilding the page and comparing byte for byte"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Callouts",
+   "Mermaid",
+   "Math",
+   "Embeds",
+   "Themes and CSS snippets"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Full recipe reference, Getting started, Troubleshooting and Security and determinism are separate documentation pages linked from the README; the README defers key details (recipe keys, message codes) to them.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Obsidian keeps notes as Markdown files in a vault, so a whole folder cannot be read or shared as one standalone, foldable page without publishing online or handing over raw files.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "2fbbef049a2d54823a71d534126b94c511035c76",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "in the BRAT plugin choose Add beta plugin and enter johannes-kaindl/hypertext-exporter",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "obsidian-shell run turns such an answer into exit 20",
+   "plugin": "obsidian-shell",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A value shared by the Settings Assistant goes first.",
+   "plugin": "Settings Assistant",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "browser",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "obsidian-shell",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Exporter that turns a folder of Markdown notes into one self-contained, collapsible HTML page with search and front-matter overviews.",
+ "tags": [
+  "offline",
+  "folding",
+  "embeds",
+  "cli",
+  "mermaid",
+  "callouts"
+ ],
+ "textHash": "5aa4162609897f6ce44e0d0db1c18a3aa5f31782"
+}

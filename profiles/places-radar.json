@@ -1,0 +1,60 @@
+{
+ "also": [
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render vector maps with Radar GL and MapLibre GL",
+  "Load map styles, glyphs, sprites, and tiles",
+  "Search points of interest via Radar",
+  "Reverse-geocode coordinates to place names",
+  "Build routes between waypoints"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a stand-alone map plugin; it only works installed alongside the Places plugin.",
+ "extras": "Interactive examples, configuration options, and usage details live in the Places sandbox, not this README.",
+ "intent": "improve",
+ "intentEvidence": "Map provider for Places using Radar, with vector maps, POI search, and directions.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Places cannot use Radar's vector maps, POI search, reverse geocoding, or directions without a map provider plugin installed alongside it.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "15e45da3dbb7de8d5c411ec3d2d448010d45a176",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is not a stand-alone plugin, to use, install along side Places.",
+   "plugin": "Places",
+   "type": "extends"
+  },
+  {
+   "evidence": "Map provider for Places using Radar, with vector maps, POI search, and directions.",
+   "plugin": "Radar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Places",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Map provider for Places using Radar, with vector maps, POI search, reverse geocoding, and directions.",
+ "tags": [
+  "maps"
+ ],
+ "textHash": "fe2e6b5b860edf8337dcbeb99633188b5c1a566a"
+}

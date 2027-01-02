@@ -1,0 +1,93 @@
+{
+ "also": [
+  "ai",
+  "interface"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run Claude Code and Antigravity in sidebar terminal tabs",
+  "List, search and resume past sessions",
+  "Render Claude conversations as a reading view with clickable links",
+  "Switch model and effort per session",
+  "Show usage limits and context fill bars"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an AI agent itself; it starts the official Claude Code and Antigravity command-line tools in a pseudo-terminal.",
+ "extras": "Desktop only and tested on macOS only; does not work on Windows. The plugin sends no network data itself but reads and writes files outside the vault (~/.claude, ~/.gemini, caches, Application Support). Chat history in the vault is off by default. Agents can change or delete vault files, so backups are advised.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to run coding agents beside your notes, and a plain terminal lacks session history, resumable tabs and usage visibility.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "1e962f8635f937b227d422fbcc799415d251c748",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It starts the official command-line tools in a real pseudo-terminal",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Real terminal sessions for Claude Code (claude) and Antigravity (agy)",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python 3",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code (claude)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Antigravity CLI (agy)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Claude subscription or API access",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Google account for Antigravity",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "ripgrep",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Sidebar terminal that runs the official Claude Code and Antigravity CLIs, adding a searchable session list, reading view and usage bars.",
+ "tags": [
+  "claude-code",
+  "claude",
+  "antigravity",
+  "terminal",
+  "ai-agents",
+  "token-usage"
+ ],
+ "textHash": "83d1c9372d096f6d767652d022fb0411c4758aff"
+}

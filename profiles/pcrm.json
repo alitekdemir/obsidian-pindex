@@ -1,0 +1,90 @@
+{
+ "also": [
+  "calendar",
+  "integrations"
+ ],
+ "audience": [
+  "psychotherapists",
+  "private-practice clinicians"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Store client notes with linked consultations",
+  "Record session notes tied to clients and dates",
+  "Show consultations and reminders in a monthly calendar",
+  "Sync vault data two-way over WebDAV with optional encryption",
+  "Search books and manage reading plans, quotes and shelves"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Bundles a book library and reading tracker alongside the practice CRM; the Calibre-Web mark-as-read and LitRes features rely on undocumented endpoints and may fail.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "Therapists keeping practice records in Obsidian have no structured way to link clients to dated session notes, see them on a calendar, or sync them privately.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "fd7a9f053855bf12d6bdf6b988151f79bf3a1029",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Calibre-Web sync pulls series and tags into book notes and marks books as read on the server",
+   "plugin": "Calibre-Web",
+   "type": "integrates"
+  },
+  {
+   "evidence": "search books across Open Library, Google Books and LitRes",
+   "plugin": "Open Library",
+   "type": "integrates"
+  },
+  {
+   "evidence": "search books across Open Library, Google Books and LitRes",
+   "plugin": "Google Books",
+   "type": "integrates"
+  },
+  {
+   "evidence": "search books across Open Library, Google Books and LitRes",
+   "plugin": "LitRes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "CSV import from Goodreads",
+   "plugin": "Goodreads",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "WebDAV server",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Calibre-Web server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 2
+ },
+ "summary": "Practice-management plugin for psychotherapists with client and consultation notes, a monthly calendar, journal, WebDAV sync and a book library.",
+ "tags": [
+  "webdav",
+  "nextcloud",
+  "reading-tracker",
+  "encryption"
+ ],
+ "textHash": "64b9c7c6397e33aebcd29d4f273fee81a525e6a8"
+}

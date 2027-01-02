@@ -1,0 +1,76 @@
+{
+ "also": [
+  "publishing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish and update weblog.lol posts and pages",
+  "Post status.lol updates and keep a status log",
+  "Upload pictures to some.pics with captions and alt text",
+  "Create paste.lol pastes from notes or code blocks",
+  "Share weblog posts and pictures to Mastodon"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "omg.lol is a paid service; the omg.lol API key and Mastodon token are stored in the plugin's data.json inside the vault; the Wordwrap module is off by default and needs a plugin reload.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The plugin started as the Status.lol plugin and grew into a publisher for most of what omg.lol does because omg.lol has a good API.",
+ "primary": "integrations",
+ "problem": "Publishing to omg.lol services means leaving the vault for the website, and keeping posts, statuses and pictures in step with notes is manual.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "cd836414bc50461d4eb248ad271b4815e69aa5d7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Turn on Mastodon in the weblog.lol settings and connect your account with a personal access token",
+   "plugin": "Mastodon",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Periodic Notes",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "omg.lol account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "omg.lol API key",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Mastodon account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Mastodon access token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Publisher that posts notes and images from Obsidian to omg.lol services: weblog.lol, status.lol, some.pics, paste.lol and wordwrap.lol.",
+ "tags": [
+  "blog",
+  "api-key"
+ ],
+ "textHash": "4c379d0ee1dacc77c2b603cc143eeb109bd035a6"
+}

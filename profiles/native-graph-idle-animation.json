@@ -1,0 +1,53 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Animate graph nodes with idle breathing motion",
+  "Lock hovered nodes in place for clicking",
+  "Pause animation during pointer interaction",
+  "Respect the OS reduced-motion preference",
+  "Toggle animation from the command palette"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13.0+ for the declarative settings API; settings are searchable in Obsidian's settings modal.",
+ "intent": "improve",
+ "intentEvidence": "Add subtle, continuous, drift-free idle breathing motion to the native 2D Graph View",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "graph",
+ "problem": "Graph views sit completely still when idle, and adding motion risks shifting node positions or breaking existing graph styling.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "eb573c787bc2afbf98496c5910e050d56be9f20c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "third-party styling plugins (such as Graph Styler) stay completely intact",
+   "plugin": "Graph Styler",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Adds subtle, continuous idle breathing motion to Obsidian's native global and local Graph Views without changing layout or styling.",
+ "tags": [
+  "animation",
+  "accessibility",
+  "local-graph"
+ ],
+ "textHash": "0163dec78401e6564b6f1018aaa84258d9f3efe7"
+}

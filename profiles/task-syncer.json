@@ -1,0 +1,70 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Connect to Microsoft To Do or TickTick through a user-created OAuth application",
+  "Push top-level Markdown checkbox tasks from the active note to the selected remote list",
+  "Create, edit, complete and reopen remote tasks from a sidebar",
+  "Collect tasks from all notes into a managed section of Tasks List.md",
+  "Delete completed remote tasks after a confirmation dialog"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a bidirectional file synchronizer; it pushes note checkboxes to a remote task list and edits remote tasks from a sidebar without writing changes back to notes.",
+ "extras": "Desktop-only and requires Obsidian 1.11.4 or newer; the README notes the plugin is not yet published to Community Plugins. OAuth secrets and token caches are kept in Obsidian SecretStorage, which depends on an unlocked OS keyring. TickTick completed tasks cannot be reopened because its API has no reopen operation. The README discloses AI-assisted development and states there is no telemetry or self-updater.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Tasks written as Markdown checkboxes stay inside notes, with no way to send them to a Microsoft To Do or TickTick list or work on those remote tasks from within Obsidian.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "c17351133b6d7a300b52f4caf2547599c63a7300",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Task Syncer connects an Obsidian desktop vault to either Microsoft To Do or TickTick.",
+   "plugin": "Microsoft To Do",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Task Syncer connects an Obsidian desktop vault to either Microsoft To Do or TickTick.",
+   "plugin": "TickTick",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Microsoft account or TickTick account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "user-created OAuth application client ID and secret",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Desktop plugin that connects a vault to Microsoft To Do or TickTick to push note checkboxes and manage remote tasks from a sidebar.",
+ "tags": [
+  "ticktick",
+  "oauth",
+  "secret-storage",
+  "checkboxes"
+ ],
+ "textHash": "1174f4d316cc04beca0b94ff83f0e7de96fa6364"
+}

@@ -1,0 +1,57 @@
+{
+ "also": [
+  "commands"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Run the next available command sharing a hotkey",
+  "Keep Obsidian's native hotkey order in charge",
+  "Use each command's own availability check",
+  "Restore native dispatch when the plugin is disabled"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Hotkeys"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a hotkey manager or conflict remapper; it only changes which command runs when a shared shortcut's first match is unavailable.",
+ "extras": "Desktop only (popout windows included); no settings and no rewritten hotkeys; full documentation is an external interactive demo vault, and beta builds install via BRAT.",
+ "intent": "improve",
+ "intentEvidence": "Obsidian dispatches a shortcut to its first matching command, and stops there even when that command declines to run.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "hotkeys",
+ "problem": "Obsidian sends a shortcut only to its first matching command and stops even when that command declines to run, so two commands that are never available at the same time cannot share one key.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "c009081d48866f607f27c840f88cbe8461b725c6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Related hotkey management; changes dispatch of existing shared bindings",
+   "plugin": "Hotkey Helper",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Related command shortcuts; tries candidates for one existing combination",
+   "plugin": "Hotkeys Chords",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Plugin that runs the next command sharing a hotkey when the first matching command is unavailable, instead of stopping there.",
+ "tags": [
+  "keyboard-navigation",
+  "conflict-resolution"
+ ],
+ "tagsBy": "prime-intellect/intellect-4:free",
+ "textHash": "8a290c98028e574934bc1e2be172f517e8a3ee6b"
+}

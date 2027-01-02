@@ -1,0 +1,61 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search notes by meaning and keywords",
+  "Answer questions in Russian or English",
+  "Read matching excerpts and open the relevant note section",
+  "Index notes locally with folder exclusions, preview and cancellation",
+  "Filter by folder and tag with match labels, highlights and keyboard navigation"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a cloud AI assistant; it searches notes locally on device with no account or API key.",
+ "extras": "First run downloads a ~118 MB model from Hugging Face plus a WASM runtime from jsDelivr; mobile behavior not verified; the saved index contains excerpts and may be copied by vault sync or backups; requires Obsidian 1.8.0 or newer.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Finding notes by meaning normally requires a cloud AI service with an account or API key, and keyword search alone misses relevant notes.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "8079ab9103d7b1f2fd42f512737e8b8a2b6f282b",
+ "readmeSource": "README.md#English",
+ "relations": [
+  {
+   "evidence": "The first run downloads a model (about 118 MB plus supporting files) from Hugging Face",
+   "plugin": "Hugging Face",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a WASM runtime from jsDelivr",
+   "plugin": "jsDelivr",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Local multilingual semantic search that finds notes by meaning and keywords without an AI account or API key.",
+ "tags": [
+  "semantic-search",
+  "multilingual",
+  "embeddings",
+  "local-first",
+  "russian",
+  "english"
+ ],
+ "textHash": "971f1d8bfc04118b2ceb217edb3875ab6303d412"
+}

@@ -1,0 +1,65 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render PlantUML diagrams from plantuml/puml code blocks in reading view or Live Preview",
+  "Render embedded .puml files via ![[diagram.puml]]",
+  "Cache diagrams and re-render when !include'd files change",
+  "Insert element templates (participant, actor, message, note) from an in-editor toolbar",
+  "Override per-diagram alignment, width, margin, zoom, and theme via comments or @meta data-* keys"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Server mode sends diagram source to the configured PlantUML endpoint; local jar mode requires a manually started PicoWeb server because Obsidian plugins cannot spawn processes. The clipboard is only written when a Copy button or copy menu item is clicked.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian cannot render PlantUML diagrams natively, forcing users to leave the app or manually embed exported images.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "4670121754259c9490ee618ba2a62f759cc9bc61",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Render PlantUML diagrams directly in Obsidian from plantuml / puml code blocks and embedded .puml files",
+   "plugin": "PlantUML",
+   "type": "integrates"
+  },
+  {
+   "evidence": "sends the source to a PlantUML-compatible HTTP endpoint such as kroki.io",
+   "plugin": "kroki.io",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "PlantUML server (HTTP endpoint in server mode, or local PicoWeb server started with java -jar plantuml.jar -picoweb)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Renders PlantUML diagrams from plantuml/puml code blocks and embedded .puml files, with caching and automatic re-render when included files change.",
+ "tags": [
+  "diagrams",
+  "embeds",
+  "toolbar"
+ ],
+ "textHash": "c2046249b385dc9ce374b5eeadb0c6b9069dc933"
+}

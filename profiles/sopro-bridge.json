@@ -1,0 +1,62 @@
+{
+ "also": [
+  "audio"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert latest dictation at cursor",
+  "Append dictations to daily note",
+  "Poll Sopro local HTTP server for new transcriptions",
+  "Show Sopro connection status in status bar",
+  "Deduplicate synced dictations using lastSeenId"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires the closed-source Sopro Windows app; free for 50 trial dictations, then a one-time paid license via Creem.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no native way to send local offline Whisper transcriptions from Sopro directly into notes or daily notes.",
+ "profiledAt": "2026-12-16",
+ "provider": "Nvidia",
+ "readmeHash": "47cb502bd90f31a767e9d732c00f16d1104010c6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect your vault directly to Sopro — a local, offline Whisper voice dictation app for Windows",
+   "plugin": "Sopro",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Sopro",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Voice dictation bridge that inserts Sopro transcriptions at the cursor or auto-syncs them to daily notes.",
+ "tags": [
+  "whisper",
+  "speech-to-text",
+  "windows",
+  "daily-notes",
+  "local-first",
+  "offline"
+ ],
+ "textHash": "ac2722287bb38efc780b7196e1f5d78b1f743969"
+}

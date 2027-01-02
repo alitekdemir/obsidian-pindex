@@ -1,0 +1,57 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Match folder icons automatically from names",
+  "Let users pick icons for folders and files",
+  "Show icons in file explorer and search results",
+  "Store icon choices in a local data file",
+  "Integrate icons with NoteShelf collection cards"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Icon choices are stored in .obsidian/plugins/shard-icons/data.json and sync with Obsidian Sync or other sync tools; uninstalling removes icons from the explorer but keeps choices in data.json.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "icons",
+ "problem": "Obsidian's file explorer shows no visual cues for folders and files, making large vaults hard to scan at a glance.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "3a60294f23996cb3b48b28e981051ee790fab788",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With the NoteShelf plugin installed, its collection cards show each folder's icon.",
+   "plugin": "NoteShelf",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "NoteShelf",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Folder and file icon plugin for the Obsidian file explorer that matches icons automatically and lets users pick icons manually.",
+ "tags": [
+  "file-explorer",
+  "offline",
+  "privacy"
+ ],
+ "textHash": "b15df4e7c790040a46b141f8abb73d605c3746a9"
+}

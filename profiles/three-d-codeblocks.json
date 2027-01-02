@@ -1,0 +1,67 @@
+{
+ "also": [
+  "attachments",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render GLB, glTF, STL and other 3D files in a pane, embed or code block",
+  "Orbit, zoom and pan models",
+  "Save a camera angle into the code block",
+  "Edit and scale top-level glTF nodes into a separate .edit file",
+  "Generate or change a model from a text prompt"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not limited to code blocks: it also opens 3D files in their own pane and embeds them with the normal wiki-embed syntax.",
+ "extras": "Needs Obsidian 1.16.2 or newer and WebGL; Draco-compressed files cannot be read. Detailed guides, reference and troubleshooting live in separate documentation files, and a German README is available.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Generated 3D output usually lives next to the note that discusses it, but you have to leave Obsidian to look at it; the plugin keeps it in place and updates when the file is regenerated.",
+ "primary": "visualization",
+ "problem": "3D output such as scans, CAD exports or floor plans sits next to the note that discusses it, but has to be viewed outside Obsidian.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "15aa8e80bc76df95e820d8b85368f6b5aaf76a9d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "a Claude entry of the LLM Endpoint Manager",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible language model endpoint",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Renders 3D model files and inline code blocks (glTF, STL, shapes) in notes, with orbit, zoom, pan and saved camera views.",
+ "tags": [
+  "3d",
+  "code-blocks",
+  "embeds",
+  "animation",
+  "llm"
+ ],
+ "textHash": "5235325fa3729019da11ba9c29733a4178b51749"
+}

@@ -1,0 +1,71 @@
+{
+ "also": [
+  "video",
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert a YouTube video's transcript at the cursor, replacing a selected link",
+  "Create a new note from a transcript with source, channel, language and tags properties",
+  "Add clickable timestamps to each transcript line",
+  "Set the caption language for fetched transcripts",
+  "Show the remaining getyoutubetranscript.com credit balance"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Freemium service: 1 credit per successful transcript, paid plans beyond the free credits. The API key is stored in the vault's plugin data file, which the README warns not to sync or share publicly. Transcripts are written by video uploaders and should be treated as untrusted text. Works on desktop and mobile.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to pull a YouTube video's captions or transcript into a note.",
+ "profiledAt": "2026-12-31",
+ "provider": "Decart",
+ "readmeHash": "ebfa0d6d7bdf5397724788d6e17e33ddb90319b2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Powered by getyoutubetranscript.com.",
+   "plugin": "getyoutubetranscript.com",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "getyoutubetranscript.com",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "getyoutubetranscript.com API key",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "getyoutubetranscript.com paid plan",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Command that fetches a YouTube video's transcript via the getyoutubetranscript.com API and inserts it at the cursor or creates a new note with properties.",
+ "tags": [
+  "youtube",
+  "transcription",
+  "subtitles",
+  "api-key",
+  "note-creation",
+  "freemium"
+ ],
+ "textHash": "d07a6c5416b0eb890a385080bcc57cc10601cecf"
+}

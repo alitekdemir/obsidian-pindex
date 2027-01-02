@@ -1,0 +1,107 @@
+{
+ "also": [
+  "images"
+ ],
+ "audience": [
+  "designers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "View FigCraft, VectorCraft, PhotoCraft and DeckCraft files in Obsidian",
+  "Embed whole designs, frames, artboards or slides in notes",
+  "Crop and embed a selected area of a design",
+  "Zoom, pan and switch pages, frames or slides in the viewer",
+  "Open a design in its source app"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not related to the Craft notes app; it only opens design files from FigCraft, VectorCraft, PhotoCraft and DeckCraft.",
+ "extras": "Unofficial plugin; needs desktop Obsidian and the source apps installed, and runs their -cli programs to draw files. Drawn images are cached in a temp folder outside the vault; no network use. Embedding relies on an Obsidian feature that is not part of its public API. Tested on Windows only; macOS and Linux are untested. The .docx support is off by default because other plugins also open .docx files.",
+ "intent": "alternative",
+ "intentEvidence": "This plugin replaces FigCraft Viewer.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian cannot display or embed these design files, so designs must be exported as images before they can be referenced in notes.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "3040301927aa9d09d1c405a50ade5e8d8438391d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin replaces FigCraft Viewer.",
+   "plugin": "FigCraft Viewer",
+   "type": "replaces"
+  },
+  {
+   "evidence": "FigCraft, VectorCraft, PhotoCraft, or DeckCraft, installed on the same computer",
+   "plugin": "FigCraft",
+   "type": "integrates"
+  },
+  {
+   "evidence": "FigCraft, VectorCraft, PhotoCraft, or DeckCraft, installed on the same computer",
+   "plugin": "VectorCraft",
+   "type": "integrates"
+  },
+  {
+   "evidence": "FigCraft, VectorCraft, PhotoCraft, or DeckCraft, installed on the same computer",
+   "plugin": "PhotoCraft",
+   "type": "integrates"
+  },
+  {
+   "evidence": "FigCraft, VectorCraft, PhotoCraft, or DeckCraft, installed on the same computer",
+   "plugin": "DeckCraft",
+   "type": "integrates"
+  },
+  {
+   "evidence": "show .docx files as WordCraft draws them, if WordCraft is installed",
+   "plugin": "WordCraft",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "FigCraft",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "VectorCraft",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "PhotoCraft",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "DeckCraft",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "WordCraft",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Viewer and embedder for FigCraft, VectorCraft, PhotoCraft and DeckCraft design files, drawn with the apps' own command-line tools.",
+ "tags": [
+  "embeds",
+  "image-viewer",
+  "docx",
+  "cli"
+ ],
+ "textHash": "2bc53c6e08dca767c01f5bec9e7a2b5f482ca40f"
+}

@@ -1,0 +1,75 @@
+{
+ "also": [
+  "pdf",
+  "annotation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read EPUB, TXT, PDF and CBZ comics",
+  "Highlight, annotate and export excerpts",
+  "Ask AI questions about a book or selection",
+  "Listen to books with text-to-speech",
+  "Track reading stats and review with AI cards"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Search",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: free base edition; Pro features need a paid license key. Vector search requires the bz plugin. OCR and whole-book TTS may use paid API services.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "formats",
+ "problem": "Obsidian has no built-in way to read books and comics, annotate them, or ask questions about them.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "7ba3db52ae1172778ac918560a0aaab88d3feef5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The embedding layer comes from bz (Second Brain).",
+   "plugin": "bz",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "bz",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Pro license key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "Reading app for Obsidian that opens EPUB, TXT, PDF and comics, with highlights, AI Q&A, text-to-speech and reading stats.",
+ "tags": [
+  "epub",
+  "semantic-search",
+  "ai-chat",
+  "text-to-speech",
+  "highlights",
+  "reading-tracker"
+ ],
+ "textHash": "3b555af01a22569f052828a52c09793565805473"
+}

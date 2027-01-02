@@ -1,0 +1,122 @@
+{
+ "also": [
+  "annotation",
+  "formats"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read EPUB, FB2, PDF, Kindle, comics, DOCX and TXT books",
+  "Highlight passages and attach comments",
+  "Export highlights to notes with backlinks",
+  "Track reading progress and organize a library",
+  "Read aloud and ask AI about passages"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Bases",
+   "Daily notes",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Optional AI, voice and translation features are off by default and require keys or local apps; Elton AI top-up is paid. A daily GitHub version check is on by default and can be disabled.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "Obsidian has no built-in way to read and annotate book files, so reading progress and highlights live outside the vault.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "22d6902516802463e900e1c80cd8cd3cbc8a6d22",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Highlights from KOReader and Kindle can be brought in",
+   "plugin": "KOReader",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Highlights from KOReader and Kindle can be brought in",
+   "plugin": "Kindle",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a quote can be saved as a picture or dragged into a note, onto Canvas or into Excalidraw",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A natural Elton AI voice reads the selection or the book from the current page",
+   "plugin": "Elton AI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Use your own OpenRouter or OpenAI key, the Elton AI proxy, or a local Ollama / LM Studio",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Use your own OpenRouter or OpenAI key, the Elton AI proxy, or a local Ollama / LM Studio",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Use your own OpenRouter or OpenAI key, the Elton AI proxy, or a local Ollama / LM Studio",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Use your own OpenRouter or OpenAI key, the Elton AI proxy, or a local Ollama / LM Studio",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Translate a selection | Google Translate (translate.googleapis.com)",
+   "plugin": "Google Translate",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Elton AI",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenRouter or OpenAI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "KOReader or Kindle",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Book reader that opens EPUB, FB2, PDF, Kindle, comics, DOCX and TXT files with highlights, notes, library and synced reading progress.",
+ "tags": [
+  "epub",
+  "kindle",
+  "highlights",
+  "annotations",
+  "reading-progress",
+  "text-to-speech",
+  "ai-chat"
+ ],
+ "textHash": "f30b159e42973713203438c43961b1c1c9360381"
+}

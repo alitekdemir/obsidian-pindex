@@ -1,0 +1,64 @@
+{
+ "also": [
+  "visualization",
+  "export"
+ ],
+ "audience": [
+  "network administrators",
+  "home lab users"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Document devices and VLANs as notes",
+  "Draw topology diagrams",
+  "Run health checks and suggest fixes",
+  "Plan networks and trace traffic",
+  "Export dnsmasq, hosts, tables, and reports"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Never scans or logs into the network; imports only pasted text. IPv6 is recorded but excluded from the address map and checks. MIT licensed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian has no built-in way to model devices, VLANs, ports, and addressing, so network documentation becomes scattered and unchecked.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "f42dcd11a31e58600e2d0892f858e63088226bc2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Import: DHCP leases (dnsmasq, ISC dhcpd), nmap output, or a router's client table.",
+   "plugin": "nmap",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Export: dnsmasq reservations and host-record lines, /etc/hosts, a Markdown table, CSV and a cable schedule.",
+   "plugin": "dnsmasq",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Network documentation plugin that turns device and VLAN notes into a topology diagram, health checks, address plans, and dnsmasq/hosts exports.",
+ "tags": [
+  "inventory",
+  "diagrams",
+  "local-first",
+  "privacy"
+ ],
+ "textHash": "d0ad663866845715eb8a1e88bb8a16414c43ddc9"
+}

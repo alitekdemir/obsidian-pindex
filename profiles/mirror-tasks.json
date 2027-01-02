@@ -1,0 +1,75 @@
+{
+ "also": [
+  "tasks",
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync checkbox tasks with Todoist in both directions",
+  "Limit sync to the vault, a folder, a note or a tag",
+  "Sync Tasks plugin fields such as due date, recurrence and priority",
+  "Mark and delete orphaned Todoist tasks",
+  "Write a debug log to the developer console"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.16.0 or newer; adds a short id such as ^mt-a1b2c3 to every synced task; deletions in Todoist are permanent; no telemetry.",
+ "intent": "improve",
+ "intentEvidence": "Compatible with the Tasks plugin: syncs its due date, recurrence, priority and completion date",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Tasks written as checkboxes in notes and tasks in Todoist drift apart because each side has to be updated by hand.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "d98ae0daa31052ae2a84dc618c1ac42e8fc985a3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Compatible with the Tasks plugin: syncs its due date, recurrence, priority and completion date",
+   "plugin": "Tasks plugin",
+   "type": "extends"
+  },
+  {
+   "evidence": "Mirror Tasks keeps the tasks in your Obsidian notes in sync with Todoist.",
+   "plugin": "Todoist",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Todoist",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Todoist account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Todoist API token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Two-way sync between checkbox tasks in Obsidian notes and Todoist, covering titles, completion, descriptions, tags and subtasks.",
+ "tags": [
+  "todoist",
+  "tasks-plugin",
+  "two-way-sync"
+ ],
+ "textHash": "ca68d70113c08f7d559f7bab1cbee4e19ed8f4f6"
+}

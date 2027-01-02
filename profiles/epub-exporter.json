@@ -1,0 +1,73 @@
+{
+ "also": [
+  "publishing",
+  "files"
+ ],
+ "audience": [
+  "authors"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Export a single note or a book note as EPUB3",
+  "Assemble a book from embedded chapter notes in a chosen order",
+  "Build a book from a folder with numbered ordering and nested table of contents",
+  "Consolidate a book note into a folder of chapter files and assets",
+  "Apply book themes and generate a cover image"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Builds the EPUB inside the plugin without an EPUB or ZIP library, so it works on mobile and offline. Documented limits: embedded PDFs are dropped silently, videos in embedded notes are lost, some Mermaid diagrams stay as code, and Android export is untested. Command line use needs Obsidian's CLI switched on and the desktop app running.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author made the book note itself the single source of truth, so there is no separate project file that could drift out of sync with the chapters.",
+ "primary": "export",
+ "problem": "Obsidian notes cannot be turned into a distributable ebook, and assembling chapters into one file usually means keeping a separate project that drifts out of sync with the notes.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "62e8c662c1fbba07cb5f39d242c0bf9e27bb9175",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Generate a cover from the book note when the Local Image Generator plugin is installed.",
+   "plugin": "Local Image Generator",
+   "type": "integrates"
+  },
+  {
+   "evidence": "When the Settings Assistant shares a themes folder, that one applies",
+   "plugin": "Settings Assistant",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Local Image Generator",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Settings Assistant",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Exports a note, a book note with embedded chapters, or a folder as an EPUB3 file with metadata, themes and a nested table of contents.",
+ "tags": [
+  "epub",
+  "ebooks",
+  "cli"
+ ],
+ "textHash": "47655f5efe32a041b9b7cbb2d074e0f40ecd0009"
+}

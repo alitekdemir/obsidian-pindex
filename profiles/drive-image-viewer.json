@@ -1,0 +1,83 @@
+{
+ "also": [
+  "images"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Display Google Drive photos in notes from pasted links",
+  "Sign in with read-only Google Drive access via desktop client JSON",
+  "Zoom and inspect individual photos with magnifying glass",
+  "Pair iPhone or iPad via QR code to load photos remotely",
+  "Use Drive photo links as Bases card covers"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Google Drive file browser; it only displays photos pasted as links in notes and cannot edit or upload files.",
+ "extras": "Requests read-only access to every Drive file the account can access, including documents; cannot edit files or change sharing permissions. QR pairing code expires after two minutes — revoke access through Google if captured. Windows and Android untested; keep the downloaded JSON outside the vault; credentials stay in Obsidian's SecretStorage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The author used to host images on GitHub where they were public; private photos were already in Google Drive, so the plugin uses them in notes without syncing a second copy.",
+ "primary": "integrations",
+ "problem": "Obsidian cannot display private Google Drive photos in notes without saving image attachments into the vault.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "479c152d394e1f182583ecbe89460bb4e9ed42e2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin requests read-only access to every Drive file your account can access, including documents.",
+   "plugin": "Google Drive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Follow the Mac setup guide to create a desktop client in Google Cloud and enable the Google Drive API.",
+   "plugin": "Google Cloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "I used to host images on GitHub, where they were public. My private photos were already in Google Drive",
+   "plugin": "GitHub",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Mac",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Cloud desktop client JSON",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Google Drive image viewer that displays private Drive photos in notes from pasted links, keeping photos Restricted in Drive without vault copies.",
+ "tags": [
+  "image-viewer",
+  "read-only",
+  "privacy",
+  "qr-code",
+  "ios",
+  "macos"
+ ],
+ "textHash": "5aaba6ec5da0f8de390ad6b616185f915a1364b6"
+}

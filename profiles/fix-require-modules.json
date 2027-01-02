@@ -1,0 +1,110 @@
+{
+ "also": [
+  "automation"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run JavaScript and TypeScript from code buttons in notes",
+  "Load vault modules, npm packages, JSON, WebAssembly and URLs with require()",
+  "Turn scripts in a scripts folder into commands with hotkeys",
+  "Run startup, scratch and URL-triggered scripts",
+  "Share one helper module with other scripting plugins"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Formerly named Fix Require Modules; the old id fix-require-modules is kept for backward compatibility. Full documentation lives in a separate interactive demo vault, and beta versions are installed via BRAT.",
+ "intent": "alternative",
+ "intentEvidence": "Alternative trust model: full Obsidian access; require(), TypeScript and vault modules",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "code",
+ "problem": "Obsidian has no built-in way to run JavaScript or TypeScript from notes, load vault modules, or turn scripts into commands without writing a plugin.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "a1d900fdca17a18f079b8bfeafaf324cae6e01f7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "require() it from CustomJS, Datacore, Dataview, JS Engine, Modules, QuickAdd or Templater",
+   "plugin": "CustomJS",
+   "type": "integrates"
+  },
+  {
+   "evidence": "require() it from CustomJS, Datacore, Dataview, JS Engine, Modules, QuickAdd or Templater",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "require() it from CustomJS, Datacore, Dataview, JS Engine, Modules, QuickAdd or Templater",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "require() it from CustomJS, Datacore, Dataview, JS Engine, Modules, QuickAdd or Templater",
+   "plugin": "QuickAdd",
+   "type": "integrates"
+  },
+  {
+   "evidence": "require() it from CustomJS, Datacore, Dataview, JS Engine, Modules, QuickAdd or Templater",
+   "plugin": "JS Engine",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Overlaps on module loading; also code buttons, commands, hotkeys and startup scripts",
+   "plugin": "Modules",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps on script entry points; also TypeScript compilation and npm packages",
+   "plugin": "RunJS",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative trust model: full Obsidian access; no sandbox",
+   "plugin": "Safe JS",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative trust model: full Obsidian access; require(), TypeScript and vault modules",
+   "plugin": "Freeform",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative execution scope: whole scripts and modules",
+   "plugin": "Plugin REPL",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative script shape: ordinary modules; notes and commands as entry points",
+   "plugin": "User Plugins",
+   "type": "alternative"
+  },
+  {
+   "evidence": "script entry points, which Cron can run as commands",
+   "plugin": "Cron",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Runs JavaScript and TypeScript from note code buttons, commands, hotkeys and startup scripts, with require() for vault modules and npm packages.",
+ "tags": [
+  "javascript",
+  "code-blocks",
+  "dataview",
+  "templater",
+  "quickadd"
+ ],
+ "textHash": "0c8fc2efd50ba06c72ac279b87f8022eada15e64"
+}

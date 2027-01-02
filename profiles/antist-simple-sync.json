@@ -1,0 +1,63 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes and attachments across devices",
+  "Encrypt file names and contents on the device",
+  "Merge concurrent edits and keep replaced text in history",
+  "Restore deleted notes and earlier versions",
+  "Pair devices by QR code or link"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not related to the plugins named Simple Sync or SimpleSync; it syncs through the user's own Cloudflare account.",
+ "extras": "Free Cloudflare plan was enough in testing; paid plans are not required. Only notes and attachments up to 100 MB each are synced, not the settings folder. Manual server setup needs Node.js and Wrangler. Interface is in English, Japanese or Chinese.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Keeping notes identical on a computer and a phone usually means trusting someone else's server or cleaning up conflict copies after edits.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "2b514ff99662dadf1137217ed7242daff8559af3",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Cloudflare account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Encrypted sync plugin that keeps vault notes the same across devices through the user's own Cloudflare account, merging edits without conflict copies.",
+ "tags": [
+  "cloudflare",
+  "cloudflare-workers",
+  "end-to-end-encryption",
+  "encryption",
+  "conflict-resolution",
+  "qr-code",
+  "version-history"
+ ],
+ "textHash": "4f22a6274cb25d3b01b7452e0e6ff55055e0fa67"
+}

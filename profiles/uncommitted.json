@@ -1,0 +1,56 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "List changed files in a sidebar tree with status letters",
+  "Show Markdown diffs with per-change restore",
+  "Show plain text or byte-size diffs for other files",
+  "Discard changes to return a file to HEAD",
+  "Filter and refresh the changes list"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a commit tool; it only lists and diffs uncommitted changes and never stages, commits, or pushes.",
+ "extras": "Fork of Better MD Diff; the two plugins cannot be enabled together because they register the same view type. Desktop only, and the changes list requires the vault to be the Git repository root.",
+ "intent": "alternative",
+ "intentEvidence": "Uncommitted is a fork of kamacheng/better-md-diff.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "git",
+ "problem": "Obsidian offers no view of which vault files differ from the last Git commit, so reviewing or undoing uncommitted edits means leaving the app for a terminal.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "b91bb0eebd7cd8d4771a714b47958bd8272f755a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Uncommitted is a fork of kamacheng/better-md-diff.",
+   "plugin": "Better MD Diff",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sidebar list of files differing from the last Git commit, with status letters, Markdown and plain diffs, and per-file restore or discard.",
+ "tags": [
+  "diff",
+  "version-history"
+ ],
+ "textHash": "fda07e466b1b69a96c554e9a66ac59d9cea73668"
+}

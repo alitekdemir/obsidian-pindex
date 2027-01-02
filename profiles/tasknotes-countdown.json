@@ -1,0 +1,76 @@
+{
+ "also": [
+  "dates",
+  "bases"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Count down to TaskNotes due dates",
+  "Add up steps and hours left and the pace needed per day",
+  "Show each step's latest start day",
+  "List waiting steps and whom to chase",
+  "Share the next deadline as an image"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a countdown timer; it plans hours, start days and waiting steps across TaskNotes deadlines.",
+ "extras": "Free, offline and read-only: no account, no network requests, never changes a task. Ships an AI-agent skills folder for Claude Code and Codex.",
+ "intent": "improve",
+ "intentEvidence": "TaskNotes adds the hours plan: with TaskNotes 4 or later, make each step a subtask of its deadline",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "TaskNotes shows due dates, but not whether you can still make them: how much work is left, the pace needed, when to start, and whom you are waiting on.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ff9246de33ec57f8850ebb6942f8cd20acc1bf39",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "TaskNotes adds the hours plan: with TaskNotes 4 or later, make each step a subtask of its deadline",
+   "plugin": "TaskNotes",
+   "type": "extends"
+  },
+  {
+   "evidence": "Copy the folder into ~/.claude/skills/ for Claude Code or ~/.codex/skills/ for Codex.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Copy the folder into ~/.claude/skills/ for Claude Code or ~/.codex/skills/ for Codex.",
+   "plugin": "Codex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "TaskNotes 4 or later",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "core Bases plugin",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Countdown planner for TaskNotes deadlines that adds up work left across every deadline, tells you what to do today, and names the first step that will not fit.",
+ "tags": [
+  "tasknotes",
+  "due-dates",
+  "daily-notes",
+  "agent-skills"
+ ],
+ "textHash": "9cb9ab6de47be111b3a2d6755b11f7ab4283a75c"
+}

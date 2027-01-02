@@ -1,0 +1,69 @@
+{
+ "also": [
+  "automation",
+  "dates"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Update created and updated dates on edit",
+  "Record last-opened date optionally",
+  "Count edits per note",
+  "Bulk-fill, rename, and reformat date properties",
+  "Detect real changes with content hashing"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Fully local with no network requests; stores a hash-cache.json sidecar in its plugin folder; ships 21 UI languages; requires Obsidian 1.13.0 or newer.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author built it because manual timestamp maintenance is tedious, Obsidian has no built-in frontmatter date management, and sync or template tools can cause false or incorrect dates.",
+ "primary": "properties",
+ "problem": "Obsidian does not maintain date properties inside notes, so manual timestamp updates are tedious and sync or template tools can cause false or incorrect dates.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "21349429ac618c5e3e49443be5403aa9dcbb29a3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "making it queryable via Dataview for spaced repetition, review workflows",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "sort or filter in Bases/Dataview to find your most-edited notes",
+   "plugin": "Bases",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Add dates to Excalidraw drawings too; turn off to leave drawings alone",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Rule-based plugin that automatically writes created, updated, and optionally viewed dates into YAML frontmatter, with bulk tools and change detection.",
+ "tags": [
+  "timestamps",
+  "date-format",
+  "yaml",
+  "timezones",
+  "dataview",
+  "obsidian-sync",
+  "templater",
+  "excalidraw"
+ ],
+ "textHash": "c797f9e24d6db1995df49dccd9b103c683d11236"
+}

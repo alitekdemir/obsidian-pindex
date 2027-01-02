@@ -1,0 +1,80 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "sync vault files with Google Drive",
+  "preview diffs before pushing or pulling",
+  "resolve local and remote file conflicts",
+  "restore or delete conflict backups",
+  "exclude files and folders with glob patterns"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.11.4 or later; AI merge is optional and may incur LLM usage charges.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no native bidirectional sync with Google Drive via kiokuflow that lets users preview diffs and resolve conflicts before committing changes.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "cbde4402e6e5468dc5679bb322922cbd920deefb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the web app this plugin syncs with",
+   "plugin": "kiokuflow",
+   "type": "integrates"
+  },
+  {
+   "evidence": "shared sync library used by this plugin, kiokuflow and the kiokuflow Desktop plugin",
+   "plugin": "kiokuflow-sync-core",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "kiokuflow",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google Drive",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Migration Tool token",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Hub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Bidirectional sync tool that pushes and pulls Obsidian vault files to Google Drive via kiokuflow with diff preview and conflict resolution.",
+ "tags": [
+  "google-drive",
+  "gemini",
+  "conflict-resolution",
+  "diff",
+  "encryption",
+  "oauth"
+ ],
+ "textHash": "3d73d906ff99a4a763f64e9b47d66c97ccda2599"
+}

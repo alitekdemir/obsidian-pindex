@@ -1,0 +1,112 @@
+{
+ "also": [
+  "writing",
+  "research"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Compile manuscript outlines and chapters into submission-ready .docx, .tex, .qmd, .typ, .bib, and .md",
+  "Import advisor-returned .docx margin comments back into Markdown drafts",
+  "Run pre-drafting epistemic meters on author/lab diversity, stance, recency, and retraction safety",
+  "Gate quotes through Layer 4 provenance before export",
+  "Build R&R rebuttal packets from reviewer comments and decision letters"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Public Beta: back up your vault and Zotero library first; offline test scope and Public Beta limitations are documented in TESTING.md; part of the Aporia Atelier suite with companion plugins installed via BRAT.",
+ "intent": "alternative",
+ "intentEvidence": "No Pandoc, no --citeproc, no Node built-ins, no external network calls",
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Drafting submission-ready manuscripts from Obsidian literature notes normally requires external CLI tools like Pandoc plus manual quote verification, with no pre-submission warning about over-reliance on single research groups or unverified quotes.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "5c450a2bd5c2256b759e6d9e4d13f32a636c71cd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "No Pandoc, no --citeproc, no Node built-ins, no external network calls",
+   "plugin": "Pandoc",
+   "type": "alternative"
+  },
+  {
+   "evidence": "ADDIN ZOTERO_ITEM CSL_CITATION Word field codes for seamless Zotero live-citation round-trips",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "gracefully connects to taxonomy-notetaker (Layer 1 palette), taxonomy-constellation (Layer 3 bridges), and citation-provenance (Layer 4 gate) when installed",
+   "plugin": "taxonomy-notetaker",
+   "type": "integrates"
+  },
+  {
+   "evidence": "gracefully connects to taxonomy-notetaker (Layer 1 palette), taxonomy-constellation (Layer 3 bridges), and citation-provenance (Layer 4 gate) when installed",
+   "plugin": "taxonomy-constellation",
+   "type": "integrates"
+  },
+  {
+   "evidence": "invokes window.__researcherSuiteRegistry.getPlugin(\"citation-provenance\").auditActiveDraft(...)",
+   "plugin": "citation-provenance",
+   "type": "integrates"
+  },
+  {
+   "evidence": "pass through Qualitative Studio's local IRB Shield (window.__researcherSuiteRegistry.scrubIrbText) prior to compilation whenever armed",
+   "plugin": "Qualitative Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "citation-provenance",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "taxonomy-notetaker",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "taxonomy-constellation",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Qualitative Studio",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Zero-CLI manuscript compiler that turns literature notes into submission-ready .docx, .tex, .qmd, and .typ with epistemic meters and provenance gating.",
+ "tags": [
+  "zotero",
+  "docx",
+  "manuscript",
+  "citations",
+  "bibtex",
+  "provenance",
+  "academic-writing",
+  "literature-notes"
+ ],
+ "textHash": "5a9639263c7515b3313dcff5dbbbacb9dd91b246"
+}

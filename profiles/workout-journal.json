@@ -1,0 +1,82 @@
+{
+ "also": [
+  "csv",
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Track workouts in an active session view with rest timer, stopwatch and circuit mode",
+  "Manage exercises, routines and plans through editors and an app-like dashboard",
+  "Import workout history from Strong",
+  "Log every completed set to a flat performance CSV",
+  "Create exercises on the spot during a session"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Exercise pictures load from a CDN when viewed; set Exercise images to No image to keep the plugin fully offline. Plugin and exercise catalog are free and MIT-licensed.",
+ "intent": "alternative",
+ "intentEvidence": "Originally forked from obsidian-workout-tracker.",
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "Fitness apps lock workout data in proprietary databases, and the first setup — building an exercise library and migrating routines and history — is a big hurdle.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "fd0d9ff7213e2f5d2fff09ed2157cda382903dd7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Originally forked from obsidian-workout-tracker.",
+   "plugin": "obsidian-workout-tracker",
+   "type": "fork"
+  },
+  {
+   "evidence": "export your history from there and get it into your vault with the \"Import from Strong\" feature",
+   "plugin": "Strong",
+   "type": "integrates"
+  },
+  {
+   "evidence": "I know many people use Hevy now, hope I can add this soon.",
+   "plugin": "Hevy",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Dataview can query them",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Strong",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Fitness tracker with an app-like UI: active sessions, dashboard, exercise catalog — all stored as plain-text markdown notes in your vault.",
+ "tags": [
+  "fitness",
+  "timer",
+  "plain-text",
+  "yaml",
+  "dataview"
+ ],
+ "textHash": "225b5bb2117942c5c6e16967004ccea9d6de8409"
+}

@@ -1,0 +1,70 @@
+{
+ "also": [
+  "calendar",
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Log journal entries, goals and to-dos on a 24-hour day timeline",
+  "Time focus sessions by type with breaks and adjustable Pomodoro lengths",
+  "Show 7, 30 or 90-day dashboard with totals, streaks and top sessions",
+  "Lock and encrypt the journal with a PIN",
+  "Display read-only iCloud Calendar events on the timeline"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "A forgotten PIN cannot be recovered and neither can the journal it protects; goals, to-dos and sessions are stored unencrypted in the HARU folder. No built-in sync: it relies on the vault's sync service copying .json files. Feedback is sent to the developer's Cloudflare server and forwarded via Telegram. iCloud Calendar needs Obsidian 1.11.4 or later and stores the password in Obsidian's secret storage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Obsidian has no single place to keep a day's journal entry, goals, to-dos and timed focus sessions together, with the journal kept private.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "b61610c5932782269b6a5f40fd4bdc1bac6ea29b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "iCloud Calendar (optional): your events on the timeline of each day, read only.",
+   "plugin": "iCloud Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "iCloud Calendar",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Apple account with an app-specific password",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "PIN-locked daily journal with goals, to-dos, focus timer sessions and a 24-hour day timeline, stored as JSON files in the vault.",
+ "tags": [
+  "journaling",
+  "time-tracking",
+  "pomodoro",
+  "timer",
+  "encryption",
+  "icloud",
+  "privacy"
+ ],
+ "textHash": "24bd17b2316cc232125f7f1d158bb3e7f0a6775d"
+}

@@ -1,0 +1,87 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run embedded PTY terminals in Obsidian panes on macOS, Linux, and Windows",
+  "Send the active note's path, selection, or full content to the terminal",
+  "Capture terminal output into notes as vault-terminal codeblocks with ANSI colors preserved",
+  "Make agent-printed [[wikilinks]] and file paths clickable to open in Obsidian or the OS",
+  "Customize fonts, 37 color profiles, per-tab themes, and pop-out windows"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Not yet listed on the Obsidian Community Plugin marketplace; install manually from GitHub releases. README also available in Korean.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The author built it as a daily driver inside their own vault, without switching back and forth between Obsidian and an external terminal window.",
+ "primary": "integrations",
+ "problem": "Obsidian has no terminal, so using AI coding agents alongside your notes means constantly switching between Obsidian and an external terminal window.",
+ "profiledAt": "2026-12-19",
+ "provider": "PrimeIntellect",
+ "readmeHash": "a6b271f81b70b25e3760e0eca9551f316f94876c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Pair with AI Coding Agents (Claude Code, Codex, Gemini CLI, etc.)",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Tools like Claude Code, Codex, Gemini CLI, and Antigravity CLI change every week.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Tools like Claude Code, Codex, Gemini CLI, and Antigravity CLI change every week.",
+   "plugin": "Gemini CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Recorded with the Antigravity CLI (agy) running inside Vault Terminal.",
+   "plugin": "Antigravity CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python 3",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "pywinpty (Windows only)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "AI CLI such as Claude Code, Codex, Gemini CLI, or Antigravity CLI",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Embedded terminal for running AI CLIs in your vault: send note context to the shell, capture output as codeblocks, click agent-printed [[wikilinks]].",
+ "tags": [
+  "ai-agents",
+  "claude-code",
+  "codex",
+  "gemini",
+  "antigravity",
+  "wikilinks"
+ ],
+ "textHash": "a910114dbda50438a66dec538763d6646c61f403"
+}

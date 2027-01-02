@@ -1,0 +1,77 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files between desktop and mobile devices through Cloudflare R2",
+  "Encrypt all synced content with AES-256-GCM before upload",
+  "Pair additional devices using a pairing code",
+  "Review changes, conflicts and deletions before confirming sync",
+  "Restore files from encrypted revision history"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Warns that pairing codes contain R2 credentials and the passphrase or recovery key; keep the plugin folder and .isomite-backups/ private; upgrading from 0.6.2 requires re-entering credentials, verifying encryption and confirming a credential backup; do not run a second sync service on the same vault.",
+ "intent": "alternative",
+ "intentEvidence": "This is an independent community plugin, not the official Obsidian Sync service.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Syncing a vault between devices normally means the paid Obsidian Sync service or running your own server, with no way to sync through storage you already control.",
+ "profiledAt": "2026-12-29",
+ "provider": "PrimeIntellect",
+ "readmeHash": "5089a2868694a9f955eb2f38327c007d22b6b927",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is an independent community plugin, not the official Obsidian Sync service.",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Isomite syncs an Obsidian vault between desktop and mobile devices through a private Cloudflare R2 bucket you control.",
+   "plugin": "Cloudflare R2",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Cloudflare R2 bucket",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "R2 API token with Object Read & Write permission",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Cloudflare account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Encrypted two-way vault sync between desktop and mobile through a private Cloudflare R2 bucket you control.",
+ "tags": [
+  "cloudflare",
+  "end-to-end-encryption",
+  "two-way-sync",
+  "s3",
+  "conflict-resolution",
+  "version-history"
+ ],
+ "textHash": "8b5b398fde01c7721b5df55a5cdadd21fe01de8c"
+}

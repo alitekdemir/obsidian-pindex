@@ -1,0 +1,64 @@
+{
+ "also": [
+  "integrations",
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render live SVG previews of draw.io diagrams in code blocks and embeds",
+  "Edit diagrams in an inline tab editor or a modal",
+  "Create new .drawio, .drawio.svg and .drawio.png diagram files",
+  "Convert between diagram code blocks and diagram files",
+  "Migrate diagrams saved by the old Diagrams plugin"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Store installs omit the ~145 MB offline editor webapp, which must be downloaded in-app or installed from a release zip; editing is desktop-only, while phones and tablets get previews only.",
+ "intent": "alternative",
+ "intentEvidence": "Migrate from the old Diagrams plugin — scan the vault for ordinary .svg files with embedded drawio data",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "drawing",
+ "problem": "Obsidian has no built-in way to render or edit draw.io diagrams, so diagrams sit outside notes or as opaque image files.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "b3042b18ac0986cad21231c55223f189ec401901",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Migrate from the old Diagrams plugin — scan the vault for ordinary .svg files with embedded drawio data",
+   "plugin": "Diagrams",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "draw.io offline editor bundle (one-time ~53 MB download) or online diagrams.net editor",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Embeds, previews and edits draw.io diagrams in notes through code blocks, .drawio files and embeds, with offline SVG previews and readable XML storage.",
+ "tags": [
+  "drawio",
+  "diagrams",
+  "svg",
+  "png",
+  "offline",
+  "migration",
+  "xml"
+ ],
+ "textHash": "bed553123e4f1a4c02d48a38d17e59013f472d38"
+}

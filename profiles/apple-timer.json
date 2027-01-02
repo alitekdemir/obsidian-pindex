@@ -1,0 +1,76 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Run Pomodoro focus sessions with pause, resume, abandon, and break handling",
+  "Log completed sessions as dataview-friendly Markdown records with rotation",
+  "Anchor focus sessions to tasks via block references and child lines",
+  "Render focus history as heatmap, orchard, and interruption stats blocks",
+  "Play synthesized sound alerts with volume, repeat, and notification options"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Despite the name, it is not affiliated with Apple Inc. — it is a Pomodoro timer named by swapping the tomato for an apple as fruit word-play.",
+ "extras": "Presence is opt-in and needs a self-hosted relay; rooms are end-to-end encrypted but opt-ins are client-enforced, so use only with trusted people.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian has no built-in Pomodoro timer, so focus sessions go untracked or require external apps and manual logging.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "1aea363abb4628e6cd90e5561fd6c9d5231ae0ab",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Every value is a dataview inline field",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Templater:",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "self-hosted relay",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Pomodoro timer with ring-progress sidebar panel, sound alerts, Markdown session logs, task anchors, and focus stats.",
+ "tags": [
+  "timer",
+  "dataview",
+  "heatmap",
+  "block-references",
+  "offline"
+ ],
+ "textHash": "7ea69c75f748e6c67d035110ca92a72b9f8e0787"
+}

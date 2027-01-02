@@ -1,0 +1,58 @@
+{
+ "also": [
+  "visualization",
+  "navigation"
+ ],
+ "audience": [
+  "students",
+  "self-learners"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Draws sections, connecting lines and progress bars from a checklist of linked notes",
+  "Opens the next lesson with a Continue button",
+  "Tracks each lesson as to do, read or done",
+  "Opens a lesson's PDF at the page last read",
+  "Orders and filters lessons by priority"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Uses the properties status and read in lesson notes, so existing values of those properties are replaced; the last PDF page is remembered per computer until a lesson is marked Read; can be installed by an AI agent following AGENTS.md; tested only on Linux.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Progress through a multi-step course or book spread across separate notes is hard to see, and finding the next lesson and its PDF page takes manual work.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "22bc22979b629923d7e919f8be720b5279ecc09f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It reads the same pdf and pdf_page properties, so once a book is connected for one plugin, it works in both.",
+   "plugin": "Highlight to Note",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Renders a checklist of linked notes as a roadmap with sections, progress bars, a Continue button, and PDF page tracking.",
+ "tags": [
+  "checkboxes",
+  "progress-bar",
+  "wikilinks",
+  "reading-tracker"
+ ],
+ "textHash": "f2d5fe8da40b9cb1bb9f0d5458e0d75455dade16"
+}

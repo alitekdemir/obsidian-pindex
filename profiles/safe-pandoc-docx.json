@@ -1,0 +1,60 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "export notes to DOCX",
+  "resolve embedded image paths",
+  "validate export paths",
+  "apply Word reference templates",
+  "prevent silent file overwrites"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; requires a separately installed Pandoc executable.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Pandoc cannot resolve Obsidian image embeds to real vault paths, so exported DOCX files can contain broken or missing images.",
+ "profiledAt": "2026-12-07",
+ "provider": "Nvidia",
+ "readmeHash": "a52f7b93b039148923f12baa957105f7248f4fdc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "reuse the custom CSS file configured in the Pandoc plugin, if it is installed.",
+   "plugin": "Pandoc plugin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Pandoc",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Pandoc plugin",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "DOCX exporter that converts the current note to Word using Pandoc while resolving embedded images to real vault file paths.",
+ "tags": [
+  "docx",
+  "local-first",
+  "embeds"
+ ],
+ "textHash": "c7b0146f4447f9b21a367826a26852773b31ad22"
+}

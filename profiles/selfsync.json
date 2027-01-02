@@ -1,0 +1,61 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files across devices through a self-hosted server",
+  "Merge concurrent edits automatically and keep conflict copies",
+  "Recover deleted files from server trash and restore file history",
+  "Encrypt contents and file names end-to-end (optional)",
+  "Connect and revoke devices via link, QR code, code or token"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": "Not the Selfsync Cloud hosted service; this plugin requires your own server and never contacts the cloud.",
+ "extras": "Selfsync Cloud (hosted, freemium) is a separate plugin; this one needs your own server and has no accounts. Obsidian's review flags the plugin's direct file-system access on desktop (atomic writes with fsync); the sync core is Rust compiled to WebAssembly inside main.js. Design documents and SECURITY.md are in Russian.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Keeping a vault in sync across devices without silently losing edits when edits overlap, conflict with deletes, or files are deleted.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "8a2fd16c9fd33169bbe1b10b34f7403bdb31d755",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Selfsync Cloud is the same sync engine as a hosted service with a free plan",
+   "plugin": "Selfsync Cloud",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "selfsync server",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Self-hosted sync for an Obsidian vault: automatic merges, conflict copies, deleted-file recovery, file history, optional end-to-end encryption.",
+ "tags": [
+  "self-hosted",
+  "end-to-end-encryption",
+  "conflict-resolution",
+  "version-history",
+  "trash",
+  "device-pairing",
+  "qr-code"
+ ],
+ "textHash": "d8464d1418ae283b1c772c82c3c43cd7aa12f900"
+}

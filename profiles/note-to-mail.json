@@ -1,0 +1,87 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Send notes via SMTP",
+  "Open dedicated draft note",
+  "Convert wiki links for email",
+  "View local sent history"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only because it uses Node's net and tls modules; the SMTP app password is stored in plaintext in data.json if saved in settings.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to send a note to an email address without leaving the vault.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "26e1a98a5d8f300b8e5ed2914a68561ea778481f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "works with Gmail, Outlook, QQ, 163, iCloud, Fastmail, self-hosted SMTP",
+   "plugin": "Gmail",
+   "type": "integrates"
+  },
+  {
+   "evidence": "works with Gmail, Outlook, QQ, 163, iCloud, Fastmail, self-hosted SMTP",
+   "plugin": "Outlook",
+   "type": "integrates"
+  },
+  {
+   "evidence": "works with Gmail, Outlook, QQ, 163, iCloud, Fastmail, self-hosted SMTP",
+   "plugin": "QQ",
+   "type": "integrates"
+  },
+  {
+   "evidence": "works with Gmail, Outlook, QQ, 163, iCloud, Fastmail, self-hosted SMTP",
+   "plugin": "163",
+   "type": "integrates"
+  },
+  {
+   "evidence": "works with Gmail, Outlook, QQ, 163, iCloud, Fastmail, self-hosted SMTP",
+   "plugin": "iCloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "works with Gmail, Outlook, QQ, 163, iCloud, Fastmail, self-hosted SMTP",
+   "plugin": "Fastmail",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "SMTP mail account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "SMTP app-specific password",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Desktop plugin that sends any Obsidian note as email via the user's own SMTP account, with wiki-link conversion and local sent history.",
+ "tags": [
+  "email",
+  "local-first",
+  "wikilinks",
+  "obsidian-uri"
+ ],
+ "textHash": "be92fbd81076deb1c2698ae443c9db865b0947dd"
+}

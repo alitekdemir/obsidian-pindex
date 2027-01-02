@@ -1,0 +1,79 @@
+{
+ "also": [
+  "code",
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run local shells in tabs, splits, and new windows",
+  "Launch reusable workflows of terminal, Obsidian, and link actions",
+  "Send editor selection, note, or path into the terminal",
+  "Open file references from terminal output in the vault",
+  "Pass active note context to AI coding CLIs"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only because it uses a native PTY backend; downloads the matching PTY server binary from GitHub Releases, with offline mode and no telemetry. Optional AI launcher update checks are off by default.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built for people who already live in Obsidian and do real work in a terminal, keeping the terminal aligned with the vault and editor context.",
+ "primary": "utilities",
+ "problem": "Running shell commands and AI coding CLIs means leaving Obsidian, so the active note, selection, and vault path are not available to the terminal.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "1baa43d22bfd570a8c522f216f45384d39a7087b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claude Code and OpenCode use Termy's IDE bridge",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code and OpenCode use Termy's IDE bridge",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Codex uses a vault-local Skill at .agents/skills/termy-obsidian-context/SKILL.md",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Local shell (cmd, PowerShell, bash, zsh, or custom path)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "AI CLIs such as Claude Code, Codex CLI, OpenCode, Gemini CLI",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Terminal emulator inside Obsidian with split panes, reusable workflows, and AI CLI context handoff from the active note.",
+ "tags": [
+  "cli",
+  "terminal",
+  "claude-code",
+  "codex",
+  "opencode",
+  "split-view",
+  "ai-agents"
+ ],
+ "textHash": "a2fd36e9a10ad2d5cb9ed9b8d6079c92dec09dba"
+}

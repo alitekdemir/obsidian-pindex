@@ -1,0 +1,72 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault with Nutstore over WebDAV",
+  "Choose two-way, one-way, or mirror sync policies",
+  "Resolve conflicts with merge or priority rules",
+  "Filter paths and skip large files",
+  "Run an AI assistant with tools, Skills, MCP, and memory"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Bundles an AI Agent ChatBox with tools, Skills, MCP, memory, and subagents. Warns to back up the vault before first sync and that mirror policies can delete files.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to sync a vault with Nutstore, and users need control over sync direction, conflicts, and large vaults.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "2c01497a493ad5ae8309ebfa9165c740d6b1a6ef",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Nutstore Sync is an Obsidian plugin for syncing a vault with Nutstore on desktop and mobile.",
+   "plugin": "Nutstore",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Nutstore",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Nutstore AI authorization",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Syncs an Obsidian vault with Nutstore over WebDAV using five sync policies, conflict handling, filters, and an optional AI assistant.",
+ "tags": [
+  "webdav",
+  "ai-chat",
+  "mcp",
+  "ai-agents",
+  "agent-skills",
+  "conflict-resolution"
+ ],
+ "textHash": "cde0b66f957963bfc13d29496cc94d8e8fd4903f"
+}

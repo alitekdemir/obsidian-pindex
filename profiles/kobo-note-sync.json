@@ -1,0 +1,74 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import highlights and annotations from the Kobo Desktop App's SQLite database",
+  "Import from a custom Kobo SQLite file copied from the e-reader",
+  "Sync duplicate-free, tracking highlights by Kobo bookmark ID",
+  "Render book notes and highlights from customizable Eta.js templates",
+  "Auto-detect the Kobo reader database path on macOS and Windows"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a two-way sync with the Kobo device; it only imports highlights and annotations into Obsidian notes, and highlights deleted on Kobo stay in the note.",
+ "extras": "Warns to keep the hidden %% kobo-note-sync %% markers in notes; reading data never leaves the device and no external server is contacted.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Highlights and annotations made on a Kobo e-reader stay locked in Kobo's SQLite database with no built-in way to bring them into Obsidian notes.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ca0d8f3e0b517a110ef6e2bb17d2921a6d54f0e1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "For Desktop App sync: Kobo Desktop App installed and signed in with your Kobo account",
+   "plugin": "Kobo Desktop App",
+   "type": "integrates"
+  },
+  {
+   "evidence": "imports highlights and annotations from your Kobo e-reader into Obsidian notes",
+   "plugin": "Kobo e-reader",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Kobo Desktop App",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Kobo account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Kobo e-reader",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Imports highlights and annotations from a Kobo e-reader into Markdown notes in your vault.",
+ "tags": [
+  "highlights",
+  "annotations",
+  "sqlite",
+  "ebooks",
+  "duplicate-detection"
+ ],
+ "textHash": "530293f3d87236fd7705a9d1c806ed4161408921"
+}

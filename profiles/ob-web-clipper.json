@@ -1,0 +1,73 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Clip URLs to Markdown notes",
+  "Download images into the vault",
+  "Queue batch clipping",
+  "Apply site-specific extraction rules",
+  "Generate optional AI summaries"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Manual installation by copying main.js and manifest.json into the plugin folder; nothing is fetched until a clip is started.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Web articles and forum posts cannot be saved directly into the vault as clean Markdown with source metadata and local images.",
+ "profiledAt": "2026-12-08",
+ "provider": "Google",
+ "readmeHash": "98a9bcda6453b753a7acda644609214a9df061dc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "ob-office-hub：面板顶部粘贴网址即可剪藏",
+   "plugin": "ob-office-hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ob-fixed-templates：剪藏模板与 frontmatter",
+   "plugin": "ob-fixed-templates",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ob-code-assist：代码块工具",
+   "plugin": "ob-code-assist",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Jina",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Web clipper that fetches articles, blogs and forum pages, converts them to Markdown, and saves them to the vault with frontmatter.",
+ "tags": [
+  "web-clipper",
+  "html-to-markdown",
+  "batch-processing",
+  "summarization",
+  "ollama",
+  "chinese"
+ ],
+ "textHash": "c39414497a6ef99a0481cf72c7e12880e50c621f"
+}

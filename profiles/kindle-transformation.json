@@ -1,0 +1,122 @@
+{
+ "also": [
+  "integrations",
+  "ocr"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import highlights from Kindle, WeRead, KOReader, Kobo, Readest, Thorium, Boox, and Moon+ Reader",
+  "Align external Word, Markdown, or handwritten OCR notes onto highlights via drag-and-drop or smart match",
+  "OCR handwritten notes and screenshots with offline macOS Vision or cloud vision LLM",
+  "Render notes as native foldable Callouts with smart indentation and editable summaries",
+  "Manage books in Grid or Kanban bookshelf views with gradient covers and backup cleanup"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Callouts"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Despite the kindle-transformation plugin ID, it is not Kindle-only; it imports highlights from many e-readers and manages a visual bookshelf.",
+ "extras": "Renamed from Kindle Transformation v1.x with the plugin ID kindle-transformation unchanged; interactive live demo, Evolution Infobook, and a full Chinese tutorial live outside the README; offline OCR is macOS-only and free, cloud OCR needs an API key; incremental imports never overwrite ## Book Review sections and _kt-backups snapshots can be batch-cleaned.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Reading highlights and handwritten notes stay scattered across Kindle, WeRead, KOReader, and other e-readers, with no way to import them into Obsidian, align external notes to highlights, or manage a reading library.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "0c9979666d3280dcf5fe68ffd4442a8c3a29bae8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Export Notebook via Kindle App email, or copy documents/My Clippings.txt over USB",
+   "plugin": "Kindle",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Export notes inside WeRead and paste directly into the Studio import dialog",
+   "plugin": "WeRead",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Export highlights via KOReader's built-in export plugin",
+   "plugin": "KOReader",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Export annotations and drop directly onto the Studio canvas",
+   "plugin": "Kobo",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Export annotations and drop directly onto the Studio canvas",
+   "plugin": "Readest",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Export annotations and drop directly onto the Studio canvas",
+   "plugin": "Thorium Reader",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Export reading notes from the reader and drop into Studio",
+   "plugin": "Onyx Boox",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Export reading notes from the reader and drop into Studio",
+   "plugin": "Moon+ Reader",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supports any OpenAI-compatible Vision API (OpenAI, Gemini, DeepSeek, SiliconFlow, etc.)",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supports any OpenAI-compatible Vision API (OpenAI, Gemini, DeepSeek, SiliconFlow, etc.)",
+   "plugin": "Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supports any OpenAI-compatible Vision API (OpenAI, Gemini, DeepSeek, SiliconFlow, etc.)",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supports any OpenAI-compatible Vision API (OpenAI, Gemini, DeepSeek, SiliconFlow, etc.)",
+   "plugin": "SiliconFlow",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible vision API key (OpenAI, Gemini, DeepSeek, SiliconFlow)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "e-reader apps (Kindle, WeRead, KOReader, Kobo, Readest, Thorium, Boox, Moon+ Reader)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Reading notes studio importing highlights from multiple e-readers, aligning external notes via drag-and-drop, and organizing books in a visual bookshelf.",
+ "tags": [
+  "kindle",
+  "kobo",
+  "handwriting",
+  "highlights",
+  "callouts"
+ ],
+ "textHash": "3950750f974a71af2f8bc81f4f6f6f9e0ff0d2cf"
+}

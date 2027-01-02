@@ -1,0 +1,77 @@
+{
+ "also": [
+  "collaboration"
+ ],
+ "audience": [
+  "game-plugin-developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Browse a game catalog and library",
+  "Create a player profile with friends and notifications",
+  "Track achievements, badges and leaderboards",
+  "Sync finished runs from opt-in game plugins",
+  "Self-host the backend on Supabase"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires an online ObsiGama account; browsing the catalog works signed out. Session token is stored as plain JSON in the plugin's data.json. Friend list capped at 50. Safari/iOS cannot encode WebP avatars. Self-hosting a Supabase backend is optional; manual installation is documented for release candidates.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian game plugins keep progress locally, with no shared account, catalog, friends or leaderboards across games.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "92adcd99b2ed811fd76e567a4d64a695215a26ed",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connecting HELLVAULT and Mini Old Games: install HELLVAULT 1.3.0",
+   "plugin": "HELLVAULT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connecting HELLVAULT and Mini Old Games: install HELLVAULT 1.3.0",
+   "plugin": "Mini Old Games",
+   "type": "integrates"
+  },
+  {
+   "evidence": "only to the official ObsiGama server, a Supabase project",
+   "plugin": "Supabase",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "ObsiGama account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Supabase project (for self-hosted server)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Online game hub that adds an account, game catalog, library, friends, achievements, badges and leaderboards, and syncs results from opt-in game plugins.",
+ "tags": [
+  "gamification",
+  "supabase",
+  "notifications",
+  "webp",
+  "offline",
+  "privacy"
+ ],
+ "textHash": "7cbea1780d2b8d3360a6f1828a66b5c013937914"
+}

@@ -1,0 +1,73 @@
+{
+ "also": [
+  "properties"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search IGDB and assign the chosen game to the active note's igdb_id",
+  "Sync the active note with IGDB data",
+  "Sync all notes that have an igdb_id",
+  "Insert IGDB data between %% igdb %% markers in the note body",
+  "Overwrite synced properties and turn values matching note names or aliases into links"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Network endpoints contacted: id.twitch.tv (sign-in), api.igdb.com (game data), images.igdb.com (covers), www.nintendo.com (Nintendo ID).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Game notes lack structured game data, and filling them by hand is slow and inconsistent.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ce4811e055843c5e906eaa69cff45cea490bb82f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Obsidian plugin that fills game notes with data from IGDB.",
+   "plugin": "IGDB",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Requires a Twitch account.",
+   "plugin": "Twitch",
+   "type": "integrates"
+  },
+  {
+   "evidence": "www.nintendo.com: nintendo ID",
+   "plugin": "www.nintendo.com",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Twitch",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Twitch client ID and secret",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Game note filler that syncs IGDB fields into note properties and note bodies.",
+ "tags": [
+  "api-key",
+  "cover-art"
+ ],
+ "textHash": "351670595eba5c53dd50f3bc7f12884d691447ea"
+}

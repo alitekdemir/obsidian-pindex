@@ -1,0 +1,108 @@
+{
+ "also": [
+  "integrations",
+  "video"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert music or video players from @trigger phrases",
+  "Search and pin top results for supported services",
+  "Show link cards with page previews for keyless services",
+  "Customize trigger names, sizes, and start times",
+  "Share saved results across synced devices"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a text-to-music generator; it embeds players or links for existing songs from music services.",
+ "extras": "Requires Obsidian 1.13.0 or later; no API key, account, or server; players need network; Apple Music may play 30-second previews without sign-in; Bilibili embeds may show an error.",
+ "intent": "alternative",
+ "intentEvidence": "Formerly Text to Media (until 0.1.1).",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "music",
+ "problem": "Obsidian notes have no built-in way to play songs or videos from external music services without API keys or accounts.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "14c9052c4caa01be62346e6e9be559f071099b05",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "write @music and a song title, and Apple Music's player appears",
+   "plugin": "Apple Music",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Other triggers use Spotify (@spotify)",
+   "plugin": "Spotify",
+   "type": "integrates"
+  },
+  {
+   "evidence": "YouTube Music (@youtube)",
+   "plugin": "YouTube Music",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Amazon Music (@amusic)",
+   "plugin": "Amazon Music",
+   "type": "integrates"
+  },
+  {
+   "evidence": "NetEase Cloud Music (@nemusic)",
+   "plugin": "NetEase Cloud Music",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Deezer (@deezer)",
+   "plugin": "Deezer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "niconico (@niconico)",
+   "plugin": "niconico",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Rutube (@rutube)",
+   "plugin": "Rutube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Bilibili (@bilibili)",
+   "plugin": "Bilibili",
+   "type": "integrates"
+  },
+  {
+   "evidence": "YouTube or YouTube Music URL",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "install Text to Music, enable it, then remove Text to Media",
+   "plugin": "Text to Media",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Music and video player plugin that turns @trigger plus a title into an embedded player or link card from supported services.",
+ "tags": [
+  "spotify",
+  "youtube",
+  "bilibili",
+  "embeds",
+  "playlists",
+  "link-previews",
+  "offline"
+ ],
+ "textHash": "da1ae8c32945de08a56ce6204abd5e07e43f2b0b"
+}

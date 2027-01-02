@@ -1,0 +1,51 @@
+{
+ "also": [
+  "properties",
+  "bases"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run shell commands when a property changes",
+  "Match rules by property name and from/to values",
+  "Pass note path, values and vault path as environment variables",
+  "Require per-device approval of rules",
+  "Keep a run history with command output"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a properties editor or CSS hook system; it runs shell commands when a property value changes.",
+ "extras": "Requires Obsidian 1.14+ on desktop; Linux and Windows are untested. Rules must be approved on each device, approvals and shell setting are stored outside the vault, and history is stored unencrypted on the device. Commands run with full user permissions, and scripts inside a shared vault are not covered by approval.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "automation",
+ "problem": "Obsidian has no built-in way to trigger external scripts when a property value changes, such as a card moving to another Kanban column.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "2997c8fae06b8672fa0e730dc210dfe80d141ed7",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Desktop plugin that runs shell commands when a note's property changes, including when a Bases Kanban card moves between columns.",
+ "tags": [
+  "kanban",
+  "macros",
+  "cli",
+  "terminal"
+ ],
+ "textHash": "b20bb8203f42a50bb3bb953ce8cb5cbc94cc6ace"
+}

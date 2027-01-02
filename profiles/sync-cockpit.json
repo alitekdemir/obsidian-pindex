@@ -1,0 +1,63 @@
+{
+ "also": [
+  "files",
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Detect oversized files and cross-OS filename hazards",
+  "Convert heavy images to WebP and update note links",
+  "Track per-device heartbeats in a fleet radar",
+  "Snapshot, diff and restore vault configuration files",
+  "Scan for conflict copies and orphan attachments"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a sync engine; it monitors and diagnoses sync health, storage limits and settings safety for vaults synced by other tools.",
+ "extras": "Freemium: free tier covers diagnostics, single fixes and up to 2 devices; Pro adds unlimited devices, batch fixes, auto-compression and automatic snapshots. Zero telemetry; Pro key validated via Polar.sh with 7-day revalidation. English and French UI; installable via BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Silent sync failures happen all the time, so the plugin stays quiet when everything is nominal and lights up only when something needs attention.",
+ "primary": "syncing",
+ "problem": "Silent sync failures such as illegal filenames, oversized files, stale devices and overwritten settings go unnoticed until data is lost.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "36cbc0e881015832bc9b556089cfb382bdfd56fd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Includes a 1-click copyable heartbeat snippet for obsidian-headless servers.",
+   "plugin": "obsidian-headless",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Sync Cockpit Pro license (Polar.sh)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Aviation-style dashboard that checks sync hazards, storage budget, device heartbeats and config snapshots for multi-device vaults.",
+ "tags": [
+  "obsidian-sync",
+  "webp",
+  "image-compression",
+  "device-pairing",
+  "conflict-resolution",
+  "freemium"
+ ],
+ "textHash": "855284f633a19d10ccb4372fbe5f9d0271fe8773"
+}

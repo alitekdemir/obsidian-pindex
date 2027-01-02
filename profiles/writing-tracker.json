@@ -1,0 +1,81 @@
+{
+ "also": [
+  "research",
+  "latex"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Map sentence links and their reasons",
+  "Check claims against supporting sentences",
+  "Show document map by paragraph",
+  "List lines to re-check after changes",
+  "Track sentence links in LaTeX papers"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Outline",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a word-count tracker; it tracks sentence links, claim support, and what to re-check after changes.",
+ "extras": "Desktop only; no network access, telemetry, or account; records stored in <vault>/.wt/ and paper records in the paper repository.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Long documents lose track of how sentences connect, whether early claims are paid off later, and what needs re-checking after a change.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "ce77b049c024c3731a62cc0f2ce0b01e21ac3fd0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It pairs well with the Saint Red Paper theme, but works with any theme.",
+   "plugin": "Saint Red Paper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With the theme's companion plugin SRP Citations, reading-view marks keep clear of citation numbers",
+   "plugin": "SRP Citations",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "git",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "latexmk",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "synctex",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Document tracker that maps sentence links, claim support, and paragraphs to re-check after changes in long notes and LaTeX papers.",
+ "tags": [
+  "academic-writing",
+  "citations",
+  "korean",
+  "cli",
+  "manuscript",
+  "proofreading"
+ ],
+ "textHash": "62ea22c81d65c7dc0cc0d417fcd9f0307b89032a"
+}

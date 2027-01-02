@@ -1,0 +1,135 @@
+{
+ "also": [
+  "formatting",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Convert Markdown notes into WeChat Official Account article formatting with live mobile preview",
+  "Rasterize LaTeX math and Mermaid diagrams into PNGs that survive WeChat's editor",
+  "Generate multi-page social image cards with themes, covers, and batch PNG export",
+  "Sync drafts directly to WeChat Official Account and Feishu docx",
+  "Distribute articles to Zhihu, Juejin, CSDN, and Xiaohongshu via companion browser extension"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid",
+   "Math"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a WeChat-to-Markdown importer; it converts Markdown notes into WeChat Official Account formatting and publishes them to platforms.",
+ "extras": "Free and open source under MIT; multi-platform distribution requires the companion browser extension (Xiaohongshu desktop only, extension v0.4.0+); setup guides live in PROXY_GUIDE.md and skills/wechat-converter/SKILL.md; Local CLI and Agent Skill are experimental and opt-in.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Obsidian notes need tedious manual reformatting before they can be published to WeChat Official Accounts, Feishu, and other Chinese platforms.",
+ "profiledAt": "2026-12-31",
+ "provider": "PrimeIntellect",
+ "readmeHash": "4151c1ad6e436181b3707c3a013dc1a07af12627",
+ "readmeSource": "README.en.md",
+ "relations": [
+  {
+   "evidence": "Send articles to Zhihu, Juejin, CSDN, and Xiaohongshu via the companion browser extension.",
+   "plugin": "companion browser extension",
+   "type": "integrates"
+  },
+  {
+   "evidence": "direct sync to WeChat drafts",
+   "plugin": "WeChat Official Account",
+   "type": "integrates"
+  },
+  {
+   "evidence": "One-click docx creation directly inside your designated Feishu folder.",
+   "plugin": "Feishu",
+   "type": "integrates"
+  },
+  {
+   "evidence": "One-Click Xiaohongshu Image Draft: Switch to Xiaohongshu in the publish dialog",
+   "plugin": "Xiaohongshu",
+   "type": "integrates"
+  },
+  {
+   "evidence": "preserves LaTeX source formulas for Zhihu",
+   "plugin": "Zhihu",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Send articles to Zhihu, Juejin, CSDN, and Xiaohongshu via the companion browser extension.",
+   "plugin": "Juejin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Send articles to Zhihu, Juejin, CSDN, and Xiaohongshu via the companion browser extension.",
+   "plugin": "CSDN",
+   "type": "integrates"
+  },
+  {
+   "evidence": "supports X Articles / Thread mode selection (auto default)",
+   "plugin": "X",
+   "type": "integrates"
+  },
+  {
+   "evidence": "preview uses the host MathJax CHTML runtime",
+   "plugin": "MathJax",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Direct search via Unsplash with bilingual keyword support.",
+   "plugin": "Unsplash",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install the BRAT plugin.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Trigger create-only WeChat drafts, Feishu docs, Xiaohongshu/WeChat card notes, and multi-platform sync tasks via Obsidian CLI.",
+   "plugin": "Obsidian CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "either the built-in official relay or a self-hosted Cloudflare Worker",
+   "plugin": "Cloudflare Worker",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "companion browser extension",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "WeChat Official Account",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Feishu",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Publishing and formatting plugin that converts Markdown notes into WeChat Official Account articles, social image cards, and multi-platform drafts.",
+ "tags": [
+  "wechat",
+  "feishu",
+  "xiaohongshu",
+  "zhihu",
+  "twitter",
+  "mermaid",
+  "browser-extension"
+ ],
+ "textHash": "ab305a1bf7ab7e753e2ac89189233e6ad2491ea2"
+}

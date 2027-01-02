@@ -1,0 +1,110 @@
+{
+ "also": [
+  "calendar",
+  "project-management"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Group tasks by overdue / to do / done / unscheduled with tag filters",
+  "Schedule tasks onto days as time blocks written into monthly log files",
+  "Track project milestones as ## sections with active vs done views",
+  "Compute team workload from person-day estimates against capacity",
+  "Expose read-only task queries to AI agents via a built-in MCP server"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Despite the planner search terms, it has no Gantt bars and no drag-and-drop kanban board.",
+ "extras": "Beta via BRAT; field-level syntax documented in docs/data-format.md; MCP server desktop-only and off by default; roadmap in ROADMAP.md.",
+ "intent": "new",
+ "intentEvidence": "A timeline-first workbench for task management, schedule and project milestones: calendar, tasks, team workload, quick notes.",
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Obsidian's core task lists are just checkboxes inside notes, so planning schedules, milestones and team workload means assembling several plugins with #task tags or side databases.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "16aeca8767794e60e8ceecff0cfbd1a3c600c5b9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It coexists with obsidian-tasks, dataview, kanban, calendar and friends",
+   "plugin": "obsidian-tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It coexists with obsidian-tasks, dataview, kanban, calendar and friends",
+   "plugin": "dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It coexists with obsidian-tasks, dataview, kanban, calendar and friends",
+   "plugin": "kanban",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It coexists with obsidian-tasks, dataview, kanban, calendar and friends",
+   "plugin": "calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Quick commands (native since 0.5 — no QuickAdd or other plugin needed)",
+   "plugin": "QuickAdd",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Want Claude Code / Codex / Hermes to query your tasks directly — filtered by project, milestone, date, person?",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Want Claude Code / Codex / Hermes to query your tasks directly — filtered by project, milestone, date, person?",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Want Claude Code / Codex / Hermes to query your tasks directly — filtered by project, milestone, date, person?",
+   "plugin": "Hermes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AI / Agent / MCP / let AI read my tasks / Claude Code / Cursor",
+   "plugin": "Cursor",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Timeline-first task workbench with calendar, milestones, team workload and quick notes in plain Markdown, plus a read-only MCP server for AI agents.",
+ "tags": [
+  "mcp",
+  "claude-code",
+  "codex",
+  "cursor",
+  "local-first",
+  "offline",
+  "milestones",
+  "scheduling"
+ ],
+ "textHash": "e9276dd038149f6df1c233f3ddb50faf45007821"
+}

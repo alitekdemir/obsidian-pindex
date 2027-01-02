@@ -1,0 +1,78 @@
+{
+ "also": [
+  "latex",
+  "rtl"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render TikZ code blocks",
+  "Preview diagrams live",
+  "Edit diagrams visually",
+  "Support Hebrew and Arabic labels",
+  "Export diagrams as SVG or PNG"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview",
+   "Math"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop can render via local LuaLaTeX or bundled TikZJax; mobile uses TikZJax only. Local rendering is opt-in and requires LuaLaTeX and pdftocairo.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian has no built-in way to render TikZ code blocks or edit diagrams visually inside notes.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "4da79f7bf1b29fa6e43a49477b6aa9debc578d0e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "TikZJax",
+   "type": "integrates"
+  },
+  {
+   "evidence": "each component is compiled once with circuitikz at build time",
+   "plugin": "circuitikz",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "LuaLaTeX",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "LuaLaTeX",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "pdftocairo",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "TikZ renderer that renders fenced code blocks with LuaLaTeX or TikZJax, live preview, and a visual editor.",
+ "tags": [
+  "tikz",
+  "hebrew",
+  "arabic",
+  "svg",
+  "live-preview"
+ ],
+ "textHash": "f73478ea8df5782c2d03ed4d0af44b96aedbf158"
+}

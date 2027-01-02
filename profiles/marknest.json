@@ -1,0 +1,67 @@
+{
+ "also": [
+  "pdf",
+  "research"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Highlight selected text in five colours",
+  "Attach notes and thoughts to highlights, paragraphs or whole notes",
+  "List a note's highlights in a notebook panel",
+  "Read and annotate PDF and EPUB books",
+  "Translate selections with Google Cloud Translation"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a Markdown nesting or outlining tool; it adds highlights and annotations to notes and books.",
+ "extras": "Book features are beta and off by default; Obsidian 1.15.0 or later is required; translation counts toward the user's Google Cloud billing; no telemetry; highlights are stored in a hidden comment block at the end of the note.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "Obsidian has no built-in way to highlight passages and attach thoughts to them, and no built-in reader for annotating PDFs and EPUBs.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "aa4614b3cf64abf911ec6061aa969bee38cdc7b5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Import from Readside (in the books' settings) copies Readside's books, highlights, thoughts and chosen covers",
+   "plugin": "Readside",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Translate sends the text you chose (up to 5,000 characters at a time) to Google Cloud Translation",
+   "plugin": "Google Cloud Translation",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Google Cloud Translation API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Adds colour highlights, notes and thoughts to Markdown notes, plus a PDF and EPUB reader with its own highlights and a note per book.",
+ "tags": [
+  "annotations",
+  "highlights",
+  "pdf-annotation",
+  "epub",
+  "translation",
+  "google-translate",
+  "reading"
+ ],
+ "textHash": "563a0401e5bb6a2fabc4514e56d6f3fdb3e09154"
+}

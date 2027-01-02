@@ -1,0 +1,66 @@
+{
+ "also": [
+  "formats"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Export notes to .docx files",
+  "Convert math into native Word equations",
+  "Build bibliographies from .bib and CSL JSON files",
+  "Render callouts, embeds, tables and Mermaid diagrams",
+  "Merge folders or linked notes into one document (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a .docx importer; it only exports notes out to Word files.",
+ "extras": "Freemium: free single-note export, optional one-time US$19 Pro license (also in a US$39 six-plugin bundle), not sold in Japan. Pro checks the license online at most once a day and works offline for 7 days; license key stored in Obsidian Keychain on 1.11.4+. Export runs locally, but web images are downloaded and a region check contacts formchime.com when Pro settings are opened.",
+ "intent": "alternative",
+ "intentEvidence": "No Pandoc, no extra installs; works on desktop and mobile.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Obsidian has no built-in way to produce editable Word documents, and Pandoc-based routes need extra installs and lose formatting.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "f3cab1bd9d3208c8380ab0de7dbc78b1c7cf00a2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "No Pandoc, no extra installs; works on desktop and mobile.",
+   "plugin": "Pandoc",
+   "type": "alternative"
+  },
+  {
+   "evidence": "when the Dataview plugin is enabled",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Docxwise Pro license",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Exporter that turns Obsidian notes into editable Word .docx files without Pandoc, keeping equations, citations, callouts and tables.",
+ "tags": [
+  "docx",
+  "citations",
+  "mermaid",
+  "dataview",
+  "offline"
+ ],
+ "textHash": "b9059408ef96adc170714fb6a76c6ff53b14a9fa"
+}

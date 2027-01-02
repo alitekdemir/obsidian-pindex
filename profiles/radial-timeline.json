@@ -1,0 +1,90 @@
+{
+ "also": [
+  "visualization",
+  "outlining"
+ ],
+ "audience": [
+  "novelists"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Visualize scenes on a radial timeline by act and subplot",
+  "Track narrative, chronological, author, and revision timelines",
+  "Import manuscripts from Word, folders, or Scrivener",
+  "Export manuscripts to Word or PDF via Pandoc",
+  "Ask AI questions about the whole book"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general-purpose date timeline; it maps scenes of a longform manuscript by act and subplot.",
+ "extras": "AI features are off by default; Community sharing requires an account; phone screens are not supported; best on high pixel density displays.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted a single visual map showing every scene and subplot in context instead of scrolling through spreadsheet tables and files.",
+ "primary": "writing",
+ "problem": "Spreadsheet tables and file lists make it hard to see how subplots interweave with the main storyline across a long manuscript.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "4b90d2690370e477ae41f63baa7ad0ee6a9b4404",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With Editorialist installed, you can bring the replies back to the passages they answer.",
+   "plugin": "Editorialist",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Shell execution and Direct filesystem access are used for Pandoc manuscript publishing.",
+   "plugin": "Pandoc",
+   "type": "integrates"
+  },
+  {
+   "evidence": "drop in a Word file, a folder of scenes or a Scrivener export.",
+   "plugin": "Scrivener",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Editorialist",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Pandoc",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI provider",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Radial Timeline Community",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Radial timeline view for longform manuscripts that arranges scenes by act, subplot, and narrative or chronological order.",
+ "tags": [
+  "fiction",
+  "manuscript",
+  "timeline",
+  "pandoc",
+  "ai-chat"
+ ],
+ "textHash": "dcd0cd23bdac2904bc8d82f719499daeeda56ad9"
+}

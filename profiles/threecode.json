@@ -1,0 +1,87 @@
+{
+ "also": [
+  "ai",
+  "developers"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Embed a T3 Code workspace inside Obsidian",
+  "Add notes, folders, and text selections as prompt context",
+  "Open Markdown files from T3 in Obsidian's editor",
+  "Apply Obsidian theme colors and fonts to the T3 interface",
+  "Edit composer drafts as temporary notes and return them to T3"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Themes and CSS snippets"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a code editor or syntax tool for Obsidian; it embeds an external T3 Code AI agent workspace connected to the vault.",
+ "extras": "Desktop-only (Obsidian 1.13.4+); setup needs internet access to download embedded components from GitHub releases with pinned checksums; a T3 server in WSL with Windows Obsidian is unsupported; the plugin does not install, start, or stop the T3 server.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "T3 Code agents had no way to use vault notes as prompt context or hand Markdown files back to Obsidian's editor.",
+ "profiledAt": "2026-12-22",
+ "provider": "Decart",
+ "readmeHash": "01c5bb910ecb66e05b61a790ebf500635b67a9c6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Threecode brings your T3 Code workspace into Obsidian.",
+   "plugin": "T3 Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "reveal it in Notebook Navigator or File Tree Alternative",
+   "plugin": "Notebook Navigator",
+   "type": "integrates"
+  },
+  {
+   "evidence": "reveal it in Notebook Navigator or File Tree Alternative",
+   "plugin": "File Tree Alternative",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "T3 Code server (local, orchestration protocol 2)",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Notebook Navigator",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "File Tree Alternative",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Integration that embeds a local T3 Code AI agent workspace in Obsidian, adding note context to prompts and opening vault files in Obsidian's editor.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "local-server",
+  "file-explorer",
+  "wikilinks",
+  "folder-notes",
+  "drag-and-drop"
+ ],
+ "textHash": "5198612488443b03da4a28709677fcecf0417e9a"
+}

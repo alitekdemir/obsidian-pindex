@@ -1,0 +1,72 @@
+{
+ "also": [
+  "tasks",
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render time blocks on a 10-minute-cell grid timeline in the sidebar",
+  "Manage To-Do lists with 5-state checkboxes across sidebar, Weekly Dashboard, editors, and export",
+  "Export any day as a standalone printable HTML file",
+  "Summarize vault statistics in Work Insights (streaks, completion rate, category breakdown)",
+  "Display a weekly planner with To-Do columns and a diary section"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Korean README at README.ko.md; the DayTime Tracker migration script ships only in the source repo, not the release download; the next minor release raises minAppVersion to 1.13.0, with the last 1.11.0-compatible release kept via versions.json.",
+ "intent": "alternative",
+ "intentEvidence": "Switching from DayTime Tracker? That plugin stores its data as timeline-logs / timeline-todos YAML frontmatter properties",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian daily notes keep time blocks and to-dos as plain text with no visual overview, and tracking them usually requires frontmatter or separate apps.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "7f2b8cac231d6c3c040f81ad9a733e2926495369",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "scripts/migrate-from-daytimetracker.mjs converts your existing daily notes to this plugin's format.",
+   "plugin": "DayTime Tracker",
+   "type": "replaces"
+  },
+  {
+   "evidence": "inspired by the Things Obsidian theme (colineckert/obsidian-things) by Colin Eckert",
+   "plugin": "Things Obsidian theme",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Import Format from the Daily Notes Core Plugin copies the folder and format from Obsidian's built-in Daily Notes plugin",
+   "plugin": "Daily Notes",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Daily Notes",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sidebar grid timeline and To-Do panel that visualize time tracking and tasks logged in daily markdown notes, plus vault statistics and a weekly dashboard.",
+ "tags": [
+  "daily-notes",
+  "checkboxes",
+  "streaks",
+  "progress-bar"
+ ],
+ "textHash": "fe13948b787a1114a024cd33799c29c3c5dd1d0b"
+}

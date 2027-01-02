@@ -1,0 +1,61 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Surface notes related to the current selection or paragraph",
+  "Suggest non-obvious connections from shared references, uncommon tags and semantic similarity",
+  "Search the vault by keyword or phrase in a sidebar",
+  "Scan a whole note and combine matches",
+  "Index notes with a local or remote Python engine"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Plugin and Python engine are installed and updated separately and share a release number; model weights download on first use (hf-mirror.com by default); a remote engine sends note text to that server for indexing and search.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Keyword search and backlinks miss notes that are conceptually related to what you are writing but share no words or links.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "06e8919aaa6f7d7621ec65a2e34686be1d6d89f1",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python 3.11 or later, uv and the engine/ folder (local engine)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Token for a private remote engine",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Semantic search plugin that surfaces related notes and unexpected connections while writing, backed by a local Python engine or a private remote one.",
+ "tags": [
+  "semantic-search",
+  "embeddings",
+  "local-first",
+  "privacy",
+  "python"
+ ],
+ "textHash": "38a7cdd667c548a14161a45c1dd0e5858dd04499"
+}

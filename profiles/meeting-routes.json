@@ -1,0 +1,70 @@
+{
+ "also": [
+  "project-management",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show masthead counts that filter the task list",
+  "List urgent items under Needs you",
+  "Group tasks by agent, meeting or none",
+  "Render each agent's route as a transit line",
+  "Show a two-week due strip and a read-only board"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a task writer or status manager; it only reads route-task properties that Transcript Sync writes.",
+ "extras": "Read-only view; status is written only by Transcript Sync's routes.py. View, filter and grouping preferences are stored in Obsidian's local storage per vault, not in a file. Ships main.js directly with no build step; tests run via node --test.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Tasks that come out of meetings are scattered across per-task files, so there is no single live view of what waits on you, what is in flight and what is due.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "2a40764379d7fea3bd52ebd8da34b2539a25c679",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Transcript Sync writes one Markdown file per task into each meeting's routes/ folder",
+   "plugin": "Transcript Sync",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Transcript Sync",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "node",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Dashboard plugin that shows meeting-derived tasks by status, agent, due date and meeting, reading route-task properties written by Transcript Sync.",
+ "tags": [
+  "meeting-notes",
+  "tasknotes",
+  "dashboard",
+  "cli",
+  "kanban",
+  "due-dates",
+  "local-first"
+ ],
+ "textHash": "0e8653a5804926c47008270b5651d7e5bc34d76e"
+}

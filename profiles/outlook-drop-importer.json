@@ -1,0 +1,75 @@
+{
+ "also": [
+  "attachments",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Save dropped .eml files beside the target note",
+  "Add a paperclip heading, link and collapsed email preview",
+  "Extract email attachments as separate files with plain links",
+  "Embed images and link documents by file type",
+  "Apply date prefixes and kebab-case file names"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Callouts",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an email client or inbox; it only stores .eml files dropped into a note.",
+ "extras": "Native dragging needs a separately installed, ad-hoc-signed macOS receiver that is not Apple notarized; mobile is unsupported, and failed imports leave originals in a private temporary folder.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Obsidian cannot keep an email message itself in a vault, so pasting email text loses attachments and the original message bytes.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "f507906ecec818a9b96d4ae5baa524c65298225a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Choose Use attachment rules under Attachment drops with the Attachment Link Rules 0.2.0 or later enabled.",
+   "plugin": "Attachment Link Rules",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Enable Event Note v1 for provenance-aware Activity notes.",
+   "plugin": "Event Note v1",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Apple Mail or Microsoft Outlook",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "macOS receiver executable",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Saves emails dragged from Apple Mail or Outlook as .eml files beside the target note, with a link, attachment log and collapsed preview.",
+ "tags": [
+  "email",
+  "outlook",
+  "macos",
+  "drag-and-drop",
+  "filenames",
+  "privacy"
+ ],
+ "textHash": "49e6927db1d65b1982c18ef8d2b07bc1da8321d2"
+}

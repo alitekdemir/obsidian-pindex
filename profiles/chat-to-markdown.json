@@ -1,0 +1,63 @@
+{
+ "also": [
+  "attachments",
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Run saved HTML chat pages inline in notes",
+  "Show sync marker comments as small labels in Live Preview",
+  "Fold duplicate text versions under interactive pages in reading view",
+  "Open a running page in the browser",
+  "Sandbox page scripts in an isolated frame"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a chat exporter or converter; it renders pages the companion browser extension already saved.",
+ "extras": "Has no settings or commands and changes nothing in the vault; HTML rendering relies on Obsidian's embed registry, which is not part of the public plugin API, so pages may go back to file cards if a future Obsidian drops it. The companion browser extension has a free plan with a chat limit and a paid Pro plan.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The extension's Markdown reads well on its own; the plugin adds what only Obsidian itself can do.",
+ "primary": "html",
+ "problem": "Obsidian shows an embedded saved HTML page as a plain file card, and the extension's sync-marker comments clutter the note while editing.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "b615e39214b9f4a0a167b55b4fbf8f298258b703",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A companion to the Chat to Markdown browser extension, for vaults it saves AI chats into.",
+   "plugin": "Chat to Markdown browser extension",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Chat to Markdown browser extension",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Companion to the Chat to Markdown browser extension that runs saved HTML chat pages inside notes and shows its sync markers as small labels.",
+ "tags": [
+  "embeds",
+  "ai-chat",
+  "live-preview",
+  "openai",
+  "claude"
+ ],
+ "textHash": "b194806a935cfba7091f72bfb9ba0169607f7c93"
+}

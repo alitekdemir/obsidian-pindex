@@ -1,0 +1,65 @@
+{
+ "also": [
+  "annotation",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Highlight, underline and strike out text",
+  "Draw freehand ink and shapes",
+  "Add text boxes and sticky notes",
+  "Export annotations to a Markdown note",
+  "Burn annotations into the PDF file"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.8.7+. Not yet in the community directory at time of writing (manual install from releases). Bundles pdf.js 3.11; CVE-2024-4367 is mitigated by forcing isEvalSupported false and stripping eval/new Function from the build. Burning annotations into the PDF is one-way (a timestamped backup is kept in the plugin folder) and burned text is no longer selectable or searchable.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "Obsidian has no built-in way to read and annotate PDFs while keeping the marks stored inside the vault.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "0ac5e6d1024588e2e5e48e7853a308f4c2fcc334",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The feature set was inspired by reading tools the community already loves — Ink-Annotation, PDF.notes and PDF++",
+   "plugin": "Ink-Annotation",
+   "type": "inspired"
+  },
+  {
+   "evidence": "The feature set was inspired by reading tools the community already loves — Ink-Annotation, PDF.notes and PDF++",
+   "plugin": "PDF.notes",
+   "type": "inspired"
+  },
+  {
+   "evidence": "The feature set was inspired by reading tools the community already loves — Ink-Annotation, PDF.notes and PDF++",
+   "plugin": "PDF++",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "PDF reader and annotation tool that marks up PDFs with highlights, ink, shapes and notes, exports to Markdown, and burns marks into the PDF.",
+ "tags": [
+  "pdf-annotation",
+  "highlights",
+  "handwriting",
+  "stylus",
+  "offline",
+  "local-first"
+ ],
+ "textHash": "91253926b4487fc8105f870582f3cd67deb59a9b"
+}

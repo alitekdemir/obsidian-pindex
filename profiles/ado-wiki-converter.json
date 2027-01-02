@@ -1,0 +1,80 @@
+{
+ "also": [
+  "markdown",
+  "links"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Convert image embeds to Markdown links",
+  "Prepare pages and vault for Azure DevOps",
+  "Rename pages, folders, and images",
+  "Convert callouts to quotes and back",
+  "Preview changes page by page before applying"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter",
+   "Embeds",
+   "Callouts"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires an Azure DevOps code wiki (published from a Git repo) cloned and opened as an Obsidian vault. Prepare renames files and cannot be undone with Ctrl+Z; commit to Git first. Makes no network calls and collects no data; detailed setup and troubleshooting are on linked pages.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "formats",
+ "problem": "Obsidian's image embeds and wiki-style links do not render or work in Azure DevOps wikis, so notes break when used across both tools.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "6be62782f97e31199595ebba1398e18a17a3d9f0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It makes your notes work in both.",
+   "plugin": "Azure DevOps",
+   "type": "integrates"
+  },
+  {
+   "evidence": "whether Paste Image Rename is installed and how it is set up",
+   "plugin": "Paste Image Rename",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Azure DevOps",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Paste Image Rename",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Converter that rewrites Obsidian image embeds, links, and callouts into standard Markdown so notes render in both Obsidian and Azure DevOps wikis.",
+ "tags": [
+  "wikilinks",
+  "callouts",
+  "relative-paths",
+  "embeds"
+ ],
+ "textHash": "2e93470592cf8f8d8d54d84037a7e5576593d506"
+}

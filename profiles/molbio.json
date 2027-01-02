@@ -1,0 +1,103 @@
+{
+ "also": [
+  "research"
+ ],
+ "audience": [
+  "academics",
+  "biologists"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Draw interactive plasmid maps and sequence views",
+  "Simulate restriction digests, PCR, and Golden Gate or Gibson cloning",
+  "Align sequences and inspect Sanger traces",
+  "Search CRISPR guides, run BLAST, and view 3D protein structures",
+  "Track notebook entries and freezer or plate inventory"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Alpha release (0.1.8) requiring Obsidian desktop 1.12.7 or later; no account or telemetry for core features; MIT license; optional MCP server exposes 133 tools to AI agents; detailed privacy, security, and known-limits sections; documentation lives in the repository.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Keeps plasmids, primers, experiments, and inventory as plain Markdown notes so an AI agent reads the same files the researcher does.",
+ "primary": "science",
+ "problem": "Molecular biology records and analysis tools usually live outside the note vault, so sequences, experiments, and lab inventory are not kept alongside research notes or readable by AI agents.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "a4618a2e7316ef0d79725f093defead0667dc949",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claude Code, Codex, Antigravity, Gemini CLI, Grok Build, Muse Code, and other MCP clients run analyses",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Collect stock requests in a Notion queue and publish accepted stock records to Notion",
+   "plugin": "Notion",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Write selected notes as Markdown pages for GBrain with Team memory",
+   "plugin": "GBrain",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Query notes with Bases and Dataview",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "use Templater templates, Tasks checkboxes, daily-note links, themes, and Style Settings",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you use the BRAT plugin, add as a beta plugin, and select Latest version",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js 26 or later (for the optional MCP server)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Optional command-line tools such as Kalign, MUSCLE, Clustal Omega, MAFFT, BLAST+, GuideScan2, crisprScore, and Pandoc",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Biohub, NVIDIA, or Hugging Face API key (for optional hosted model modules)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Notion account and token (for the optional Team inventory add-on)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "Open-source molecular biology workbench that maps plasmids, aligns sequences, plans cloning, and keeps lab notebooks and inventory as Markdown notes.",
+ "tags": [
+  "mcp",
+  "ai-agents",
+  "claude-code",
+  "notion",
+  "inventory",
+  "local-first"
+ ],
+ "textHash": "707d975d859005871303713828b545e92392aae6"
+}

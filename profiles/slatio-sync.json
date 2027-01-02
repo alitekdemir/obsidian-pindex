@@ -1,0 +1,72 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Pair a device with a link or QR code",
+  "Sync vault files through a Slatio server and CouchDB",
+  "Merge edits to Markdown notes when safe",
+  "Keep both versions of a note when a merge is unsafe",
+  "Show sync status in a chip, ribbon icon and panel"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Free plugin, but a Slatio account and server are required. The Slatio server source is not published, and the server is trusted to read notes to serve AI agents. Platform support is partly unverified (iPad, Windows, Linux, Android). Detailed docs live in separate repository files.",
+ "intent": "alternative",
+ "intentEvidence": "It replaces the Self-hosted LiveSync plugin.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To give users a sync setup with a Pair button, a status chip, a sync panel and a short settings page that need no attention during normal work.",
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to sync a vault through a self-hosted server while preserving both versions of a note when edits conflict.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "b94f10fc202df7953412ce0a0f5cb1c7d69f54dc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It replaces the Self-hosted LiveSync plugin.",
+   "plugin": "Self-hosted LiveSync",
+   "type": "replaces"
+  },
+  {
+   "evidence": "It uses your own CouchDB database and the Slatio server.",
+   "plugin": "CouchDB",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Slatio server",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Slatio account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Sync plugin that keeps a vault in sync across devices through a Slatio server and CouchDB, keeping both copies when a merge is unsafe.",
+ "tags": [
+  "couchdb",
+  "self-hosted",
+  "encryption",
+  "conflict-resolution",
+  "device-pairing",
+  "qr-code"
+ ],
+ "textHash": "b8b364ff13740cb6bed0d5b60fc2c70f06769577"
+}

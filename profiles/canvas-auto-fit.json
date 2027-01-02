@@ -1,0 +1,50 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Auto-fits canvas text and note nodes until all their text is visible",
+  "Evens out node heights within a row to the tallest one (off by default)",
+  "Grows groups, including groups inside groups, around their contents with a margin",
+  "Fits selected nodes or the whole canvas on demand, even while auto-fit is paused",
+  "Repairs pre-existing overlapping nodes on request"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": null,
+ "intent": "alternative",
+ "intentEvidence": "no code was reused here; this is a separate implementation with its own measurement, geometry, symmetry, group and undo behaviour",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "canvas",
+ "problem": "Canvas nodes do not resize to fit their text, so long text gets cut off or covered by other nodes, rows read uneven, and groups do not grow around what is inside them.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "b1dd8ae57bca46e684b0730c976f97f1549972df",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The idea of resizing a canvas node to its content comes from Quorafind/Obsidian-Node-Auto-Resize by Boninall.",
+   "plugin": "Quorafind/Obsidian-Node-Auto-Resize",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Canvas auto-fitter that keeps text and note nodes big enough for their text, evens out rows, and grows groups around their contents.",
+ "tags": [
+  "whiteboard",
+  "undo"
+ ],
+ "textHash": "33e244a843ee2f007eeba497ea9c72d688af625e"
+}

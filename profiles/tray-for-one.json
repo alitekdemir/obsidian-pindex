@@ -1,0 +1,60 @@
+{
+ "also": [
+  "utilities",
+  "hotkeys"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Share one tray icon across vault windows",
+  "Switch vaults in a configured order",
+  "Restore hidden windows in reverse order",
+  "Register global show/hide and next-vault hotkeys",
+  "Set per-vault close-to-tray and taskbar options"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a single-vault tray; it coordinates one shared tray icon across multiple vault windows.",
+ "extras": "README is in Chinese; installation requires building from source and copying files into each vault; the original Tray plugin must be disabled in every vault.",
+ "intent": "alternative",
+ "intentEvidence": "独立实现，不包含 Tray 0.3.5 的源码",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Opening several vaults creates a separate tray icon for each, and switching or hiding vault windows requires manual window management.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "6cd4849ff8ada8e09aa41c61d4ffc6bf619b2003",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "独立实现，不包含 Tray 0.3.5 的源码",
+   "plugin": "Tray",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian desktop",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Desktop plugin that shares one system tray icon across multiple Obsidian vault windows, with ordered vault switching and global show/hide hotkeys.",
+ "tags": [
+  "multi-vault",
+  "keyboard-navigation",
+  "windows",
+  "macos",
+  "linux"
+ ],
+ "textHash": "1b1d3c168765ad1fbb50899dd22360265b20acdc"
+}

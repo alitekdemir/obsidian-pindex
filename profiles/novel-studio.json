@@ -1,0 +1,74 @@
+{
+ "also": [
+  "ai",
+  "workspaces"
+ ],
+ "audience": [
+  "fiction-writers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Draft chapters in a centered writing view with typewriter scrolling",
+  "Dock or float panels and notes, and save panel layouts per book",
+  "Search story memory records with a chapter cutoff and view source quotes",
+  "Ask an ACP agent read-only questions or propose line revisions with review undo",
+  "Rename books and chapters and edit reference notes alongside the draft"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Workspaces"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only (Obsidian 1.5.0+) because it uses Node.js fs and child_process; writing, note browsing and story memory work offline, and the plugin makes no direct network requests or telemetry. An optional external Rust engine can be configured for the memory index. Interface available in English and Simplified Chinese; a sample book and 48-second video are linked.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Obsidian has no dedicated place to draft a novel with chapter navigation, research notes, and character knowledge tracked per chapter.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "8dc67d5d150d25d8b7b8e2fc0cc5a92971ae3232",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Chat requires Agent Client and a compatible ACP agent.",
+   "plugin": "Agent Client",
+   "type": "integrates"
+  },
+  {
+   "evidence": "To let it propose a panel arrangement, connect Studio Bridge and choose Arrange panels.",
+   "plugin": "Studio Bridge",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Agent Client",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "compatible ACP agent",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Novel-writing workspace with a chapter navigator, dockable research and note panels, chapter-cutoff story memory search, and optional AI chat.",
+ "tags": [
+  "fiction",
+  "manuscript",
+  "typewriter-scrolling",
+  "ai-chat",
+  "local-first"
+ ],
+ "textHash": "c0676ec52814e3bd25a7d58aa0c375e36109da12"
+}

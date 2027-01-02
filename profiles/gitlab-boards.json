@@ -1,0 +1,75 @@
+{
+ "also": [
+  "tasks",
+  "graph"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "View GitLab issue boards",
+  "Edit GitLab issues and cards",
+  "Sync issues to Obsidian notes",
+  "Show issue links and dependencies",
+  "Color Obsidian graph by GitLab fields"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Graph view",
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "The personal access token is stored in plain text in .obsidian/plugins/gitlab-boards/data.json; see SECURITY.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian lacks a native way to view, edit, and sync GitLab issue boards and their dependencies inside a vault.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "7c16e04b1dbc0f10d0768247e3dd95c45d18d8f3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A sibling of the GitHub Projects plugin.",
+   "plugin": "GitHub Projects",
+   "type": "inspired"
+  },
+  {
+   "evidence": "The GitHub Projects, GitLab Boards and Jira Boards plugins share this canvas code",
+   "plugin": "Jira Boards",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GitLab",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitLab personal access token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "GitLab issue board viewer and editor that syncs issues to Obsidian notes and shows their links and dependencies.",
+ "tags": [
+  "gitlab",
+  "dataview",
+  "kanban",
+  "backlinks",
+  "api-key",
+  "rest-api"
+ ],
+ "textHash": "1760efdf6f286d99d765df463933c78b3b5ce4b8"
+}

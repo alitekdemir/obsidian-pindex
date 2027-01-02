@@ -1,0 +1,60 @@
+{
+ "also": [
+  "folders"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Confirm cross-folder moves of files and folders before they execute",
+  "Show full source and destination paths relative to the vault root and recheck the source object and path on confirmation",
+  "Ask item by item for multi-selection moves and once for a folder moved with its contents",
+  "Skip prompts for same-folder renames and sorting",
+  "Adapt Quiet Tree 0.6.0 sorting to avoid duplicate prompts and roll back matching moves cleanly"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Repository is a one-way mirror of the obsidian-plugins monorepo; make changes upstream. No network requests or telemetry; tested on Mac Obsidian 1.15.1 only, other platforms untested.",
+ "intent": "improve",
+ "intentEvidence": "Confirms cross-folder moves from the native file explorer, multi-selection moves, and plugins that move files through Vault.rename.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Obsidian moves files and folders without asking, so accidental cross-folder moves are easy to make and hard to undo.",
+ "profiledAt": "2026-12-19",
+ "provider": "PrimeIntellect",
+ "readmeHash": "20e16b3c39d8cc3312125598b8fbe5ef8d92bcf2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Optional Quiet Tree 0.6.0 adaptation avoids duplicate prompts when sorting through Quiet Tree and rolls back matching moves cleanly.",
+   "plugin": "Quiet Tree",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Quiet Tree",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Confirmation dialog that shows full source and destination paths before moving files or folders to another folder in Obsidian desktop.",
+ "tags": [
+  "file-explorer",
+  "multi-select",
+  "drag-and-drop",
+  "sorting"
+ ],
+ "textHash": "b572981e733e666644f520d1b750f8787e019be5"
+}

@@ -1,0 +1,105 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Move checked tasks to bottom of list",
+  "Move checked tasks to Completed section",
+  "Sort completed tasks in whole note"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Per-note opt-out with move-completed: false in frontmatter; configurable ignored checkbox marks for theme status icons.",
+ "intent": "alternative",
+ "intentEvidence": "This one behaves like Apple Notes, Todoist, and Noteplan.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Completed tasks stay in place in a list, making active tasks harder to scan.",
+ "profiledAt": "2026-12-16",
+ "provider": "Google",
+ "readmeHash": "2d8c58d0a20134665bdb606d3eff93da0bb8270c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This one behaves like Apple Notes, Todoist, and Noteplan.",
+   "plugin": "Apple Notes",
+   "type": "inspired"
+  },
+  {
+   "evidence": "This one behaves like Apple Notes, Todoist, and Noteplan.",
+   "plugin": "Todoist",
+   "type": "inspired"
+  },
+  {
+   "evidence": "This one behaves like Apple Notes, Todoist, and Noteplan.",
+   "plugin": "Noteplan",
+   "type": "inspired"
+  },
+  {
+   "evidence": "moves happen after Tasks appends completion dates, so timestamps are preserved",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "no conflicts (Dataview reads, this plugin writes)",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Completed Task Display: hides completed tasks with CSS rather than moving them",
+   "plugin": "Completed Task Display",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Todo Sort: sorts tasks when you open the file",
+   "plugin": "Todo Sort",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Task Mover: moves completed tasks to a separate file or heading",
+   "plugin": "Task Mover",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Archiver: archives completed tasks to a designated section or separate file",
+   "plugin": "Archiver",
+   "type": "alternative"
+  },
+  {
+   "evidence": "To-Do to Done Mover: moves done tasks between specific headings",
+   "plugin": "To-Do to Done Mover",
+   "type": "alternative"
+  },
+  {
+   "evidence": "DoneDrop: drops completed tasks to the bottom of the note",
+   "plugin": "DoneDrop",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Move Completed Tasks Down: similar idea with a fixed 5-second delay",
+   "plugin": "Move Completed Tasks Down",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Task mover that drops checked tasks to the bottom of their list or into a Completed section when checked.",
+ "tags": [
+  "checkboxes",
+  "subtasks",
+  "sorting",
+  "tasks-plugin"
+ ],
+ "textHash": "a2d4f35fcbae0a0851d9b8348fe5853a8cc693d5"
+}

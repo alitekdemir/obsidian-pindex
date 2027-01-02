@@ -1,0 +1,90 @@
+{
+ "also": [
+  "syntax"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render MultiMarkdown tables with captions, colspan, rowspan and alignment",
+  "Render fenced divs, columns, definition lists, numbered lists and page breaks",
+  "Render math, cross-references, citations, substitutions and MyST directives",
+  "Insert VL constructs via palette, commands and wizards with live preview",
+  "Render block transclusion with non-ASCII block anchors"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview",
+   "Embeds",
+   "Math",
+   "Callouts"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a document builder or exporter; preview only — building and printing stay in VaultLine.",
+ "extras": "Not yet published to the Obsidian Community Plugins directory; install via BRAT beta channel or manually from RUV64/vl-markdown. Bilingual README and UI (auto/ru/en).",
+ "intent": "improve",
+ "intentEvidence": "replaces Obsidian's GFM render with a correct one (tables matched DOM↔source by header)",
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "So the author sees the document the same way VaultLine builds it, while building and printing stay in VaultLine.",
+ "primary": "markdown",
+ "problem": "Obsidian doesn't render VL Markdown constructs out of the box, so the author can't see the document the way VaultLine builds it.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ed8ae4a6d337f02d1ab1ee49b6548930a495fc1b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Preview only; building and printing stay in VaultLine.",
+   "plugin": "VaultLine",
+   "type": "integrates"
+  },
+  {
+   "evidence": "vl-tools panel integration (VL contract, level 1): publishes toolbar buttons",
+   "plugin": "vl-tools",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the same shape as ruTypographOB",
+   "plugin": "ruTypographOB",
+   "type": "inspired"
+  },
+  {
+   "evidence": "The markdown-it pipeline uses markdown-it-myst-extras",
+   "plugin": "markdown-it-myst-extras",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "vl-tools",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "VaultLine",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Renders VL Markdown constructs in reading view and live preview the way VaultLine builds them: MultiMarkdown tables, fenced divs, math, cross-references.",
+ "tags": [
+  "cross-references",
+  "citations",
+  "callouts",
+  "embeds",
+  "glossary",
+  "multi-column"
+ ],
+ "textHash": "03e40a5877eea543241e8168fe43ed62e917f384"
+}

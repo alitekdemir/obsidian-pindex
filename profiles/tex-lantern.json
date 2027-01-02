@@ -1,0 +1,87 @@
+{
+ "also": [
+  "editing",
+  "ai"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Suggest Markdown and LaTeX completions while typing",
+  "Accept or dismiss suggestions with Tab and Esc",
+  "Expand plain-language phrases into formulas and structures",
+  "Provide optional AI chat and selection rewriting",
+  "Extract PDF source cards into a Bases table"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Slash commands"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a LaTeX compiler; it suggests Markdown and LaTeX syntax and optionally adds AI help.",
+ "extras": "AI is off by default; local suggestions and practice work offline. API keys are stored in Obsidian's secret storage. Requires Obsidian 1.8.7 or later. Licensed AGPL-3.0.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To let people write formulas and papers in plain words without memorising Markdown or LaTeX symbols.",
+ "primary": "autocomplete",
+ "problem": "Writing Markdown and LaTeX requires memorizing syntax and symbols, and users lack in-context guidance while typing.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "ac7bafbd1c934e8e1e8ce5bc22c05e93109ffacb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claude Code, Codex, other ACP command-line AIs",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code, Codex, other ACP command-line AIs",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "local models (Ollama, LM Studio)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI, Claude, Gemini, OpenRouter, DeepSeek, Qwen, Kimi, Zhipu GLM",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code or Codex",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Keyboard-driven Markdown and LaTeX tutor that shows gray inline suggestions with explanations, accepts with Tab, and optionally uses AI for writing help.",
+ "tags": [
+  "ghost-text",
+  "ai-chat",
+  "keyboard-navigation"
+ ],
+ "textHash": "7283bef64946ec408970c935f574fe96574f695f"
+}

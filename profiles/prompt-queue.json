@@ -1,0 +1,59 @@
+{
+ "also": [
+  "ai",
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Queue a prompt for a chosen agent",
+  "Deliver when the agent is ready or at a set time",
+  "Send a note selection as a prompt",
+  "List waiting and recent deliveries with Cancel",
+  "Read natural-language times such as in 20m or tomorrow 9"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; the Berth CLI path is configurable in settings. Nothing runs at start-up or in the background, and each CLI call is killed after 15 seconds.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Prompts for AI agents had to be typed into the agent's own pane at the right moment, with no way to hold one until the agent was free.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "9a7fb634848f8baee729c5fa9566a68a42540858",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin is a thin surface over Berth's CLI.",
+   "plugin": "Berth",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Berth",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Queues prompts for Berth agents, delivering each when the agent is ready or at a set time, with a side panel listing what is waiting.",
+ "tags": [
+  "ai-agents",
+  "cli",
+  "prompts",
+  "scheduling"
+ ],
+ "textHash": "88fbfca4be1cb4263824f0c30e01a53bf28fdb8d"
+}

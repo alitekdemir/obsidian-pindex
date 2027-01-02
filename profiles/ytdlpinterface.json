@@ -1,0 +1,77 @@
+{
+ "also": [
+  "attachments",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Download video and audio from pasted or right-clicked links",
+  "Search YouTube and download, link or drag results",
+  "Convert and cut existing files with ffmpeg",
+  "Download clips, GIFs, subtitles and thumbnails through presets",
+  "Insert embeds, create notes and fill in video titles"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only. Includes a Windows hosts-file manager for blocking sites, one-click tool installation with SHA-256 checks, background yt-dlp update checks, and interactive tutorials; states no telemetry or accounts.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "video",
+ "problem": "Getting web media into a vault normally means leaving Obsidian, running command-line tools and moving files into the vault by hand.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "9b5eb26509a348e8b2b718a32cd12184c455cffc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Install the BRAT plugin from the community plugins.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "yt-dlp",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "ffmpeg",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "deno",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Desktop panel that downloads video and audio from YouTube and other sites into the vault with yt-dlp, plus conversion, clips and embeds.",
+ "tags": [
+  "yt-dlp",
+  "youtube",
+  "ffmpeg",
+  "subtitles",
+  "gif"
+ ],
+ "textHash": "54aa709dbc6efcde088ae08910993241e4d90a00"
+}

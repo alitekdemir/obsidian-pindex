@@ -1,0 +1,73 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert multiple attachments in one run",
+  "Save chosen files to the vault attachment folder",
+  "Format embeds with a prefix, delimiter and suffix",
+  "Replace Obsidian's Insert attachment command",
+  "Run from ribbon, context menu or mobile toolbar"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Full documentation is an interactive demo vault available online, as a downloadable zip, or through an in-plugin command; beta builds can be installed with BRAT.",
+ "intent": "improve",
+ "intentEvidence": "Optionally let it replace Obsidian's Insert attachment, so that command's hotkey and toolbar button open the multi-file picker too.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "attachments",
+ "problem": "Obsidian's built-in Insert attachment command handles one file per run, so adding many attachments means repeating the picker for each file.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "c08eba093016cb8e5f6ca5ae736349ff45b08715",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same batch-insert goal; configurable link prefix, delimiter and suffix",
+   "plugin": "Add Attachment",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal of importing many files at once; inserts at the cursor rather than appending or creating notes",
+   "plugin": "Bulk Image to File Importer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Covers part of it: inserts the picked files at the cursor as plain embeds, not into a gallery block",
+   "plugin": "Media Viewer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Narrower than it: only batch attachment insertion; adds configurable text around the links",
+   "plugin": "Mobile UX",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Broader than it: any file type, not only images; follows link-format settings",
+   "plugin": "Simple Image Inserter",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Command that opens a multi-select file picker and saves and embeds every chosen file as an attachment at the cursor.",
+ "tags": [
+  "embeds",
+  "batch-processing"
+ ],
+ "textHash": "c0a4a655c9504acca41d4886f625bac751ab487c"
+}

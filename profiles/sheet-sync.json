@@ -1,0 +1,71 @@
+{
+ "also": [
+  "import",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read CSV vault files or published Google Sheets CSV links as sources",
+  "Create one note per row with typed column properties",
+  "Update existing notes matched by a key column without touching manual edits",
+  "Apply optional body templates between section markers",
+  "Preview sync without writing changes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: core free; Pro (19 USD one-time via Polar license key) unlocks unlimited mappings, XLSX support and scheduled sync; write-back to the sheet is planned for v1.1. Open source (MIT) with an honor-system license gate; no telemetry, no account needed for the free version.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "csv",
+ "problem": "Obsidian has no way to turn spreadsheet rows into notes and keep them updated when the sheet changes without overwriting your own edits.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "6b66aad8e5ec545eae5aed404143d32c5e4c987f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync CSV and XLSX spreadsheets or published Google Sheets with notes in Obsidian.",
+   "plugin": "Google Sheets",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Get a license through Polar, then paste the license key in the plugin settings.",
+   "plugin": "Polar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Google Sheets",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Sheet Sync Pro",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Sync tool that turns CSV and XLSX spreadsheets or published Google Sheets into notes, updating existing notes by a key column on re-sync.",
+ "tags": [
+  "spreadsheet",
+  "excel",
+  "one-way-sync",
+  "freemium"
+ ],
+ "textHash": "f2b34cccc3eef88107253189ed628835f2ba9d56"
+}

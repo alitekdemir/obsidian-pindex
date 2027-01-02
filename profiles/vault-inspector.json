@@ -1,0 +1,57 @@
+{
+ "also": [
+  "files",
+  "links"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Detect broken wiki, markdown and embed links",
+  "Find orphan attachments and empty notes",
+  "Identify duplicate files by name, size and SHA-256 hash",
+  "Report frontmatter type inconsistencies and watched tag usage",
+  "Export Markdown reports and apply confirmed fixes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Outgoing links",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a file browser or note previewer; it scans the vault for maintenance problems and reports findings.",
+ "extras": "Scans are read-only and never modify, move or delete files; the only writes are exported reports and fixes confirmed in a dialog. External link checking is opt-in and makes network requests. Fix actions can be turned off in settings. The same scanner logic is available as a read-only CLI for automation and CI.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Long-lived vaults collect broken links, unreferenced attachments, duplicates and inconsistent properties, and Obsidian gives no single place to find them.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "d7ce6fd7166b00fec24f4691f692ff883267ea7d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Excalidraw Markdown files are ignored by default when they include the excalidraw-plugin frontmatter key.",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Read-only scanner that reports broken links, orphan attachments, duplicate files, frontmatter type drift, tag usage and oversized files in a vault.",
+ "tags": [
+  "broken-links",
+  "orphan-notes",
+  "duplicate-detection",
+  "vault-health",
+  "cli"
+ ],
+ "textHash": "e7d0ed3e310f2f6c0c60b328a2dac02b1754545c"
+}

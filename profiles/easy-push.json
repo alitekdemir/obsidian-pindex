@@ -1,0 +1,78 @@
+{
+ "also": [
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Review changed files with a read-only diff preview",
+  "Create commits with custom or timestamp messages",
+  "Push selected files or all changes to a Git remote",
+  "Show file status markers in the file explorer",
+  "Set up a Git remote from inside Obsidian"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; Obsidian mobile is unsupported because it needs a local shell to run Git. Runs local git commands only, with no accounts, telemetry, or backend.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "git",
+ "problem": "Obsidian has no built-in way to commit and push vault changes to a Git remote without opening a terminal.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "509301f6b5bada842e2ffc73bf8eae4fe51d65b2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Create an empty repository on GitHub, GitLab, Bitbucket, Gitea, Forgejo, or any normal Git host.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Create an empty repository on GitHub, GitLab, Bitbucket, Gitea, Forgejo, or any normal Git host.",
+   "plugin": "GitLab",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Create an empty repository on GitHub, GitLab, Bitbucket, Gitea, Forgejo, or any normal Git host.",
+   "plugin": "Bitbucket",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Create an empty repository on GitHub, GitLab, Bitbucket, Gitea, Forgejo, or any normal Git host.",
+   "plugin": "Gitea",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Create an empty repository on GitHub, GitLab, Bitbucket, Gitea, Forgejo, or any normal Git host.",
+   "plugin": "Forgejo",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Git push interface that reviews changed files, creates commits, and pushes them to a Git remote without a terminal.",
+ "tags": [
+  "github",
+  "gitlab",
+  "gitea",
+  "diff"
+ ],
+ "textHash": "a85f7c6e3b75aaff84977eb0ee6935a78b65426d"
+}

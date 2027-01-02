@@ -1,0 +1,104 @@
+{
+ "also": [
+  "project-management",
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Manage tasks from checkbox lines in notes",
+  "Show kanban board and project pages",
+  "Plan tasks on a calendar and daily routines",
+  "Track focus time with timers and logs",
+  "Review overdue tasks and project deadlines"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Formerly Task Hub; renamed to Yukti in 2.0.0 because another plugin used that name. README is mostly a changelog. Works offline; no network calls.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Obsidian checkboxes are plain lines with no board, calendar, project view, or time tracking around them.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "c424c95b872358536f1dfda02b721747e1e567a4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Works with Day Logger 2.0: one timer at a time, with an offer to go back to the paused one.",
+   "plugin": "Day Logger",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Works in a Work OS vault. On its first start beside Work OS Logger it sets itself up",
+   "plugin": "Work OS Logger",
+   "type": "integrates"
+  },
+  {
+   "evidence": "it works with TaskNotes files too.",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Tasks in the Calendar plugin: dots on their days (red = deadline, accent colour = planned)",
+   "plugin": "Calendar plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Daily notes follow Periodic Notes, or Obsidian's Daily notes.",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Day Logger",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Work OS Logger",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Calendar plugin",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Periodic Notes",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 2
+ },
+ "summary": "Task and project manager that turns checkboxes in notes into a kanban board, calendar, to-do list, routines, and focus timer.",
+ "tags": [
+  "tasks-plugin",
+  "tasknotes",
+  "kanban",
+  "time-tracking",
+  "daily-notes",
+  "checkboxes"
+ ],
+ "textHash": "9959ac2f47338ad9c0c209979a5c7233fcd2ee9b"
+}

@@ -1,0 +1,69 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync encrypted notes and attachments through a self-hosted HTTPS server",
+  "Pair a second device with a single-use code",
+  "Save conflict copies when both devices edit the same path",
+  "Check Markdown and embeds for NotePix image references",
+  "Compress text and deduplicate identical attachments"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": "Not an integration with the Pocket read-later service; it syncs vault files through a self-hosted server.",
+ "extras": "Interface is in Chinese; version 0.2.0 is intended for one person and one small vault per server instance; no version restore UI or automatic history pruning; neither component has been independently audited; hosting may cost money; the local settings file stores the key and token in plaintext.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Users who want to sync notes and attachments between devices through a server they control have no built-in way to do it with encryption and conflict handling.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "6c701a2a9c58643ae8aa6ad2a04551c51260bdb8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The pairing experience was inspired by Shouji Diannao.",
+   "plugin": "Shouji Diannao",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Private images require NotePix and the appropriate repository access on each device.",
+   "plugin": "NotePix",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Linux host with Docker Compose, OpenSSL and an HTTPS reverse proxy",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "NotePix",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Self-hosted encrypted sync for notes and attachments, pairing devices with one-time codes and keeping conflict copies.",
+ "tags": [
+  "self-hosted",
+  "encryption",
+  "end-to-end-encryption",
+  "docker",
+  "conflict-resolution"
+ ],
+ "textHash": "24abc72377f63297c3e7a29579222cee38e07b0d"
+}

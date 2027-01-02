@@ -1,0 +1,76 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Build selected notes into a zip archive or folder website",
+  "Filter notes by path and property with regular expressions",
+  "Encrypt the site with a password",
+  "Export notes to PDF in the browser",
+  "Provide search, graph, backlinks and outline in the site"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish",
+   "Graph view",
+   "Backlinks",
+   "Search",
+   "Outline",
+   "Page preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "The password is stored in plain text in the plugin's data.json; PDFs are not encrypted; the site targets Chromium 123+ and Safari 18+; archives are limited to 4 GB and 65,535 files.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Obsidian has no built-in way to export a chosen set of notes as a self-contained, read-only website that opens from a file or can be hosted.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "d4c83daa6f7622d476bbe5d6105e495ba400064c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The same files also work on a web server or on GitHub Pages as they are.",
+   "plugin": "GitHub Pages",
+   "type": "integrates"
+  },
+  {
+   "evidence": "To build from the command line, and for the tests: owpr 0.5.0",
+   "plugin": "owpr",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "owpr",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Static site builder that turns selected notes into a read-only website archive or folder, with search, graph, backlinks, encryption and PDF export.",
+ "tags": [
+  "static-site",
+  "github-pages",
+  "encryption",
+  "backlinks",
+  "offline"
+ ],
+ "textHash": "203411e45b38c6a4cd02b20bf0f6fcd865134308"
+}

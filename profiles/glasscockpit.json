@@ -1,0 +1,93 @@
+{
+ "also": [
+  "ai",
+  "tasks"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run Claude Code, Codex, FCC and custom commands in terminal tabs",
+  "Show usage limits, context size and GitHub searches on a dashboard",
+  "Resume sessions from handoff notes",
+  "Send alerts when AI sessions finish or ask questions",
+  "Open and edit file paths from terminal output with Cmd+click"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Command palette",
+   "Task lists",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an aviation tool; it runs terminal tabs for AI coding agents inside Obsidian.",
+ "extras": "macOS and Windows only; FCC is macOS-only. Skipping permission prompts runs Claude with --dangerously-skip-permissions. No telemetry; not affiliated with Anthropic or Obsidian.",
+ "intent": "alternative",
+ "intentEvidence": "Glasscockpit was inspired by the Agentic OS plugin from skaile.de and is an independent rebuild",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in terminal for running AI coding agents such as Claude Code or Codex inside a vault, so users must switch applications for that work.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "16053ea5494819fd542d615ad97f8c2a507ab03e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Glasscockpit was inspired by the Agentic OS plugin from skaile.de and is an independent rebuild",
+   "plugin": "Agentic OS plugin",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Terminal tabs for Claude Code, Codex, FCC, custom commands and shells.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Terminal tabs for Claude Code, Codex, FCC, custom commands and shells.",
+   "plugin": "Codex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "FCC",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "NVIDIA key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Terminal-tab runner that executes Claude Code, Codex, FCC, custom commands and shells inside Obsidian with a dashboard for usage, tasks and handoffs.",
+ "tags": [
+  "claude-code",
+  "codex",
+  "github",
+  "telegram",
+  "macos",
+  "windows",
+  "ai-agents"
+ ],
+ "textHash": "fca7293d3f2fd47063bbddd46b0ef67198977483"
+}

@@ -1,0 +1,44 @@
+{
+ "also": [
+  "commands"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Group context-menu items by contributing plugin",
+  "Switch globally between labelled sections and submenus",
+  "Set per-plugin presentation overrides including ignore",
+  "Inspect interception diagnostics for identified and unidentified contributors",
+  "Style section headings as bold, underlined, dimmed and non-clickable"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a menu or command-palette builder; it only regroups existing context-menu items contributed by other plugins.",
+ "extras": "Relies on runtime interception of Menu.prototype.addItem rather than a public extension point, so detection is best-effort and load-order dependent; submenus fall back to labelled sections if MenuItem.setSubmenu is unavailable.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author notes that installing more community plugins makes their context-menu contributions cluttered, so finding a wanted command means scrolling through unrelated options.",
+ "primary": "interface",
+ "problem": "Context menus become cluttered and hard to scan as more community plugins add their own items to them.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "3c87870b22afb307471ddca3490d10e041e2704d",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Context-menu organiser that groups community-plugin menu items into labelled sections or submenus, with per-plugin overrides.",
+ "tags": [
+  "context-menu",
+  "plugin-management"
+ ],
+ "textHash": "1fbadecea5b49cbbfa8d5dd71253f5a658e79dd6"
+}

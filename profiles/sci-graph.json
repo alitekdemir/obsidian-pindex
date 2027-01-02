@@ -1,0 +1,80 @@
+{
+ "also": [
+  "research"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Map publications by citations and meaning",
+  "Rank unread works for reading",
+  "Import RIS, BibTeX and CSL-JSON files",
+  "Fetch metadata from OpenAlex and Crossref",
+  "Export corpus as a shareable vault"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only and requires Obsidian 1.13.7 or later; downloads local embedding models after consent, with no account or telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "graph",
+ "problem": "Scientific publications stored as Markdown notes have no built-in map of their citations, topics, or unread cited works.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "123aa25f56da0a85422920355b4a4ecff94cfde4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "OpenAlex and Crossref are asked for the metadata and reference lists of your works",
+   "plugin": "OpenAlex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAlex and Crossref are asked for the metadata and reference lists of your works",
+   "plugin": "Crossref",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Semantic Scholar (api.semanticscholar.org) is asked only by the command Get the abstracts from Semantic Scholar",
+   "plugin": "Semantic Scholar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Import RIS, BibTeX or CSL-JSON files from Zotero, ResearchRabbit and others.",
+   "plugin": "Zotero",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAlex API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Knowledge graph builder that maps scientific publications in Markdown notes by citations and semantic similarity.",
+ "tags": [
+  "knowledge-graph",
+  "citations",
+  "openalex",
+  "crossref",
+  "semantic-scholar",
+  "bibtex",
+  "zotero"
+ ],
+ "textHash": "4eb9bd66bd8665977227dbac3905298823760af1"
+}

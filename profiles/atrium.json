@@ -1,0 +1,100 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show your day as cards that fill the page as tiles",
+  "Add, arrange, resize and drag cards; switch workspaces by name",
+  "Read from your notes and write changes back to them",
+  "Run 21 modules: daily note, agenda, calendar, tasks, weather, clock, pomodoro, files and more",
+  "Open from the ribbon or command palette, optionally on startup"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Files",
+   "Web viewer",
+   "Audio recorder",
+   "Task lists",
+   "Workspaces"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an operating system; it is a card-based homepage and workspace inside Obsidian.",
+ "extras": "Freemium: nine modules marked ● (Music, Podcasts, Recorder, Terminal, Web page, Focus, Time machine, Trends, Memorize) need an Atrium Complete license with a 30-day trial from Settings → Atrium; each module's settings and keys live in the guide at atrium-md.com, not this README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "workspaces",
+ "problem": "Obsidian's panes show notes, but there is no way to build a modular homepage that lays out notes, tasks, weather and tools together as cards.",
+ "profiledAt": "2026-12-30",
+ "provider": "PrimeIntellect",
+ "readmeHash": "a0f991fd65e35c02e43c425ca89860989b97d1d8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "search the web with DuckDuckGo unless Obsidian's Web viewer names another engine",
+   "plugin": "Obsidian's Web viewer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A spoken command can ask Claude Code, in a terminal card, if you turn that on",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Atrium reads events from icalBuddy if you have it installed",
+   "plugin": "icalBuddy",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Atrium Complete checks your license key with Polar, once on each device",
+   "plugin": "Polar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Atrium Complete license",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "speech service key (ElevenLabs, OpenAI, or self-run)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python 3 or expect",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "icalBuddy",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 2
+ },
+ "summary": "Modular homepage and workspace that shows your notes and tools as cards on pages, with 21 modules for daily notes, tasks, weather, music and more.",
+ "tags": [
+  "dashboard",
+  "freemium",
+  "daily-notes",
+  "weather"
+ ],
+ "textHash": "33f37653e3ace810e5d57a38aeec30cdc2f07872"
+}

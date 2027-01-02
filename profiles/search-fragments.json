@@ -1,0 +1,57 @@
+{
+ "also": [
+  "ai",
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Check the active note against web sources",
+  "Find notes changed since the last check",
+  "Write a verdict block with Found, Leads, Contradicted, or Not reachable",
+  "Tag checked points and list source URLs",
+  "Cap batch size and skip oversized notes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a note search tool; it sends note text to an external service to check claims and writes verdict blocks.",
+ "extras": "Note text is sent to searchfragments.com; without an API key a free daily limit applies and checks stop on HTTP 429. Notes over 100,000 characters are skipped.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "research",
+ "problem": "Notes accumulate claims that are never verified against outside sources, and there is no record of which points hold up.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "9c26f11f7bf66f7e734c31120c1a58ab7e90e3f7",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "searchfragments.com",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Search Fragments API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Checks notes against web sources and writes a verdict block tagging each point Found, Leads, Contradicted, or Not reachable.",
+ "tags": [
+  "web-search",
+  "citations",
+  "api-key"
+ ],
+ "textHash": "37788748f4ec8a11ef430fb2d1e10fc98c272d14"
+}

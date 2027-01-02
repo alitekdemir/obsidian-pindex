@@ -1,0 +1,57 @@
+{
+ "also": [
+  "appearance",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Mark AI-authored blocks with HTML comment markers",
+  "Render a colored left spine and source badge in Live Preview and Reading View",
+  "Claim an AI block as human by stripping both markers",
+  "Configure source colors, gradients and badge dots",
+  "Copy agent rule snippets for AGENTS.md or system prompts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview",
+   "Themes and CSS snippets"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an AI writing or chat tool; it only marks and styles blocks that were already written by AI.",
+ "extras": "Publishes an open, vendor-neutral ai-block comment spec so other tools can emit markers; interface follows Obsidian's language setting (English or Simplified Chinese); exposes CSS variables for theme overrides.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted to separate authorship metadata from visual presentation so AI-written paragraphs can be told apart without changing the Markdown syntax or breaking Live Preview.",
+ "primary": "annotation",
+ "problem": "When AI assistants and automation write into a vault, it becomes hard to tell which paragraphs are the user's own thinking and which were generated.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "26f77f162df24b6fb502d2ef1e773a1ad737ba2a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Compatible skills like Save to Obsidian also support emitting ai-block markers automatically.",
+   "plugin": "Save to Obsidian",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Plugin that marks AI-authored Markdown blocks with HTML comment markers and shows them with a colored left spine and source badge.",
+ "tags": [
+  "ai-agents",
+  "claude",
+  "antigravity",
+  "color-coding",
+  "live-preview"
+ ],
+ "textHash": "0ee3482f2caca7d8445934cf46c882ccc524969c"
+}

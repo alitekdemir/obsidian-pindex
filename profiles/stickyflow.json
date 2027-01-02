@@ -1,0 +1,56 @@
+{
+ "also": [
+  "drawing",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render sfl code blocks as interactive diagrams",
+  "Pan, zoom and select shapes in the diagram",
+  "Edit shapes and links on the canvas or in a code view",
+  "Restyle and add shapes from the SFL palette",
+  "Export diagrams as PNG or SVG"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid",
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a sticky-note or kanban tool; it renders SFL diagram code blocks inside notes.",
+ "extras": "Built on the stickyflow.js library (SFL 1.12); on mobile and in export, print and PDF it falls back to a static SVG render. Live diagram state is not written back into the note.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "A diagram kept outside the note drifts out of sync with the idea; an SFL diagram is just text, so it stays inside the note and version-controls with it.",
+ "primary": "visualization",
+ "problem": "Diagrams usually live outside notes as separate whiteboards or pasted screenshots that go stale, so there is no diagram that stays in sync with the note text.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "2e2f94715ae4e41831bfb745ef1bab66dc12415b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "install the Local REST API community plugin",
+   "plugin": "Local REST API",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Renders fenced sfl code blocks as interactive diagrams that can be panned, zoomed, edited on the canvas or in code, and exported as PNG or SVG.",
+ "tags": [
+  "diagrams",
+  "svg",
+  "png",
+  "code-blocks"
+ ],
+ "textHash": "fac5a09357d9d0f2846a305be261cda9bd42c74e"
+}

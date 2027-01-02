@@ -1,0 +1,83 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Audit the publish set before publishing, scoring it 0–100 with a BLOCK, REVIEW, or CLEAR verdict",
+  "Detect public notes linking to, embedding, or exposing private notes, folders, draft notes, and attachments",
+  "Scan public notes for secrets, personal data, sensitive frontmatter, hidden comments, and local targets in raw HTML",
+  "Check broken links, broken embeds, ambiguous short links, oversized attachments, and live Dataview/Bases queries",
+  "Generate redacted safe copies and Markdown/CSV audit reports with masked evidence (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a publishing tool; it only audits the publish set before publishing and never publishes or blocks anything itself.",
+ "extras": "Freemium: the direct audit is free and 100% local; Pro ($3.99 one-time via Polar) adds embed-chain leaks, private-only attachments, watchwords, safe copies, and reports. The only network call is license validation on activation; no note content, file names, or telemetry ever leave. MIT-licensed source in-repo; README warns it is a scanner, not a guarantee.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Excluding a private folder does not make a published Obsidian site private: public notes still link to private notes by name, embeds pull private content in, and publishers copy private-only attachments that sit reachable by URL.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "a19bdd34a168f2135e8fecc7b99fc5ab03311145",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the pre-flight check you run before every publish — Obsidian Publish, Quartz, Hugo, GitHub Pages",
+   "plugin": "Obsidian Publish",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Quartz-style publishers copy attachments that only private notes use, so they sit reachable by URL",
+   "plugin": "Quartz",
+   "type": "integrates"
+  },
+  {
+   "evidence": "before every publish — Obsidian Publish, Quartz, Hugo, GitHub Pages, or just sending a note to a client",
+   "plugin": "Hugo",
+   "type": "integrates"
+  },
+  {
+   "evidence": "before every publish — Obsidian Publish, Quartz, Hugo, GitHub Pages, or just sending a note to a client",
+   "plugin": "GitHub Pages",
+   "type": "integrates"
+  },
+  {
+   "evidence": "sold through Polar, which handles checkout, sales tax, and emails your license key",
+   "plugin": "Polar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Polar license",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Pre-publish leak and breakage audit that scores the publish set 0–100 and flags private-note links, exposed attachments, secrets, and broken embeds.",
+ "tags": [
+  "privacy",
+  "redaction",
+  "api-key",
+  "quartz",
+  "hugo",
+  "github-pages",
+  "dataview"
+ ],
+ "textHash": "cdc32e3690bf6c838abb2894a9de7afe0db6cf95"
+}

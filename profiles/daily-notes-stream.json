@@ -1,0 +1,93 @@
+{
+ "also": [
+  "interface",
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Display daily notes as one scrolling timeline, newest first",
+  "Search text across every daily note",
+  "Jump to a date or scroll back to the newest note",
+  "Fold headings and lists and remember folded sections",
+  "Show note properties and linked mentions per note"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a tool for creating or editing daily notes; it only displays existing ones in a read-only timeline.",
+ "extras": "Read-only by design; requires Obsidian 1.14.4 or later; no telemetry or account; tested on five years of daily notes on desktop and iOS; on phones and tablets wide tables, Bases and Kanban Bases are reshaped into cards and YouTube embeds show as preview images.",
+ "intent": "improve",
+ "intentEvidence": "It works with the daily notes you already have.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "dates",
+ "problem": "Daily notes live in separate files, so reading back through a journal means opening notes one at a time instead of scrolling through them.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "a8226e807c116adf654c4f37342ab985c8173ea5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If you use Periodic Notes with its daily notes turned on, the stream uses Periodic Notes' folder and format instead.",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With the Calendar plugin open, the day you're reading is highlighted as you scroll",
+   "plugin": "Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Templates made with the core Templates plugin or with Templater are recognized when empty notes are hidden.",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Dataview tables and Bases are shown the way Obsidian shows them",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "To edit notes in a feed, try a plugin such as Daily Notes Editor.",
+   "plugin": "Daily Notes Editor",
+   "type": "inspired"
+  },
+  {
+   "evidence": null,
+   "plugin": "Logseq",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Daily notes (core plugin)",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Periodic Notes",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Read-only view that shows existing daily notes as one continuous, infinitely scrolling journal timeline with search and date jump.",
+ "tags": [
+  "daily-notes",
+  "journaling",
+  "reading",
+  "scrolling",
+  "backlinks"
+ ],
+ "textHash": "6f33f95fa1668a59002b086cf5f92729b90825c2"
+}

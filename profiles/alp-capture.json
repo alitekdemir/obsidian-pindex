@@ -1,0 +1,66 @@
+{
+ "also": [
+  "editing",
+  "dates"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Write or dictate a journal entry",
+  "Wrap text with user-defined modifiers",
+  "Suggest modifiers from recent entries",
+  "Save each entry as a timestamped file",
+  "Insert the entry into today's journal note"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop insertion into today's note needs a reader program set in settings; without one, entries stay as files only. JEV is off unless jev.enabled is exactly true and never runs on the phone.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built at the request of Dominik, who asked for a mobile Obsidian dashboard with \"zero questions. Just drive.\"",
+ "primary": "writing",
+ "problem": "Journal entries typed into a note lose the time and method of capture, and capturing quickly on a phone is awkward.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "db60726abf78ef7b8701693b4d97a9b51e425c67",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Work Journal reads every entry file, and a script of its own carries into his day note",
+   "plugin": "Work Journal",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "reader program (reader.command)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "JEV suggester program",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Journal capture dashboard that saves each entry as its own timestamped file, with custom wrap modifiers, suggestions, and optional insertion into today's note.",
+ "tags": [
+  "journaling",
+  "quick-capture",
+  "timestamps",
+  "daily-notes"
+ ],
+ "textHash": "60a26af455c81b01c4254ce6846c915673307ca8"
+}

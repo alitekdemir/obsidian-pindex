@@ -1,0 +1,57 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vaults across devices via a self-hosted CouchDB server",
+  "Encrypt vault data end-to-end",
+  "Configure CouchDB connection details in settings",
+  "Import setup via Setup URI or QR code"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "README warns to back up the vault before initial setup and disable other synchronisation tools for that vault to avoid competing writes.",
+ "intent": "alternative",
+ "intentEvidence": "Derived from Self-hosted LiveSync.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Users who want self-hosted vault synchronisation across devices with end-to-end encryption have no built-in option in Obsidian.",
+ "profiledAt": "2026-12-31",
+ "provider": "PrimeIntellect",
+ "readmeHash": "a16e90861f7d3e2bb8a41116cd353ee8469a8bd5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Derived from Self-hosted LiveSync.",
+   "plugin": "Self-hosted LiveSync",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "CouchDB 3.x server",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Self-hosted sync plugin that keeps vaults in sync across devices using CouchDB with end-to-end encryption.",
+ "tags": [
+  "couchdb",
+  "end-to-end-encryption",
+  "self-hosted",
+  "qr-code"
+ ],
+ "textHash": "c6b97d1d7f9fa7a3a41b284ffcb785ac25856386"
+}

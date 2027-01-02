@@ -1,0 +1,70 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [
+  "traders"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Log trades as Markdown notes",
+  "Import trades from CSV and platform files",
+  "Compute P&L, win rate and drawdown",
+  "Run daily and weekly reviews",
+  "Show session plan and trade gate"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general diary or daily-notes journal; it logs and analyzes trading activity.",
+ "extras": "Journal logging, reviews, accounts and statistics work offline without an account; TrueVision options and order flow require paid TrueVision keys. Backgrounds are a separate download. The plugin makes network requests to Forex Factory, Yahoo Finance, news feeds and other services.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "finance",
+ "problem": "Traders lack a private, offline place inside Obsidian to log trades and review their performance without a separate journaling service.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "813a10e3d8f492e937ce9ad532e6ad41cbc5a242",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "TrueVision's options and order flow pages need your own TrueVision keys",
+   "plugin": "TrueVision",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "TrueVision keys",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Databento key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "yt-dlp and ffmpeg",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Local-first trading journal that stores each trade as a Markdown note and adds analytics, reviews, a calendar and optional market data.",
+ "tags": [
+  "dashboard",
+  "statistics",
+  "local-first",
+  "offline"
+ ],
+ "textHash": "ba49fc9d00fe79ef78f90e816fcddcc376306f88"
+}

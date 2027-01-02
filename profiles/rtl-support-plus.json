@@ -1,0 +1,56 @@
+{
+ "also": [
+  "tables"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Set note text direction LTR/RTL/Auto via command palette and status bar",
+  "Flip Arabic-heavy tables right-to-left automatically in Reading view and Live Preview",
+  "Detect table direction from whole-table Arabic-script share with adjustable threshold setting",
+  "Keep original RTL Support settings: per-file direction, front matter, YAML preview, note title",
+  "Apply note direction to canvas cards and embeds"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Installs as its own plugin (rtl-support-plus) next to the original RTL Support; disable the original so only one RTL plugin is enabled, and copy data.json from the original plugin folder to keep old settings.",
+ "intent": "improve",
+ "intentEvidence": "This build keeps all of that and adds one feature: every table gets its own direction",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "rtl",
+ "problem": "RTL Support sets one direction for a whole note, so an Arabic table inside an LTR note cannot flip on its own.",
+ "profiledAt": "2026-12-31",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ce216e3a76c7fa73a9a628b824dd7b814314e250",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A modified build of esm7's RTL Support plugin for Obsidian.",
+   "plugin": "RTL Support",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Modified build of RTL Support adding automatic per-table direction: tables written mainly in Arabic render right-to-left.",
+ "tags": [
+  "arabic",
+  "yaml"
+ ],
+ "textHash": "cfb292b9effa20d51176e502e529851bc3d86cef"
+}

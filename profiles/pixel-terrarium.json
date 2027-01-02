@@ -1,0 +1,63 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Overlay live pixel-art weather on panes",
+  "Grow a companion tree through six stages",
+  "Place branch-anchored decorations and seasonal packages",
+  "Trigger New Year and birthday fireworks with countdown",
+  "Animate wildlife visitors and weather-to-tree interactions"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a pixel-art editor or drawing tool; it renders an ambient weather and tree overlay on the workspace.",
+ "extras": "Weather and tree can be enabled or disabled independently; weather uses Open-Meteo with no API key, and the README states no analytics or personal data are collected. Documentation is provided in English and French.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "appearance",
+ "problem": "Obsidian workspaces are visually static, with no ambient, weather-driven decoration that changes while you write.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "d8c200b55f287085ec024e7bf04ffa1b61b9a840",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Uses Open-Meteo (Paris configured by default 48.8566, 2.3522, changeable via city search).",
+   "plugin": "Open-Meteo",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install the BRAT community plugin in Obsidian.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Open-Meteo",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Ambient pixel-art overlay that shows live weather over writing panes and grows a companion tree that reacts to rain, snow, wind and seasons.",
+ "tags": [
+  "weather",
+  "animation",
+  "gamification",
+  "widgets"
+ ],
+ "textHash": "95dbe52de8b472d34a80803d190886c31c68d5c5"
+}

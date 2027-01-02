@@ -1,0 +1,66 @@
+{
+ "also": [
+  "templating"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Granola meetings via OAuth",
+  "Import notes, summaries, and transcripts",
+  "Link attendees to person notes by email",
+  "Customize output with templates",
+  "Deduplicate meetings by ID"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; Granola API key is stored unencrypted in the vault and requires a Business or Enterprise plan.",
+ "intent": "alternative",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "The author found other Granola plugins lacking for their workflow, missing private notes import, attendee Person note linking, and template/frontmatter customization.",
+ "primary": "integrations",
+ "problem": "Obsidian cannot import Granola meeting content, and existing Granola plugins were too complex or lacked attendee linking, private notes, and template customization.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "25838b39f6485ebed07a3160f4f8e8a64ce1d079",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Granola",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Granola",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Granola API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Meeting sync tool that imports Granola notes, summaries, and transcripts into Obsidian via OAuth and customizable templates.",
+ "tags": [
+  "oauth",
+  "api-key",
+  "mcp",
+  "meeting-notes",
+  "auto-linking",
+  "email",
+  "duplicate-detection"
+ ],
+ "textHash": "cf406788d0c18e6270b38fbe546f8b3492730112"
+}

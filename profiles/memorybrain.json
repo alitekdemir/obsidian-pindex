@@ -1,0 +1,70 @@
+{
+ "also": [
+  "integrations",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Download saved memories as Markdown notes into MemoryBrain/",
+  "Push note edits, renames, new notes and deletions back to Memory Brain",
+  "Send a chosen vault note to Memory Brain from the command palette",
+  "Sync project notes and tasks two-way",
+  "Sign in with OAuth and run scheduled or manual syncs"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a spaced-repetition or memory-training tool; it syncs a remote AI memory service into one vault folder.",
+ "extras": "Free during the beta; sign-in tokens are stored in the plugin's data.json in .obsidian. One account per vault, no bulk import of existing notes, and project file headings are in Spanish. Sync logic is tested against a fake server and end to end.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author notes that two-way sync is where notes get lost, so the sync rules lean toward never deleting anything when in doubt.",
+ "primary": "syncing",
+ "problem": "Memories saved in ChatGPT or Claude stay inside that service, with no local Markdown copy you can read, edit or keep in your vault.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "6ade5a866aedbc41c7c37ef031525ed22f9ca33d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Memory Brain is a memory that ChatGPT, Claude and other AI apps share through a remote MCP server.",
+   "plugin": "ChatGPT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Memory Brain is a memory that ChatGPT, Claude and other AI apps share through a remote MCP server.",
+   "plugin": "Claude",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Memory Brain account",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Memory Brain",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Two-way sync between a Memory Brain account and a MemoryBrain/ folder, turning memories saved in ChatGPT and Claude into Markdown notes.",
+ "tags": [
+  "mcp",
+  "two-way-sync",
+  "claude",
+  "ai-chat",
+  "privacy"
+ ],
+ "textHash": "2a8b7d5c11fdf20bc1120f0a93d50e52e9b358b7"
+}

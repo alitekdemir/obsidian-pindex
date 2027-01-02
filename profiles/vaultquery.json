@@ -1,0 +1,94 @@
+{
+ "also": [
+  "csv",
+  "json"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Query notes, properties, tasks, tables, CSV and JSON files, and SQLite databases using SQL",
+  "Edit data with INSERT, UPDATE, or DELETE statements or inline grid editing",
+  "Render results as interactive grids, charts, calendars, Markdown tables, or JavaScript templates",
+  "Preview changes to notes, data files, and image metadata before applying them",
+  "Automate changes with SQL triggers and inline form buttons"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Task lists",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not read-only querying: it also edits notes, data files, and image metadata via SQL writes, inline edits, and triggers.",
+ "extras": "Network use: downloads sql.js WASM from jsDelivr when needed and exifkit WASM from GitHub Releases on first CR3 read or image edit; startup release check via GitHub API can be turned off; natural-language requests send the request, schema, property names, and any configured API key to a model server (off by default); remote CSV/JSON downloads are off by default. External folders are read-only and disabled by default; writes to attached SQLite databases need a separate setting. Full documentation and an online sandbox vault live elsewhere.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "Obsidian offers no SQL interface to query and edit notes, properties, tasks, tables, CSV/JSON files, and SQLite databases together.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "eeba8a996563670e488a96d62adb47100cb33334",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Shared controls for the CSV, JSON, and SQLite viewers",
+   "plugin": "obsidian-file-view",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Debug logging",
+   "plugin": "obsidian-debug-logger",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Release checks and update notices",
+   "plugin": "obsidian-update-notice",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The configured model server, such as Kilo or a local Ollama",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The configured model server, such as Kilo or a local Ollama",
+   "plugin": "Kilo",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Integrations: the Obsidian CLI and a plugin API.",
+   "plugin": "Obsidian CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Kilo or Ollama model server",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "model server API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "SQL query engine for vault notes, properties, tasks, tables, CSV/JSON files, and SQLite databases, with grid, chart, calendar, and Markdown output.",
+ "tags": [
+  "sql",
+  "sqlite",
+  "query-language",
+  "llm",
+  "exif"
+ ],
+ "textHash": "8279a5f3e4347327aebb4e002adaada193f8c440"
+}

@@ -1,0 +1,63 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import Kindle notebook exports via file picker or from the vault",
+  "Format highlights into readable Markdown notes",
+  "Save generated notes to a chosen folder",
+  "Query Goodreads to add a book page link",
+  "Configure notebook and note locations in settings"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "PDF exports made directly on a Kindle device are supported but lack chapter titles; the README recommends exporting from the Kindle app on iOS or Android.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Kindle highlights exported from the Kindle app arrive as an HTML or PDF file that is awkward to read and keep organized inside Obsidian.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "8d9aabf8eed4f791a7dae84ed2ca7be42a05a8e3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the plugin searches Goodreads for the book and adds a link to the page",
+   "plugin": "Goodreads",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Kindle app",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Goodreads",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Plugin that imports a Kindle highlights export (HTML or PDF) and saves the highlights as formatted Markdown notes in the vault.",
+ "tags": [
+  "kindle",
+  "highlights",
+  "goodreads",
+  "reading"
+ ],
+ "textHash": "098e246cf6099ff2a1949594d3e04acffbb84bd3"
+}

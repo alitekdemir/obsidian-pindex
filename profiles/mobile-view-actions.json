@@ -1,0 +1,51 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Collapse extra header action buttons into a menu",
+  "Scroll extra header actions horizontally on the web interface",
+  "Open the ribbon from the native bottom navigation bar",
+  "Customize menu layout, labels, icon size and row limits",
+  "Add an Open ribbon command to the command palette"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Runs only on mobile; tested on Android with Obsidian 1.16.2 and the desktop mobile emulator, with iOS and earlier versions unverified. Relies on internal native-interface APIs that may change between releases; long presses and custom context menus on third-party buttons are not forwarded. No telemetry, network requests or accounts.",
+ "intent": "improve",
+ "intentEvidence": "Keep your note title readable when plugins add buttons to the mobile header.",
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "On mobile, plugin-added buttons crowd out the note title in the header, and the ribbon cannot be opened from the native phone interface.",
+ "profiledAt": "2027-01-01",
+ "provider": "Decart",
+ "readmeHash": "59b84f90c532a102c14cb4cfd7a2e7e184d2d98b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Buttons without a known role, including Commander actions, are treated as extras.",
+   "plugin": "Commander",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Mobile-only plugin that collapses extra header action buttons into a customizable menu and adds ribbon access from the native bottom navigation bar.",
+ "tags": [
+  "ribbon",
+  "toolbar",
+  "android",
+  "touch",
+  "localization"
+ ],
+ "textHash": "78001ad53a42cb1531df7ed0099ec36559277433"
+}

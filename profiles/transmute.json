@@ -1,0 +1,93 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Turn plain-language instructions into regex, replacement and explanation via a local OpenAI-compatible LLM",
+  "Preview every match before/after with per-match Replace and Keep checkboxes before anything is written",
+  "Apply replacements through the editor API with one-step undo and a pre-apply version snapshot",
+  "Screen patterns for catastrophic backtracking and time them in a background worker before running",
+  "Save rules to a library and reuse them without asking the model"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Despite the alchemy/transmutation name, not a vault-hygiene toolkit; it only turns plain-language instructions into reviewed regex replacements.",
+ "extras": "Feature details, the settings table and troubleshooting live in external docs linked from the README; the CLI commands are read-only by design and no command applies a rule.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Hand-writing regex for a plain-language change is error-prone, and running replacements without reviewing every match risks unintended edits across the vault.",
+ "profiledAt": "2026-12-31",
+ "provider": "PrimeIntellect",
+ "readmeHash": "425f9ae9b28b34914c36a8f713b21731def9b097",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With the LLM Endpoint Manager plugin and a Claude entry in it, Transmute can use Claude",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Transmute can use Claude instead of a local model",
+   "plugin": "Claude (Anthropic)",
+   "type": "integrates"
+  },
+  {
+   "evidence": "An OpenAI-compatible local server (e.g. LM Studio or Ollama) with a chat-capable model loaded",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "An OpenAI-compatible local server (e.g. LM Studio or Ollama) with a chat-capable model loaded",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible local server (e.g. LM Studio or Ollama) with a chat-capable model",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude (Anthropic)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key for an OpenAI-compatible endpoint",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Natural-language search and replace: a local LLM turns plain-language instructions into regex replacements, reviewed match by match before applying.",
+ "tags": [
+  "find-and-replace",
+  "llm",
+  "local-llm",
+  "openai-compatible",
+  "ollama",
+  "lm-studio",
+  "claude"
+ ],
+ "textHash": "27771fae847079e8368aa6b1be087e59eb562620"
+}

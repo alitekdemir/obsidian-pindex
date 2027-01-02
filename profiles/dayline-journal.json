@@ -1,0 +1,80 @@
+{
+ "also": [
+  "dates",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse daily notes in a monthly calendar",
+  "Search and filter a journal timeline",
+  "Record mood levels and weather per date",
+  "Show On This Day memories and a photo wall",
+  "Generate year-in-review reports and embeddable blocks"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a journal-writing or note-creation app; it indexes existing Markdown daily notes and displays them as a calendar and timeline.",
+ "extras": "Weather uses Open-Meteo without an API key; GPS reverse geocoding is off until enabled; HEIC thumbnail conversion is desktop-only; display language defaults to Chinese; installable via BRAT as a beta plugin.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Daily notes stay as plain files, with no visual overview of moods, weather, photos, or past entries across dates.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "f63888229c234b54368b45fdb3cad1011fab7f59",
+ "readmeSource": "README.en.md",
+ "relations": [
+  {
+   "evidence": "create the missing note from your Daily Notes template (Templater supported)",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Dayline migrates settings from an earlier dayline installation or Calendar Sidebar 1.x.",
+   "plugin": "Calendar Sidebar 1.x",
+   "type": "replaces"
+  },
+  {
+   "evidence": "For Day One or Apple Journal imports, first use Day One Importer or Obsidian Importer",
+   "plugin": "Day One Importer",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Open-Meteo",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenStreetMap Nominatim",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Visual journal that turns a folder of Markdown daily notes into a monthly calendar and searchable timeline with mood, weather, photos, and memories.",
+ "tags": [
+  "daily-notes",
+  "mood-tracking",
+  "weather",
+  "timeline",
+  "gallery",
+  "exif",
+  "heatmap"
+ ],
+ "textHash": "357eb9b13ef366b48aa78f2f5322bcb3e0f7bf51"
+}

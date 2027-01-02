@@ -1,0 +1,61 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Compare local and remote file bytes by content",
+  "Inspect conflicts across notes, YAML metadata and attachments",
+  "Merge independent line edits with a three-way merge",
+  "Commit confirmed changes with precondition checks and recovery",
+  "Maintain a shared WebDAV index for faster refreshes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (tested on macOS, no mobile support) and requires Obsidian 1.14.4+; existing-file remote changes need a strong ETag and a server enforcing conditional requests; passwords are kept in memory unless stored via Obsidian SecretStorage; no telemetry or project-operated service; MIT licensed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian offers no built-in way to check a vault's real file contents against a WebDAV folder and resolve conflicts before anything is overwritten.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "7d5cef2e4fe9d0fb266f40b2fa88779a56b6c0e1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the project's MDSync development origins are documented in THIRD_PARTY_NOTICES.md",
+   "plugin": "MDSync",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "WebDAV server",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Compares vault notes and attachments with a WebDAV folder by content, shows conflicts, and commits confirmed changes using a line-level three-way merge.",
+ "tags": [
+  "webdav",
+  "conflict-resolution",
+  "two-way-sync",
+  "yaml",
+  "secret-storage"
+ ],
+ "textHash": "649596dc7c2b5b35effe5627a8b1f76654c85770"
+}

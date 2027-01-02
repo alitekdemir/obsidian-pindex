@@ -1,0 +1,108 @@
+{
+ "also": [
+  "automation",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with notes and PDFs using local LLMs",
+  "Generate and run visual workflows with AI",
+  "Index the vault with local embeddings for semantic RAG search",
+  "Build and test ontologies locally",
+  "Connect MCP servers and agent skills"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Slash commands",
+   "Hotkeys",
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not just a hub for connecting local LLM servers; its core job is AI workflow automation with RAG, ontologies, and agent skills.",
+ "extras": "Node, RAG-search, and agent-skills references live in docs/okf/local-llm-hub-help/ inside the vault; Ollama request-capture diagnostics save full prompts and tool contents, including secrets, so review files before sharing.",
+ "intent": "alternative",
+ "intentEvidence": "This plugin is the local-only sibling of obsidian-gemini-helper. Same workflow engine, same UX patterns",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "To bring Gemini Helper's workflow automation, RAG, MCP integration, and agent skills to a completely local environment where cloud APIs are not an option.",
+ "primary": "ai",
+ "problem": "Security policies block cloud AI APIs, so AI-powered note automation that sends data off the machine is off the table.",
+ "profiledAt": "2026-12-31",
+ "provider": "PrimeIntellect",
+ "readmeHash": "a28ede1a310a296018c70a476734dc35a76eef4c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin is the local-only sibling of obsidian-gemini-helper. Same workflow engine, same UX patterns",
+   "plugin": "obsidian-gemini-helper",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Dashboard functionality is provided by the separate Dashboard Hub plugin.",
+   "plugin": "Dashboard Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Local LLM Hub automatically registers its configured text models with Discussion Hub.",
+   "plugin": "Discussion Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install speech-popup and a microphone button appears above the send button.",
+   "plugin": "speech-popup",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It works with OS dictation, Aqua Voice and similar tools.",
+   "plugin": "Aqua Voice",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama, LM Studio, vLLM, or AnythingLLM",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "local embedding model (e.g. nomic-embed-text)",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Dashboard Hub",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Discussion Hub",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "speech-popup",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Local AI suite that chats with notes and PDFs, automates tasks with visual workflows, searches by meaning, and builds ontologies using local LLM servers.",
+ "tags": [
+  "ollama",
+  "lm-studio",
+  "local-llm",
+  "rag",
+  "mcp",
+  "agent-skills",
+  "embeddings",
+  "semantic-search"
+ ],
+ "textHash": "a6bcd6c6cf1707d765933a2512d1faa1b803ef81"
+}

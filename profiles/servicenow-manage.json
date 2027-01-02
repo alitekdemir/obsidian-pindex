@@ -1,0 +1,140 @@
+{
+ "also": [
+  "project-management",
+  "tasks"
+ ],
+ "audience": [
+  "ServiceNow users",
+  "IT service management teams"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Create and refresh ServiceNow ticket notes",
+  "Manage work notes, work logs, and To-Dos",
+  "Maintain ticket dashboards and filters",
+  "Import meeting minutes and link them to tickets",
+  "Connect optional Jira, Confluence, and Google Drive data"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Templates",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Obsidian 1.11.5+); mobile is unsupported. Organization-specific status guides, SLA rules, and AI templates require a separately supplied work guide pack. No developer-operated backend or telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "ServiceNow tickets, work notes, and related documents live outside Obsidian, so tracking them alongside local notes and tasks requires manual copying.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "43ccf0f54f4f83e222f1249f0296ffb28a9af801",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "ServiceNow tickets, work notes, document links, status updates, work logs, and To-Do dashboards inside Obsidian.",
+   "plugin": "ServiceNow",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect Jira and Confluence optionally, automatically refresh linked Jira work with ServiceNow tickets",
+   "plugin": "Jira",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect Jira and Confluence optionally",
+   "plugin": "Confluence",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google Drive integration is optional and requires a user-supplied Google Desktop OAuth JSON file",
+   "plugin": "Google Drive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Choose Translate, Codex CLI, or Claude CLI.",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Choose Translate, Codex CLI, or Claude CLI.",
+   "plugin": "Claude CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "optional translation plugin's provider",
+   "plugin": "Translate",
+   "type": "integrates"
+  },
+  {
+   "evidence": "optional Atlassian Rovo MCP and Atlassian OAuth",
+   "plugin": "Atlassian Rovo MCP",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "ServiceNow account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "ServiceNow API token",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google Drive",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Atlassian account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude CLI",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Translate",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "ServiceNow ticket manager that creates and refreshes ticket notes, work logs, dashboards, To-Dos, and optional Jira, Drive, and AI Wiki views.",
+ "tags": [
+  "jira",
+  "confluence",
+  "google-drive",
+  "translation",
+  "meeting-notes",
+  "dashboard",
+  "oauth",
+  "mcp"
+ ],
+ "textHash": "da3ddbbb532a5a08d176f65554e3aaeb8845bc3b"
+}

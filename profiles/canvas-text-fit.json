@@ -1,0 +1,47 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Auto-resize Canvas text cards to fit content",
+  "Measure natural width and wrapped height within the same frame",
+  "Adapt live to typing, deletion, CJK IME composition, and cursor moves",
+  "Keep identical dimensions when toggling edit and reading modes",
+  "Respect manual border drags until the next edit session"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (isDesktopOnly: true); the README is bilingual (English and Chinese) and documents known limitations such as clipped large ordered-list numbers in reading view.",
+ "intent": "improve",
+ "intentEvidence": "automatically resizes Canvas text cards to fit live preview while editing and reading view after exiting edit mode",
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "canvas",
+ "problem": "Canvas text cards keep their dragged size regardless of content, so text can overflow or leave empty space unless the user resizes each card by hand.",
+ "profiledAt": "2026-12-20",
+ "provider": "Decart",
+ "readmeHash": "237757bcd8b22c89b29f85b387ad9472344712bf",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Canvas utility that automatically resizes text cards to fit their content in live preview and reading view without altering the Markdown.",
+ "tags": [
+  "live-preview",
+  "reading-view",
+  "ime",
+  "cjk",
+  "drag-and-drop"
+ ],
+ "textHash": "32a8edb87befd894cecdc77f3bb24bdffeea4e5c"
+}

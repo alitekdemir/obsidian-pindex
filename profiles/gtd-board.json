@@ -1,0 +1,72 @@
+{
+ "also": [
+  "project-management",
+  "calendar"
+ ],
+ "audience": [
+  "GTD practitioners"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Scan folders for task files and inline checkboxes",
+  "Display tasks in customizable color-coded swimlanes",
+  "Move tasks between lanes by drag and drop",
+  "Manage due dates, reminders, recurrence, priorities, and contexts",
+  "Export due dates to ICS and run weekly reviews"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "In-app reminders only work while Obsidian is running; editing an inline task converts it into a task file. The calendar URL is stored in Obsidian secret storage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Obsidian's task checkboxes and notes lack a GTD workflow view for sorting tasks into lanes, tracking due dates, and reviewing commitments.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "85261fbbcb7c4f3f8154a8a546a34750e68478e4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "notes of the Meetings Plus plugin are recognized via meeting_dedup_key",
+   "plugin": "Meetings Plus",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Planner tasks are created as files by an external run, keyed by plannerId",
+   "plugin": "Planner",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Calendar app with ICS feed",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Customizable GTD Kanban board that scans a folder for task files and inline checkboxes, with lanes, due dates, reminders, and ICS export.",
+ "tags": [
+  "gtd",
+  "kanban",
+  "due-dates",
+  "reminders",
+  "ics",
+  "meeting-notes",
+  "agenda",
+  "weekly-review"
+ ],
+ "textHash": "e880ab70cfb31f647a24db9fac94ad1775cbea83"
+}

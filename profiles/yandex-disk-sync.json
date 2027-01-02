@@ -1,0 +1,67 @@
+{
+ "also": [
+  "backup",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files two-way with Yandex Disk",
+  "Resolve conflicts and propagate deletions",
+  "Filter included and excluded paths",
+  "Create ZIP backups stored on Yandex Disk",
+  "Encrypt file contents and names end-to-end"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "README warns that sync is not a backup and failures can cause data loss; the OAuth token and encryption password are stored in plaintext in local plugin data; ZIP creation keeps archives in memory; empty folders, symlinks and special attributes are not synced; detailed conflict, backup, force-sync and encryption docs live outside the README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Vaults need to stay consistent across computers, phones and tablets without relying on Obsidian's own sync service, including handling deletions and conflicting edits.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "25ab2429ccb076b572eaa73859dcf20bc91b9978",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Synchronize your Obsidian vault between computers, phones and tablets through Yandex Disk.",
+   "plugin": "Yandex Disk",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Yandex account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Yandex OAuth client ID and token for manual connection",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Two-way sync plugin that keeps a vault in step across devices through Yandex Disk, with filters, ZIP backups and optional encryption.",
+ "tags": [
+  "encryption",
+  "end-to-end-encryption",
+  "zip",
+  "conflict-resolution",
+  "privacy"
+ ],
+ "textHash": "0c239036287ff3a1fd24151a393ae8b755b9aedd"
+}

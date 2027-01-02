@@ -1,0 +1,83 @@
+{
+ "also": [
+  "project-management",
+  "dates"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show today's tasks beside the goals they lead to",
+  "Link yearly, quarterly, monthly and weekly goal sheets",
+  "Create period notes from links, buttons or in advance",
+  "Copy goals down into lower periods",
+  "Sync task completion across home view, daily notes and task notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Interface, settings and expected note headings are Japanese only, with no English version. The release main.js is unbundled so users can review it before installing. It relies on non-public parts of Periodic Notes, Calendar, TaskNotes and Obsidian, which updates may break. No network requests or telemetry. Not tested on mobile, x64 Windows or multi-device sync.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Daily task lists sit apart from long-term goals, so it is hard to see which yearly aim today's work serves.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "ea7e9118386822e0553e4ec948cc787814358051",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Reads and completes task notes.",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Folder and name format of the period notes",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Opens a weekly note from the week number",
+   "plugin": "Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Periodic Notes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Calendar",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Japanese-language planner that shows today's tasks next to the week, month, quarter and year goals they lead to.",
+ "tags": [
+  "daily-notes",
+  "periodic-notes",
+  "goals",
+  "tasknotes",
+  "japanese"
+ ],
+ "textHash": "63b05702e750966443f85a77a40cc07af7372ec7"
+}

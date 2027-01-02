@@ -1,0 +1,84 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Deploy a self-hosted sync server on an Ubuntu VPS with one guided installer",
+  "Sync Markdown notes and binary attachments bidirectionally across desktop and mobile",
+  "Pair additional devices via short-lived single-use QR codes",
+  "Queue offline changes and preserve conflicts as non-destructive .conflict- copies",
+  "Encrypt notes end-to-end with optional quantum-safe ML-KEM-768 + AES-256-GCM"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Mobile sync is foreground-focused because Android and iOS suspend background apps; physical Android/iOS device QA and live VPS runs should still be validated on target hardware per the README.",
+ "intent": "alternative",
+ "intentEvidence": "Obsidian Sync alternatives comparison",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Existing self-hosted sync setups often require hand-configuring databases, reverse proxies, CORS rules, and complex client settings.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "6a08151376967c815ce0248b91707b8ba96c17e8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect ChatGPT, Claude, or any compatible MCP client to your Obsidian vault over /mcp",
+   "plugin": "ChatGPT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect ChatGPT, Claude, or any compatible MCP client to your Obsidian vault over /mcp",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Obsidian Sync alternatives comparison",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ubuntu 22.04/24.04/26.04 LTS VPS",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Cloudflare Tunnel token (custom domain only)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "ChatGPT or Claude account (AI Connect only)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Self-hosted vault synchronization across desktop and mobile with QR pairing, offline queue, conflict preservation, and optional quantum-safe end-to-end encryption.",
+ "tags": [
+  "self-hosted",
+  "two-way-sync",
+  "qr-code",
+  "device-pairing",
+  "conflict-resolution",
+  "offline",
+  "end-to-end-encryption",
+  "mcp"
+ ],
+ "textHash": "5e401c96c7bcc588be08d9c2c50e2e91c335c271"
+}

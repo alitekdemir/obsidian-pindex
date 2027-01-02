@@ -1,0 +1,69 @@
+{
+ "also": [
+  "templating"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Declare named IDs with prefix, separator, iteration and leading zeros in settings",
+  "Insert IDs via the Insert {name id} command",
+  "Auto-generate IDs in Templater templates",
+  "Rename IDs and change separator or current iteration",
+  "Reuse the same ID within a template"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Unique note creator"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Warnings: lowering an ID's current iteration can create IDs that already exist, and a prefix cannot be changed after creation because commands and templates refer to it.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The author started using the kanban plugin and wanted to reference a specific note in commits.",
+ "primary": "utilities",
+ "problem": "Obsidian has no built-in way to give notes short, readable unique IDs, making it hard to reference a specific note in commits or kanban cards.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "9a3ecf17d70d47cfb355cfbb3c9b0d32fe246fa8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Or you can add the code to the templater and do it automatically",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "I'm creating this plugin because I'm starting to use the kanban plugin",
+   "plugin": "kanban plugin",
+   "type": "inspired"
+  },
+  {
+   "evidence": "generate a unique id like in Jira",
+   "plugin": "Jira",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Unique ID generator that creates Jira-like IDs (prefix plus incrementing number, e.g. DN-1) for notes via commands or Templater templates.",
+ "tags": [
+  "jira",
+  "templater",
+  "kanban"
+ ],
+ "textHash": "4bc873e7650a318d62c83a5936bca190f838042e"
+}

@@ -1,0 +1,58 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "dictate notes by voice",
+  "restructure lists and headings",
+  "answer questions about notes",
+  "edit open note by voice",
+  "find and edit other vault notes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Warns that a model decides each edit, so users should check changes and undo mistakes; some edits cannot be undone. No recordings over 60 minutes. Sends audio, instruction, and open note text to Mistral during each turn.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to edit notes by voice, so users cannot dictate changes, restructure lists and headings, or ask questions about notes using plain speech.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "bb13458eb4e537d1990a7b365386fa0ae2d0b120",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Tyto talks only to Mistral, at api.mistral.ai, and only during a turn you start.",
+   "plugin": "Mistral",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Mistral API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Voice-editing plugin that dictates changes to notes, restructures lists and headings, and answers questions using Mistral AI.",
+ "tags": [
+  "mistral",
+  "speech-to-text",
+  "llm",
+  "api-key"
+ ],
+ "textHash": "9739dffb1e5da3842025df45cdba31ec7619b826"
+}

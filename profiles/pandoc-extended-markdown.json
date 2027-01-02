@@ -1,0 +1,65 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render Pandoc lists, tables, fenced divs and definition lists in Live Preview and Reading mode",
+  "Render superscript, subscript, underline, small caps and smart dashes",
+  "Number example lists and resolve local @id references",
+  "Continue and renumber lists with Enter, Tab and Shift+Tab helpers",
+  "Export notes to DOCX, PDF, HTML, LaTeX and slides through Pandoc"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not only a Pandoc export tool: its main job is rendering Pandoc Markdown syntax in the editor, and export is an optional desktop feature.",
+ "extras": "Pandoc export is off by default and works only on desktop; the plugin states it has no telemetry, needs no account and costs nothing. Detailed syntax reference and export docs are on separate linked pages.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "markdown",
+ "problem": "Notes written in Pandoc Markdown extensions show as raw syntax in Obsidian instead of readable lists, tables, divs and inline formatting.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "5ed851c483c8915409afb2a18b3442565ac99549",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the plugin can also export notes to DOCX, PDF, HTML, LaTeX, and all other formats of Pandoc",
+   "plugin": "Pandoc",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Pandoc 3.0 or newer",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "LaTeX",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Renders Pandoc extended Markdown syntax such as fancy lists, definition lists, fenced divs, tables and super/subscripts in Live Preview and Reading mode.",
+ "tags": [
+  "pandoc",
+  "live-preview",
+  "reading-view",
+  "docx"
+ ],
+ "textHash": "7f159a191ee691e7fbd0c81fa9d86c591f3b44ce"
+}

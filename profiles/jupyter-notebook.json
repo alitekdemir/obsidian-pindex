@@ -1,0 +1,83 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [
+  "developers",
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Edit and run .ipynb cells",
+  "Manage local Python environments and packages",
+  "Preview Markdown and rich outputs",
+  "Integrate notebook links with Obsidian backlinks and graph",
+  "Export notebooks to HTML, Markdown, and Python"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Outline",
+   "Backlinks",
+   "Tags view",
+   "Graph view",
+   "Properties view",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a remote Jupyter server client; it edits and runs local .ipynb files inside Obsidian.",
+ "extras": "Desktop-only; remote Jupyter servers and notebook widgets are not supported. Python is required only for execution; viewing and editing work without it. Dataview integration relies on internal interfaces.",
+ "intent": "alternative",
+ "intentEvidence": "Back up the old obsidian-ipynb directory and disable it before installing the new plugin.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "code",
+ "problem": "Obsidian cannot natively open or execute Jupyter notebooks, so Python analysis and its outputs live outside the vault.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "9a89c66ed120236253554e682f4386e577e4905d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "query saved values through optional Dataview integration",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Run a registered Jupyter kernel",
+   "plugin": "Jupyter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Back up the old obsidian-ipynb directory and disable it before installing the new plugin.",
+   "plugin": "obsidian-ipynb",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Notebook editor and runner that opens .ipynb files in Obsidian, executes Python locally, and saves outputs.",
+ "tags": [
+  "notebook",
+  "python",
+  "dataview",
+  "local-first"
+ ],
+ "textHash": "9589c2829d42e8d635073f9853f5c6a85cebceaa"
+}

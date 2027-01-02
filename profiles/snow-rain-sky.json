@@ -1,0 +1,57 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Draw falling snow or rain over notes",
+  "Follow real weather for a chosen city",
+  "Toggle snow, rain, weather and playful mode from commands",
+  "Add interactive snowman and paper boat play in Playful mode",
+  "Set city, strength and black background in settings"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a weather forecast tool; it draws snow or rain over notes and only uses weather data to decide when to draw.",
+ "extras": "Weather mode sends the city's rounded position to Open-Meteo every 10 minutes; the free Open-Meteo service is for non-commercial use. Tested only on Mac, not on phones, and it does not appear in popped-out note windows. Menus are in English or Korean.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "appearance",
+ "problem": "Obsidian notes are visually static, with no built-in way to add an ambient weather effect over the workspace.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "812a0409b9eb2510dd28061686196341e5c03b52",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The Obsidian sibling of live-sky, a backdrop for Claude Code.",
+   "plugin": "live-sky",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Open-Meteo",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Overlay that draws light snow or rain falling over notes, optionally following the real weather in a chosen city.",
+ "tags": [
+  "weather",
+  "animation",
+  "dark-mode"
+ ],
+ "textHash": "5a3de04847984e8308c281063c48cbe4f4407c0c"
+}

@@ -1,0 +1,53 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Save named snapshots of a note",
+  "Restore a note and its embedded attachments",
+  "Compare a snapshot with the current note or the previous snapshot",
+  "Lock snapshots against deletion",
+  "Clean up history of deleted notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a screenshot tool; it stores per-note version snapshots of text and attachments.",
+ "extras": "No feature changes planned; only bugs and Obsidian-version breaks will be fixed. Documented limits: history is lost if the ns-id frontmatter key is removed, shared attachments affect other notes, attachment recovery is best-effort, and mobile may show stale cached images after a restore.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wrote it to solve their own problems and plans no new features, only bug and compatibility fixes.",
+ "primary": "backup",
+ "problem": "Vault-wide sync and file recovery don't give a readable, per-note history you control, and restoring a note can leave its attachments missing or changed.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "64d9cb5b105991a1908b040acbe90ed8b4485b4e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "For commit-style history across many files, use obsidian-git, either instead of this plugin or alongside it.",
+   "plugin": "obsidian-git",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Per-note version history plugin that saves named snapshots with diffs and embedded attachments, and restores them on demand.",
+ "tags": [
+  "version-history",
+  "diff",
+  "local-first"
+ ],
+ "textHash": "1cd4d48bd56c36acce06ead29e46e07e2dab08ac"
+}

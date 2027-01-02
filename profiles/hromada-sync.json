@@ -1,0 +1,81 @@
+{
+ "also": [
+  "collaboration"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync a vault peer-to-peer between your own computers, end-to-end encrypted",
+  "Share folders with other people with read/edit roles, expiry, and one-use invite codes",
+  "Edit one note live on several computers with shared cursors and version history",
+  "Keep both versions of conflicting edits; restore deleted versions from sync trash",
+  "Pause sync on mass deletions or moved vault folders until confirmed"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Beta, desktop only (Windows/macOS/Linux); phones and a background app that syncs with Obsidian closed are planned later. Only notes sync - Obsidian's settings and plugins do not, and sync runs while Obsidian is open. Apache-2.0; Ukrainian readme available.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Keeping a vault the same on all your own computers without a server, cloud, or account, while surviving conflicting edits and lost versions.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "6f66f372a1edfc85e66ba9c787d51187eb09fe20",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "installs BRAT set to follow this repository, so every new version arrives by itself when Obsidian starts",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Built on hromada (an encrypted mesh of your devices) and @hromada/sync (folder sync that never loses an accepted version).",
+   "plugin": "hromada",
+   "type": "extends"
+  },
+  {
+   "evidence": "@hromada/sync (folder sync that never loses an accepted version)",
+   "plugin": "@hromada/sync",
+   "type": "extends"
+  },
+  {
+   "evidence": "a relay you run yourself (npx hromada relay --token ...)",
+   "plugin": "hromada relay",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "hromada relay",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Peer-to-peer, end-to-end encrypted sync of your vault between your own computers over LAN or direct internet, with live editing and folder sharing.",
+ "tags": [
+  "end-to-end-encryption",
+  "conflict-resolution",
+  "version-history",
+  "device-pairing",
+  "provenance"
+ ],
+ "textHash": "84d6aa889bd896dcecb50193a7b2b3aef794641b"
+}

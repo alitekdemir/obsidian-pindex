@@ -1,0 +1,67 @@
+{
+ "also": [
+  "automation",
+  "templating"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Fetch RSS feeds into notes",
+  "Apply per-feed note templates",
+  "Organize feeds in collapsible folders",
+  "Deduplicate and auto-clean imported notes",
+  "Handle YouTube feeds and thumbnails"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an in-Obsidian RSS reader; it imports feed articles as Markdown notes.",
+ "extras": "Author states they are not a programmer and built the plugin for their own workflow using Claude and Codex.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "The author built it for their own workflow and shared it in case it helps others.",
+ "primary": "import",
+ "problem": "Obsidian has no built-in way to pull RSS feed articles into the vault as notes.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "6f9038d14235ce2e70e6eb575a41be6021e28fb8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Automatically detects YouTube RSS feeds from a channel link.",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Mark as read in Obsidian Bases.",
+   "plugin": "Obsidian Bases",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.6.6 or later",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "RSS feed importer that fetches articles and saves them as templated Markdown notes in the vault.",
+ "tags": [
+  "rss",
+  "duplicate-detection",
+  "youtube",
+  "obsidian-uri",
+  "archiving"
+ ],
+ "textHash": "434a7dbb7c6eac78a632741b5cd71861346ff0c5"
+}

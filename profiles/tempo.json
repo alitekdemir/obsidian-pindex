@@ -1,0 +1,63 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Track time in notes via tempo code blocks with play/stop controls",
+  "Store segments as start/end timestamps surviving note switches and restarts",
+  "Edit segment metadata (category, tags, color, note) in a details dialog",
+  "Aggregate tracked time by chosen sources, date ranges, and groupings in tempo-stats blocks",
+  "Query trackers through a public JavaScript API for DataviewJS"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a music-tempo or metronome tool; it records elapsed time on tasks in notes.",
+ "extras": "Requires Obsidian 1.13.0 or later; the plugin folder must be named exactly tempo or Obsidian will not load it. Keep every device on the same Tempo version — an older version re-saving a tracker drops metadata fields it does not know.",
+ "intent": "alternative",
+ "intentEvidence": "Tempo is built on top of ObsidianSimpleTimeTracker by Ellpeck (MIT licensed)",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Obsidian offers no built-in way to track time spent on tasks inside notes, and running timers are lost when switching notes or restarting the app.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "59ce449a2a7c7fb7101d60075558dcdb00f7ea53",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Tempo is built on top of ObsidianSimpleTimeTracker by Ellpeck (MIT licensed)",
+   "plugin": "ObsidianSimpleTimeTracker",
+   "type": "fork"
+  },
+  {
+   "evidence": "Tempo exposes a public API for use with plugins like Dataview.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Time tracker living in note code blocks that survives restarts, with stats blocks slicing tracked time by files, folders, or dates.",
+ "tags": [
+  "time-tracking",
+  "timer",
+  "timestamps",
+  "dataview"
+ ],
+ "textHash": "61a5c17286cc6ed335459996bafc1c09efd6c58d"
+}

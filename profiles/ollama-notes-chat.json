@@ -1,0 +1,75 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with the active note, selection, linked notes, folder, or retrieved passages",
+  "Stream responses from an Ollama or Strata server",
+  "Retrieve vault passages with embeddings and clickable citations",
+  "Manage multiple chat sessions with a history drawer",
+  "Save conversations as notes or insert replies at the cursor"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Screenshots are listed as pending capture; the Ollama host must set OLLAMA_ORIGINS for LAN access, and the retrieval index is stored at .obsidian/plugins/ollama-notes-chat/index.json.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to ask questions about the current note or the whole vault using a self-hosted model running on another machine.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "f693bf9ee379e392ef88d6c9786ab87baa8e1a62",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Chat with your notes in Obsidian’s right sidebar using Ollama or Strata on your computer or LAN.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Run Strata with a chat model and have the API address and key ready.",
+   "plugin": "Strata",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Strata",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Strata API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Right-sidebar chat panel that sends note context to a remote Ollama or Strata server, with optional vault-wide retrieval.",
+ "tags": [
+  "ollama",
+  "llm",
+  "ai-chat",
+  "rag",
+  "embeddings",
+  "local-llm"
+ ],
+ "textHash": "5cb8e6a9b53f01dd428dc741445c269293ef96ef"
+}

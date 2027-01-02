@@ -1,0 +1,81 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Replace personal data with stable placeholders",
+  "Store encrypted mapping in per-device vault files",
+  "Show plain text in reading view and Live Preview",
+  "Review new findings before writing",
+  "Pseudonymize folders, whole vaults and imported files"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not anonymization; it replaces personal data with reversible placeholders and keeps an encrypted mapping.",
+ "extras": "Explicitly pseudonymization, not anonymization, and not legal advice. Sync must transfer .pseudo files (Obsidian Sync needs 'Sync all other types'). Model check is off by default and uses a local endpoint. Includes a plugin API and CLI commands.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Agents with file access, sync services, Git remotes and backups see notes as plain files.",
+ "primary": "utilities",
+ "problem": "Agents with file access, sync services, Git remotes and backups read notes as plain files, exposing personal data.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "411d40d024153fa5327ae1636499a7d14b923b88",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A note that comes from mailstone is not touched here; use the mailstone command Re-render mail note from its original.",
+   "plugin": "mailstone",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With calendar-notes installed, every person card of the review window carries the button Create or extend contact",
+   "plugin": "calendar-notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Endpoint and model come from the LLM Endpoint Manager, which may contact the servers you configured there",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "calendar-notes",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "mailstone",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Replaces names, addresses, phone numbers and other personal data in notes with stable placeholders and keeps the mapping encrypted in the vault.",
+ "tags": [
+  "privacy",
+  "encryption",
+  "redaction",
+  "local-first",
+  "secret-storage",
+  "batch-processing",
+  "cli"
+ ],
+ "textHash": "a24607241b2c3d9b2dba380b073025211618dfa5"
+}

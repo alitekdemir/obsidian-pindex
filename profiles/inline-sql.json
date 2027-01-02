@@ -1,0 +1,71 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Run read-only SQL queries from Markdown blocks",
+  "Connect to MongoDB and SQL Server databases",
+  "Store and reuse query results within notes",
+  "Copy query results as TSV, JSON, or Markdown",
+  "Encrypt saved database credentials with a master password"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Prototype for desktop Obsidian only; lost master password means unrecoverable saved credentials; debug log capped at 256 KB; read-only database accounts recommended.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to run read-only database queries directly from Markdown notes and reuse results inline.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "ce4d607fdc6ecf20b78a4a39ccfed13317ba177b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "MongoDB queries compile to aggregation pipelines",
+   "plugin": "MongoDB",
+   "type": "integrates"
+  },
+  {
+   "evidence": "SQL Server queries run through the native T-SQL adapter",
+   "plugin": "SQL Server",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian Desktop",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "MongoDB",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "SQL Server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "SQL runner that executes read-only MongoDB and SQL Server queries from fenced Markdown blocks in Obsidian notes.",
+ "tags": [
+  "read-only",
+  "encryption",
+  "code-blocks",
+  "tsv"
+ ],
+ "textHash": "3c47936a0f1c61325b6b8d5564fae9f47b20e9ae"
+}

@@ -1,0 +1,107 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with local AI CLI agents in a sidebar",
+  "Switch provider, model and reasoning effort",
+  "Attach active note, selection, or context file or folder",
+  "Open file links from responses in Obsidian or the system editor",
+  "Insert or copy responses and code blocks into notes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only because it spawns local CLI processes; auto-approval flags such as --dangerously-skip-permissions are only passed after the user grants local process execution permission. No telemetry; clipboard access is write-only. README states the plugin was built with Google Gemini AI.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted to bridge the vault directly to the command-line agents already running on the machine instead of managing paid third-party API tokens and proxies.",
+ "primary": "ai",
+ "problem": "AI chat plugins typically require paid API tokens, proxy configuration, or pasting secret keys into plugin settings.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "19ca26aa656dfba79dc7578b5adec1399f92f351",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Google Antigravity: run agy in your terminal.",
+   "plugin": "Google Antigravity",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GitHub Copilot: run copilot login in your terminal.",
+   "plugin": "GitHub Copilot",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code: run claude (or install via Anthropic / npm) and authenticate.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI Codex: install via npm install -g @openai/codex and run codex login.",
+   "plugin": "OpenAI Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "install via npm install -g @earendil-works/pi-coding-agent and run pi",
+   "plugin": "Pi Coding Agent",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Google Antigravity CLI (agy)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "GitHub Copilot CLI (copilot)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code CLI (claude)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI Codex CLI (codex)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Pi Coding Agent CLI (pi)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Subscription or OAuth login for at least one supported AI provider",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "AI chat sidebar that drives your authenticated local CLI agents (Antigravity, Copilot, Claude Code, Codex, Pi) without API keys.",
+ "tags": [
+  "ai-chat",
+  "cli",
+  "claude-code",
+  "codex",
+  "antigravity",
+  "gemini"
+ ],
+ "textHash": "2e6233423d093768a4af20a112751ddfa4f9c6d2"
+}

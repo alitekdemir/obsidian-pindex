@@ -1,0 +1,82 @@
+{
+ "also": [
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Collect Markdown tasks from all notes into a date-grouped sidebar timeline",
+  "Filter tasks by today, overdue, unplanned, date, priority, tag and path",
+  "Add new tasks to an inbox, chosen note or daily note from quick entry",
+  "Reschedule or complete tasks in place from the sidebar",
+  "Read Tasks emoji dates and Dataview date fields"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Wrapper around 702573N's Obsidian-Tasks-Calendar and Obsidian-Tasks-Timeline; detailed option documentation lives in those projects. Requires Obsidian 1.11.4 or later. Optional donations via Buy Me a Coffee, Ko-fi, PayPal and Patreon; the plugin stays free.",
+ "intent": "improve",
+ "intentEvidence": "This plugin provides setting pages and update support for 702573N's great work",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author built it to provide setting pages and update support for 702573N's Obsidian-Tasks-Calendar and Obsidian-Tasks-Timeline.",
+ "primary": "tasks",
+ "problem": "Seeing what is due today or overdue across many notes normally means writing and maintaining query blocks in a separate task plugin.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "5acddcf0b38ac7d4243d4d471327a72fb108ba13",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is a simple wrapper for Obsidian-Tasks-Calendar",
+   "plugin": "Obsidian-Tasks-Calendar",
+   "type": "extends"
+  },
+  {
+   "evidence": "This is a simple wrapper for Obsidian-Tasks-Calendar ( and Obsidian-Tasks-Timeline",
+   "plugin": "Obsidian-Tasks-Timeline",
+   "type": "extends"
+  },
+  {
+   "evidence": "If you enable Tasks, use version 7.2.0 or later to complete tasks in the sidebar",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It reads both Tasks emoji dates and Dataview date fields.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Tasks Timeline is a separate desktop-only plugin built on tasks-timeline-components.",
+   "plugin": "Tasks Timeline",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sidebar timeline that gathers Markdown tasks from all notes by date, with quick entry, filters and in-place rescheduling.",
+ "tags": [
+  "tasks-plugin",
+  "dataview",
+  "due-dates",
+  "daily-notes",
+  "quick-capture",
+  "priorities"
+ ],
+ "textHash": "e3b4881dcef3b0865bc9ae78bf249ac4082199d6"
+}

@@ -1,0 +1,69 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search points of interest over OpenStreetMap data via Photon",
+  "Resolve search terms to place suggestions and coordinates",
+  "Reverse geocode coordinates to the nearest named feature",
+  "Serve as the search provider for Places"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a stand-alone mapping plugin; it only adds a Photon search provider that must be installed alongside Places.",
+ "extras": "README is minimal; interactive examples, configuration options, and usage details live in the sandbox, not the README.",
+ "intent": "improve",
+ "intentEvidence": "Search provider for Places using Photon, with POI search over OpenStreetMap data.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Places lacks POI search and reverse geocoding over OpenStreetMap data, which this Photon search provider adds.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "5bdaa02cd3f743d12d6d24d49b9d25f4e9de676e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is not a stand-alone plugin, to use, install along side Places.",
+   "plugin": "Places",
+   "type": "extends"
+  },
+  {
+   "evidence": "Search provider for Places using Photon, with POI search over OpenStreetMap data.",
+   "plugin": "Photon",
+   "type": "integrates"
+  },
+  {
+   "evidence": "with POI search over OpenStreetMap data",
+   "plugin": "OpenStreetMap",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Places",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Photon",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 2,
+  "focus": 5
+ },
+ "summary": "Search provider for Places that adds POI search and reverse geocoding over OpenStreetMap data via Photon.",
+ "tags": [
+  "maps"
+ ],
+ "textHash": "32023c70438f1b97afbda3d0c06aeb6c96927303"
+}

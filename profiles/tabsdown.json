@@ -1,0 +1,68 @@
+{
+ "also": [
+  "appearance"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create tabbed blocks from marker or fenced Markdown syntax",
+  "Edit tab bodies in place with arrow-key navigation",
+  "Add, rename, and delete tabs from the rendered layout",
+  "Configure position, overflow, density, palette, and alignment per block or globally",
+  "Nest layouts, embed plugin panels, and print all tabs to PDF"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Runs locally on desktop and mobile with no network requests, telemetry, or account. Each tab needs a unique non-empty label and a layout needs at least two tabs. Tab bodies use a plain Markdown editor without rich Live Preview or third-party suggestions, and incomplete syntax can expose note source. Quartz rendering needs a separate publishing plugin; a mountTabs API embeds other plugins' panels.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "markdown",
+ "problem": "Obsidian has no native way to group Markdown-renderable content into tabs, so related blocks are always shown one after another.",
+ "profiledAt": "2026-12-06",
+ "provider": "Baidu",
+ "readmeHash": "a5bacbb408380eb98252d65bd2d09664faaed768",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Style Settings supplies global defaults.",
+   "plugin": "Style Settings",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Templater recipes — Generate tab layouts from static or prompted templates.",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Render tabs on a Quartz site with the separate publishing plugin.",
+   "plugin": "Quartz",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install with BRAT using grafanaKibana/obsidian-tabsdown",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Markdown tabbed-block generator that renders accessible, theme-native tabs in Reading View and Live Preview.",
+ "tags": [
+  "live-preview",
+  "reading-view",
+  "style-settings",
+  "embeds",
+  "callouts"
+ ],
+ "textHash": "1a234696b3fb4e84de2025e92cc02d7649262aa2"
+}

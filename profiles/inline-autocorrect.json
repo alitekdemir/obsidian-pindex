@@ -1,0 +1,72 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Fix common English typos as you type",
+  "Undo a correction and skip word",
+  "Add personal words to dictionary",
+  "Autocorrect current line from command palette",
+  "Review harder spellings with Groq"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Spellcheck"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Groq review is off by default and sends eligible lines to Groq with best-effort masking, so README warns to leave it off for private notes; version 2.2.1+ requires Obsidian 1.11.4 or later.",
+ "intent": "alternative",
+ "intentEvidence": "Disable the old plugin first to prevent duplicate corrections.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "editing",
+ "problem": "Obsidian does not correct common English spelling mistakes as words are finished while typing.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "9700af6dbfdc8343b233f04f482985207a6f0d3f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Disable the old plugin first to prevent duplicate corrections.",
+   "plugin": "Obsidian Autocorrect",
+   "type": "replaces"
+  },
+  {
+   "evidence": "you can use Groq to check harder spelling mistakes.",
+   "plugin": "Groq",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Groq",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Groq API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Inline autocorrect that fixes common English typos as you type, offline, while skipping Markdown syntax and allowing undo and personal words.",
+ "tags": [
+  "autocorrect",
+  "spellcheck",
+  "english",
+  "offline",
+  "groq",
+  "api-key"
+ ],
+ "textHash": "94a7343bfdc7cdef823df95cd47e28884d316af8"
+}

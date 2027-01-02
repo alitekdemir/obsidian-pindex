@@ -1,0 +1,109 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with local CLI agents inside Obsidian",
+  "Switch agents, base models, and reasoning effort",
+  "Attach vault notes and convert PDF, Word, and Excel to Markdown",
+  "Inspect tool calls and approve live tool permissions",
+  "Track sessions, context usage, and token or cost stats"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a file-sync or tunneling tool; it connects local AI CLI agents to the vault for chat.",
+ "extras": "Desktop only (Obsidian 1.5.0+). Chat history is saved in plain text in the plugin's data.json, so synced vaults sync it; persistence can be turned off. Auto-approve and hosted OCR are off by default, and remote media and CSS in replies are neutralized. The plugin keeps its original vault-agents ID for updates.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Using local CLI coding agents with vault notes means leaving Obsidian and manually copying note content into a terminal.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "79713e4918640179cdef72fc8137ec8a672a526f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Switch between Antigravity (agy), OpenCode (opencode), Codex (codex), Hermes Agent (hermes), and Pi (pi)",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Switch between Antigravity (agy), OpenCode (opencode), Codex (codex), Hermes Agent (hermes), and Pi (pi)",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Switch between Antigravity (agy), OpenCode (opencode), Codex (codex), Hermes Agent (hermes), and Pi (pi)",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Switch between Antigravity (agy), OpenCode (opencode), Codex (codex), Hermes Agent (hermes), and Pi (pi)",
+   "plugin": "Hermes Agent",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Switch between Antigravity (agy), OpenCode (opencode), Codex (codex), Hermes Agent (hermes), and Pi (pi)",
+   "plugin": "Pi Coding Agent",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Optional PDF, Word, and Excel conversion to Markdown via anydoc",
+   "plugin": "anydoc",
+   "type": "integrates"
+  },
+  {
+   "evidence": "enabling Send documents to hosted OCR uploads scanned files to Firecrawl Parse",
+   "plugin": "Firecrawl Parse",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "At least one supported CLI agent (Antigravity, OpenCode, Codex, Hermes Agent, or Pi) on PATH",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "sqlite3 on PATH",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "anydoc",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Firecrawl Parse (hosted OCR)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Desktop plugin that connects local AI CLI agents to the vault for chat, with tool-call inspection, permission approval, and session tracking.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "cli",
+  "llm",
+  "local-first",
+  "tool-calling",
+  "codex",
+  "opencode"
+ ],
+ "textHash": "81722ed5c82cdf6a5d0e1ba81cb4574360736b83"
+}

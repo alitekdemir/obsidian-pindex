@@ -1,0 +1,65 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Open external terminal emulators from Obsidian",
+  "Embed integrated terminals in Obsidian panes",
+  "Save and restore integrated terminal history",
+  "Manage multiple terminal profiles",
+  "Show program status and program icons on terminal tabs"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Theming has no user interface and is edited through profile data; on Windows the ConPTY backend needs Python 3.9+ and some pip packages for the ConHost resizer; experimental features are off by default; on mobile only the developer console is useful; the README documents system access and security reporting.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "developers",
+ "problem": "Obsidian has no built-in way to run shells or terminals, so users must leave the app to run commands alongside their notes.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "6d6dc5b0e973dbccd02d511063b0b43cc509ee23",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Refer to the xterm.js documentation (ITerminalOptions) to set the options.",
+   "plugin": "xterm.js",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Shell or terminal emulator",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Plugin that opens external terminal emulators and embeds integrated shells and a developer console inside Obsidian panes.",
+ "tags": [
+  "terminal",
+  "cli",
+  "python",
+  "windows"
+ ],
+ "textHash": "900703123cde0710e73beb15926fad08ce79bc72"
+}

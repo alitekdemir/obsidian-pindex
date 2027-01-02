@@ -1,0 +1,73 @@
+{
+ "also": [
+  "flashcards",
+  "search"
+ ],
+ "audience": [
+  "language-learners"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Look up selected words or search from a dictionary sidebar",
+  "Create vocabulary notes from editable templates",
+  "Generate one flashcard per definition and study due cards with SM-2 or FSRS-5",
+  "Install offline dictionary packs with checksum verification",
+  "Export flashcards to Anki, CSV, or JSON"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Offline dictionary packs are published as a separate dataset; translation and speech are disabled by default and need separately installed servers; the README states there is no telemetry, advertising, or account system.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Looking up words while reading means leaving Obsidian, and the definitions found are not saved as notes or reviewed later.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "a6a75a9320bd9f33f6e73cbd460e6839f6680a34",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Wiktionary (online lookup)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "MTranServer, LibreTranslate, or OpenAI-compatible translation server",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Supertonic or OpenAI-compatible TTS server",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key for remote translation or speech providers",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Dictionary lookup that fetches Wiktionary definitions, saves them as templated vocabulary notes, and studies them as spaced-repetition flashcards.",
+ "tags": [
+  "dictionary",
+  "vocabulary",
+  "spaced-repetition",
+  "wiktionary",
+  "anki",
+  "translation",
+  "text-to-speech"
+ ],
+ "textHash": "24006083a512bb9b86554c7c5bd3cb47f83b0427"
+}

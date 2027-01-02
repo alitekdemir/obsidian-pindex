@@ -1,0 +1,85 @@
+{
+ "also": [
+  "video"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert a video's transcript at the cursor in the note being edited",
+  "Create a note named after the video with link, title, channel and language properties",
+  "Group captions into readable paragraphs instead of one line per caption",
+  "Link each YouTube timestamp to that moment in the video",
+  "Insert a transcript below a selected link from the editor menu"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: 50 free credits once, then paid monthly plans; the API key is stored unencrypted in .obsidian/plugins/transcriptfetch/data.json inside the vault and travels with synced or shared vaults.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian cannot pull video transcripts into notes; copying captions by hand loses timestamps and readable paragraph structure.",
+ "profiledAt": "2026-12-19",
+ "provider": "PrimeIntellect",
+ "readmeHash": "7cea14d1052ba48128b27179f4f93eedd21a22d5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin needs a TranscriptFetch account and an API key.",
+   "plugin": "TranscriptFetch",
+   "type": "integrates"
+  },
+  {
+   "evidence": "On YouTube, each timestamp links to that moment in the video.",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Put the transcript of a YouTube, TikTok or Instagram video into your notes, with timestamps.",
+   "plugin": "TikTok",
+   "type": "integrates"
+  },
+  {
+   "evidence": "TranscriptFetch: one transcript API for YouTube, TikTok and Instagram, from one video to whole channels.",
+   "plugin": "Instagram",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "TranscriptFetch",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "TranscriptFetch API key",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "TranscriptFetch",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Inserts YouTube, TikTok and Instagram video transcripts into notes with timestamps via the TranscriptFetch API.",
+ "tags": [
+  "youtube",
+  "tiktok",
+  "instagram",
+  "timestamps",
+  "transcription",
+  "api-key"
+ ],
+ "textHash": "ff31b804e9af82d584406da6dbd424957e58d848"
+}

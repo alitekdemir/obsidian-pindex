@@ -1,0 +1,62 @@
+{
+ "also": [
+  "review"
+ ],
+ "audience": [
+  "students"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Practice multiple-choice questions from local JSON question banks",
+  "Grade answers and reveal the correct answer",
+  "Archive wrong answers into per-question mistake notes",
+  "Show daily question counts in a 52-week heatmap",
+  "Sync question banks and plugin files to a GitHub repository"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "JSON schema and the bank-builder workflow are documented in files outside the README (skills/bank-builder/docs/schema.md); default bank and mistake folders use Chinese path names; GitHub sync is manual and off unless a token is added.",
+ "intent": "alternative",
+ "intentEvidence": "No Anki, no account, and no external service required.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "flashcards",
+ "problem": "Practicing exam questions usually needs an outside service or account, and mistakes and study activity end up separate from the notes in the vault.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "4f738c5798e12ee9be80ba53281ba5f92e73d58b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "No Anki, no account, and no external service required.",
+   "plugin": "Anki",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "GitHub Personal Access Token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Local multiple-choice exam practice plugin that grades answers, archives mistakes into notes, and charts daily study activity with a heatmap.",
+ "tags": [
+  "quizzes",
+  "exam-prep",
+  "active-recall",
+  "heatmap",
+  "local-first",
+  "github"
+ ],
+ "textHash": "dda6f6c5a3c176f005ce4099c3e17e616953bf54"
+}

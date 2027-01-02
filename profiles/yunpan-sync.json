@@ -1,0 +1,71 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files and folders bidirectionally with 360AI Cloud Disk",
+  "Transfer only changed content using sync baselines and remote indexes",
+  "Handle deletions, renames, moves, and concurrent-edit conflicts with conflict copies",
+  "Resume large-file transfers with block upload, missing-block recovery, and hash verification",
+  "Filter sync scope by path, wildcard, and file-size rules"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Free MIT-licensed plugin; 360AI Cloud Disk storage and membership may be paid. README warns to back up the vault before first sync because two-way sync propagates deletions, and states it is not the official Obsidian Sync service.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian offers no way to sync a vault with 360AI Cloud Disk, so users risk silent overwrites, lost deletions, and broken renames across devices.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "7b1245a88158d480625e187ac1299303b9392429",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Reliable two-way synchronization between Obsidian Desktop and 360AI Cloud Disk.",
+   "plugin": "360AI Cloud Disk",
+   "type": "integrates"
+  },
+  {
+   "evidence": "This plugin is not the official Obsidian Sync service.",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "360AI Cloud Disk",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "360AI Cloud Disk membership",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Two-way sync plugin that keeps an Obsidian vault in sync with 360AI Cloud Disk across Desktop, Android, and iOS.",
+ "tags": [
+  "two-way-sync",
+  "conflict-resolution",
+  "oauth",
+  "android",
+  "ios"
+ ],
+ "textHash": "d0bf58af1bbc9a3d52a172b6f8206798d115775c"
+}

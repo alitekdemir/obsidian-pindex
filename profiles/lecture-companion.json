@@ -1,0 +1,90 @@
+{
+ "also": [
+  "ai",
+  "integrations"
+ ],
+ "audience": [
+  "students"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Record lectures from microphone or system audio",
+  "Transcribe speech live with whisper.cpp or an API service",
+  "Summarize lectures into key points, deadlines and questions with timestamps",
+  "Match Canvas or Moodle slides to the transcript",
+  "Generate flashcards and exam review notes from lectures"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Windows, macOS, Linux); free and offline with local models or paid via API key; no telemetry; full guide, troubleshooting and privacy docs hosted outside the README; exposes an API for other plugins.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Lecture audio, slides and deadlines are scattered across apps, so students must manually transcribe, summarize and organize them into course notes.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "30f7cce3c17f991503d7e1351f2f7379037b5063",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Lecture Companion works with Local Vault Agent, which answers questions about your notes",
+   "plugin": "Local Vault Agent",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Flashcards for Spaced Repetition, or exported as a file Anki imports",
+   "plugin": "Spaced Repetition",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Flashcards for Spaced Repetition, or exported as a file Anki imports",
+   "plugin": "Anki",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "whisper.cpp",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "speech and chat API service",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Canvas or Moodle",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Records lectures with live local transcription, pulls Canvas or Moodle slides, and writes summarized course notes with clickable timestamps.",
+ "tags": [
+  "transcription",
+  "speech-to-text",
+  "whisper",
+  "ollama",
+  "spaced-repetition",
+  "local-llm"
+ ],
+ "textHash": "ff36c293cdacf750794a7b35e24ea9beed874c14"
+}

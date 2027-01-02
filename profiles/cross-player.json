@@ -1,0 +1,80 @@
+{
+ "also": [
+  "video"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Play audio and video files from a watched folder across desktop and mobile",
+  "Sync queue state and playback progress between devices in the same vault",
+  "Manage the queue with sorting, drag-and-drop reordering, and progress indicators",
+  "Download YouTube videos or audio in batches using yt-dlp",
+  "Control playback with seek intervals, variable speed, subtitles, sleep timer, and fullscreen"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "YouTube downloading is desktop-only; Android users should use Seal instead. MKV embedded subtitles (PGS/ASS) may have limited native browser support.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Created for personal productivity and cross-device media consumption.",
+ "primary": "audio",
+ "problem": "Obsidian has no way to play audio or video files, so media in a vault cannot be watched or listened to with playback continuing across desktop and mobile devices.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "fb1bc57f46e8b201a10a613af508be531d813326",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Download videos or audio directly from YouTube using yt-dlp.",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "yt-dlp fetches the media; ffmpeg is required for every audio-to-mp3 conversion",
+   "plugin": "yt-dlp",
+   "type": "integrates"
+  },
+  {
+   "evidence": "yt-dlp AND ffmpeg are both mandatory for YouTube downloads.",
+   "plugin": "ffmpeg",
+   "type": "integrates"
+  },
+  {
+   "evidence": "you should use Seal for downloading YouTube videos, as this feature does not work on mobile",
+   "plugin": "Seal",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "yt-dlp",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "ffmpeg",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Media player that watches a folder and plays audio and video across desktop and mobile devices, with queue management, subtitles, and YouTube downloads.",
+ "tags": [
+  "youtube",
+  "yt-dlp",
+  "ffmpeg",
+  "subtitles",
+  "timer",
+  "android"
+ ],
+ "textHash": "94362ed6d5c81d5b3446f89056f4d8788adcdb63"
+}

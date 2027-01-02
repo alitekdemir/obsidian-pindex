@@ -1,0 +1,66 @@
+{
+ "also": [
+  "appearance"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Switch between seven color presets",
+  "Rename presets and set custom hex colors",
+  "Reset a preset to its default colors",
+  "Follow the Obsidian accent color instead of a preset",
+  "Open the picker from the ribbon, command palette or mobile navigation bar"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Themes and CSS snippets"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general color picker; it only switches and edits the presets of the ColorChoice theme.",
+ "extras": "Stores the selected palette and custom names/colors in its own data.json, which may travel with vault backups or sync; makes no network requests, collects no analytics and loads no third-party libraries. Requires Obsidian 1.16.0 or later.",
+ "intent": "improve",
+ "intentEvidence": "Requires the ColorChoice theme on GitHub. Install and select the theme first.",
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": "Give each vault its own palette.",
+ "primary": "theming",
+ "problem": "The ColorChoice theme alone has no per-vault way to switch, rename or recolor its color presets.",
+ "profiledAt": "2026-12-31",
+ "provider": "Decart",
+ "readmeHash": "832e9a5703a2221d95e1a6dc5c61eda1687934ec",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Requires the ColorChoice theme on GitHub. Install and select the theme first.",
+   "plugin": "ColorChoice theme",
+   "type": "extends"
+  },
+  {
+   "evidence": "this plugin takes priority over the optional Style Settings dropdown",
+   "plugin": "Style Settings",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "ColorChoice theme",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Companion plugin for the ColorChoice theme that switches, renames and customizes seven color presets per vault from the ribbon or command palette.",
+ "tags": [
+  "color-palette",
+  "color-picker",
+  "style-settings",
+  "ribbon",
+  "command-palette"
+ ],
+ "textHash": "f69939412dcf40af1532d382ea72ebaeb5af3976"
+}

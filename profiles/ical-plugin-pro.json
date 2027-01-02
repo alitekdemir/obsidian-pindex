@@ -1,0 +1,72 @@
+{
+ "also": [
+  "tasks",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export Markdown tasks as ICS feeds",
+  "Split tasks into VEVENT and VTODO entries",
+  "Inherit dates from daily note filenames and headings",
+  "Sync the feed to a local file or GitHub Gist",
+  "Filter tasks by paths, tags, and categories"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an in-app calendar view; it only generates ICS feeds from tasks for external calendar clients.",
+ "extras": "GitHub PAT is stored in plaintext in plugin data; Google Calendar does not support VTODO, so date-only tasks need the all-day event option; subscribed feeds refresh slowly (often every 1-24 hours); local file export may not be readable by mobile calendar apps.",
+ "intent": "alternative",
+ "intentEvidence": "a significantly enhanced and refactored version of the original obsidian-ical-plugin",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author refactored the original plugin to keep its vision while re-engineering the core for better performance, timezone reliability, and advanced task metadata support.",
+ "primary": "integrations",
+ "problem": "Tasks written in Obsidian stay inside the vault, with no standards-compliant way to surface them in external calendar apps.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "8b7a47acd971dd26a11ee0c92e79e5d07c539a05",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "a significantly enhanced and refactored version of the original obsidian-ical-plugin by Andrew Brereton",
+   "plugin": "obsidian-ical-plugin",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub personal access token",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Calendar client (Google Calendar, Apple Calendar, Outlook)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Exports Markdown tasks as RFC 5545 iCalendar feeds to a local vault file or GitHub Gist for subscribing in Google, Apple, or Outlook calendars.",
+ "tags": [
+  "ics",
+  "google-calendar",
+  "github",
+  "timezones",
+  "recurring-events",
+  "reminders",
+  "local-first"
+ ],
+ "textHash": "cdaf0cbfc599b606d385754f0bd204f8134645eb"
+}

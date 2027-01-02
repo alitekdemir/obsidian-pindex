@@ -1,0 +1,59 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Keep Obsidian running in the system tray after the window is closed",
+  "Restore the window from the tray icon at its previous size",
+  "Reload the window automatically after a crash",
+  "Start with the computer, optionally hidden",
+  "Set global hotkeys, create dated quick notes, and commit the vault to Git"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Hotkeys"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a backup or file-safety tool; it keeps Obsidian running in the system tray and brings its window back.",
+ "extras": "Tested only on Windows 10 with Obsidian 1.16.2; not tried on macOS or Linux. Warns against using it with another tray plugin. No network access or telemetry; writes a log file in Obsidian's data folder. Terms of use and privacy are given in Chinese and Japanese.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Hiding an Electron window discards its drawing surface, which on some machines (mostly those with two graphics chips) produces a black or unopenable window, so the author minimized the window instead.",
+ "primary": "interface",
+ "problem": "Closing Obsidian's window quits it, and on some computers hiding and re-showing an Electron window leaves it black or impossible to open.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "0f6b501b7c0ed69b0c6f4b8bdcd3d0530a9907ab",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The idea of a tray plugin with quick notes and global hotkeys comes from obsidian-tray by dragonwocky.",
+   "plugin": "obsidian-tray by dragonwocky",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Keeps Obsidian running in the system tray when its window is closed, minimizes instead of hiding, and reloads the window after a crash.",
+ "tags": [
+  "system-tray",
+  "windows",
+  "quick-capture"
+ ],
+ "textHash": "18b84a825ea430f9145c9d66fab4db8eea4e36d3"
+}

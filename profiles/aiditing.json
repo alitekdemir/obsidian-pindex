@@ -1,0 +1,63 @@
+{
+ "also": [
+  "video"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Transcribe audio and video files stored in the vault",
+  "Transcribe Bilibili, Douyin and Xiaohongshu links",
+  "Split multi-part Bilibili videos into one note per part",
+  "Write notes with frontmatter, chapters and per-sentence timestamps",
+  "Jump to the source timestamp from the note in reading view"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an AI chat assistant; it only transcribes audio and video into notes.",
+ "extras": "Desktop only (isDesktopOnly: true). Uploads the selected file or pasted link to api.diting.cc for transcription; free tier is 30 minutes per month. Timestamp jumping works only in reading view and only when the source media is embedded. Link transcription supports only Bilibili, Douyin and Xiaohongshu; other sites must be downloaded and uploaded as local files. It never modifies existing notes.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian has no built-in way to turn recorded audio, video files or video links into searchable, timestamped text notes.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "c7bc5c268e0e0b87b7c5a2c3e02ebfc34ca8b335",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AiDiTing API key",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "AiDiTing workspace account (to create the key)",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "AiDiTing transcription quota beyond 30 minutes per month",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Transcribes local audio and video files, or Bilibili, Douyin and Xiaohongshu links, into timestamped, chaptered Markdown notes.",
+ "tags": [
+  "transcription",
+  "speech-to-text",
+  "bilibili",
+  "xiaohongshu",
+  "timestamps"
+ ],
+ "textHash": "2db352373ebd85a8d540a3a63628077afe5ac001"
+}

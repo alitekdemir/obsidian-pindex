@@ -1,0 +1,92 @@
+{
+ "also": [
+  "integrations",
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault to a self-hosted Cloudflare Worker, R2 bucket and Durable Object",
+  "Encrypt note contents and paths end-to-end",
+  "Keep and restore versioned snapshots",
+  "Merge concurrent edits and resolve conflicts",
+  "Serve notes to MCP AI clients with optional write access"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Requires deploying a Cloudflare Worker, R2 bucket and Durable Object; the free plan is enough for a text vault. The optional MCP Worker holds the master key and decrypts notes for the model provider. Not affiliated with Obsidian.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To avoid sync plugins that guess from timestamps and silently discard one side, and to keep notes in the user's own Cloudflare account.",
+ "primary": "syncing",
+ "problem": "Obsidian users who want sync they control without a subscription or third-party service lack an encrypted, versioned option they can deploy themselves.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "fda93e0ddf4c679d53f4c12578ac710ba1a75e31",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync your vault to your own Cloudflare account",
+   "plugin": "Cloudflare",
+   "type": "integrates"
+  },
+  {
+   "evidence": "An optional second Worker lets Claude, Codex or any MCP client read — and, if you allow it, write — this vault",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "An optional second Worker lets Claude, Codex or any MCP client read — and, if you allow it, write — this vault",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ChatGPT | Settings → Connectors → add the URL and sign in.",
+   "plugin": "ChatGPT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Cloudflare account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 20+",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "MCP client",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "End-to-end encrypted vault sync to your own Cloudflare account, with versioned snapshots and an optional MCP server for AI assistants.",
+ "tags": [
+  "cloudflare",
+  "cloudflare-workers",
+  "end-to-end-encryption",
+  "mcp",
+  "ai-agents",
+  "claude",
+  "codex",
+  "version-history"
+ ],
+ "textHash": "afd19fb39c6d5bb05358b53d01714a101b397a26"
+}

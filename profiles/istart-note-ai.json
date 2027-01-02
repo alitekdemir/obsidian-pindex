@@ -1,0 +1,97 @@
+{
+ "also": [
+  "writing",
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Ask questions about notes and the vault",
+  "Generate structured Q&A and concept pages",
+  "Continue and draft long-form writing",
+  "Annotate and proofread text",
+  "Sync vaults through Baidu Pan and Git"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Graph view",
+   "Search",
+   "Templates",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not just a note generator; it is a broad AI assistant suite with writing, annotation, proofreading, sync and terminal tools.",
+ "extras": "The UI currently uses Chinese labels; English names in the README describe those controls. Sync is disabled by default, and some features depend on separately deployed services such as Wechatsync and the embedded terminal service.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To turn an Obsidian vault into a knowledge base you can question and a writing space you can continue.",
+ "primary": "ai",
+ "problem": "Obsidian users need AI help reading notes, drafting long-form text, annotating, and checking typos without leaving the vault, plus optional vault sync.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "3cbba5f9faa2368086db59574fde8ecd726bd4e4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The model dropdown offers deepseek-flash (DeepSeek V4.1 Flash, recommended)",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Baidu Pan storage — configure your application, authorization, and remote path",
+   "plugin": "Baidu Pan",
+   "type": "integrates"
+  },
+  {
+   "evidence": "send image articles to WeChat Official Accounts, Zhihu and Bilibili column drafts through Wechatsync",
+   "plugin": "Wechatsync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "File reuse — share skill files with Codex/OpenCode",
+   "plugin": "Codex/OpenCode",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "DeepSeek API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Baidu Pan account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Wechatsync",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 24+",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "AI workspace that answers questions about notes, generates concept pages, continues long-form writing, annotates and proofreads text, and syncs vaults.",
+ "tags": [
+  "deepseek",
+  "ai-chat",
+  "annotations",
+  "proofreading",
+  "mermaid",
+  "knowledge-graph"
+ ],
+ "textHash": "a4ae3601b43617c0d5603cfc5127cd91b5b7302a"
+}

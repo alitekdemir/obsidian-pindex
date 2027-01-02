@@ -1,0 +1,65 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync markdown notes two-way with EdgeEver",
+  "Preserve conflicting edits without overwriting",
+  "Map EdgeEver notebooks to vault folders",
+  "Upload attachments and rewrite links",
+  "Track sync state in local vault files"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Attachments upload only; downloading remote resources is not implemented.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "To let Obsidian serve as the desktop editor for EdgeEver instead of rebuilding EdgeEver's UI.",
+ "primary": "integrations",
+ "problem": "EdgeEver has a web app and mobile client but no desktop editor with Obsidian's plugin ecosystem, so users cannot edit EdgeEver notes in Obsidian.",
+ "profiledAt": "2026-12-13",
+ "provider": "Nvidia",
+ "readmeHash": "ad4f2ebf65216131e2f53d5a916f5a66f649625e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "lets Obsidian be the editor and EdgeEver be the sync backend",
+   "plugin": "EdgeEver",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "EdgeEver instance",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "EdgeEver account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Two-way incremental sync plugin that mirrors an Obsidian vault with a self-hosted EdgeEver instance while preserving conflicts.",
+ "tags": [
+  "self-hosted",
+  "two-way-sync",
+  "conflict-resolution",
+  "yaml"
+ ],
+ "textHash": "de7060f33bb4c047d2247c2bc6d0c67eb969e1d3"
+}

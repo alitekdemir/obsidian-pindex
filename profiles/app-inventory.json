@@ -1,0 +1,108 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Scan installed applications in /Applications",
+  "Extract app icons via macOS sips with generic fallback",
+  "Generate metadata via a chosen LLM provider grounded in verified hints",
+  "Create app notes with frontmatter, links, embedded icons and descriptions",
+  "Queue uncertain apps for batch review with Validate/Skip"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "macOS-only due to system-specific commands; API keys are stored in plaintext in data.json and leave the machine if Obsidian Sync or another vault sync tool is enabled; not affiliated with Obsidian or the listed LLM providers.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The author built it to document their digital workspace.",
+ "primary": "utilities",
+ "problem": "Obsidian has no built-in way to inventory the applications installed on your Mac, so documenting a digital workspace means creating and filling notes by hand.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "93b88556ef4248f7b807436a645fed399c992176",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Ollama (local) | llama3.2:3b | None needed, runs locally (ollama.com)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenCode Zen | deepseek-v4.1-flash | opencode.ai/zen",
+   "plugin": "OpenCode Zen",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenCode Go | deepseek-v4.1-flash | OpenCode Go subscription, key from the opencode.ai console",
+   "plugin": "OpenCode Go",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google Gemini | gemini-3.8-flash | Google AI Studio",
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Anthropic Claude | claude-haiku-5-5 | console.anthropic.com",
+   "plugin": "Anthropic Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI ChatGPT | gpt-6-luna | platform.openai.com",
+   "plugin": "OpenAI ChatGPT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "personal access token sent with GitHub search requests; stored in plaintext in data.json",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "LLM provider API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub personal access token",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "OpenCode Go subscription",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Syncs installed macOS applications into organized Obsidian notes with AI-powered metadata and icon extraction.",
+ "tags": [
+  "macos",
+  "llm",
+  "ollama",
+  "opencode",
+  "gemini",
+  "claude",
+  "openai"
+ ],
+ "textHash": "8c6ca5a93082605fb7f13bac79ba5a0930b03630"
+}

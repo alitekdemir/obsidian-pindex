@@ -1,0 +1,75 @@
+{
+ "also": [
+  "editing",
+  "autocomplete"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show grey ghost-text suggestions for the current line after a pause",
+  "Accept or dismiss suggestions with Tab, Right arrow and Escape",
+  "Send requests to a local LLM endpoint chosen in LLM Endpoint Manager",
+  "Replace private keys, e-mail addresses and tokens with a marker before sending",
+  "Exclude folders, files and notes from requests by pattern or property"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, Obsidian 1.16.2+; API keys are held in Obsidian's keychain by the endpoint manager. Detailed settings reference, privacy and troubleshooting pages live in a separate documentation index. The CLI exits with code 0 even on errors.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to get inline AI continuations of the line being written, so writers must leave the editor or paste text into a separate chat window.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "29dfa5f40d4e2ddec7668f1b0cea495c7831b7c0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Endpoints, keys and the model list come from the LLM Endpoint Manager",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A local LLM server with a model loaded, for example LM Studio.",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Local LLM server (e.g. LM Studio)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Endpoint key, if the server needs one",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Inline ghost-text completion for the current line, powered by a local LLM endpoint; Tab accepts the suggestion.",
+ "tags": [
+  "ghost-text",
+  "llm",
+  "local-llm",
+  "lm-studio",
+  "privacy"
+ ],
+ "textHash": "1117e5eac71e7b587162e8161ba21d4caaae80a3"
+}

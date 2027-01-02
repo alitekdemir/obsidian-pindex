@@ -1,0 +1,81 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Switch models mid-conversation with shared context",
+  "Read and edit vault notes and linked external folders",
+  "Search the web and view images and PDFs",
+  "Save reusable / skills and per-project rules",
+  "Connect MCP servers to both models"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "macOS only; Windows and mobile unsupported, Linux untested. The plugin is free but messages count toward Anthropic and Google limits. Models can read and edit files and, if enabled, run shell commands; MCP connectors are trusted without prompting.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted to hand a conversation to another model when one gets stuck, with the new model picking up from where the last one stopped.",
+ "primary": "ai",
+ "problem": "Switching AI models mid-task usually means starting a new conversation and losing everything said so far.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "0e5d80ce177fe3287e0bc143db2e0e4f7b19923e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Baton uses the Claude and Google accounts you sign in with.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Antigravity CLI (agy), with a Google account",
+   "plugin": "Antigravity CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Antigravity CLI (agy)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Anthropic account",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Chat panel that runs Claude Code and Gemini in one conversation, letting you switch models mid-session without losing context.",
+ "tags": [
+  "ai-chat",
+  "claude-code",
+  "claude",
+  "gemini",
+  "antigravity",
+  "mcp",
+  "ai-agents"
+ ],
+ "textHash": "dc594a995813adf808fafa2ee092bed08a4151d1"
+}

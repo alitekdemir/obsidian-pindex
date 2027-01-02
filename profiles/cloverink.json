@@ -1,0 +1,72 @@
+{
+ "also": [
+  "drawing",
+  "images"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Draw handwritten notes inline in Markdown notes or in a full-screen workspace",
+  "Annotate embedded images with strokes that stay editable or can be restored",
+  "Save drawings as standard SVG files that remain visible without the plugin",
+  "Run offline OCR on handwriting and printed text in images",
+  "Paste clipboard screenshots into vault attachments from Android and desktop"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Offline OCR needs a one-time ~8 MB engine and language download cached in the plugin folder; cloud OCR is optional and sends a rendered PNG to the endpoint you configure.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "Obsidian has no built-in way to handwrite with a stylus or annotate images, and flattened annotations cannot be edited afterwards.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "89bb572402d90a43fb7ff4fe9fb0ba05dbcd1888",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Built-in Offline OCR (Default): Downloads the open-source Tesseract WASM engine",
+   "plugin": "Tesseract",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google Gemini Vision: Sends a rendered PNG of the active canvas",
+   "plugin": "Google Gemini Vision",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI-compatible / Ollama / OpenRouter: Sends a rendered PNG only to the endpoint URL you enter",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Google Gemini or OpenAI-compatible API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Stylus-first handwriting and image annotation plugin that draws inline in notes, saves drawings as editable SVG, and offers offline OCR.",
+ "tags": [
+  "stylus",
+  "handwriting",
+  "annotations",
+  "svg",
+  "tesseract"
+ ],
+ "textHash": "3eb2b0df158de7113e9b8732035f7895055aa8c1"
+}

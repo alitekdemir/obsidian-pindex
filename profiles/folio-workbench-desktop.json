@@ -1,0 +1,55 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open supported local documents in the system default application",
+  "Reveal files and folders in the desktop file manager",
+  "Reveal the vault root in the file manager",
+  "Validate vault-relative targets and resolved paths before calling Electron"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a standalone file manager; it is a dormant companion that only performs desktop actions requested by Folio Workbench.",
+ "extras": "Desktop-only and dormant when the main plugin is absent; registers no views, commands or settings of its own; requires Obsidian 1.16.2 or newer at runtime.",
+ "intent": "improve",
+ "intentEvidence": "Optional desktop-only companion to Folio Workbench.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Obsidian on desktop offers no direct way to hand a vault file to the system default application or show it in the operating system's file manager.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "148e240c31d9a1ad0d24c0fcc2fcfb69d1ec394f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Optional desktop-only companion to Folio Workbench.",
+   "plugin": "Folio Workbench",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Folio Workbench",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Desktop-only companion to Folio Workbench that opens local documents in the system default app and reveals files in the desktop file manager.",
+ "tags": [
+  "relative-paths",
+  "privacy"
+ ],
+ "textHash": "09db8096603bf31287fccf10dabdc584fadfe9aa"
+}

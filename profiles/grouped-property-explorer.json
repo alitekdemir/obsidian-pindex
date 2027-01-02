@@ -1,0 +1,72 @@
+{
+ "also": [
+  "folders",
+  "properties"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse the vault by folder, property facet, or tag hierarchy",
+  "Create saved virtual subfolders from a property value or tag prefix",
+  "Apply named property groups to the sidebar, Properties panel, and Bases headers",
+  "Rename, remove, or replace frontmatter properties across matching notes",
+  "Add or remove frontmatter tags on multiple selected notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Properties view",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "The virtual folders are presentation only; it never creates directories, moves notes, or rewrites .base files.",
+ "extras": "Community-directory install only applies after acceptance; manual install needs main.js, manifest.json and styles.css from a release. Bases grouping requires Obsidian 1.12.7 or later and leaves embedded Bases unchanged. Licensed GPL-3.0-only.",
+ "intent": "alternative",
+ "intentEvidence": "Property Explorer remains stronger if you only want a dedicated property browser",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "navigation",
+ "problem": "Obsidian's file explorer only shows physical folders, so notes grouped by a property value or tag cannot be browsed like folders without moving files.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "5a4523215b5f34e11fd50bc4f25d3b7b0979b8b2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Property Explorer remains stronger if you only want a dedicated property browser with its own sorting options.",
+   "plugin": "Property Explorer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Compatible Foldable Frontmatter Groups settings can be reused and mirrored locally.",
+   "plugin": "Foldable Frontmatter Groups",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It intentionally omits related-note scoring; Tag Tactician remains useful for that workflow.",
+   "plugin": "Tag Tactician",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Existing Pinit order can be imported once when no Facet Folders pin order exists.",
+   "plugin": "Pinit",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Sidebar explorer that browses a vault by physical folder, property facets, or hierarchical tags, and reuses property groups in native Properties and Bases.",
+ "tags": [
+  "file-explorer",
+  "nested-tags",
+  "batch-processing",
+  "yaml"
+ ],
+ "textHash": "863d94e95139be297aa8883a9191d8110c9684bc"
+}

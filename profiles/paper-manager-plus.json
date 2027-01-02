@@ -1,0 +1,81 @@
+{
+ "also": [
+  "bases",
+  "import"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Import papers from links, DOIs, arXiv ids, titles, reference lists and BibTeX",
+  "Browse, sort and filter papers in a Bases table with bulk actions",
+  "Group papers into collections with drag and drop and sidebar panels",
+  "Insert citations and search papers with @@ and Pandoc citations",
+  "Generate optional AI summaries, tags, properties and semantic search"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a print or page-layout tool; it manages scientific paper references stored as notes.",
+ "extras": "Full documentation is on a separate site (source in docs/). AI features are optional and stay dimmed until a model is configured; the plugin makes network requests only for lookups, PDF downloads and configured AI endpoints, with no telemetry or account.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "research",
+ "problem": "Obsidian has no built-in way to track scientific papers, their PDFs, metadata and citations as a structured library.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "f0f481b6840ba0daed83c2cd44ddd0686412026f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "paper lookups in public scholarly services (Crossref, OpenAlex, Semantic Scholar, DBLP, arXiv, …)",
+   "plugin": "Crossref",
+   "type": "integrates"
+  },
+  {
+   "evidence": "paper lookups in public scholarly services (Crossref, OpenAlex, Semantic Scholar, DBLP, arXiv, …)",
+   "plugin": "Semantic Scholar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Import from links, DOIs, arXiv ids, titles, reference lists and BibTeX",
+   "plugin": "arXiv",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Links and citations: @@ paper search, Pandoc citations",
+   "plugin": "Pandoc",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI model API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 3
+ },
+ "summary": "Reference manager that keeps each paper as a note, adding a Bases paper table, collections, imports from DOIs, arXiv and BibTeX, and optional AI summaries.",
+ "tags": [
+  "citations",
+  "bibtex",
+  "doi",
+  "arxiv",
+  "literature-notes",
+  "semantic-search",
+  "mcp"
+ ],
+ "textHash": "733fabc4aa620906691fef789a1153a1dc957277"
+}

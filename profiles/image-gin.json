@@ -1,0 +1,103 @@
+{
+ "also": [
+  "images",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate images from frontmatter prompts",
+  "Create reusable Recraft house styles",
+  "Search stock images and insert results",
+  "Upload and convert images to ImageKit",
+  "Prompt for destination when dropping or pasting images"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; requires Obsidian 1.13 or later; each integration is optional and independent; some Recraft operations cost money.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "Publishing from Obsidian needs share images that look like one illustrator drew them and tracking of where images end up.",
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to generate matching share images across sizes or decide where each image is stored.",
+ "profiledAt": "2026-12-04",
+ "provider": "Baidu",
+ "readmeHash": "8409cf3d69550ae0c69520e7f61f7ba6dd949b0c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "AI image generation (Recraft and Ideogram)",
+   "plugin": "Recraft",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AI image generation (Recraft and Ideogram)",
+   "plugin": "Ideogram",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Convert a note's local images to ImageKit URLs in one command",
+   "plugin": "ImageKit",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Magnific (formerly Freepik) search, inserting results straight into your note.",
+   "plugin": "Magnific",
+   "type": "integrates"
+  },
+  {
+   "evidence": "sent to anonymous Imgur for genuinely shareable images",
+   "plugin": "Imgur",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Recraft API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Ideogram API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "ImageKit public/private key pair",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Magnific API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Imgur client ID",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Image workflow plugin that generates AI and stock images, applies a house style, and routes images to disk or CDN.",
+ "tags": [
+  "image-generation",
+  "image-hosting",
+  "webp",
+  "svg",
+  "yaml",
+  "embeds"
+ ],
+ "textHash": "bcc34fae1eea55de3e6b95646a47b05f5cadbc0d"
+}

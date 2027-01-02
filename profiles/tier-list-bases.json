@@ -1,0 +1,80 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Display notes as a tier list inside a Bases view",
+  "Change a note's tier property by dragging cards between rows",
+  "Show note images or titles on cards",
+  "Download movie posters from TMDB",
+  "Provide movie and generic tier list note templates"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.11.4 or later with the core Bases plugin enabled. Poster downloads are off by default, need a free TMDB account and token, and are for non-commercial use under TMDB's terms; downloaded posters must be refreshed within 6 months. Moving a card saves through Obsidian's frontmatter editor, so YAML comments and unusual spacing in that note's properties are lost the first time.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author built it to rank movies with their posters, and it works for any notes with a tier property.",
+ "primary": "bases",
+ "problem": "Bases can group notes but gives no drag-and-drop way to re-rank them into ordered tiers.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "3fa878e9528b23a8b166c9b1ccafecd3eb6e5565",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin can download movie posters from TMDB.",
+   "plugin": "TMDB",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Movie (Templater).md | The same note, for Templater",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "TMDB",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "TMDB API Read Access Token",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "TMDB account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Custom Bases view that shows notes as a tier list, where dragging a card to another row rewrites the note's tier property.",
+ "tags": [
+  "drag-and-drop",
+  "tmdb",
+  "movies",
+  "cover-art"
+ ],
+ "textHash": "77d147a2451517ad2f056bfc53261c3a2cc60900"
+}

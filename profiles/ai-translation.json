@@ -1,0 +1,87 @@
+{
+ "also": [
+  "languages",
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Translate selected text through an LLM provider",
+  "Insert the translation directly below the selection",
+  "Connect to preset providers or any OpenAI-compatible endpoint",
+  "Set target language and a custom system prompt",
+  "Test the provider connection from settings"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Installable manually or through BRAT; the README notes the community plugin listing is pending (\"Recommended once listed\"). Local Ollama endpoints can be used without an API key.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Translating a passage inside a note normally means leaving Obsidian for a separate translation tool and pasting the result back by hand.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "97b14f3d98b117a911e2de6b1d3e7d9f1cef0ad4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Native integrations with DeepSeek, Tongyi Qianwen (Qwen), Doubao, Google Gemini, OpenAI",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Compatible with any OpenAI-standard endpoint",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Custom API / Local Ollama Support",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Native integrations with DeepSeek, Tongyi Qianwen (Qwen), Doubao, Google Gemini, OpenAI",
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install the BRAT plugin in Obsidian.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "API key for the chosen AI provider",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama (for local models)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Multi-provider AI translation plugin that translates selected text with a chosen LLM and inserts the result below the original.",
+ "tags": [
+  "translation",
+  "llm",
+  "deepseek",
+  "openai",
+  "ollama",
+  "api-key",
+  "gemini"
+ ],
+ "textHash": "0cda1a825719d3b6c135dc20ad6178a5e8433d00"
+}

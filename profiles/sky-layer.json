@@ -1,0 +1,81 @@
+{
+ "also": [
+  "properties",
+  "calendar"
+ ],
+ "audience": [
+  "astrology practitioners",
+  "Human Design readers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Write sky properties into new daily notes",
+  "Backfill missing properties in existing notes after a preview",
+  "Show today's sky, next new or full moon and upcoming retrogrades in a panel",
+  "Explain signs and gates in plain language on selection",
+  "Expose sky data to templates through an API"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a weather or stargazing tool; it calculates astrological positions and writes them into daily note properties.",
+ "extras": "Positions come from Astronomy Engine (MIT). The plugin makes no network requests and does not access files outside the vault. Explanations are general summaries and not official Human Design material. API and contributing docs are linked elsewhere.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "Daily notes record what you wrote but not the sky conditions of that day, and there is no offline way to see those values next to your notes.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "3c2b819088a2cce780fc3ce3a2036d93edb622a3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Your daily note format and folder are read from Periodic Notes or the core Daily notes plugin.",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With Seasonal Notes: the sky is a section of its Now panel.",
+   "plugin": "Seasonal Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With Templater, in a note named like 2027-08-17",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Seasonal Notes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Adds moon phase, moon and sun signs, retrogrades and the Human Design Sun gate to daily note properties, with an explanatory panel.",
+ "tags": [
+  "daily-notes",
+  "templater",
+  "offline",
+  "privacy",
+  "local-first"
+ ],
+ "textHash": "70b6d4f87edd558eb6ff89d0ca13bf2ebdf06041"
+}

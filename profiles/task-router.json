@@ -1,0 +1,60 @@
+{
+ "also": [
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Move tagged tasks into the note claiming their tag",
+  "Replace the original line with a link stub and give the task a block id",
+  "Follow a linked note's status property for task checkboxes",
+  "Show a linked note's progress beside arrow links",
+  "Preview, log and undo moves, and list routing problems"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a task manager or GTD inbox; it only relocates tagged checkbox lines into the note that claims their tag.",
+ "extras": "Starts in preview mode so nothing moves until the user turns it off; everything runs locally; per-device routing avoids double moves across sync, with an optional primary router device; developer docs (AGENTS.md, docs/spec.md, docs/architecture.md) live in the repository; MIT licence.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author writes tasks in meeting notes but says those tasks really belong in a specific note, and wanted a router that fits that need.",
+ "primary": "tasks",
+ "problem": "Tasks written in meeting notes often belong in a specific project note, and moving them by hand loses the link to where they were written.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "8583fcb4814af912fd2dd3fc479e083f412e5fba",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Works on desktop and mobile, and with the Tasks plugin (it isn't needed).",
+   "plugin": "Tasks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Moves tagged checkbox tasks into the note that claims their tag, newest first under a Tasks heading, leaving a link stub behind.",
+ "tags": [
+  "tasks-plugin",
+  "block-references",
+  "dataview",
+  "wikilinks"
+ ],
+ "textHash": "6682f093d437f9bf3febe5ecb5498f169880a820"
+}

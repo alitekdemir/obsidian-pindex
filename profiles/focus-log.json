@@ -1,0 +1,61 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run Pomodoro and stopwatch timers",
+  "Log focus time per task and course",
+  "Write pomodoro counts back to note tasks",
+  "Show monthly study statistics by course",
+  "Export monthly sessions as CSV"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Sessions under 1 minute are not logged and data is last-write-wins across devices, so avoid running the timer on two devices at once.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Obsidian notes contain tasks but no built-in way to time focus sessions per task and course or see where study hours went each month.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "5e6a7f6ed437979dc9058bde8730dfe0d4abf5bc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "After each session Focus Log writes the 🍅 count and ⏱️ time back onto that line, Tasks-plugin compatible.",
+   "plugin": "Tasks-plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The task linking, 🍅 / ⏱️ write-back and focus notes were inspired by Gentle Pomodoro (MIT).",
+   "plugin": "Gentle Pomodoro",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Pomodoro timer that logs study time per task and course, writes focus time back to tasks in notes, and shows monthly stats.",
+ "tags": [
+  "pomodoro",
+  "time-tracking",
+  "tasks-plugin",
+  "statistics"
+ ],
+ "textHash": "a13c4a6c7a2b0216a9ce25f2c19cd9e3d7567b38"
+}

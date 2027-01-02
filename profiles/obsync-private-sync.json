@@ -1,0 +1,61 @@
+{
+ "also": [],
+ "audience": [
+  "self-hosters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Encrypt notes, attachments, filenames and folder names before upload",
+  "Sync the whole vault or selected folders across devices",
+  "Pair devices with a short code and link",
+  "Recover an account with a 24-word backup",
+  "Restore notes and handle sync conflicts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No telemetry, subscription or third-party sync account is required. The server still sees metadata such as sizes, change times, version relationships and device details. Deletions sync too, and the README advises using only one sync service per vault and saving the recovery backup off-device.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Syncing a vault across devices without handing note contents, filenames or folder names to a third-party sync service.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "1f580bb0f6d9e4371bf1594c91a8696da5723f47",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "obsync server",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Docker Compose",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "End-to-end encrypted live sync of an Obsidian vault through a self-hosted obsync server.",
+ "tags": [
+  "end-to-end-encryption",
+  "self-hosted",
+  "privacy",
+  "device-pairing",
+  "conflict-resolution",
+  "docker"
+ ],
+ "textHash": "5f704061b5a4f4897e516defc5a1b8fd575e5bc4"
+}

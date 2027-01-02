@@ -1,0 +1,82 @@
+{
+ "also": [
+  "flashcards"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with one note or the whole vault, grounded in your notes with plugin-listed sources",
+  "Build a Karpathy-style wiki layer above your notes: per-note cards, index, concept pages, shared tag vocabulary",
+  "Surface gaps and contradictions between notes via review board, provenance spot-checks, and contradiction sweep",
+  "Generate quizzes and flashcards from any note",
+  "Run Gemma 4 E4B locally inside Obsidian via LiteRT-LM and WebGPU — no API key, Ollama, or server"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; needs a WebGPU-capable GPU and a one-time ~3 GB model download plus ~20–31 MB WASM runtime, then no network. Runs a temporary 127.0.0.1 loopback server (ephemeral port, no inference endpoint) to feed the model to WebGPU. Exclude the model file from vault sync (iCloud/Dropbox/Obsidian Sync would replicate ~3 GB). Full feature docs in docs/features.md; demo at gemma-wiki-demo.vercel.app/tour.html. GPL-3.0, every feature, no account or paid tier.",
+ "intent": "alternative",
+ "intentEvidence": "Most \"local AI\" Obsidian plugins still depend on a second, independently-running application — Ollama or LM Studio",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The author saved more than he ever processed with Web Clipper and wanted a tool to work through the backlog already sitting in the vault instead of saving more; technically, he wanted to test whether a model could run inside Obsidian's own process rather than requiring Ollama or LM Studio as a second, independently-running application.",
+ "primary": "ai",
+ "problem": "A vault full of saved notes stays mostly unread because there is no easy way to see what you've collected, connect it, or revisit it without opening files one at a time.",
+ "profiledAt": "2026-12-30",
+ "provider": "PrimeIntellect",
+ "readmeHash": "47706e98fe8c27458677768a021701aecc0cbc28",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "LLM Wiki for the three-layer (raw / wiki / schema) pattern this project is working toward",
+   "plugin": "Andrej Karpathy — LLM Wiki",
+   "type": "inspired"
+  },
+  {
+   "evidence": "litert-community for the web-packaged Gemma 4 E4B checkpoint this plugin loads",
+   "plugin": "litert-community",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the runtime this plugin is built on",
+   "plugin": "LiteRT-LM",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Most \"local AI\" Obsidian plugins still depend on a second, independently-running application — Ollama or LM Studio",
+   "plugin": "Ollama",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Do I need Ollama, LM Studio or an API key? No.",
+   "plugin": "LM Studio",
+   "type": "alternative"
+  },
+  {
+   "evidence": "If you use Obsidian Web Clipper, its Clippings folder appears in the scan dialog like any other folder",
+   "plugin": "Obsidian Web Clipper",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Local AI plugin running Gemma 4 E4B in-process that turns your notes into a Karpathy-style wiki: chat, concept pages, quizzes, flashcards, gap-finding.",
+ "tags": [
+  "local-llm",
+  "offline",
+  "privacy",
+  "rag",
+  "summarization",
+  "quizzes",
+  "wiki"
+ ],
+ "textHash": "15a2644b6dfb85ce9ed82dd1fc5abaf5a22046b6"
+}

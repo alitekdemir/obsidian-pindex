@@ -1,0 +1,55 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Track reading time per document and plugin view",
+  "Separate focused, unfocused, idle and paused time",
+  "Run independent stopwatch and countdown/pomodoro timers",
+  "Show daily and weekly totals with heatmaps in a sidebar",
+  "Store records in SQLite and export Markdown/YAML or SQLite"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.15.0 or later and the sql-wasm.wasm runtime file. Data is stored in SQLite with an IndexedDB cache; multi-device LiveSync behavior is described as not yet verified.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian does not show how long you spend reading each note or provide separate manual and countdown timers.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "ab0bea717f5ea2b81f8b2d8d6459f0dbf65bfbc4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "同步日志应参与 LiveSync 同步，无需另加忽略规则。",
+   "plugin": "LiveSync",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Time-tracking plugin that records per-document reading time, adds independent stopwatch and countdown/pomodoro timers, and shows activity in a sidebar.",
+ "tags": [
+  "time-tracking",
+  "timer",
+  "pomodoro",
+  "sqlite",
+  "heatmap",
+  "statistics",
+  "activity-log"
+ ],
+ "textHash": "ceaaec56251092324bd04fa504a92f3d3b3c0631"
+}

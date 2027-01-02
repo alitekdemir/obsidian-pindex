@@ -1,0 +1,83 @@
+{
+ "also": [
+  "tasks",
+  "project-management"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Manage tasks in table, board, and Gantt views",
+  "Query notes with database-style query blocks",
+  "Capture notes via URI, clipboard, and web clips",
+  "Track projects, journals, and research",
+  "Annotate PDFs and organize Canvas boards"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Canvas",
+   "Bases",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Alpha release; settings keys, commands, and view names may change, so back up the vault. UI copy is currently Chinese. Network is off by default with an opt-in allowlist. Community directory may lag; BRAT or manual install recommended.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To avoid a pile of plugins with separate views and data models by keeping data as ordinary notes and properties.",
+ "primary": "utilities",
+ "problem": "Obsidian setups for tasks, projects, and research accumulate many plugins, each with its own view and data model.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "1cd971f256bad17c6adbad73d0474d49906d2a46",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "api.ouraring.com (HTTPS) for Oura, which also requires privacy.ouraEnabled",
+   "plugin": "Oura",
+   "type": "integrates"
+  },
+  {
+   "evidence": "api.open-meteo.com (HTTPS) for journal weather and {{weather}}",
+   "plugin": "Open-Meteo",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Oura",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Open-Meteo",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "Offline-first workbench that adds 14 domains — tasks, queries, journals, projects, research, capture and more — on top of ordinary notes.",
+ "tags": [
+  "local-first",
+  "offline",
+  "tasks-plugin",
+  "gantt",
+  "kanban",
+  "daily-notes",
+  "pdf-annotation",
+  "quick-capture"
+ ],
+ "textHash": "ea34c4782b39d0c4536df3653c34f4917e5dbb54"
+}

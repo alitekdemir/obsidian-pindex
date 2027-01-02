@@ -1,0 +1,62 @@
+{
+ "also": [
+  "formatting"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Format bare URLs into rich bookmarks with site favicon and title",
+  "Create bookmark grids of favorite sites in grid, paragraph, or table views",
+  "Reformat links to refetch page titles",
+  "Reset bookmarks back to plain Markdown links",
+  "Set custom labels without a lookup"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Warns that Bookmarkify receives the full URL including query parameters on every lookup, that data.json must stay private because it contains the access token, and that Clear cache deletes the entire cache folder.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Bare URLs in notes give no hint of the page behind them, so finding the right article means reopening every tab.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "e9dd90bfae5bbcc59e2fdeb4d654a89e9c5dc92d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "a free Bookmarkify token for online title and icon lookups",
+   "plugin": "Bookmarkify",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Move to another line to see the site icon and Obsidian Web Clipper.",
+   "plugin": "Obsidian Web Clipper",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Bookmarkify access token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Rich-link formatter that turns bare URLs into bookmarks showing the site's favicon and title, and builds bookmark grids of favorite sites.",
+ "tags": [
+  "bookmarks",
+  "link-previews",
+  "web-clipper"
+ ],
+ "textHash": "1eeaa901cc51bf1e1adbb350e20cdfe0a85c2c6e"
+}

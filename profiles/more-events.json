@@ -1,0 +1,45 @@
+{
+ "also": [],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Publish plugin enable, disable and uninstall events",
+  "Announce context menu openings for menus Obsidian raises no event for",
+  "Publish file, command, canvas, workspace, task, Sync and mobile keyboard events",
+  "Provide a copyable typed contract in api.d.ts",
+  "Open an interactive demo vault of live event subscriptions"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a calendar or event-tracking plugin; it publishes workspace events for other plugin developers to subscribe to.",
+ "extras": "Documentation is an external demo vault and website rather than the README; beta builds are installable via BRAT; the plugin's own debug messages are hidden by default.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "developers",
+ "problem": "Many Obsidian events, such as plugin toggles and most context menus, are not exposed by the public API, so plugins that need them must patch internals themselves.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "df890dd564ad3b984c5253f7dbbff6f675339a7e",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Developer plugin that publishes named, typed workspace events Obsidian does not expose, so other plugins can subscribe without patching internals.",
+ "tags": [
+  "javascript",
+  "plugin-management",
+  "context-menu"
+ ],
+ "textHash": "a7f76698f4137c496cb85059a82cbe784b4b9e4d"
+}

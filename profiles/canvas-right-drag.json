@@ -1,0 +1,57 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Pan canvas with right-click drag",
+  "Open context menu on short right-click",
+  "Suppress early macOS contextmenu events during drag",
+  "Re-dispatch contextmenu on release without movement",
+  "Remove listeners when plugin is disabled"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; no settings are needed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "canvas",
+ "problem": "On macOS, Obsidian Canvas cancels right-drag panning because the contextmenu event fires immediately on right-button press, so the context menu opens instead of the canvas moving.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "b0eb9aa957e48c1398e35169bfa4feb129606516",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the same way Heptabase lets you drag a whiteboard with the right mouse button.",
+   "plugin": "Heptabase",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Canvas panning plugin that enables right-click drag on macOS while preserving short right-click context menus.",
+ "tags": [
+  "macos",
+  "context-menu",
+  "popout-windows"
+ ],
+ "textHash": "b663a0d1639ffc6b23d3abd0a79a34cc574aa7de"
+}

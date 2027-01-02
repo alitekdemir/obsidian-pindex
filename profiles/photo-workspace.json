@@ -1,0 +1,71 @@
+{
+ "also": [
+  "tags",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Tag and rate photos in embedded metadata",
+  "Browse photo folders and thumbnails",
+  "Filter photos by tags and properties",
+  "Edit photos with adjustments and crop",
+  "Export photos with resizing"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Tags view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop beta; metadata writing starts disabled, embedded writes can create large backups, and advanced tools optionally download packages and models. Version 0.0.3 removed the former digiKam database connection.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "The author built it to keep organizing work with the photos instead of locked in a proprietary database.",
+ "primary": "images",
+ "problem": "Obsidian has no built-in way to tag, rate, browse, and edit a local photo library with metadata stored in the image files.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "efef8e7e5be2d205dbdefc689026c1d29759974a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Requires Obsidian desktop, Python 3.10 or newer, and ExifTool.",
+   "plugin": "ExifTool",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "ExifTool",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python 3.10 or newer",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Photo library plugin that tags and rates local images in embedded metadata, browses folders, and edits and exports photos.",
+ "tags": [
+  "exif",
+  "image-viewer",
+  "local-first",
+  "semantic-search",
+  "duplicate-detection",
+  "jpeg",
+  "png",
+  "webp"
+ ],
+ "textHash": "a59161518e458a2370fdb4f4f287590b056d9a73"
+}

@@ -1,0 +1,156 @@
+{
+ "also": [
+  "ocr",
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Play videos, web pages, PDFs and local media in a draggable player pane with keyboard shortcuts",
+  "Convert pasted links into timestamped notes via platform subtitles, Whisper transcription or OCR",
+  "Transcribe audio with local Whisper or optional cloud SiliconFlow / Doubao Voice",
+  "OCR burned-in subtitles, images and scanned PDF pages at zero token cost",
+  "Generate AI notes, translations, proofreading and Canvas breakdowns via OpenAI-compatible APIs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (isDesktopOnly: true); full documentation is the separate Chinese README.md. Cloud transcription uploads audio to third-party services, off by default with confirmation on first switch; OpenAI-compatible custom endpoints are reserved, not implemented.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "video",
+ "problem": "Obsidian offers no way to watch videos beside notes or turn pasted links into timestamped notes without manual copying.",
+ "profiledAt": "2026-12-30",
+ "provider": "PrimeIntellect",
+ "readmeHash": "f659c6ac46befa5dc03aed72ecd645234f9f9fed",
+ "readmeSource": "README.en.md",
+ "relations": [
+  {
+   "evidence": "One player for every source: Bilibili (multi-part / episode / collection pickers, quality selection)",
+   "plugin": "Bilibili",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Douyin favorites and Bilibili favorite folders open as a cover-card gallery",
+   "plugin": "Douyin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "WeChat articles, web pages, Baidu Netdisk shares and local media all play in the same player",
+   "plugin": "WeChat articles",
+   "type": "integrates"
+  },
+  {
+   "evidence": "web pages, Baidu Netdisk shares and local media all play in the same player",
+   "plugin": "Baidu Netdisk",
+   "type": "integrates"
+  },
+  {
+   "evidence": "video / web platforms (Bilibili, Douyin, YouTube, TikTok, Baidu Netdisk, WeChat articles and any URL you paste)",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "video / web platforms (Bilibili, Douyin, YouTube, TikTok, Baidu Netdisk, WeChat articles and any URL you paste)",
+   "plugin": "TikTok",
+   "type": "integrates"
+  },
+  {
+   "evidence": "switch the ASR engine from local Whisper to SiliconFlow",
+   "plugin": "SiliconFlow",
+   "type": "integrates"
+  },
+  {
+   "evidence": "or Doubao Voice / Volcengine Flash",
+   "plugin": "Doubao Voice",
+   "type": "integrates"
+  },
+  {
+   "evidence": "any OpenAI-compatible API or a local Magpie gateway enables deep notes",
+   "plugin": "Magpie",
+   "type": "integrates"
+  },
+  {
+   "evidence": "otherwise use local Whisper (optional GPU + large-v3) or cloud SiliconFlow / Doubao Voice",
+   "plugin": "Whisper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Local OCR (rapidocr, 0 tokens): reads burned-in subtitles or on-screen text",
+   "plugin": "rapidocr",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Built-in PDF reader: pdf.js inside the plugin, select text and copy",
+   "plugin": "pdf.js",
+   "type": "integrates"
+  },
+  {
+   "evidence": "hls.js verified: hls.light.min.js is also SHA-256 checked before it is evaluated",
+   "plugin": "hls.js",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Python 3.11+ and faster-whisper / opencc / yt-dlp (one-click pip install in settings)",
+   "plugin": "yt-dlp",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Python, yt-dlp, ffmpeg and ffprobe are launched only for local transcription",
+   "plugin": "ffmpeg",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python 3.11+",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "rapidocr",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "SiliconFlow or Doubao Voice API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Magpie local gateway",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Draggable video player pane that turns videos, web pages, PDFs and books into searchable, timestamped Obsidian notes.",
+ "tags": [
+  "bilibili",
+  "wechat",
+  "whisper",
+  "subtitles",
+  "transcription",
+  "timestamps",
+  "summarization",
+  "translation"
+ ],
+ "textHash": "ad39d65be4c78ab7b02cd63fbfed8039133b1c9c"
+}

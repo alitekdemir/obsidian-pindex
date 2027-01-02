@@ -1,0 +1,69 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Preview self-contained .html and .htm files in a desktop tab",
+  "Keep scripts disabled until you approve one file version",
+  "Revoke approval and stop scripts in all open tabs",
+  "Follow section, note, and optional HTTPS links from the preview",
+  "Pause auto-refresh and allow JSON-only data updates without re-approval"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only. Only one viewer can register the .html/.htm extensions, so any other HTML handler plugin must be disabled first. No backend, analytics, account or third-party dependencies; approvals are stored per device and vault as SHA-256 digests.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "html",
+ "problem": "Obsidian cannot display HTML files stored in the vault, and enabling their scripts without review would be unsafe.",
+ "profiledAt": "2026-12-17",
+ "provider": "Decart",
+ "readmeHash": "d0bc926865f6dbd91679cd4937c54f8f655d9973",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Enable the Web viewer core plugin first.",
+   "plugin": "Web viewer",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian desktop 1.15.0 or newer",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Web viewer core plugin",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Viewer that opens self-contained HTML files in an Obsidian tab with inline scripts disabled until you approve a specific file version.",
+ "tags": [
+  "webview",
+  "javascript",
+  "privacy",
+  "file-extensions",
+  "offline",
+  "local-first"
+ ],
+ "textHash": "64107bae5f21bd278702e8329fd73bd453e476f3"
+}

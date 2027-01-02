@@ -1,0 +1,79 @@
+{
+ "also": [
+  "visualization",
+  "developers"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Scan skill directories and create a dashboard card per skill",
+  "Mine agent session transcripts for skill usage signals",
+  "Show usage ranking, 8-week heatmap and session cards",
+  "Track skill revisions and flag unregistered changes with a diff preview",
+  "Configure transcript ingest roots and fallback toggles"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a learning or study-progress tracker; \"skills\" here are AI agent skill files and their use inside agent sessions.",
+ "extras": "Desktop only, requires Node.js filesystem access. No network calls and no vault writes; all data stays in the plugin's own folder. Not yet in the community store, so install via BRAT or manually.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian gives no view of which AI agent skills you actually use, in which sessions, or how skill files change over time.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "c0e9804a3cebed1559edfe0e099e0185832b1f16",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Usage mining reads only sessions registered by the Claudian plugin for the current vault",
+   "plugin": "Claudian",
+   "type": "integrates"
+  },
+  {
+   "evidence": "back-fills usage records from the last 7 days of local agent session transcripts (Codex CLI, Claude Code)",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Codex CLI | ~/.codex/sessions/**/rollout-*.jsonl (.zst-compressed archives are skipped)",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Codex CLI, Claude Code or DSH session transcripts",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Claudian",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Dashboard that scans installed agent skills, mines local Codex, Claude Code and DSH session transcripts for skill usage, and charts usage and revisions.",
+ "tags": [
+  "agent-skills",
+  "ai-agents",
+  "claude-code",
+  "codex",
+  "dashboard",
+  "heatmap",
+  "activity-log"
+ ],
+ "textHash": "340ff9bf9b9c3f6123a5942887ab4bb6e7c21426"
+}

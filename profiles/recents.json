@@ -1,0 +1,66 @@
+{
+ "also": [
+  "sidebar",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "List recently opened files",
+  "Pin, unpin and reorder files",
+  "List recently added or modified files",
+  "Open, preview and drag files into notes",
+  "Filter files by path pattern"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bookmarks",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not only a recent-files list; it also pins files and can list files added or modified recently.",
+ "extras": "Needs Obsidian 1.14.4 or newer. Pins and settings sync with the vault, but the recently opened list is kept per device. Files outside the vault open on desktop only. The README includes a feature comparison table against Recent Files and Pin to Top.",
+ "intent": "alternative",
+ "intentEvidence": "Recents puts a recent list and pins in one pane, which otherwise takes two plugins.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted a recent list and pinned files in one pane, which otherwise takes two plugins.",
+ "primary": "navigation",
+ "problem": "Obsidian has no built-in list of recently opened files, and getting a recent list plus pinned files otherwise takes two separate plugins.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "4567c74d52fca186da6af87cfee3da76a1074ef8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Recents puts a recent list and pins in one pane, which otherwise takes two plugins.",
+   "plugin": "Recent Files",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Pin to Top by valenzine, MIT, is the model for pinning files and for the pin commands.",
+   "plugin": "Pin to Top",
+   "type": "inspired"
+  },
+  {
+   "evidence": "If you use the Iconic plugin, the icons and colors you gave your files show next to their names.",
+   "plugin": "Iconic",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sidebar pane listing recently opened files and pinned files, with an optional list of files added or modified in the last hours.",
+ "tags": [
+  "recent-files",
+  "drag-and-drop",
+  "hover-preview",
+  "command-palette"
+ ],
+ "textHash": "1520640673fcf8c2464fb9ea81bfc88f195b538d"
+}

@@ -1,0 +1,64 @@
+{
+ "also": [
+  "graph",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search note text, properties and paths with filters",
+  "Highlight matches on a knowledge graph",
+  "Replay search results in date order",
+  "Trace backlinks and outgoing links from a node",
+  "Save excerpts with source links and line numbers"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Graph view",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a graph or timeline generator; it searches existing notes and replays the matches.",
+ "extras": "Free and open source, no account or network requests; search and replay work without an API key. Previously named Note Graph Replay, and a sample vault of 1,517 AI paper records is provided. Optional features include local indexes, skill detection and Vault Curate; Canvas and Markdown exports create new files after confirmation.",
+ "intent": "improve",
+ "intentEvidence": "Full-text search highlights matches on a knowledge graph.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Finding a remembered passage and seeing how a topic developed across notes usually means switching between separate search, graph and timeline tools.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "8b99cf5164551fe51c7ee7658ab3deea3201d41a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Enabling Vault Curate passes search terms to that separate plugin’s local WASM backend.",
+   "plugin": "Vault Curate",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Vault Curate",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Offline full-text search that highlights matches on a graph, replays results over time, and traces links back to source passages.",
+ "tags": [
+  "knowledge-graph",
+  "timeline",
+  "backlinks",
+  "local-first",
+  "offline"
+ ],
+ "textHash": "4dede2db315b692ba484543223e9618f382db9d6"
+}

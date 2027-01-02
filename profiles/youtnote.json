@@ -1,0 +1,75 @@
+{
+ "also": [
+  "video"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Embed YouTube videos in notes",
+  "Take timestamped Markdown notes",
+  "Fetch video transcripts",
+  "Generate AI notes from transcripts",
+  "Export notes to Markdown"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview",
+   "Embeds",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Known issue Error 153 on iOS and iPadOS caused by a WKWebView referer bug; includes an AI agent skill for coding assistants; supports obsidian://youtnote URI scheme; stores data in versioned Markdown (v2).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian lacks a native way to take timestamped notes that stay synchronized with YouTube playback across multiple videos in a single file.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "4ffbb70fa63c3b73cfc3b1738d7130962b6b9e7e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Take timestamped Markdown notes across multiple embedded YouTube videos",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "generate timestamped notes from a video's transcript using OpenAI",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "using OpenAI, Anthropic, Google (Gemini), or a custom OpenAI-compatible endpoint",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI, Anthropic, or Google Gemini API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Timestamped Markdown note-taker that embeds multiple YouTube videos in a single Obsidian note and syncs playback with notes.",
+ "tags": [
+  "youtube",
+  "openai",
+  "gemini",
+  "ollama",
+  "live-preview",
+  "timestamps",
+  "embeds"
+ ],
+ "textHash": "62db076f60eb0c61504970c386f058cd580ca803"
+}

@@ -1,0 +1,76 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "bloggers",
+  "digital-gardeners"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Publish opt-in notes and attachments",
+  "Batch-sync vault changes and prune removed files",
+  "Insert visual layout blocks",
+  "Sync website settings to remote repo",
+  "Configure comments, analytics, and image watermarking"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "full"
+ },
+ "disambiguation": "Not a mail client; it publishes Obsidian notes and attachments to a GitHub-hosted digital garden.",
+ "extras": "Full user guides and layout block documentation are marked coming soon; publishing uses the GitHub REST API and native SecretStorage.",
+ "intent": "alternative",
+ "intentEvidence": "A free, open-source alternative to Obsidian Publish",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "To provide a free, open-source alternative to Obsidian Publish with zero monthly fees and full ownership of the repo and custom domain.",
+ "primary": "publishing",
+ "problem": "Obsidian Publish requires paid monthly hosting and limited layout control, while manual publishing means copying files, wrangling images, and running Git commands.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "38bdb7245a4b04efa5dc9a761d5d8dd63f712ec5",
+ "readmeSource": "README.en.md",
+ "relations": [
+  {
+   "evidence": "A free, open-source alternative to Obsidian Publish",
+   "plugin": "Obsidian Publish",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Syncs over the GitHub REST API",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub fine-grained personal access token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Publisher that sends opt-in notes and attachments from Obsidian to a GitHub-hosted digital garden with layout blocks and site settings.",
+ "tags": [
+  "digital-garden",
+  "github",
+  "github-pages",
+  "cloudflare",
+  "static-site",
+  "wikilinks",
+  "secret-storage"
+ ],
+ "textHash": "c6b072ce4929751b97bbd6baadb2dbbde596528b"
+}

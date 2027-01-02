@@ -1,0 +1,55 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse web pages in a tabbed panel",
+  "Keep logins per vault between sessions",
+  "Bookmark pages and import bookmarks from Chrome",
+  "Clip a page or selection into a Markdown note",
+  "Open web links from notes in the panel"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only: uses Electron's webview and needs Obsidian 1.13.7 or newer. Logins are stored in app data outside the vault, so they do not sync between devices. Chrome extensions and password-manager passkeys are unavailable, and sites are denied camera, microphone, location and notifications.",
+ "intent": "improve",
+ "intentEvidence": "it takes priority over the core Web viewer plugin's \"Open external links\" option",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Reading a web page next to your notes means leaving Obsidian, losing your logins, and copying content into the vault by hand.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "3a24b41efa28e503b910f47e108afb4e85e482b6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "links in notes open in Web Browser, not in Web viewer",
+   "plugin": "Web viewer",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Tabbed web browser panel inside Obsidian with persistent per-vault logins, bookmarks, Chrome bookmark import and clipping pages to Markdown notes.",
+ "tags": [
+  "webview",
+  "bookmarks",
+  "web-clipper",
+  "tabs",
+  "web-search"
+ ],
+ "textHash": "01e122d060cbbd143426870dfdd946b1ac4d70cb"
+}

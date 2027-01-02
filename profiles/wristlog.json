@@ -1,0 +1,65 @@
+{
+ "also": [
+  "import",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import Garmin health data with a Personal API key",
+  "Save everything as JSON files in the vault",
+  "Build dashboards from Overview, Recovery, Activity or Body templates",
+  "Insert data widgets into any note",
+  "Sync new data at startup and every 6 hours"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Warnings: the API key is kept in Obsidian's secure storage where other enabled plugins can read it; health data is saved unencrypted in the vault and copied by whatever syncs or backs it up; activity location is removed before saving unless turned on; use the key on one device only; not medical advice. Food logs and menstrual cycle imports are untested with a real account.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no way to bring your Garmin watch data into the vault or visualize it in notes.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "5f6f24a36c25a641a48ea11157328a8ed3ab3218",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Wristlog uses Garmin's official Personal API. It never asks for your Garmin password.",
+   "plugin": "Garmin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Garmin account with watch data",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Garmin Personal API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Importer for Garmin health data that saves it as JSON in the vault and shows it in dashboards and note widgets.",
+ "tags": [
+  "fitness",
+  "dashboard",
+  "widgets",
+  "api-key",
+  "offline"
+ ],
+ "textHash": "2507d0f987428778bbe0a91a77a60ab4f4e42eb3"
+}

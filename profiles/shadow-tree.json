@@ -1,0 +1,68 @@
+{
+ "also": [
+  "sidebar"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Hide empty folders from the file explorer",
+  "Apply gitignore-style ignore patterns to folders",
+  "Pin folders to always show or always hide",
+  "Reveal all hidden folders with one toggle",
+  "Exclude pattern-hidden folders from Obsidian Sync"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "iOS older than 16.4 cannot apply the hiding stylesheet and folders stay visible; iPad and Android are unmeasured. The Sync exclusion writes Sync's internal excluded-folders list without a public API; turn the switch off before disabling the plugin.",
+ "intent": "improve",
+ "intentEvidence": "writes the folders hidden by a pattern or an \"always hide\" pin into Obsidian Sync's excluded folders",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "folders",
+ "problem": "Opening a folder full of code repositories as a vault fills the file explorer with node_modules, build output, and folders that never held a note.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "62161d45dce054d7094e8060bba6e9e449cf9bb8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "writes the folders hidden by a pattern or an \"always hide\" pin into Obsidian Sync's excluded folders",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install AnySource Sideloader, add the catalog then install Shadow Tree from it",
+   "plugin": "AnySource Sideloader",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Obsidian Sync",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "File explorer filter that hides empty and irrelevant folders without deleting them: ignore patterns, per-folder pins, optional Sync exclusion.",
+ "tags": [
+  "file-explorer",
+  "folder-structure",
+  "glob-patterns",
+  "obsidian-sync"
+ ],
+ "textHash": "f367b83486daa70ba2ff6ab16fb07a4b197d171b"
+}

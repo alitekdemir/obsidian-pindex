@@ -1,0 +1,66 @@
+{
+ "also": [
+  "links"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Preview converted Markdown and warnings before writing",
+  "Convert headings, lists, tasks and code blocks",
+  "Map local wiki links to the output note paths",
+  "Write an import report of created paths and review items",
+  "Map ISO diary filenames into a daily-note folder (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Vim plugin; it only converts default .wiki pages already in the vault into Markdown notes.",
+ "extras": "Free core import; Pro features (diary filename mapping, combined unresolved-link report) need a GitHub Sponsors payment of $9/month or $29 once. Requires Obsidian 1.13.4 or later. No telemetry; network requests start only after GitHub sign-in. Attachments are not copied and Markdown/media Vimwiki modes are out of scope.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Vimwiki pages kept in a vault are not Markdown notes, and their wiki links do not resolve to Obsidian notes.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "6ae1cd376fc500e5eebc4230602086663d4af068",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "converts default Vimwiki pages that are already in your vault into Markdown notes",
+   "plugin": "Vimwiki",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "NoteMods Pro (GitHub Sponsors)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Converts default Vimwiki .wiki pages already in a vault into Markdown notes, mapping local wiki links and reporting skipped syntax.",
+ "tags": [
+  "migration",
+  "wikilinks",
+  "batch-processing",
+  "relative-paths",
+  "freemium"
+ ],
+ "textHash": "485d8cae916150b04a5c1bfc8508d0e7db556158"
+}

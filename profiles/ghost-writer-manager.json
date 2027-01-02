@@ -1,0 +1,65 @@
+{
+ "also": [
+  "publishing",
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes to Ghost posts",
+  "Detect conflicts and back up notes before overwriting",
+  "Import and link Ghost posts",
+  "Show an editorial calendar of scheduled and published posts",
+  "Manage Ghost metadata through YAML frontmatter"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a ghostwriting or AI writing assistant; it syncs notes to a Ghost CMS site.",
+ "extras": "Requires a Ghost site with a custom integration Admin API key, stored in Obsidian's keychain. Media upload, Ghost pages, bulk operations and post templates are listed as future features; Ghost content the Markdown conversion cannot express (galleries, cards, captions) is converted approximately and flagged in a notice.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Writing in Obsidian and publishing to Ghost means copying content and metadata by hand, with no way to track which note maps to which post or to catch edits made on either side.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "8cacbe29193e9e7bca7b7dc57525f62e18bc8de5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Write in Obsidian and publish to Ghost CMS: sync notes to Ghost posts",
+   "plugin": "Ghost CMS",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ghost site",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Ghost Admin API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Syncs Obsidian notes to Ghost CMS posts with scheduling, YAML metadata control, conflict detection, import, and an editorial calendar view.",
+ "tags": [
+  "blog",
+  "scheduling",
+  "conflict-resolution",
+  "yaml",
+  "api-key"
+ ],
+ "textHash": "8332eabbfd89957f635311a6bf6604d479d50b1f"
+}

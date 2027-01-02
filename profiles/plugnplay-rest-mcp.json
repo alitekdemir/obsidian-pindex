@@ -1,0 +1,102 @@
+{
+ "also": [
+  "ai",
+  "automation"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Serve a local MCP server for AI assistants",
+  "Expose a REST API with bearer-token authentication",
+  "Search, read, and edit notes within permitted folders",
+  "Undo changes and send deletions to trash after approval",
+  "Pair CLI and desktop AI clients with per-connection grants"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Backlinks",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Developer preview: installs from source and is not yet in the Obsidian community directory; use a disposable test vault — pairing grants read access to all accessible notes and the AI client can forward reads to its provider; bearer token cached locally under ~/.plugnplay-rest-mcp.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian keeps notes in a local vault with no secure, permissioned way for AI assistants or external scripts to search, read, or edit them.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "c7628e3d78586dd748b4956e87a64fea92edc40b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "OpenAI Codex | .\\connect.ps1 -Client codex | sh connect.sh codex | codex mcp list",
+   "plugin": "OpenAI Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code | .\\connect.ps1 -Client claude | sh connect.sh claude | claude mcp list",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Gemini CLI | .\\connect.ps1 -Client gemini | sh connect.sh gemini | gemini mcp list",
+   "plugin": "Gemini CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Open the generated dist/plugnplay-claude.mcpb in Claude Desktop",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A local ChatGPT desktop runtime was tested on Windows.",
+   "plugin": "OpenAI ChatGPT or Codex desktop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A local stdio setup for this app is unverified.",
+   "plugin": "Google Gemini Desktop",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "AI assistant client (Claude Desktop, OpenAI Codex, Claude Code, or Gemini CLI)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Local MCP server and REST API that lets AI assistants and scripts search, read, edit, and undo Markdown notes with folder permissions and approval grants.",
+ "tags": [
+  "mcp",
+  "rest-api",
+  "local-server",
+  "claude",
+  "codex",
+  "gemini"
+ ],
+ "textHash": "a9a138f8d866b52697b98e1820eb9c22e3c098b3"
+}

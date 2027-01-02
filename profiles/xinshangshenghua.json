@@ -1,0 +1,99 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [
+  "fanwork collectors",
+  "fanfiction readers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Collect fanworks as cards under original titles",
+  "Import X likes and browse other platforms in bulk",
+  "Match imported posts to titles and skip duplicates",
+  "Search covers through ShortMew, TVmaze, Bangumi and TMDB",
+  "Generate share images and a year-in-review summary"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Covers stay on the device by default; PicGo upload is opt-in. The author warns to check X's automation rules before using the X web import. Licensed under PolyForm Noncommercial; docs in English and Simplified Chinese, with support via Afdian.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Fanworks saved across X, Bilibili, LOFTER, RedNote and AO3 are scattered, with no single place to revisit them per original title.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "9f18bdd95bcda62251c123a051ae239efedb8afe",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Thanks to ShortMew for allowing personal cover searches and batch lookups",
+   "plugin": "ShortMew",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For film and TV, you can also use TVmaze or optional TMDB.",
+   "plugin": "TVmaze",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For fiction, comics, animation, games and audio dramas, use Bangumi.",
+   "plugin": "Bangumi",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The X API and TMDB require your credentials.",
+   "plugin": "TMDB",
+   "type": "integrates"
+  },
+  {
+   "evidence": "To upload through PicGo, open Cover settings on the shelf, enable uploads",
+   "plugin": "PicGo",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "PicGo",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "X API credentials",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "TMDB API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Sign-in on built-in platforms for browsing",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Collection manager for fanworks and official extras, organized by original title, with bulk import from X, Bilibili, LOFTER, RedNote and AO3.",
+ "tags": [
+  "bilibili",
+  "twitter",
+  "xiaohongshu",
+  "archiving",
+  "cover-art",
+  "batch-processing",
+  "duplicate-detection"
+ ],
+ "textHash": "5b089251df2fa1934c9d5a8805e03aa1f2067b76"
+}

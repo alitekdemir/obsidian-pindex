@@ -1,0 +1,74 @@
+{
+ "also": [
+  "formatting"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create nested tabs and grids",
+  "Snapshot block versions",
+  "Diff content versions",
+  "Rearrange sections by drag and drop",
+  "Edit vault from command line"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview",
+   "Callouts"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Core editing and history work offline; no telemetry, analytics, or built-in updater. The CLI is a separate build from the plugin.",
+ "intent": "alternative",
+ "intentEvidence": "Mica is a modern replacement for the obsidian-tabs plugin",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "editing",
+ "problem": "Obsidian lacks native nested tab and grid blocks with per-block version history, Meld-class diffing, and an offline CLI for vault editing.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "26739086987af5b36a91c975323271ef2fbbfe62",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Mica is a modern replacement for the obsidian-tabs plugin",
+   "plugin": "obsidian-tabs",
+   "type": "replaces"
+  },
+  {
+   "evidence": "When using Obsidian Sync, enable Sync all other types",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "mica CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Versioned structured content block plugin that adds nested tabs and grids with block-level history, diffing, and a CLI for vault editing.",
+ "tags": [
+  "version-history",
+  "diff",
+  "cli",
+  "callouts",
+  "code-blocks",
+  "local-first",
+  "migration"
+ ],
+ "textHash": "5a31f94e4672c911d21932cc17842d3229f20106"
+}

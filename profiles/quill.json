@@ -1,0 +1,107 @@
+{
+ "also": [
+  "drawing",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert handwriting and drawing blocks inline",
+  "Convert handwriting ink to Markdown text",
+  "Recognize headings, lists, tasks and tables from ink layout",
+  "Edit strokes with pen, highlighter, eraser and lasso tools",
+  "Store ink blocks as SVG files with saved transcripts"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Built-in reader does not do LaTeX math and needs WebAssembly SIMD (iPadOS 16.4+ or updated Android WebView); API keys are stored in data.json and sync with the vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ocr",
+ "problem": "Obsidian notes have no built-in way to write by hand with a pen and turn the ink into editable Markdown text.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "dce98d80ca767cddd4e5acef01e8ec29b2829f66",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Anthropic (claude-sonnet-5-5), OpenAI, OpenRouter, Google Gemini",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Anthropic (claude-sonnet-5-5), OpenAI, OpenRouter, Google Gemini",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Anthropic (claude-sonnet-5-5), OpenAI, OpenRouter, Google Gemini",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Anthropic (claude-sonnet-5-5), OpenAI, OpenRouter, Google Gemini",
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "or any OpenAI-compatible local server (Ollama, LM Studio, vLLM)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "or any OpenAI-compatible local server (Ollama, LM Studio, vLLM)",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If Claude Code or OpenAI's Codex CLI is installed and signed in, Quill can run it",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If Claude Code or OpenAI's Codex CLI is installed and signed in, Quill can run it",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Anthropic, OpenAI, OpenRouter or Google Gemini API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code or Codex CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama, LM Studio or vLLM local server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Handwriting tool that lets users write and draw inline in notes and converts ink to Markdown with on-device OCR or AI models.",
+ "tags": [
+  "handwriting",
+  "stylus",
+  "offline",
+  "claude",
+  "openai",
+  "gemini",
+  "ollama"
+ ],
+ "textHash": "ad0b239a2f1a733b281819f80130baf13ce2bfe3"
+}

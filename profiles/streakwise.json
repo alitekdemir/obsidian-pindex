@@ -1,0 +1,80 @@
+{
+ "also": [
+  "tasks",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render a yearly heatmap of one habit per block from daily notes",
+  "Track current and longest streaks, days done, last-30-days completion and total active days",
+  "Check in today to write the habit into today's daily note",
+  "Read habits from frontmatter, checked tasks, inline fields and tags",
+  "Export the heatmap as PNG and recorded days as CSV (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: the yearly heatmap is free and offline; Streakwise Pro (US$12 one-time via Polar, not available in Japan) adds flexible streaks, month/week/quarter/year-to-date views, several habits per block, PNG and CSV export. License key stored in Obsidian Keychain on 1.11.4+, plain text in data.json on older versions.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Habits recorded in daily notes as frontmatter, checked tasks, inline fields or tags have no heatmap or streak view, and habit trackers usually force a new note format to learn.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "0ab7fb534dcf6d6fbad4f9338ad7da9f71085388",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Streakwise follows the folder and date format of the Periodic Notes plugin (daily notes) if enabled",
+   "plugin": "Periodic Notes plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "otherwise the core Daily notes plugin, otherwise the folder/format in Streakwise settings",
+   "plugin": "core Daily notes plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the key is everything before ::, the same way Dataview reads a full-line field",
+   "plugin": "Dataview",
+   "type": "inspired"
+  },
+  {
+   "evidence": "sold through Polar ( which acts as the merchant of record and handles payment, tax and invoices",
+   "plugin": "Polar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Streakwise Pro",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Habit heatmap and streak tracker that turns habits already in your daily notes into a yearly heatmap with your current streak.",
+ "tags": [
+  "habit-tracking",
+  "streaks",
+  "heatmap",
+  "daily-notes",
+  "checkboxes",
+  "inline-fields",
+  "freemium"
+ ],
+ "textHash": "66780107847061db9850b80cd2dda4c9753ffeb9"
+}

@@ -1,0 +1,65 @@
+{
+ "also": [
+  "backup"
+ ],
+ "audience": [
+  "researchers",
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vaults via CouchDB or S3-compatible object storage",
+  "Sync devices peer-to-peer over WebRTC",
+  "Detect and merge conflicting edits",
+  "Encrypt synced data end-to-end",
+  "Sync settings, themes, snippets and plugins"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Warns to back up the vault before installing or upgrading and not to run it alongside another sync solution; requires Obsidian 1.7.2 or later; lists third-party managed CouchDB providers; documentation also available in Japanese and Chinese.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The README states the design philosophy that data should remain the user's own, so they can always access, back up, or migrate it and stop using the plugin without losing files.",
+ "primary": "syncing",
+ "problem": "Users who need their notes to stay on their own infrastructure have no built-in way to sync vaults without a hosted service.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "e24c0c7c4692d001bf0ea6b82f37f8e6c0eba2a5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plug-in is not compatible with the official \"Obsidian Sync\" and cannot synchronise with it.",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "CouchDB, S3-compatible object storage, or a WebRTC signalling relay",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Self-hosted synchronisation plugin that syncs vaults through CouchDB, S3-compatible object storage, or WebRTC peer-to-peer, with end-to-end encryption.",
+ "tags": [
+  "couchdb",
+  "s3",
+  "end-to-end-encryption",
+  "self-hosted",
+  "conflict-resolution",
+  "local-first"
+ ],
+ "textHash": "73e887490e4e4220dc67e345d8133b5eb12c3c0d"
+}

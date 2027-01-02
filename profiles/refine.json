@@ -1,0 +1,73 @@
+{
+ "also": [
+  "writing",
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Check grammar, spelling, and fluency in the active note",
+  "Highlight issues inline with suggestion cards",
+  "Explain why each change is suggested",
+  "Apply or dismiss individual suggestions",
+  "Run an on-demand check from the command palette"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Spellcheck"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Markdown formatter or refactoring tool; it only checks grammar, spelling, and fluency in the active note.",
+ "extras": "Freemium: basic grammar checks are free, all features have a 7-day trial, and a one-time license costs $38 for one Mac or $68 for three. macOS 14+ desktop only; checks the active note in Editing view, not the whole vault or Reading view. The plugin sends the full note to the Refine app over a local socket, and hosted providers can be configured in the app.",
+ "intent": "alternative",
+ "intentEvidence": "Is Refine a private Grammarly alternative for Obsidian?",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Writers want grammar and fluency feedback inside Obsidian without sending their note text to a cloud service.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "babc6f6d6bbad9bb51402bd354011a4a381fff60",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Is Refine a private Grammarly alternative for Obsidian?",
+   "plugin": "Grammarly",
+   "type": "alternative"
+  },
+  {
+   "evidence": "The plugin connects to Refine automatically.",
+   "plugin": "Refine for Mac",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Refine for Mac",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Refine one-time license",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Offline AI grammar, spelling, and fluency checker for Obsidian on Mac, using a local model in the companion Refine app.",
+ "tags": [
+  "proofreading",
+  "spellcheck",
+  "local-llm",
+  "offline",
+  "privacy",
+  "macos"
+ ],
+ "textHash": "13c8844f9f1d2bd8a20a2dfb349bd5069e846907"
+}

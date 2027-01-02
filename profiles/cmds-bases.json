@@ -1,0 +1,74 @@
+{
+ "also": [
+  "publishing"
+ ],
+ "audience": [
+  "bible-study",
+  "book-trackers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Draw book notes as spines at their real size",
+  "Turn a spine into a cover on click",
+  "Shade Bible books by chapter note counts",
+  "Publish the bookshelf to a website",
+  "Create a starter Bible shelf Base"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Publishing is optional and sends only listed properties; notes marked private: true are skipped and the key is kept in Obsidian's secret storage. The repository also ships Web Clipper templates, a website and a Supabase migration. Requires Obsidian 1.11.4 or newer; the old CMDS Bookshelf plugin must be turned off to avoid a duplicate view registration.",
+ "intent": "improve",
+ "intentEvidence": "More ways to look at an Obsidian Base.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Bases have no way to show book notes as physical books on a shelf, or to show at a glance which Bible chapters your study notes cover.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "7cc32c636b127bea2f7641c644af694cd39f4aaa",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "CMDS Bases is the next version of CMDS Bookshelf under a name that fits more than one view.",
+   "plugin": "CMDS Bookshelf",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Obsidian Web Clipper templates that read a Yes24 book page into properties",
+   "plugin": "Obsidian Web Clipper",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "books.cmdspace.work (Google sign-in)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Publishing key from the website's My page",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Adds two Bases views: a bookshelf of book notes drawn as real-size spines, and a Bible shelf shaded by how many notes cover each chapter.",
+ "tags": [
+  "bible",
+  "scripture",
+  "reading-tracker",
+  "web-clipper",
+  "supabase"
+ ],
+ "textHash": "178f932188e69754f3fcf1a5fa8ddf7a292a3675"
+}

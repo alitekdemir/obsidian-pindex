@@ -1,0 +1,72 @@
+{
+ "also": [
+  "import",
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Pull pending inbox records from a CloudBase sync API",
+  "Write dated Markdown inbox notes",
+  "Convert webpage links into Markdown snapshots",
+  "Download audio and file attachments locally",
+  "Transcribe audio with cloud or local ASR"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a WeChat chat client; it pulls content saved through a companion WeChat mini program into the vault.",
+ "extras": "Desktop-only because it writes local binary attachments; the top of the README is a Chinese changelog, and the plugin can be installed manually or tested with BRAT before community approval.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built for a \"send now, organize later\" workflow: save content from WeChat first, then pull it into Obsidian.",
+ "primary": "integrations",
+ "problem": "Content saved in WeChat has no direct route into an Obsidian vault, so it has to be copied over by hand.",
+ "profiledAt": "2026-12-04",
+ "provider": "Particle AI",
+ "readmeHash": "a888687b2b9dfd22fb6c11c95fd84484b6fc3acf",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It installs whisper.cpp, ffmpeg, and a small Whisper model into .wechat-inbox-local-asr",
+   "plugin": "whisper.cpp",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "WeChat mini program inbox with a CloudBase sync API",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Speech-to-text provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Local ASR helper (whisper.cpp and ffmpeg)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Syncs text, links, webpages, audio and files saved through a WeChat mini program into dated Markdown notes and local attachments in the vault.",
+ "tags": [
+  "wechat",
+  "transcription",
+  "whisper",
+  "speech-to-text",
+  "feishu",
+  "xiaohongshu",
+  "bilibili"
+ ],
+ "textHash": "a825a9eaebd73059ba30f0e232f947a41c6d9232"
+}

@@ -1,0 +1,69 @@
+{
+ "also": [
+  "annotation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Annotate screenshots with arrows, markers and highlights",
+  "Redact sensitive information before saving",
+  "Convert step markers into numbered Markdown instructions",
+  "Recognize text inside screenshots for vault search",
+  "Export guides to folder or ZIP outside the vault"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Search",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Originals and editing data stay in a folder beside each image; shared vaults need version 0.8 or later on every editing device to avoid silently discarding marks.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "images",
+ "problem": "Obsidian has no way to annotate embedded screenshots with editable arrows, markers or redactions, or to turn those annotations into numbered documentation steps.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "21423624e70959fa6420f6a574b7b2aed97fa325",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Downloads Tesseract language data once per language",
+   "plugin": "Tesseract",
+   "type": "integrates"
+  },
+  {
+   "evidence": "starts Windows PowerShell to use the OCR built into Windows",
+   "plugin": "Windows PowerShell",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Windows PowerShell",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Screenshot annotation plugin that keeps arrows, highlights and pixelation editable after saving, with OCR, redaction, step instructions and ZIP export.",
+ "tags": [
+  "annotations",
+  "redaction",
+  "local-first",
+  "tesseract",
+  "command-palette",
+  "clipboard"
+ ],
+ "textHash": "8e1f02b7716f6cfff3ce272fd659f85343b104ac"
+}

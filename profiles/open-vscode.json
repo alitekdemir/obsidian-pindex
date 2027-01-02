@@ -1,0 +1,74 @@
+{
+ "also": [
+  "commands"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Open vault in Visual Studio Code",
+  "Open files or folders in Visual Studio Code",
+  "Launch VS Code using exec command or URL",
+  "Add file explorer context menu entries",
+  "Customize open commands with templates"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Templates support VS Code Insiders, VSCodium, and other VS Code variants.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to open a vault, file, or folder directly in Visual Studio Code from its interface.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "ecfa3de64d768ff93aa746be9b2ae189d61f7dfb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "open your vault, files or folders in Visual Studio Code.",
+   "plugin": "Visual Studio Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The context menu entry also appears in Notebook Navigator, on both files and folders, when that plugin is installed",
+   "plugin": "Notebook Navigator",
+   "type": "integrates"
+  },
+  {
+   "evidence": "it was a great starting point for working with ribbon icons in Obsidian.",
+   "plugin": "DEVONlink",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Visual Studio Code",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Notebook Navigator",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Ribbon button, command, and context menu that open an Obsidian vault, files, or folders in Visual Studio Code.",
+ "tags": [
+  "vscode",
+  "context-menu",
+  "templates"
+ ],
+ "textHash": "86ca979e39e308a3f31d7719b22a08029e0b0361"
+}

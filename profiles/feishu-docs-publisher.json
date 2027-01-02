@@ -1,0 +1,89 @@
+{
+ "also": [
+  "publishing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish Markdown notes, folders, and PDFs to Feishu/Lark Docs",
+  "Sync bound documents in place using block-level diffs",
+  "Upload local images, videos, and PDF page embeds",
+  "Manage bindings, .feishuignore rules, and published-file links",
+  "Install, upgrade, sign in to, and configure lark-cli from settings"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, requires Obsidian 1.13.0+; detailed usage docs live in Chinese-language docs/usage.md and docs/native-export.md; network disclosure: lark-cli installs via the npm Registry and syncs over HTTPS to open.feishu.cn or open.larksuite.com; explicitly unrelated to zktww/feishu-lark-sync.",
+ "intent": "alternative",
+ "intentEvidence": "forked from wanghuan9/obsidian-feishu-lark-cli-sync (huan.wang, MIT) starting from 0.1.26 under the new plugin ID feishu-docs-publisher",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian notes stay local while readers and commenters work in Feishu/Lark Docs, so keeping published copies in sync means manual re-publishing with broken links.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "d1ff6a14c808e47ab489b0debd2358ab9d0bc362",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "forked from wanghuan9/obsidian-feishu-lark-cli-sync (huan.wang, MIT) starting from 0.1.26 under the new plugin ID feishu-docs-publisher",
+   "plugin": "wanghuan9/obsidian-feishu-lark-cli-sync",
+   "type": "fork"
+  },
+  {
+   "evidence": "Migrating from feishu-lark-cli-sync: on first desktop startup the plugin copies data.json and lark-sync-state.json from the old plugin folder",
+   "plugin": "feishu-lark-cli-sync",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Native Callouts, PDF crops, and research colors are adapted from the fork maintained by HeShiLie.",
+   "plugin": "HeShiLie",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Publish Obsidian Markdown notes, folders, and PDFs to Feishu/Lark Docs through local lark-cli.",
+   "plugin": "lark-cli",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Sync is one-way: edit in Obsidian, read and comment in Feishu/Lark.",
+   "plugin": "Feishu/Lark Docs",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Feishu or Lark account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js with npm",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Publishes Obsidian Markdown notes, folders, and PDFs to Feishu/Lark Docs and syncs them one-way through local lark-cli.",
+ "tags": [
+  "feishu",
+  "one-way-sync",
+  "cli"
+ ],
+ "textHash": "08c2e3dbfb0ea54722d4b7d2e7b2b3e69b3e39e9"
+}

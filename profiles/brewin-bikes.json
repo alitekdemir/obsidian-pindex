@@ -1,0 +1,61 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [
+  "cyclists"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Fit parts to a clickable bike diagram",
+  "Track wear by distance and date",
+  "List due service across all bikes",
+  "Manage spares stock on the shelf",
+  "Compute starting tyre pressure and run a pre-ride check"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a ride logger; it tracks parts, wear and service on bikes, counting rides from activity notes already in the vault.",
+ "extras": "No network use. Bikes and parts are found by tag anywhere in the vault, so it reads every note's properties; it writes only to bike and part notes and to the bike field of assigned ride notes. Individual features can be switched off in settings without changing notes.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian has no built-in way to track bicycle component wear and service schedules against the distance actually ridden.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "84873f4fda5c14251ede6fcca9139f3de60a2354",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With Brewin Planner installed, To Planner turns a due part into a task.",
+   "plugin": "Brewin Planner",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Brewin Planner",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Bicycle workshop plugin that fits parts as notes to a clickable bike diagram and tracks wear, service intervals, spares and costs.",
+ "tags": [
+  "inventory",
+  "due-dates",
+  "scheduling",
+  "reminders",
+  "statistics"
+ ],
+ "textHash": "e39dc232f4d719394396b544e4bd3828632102ac"
+}

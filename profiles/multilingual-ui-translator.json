@@ -1,0 +1,98 @@
+{
+ "also": [
+  "ai",
+  "theming"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Translate plugin interface labels",
+  "Translate Style Settings labels",
+  "Generate offline translation dictionaries",
+  "Edit or restore original interface text",
+  "Translate labels through API or local CLI"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a note-body translator; it translates plugin interfaces and Style Settings labels without rewriting source files.",
+ "extras": "Manual installation only; community search not verified. Desktop-only CLI and source generation. Sending complete JS to providers may expose sensitive constants; external services may charge. Detailed guides are in Chinese.",
+ "intent": "alternative",
+ "intentEvidence": "This project derives from Chinese UI Translator, retaining Tangerine.Cat's MIT license and copyright notice",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Plugin interfaces and current-theme Style Settings labels may not appear in the user's chosen language, and translating them requires editing source files.",
+ "profiledAt": "2026-12-15",
+ "provider": "Google",
+ "readmeHash": "c82520e323cf432bc2350899f28dd31f4700d24f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This project derives from Chinese UI Translator, retaining Tangerine.Cat's MIT license and copyright notice",
+   "plugin": "Chinese UI Translator",
+   "type": "fork"
+  },
+  {
+   "evidence": "Before migrating from chinese-ui-translator or bilingual-assistant, back up and disable the old plugin; concurrent activation is blocked.",
+   "plugin": "bilingual-assistant",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Theme translation requires Style Settings and a selected custom theme.",
+   "plugin": "Style Settings",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Style Settings",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "DeepSeek",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "DeepL",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Multilingual UI translator that translates plugin interfaces and current-theme Style Settings labels into a chosen language using saved offline dictionaries.",
+ "tags": [
+  "localization",
+  "translation",
+  "multilingual",
+  "style-settings",
+  "offline",
+  "deepseek",
+  "openai",
+  "deepl"
+ ],
+ "textHash": "9495db9e63cc7d86f60fec9b49f5e97effee6f4f"
+}

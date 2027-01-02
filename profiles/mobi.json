@@ -1,0 +1,67 @@
+{
+ "also": [
+  "publishing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open the current note in the Mobi editor via command or ribbon button",
+  "Verify the offline bundle's SHA-256 and size before launching the editor on 127.0.0.1",
+  "Download and verify the offline bundle from GitHub Releases on first launch",
+  "Import notes one-way by default, with optional bidirectional sync in settings",
+  "Accept a self-hosted Mobi editor address (Docker or loopback URL) in settings"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an in-app Markdown editor; it launches the separate Mobi editor in a local browser tab to typeset notes for WeChat Official Accounts.",
+ "extras": "The standalone ZIP build configures no telemetry endpoints; editor drafts and settings are kept per origin in the editor's browser storage, and the plugin saves its local port on first start.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to typeset Markdown notes for WeChat Official Accounts, so articles must be reformatted by hand before copying them into the platform.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "7f790a757a35820172a2d2379b3714494a622229",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Its bundled editor is the fully offline Mobi v5.0.0, built from the open-source shovyai/mobi-editor repository.",
+   "plugin": "Mobi editor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "在 Obsidian 桌面端离线排版 Markdown 笔记，再复制到微信公众号。",
+   "plugin": "WeChat Official Accounts",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "self-hosted Mobi editor",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI or image-hosting service",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Desktop plugin that opens the current note in the bundled Mobi editor to typeset Markdown offline for WeChat Official Accounts.",
+ "tags": [
+  "wechat",
+  "offline",
+  "self-hosted"
+ ],
+ "textHash": "9faa262c57f2cd089501b27298763338cc4fbcbb"
+}

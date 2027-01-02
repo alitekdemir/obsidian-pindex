@@ -1,0 +1,85 @@
+{
+ "also": [
+  "backup",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish vault notes to Cloudflare Workers",
+  "Publish selected folders or notes as a website",
+  "Back up vault to a private GitHub repository",
+  "Publish multiple sites from one vault",
+  "Store API tokens in the OS keychain"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish",
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only plugin; the Cloudflare Pages mode is legacy and requires one-time GitHub App authorization.",
+ "intent": "improve",
+ "intentEvidence": "lets you publish and backup your notes directly from Obsidian",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Publishing notes as a website and backing up a vault outside Obsidian requires terminal commands, manual Git steps, and server management.",
+ "profiledAt": "2026-12-10",
+ "provider": "Meta",
+ "readmeHash": "a412d1b5e209a9d76d97e4a946e3a3ecf31c4a16",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "hosted on Cloudflare Workers (1-Click API Upload, zero GitHub authorization needed)",
+   "plugin": "Cloudflare Workers",
+   "type": "integrates"
+  },
+  {
+   "evidence": "or Cloudflare Pages (legacy Git integration)",
+   "plugin": "Cloudflare Pages",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Sync your vault root to a private GitHub repository on a schedule or automatically after edits.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Powered by the mdgarden static site generator.",
+   "plugin": "mdgarden",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Cloudflare API Token",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub Personal Access Token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Desktop plugin that publishes vault notes as a website on Cloudflare and backs up the vault to a private GitHub repository.",
+ "tags": [
+  "cloudflare",
+  "cloudflare-workers",
+  "github",
+  "digital-garden",
+  "static-site",
+  "api-key",
+  "secret-storage"
+ ],
+ "textHash": "73476da19f020e1f839eb52b3fabdd00bcfdf89d"
+}

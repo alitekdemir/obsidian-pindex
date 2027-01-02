@@ -1,0 +1,95 @@
+{
+ "also": [
+  "data",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Define record classes and property types in YAML",
+  "Create records and file them automatically into folder notes",
+  "Display records in tables, timelines, maps, kanban boards and agenda calendars",
+  "Import JSON data sources and materialize entries as records",
+  "Generate quotes through the IpaidThat integration"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; optional features make network or local-server calls (Ollama, DuckDuckGo, Thunderbird bridge, Nominatim geocoding, api.gouv.fr, IpaidThat). Detailed configuration docs live in an external documentation site, and the repository ships an example vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "Obsidian has no built-in way to manage structured contact and organization records with relationships, automatic filing and multiple views.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "2e5c02187c98ae66078a7cb6d64d318537b65770",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "AI assistance (Ollama) — calls the Ollama API at the URL you configure",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "an optional local HTTP server (localhost only) that the bundled Thunderbird extension calls to send emails",
+   "plugin": "Thunderbird",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Invoicing — IpaidThat — generate a quote from a record",
+   "plugin": "IpaidThat",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install the BRAT plugin",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Thunderbird",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "IpaidThat",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Configurable CRM that stores contacts, organizations and activities as Markdown notes with YAML-defined classes, data tables, timelines and maps.",
+ "tags": [
+  "contacts",
+  "yaml",
+  "kanban",
+  "timeline",
+  "maps",
+  "folder-notes",
+  "wikilinks"
+ ],
+ "textHash": "8b08ea5d092bab3d4bf6a09f0909ba0e7df3d361"
+}

@@ -1,0 +1,93 @@
+{
+ "also": [
+  "tags"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Edit properties and inline key:: fields from one menu",
+  "Add new YAML properties with type-aware editors",
+  "Update properties across whole folders",
+  "Rename tags and move details between frontmatter and note text",
+  "Auto-update properties from Kanban moves and task checkboxes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Full guide, recipes, and API reference live outside this README; requires Obsidian 1.13.4 or newer on desktop or mobile.",
+ "intent": "improve",
+ "intentEvidence": "MetaEdit puts all of them in one menu, so changing one takes a couple of key presses.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "properties",
+ "problem": "Note details like a status, due date, rating, or tag sit scattered between frontmatter properties and inline text, so changing them takes many key presses.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "22afe07614f7d5aef603bda2ffd4fb8094fcc950",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Templater, Dataview, and other plugins can use MetaEdit's API",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Templater, Dataview, and other plugins can use MetaEdit's API",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Move a card on a Kanban board, and the note it links to changes its status.",
+   "plugin": "Kanban board",
+   "type": "integrates"
+  },
+  {
+   "evidence": "From a terminal, use the Obsidian CLI",
+   "plugin": "Obsidian CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Kanban",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Obsidian CLI",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Menu-driven metadata editor that edits properties, inline fields, tags, and YAML across single notes or whole folders.",
+ "tags": [
+  "yaml",
+  "inline-fields",
+  "rename",
+  "kanban",
+  "dataview",
+  "templater"
+ ],
+ "textHash": "9d08f6bef92eb645703f00ab69915fb742d42752"
+}

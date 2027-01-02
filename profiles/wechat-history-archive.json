@@ -1,0 +1,67 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Save single WeChat articles as Markdown notes with local images",
+  "Batch-import article links from pasted text or files with offline parsing",
+  "Fetch an account's history directory and save selected articles",
+  "Archive WeChat album articles",
+  "Check for new posts and verify archive integrity"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a WeChat chat archiver; it saves public-account articles as Markdown notes and skips chat databases, login databases, and chat attachments.",
+ "extras": "The interface is in Chinese. Mac WeChat cache support is experimental, and 0.9.0 has not been fully tested on real Windows and macOS clients; the project is independent of WeChat and Obsidian, MIT licensed, with no ads, telemetry, AI calls, or third-party uploads.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian cannot save WeChat Official Account articles as Markdown notes with local images, and archiving an account's history or albums requires manual fetching through desktop WeChat.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "c232f9962dd1b6477e50dfa3d454b90fa065f044",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Full-account history requires the user's own logged-in desktop WeChat client.",
+   "plugin": "desktop WeChat",
+   "type": "integrates"
+  },
+  {
+   "evidence": "无需安装 Python、Node.js 或 Docker，也不依赖 AI 服务、微信读书或 wechatDownload",
+   "plugin": "wechatDownload",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "desktop WeChat",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "WeChat account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Archiver that saves WeChat Official Account articles as Markdown notes with local images, covering single articles, account history, and albums.",
+ "tags": [
+  "wechat",
+  "archiving",
+  "web-clipper"
+ ],
+ "textHash": "d5e42708e4c81226730987138cb25f83215a80de"
+}

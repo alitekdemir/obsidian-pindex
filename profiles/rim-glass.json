@@ -1,0 +1,75 @@
+{
+ "also": [
+  "appearance"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Restyle sidebars, ribbon, status bar, notes and menus as glass panels",
+  "Apply edge refraction with chromatic dispersion and edge highlights",
+  "Fetch backdrop photos from Unsplash by keyword",
+  "Use a local image or image URL as backdrop",
+  "Adjust refraction strength, edge width, blur, tint and backdrop opacity"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Themes and CSS snippets"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires macOS and Obsidian desktop 1.13.0 or newer; no mobile support. Keyword search needs a free Unsplash Access Key and falls back to built-in sample photos without one. The plugin installs no native modules and does not change window transparency; it collects no usage data.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted glass that bends what is behind a panel rather than only blurring it, while keeping note text crisp.",
+ "primary": "theming",
+ "problem": "Standard Obsidian themes are flat and opaque, and existing glass looks only blur what sits behind a panel instead of bending it.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "dabbba3ead357eb6ec5f381b6b3c1300e0781e49",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Tahoe Glass and samasante/liquid-glass showed that real refraction in Obsidian is feasible",
+   "plugin": "Tahoe Glass",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Tahoe Glass and samasante/liquid-glass showed that real refraction in Obsidian is feasible",
+   "plugin": "samasante/liquid-glass",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Type a keyword and Unsplash fetches the scenery",
+   "plugin": "Unsplash",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "macOS",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Unsplash Access Key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "macOS-only theme plugin that turns Obsidian's window into glass panels with edge refraction over a chosen backdrop image.",
+ "tags": [
+  "macos",
+  "unsplash",
+  "wallpaper",
+  "dark-mode"
+ ],
+ "textHash": "a7931ea8acbabb5e79de390ceb1c1a0580c6c3ea"
+}

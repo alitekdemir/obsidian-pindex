@@ -1,0 +1,50 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Measure per-plugin CPU usage every second",
+  "Chart the last minute of usage per plugin",
+  "Measure per-plugin memory while recording",
+  "Sort plugins by busiest first",
+  "Start and stop recording on demand"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a vault activity or edit-history log; it only measures per-plugin CPU and memory use.",
+ "extras": "Desktop only; 100% CPU means Obsidian's main thread is fully busy; memory used before pressing Start is not counted; nothing is recorded until Start is pressed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted users to find a slow plugin without turning plugins off one by one.",
+ "primary": "developers",
+ "problem": "Finding which plugin slows down Obsidian normally means disabling plugins one by one.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "97ed0f3e51f6a28d416fef16c20ad3356455c6da",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Like Activity Monitor, but for your plugins.",
+   "plugin": "Activity Monitor",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Sidebar panel that shows each plugin's CPU and memory use, with one-minute charts, to help find slow plugins.",
+ "tags": [
+  "plugin-management",
+  "statistics"
+ ],
+ "textHash": "658d531716af44c2fb628aba3fe655935e82eef4"
+}

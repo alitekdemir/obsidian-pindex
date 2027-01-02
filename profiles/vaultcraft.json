@@ -1,0 +1,119 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Build a linked study vault from dropped materials through a wizard",
+  "Run builds with Claude Code, Codex or an API key engine",
+  "Generate atomic concept notes, lecture notes, diagrams, comparison tables and a map note",
+  "Show build progress with status line, log and Stop button in the sidebar",
+  "Remove the engine's hidden scratch files after successful runs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; tested on macOS only, Windows and Linux untested. Not a sandbox: untrusted PDF or note text can try to steer the model. A Retry after a failed run cannot replace the first run's notes.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Turning slides, lecture notes, papers and project documents into a linked, visual study vault inside Obsidian is manual and slow.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ce3eb680e6ae99ec4e8b6c747f22fd63c40dcc00",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It wraps the open-source vaultcraft skill, which defines the note formats and checks.",
+   "plugin": "vaultcraft skill",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code: runs the claude CLI on your computer, with the output folder as the working directory.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Codex: runs the codex CLI the same way.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "API key: sends the prompt and your materials to Anthropic or to an OpenAI-compatible endpoint you choose.",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Anthropic for Claude Code or an Anthropic key, OpenAI for Codex or an OpenAI key",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Anthropic, OpenAI, OpenRouter and localhost are built in",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "http on localhost for a local server such as Ollama",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Claude Code or Codex sign-in",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic or OpenAI-compatible API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "poppler",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Claude Code subscription or API credits",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Wizard that turns slides, lecture notes, papers and project documents into a linked visual study vault, built by Claude Code, Codex or your own API key.",
+ "tags": [
+  "ai-agents",
+  "agent-skills",
+  "claude-code",
+  "codex",
+  "api-key",
+  "byok",
+  "diagrams"
+ ],
+ "textHash": "f7b3c1635f5a2a97c756e78c4aaec3a3d01d726d"
+}

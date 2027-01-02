@@ -1,0 +1,57 @@
+{
+ "also": [
+  "languages"
+ ],
+ "audience": [
+  "chinese-language-users"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Index Chinese text with ICU word segmentation (Intl.Segmenter)",
+  "Rank results by BM25 relevance with title-hit weighting",
+  "Preview matched passages as context snippets",
+  "Update the index incrementally on save and persist it across restarts",
+  "Search by pinyin and fuzzy sounds; define custom dictionaries and stopwords"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: core search is free and open source under MIT; advanced support and future features require a paid Afdian (爱发电) Pro subscription. Runs on desktop and mobile with zero native dependencies (pure JS). Reported performance: 180 notes / 670k characters indexed in 575ms, queries under 5ms.",
+ "intent": "improve",
+ "intentEvidence": "Obsidian 的原生搜索是子串匹配：搜「笔记管理」找不到「笔记 的管理」，没有分词，没有相关度排序。",
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": "The author built it because native Obsidian search has no Chinese word segmentation or relevance ranking, and designed the plugin for Chinese from scratch.",
+ "primary": "search",
+ "problem": "Obsidian's built-in search is substring matching, so a Chinese query like「笔记管理」misses notes where the words appear separately, and results are not ranked by relevance.",
+ "profiledAt": "2026-12-22",
+ "provider": "Decart",
+ "readmeHash": "0488183135591bbf31598e9370ed2124325de293",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Afdian (爱发电) Pro membership",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Chinese-first full-text search that segments Chinese into words (Intl.Segmenter), ranks results with BM25, and supports pinyin and fuzzy-sound queries.",
+ "tags": [
+  "chinese",
+  "cjk",
+  "pinyin",
+  "fuzzy-search",
+  "local-first"
+ ],
+ "textHash": "70e239da8c4b5731aba86d7655d0c0a02bef3436"
+}

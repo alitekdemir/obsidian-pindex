@@ -1,0 +1,57 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert a block of tools and headcount",
+  "Look up current prices per tool",
+  "Sum the combined cost",
+  "Link each price to the maker's page with the date seen",
+  "Cache found prices in the vault for offline viewing"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an expense or spending tracker; it looks up vendors' published prices for a team size and sums them.",
+ "extras": "Prices come from the author's own comparison site via a free API; nothing is sent until the lookup button is pressed, and there is no account, payment or telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "finance",
+ "problem": "Working out what a stack of team software costs for a given number of people means checking each vendor's pricing page by hand and adding it up.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "ae51bbeb0b54d56415a138da8857c979fa288018",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the plugin sends the names in the block and the number of people to skiptherest.com",
+   "plugin": "skiptherest.com",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "skiptherest.com",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Note block listing a team's online tools that looks up what each costs for that headcount, totals them, and links each maker's price page.",
+ "tags": [
+  "budgeting",
+  "offline",
+  "privacy"
+ ],
+ "textHash": "0c5294eabc5f8de217182ef0c9c65a05e589dbd9"
+}

@@ -1,0 +1,53 @@
+{
+ "also": [
+  "music"
+ ],
+ "audience": [
+  "musicians"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Loop named A–B sections of an audio file",
+  "Change playback speed from 0.5× to 1.5× with pitch preserved",
+  "Shift pitch by semitones or cents",
+  "Load sections from a note's loops code block",
+  "Log practice minutes to note properties"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Sections, speed, pitch and collapsed state are saved per audio file and follow renames or moves; the plugin reads sections from a note's loops block but never writes sections to the note.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian's built-in audio embed cannot loop a passage, slow a recording down, or change its key for practice.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "7781e94ef86628adea622aa0dc065de195353cc8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A note can list sections for an audio file, e.g. as written by trad-split under each embed",
+   "plugin": "trad-split",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Audio player for practising music that loops named A–B sections, changes playback speed without changing pitch, and shifts pitch.",
+ "tags": [
+  "time-tracking"
+ ],
+ "textHash": "30723b3d2c0313f6f89c582f2f5f87e1d1289bb1"
+}

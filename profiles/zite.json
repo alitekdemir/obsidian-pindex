@@ -1,0 +1,89 @@
+{
+ "also": [
+  "research",
+  "export"
+ ],
+ "audience": [
+  "academics",
+  "researchers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Search Zotero libraries and insert citations",
+  "Cite PDF highlights, notes and images",
+  "Format citations and a bibliography in any Zotero style",
+  "Copy notes with live citations for Google Docs or Word",
+  "Export notes to .docx"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a website or static-site builder; it inserts Zotero citations into notes and exports them to word processors.",
+ "extras": "Requires Obsidian 1.15 or later. Tested on macOS and iOS; Windows, Linux and Android are untested by the author. Copy with citations is untested on phones and tablets, image highlights do not show there, and Export to PDF prints citations as link text without numbers or a bibliography. API key is kept in Obsidian's secret storage; MIT licensed.",
+ "intent": "alternative",
+ "intentEvidence": "No Better BibTeX, .bib files or citekeys needed.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Citing Zotero items in Obsidian usually needs Better BibTeX, .bib files or citekeys, and those citations do not arrive in Google Docs or Word as live Zotero fields.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "09c15e58ef43df52d6a32a490664fa51bd6cf3cb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect Zite to Zotero.",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "No Better BibTeX, .bib files or citekeys needed.",
+   "plugin": "Better BibTeX",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero 7 or later (or a library synced to zotero.org on mobile)",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Zotero account (Sign in with Zotero)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Zotero API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Zotero Connector browser extension (for Google Docs)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Zotero Word add-in",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Inserts Zotero citations into notes as Markdown links and copies them into Google Docs or Word as live Zotero citations.",
+ "tags": [
+  "zotero",
+  "citations",
+  "docx",
+  "google-docs",
+  "pdf-annotation",
+  "highlights"
+ ],
+ "textHash": "ae903566237b4e235c3993c9c0024b23b36702ec"
+}

@@ -1,0 +1,82 @@
+{
+ "also": [
+  "formatting",
+  "publishing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render Markdown notes as slide decks",
+  "Preview slides with overflow warnings",
+  "Export decks to PDF, PNG or HTML",
+  "Apply built-in or custom themes",
+  "Generate decks with an LLM"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Slides"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.16.2+; includes CLI commands, mobile support, and optional LLM deck generation. Web content is blocked until allowed per note.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Turning a Markdown note into a styled, readable slide deck and exporting it as PDF, images or HTML otherwise requires manual layout and separate tools.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "b9b53be20b044a539d7428755e4923d749f1415d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Requires the local-image-generator plugin (desktop only).",
+   "plugin": "local-image-generator",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If the LLM Endpoint Manager plugin is installed, the endpoints (and their keys) come from it instead",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "local-image-generator",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible LLM endpoint",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "LLM API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Markdown-to-slide-deck renderer with live preview, readability warnings, themes, and PDF, PNG or HTML export.",
+ "tags": [
+  "slides",
+  "png",
+  "mermaid",
+  "accessibility",
+  "llm"
+ ],
+ "textHash": "73f51d962ab1725e5addc33e1a900040922e1780"
+}

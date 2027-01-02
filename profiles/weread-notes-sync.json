@@ -1,0 +1,64 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "browse bookshelf, reading statistics and per-book notes in a dashboard",
+  "search ebooks and web novels and view recommendations in Discover",
+  "export highlights, ideas and reviews as Markdown files per book",
+  "re-sync exported notes by updating only marked sections",
+  "cache dashboard data locally for offline viewing"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Dashboard interface is in Chinese and requires Obsidian 1.12.0 or later; the API key is kept in Obsidian secret storage; the gateway returns only counts for bookmarks and non-book ideas, and attachment files are not downloaded.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "WeRead reading data and personal highlights stay inside the service, with no way to browse them alongside notes or keep them as local Markdown in a vault.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "001be6cace405bcff50249c85c1a3efbb4b02aa5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "uses the official WeRead Skill 1.0.6 gateway",
+   "plugin": "WeRead Skill",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "WeRead account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "WeRead Skill API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Dashboard for WeRead bookshelf, reading statistics and notes that also exports highlights and annotations as one Markdown file per book.",
+ "tags": [
+  "highlights",
+  "annotations",
+  "ebooks",
+  "chinese",
+  "reading-tracker"
+ ],
+ "textHash": "ae7f3a9014070316b07ed06d1eb4e9b40dc59a29"
+}

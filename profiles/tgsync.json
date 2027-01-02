@@ -1,0 +1,72 @@
+{
+ "also": [
+  "integrations",
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files through a private Telegram group",
+  "Encrypt notes end-to-end with keys kept on devices",
+  "Merge concurrent edits to the same note",
+  "Restore older versions, deleted files and whole-vault states",
+  "Assign member roles and rotate the key when a member is removed"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Alpha release; README warns to keep a copy of anything important. Automating a user account is described as a grey area under Telegram's ToS, so sends are rate-limited. Keys and Telegram login live in Obsidian's Keychain, not the vault. No ads, payments or telemetry. Usage, protocol and hacking docs live in separate files in the repository.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Vault syncing normally needs a hosted service or paid storage, and two devices editing the same note can overwrite each other's changes.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "06eca75c102b6c9612c607f74f32b0d152df385d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "End-to-end encrypted shared notes, synced through a private Telegram group.",
+   "plugin": "Telegram",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Telegram",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Telegram account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Telegram API key (my.telegram.org)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Syncs a vault end-to-end encrypted through a private Telegram group, merging concurrent edits and keeping older versions of files.",
+ "tags": [
+  "telegram",
+  "end-to-end-encryption",
+  "encryption",
+  "conflict-resolution"
+ ],
+ "textHash": "9a0f8a006c96e0b1cab3855bc207726a532d5435"
+}

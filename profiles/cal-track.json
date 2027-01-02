@@ -1,0 +1,75 @@
+{
+ "also": [
+  "integrations",
+  "data"
+ ],
+ "audience": [
+  "fitness-trackers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Search USDA FoodData Central and Open Food Facts by text or barcode",
+  "Log foods with quantity, unit and meal into a CSV file",
+  "Render a daily food table with meal subtotals, goal and remaining",
+  "Save custom foods, portions and multi-food combos to a note",
+  "Add exercise calories and other plugins' guidance to each day"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a calendar or date-tracking tool; \"Cal\" stands for calories.",
+ "extras": "Manual install instructions say to take files from the latest release \"once there is one\" or build with npm. Without a personal USDA key the plugin shares a DEMO_KEY limited to about 10 lookups an hour per network. All entries live in one CSV file, which sync services may not merge, so entries can be lost or land in conflict copies.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian has no built-in way to look up nutrition data or keep a running record of calories and macros next to daily notes.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "18b1c48e68992f84177b918ab023568056eac52e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If you import workouts with Physical Activity Importer, each day's log also shows Exercise and Net rows",
+   "plugin": "Physical Activity Importer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Turn on daily notes in the Periodic Notes plugin or Obsidian's core Daily notes plugin.",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Daily notes (core) or Periodic Notes",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "USDA FoodData Central API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Searches USDA and Open Food Facts, logs calories and macros to a CSV file, and shows each day's foods and totals in daily notes.",
+ "tags": [
+  "nutrition",
+  "fitness",
+  "daily-notes",
+  "goals",
+  "api-key"
+ ],
+ "textHash": "a6d915c3fd5bdf8dd6b78f99ee251141055490a6"
+}

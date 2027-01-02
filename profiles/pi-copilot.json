@@ -1,0 +1,89 @@
+{
+ "also": [
+  "automation"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Create and schedule Pi agents",
+  "Chat with local models",
+  "Preview and review agent changes",
+  "Search and organize vault notes",
+  "Manage local model providers"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Backlinks",
+   "Outgoing links",
+   "Tags view",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Forces Pi offline (PI_OFFLINE=1); scheduled runs require Obsidian open; shell commands and extensions run with user permissions, and the vault boundary is not an OS sandbox.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to schedule local-model agents to organize notes and review their changes before applying them.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "4d3132f2cb07bb29cb4314d349ca2898802ea397",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "pi by Earendil Works (MIT) is the agent this plugin hosts.",
+   "plugin": "pi",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The chat and settings UX is inspired by Copilot for Obsidian by Logan Yang.",
+   "plugin": "Copilot for Obsidian",
+   "type": "inspired"
+  },
+  {
+   "evidence": "If your Pi setup includes pi-subagents, the chat can delegate to your agents.",
+   "plugin": "pi-subagents",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Pi",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Model provider API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Pi agent host that creates and schedules local-model agents to organize vault notes, with chat, preview, and review of changes.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "local-llm",
+  "ollama",
+  "lm-studio",
+  "llama-cpp",
+  "scheduling"
+ ],
+ "textHash": "2f5984d4229c432063192dd6d96cb904a3fe4fdb"
+}

@@ -1,0 +1,75 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Back up the vault to Dropbox on a schedule",
+  "Store identical content once by SHA-256 hash",
+  "Thin old snapshots with retention tiers",
+  "Browse snapshots and restore a single file",
+  "Rebuild a snapshot with a standalone Node CLI"
+ ],
+ "coreOverlap": {
+  "features": [
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a note-archiving or tagging tool; it only makes versioned backups of vault files to Dropbox.",
+ "extras": "Pre-1.0: the README advises keeping a second independent backup and testing restores. Backups are stored as content blobs and per-snapshot manifests, so the Dropbox folder cannot be read directly. Desktop only, Obsidian 1.14.4 or later; tokens are kept in Obsidian's encrypted secret store.",
+ "intent": "alternative",
+ "intentEvidence": "How the two differ and how to switch: Migrating from Aut-O-Backups.",
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "backup",
+ "problem": "Plain copies of a vault cannot bring back an earlier version of a single note, and re-uploading unchanged files makes backups slow and costly.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "50ca7041a4b5f39ba01848531994ffae8fc1117e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "How the two differ and how to switch: Migrating from Aut-O-Backups.",
+   "plugin": "Aut-O-Backups",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Archivist uploads your vault only to your own Dropbox, into Apps/Archivist/",
+   "plugin": "Dropbox",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Archivist requires Obsidian 1.14.4 or later (desktop only) and a Dropbox account.",
+   "plugin": "Obsidian",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Dropbox",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Dropbox account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Scheduled, versioned vault backups to Dropbox using content-addressed storage, tiered retention and one-click file-level restore.",
+ "tags": [
+  "dropbox",
+  "version-history",
+  "cli",
+  "scheduling"
+ ],
+ "textHash": "c87a16bb1b48d60c2c4758df3c599001a5f9e772"
+}

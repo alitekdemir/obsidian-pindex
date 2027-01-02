@@ -1,0 +1,101 @@
+{
+ "also": [
+  "templating",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search four book catalogs by title, author, or ISBN",
+  "Create templated book notes with cover and metadata",
+  "Insert book info at cursor or fill note frontmatter",
+  "Fill missing fields from other sources by ISBN",
+  "Track reading status, rating, progress, and quotes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an ebook importer; it looks up book metadata online and writes notes instead of importing book files.",
+ "extras": "Google Books and Open Library need no setup; Kakao, Aladin, and a Google Books key are optional. Keys are stored locally in the plugin data.json, no telemetry, and queries go only to enabled sources. Aladin results show a required credit line. Bookshelf view creates a .base file and needs Obsidian 1.9+. A developer API is documented for SuperLink and ExCalibre linking.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "research",
+ "problem": "Obsidian has no built-in book lookup, so book notes must be typed by hand and Korean and international catalogs produce inconsistent fields.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "8ebf3da7cadf6b4159c059405aa62ac7d1250fda",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Whether you read on a Supernote (SuperLink) or in Calibre (ExCalibre), Highlights land in the same book note",
+   "plugin": "SuperLink",
+   "type": "integrates"
+  },
+  {
+   "evidence": "SuperLink (0.7.1+) and ExCalibre (0.7.4+) can ask Bookdrop to create the book note.",
+   "plugin": "ExCalibre",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Kakao REST API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Aladin TTB key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Books API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Aladin account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.9 or later",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "SuperLink",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "ExCalibre",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Book metadata lookup that searches four catalogs and turns a chosen edition into a templated note with cover, properties, and reading log.",
+ "tags": [
+  "google-books",
+  "open-library",
+  "isbn",
+  "literature-notes",
+  "reading-tracker",
+  "cover-art",
+  "quotes",
+  "korean"
+ ],
+ "textHash": "76aed740bb9fe2ba6c432c36e2a366bf2b20118f"
+}

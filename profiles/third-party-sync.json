@@ -1,0 +1,68 @@
+{
+ "also": [
+  "integrations",
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files with S3, WebDAV, or OneDrive",
+  "Encrypt files locally with AES-256-GCM before upload",
+  "Run auto sync on interval, startup, on-save, or remote change",
+  "Resolve conflicts and abort sync when too many files change",
+  "Show sync progress and last sync time in the status bar"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not Obsidian's official Sync service; it syncs a vault to third-party storage providers such as S3, WebDAV, and OneDrive.",
+ "extras": "Not backwards compatible with Remotely Save, so a vault backup is advised before switching; data.json holds credentials and should not be shared. Apache-2.0 licensed, with a donation link and some details in external docs.",
+ "intent": "alternative",
+ "intentEvidence": "An Obsidian sync plugin, forked from Remotely Save with security-first improvements.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author forked Remotely Save to rebuild the encryption layer with AES-256-GCM and to simplify the codebase and the number of supported storage services.",
+ "primary": "syncing",
+ "problem": "Syncing a vault to third-party cloud storage with strong, verifiable encryption and a small set of mainstream providers.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "dcc678c704be02b3f1da8a46b332c4851b92d186",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "An Obsidian sync plugin, forked from Remotely Save with security-first improvements.",
+   "plugin": "Remotely Save",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "S3, WebDAV, or OneDrive storage service",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "WebAppPassword",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Sync plugin forked from Remotely Save that syncs a vault with S3, WebDAV, or OneDrive using AES-256-GCM end-to-end encryption.",
+ "tags": [
+  "s3",
+  "webdav",
+  "onedrive",
+  "end-to-end-encryption",
+  "encryption",
+  "conflict-resolution"
+ ],
+ "textHash": "7b1f5f9d03ee68a1eb84227924bb4376c36f3983"
+}

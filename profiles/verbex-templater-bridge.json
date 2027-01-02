@@ -1,0 +1,66 @@
+{
+ "also": [
+  "templating"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Check Templater templates for errors with line numbers",
+  "List what a template would do and the values its expressions give",
+  "Report the template folder, user script functions and folder rules",
+  "Provide a Templater guide skill to the Verbex agent"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a template runner or Templater replacement; it only supplies the Verbex agent with a read-only guide and checker for Templater templates.",
+ "extras": "Has no commands, editor features or network access; the check reads code and is not a guarantee that a template is safe, and it never changes files. The settings tab only shows status.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "The Verbex agent has no knowledge of Templater's tags, tp.* functions or template settings, so it cannot write or check templates reliably.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "afb7344af3a14c8c590e3caa79085cfb3b89d62a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "lets the Verbex AI agent write, check and explain Templater templates",
+   "plugin": "Verbex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The checks and the tp.* functions follow Templater 2.27.0.",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Verbex 0.2.0 or later",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater (templater-obsidian)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Provider that gives the Verbex AI agent a guide to Templater templates and tp.* syntax, plus read-only template checks.",
+ "tags": [
+  "templater",
+  "ai-agents",
+  "agent-skills"
+ ],
+ "textHash": "8c4192fa3305e7f2d676d2ad0112bbe0d1a26790"
+}

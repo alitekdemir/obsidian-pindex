@@ -1,0 +1,71 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open and edit existing kanban-plugin board files",
+  "Drag cards between lanes with undo and redo",
+  "Switch the same cards between board, table and list views",
+  "Render inline metadata tokens as chips on cards",
+  "Validate a board file for byte-level round-trip differences"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: board, table, list views and the validator are free; Saved Views, Dashboard, recurring cards, time tracking and .ics export need a one-time Pro licence. Activation needs an internet connection, and the plugin contacts a licensing Worker every 24 hours for revocation updates even on the free tier. No analytics or telemetry.",
+ "intent": "alternative",
+ "intentEvidence": "reads and writes the same kanban-plugin: board markdown format as the community Kanban plugin",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "People who already keep kanban-plugin boards have no second plugin that opens them without conversion, and no way to read the same cards as a table or list.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "d37ed76622dbb6bba7b17f7a3343e62b13c8f0d4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "reads and writes the same kanban-plugin: board markdown format as the community Kanban plugin",
+   "plugin": "Kanban",
+   "type": "alternative"
+  },
+  {
+   "evidence": "The raw tokens stay in your markdown, so Dataview and Tasks keep working",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "also recognizes the broader Tasks plugin emoji set",
+   "plugin": "Tasks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Pro licence ($5.99 one-time)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Local-first Kanban plugin that opens existing kanban-plugin boards and shows the same cards as board, table or list views.",
+ "tags": [
+  "kanban",
+  "drag-and-drop",
+  "dataview",
+  "tasks-plugin",
+  "ics",
+  "freemium",
+  "local-first"
+ ],
+ "textHash": "9c584150b0573359650d15a8a90ad254272bc962"
+}

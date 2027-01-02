@@ -1,0 +1,125 @@
+{
+ "also": [
+  "writing",
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Scroll daily notes as a continuous journal with Markdown rendering",
+  "Skim months in month and collage views",
+  "Revisit same-date entries from past years",
+  "Edit sections in place and write directly to Markdown",
+  "Search journal dates and text"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Search",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Plugin controls are currently in Chinese; requires Obsidian 1.8.7 or later; GitHub sync is off by default and optional.",
+ "intent": "improve",
+ "intentEvidence": "Daily Folio gives your Obsidian daily notes a continuous reading view.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "dates",
+ "problem": "Obsidian daily notes live as separate files, so reading them as one continuous journal across days, months, and past years means opening each note one by one.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "fbd3237341df8c580aafd07f82c2e925d5b7b5c5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "On first open, 日记来源 previews the notes that match your Obsidian Daily Notes settings.",
+   "plugin": "Daily Notes",
+   "type": "extends"
+  },
+  {
+   "evidence": "When the Tasks plugin is enabled, 用 Tasks 新建 opens its own editor with its configured settings",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Fields can be saved in Tasks Emoji or Dataview format.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Open-Meteo",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Enable Settings → Daily Folio → 启用 GitHub 同步 and select 开始配置 on each device.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "uses system Git to read the upstream automatically",
+   "plugin": "Git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Daily Notes Editor",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Open-Meteo",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub fine-grained token",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Continuous journal view for Obsidian daily notes: scroll day by day, skim months, revisit past years, and edit sections directly in Markdown.",
+ "tags": [
+  "daily-notes",
+  "journaling",
+  "on-this-day",
+  "weather",
+  "github",
+  "tasks-plugin"
+ ],
+ "textHash": "5bd522deb5fb84e3d29af0771fe8bcea749d1b80"
+}

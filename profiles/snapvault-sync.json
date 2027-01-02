@@ -1,0 +1,95 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault across desktop and mobile with end-to-end encryption",
+  "Sync via local folder/NAS, Alibaba Cloud OSS, or S3-compatible storage",
+  "Resolve conflicts with a manual center or automatic three-way merge",
+  "Recover overwritten or deleted versions for seven days",
+  "Pair devices with six-digit one-time codes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "full"
+ },
+ "disambiguation": "Not a backup tool despite the SnapVault family name; it syncs only, and SnapVault Backup handles backups and recovery points.",
+ "extras": "Every feature is free; Afdian sponsorship unlocks nothing. The README warns never to keep only one copy of important notes and to retain SnapVault Backup or another independent backup; large-file chunking requires every participating device to upgrade and enable it.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Keeping an Obsidian vault consistent across desktop and mobile devices with end-to-end encryption using user-chosen storage.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "0d2de3d71884dd5b4a73fe7a0141123c967e8e7a",
+ "readmeSource": "README.en.md",
+ "relations": [
+  {
+   "evidence": "pair it with its family companion SnapVault Backup",
+   "plugin": "SnapVault Backup",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cloud object storage: Alibaba Cloud OSS and S3-compatible storage",
+   "plugin": "Alibaba Cloud OSS",
+   "type": "integrates"
+  },
+  {
+   "evidence": "works with Amazon S3, Cloudflare R2, MinIO and other S3 API-compatible services",
+   "plugin": "Amazon S3",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Amazon S3, Cloudflare R2, MinIO and other S3 API-compatible services",
+   "plugin": "Cloudflare R2",
+   "type": "integrates"
+  },
+  {
+   "evidence": "MinIO and similar services",
+   "plugin": "MinIO",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Alibaba Cloud OSS AccessKey ID and Secret",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "S3 AccessKey ID and Secret Access Key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Alibaba Cloud or S3-compatible storage provider",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "End-to-end encrypted vault sync across desktop and mobile via local folder/NAS, Alibaba Cloud OSS, or S3-compatible storage.",
+ "tags": [
+  "end-to-end-encryption",
+  "two-way-sync",
+  "s3",
+  "nas",
+  "cloudflare",
+  "conflict-resolution",
+  "device-pairing",
+  "version-history"
+ ],
+ "textHash": "e908ef48b91476a15f6beb21f3d9d897f1c6bdab"
+}

@@ -1,0 +1,78 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Extract dated facts from chosen notes and folders",
+  "Answer questions with links to the source notes",
+  "Split complex questions into several searches for plans and summaries",
+  "Chat with history and follow-ups, saving each chat as a note",
+  "Rate answers so later advice improves"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a spaced-repetition or flashcard tool; it stores facts extracted from your notes so it can answer questions about them.",
+ "extras": "Desktop only on macOS and Linux (no Windows or mobile); note text is sent to the chosen model provider; the plugin is pinned to server v0.2.43 and newer server versions are not yet supported; README includes benchmark results and cost estimates.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Keyword search finds notes but cannot resolve which version of a fact is current or answer a question across many notes with citations.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "083963d0e12bc993384dfb9c78db5dfbd50f57bb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin starts with My signed-in Claude (no key), which uses Claude Code.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For reference, Mem0 reports 94.4 on LongMemEval on its research page.",
+   "plugin": "Mem0",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "AmpUp Memory server (installed separately)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code command-line tool",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic or OpenAI-compatible API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Plugin that runs a local memory server turning chosen notes into dated facts and answering questions with links to the notes used.",
+ "tags": [
+  "ai-chat",
+  "rag",
+  "semantic-search",
+  "claude",
+  "openai",
+  "byok",
+  "local-first"
+ ],
+ "textHash": "0fa381b32833c290ea195f4b21f77579fdbcc7d1"
+}

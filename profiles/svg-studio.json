@@ -1,0 +1,68 @@
+{
+ "also": [
+  "images",
+  "drawing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate an SVG from a written description",
+  "Refine an SVG in rounds with per-element accept or reject",
+  "Edit element coordinates, size, colour, text and rotation by hand",
+  "Sanitize, repair and name elements in existing SVG files",
+  "Export an SVG as PNG, JPG or PDF"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a full vector drawing editor; it generates SVGs with a language model and edits element numbers, with no freehand drawing tools.",
+ "extras": "Needs Obsidian 1.16.2+; carries no keys of its own and sends a key only over https or to a local address unless unencrypted home-network access is switched on. Adds a command line interface for status, checks, export and model runs. Documentation lives on a separate site, and the BRAT install channel is labelled beta.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian offers no way to produce or revise vector drawings from a description, and hand-writing or hand-editing SVG markup is slow and error-prone.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "4559bb0960ec23b5b3cef15d0c2679f0a6ab383a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "set up in the plugin LLM Endpoint Manager or in this plugin's own settings",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible language model endpoint",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Endpoint API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Generates editable SVG drawings from a text description with a local or OpenAI-compatible model, then refines them in accept-or-reject rounds.",
+ "tags": [
+  "svg",
+  "llm",
+  "openai-compatible",
+  "image-generation",
+  "local-llm",
+  "mermaid"
+ ],
+ "textHash": "a162d77c2b3c64c2e519d346c2da4f59394727ed"
+}

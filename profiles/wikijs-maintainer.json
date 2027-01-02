@@ -1,0 +1,67 @@
+{
+ "also": [
+  "integrations",
+  "publishing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish notes from a vault folder as Wiki.js pages",
+  "Detect remote changes and show a line diff before overwriting",
+  "Pull wiki page changes into the vault",
+  "Import existing wiki pages as new notes",
+  "Convert wikilinks and callouts to Wiki.js markup"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish",
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a tool for administering a Wiki.js server; it only publishes and syncs notes from one vault folder to it.",
+ "extras": "Requires Obsidian 1.16.2 or newer; the API key is kept in Obsidian's secret storage. Attachments, three-way merge and recreating pages deleted on the wiki are not supported yet. Adds read-only command line commands (status, plan, import-preview, test-connection).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to publish a folder of notes to a self-hosted Wiki.js wiki, and copying by hand risks silently overwriting edits made there.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "838734f5bb872ca547a6fd77279f79102ecd1eab",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "publishes and syncs notes from one folder of your vault to a Wiki.js 2.x instance",
+   "plugin": "Wiki.js",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Wiki.js 2.x instance reachable over HTTPS",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Wiki.js API key with page write access",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Publishes and two-way syncs notes from one vault folder to a Wiki.js 2.x wiki over GraphQL, with drift detection before each push.",
+ "tags": [
+  "wiki",
+  "graphql",
+  "two-way-sync",
+  "conflict-resolution"
+ ],
+ "textHash": "5ad177297515c4c1c438be448d0b6dffe699d566"
+}

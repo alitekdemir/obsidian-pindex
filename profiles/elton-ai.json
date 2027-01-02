@@ -1,0 +1,122 @@
+{
+ "also": [
+  "search",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Answer questions from vault notes with sources",
+  "Search notes by meaning",
+  "Create and edit notes from templates",
+  "Turn requests into Kanban boards and Dataview tables",
+  "Connect the assistant to Telegram and a phone app"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Templates",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: optional Elton AI paid service with a free trial promo; the phone app requires an Elton AI key. Keys are stored in plain text in data.json. Plugin source is open, but the relay used by the phone app is not published.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to ask questions of your notes, capture them by voice or phone, and have the assistant file them into your own templates and folders.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "1fbe94689baa913de07cbdccc9ddeced17c538c0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "a bot in your Telegram — the same assistant, and it remembers the conversation",
+   "plugin": "Telegram",
+   "type": "integrates"
+  },
+  {
+   "evidence": "if Claude Code or Codex is installed and signed in on the computer, pick it in Settings",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "if Claude Code or Codex is installed and signed in on the computer, pick it in Settings",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A local model | Ollama or LM Studio | free, nothing leaves the computer",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ask for a base or a Dataview list; it is checked before you see it",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the format comes from Obsidian's Daily notes or Periodic Notes settings",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Your own key | OpenAI or OpenRouter | what the provider charges",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Your own key | OpenAI or OpenRouter | what the provider charges",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI or OpenRouter key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Elton AI key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code or Codex",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Elton AI credits or Unlimited subscription",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "AI assistant that answers from your vault, searches by meaning, writes notes from your templates, and works in Obsidian, a phone app and Telegram.",
+ "tags": [
+  "ai-chat",
+  "semantic-search",
+  "rag",
+  "telegram",
+  "speech-to-text",
+  "text-to-speech",
+  "templates",
+  "local-llm"
+ ],
+ "textHash": "879627d03f030da5538ee3ceefddb81dba09bfd2"
+}

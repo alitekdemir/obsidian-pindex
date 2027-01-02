@@ -1,0 +1,68 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync IMA notes into vault",
+  "Show live sync progress in status bar",
+  "Deduplicate notes across runs",
+  "Organize notes into per-notebook folders",
+  "Download remote images as local wikilinks"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "The README's detailed design, configuration, and troubleshooting sections are in Chinese only.",
+ "intent": "alternative",
+ "intentEvidence": "It is a rewrite of the older ima-sync plugin",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "To fix invisible sync status, duplicate notes on every run, and a flat folder structure with no notebook organization.",
+ "primary": "integrations",
+ "problem": "The older ima-sync plugin hid sync status, duplicated notes on every run, and dumped everything into one flat folder without notebook structure.",
+ "profiledAt": "2026-12-07",
+ "provider": "Nvidia",
+ "readmeHash": "2550effc33fe2193c6e10d364343a77752dbd589",
+ "readmeSource": "README.md#English",
+ "relations": [
+  {
+   "evidence": "It is a rewrite of the older ima-sync plugin",
+   "plugin": "ima-sync",
+   "type": "fork"
+  },
+  {
+   "evidence": "An Obsidian plugin that syncs notes from IMA (Tencent's ima.copilot) into your vault.",
+   "plugin": "IMA (Tencent's ima.copilot)",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "IMA (Tencent's ima.copilot)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "IMA Client ID and API Key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "IMA note sync that imports Tencent ima.copilot notes into Obsidian with per-notebook folders, idempotent deduplication, local images, and live progress.",
+ "tags": [
+  "wikilinks",
+  "duplicate-detection",
+  "api-key",
+  "notebook"
+ ],
+ "textHash": "d2727a5476228b1556fea4541dc3de75bade3d65"
+}

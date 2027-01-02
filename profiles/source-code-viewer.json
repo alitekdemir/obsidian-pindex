@@ -1,0 +1,69 @@
+{
+ "also": [
+  "syntax"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Open source code files read-only with VS Code-style highlighting",
+  "Apply VS Code themes or match the Obsidian theme",
+  "Browse code with line numbers, minimap, folding, sticky scroll and find",
+  "Highlight fenced code blocks in notes with the same grammars and themes",
+  "Inspect TextMate token scopes and open files in VS Code"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only. Reads VS Code settings and theme files outside the vault (read-only, no network requests); bundled Light+/Dark+ themes work without VS Code installed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "code",
+ "problem": "Obsidian cannot display source code files with real syntax highlighting or editor-style navigation such as a minimap, folding and sticky scroll.",
+ "profiledAt": "2026-12-22",
+ "provider": "Decart",
+ "readmeHash": "3d8fc8c9c17473379b48bdc13b233d1bdf35b4d9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Highlighting uses Shiki, which runs the same TextMate grammars and theme format as VS Code.",
+   "plugin": "Shiki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Follow VS Code: your active VS Code theme and editor font, read from VS Code's settings.json.",
+   "plugin": "VS Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "VS Code",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Read-only source code viewer that renders code files with VS Code-style TextMate highlighting, themes, minimap, folding and sticky scroll.",
+ "tags": [
+  "vscode",
+  "syntax-highlighting",
+  "code-blocks",
+  "minimap",
+  "folding",
+  "read-only"
+ ],
+ "textHash": "0a82d4a93b5122e8f544fbd3689256d2621f9ecd"
+}

@@ -1,0 +1,68 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Record voice from a ribbon icon or command",
+  "Transcribe recordings with OpenAI gpt-transcribe",
+  "Insert, append or copy transcribed text into notes",
+  "Apply on-device dictionary corrections",
+  "Stop recording automatically after a pause in speech"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian desktop 1.8.0 or later, a microphone and an internet connection; audio and the language hint are sent to OpenAI, and the API key is stored with Electron safeStorage when available.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian has no built-in way to dictate note text by voice, so spoken ideas have to be typed or transcribed in another app.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "5aaa45d41d20efc99475ae02462a26fbe311f907",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "sends the recording to OpenAI for transcription when you stop",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "OpenAI transcription billing",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Desktop plugin that records voice, sends the audio to OpenAI for transcription, and inserts the resulting text into the current note.",
+ "tags": [
+  "speech-to-text",
+  "transcription",
+  "openai",
+  "multilingual",
+  "japanese",
+  "chinese",
+  "korean"
+ ],
+ "textHash": "3582034385cff5dd460df9870c16cf5c2dfa72f7"
+}

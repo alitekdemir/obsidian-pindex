@@ -1,0 +1,79 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with locally detected ACP agent CLIs",
+  "Approve or reject provider tool permission requests",
+  "Reference notes with @ and attach images or text files",
+  "Track notes created, edited or deleted during a turn",
+  "Undo chat history and revert note changes to a previous point"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general AI writing assistant; it is a chat client for agent CLIs you install and sign in to yourself.",
+ "extras": "Desktop only (isDesktopOnly); macOS support is described as experimental. Conversations are stored in a SQLite file under the plugin folder. Exclusion patterns only filter context discovery and @ suggestions, not terminal or filesystem access. The plugin reuses existing CLI authentication and does not ask for API keys.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to run local AI agent CLIs against a vault with visible tool permissions and a way to undo the note edits they make.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "a85ff77851b8b5f5f3a519810f4104a0b36bf2f6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Antigravity: agy acp",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code: claude-agent-acp (local binary or default npx fallback when claude is installed)",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Codex: codex-acp (local binary or default npx fallback when codex is installed)",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenCode: opencode acp",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "A supported ACP agent CLI (Antigravity, Claude Code, Codex or OpenCode)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Chat workspace that connects Obsidian Desktop to local ACP agent CLIs, with streaming replies, tool approvals and note rollback.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "claude-code",
+  "codex",
+  "opencode",
+  "antigravity",
+  "local-first",
+  "sqlite"
+ ],
+ "textHash": "2903ad33e49932ccc25cd1c981bd2a8ae292e54b"
+}

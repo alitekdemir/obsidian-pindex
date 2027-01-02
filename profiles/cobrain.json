@@ -1,0 +1,68 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Discuss chosen notes and exact passages with an OpenAI-compatible chat endpoint",
+  "Keep each conversation's materials, full history, and unsent draft in separate files",
+  "Mark materials as own notes, external material, or AI-generated text",
+  "Draft notes with editable title and body before writing to the vault",
+  "Export conversations verbatim, with concept maps and critique passes on demand"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a human collaboration or brainstorming tool; it pairs one user with an AI chat endpoint.",
+ "extras": "Stores API keys in plain text in the vault by default, and syncing the plugin folder syncs those keys; Obsidian secret storage is optional on Obsidian 1.11.4+. Requires Obsidian 1.7.2 or later. The interface and the rest of the guide are in Chinese.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "AI chat in Obsidian tends to silently re-scope conversations when switching notes, search the whole vault, and produce output that is hard to review.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "fe922a15cce7390bd417c738365d8242de42ea81",
+ "readmeSource": "README.md#English",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible chat endpoint",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key for the chat endpoint",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "embedding provider",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "reranking endpoint",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Text-only AI thinking partner that discusses chosen notes and passages, preserves independent conversations, and drafts reviewable notes.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "openai-compatible",
+  "embeddings",
+  "rag"
+ ],
+ "textHash": "c71703ed8401e2b21b5e5ebe39aaf2d79e401c18"
+}

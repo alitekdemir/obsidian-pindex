@@ -1,0 +1,72 @@
+{
+ "also": [
+  "audio",
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Answer questions from vault notes via voice search",
+  "Open notes by name, disambiguating multiple matches",
+  "Propose edits, new notes, and renames that apply only after voice confirm",
+  "Undo edits and restore notes from backups",
+  "Save voice conversations as notes and switch between screen and away modes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Quick switcher",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Early prototype, desktop-focused; mobile is experimental. Google's free tier may use your speech and the notes the assistant reads to improve Google products; the paid tier does not. Requires Obsidian 1.11.4 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no hands-free voice way to ask questions about your notes, open them by name, or edit them while away from the screen.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "98fe3ccd7396f7f841f6050dfedfa2b8cb5e5248",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin uses one remote service: the Google Gemini API (generativelanguage.googleapis.com).",
+   "plugin": "Google Gemini API",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Gemini API key",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Live voice assistant for querying, navigating, and editing vault notes with confirm-before-write safety, powered by the Gemini Live API.",
+ "tags": [
+  "gemini",
+  "api-key",
+  "byok",
+  "secret-storage",
+  "privacy",
+  "multilingual",
+  "undo",
+  "diff"
+ ],
+ "textHash": "7257dbed251b37c8c440d20249fddca5c62b3fdc"
+}

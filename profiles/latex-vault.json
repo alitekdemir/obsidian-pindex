@@ -1,0 +1,70 @@
+{
+ "also": [
+  "math"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render LaTeX code blocks (axioma, latex-vault, tikz, tikzcd, pgfplots) to SVG with local pdflatex/latex + dvisvgm",
+  "Support any LaTeX package with automatic package/library detection and preamble handling",
+  "Adapt dark mode rendering (color inversion, paper card, unmodified)",
+  "Edit LaTeX in Live Preview with debounced recompiles and collapsed atomic blocks",
+  "Clear render cache and toggle live preview from the Command Palette"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Math"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Security: shell-escape is off by default and should be enabled only for trusted vaults since code blocks could execute commands; Windows .cmd/.bat launchers are rejected in favor of native .exe binaries.",
+ "intent": "alternative",
+ "intentEvidence": "Supports any LaTeX package (pgfplots, circuitikz, tikz-cd, forest, nicematrix, algorithmicx, listings, ...), unlike TikZJax.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "latex",
+ "problem": "Obsidian's built-in math rendering cannot handle TikZ diagrams, pgfplots, or arbitrary LaTeX packages, and TikZJax cannot load all packages.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "e07efbefa6007235b0b49a83b17383207dfd8481",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Supports any LaTeX package (pgfplots, circuitikz, tikz-cd, forest, nicematrix, algorithmicx, listings, ...), unlike TikZJax.",
+   "plugin": "TikZJax",
+   "type": "alternative"
+  },
+  {
+   "evidence": "renders LaTeX code blocks in your vault using a local TeX installation (MiKTeX / TeX Live)",
+   "plugin": "MiKTeX / TeX Live",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "TeX Live or MiKTeX with latex/pdflatex and dvisvgm on PATH or configured",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js (only to build from source)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "A LaTeX code-block renderer that produces crisp SVG images (TikZ, pgfplots, matrices, algorithms, listings, math) via a local TeX installation.",
+ "tags": [
+  "tikz",
+  "svg",
+  "diagrams",
+  "code-blocks"
+ ],
+ "textHash": "b8bc047e39ed0d8f629a5cd36deab06e078bc847"
+}

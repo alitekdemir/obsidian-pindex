@@ -1,0 +1,57 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Draw a per-theme settings page from the theme's Style Settings block",
+  "Show changed settings and main colours on each card",
+  "Reset a single setting or all settings",
+  "Write changed colours into the theme's CSS file",
+  "Open the theme CSS file in an external editor"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Themes and CSS snippets"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a theme editor or theme manager; it only draws a settings page for the active theme and relies on Style Settings to store and apply values.",
+ "extras": "Tested with only two themes (Entropic and Minimal) and on an iPhone simulator; unknown setting types fall back to a button that opens Style Settings; writing colours into the theme file is meant only for themes you maintain yourself.",
+ "intent": "improve",
+ "intentEvidence": "Theme Settings reads the same comment and draws the page.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "An Obsidian theme can only hold CSS, so it cannot draw a settings page of its own.",
+ "primary": "theming",
+ "problem": "Theme options live in one long Style Settings list, so it is hard to see what a theme offers or which values have been changed.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "8c9a3a56a4258124ca3c40d5c2bd6a723dceaeaa",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Theme Settings reads the same comment and draws the page.",
+   "plugin": "Style Settings",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Style Settings",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Adds a settings page named after the active theme, drawing a grid of cards from the theme's Style Settings block.",
+ "tags": [
+  "style-settings"
+ ],
+ "textHash": "13c417a1e570b8b3ed2b12ba9a93286b0552906a"
+}

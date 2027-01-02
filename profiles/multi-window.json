@@ -1,0 +1,70 @@
+{
+ "also": [
+  "workspaces",
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open full windows with sidebars, ribbon and status bar",
+  "Scope a window to one folder across explorer, search and switcher",
+  "Save and reopen window sessions and single-window layouts",
+  "Combine windows as tabs and arrange them on screen",
+  "Color, zoom and theme each window separately"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Workspaces",
+   "Files",
+   "Quick switcher",
+   "Search",
+   "Graph view",
+   "Bookmarks",
+   "Tags view",
+   "Bases",
+   "Backlinks",
+   "Outline"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a tiling window manager; it makes Obsidian's pop-out windows full windows with sidebars and folder scoping.",
+ "extras": "Desktop only (Windows, macOS, Linux) and needs Obsidian 1.12.7 or later. Plugin id changed from obsidian-multi-window to multi-window in 0.4.0, requiring manual migration. Some features rely on undocumented Obsidian internals and are disabled at runtime if they change. Makes no network requests.",
+ "intent": "improve",
+ "intentEvidence": "Obsidian's pop-out windows show a note and nothing else. Multi Window turns them into complete windows",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Obsidian's pop-out windows show only a note, so working on two parts of a vault side by side lacks sidebars, file explorer and folder scoping.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "cb01c692d7c3b472bddc1b7a85cd7a59b45f5cac",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Folder Focus Mode: each window has its own focused folder.",
+   "plugin": "Folder Focus Mode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Smart Connections and Smart Lookup: their panels work in every window and follow that window's note.",
+   "plugin": "Smart Connections",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Turns Obsidian pop-out windows into full windows with sidebars, ribbon and status bar, each optionally scoped to a single folder.",
+ "tags": [
+  "popout-windows",
+  "focus-mode",
+  "file-explorer",
+  "tabs",
+  "zoom"
+ ],
+ "textHash": "5de31fbf2a8022da58f8db50e96805d6b84d5dd7"
+}

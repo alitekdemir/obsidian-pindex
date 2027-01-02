@@ -1,0 +1,63 @@
+{
+ "also": [
+  "tasks",
+  "sidebar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Display Google Tasks in the right sidebar",
+  "Group tasks by due date",
+  "Refresh tasks every five minutes",
+  "Authenticate with Google OAuth",
+  "Store credentials in memory, keyring, or SSH key file"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; manual Bun build/install required; credentials stored in memory, Linux keyring, or SSH key file; does not write tasks to notes.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no native way to view Google Tasks inside the vault, so users must leave the app to check upcoming tasks.",
+ "profiledAt": "2026-12-07",
+ "provider": "Nvidia",
+ "readmeHash": "4c5a10361e9776aca1857275b13ac48fe280dcdd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Google Tasks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Google Tasks",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Sidebar plugin that displays upcoming Google Tasks grouped by due date in Obsidian desktop.",
+ "tags": [
+  "oauth",
+  "encryption",
+  "ssh"
+ ],
+ "textHash": "b52ea794816ed5555d7a11cb512365a581e8f32c"
+}

@@ -1,0 +1,69 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Parse and edit Beancount ledgers",
+  "Import and deduplicate CSV statements",
+  "Reconcile account balances",
+  "Generate HTML/PDF reports and annual posters",
+  "Schedule recurring transactions and embed live queries"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Optional Fava integration requires Python and Fava; Fava Dashboards requires pip install fava-dashboards. PDF/PNG export uses Electron or headless Edge/Chrome on desktop.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "finance",
+ "problem": "Obsidian users who keep Beancount ledgers need Python and Fava tooling to view, edit, reconcile, and report on their finances.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "5f1e3980c19ae3d8696444694a5eea85a6a1844c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "launch/stop Fava for the active ledger directly from the toolbar",
+   "plugin": "Fava",
+   "type": "integrates"
+  },
+  {
+   "evidence": "to auto-generate a matching dashboards.yaml",
+   "plugin": "Fava Dashboards",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Fava",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Pure TypeScript Beancount accounting workbench with dashboard, reconciliation, CSV import, .bean editor, and report/poster export.",
+ "tags": [
+  "budgeting",
+  "local-first",
+  "offline",
+  "chinese",
+  "syntax-highlighting"
+ ],
+ "textHash": "d9bc15f8c730856301c8ed81626f1ea407063019"
+}

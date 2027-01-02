@@ -1,0 +1,98 @@
+{
+ "also": [
+  "commands"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Launch configured Windows apps (Grok Bot, Chrome, Bilibili, AI chat clients) from the ribbon or command palette",
+  "Open Gemini web in a main-editor tab via OmniChat, falling back to Obsidian's web viewer",
+  "Apply an optional static purple starlight theme to Gemini web, switchable back to native colors anytime",
+  "Configure executable paths, auto-derived install locations, and launch arguments in settings",
+  "Export Gemini theme color diagnostics to the system temp folder only on explicit command"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Command palette",
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general shortcut launcher; it launches a fixed set of configured Windows apps from the ribbon and command palette.",
+ "extras": "Windows desktop only; the Gemini theme depends on Gemini's current page structure and may need maintenance after Google updates; the diagnostic-export command writes to the system temp folder and never uploads; MIT license covers plugin source only, not third-party apps, icons, or artwork.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian offers no built-in way to launch external Windows desktop apps from the ribbon or command palette, so users must leave the app to open AI chat clients, browsers, and media apps.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "725500bf619af47a774eecce45552a59e1e6afff",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "OmniChat / AI Browser Chat (aibrowser-chat) is recommended for the integrated Gemini view.",
+   "plugin": "OmniChat / AI Browser Chat",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "OmniChat / AI Browser Chat",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Grok Bot",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Aike Cloud",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "DeepSeek Harness",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Qianwen",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Doubao",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Bilibili",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Chrome",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Ribbon and command-palette launcher for Windows desktop apps, opening Gemini in a main-editor tab with an optional purple starlight theme.",
+ "tags": [
+  "windows",
+  "bilibili",
+  "gemini",
+  "deepseek",
+  "qwen",
+  "ai-chat"
+ ],
+ "textHash": "af5c39d31570837248ceecedda20e8ba1d921952"
+}

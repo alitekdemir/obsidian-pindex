@@ -1,0 +1,87 @@
+{
+ "also": [
+  "integrations",
+  "tables"
+ ],
+ "audience": [
+  "trading-card collectors"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Add cards by name, set code or pasted list",
+  "Track printings, conditions, locations and prices",
+  "Show collection value, price history and biggest moves",
+  "Check which decks can be built from owned cards",
+  "Import and export CSV from Collectr, TCGplayer and Cardmarket"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Free, no account or API key needed; internet required for card and price lookups but works offline with loaded data; detailed documentation is hosted outside the README; unofficial fan project with Ko-fi donations.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "Card collections kept outside Obsidian cannot be searched, valued or linked to notes, and there is no way to see prices, missing cards or buildable decks next to them.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "57efcec902f6c3f63c0792cf567664cca85505ff",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Card data, images and prices come from the free TCGdex API.",
+   "plugin": "TCGdex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cardmarket or TCGplayer prices for each printing and condition",
+   "plugin": "TCGplayer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cardmarket links are only opened when you click them.",
+   "plugin": "Cardmarket",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Reads files from Collectr, TCGplayer and Cardmarket.",
+   "plugin": "Collectr",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Paste a list from Pokémon TCG Live.",
+   "plugin": "Pokémon TCG Live",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "TCGdex API",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Manages a Pokémon TCG card collection in Markdown notes, looking up cards, printings and prices via TCGdex and showing set and deck progress.",
+ "tags": [
+  "inventory",
+  "dashboard",
+  "gallery",
+  "offline",
+  "multilingual"
+ ],
+ "textHash": "1a36e0b411dc79b839393165f18e7f5f985074e8"
+}

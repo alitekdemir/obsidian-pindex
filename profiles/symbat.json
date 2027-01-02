@@ -1,0 +1,75 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Evaluate Numbat code blocks in notes across source, live preview, and reading modes",
+  "Compute inline expressions with live inlay results and baked values",
+  "Bind note properties as interactive Numbat expressions and structs",
+  "Run a sidebar REPL with history and live highlighting",
+  "Provide autocomplete, hover, scope inspection, and native .nbt editing"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview",
+   "Properties view",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Despite the name, symbolic algebra is only on the roadmap; the plugin evaluates Numbat code in numbat blocks, .nbt files, and numbat-use properties.",
+ "extras": "Runs fully locally via WebAssembly with no network requests unless live currency rates are opted in; the clipboard is only written by the Copy debug info button. Requires Obsidian 1.16.0+. Full feature details live in an external feature reference, with architecture, roadmap, and design notes linked separately.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "math",
+ "problem": "Obsidian has no built-in scientific calculator, so unit-aware calculations in notes must be done outside the vault or by hand.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "b03bdb2181698593dbe3ea9b1eb31c544d081f01",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "embeds the amazing unit-aware calculator Numbat into Obsidian",
+   "plugin": "Numbat",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Nested YAML objects are bound as Numbat structs, which works very well with Better Properties.",
+   "plugin": "Better Properties",
+   "type": "integrates"
+  },
+  {
+   "evidence": "it even plays nicely with Typing Transformer and Shiki",
+   "plugin": "Typing Transformer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "it even plays nicely with Typing Transformer and Shiki",
+   "plugin": "Shiki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you want to install pre-release versions, we recommend using BRAT.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Embeds the Numbat unit-aware scientific calculator into notes via code blocks, inline expressions, properties, and a sidebar REPL.",
+ "tags": [
+  "unit-conversion",
+  "unicode",
+  "offline"
+ ],
+ "textHash": "83f3b32e6a44035f1de1250b2f61e9978ec9f702"
+}

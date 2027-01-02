@@ -1,0 +1,74 @@
+{
+ "also": [
+  "export",
+  "pdf"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Print an encounter from a note to a PDF saved beside the note",
+  "Draw numbered hit point boxes per creature from average hit points",
+  "Include turn order and each stat block once",
+  "Read encounter blocks written by Initiative Tracker, Quick Initiative and Encounter Builder",
+  "Pull stat blocks from linked notes or the Fantasy Statblocks bestiary"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an encounter generator or combat tracker; it only prints encounters already written in your notes.",
+ "extras": "Freemium: printing one encounter is free; multi-encounter printing and custom layouts need a 6 US dollar one-time license key. Desktop only. The free version makes no network requests; with a key it contacts gumroad.com to validate. No monsters are bundled.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Encounters written in notes are awkward to run at the table without a compact printable sheet tracking turn order and hit points.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "a4d06608e0c4fa8b9e89cbe36a5468c93515f337",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "encounter | Initiative Tracker",
+   "plugin": "Initiative Tracker",
+   "type": "integrates"
+  },
+  {
+   "evidence": "initiative | Quick Initiative",
+   "plugin": "Quick Initiative",
+   "type": "integrates"
+  },
+  {
+   "evidence": "encounter-builder | Encounter Builder",
+   "plugin": "Encounter Builder",
+   "type": "integrates"
+  },
+  {
+   "evidence": "or from the Fantasy Statblocks bestiary if you have that plugin",
+   "plugin": "Fantasy Statblocks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Encounter Sheet full version license key (Gumroad)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Prints an encounter from a note as a PDF sheet with turn order, numbered hit point boxes for each creature and stat blocks.",
+ "tags": [
+  "print",
+  "statblocks"
+ ],
+ "textHash": "1b7c917cfe02a53f961f09095eab8d61fa5f5d47"
+}

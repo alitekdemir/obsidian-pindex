@@ -1,0 +1,75 @@
+{
+ "also": [
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search titles, aliases, folders and note text in one ranked list",
+  "Match typos, scattered letters and word prefixes",
+  "Group results by note with matching lines and heading breadcrumbs",
+  "Preview the selected match with Obsidian's Markdown renderer",
+  "Filter queries with path:, tag:, ext: and exclusion operators"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Quick switcher"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No telemetry or network requests; the index is built in memory and nothing is written to notes. The Settings tab contains static links to the author's other tools. The Omnisearch comparison and the Folder Toolkit folder scope only work when those plugins are installed.",
+ "intent": "alternative",
+ "intentEvidence": "An Omnisearch alternative that works like a quick switcher and find in files in one place.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Obsidian's search and quick switcher are separate tools, and neither tolerates typos nor groups matches by note with surrounding context.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "60e61ccd1f66278609b0d4a9d6f112adcbdf53f1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "An Omnisearch alternative that works like a quick switcher and find in files in one place.",
+   "plugin": "Omnisearch",
+   "type": "alternative"
+  },
+  {
+   "evidence": "searches only the folder you focused with Folder Toolkit, a companion plugin",
+   "plugin": "Folder Toolkit",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The Files mode scorer is adapted from Visual Studio Code's quick-open scorer",
+   "plugin": "Visual Studio Code",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Folder Toolkit",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Omnisearch",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Fuzzy search pop-up and side panel that ranks note titles, aliases, folders and content together, with typo tolerance and a live preview.",
+ "tags": [
+  "fuzzy-search",
+  "regex",
+  "keyboard-navigation"
+ ],
+ "textHash": "9366321843ee32bc9ffed5367554438130a31a88"
+}

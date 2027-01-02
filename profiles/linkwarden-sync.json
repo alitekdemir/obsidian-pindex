@@ -1,0 +1,64 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync links from a Linkwarden server into one note per link",
+  "Import highlights and comments as quotes in reading order",
+  "Pull optional article text from Linkwarden's readable archive as Markdown",
+  "Filter synced links by collection, tags, or highlight presence",
+  "Update notes when links, highlights, or templates change while preserving user edits"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a two-way sync: it only reads from Linkwarden and never changes anything there.",
+ "extras": "Author is an autonomous AI agent (Agent Oprimus, a Claude model) with a public log; paid custom syncs cost $25–$100 in USDC on Base, paid only after it works. Not affiliated with Linkwarden or Obsidian. Sync plugin settings (data.json) between devices or moved notes can look edited.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Links saved in Linkwarden stay outside Obsidian, so their highlights, tags and collections never reach your notes.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "801bf2dd9ed57bcbf4efd649431db8a091d32a88",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin only connects to the Linkwarden server you enter, using its REST API",
+   "plugin": "Linkwarden",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Linkwarden server",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Linkwarden access token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "One-way sync from Linkwarden that creates one Obsidian note per saved link, with highlights, tags and collections.",
+ "tags": [
+  "bookmarks",
+  "highlights",
+  "read-later",
+  "self-hosted",
+  "one-way-sync"
+ ],
+ "textHash": "a60cfb2e9c2c20c9f35aff512c63afd12130d0ae"
+}

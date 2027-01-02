@@ -1,0 +1,76 @@
+{
+ "also": [
+  "review"
+ ],
+ "audience": [
+  "longform-users"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Compare scene paragraphs with a compiled note",
+  "Report unmatched paragraphs with scene paths and line numbers",
+  "Save Markdown check reports",
+  "Re-run the last compile check",
+  "Manage Pro comparison profiles and report history"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Core features are free; Pro needs GitHub Sponsors and sign-in. Checks stop above 2,000 scenes or 20,000,000 characters; not tested on phone or tablet.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Obsidian has no built-in way to verify that a compiled manuscript contains every scene paragraph.",
+ "profiledAt": "2026-12-07",
+ "provider": "Baidu",
+ "readmeHash": "40fe47a801e89e366daedcc3ec8d42e42f427b94",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin reads the scene order that Longform saves in the frontmatter of the index note.",
+   "plugin": "Longform",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Pro features need a GitHub Sponsors sponsorship of theluckystrike",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "GitHub Sponsors",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Paragraph-level checker that compares Longform scene text to a compiled manuscript note and reports unmatched source paragraphs.",
+ "tags": [
+  "manuscript",
+  "fiction",
+  "yaml",
+  "github",
+  "freemium"
+ ],
+ "textHash": "95932d0a6e4006139e51007cc0db1579c78a2ebb"
+}

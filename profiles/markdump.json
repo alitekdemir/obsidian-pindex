@@ -1,0 +1,53 @@
+{
+ "also": [
+  "formats"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export a note to a self-contained folder",
+  "Inline embedded notes and images recursively",
+  "Convert wikilinks to ordinary Markdown links",
+  "Typeset the note in Typst and compile it to PDF",
+  "Report unresolved references and PDF errors"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "PDF compilation needs a local Typst binary; if it cannot start, the Markdown and Typst files are still written. Notes containing math make Typst download the MiTeX package from Typst Universe. The README also covers building and releasing the plugin.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Exported notes lose the content of embedded notes and images, so a shared note does not stand on its own.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "526638d55adf4a1e9762222413c695e65d9d2c54",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Typst",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Exports one note to a self-contained folder: Markdown with embeds inlined, Typst source, compiled PDF, and copied images.",
+ "tags": [
+  "typst",
+  "embeds",
+  "wikilinks"
+ ],
+ "textHash": "b0d913556a1091c51e5ac4cda42c4a555a13984d"
+}

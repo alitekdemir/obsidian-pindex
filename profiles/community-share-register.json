@@ -1,0 +1,67 @@
+{
+ "also": [
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Manage member records, membership lifecycle, nominees and dated notes",
+  "Record share tranches, allocations, transfers, withdrawals, donations and corrections",
+  "Reconcile member holdings, tranche totals and transaction journals three ways",
+  "Track officers with independently dated, overlapping appointments",
+  "Export CSV, back up and restore locally, and show a supervised Redacted view for inspection"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Workspaces"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Early public release, desktop only; use a separate vault, back it up regularly and test with fictional data before live use. Records remain readable through the filesystem; Redacted view is a supervised presentation aid, not a security system. Help and docs live on the plugin website share-register.cottinghamshop.co.uk.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Designed for volunteer committees that want to retain control of their records rather than depend on a hosted register service.",
+ "primary": "finance",
+ "problem": "Volunteer committees running a community society need to keep their share register under local control instead of depending on a hosted register service.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "112e1b9b2096c870dd19e36c20290c37eb9f9fad",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "CSV import, AirRegister migration, configurable society rules, interest distributions, attestation campaigns, off-site backup and online register synchronisation are planned separately.",
+   "plugin": "AirRegister",
+   "type": "integrates"
+  },
+  {
+   "evidence": "requests public release metadata from the GitHub API at at most once a day automatically",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GitHub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Local share register for community societies: members, tranches, transactions, reconciliation, officers and backups in Markdown.",
+ "tags": [
+  "yaml",
+  "offline",
+  "privacy",
+  "redaction",
+  "encryption",
+  "github"
+ ],
+ "textHash": "74aca88beeedd4a2d720f56d18f3e375154e174d"
+}

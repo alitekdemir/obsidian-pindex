@@ -1,0 +1,63 @@
+{
+ "also": [
+  "visualization",
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Build a nested-circle map of folders, notes and headings",
+  "Pan, zoom and preview notes and headings on the map",
+  "Highlight wiki-links, parallel relations and ancestor chains",
+  "Drag circles to arrange and save a manual layout",
+  "Share layouts between Windows and iPad through a file-sync service"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Layout sync is tested only for Windows ↔ iPadOS with Nutstore Sync; iPhone is unverified and Android is planned. Layout editing is capped at 128 siblings per group and 5000 affected nodes, undo keeps 50 steps per session, and the map canvas stays dark in light themes. Setup, sync and recovery details are in external guides rather than the README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "graph",
+ "problem": "Obsidian's file explorer and graph view do not show folder, note and heading hierarchy together with wiki-links in one view you can rearrange.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "0d9d6e5fda10763a0650a33a64190e0dbd472fb7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The tested transport is Windows ↔ iPadOS with Nutstore Sync.",
+   "plugin": "Nutstore Sync",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Nutstore Sync",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Builds an interactive map of folders, notes and headings as nested circles linked by wiki-links, with arrangeable layouts and layout sharing.",
+ "tags": [
+  "knowledge-graph",
+  "local-graph",
+  "wikilinks",
+  "drag-and-drop",
+  "windows",
+  "ios"
+ ],
+ "textHash": "7f88d067630230fd0ec11f7304b5bb2438badb3b"
+}

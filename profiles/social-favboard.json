@@ -1,0 +1,69 @@
+{
+ "also": [
+  "canvas",
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Receive saved videos from the browser extension over a local port",
+  "Download covers and write cards with title, author, duration, date and link",
+  "Lay cards out on a Canvas board in a non-overlapping grid",
+  "Group cards into named frames by keyword rules",
+  "Skip items already collected"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Collecting only works on desktop Obsidian with a local port; the resulting .canvas board and cover images still open and can be rearranged on mobile. An optional companion Librarian skill groups cards by meaning instead of keywords. MIT licensed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "No more copying links one at a time; the author wanted saved videos arranged freely on a 2D plane.",
+ "primary": "integrations",
+ "problem": "Saved videos across platforms are scattered as links that must be copied one at a time, with no visual way to arrange or group them.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "6b39790534f5fec0166bd90d84390c863dcd0e98",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It needs the Social Favboard browser extension, which reads your favorites page while you scroll normally.",
+   "plugin": "Social Favboard browser extension",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Social Favboard browser extension",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Chromium browser (Edge, Chrome, Brave, Vivaldi)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Receives liked and saved videos from a companion browser extension and writes them as cover cards on an Obsidian Canvas board.",
+ "tags": [
+  "browser-extension",
+  "youtube",
+  "tiktok",
+  "twitter",
+  "bilibili",
+  "xiaohongshu",
+  "thumbnails"
+ ],
+ "textHash": "f12dd4e336897f8da2af1ad81ed04150832d8342"
+}

@@ -1,0 +1,123 @@
+{
+ "also": [
+  "research",
+  "ai"
+ ],
+ "audience": [
+  "researchers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Capture webpages, documents, images and audio as Markdown",
+  "Review captured notes in an Inbox with link and tag suggestions",
+  "Ask read-only questions over vault notes with citations",
+  "Create and sync Markdown events with selected macOS calendars",
+  "Search the vault and run commands from an omnibox"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Quick switcher",
+   "Command palette",
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only (Obsidian 1.11.4+); optional macOS Companion installer; no telemetry; cloud AI requests require per-request approval.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built for readers and researchers who save sources but still need to work through them, keeping capture and review in their own vault.",
+ "primary": "import",
+ "problem": "Saved sources are scattered across apps and lose their original links or file paths, making review and later writing harder.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "2fc14bcdb5767b6e5899a474728a5ec40916af75",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Capture needs the separately installed OMD engine",
+   "plugin": "OMD",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Save articles and highlights with the official browser extension, then review them in OMD Inbox",
+   "plugin": "Web Clipper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OMD Home supports explicit answer-provider setup for local Ollama on this computer",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "DeepSeek API uses the same OMD 0.3.0b6 installation as Capture",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Apple Calendar sync needs macOS 14+ and the local Calendar component",
+   "plugin": "Apple Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OMD engine",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Tesseract",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Whisper",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "ffmpeg",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI, Anthropic, or DeepSeek API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Ollama Cloud account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Local-first capture and review workspace that converts webpages, documents, images and audio into Markdown notes with source traceability.",
+ "tags": [
+  "local-first",
+  "ollama",
+  "transcription",
+  "semantic-search",
+  "reddit",
+  "xiaohongshu"
+ ],
+ "textHash": "356b8bada7632342a637cb94993bfedf68f2a942"
+}

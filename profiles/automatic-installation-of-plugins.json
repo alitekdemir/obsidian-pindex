@@ -1,0 +1,66 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export plugin setup to JSON",
+  "Import plugin setup from JSON",
+  "Preview setup changes before applying",
+  "Share setup packs via link",
+  "Pin plugin versions for reproducible setups"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not just a plugin installer; it also exports and imports themes, snippets, hotkeys, core plugins and Obsidian settings.",
+ "extras": "iOS is not covered by automated tests; no telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "backup",
+ "problem": "Moving an Obsidian setup to a new device or vault requires finding and reinstalling plugins and reconfiguring settings by hand, with no built-in readable list to share or version.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "293473d18c270da74bfe334c04cecca0870e5b82",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It works fine alongside Obsidian Sync.",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Community plugins registry on GitHub",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Setup exporter and importer that moves plugins, settings, themes, snippets, hotkeys and core plugins between vaults or devices as editable JSON lists.",
+ "tags": [
+  "github",
+  "mobile"
+ ],
+ "textHash": "7d5fc55756b5686b441fa422d27107334ee17518"
+}

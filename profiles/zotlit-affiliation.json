@@ -1,0 +1,67 @@
+{
+ "also": [
+  "data",
+  "properties"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Look up author institutions from DOI",
+  "Match last author name to OpenAlex record",
+  "Fill affiliation property with institutions and countries",
+  "Preserve existing affiliation values",
+  "Run manual lookup from command palette"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Readable main.js is both source and installable file; no build step or third-party dependencies. Version 1.1.0 has not been separately tested inside Obsidian.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Literature notes imported from Zotero or other tools lack the last author's institutional affiliations and countries, requiring manual DOI lookup.",
+ "profiledAt": "2026-12-07",
+ "provider": "Nvidia",
+ "readmeHash": "ff119a308eeebab6386711918dc55dc370803e59",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It works with ZotLit or any note importer that supplies the required properties.",
+   "plugin": "ZotLit",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "ZotLit",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAlex",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Affiliation filler that looks up a literature note's last author institutions and countries from its DOI via OpenAlex.",
+ "tags": [
+  "zotero",
+  "openalex",
+  "doi",
+  "literature-notes",
+  "citations"
+ ],
+ "textHash": "91f57801f11a00969d49a8e4c7620e72ff6a6991"
+}

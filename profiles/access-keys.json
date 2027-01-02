@@ -1,0 +1,86 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Activate buttons, toggles, dropdowns and fields with Alt+letter keys",
+  "Show letter hints on controls while Alt is held",
+  "Reach controls in modals, menus, panes, sidebars and popovers",
+  "Configure access keys per area, hide hints, reserve letters, and let lone Alt open the native menu bar",
+  "Open the interactive demo vault"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not API access keys or credentials; it adds Alt+letter keyboard access keys to Obsidian's UI controls.",
+ "extras": "Full documentation is an interactive demo vault: browsable online, opened via the Access Keys: Open demo vault command on desktop, or downloaded as access-keys-demo-vault.zip from Releases; beta versions install via BRAT.",
+ "intent": "alternative",
+ "intentEvidence": "Different approach: stable mnemonic letters from each label, no trigger key",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "To give Obsidian the keyboard access keys desktop dialogs have always had.",
+ "primary": "navigation",
+ "problem": "Obsidian's modals, menus and panes put their controls behind the mouse or long runs of Tab presses.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "23a2125c202acab045d42e93574a69a2d3230910",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Different approach: stable mnemonic letters from each label, no trigger key",
+   "plugin": "Click Hint",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different goal: acts on a dialog's controls, not on moving through a list",
+   "plugin": "Modal Keys Remapper",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different approach: no modes or hint trigger; covers modal and settings controls",
+   "plugin": "Vim Layer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Complements it: Vimflow leaves inputs, menus and dialogs to their normal keys, which is where this plugin acts",
+   "plugin": "Vimflow",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Different approach: stable Alt letters per control rather than hints after a trigger",
+   "plugin": "Vimium",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different approach: stable Alt letters per control; reaches modal and settings controls",
+   "plugin": "Vimium+",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different approach: stable Alt letters per control rather than hints after a trigger",
+   "plugin": "Vimium++",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Keyboard access keys that activate buttons, toggles, dropdowns and fields with Alt+letter in modals, menus and the workspace.",
+ "tags": [
+  "keyboard-navigation",
+  "accessibility"
+ ],
+ "textHash": "9949c5e6fa7ff36352e09eb138e0dc162c7fe199"
+}

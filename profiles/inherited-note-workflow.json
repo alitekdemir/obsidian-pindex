@@ -1,0 +1,68 @@
+{
+ "also": [
+  "dates",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create notes with inherited templates and date prefixes",
+  "Preserve authored timestamps across startup and renames",
+  "Rename dated filenames when the global date format changes",
+  "Report renamed, blocked, failed, skipped and pending paths in a batch",
+  "Retry unfinished filename renames from a saved path plan"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Obsidian 1.13.0 and later). Companion integration with Quartz Workspace Sync requires the coordinator to support companion-integration/v1; incompatible enabled coordinators pause the plugin. No plugin is installed, enabled or configured automatically.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "templating",
+ "problem": "Note creation in Obsidian does not inherit template and date-prefix settings from a shared settings note, and date-based filename changes can disturb authored timestamps.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "5a50e1bb05c9b2b30732d10020875ee206abe44f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "may negotiate companion-integration/v1 with Quartz Workspace Sync",
+   "plugin": "Quartz Workspace Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Workflow reads Date Manager's configured timestamp keys and format.",
+   "plugin": "Date Manager",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Quartz Workspace Sync",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Creates notes with inherited templates and date prefixes, and renames dated filenames when the format changes, keeping authored timestamps.",
+ "tags": [
+  "note-creation",
+  "date-format",
+  "filenames",
+  "rename",
+  "timestamps"
+ ],
+ "textHash": "5ed55aa61bae4675ca0f8afa3076189c1cb94586"
+}

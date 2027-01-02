@@ -1,0 +1,71 @@
+{
+ "also": [
+  "integrations",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Run read-only Dataview DQL queries (TABLE, LIST, TASK, CALENDAR) for the Verbex agent",
+  "List note fields (frontmatter and inline) with value types and common values before querying",
+  "Render fenced dataview blocks of a note with that note as origin",
+  "Report the source note of every result row so AI-private notes can be refused",
+  "Ship the Obsidian Dataview Guide Skill (English and Korean) to Verbex"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a data-sync or write bridge; it only exposes read-only Dataview query tools to the Verbex AI agent.",
+ "extras": "Read-only and DQL only: DataviewJS, dataviewjs blocks and inline queries are never executed, and nothing in the vault is changed; no commands, editor features or network access. Privacy caveats from Known limits: values read through links from other notes are not traced as sources, and repeated queries can probe whether a private note matches one condition at a time.",
+ "intent": "improve",
+ "intentEvidence": "It is a small provider for the agentinterop protocol (v1).",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "The Verbex AI agent cannot query note data with Dataview read-only, and without per-row source notes it cannot refuse results that touch AI-private notes.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ab633f6d66f68a60c363b01aefc87fadb7afbd84",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "lets the Verbex AI agent run read-only Dataview (DQL) queries",
+   "plugin": "Verbex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Dataview 0.5.x (tested against 0.5.68 and 0.5.70), enabled, with its index built.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Verbex",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Provider for the Verbex AI agent that runs read-only Dataview (DQL) queries and reports each row's source note so AI-private notes can be refused.",
+ "tags": [
+  "dataview",
+  "ai-agents",
+  "agent-skills",
+  "tool-calling",
+  "read-only",
+  "privacy"
+ ],
+ "textHash": "6d88bda3ba1331c4250b995c365d7052e9fedc5b"
+}

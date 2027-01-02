@@ -1,0 +1,102 @@
+{
+ "also": [
+  "ai",
+  "git"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Edit code and config files with tree-sitter highlighting, diagnostics, and one-command formatting",
+  "Launch the Claude Code CLI in the vault already connected to Obsidian with no setup",
+  "Give Claude model-callable vault tools (backlinks, search, link-preserving rename) with approval diffs",
+  "Review Claude's edits as side-by-side Keep/Reject diffs",
+  "Visualize git: branch status bar, branch graph, inline blame, diff against HEAD"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Search",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not just a code editor: its headline job is giving Claude Code tools to maintain the vault, with the editor for reviewing what it does.",
+ "extras": "Desktop only; free plugin; no telemetry; API keys stored in a private 0600 file in the plugin's data folder, never in synced settings.",
+ "intent": "improve",
+ "intentEvidence": "let Claude read and maintain the vault through model-callable tools (backlinks, search, frontmatter, link-preserving rename, trash delete)",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The author keeps their whole life in Obsidian and wanted help keeping it organized as it grows: filing new notes, fixing links, holding the system together.",
+ "primary": "code",
+ "problem": "Obsidian only opens Markdown, and an AI agent pointed at a vault sees plain .md files, so it can break links and make changes you cannot review without leaving Obsidian.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "d6d74995450b737d22013f802a2ae19c17748080",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "opens a terminal in your vault with the Claude Code CLI already connected, with no /ide and no setup",
+   "plugin": "Claude Code CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Changed files are marked in the explorer too, VS Code style (M for modified, U for new)",
+   "plugin": "VS Code",
+   "type": "inspired"
+  },
+  {
+   "evidence": "To run the same CLI on a Kimi or GLM subscription, open Settings → Code Workbench → Agent launcher",
+   "plugin": "Kimi",
+   "type": "integrates"
+  },
+  {
+   "evidence": "To run the same CLI on a Kimi or GLM subscription, open Settings → Code Workbench → Agent launcher",
+   "plugin": "GLM",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It works with other Claude Code compatible models too, like Kimi K2 or DeepSeek.",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code CLI",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Kimi or GLM backend API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "language server",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Claude subscription",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Code editor for code and config files inside Obsidian, wired to the Claude Code CLI: vault-maintenance tools for Claude, Keep/Reject diffs, and git review.",
+ "tags": [
+  "claude-code",
+  "claude",
+  "mcp",
+  "llm",
+  "diff",
+  "syntax-highlighting"
+ ],
+ "textHash": "f8cd9e85a402483b7e6aeec3578bc5e5105a68eb"
+}

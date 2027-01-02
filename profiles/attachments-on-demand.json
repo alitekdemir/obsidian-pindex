@@ -1,0 +1,54 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Download 0-byte placeholder attachments on demand when displayed",
+  "Upload new, moved, renamed or edited attachments to remote storage",
+  "Refresh placeholders from a remote folder scan",
+  "Dehydrate cached files back to 0-byte placeholders to reclaim space",
+  "Delete attachments locally and remotely"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Monkey-patches Obsidian's internal app.vault.getResourcePath via monkey-around, so major Obsidian updates may break it; rule folders must be excluded from sync tools; remote delete needs Allow uploads and S3 credentials with s3:DeleteObject.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "attachments",
+ "problem": "Syncing full binary attachments across devices fills local storage and sync bandwidth.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "fbed63198fd7d00ba34441504f90b60097e6d770",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Remote storage (WebDAV, S3, or OpenList)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Keeps attachments in remote storage (WebDAV, S3, OpenList) as 0-byte placeholders that download on demand and can be dehydrated to reclaim space.",
+ "tags": [
+  "webdav",
+  "s3",
+  "cloudflare"
+ ],
+ "textHash": "2edafddb901416b7c24611e29835b30386983d49"
+}

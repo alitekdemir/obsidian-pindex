@@ -1,0 +1,86 @@
+{
+ "also": [
+  "charts"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render interactive canvas charts from health-viz code blocks in any note",
+  "Read health data from JSON, CSV, Markdown frontmatter, and Obsidian Bases files in a vault folder",
+  "Filter visualizations by date, datetime, dynamic variables, or note frontmatter dates",
+  "Insert health-viz blocks via a command-palette wizard with category, options, and size",
+  "Generate and regenerate a Health Dashboard.md reference note from ribbon or commands"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Open source; development supported via GitHub Sponsors or Ko-fi. Ships deterministic mock health data in examples/Health/ as a fallback when the configured data folder is empty or missing.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian cannot chart Apple Health export data inside notes, leaving health files as raw JSON, CSV, or Markdown with no visuals.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "2da6781498486da1ab8899f313d750ea2c722ef8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Download Health.md on the App Store, or Health.md for Android on Google Play, to easily export",
+   "plugin": "Health.md",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Apple daily v8 exports add four WHOOP-specific views: whoop-recovery-strain, whoop-sleep-need",
+   "plugin": "WHOOP",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Add a health-viz block to your daily-note template (Templates or Templater plugin)",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "so they do not depend on Templater or Dataview",
+   "plugin": "Dataview",
+   "type": "alternative"
+  },
+  {
+   "evidence": "These visualizations map to shared HealthKit / Health Connect export fields",
+   "plugin": "Apple HealthKit",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Android Health Connect does not expose equivalent HealthKit State of Mind records or HealthKit-style medication catalog",
+   "plugin": "Android Health Connect",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Health.md",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Apple Health data visualizations rendered from JSON, CSV, or Markdown files as interactive canvas charts inside notes.",
+ "tags": [
+  "fitness",
+  "mood-tracking",
+  "nutrition",
+  "ios",
+  "android"
+ ],
+ "textHash": "a53eb4ef317f1b7d5e8815e95baf546691cdb834"
+}

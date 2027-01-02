@@ -1,0 +1,61 @@
+{
+ "also": [
+  "interface",
+  "workspaces"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Dock desktop windows into tabs and sidebars",
+  "Release docked windows back to the desktop by dragging",
+  "Search, launch and pin installed or running apps",
+  "Save and restore named workspaces with reconnected apps",
+  "Provide vertical tabs and a focus mode"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Workspaces"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Docker container manager; it docks Windows desktop application windows into Obsidian panes.",
+ "extras": "Windows desktop only. The first launch compiles a native C# helper (Win32Helper) locally with the .NET Framework compiler, so the plugin folder must be writable. Workspace snapshots are stored in local storage per vault and are independent of the core Workspaces plugin. README is available in English, Simplified Chinese, Japanese and German. MIT license.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Notes and external desktop apps live in separate windows, so users switch back and forth instead of keeping a document, terminal or browser beside their notes.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "26b05102d676c18b07896c8502768ad8d40e3451",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Already using BRAT? Add Hurvin/obsidian-window-docker as the beta plugin repository.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Windows desktop",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Windows-only plugin that docks external desktop app windows into Obsidian tabs and sidebars, with saved workspaces, vertical tabs and focus mode.",
+ "tags": [
+  "windows",
+  "tabs",
+  "focus-mode",
+  "drag-and-drop"
+ ],
+ "textHash": "e2bcc5b6742c8696cd8b6c61ff5c2f61a21bc2e7"
+}

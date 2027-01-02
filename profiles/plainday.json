@@ -1,0 +1,128 @@
+{
+ "also": [
+  "project-management",
+  "calendar"
+ ],
+ "audience": [
+  "freelancers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Track tasks as Markdown checklists across daily, weekly, monthly and yearly notes",
+  "Organize tasks into projects and areas with optional task notes",
+  "Time tasks and events with timestamps and mark entries non-billable",
+  "Write time reports, timesheets and draft invoices from time entries",
+  "Sync calendar events into daily notes as event checkboxes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Full manual is hosted at plainday.net; the repository also works as a demo vault. Calendar links are kept in device secret storage, only one device can sync calendars, and Outlook sync is not fully tested.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Daily notes can hold tasks, but there is no built-in way to plan tasks across days, track time spent on them, or turn that time into timesheets and invoices.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "133e8823fed15ecc8a5cdeb2e8071edacd7bd52d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Projects and areas organize tasks, as in Things and the PARA method.",
+   "plugin": "Things",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Templater runs the Templater code in your own templates for task notes, logs, projects",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Natural Language Dates (Revived) reads dates in languages other than English, and suggests dates as you type",
+   "plugin": "Natural Language Dates (Revived)",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Notebook Navigator gives the periodic notes a calendar, new project and area folders their look",
+   "plugin": "Notebook Navigator",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Task Status adds a picker for a task's checkbox",
+   "plugin": "Task Status",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Better Markdown Tables keeps the header rows and first columns of the tables in reports",
+   "plugin": "Better Markdown Tables",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Natural Language Dates (Revived)",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Notebook Navigator",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Task Status",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Better Markdown Tables",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google Calendar",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "iCloud",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Outlook",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Markdown planner for periodic notes that tracks tasks, projects, events and time, and turns timestamps into timesheets and invoices.",
+ "tags": [
+  "daily-notes",
+  "periodic-notes",
+  "time-tracking",
+  "para",
+  "ics",
+  "google-calendar",
+  "icloud",
+  "outlook"
+ ],
+ "textHash": "0768e9d1cd66aea59a919e95ae761509059e1e29"
+}

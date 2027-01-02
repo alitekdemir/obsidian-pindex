@@ -1,0 +1,64 @@
+{
+ "also": [
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Upload pasted images, PDFs, and MP3s to GitHub",
+  "Replace local attachments with hosted links",
+  "Encrypt and store GitHub tokens",
+  "Delete attachments from GitHub and notes",
+  "Find orphaned attachments on GitHub"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Git version-control plugin; it only uploads attachments to a GitHub repo.",
+ "extras": "Not published to the Obsidian Community plugin directory; manual installation required. PDF and MP3 uploads are limited to 100 MB each.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "The author built it after third-party image hosts made uploads public and could shut down, wanting attachments stored in a GitHub repo they control.",
+ "primary": "integrations",
+ "problem": "Third-party image hosts can expose uploads publicly or shut down, leaving users without control over their attachments.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "62ce6a4040ba4518fe064c05bdc6dc3098710f92",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "uploads your pasted images, PDFs, and MP3s to your own GitHub repository",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GitHub",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub Personal Access Token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Auto-uploads pasted images, PDFs, and MP3s to a GitHub repo and replaces them with hosted links.",
+ "tags": [
+  "github",
+  "encryption"
+ ],
+ "textHash": "e8579024b09773d38ed2401efbcdefba3fb9d9fb"
+}

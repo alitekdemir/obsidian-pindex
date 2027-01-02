@@ -1,0 +1,84 @@
+{
+ "also": [
+  "canvas"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render video links as cover cards in Markdown notes and Canvas boards",
+  "Play videos inline via platform embeds or direct mp4 streams",
+  "Parse video links with yt-dlp from the card corner with local caching",
+  "Auto-generate covers from pasted links and insert blank cards",
+  "Import VPS exports to bulk-generate cards with remarks and notes attached"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (macOS/Windows/Linux); parsing needs a local yt-dlp binary, and the sibling video-crawl's bundled PyInstaller yt-dlp can take 30–50s on first start.",
+ "intent": "improve",
+ "intentEvidence": "Canvas right-click context menu to insert a card.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "video",
+ "problem": "Obsidian leaves video links as plain text with no cover, preview, or inline playback inside notes and Canvas boards.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "e311f629ce816a222672d23f041f37a87d8384b0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the plugin can detect the bundled yt-dlp of the sibling video-crawl plugin",
+   "plugin": "video-crawl",
+   "type": "integrates"
+  },
+  {
+   "evidence": "import vps-obsidian-cards.json exported by the VPS app (or its links.json / crawl.json)",
+   "plugin": "VPS app",
+   "type": "integrates"
+  },
+  {
+   "evidence": "only spawns the local yt-dlp binary to parse video URLs you explicitly submit",
+   "plugin": "yt-dlp",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "yt-dlp",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "video-crawl",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "VPS",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Video card renderer that turns video links into cover cards in Markdown and Canvas, plays them inline, and parses links with yt-dlp from the card corner.",
+ "tags": [
+  "yt-dlp",
+  "bilibili",
+  "youtube",
+  "tiktok",
+  "instagram",
+  "twitter",
+  "xiaohongshu",
+  "vimeo"
+ ],
+ "textHash": "c2ba2ae820b7c06621c31a3aeba22fb030d56722"
+}

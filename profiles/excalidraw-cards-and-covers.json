@@ -1,0 +1,68 @@
+{
+ "also": [
+  "editing",
+  "flashcards"
+ ],
+ "audience": [
+  "students"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Resize card frames without scaling headings or handwriting",
+  "Hide answers under tappable covers",
+  "Order new items into layers (cards, images, handwriting, covers)",
+  "Pin shapes and insert them from a bar or the library",
+  "Lock, group, pin, send to back or delete a selection"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a spaced-repetition flashcard system; it resizes and layers Excalidraw card shapes and adds covers over answers.",
+ "extras": "Split out of Excalidraw Handwriting Kit, which must be turned off; on first start it takes over that plugin's settings. Uses non-public Excalidraw APIs, so future Excalidraw versions may break it. Tested only on Linux and in mobile emulation, not on real iOS or Android devices with a pencil. No network requests; spec document is in Japanese.",
+ "intent": "improve",
+ "intentEvidence": "This plugin fixes those points and adds covers to hide answers for self-testing.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Library cards are handy for notes, but Excalidraw scales the heading and handwriting with the frame and puts new cards on top of the handwriting; the author fixed those points, added answer covers, and split the plugin out of Excalidraw Handwriting Kit so users can install only the parts they want.",
+ "primary": "drawing",
+ "problem": "Excalidraw's library cards scale headings and handwriting with the frame and place new cards on top of existing handwriting, and there is no way to hide answers for self-testing.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "e70c18e8c7bcb0fce3a6384b3c054f96462f6022",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It needs the Excalidraw plugin.",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It was part of one larger plugin, Excalidraw Handwriting Kit. It is separate now",
+   "plugin": "Excalidraw Handwriting Kit",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Excalidraw",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Adds resizable study cards, answer covers, layer ordering, an insert bar and selection buttons to Excalidraw drawings.",
+ "tags": [
+  "excalidraw",
+  "handwriting",
+  "stylus",
+  "touch",
+  "active-recall",
+  "toolbar"
+ ],
+ "textHash": "60f28f553f0f5c4b613c55e280643c54326587d4"
+}

@@ -1,0 +1,56 @@
+{
+ "also": [
+  "import",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import files from local paths into the vault",
+  "Export folders, tags, or notes to local paths",
+  "Schedule each rule by minute interval",
+  "Run manual and dry-run commands",
+  "Write metadata-only audit logs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; no mobile support. No network surface, telemetry, cloud APIs, daemon, or make-up runs for missed ticks. Documentation is split across linked pages.",
+ "intent": "alternative",
+ "intentEvidence": "Most \"ferry the files\" tooling either (a) lives outside Obsidian",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted a local-first file ferry with no network surface, no daemon, and per-device rule opt-in.",
+ "primary": "files",
+ "problem": "Moving files between the vault and local folders usually needs an external scheduler or a cloud API, and synced rules can run unexpectedly on other devices.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "9a1c03785f185595fa786ea7ea06fbd743c8576d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "lives outside Obsidian and has to be told about your vault separately (Hazel, launchd, cron)",
+   "plugin": "Hazel",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Scheduled local file ferry that imports files into the vault and exports folders, tags, or notes to filesystem paths.",
+ "tags": [
+  "local-first",
+  "scheduling",
+  "voice-memos",
+  "inbox",
+  "privacy"
+ ],
+ "textHash": "d2b5c658ec4ce8c4f712ac9d5120b4324075285d"
+}

@@ -1,0 +1,70 @@
+{
+ "also": [
+  "integrations",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Deduplicate attachments by SHA-256",
+  "Clean orphan files",
+  "Check broken links",
+  "Migrate attachments between vault and server",
+  "Rename server files and update note references"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Plugin 1.2.9+ requires File Master Server 1.2.8 or later (and vice versa); mobile use requires a server URL reachable from the phone rather than localhost.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "attachments",
+ "problem": "Growing vaults accumulate duplicate and orphan attachments, broken links accumulate during renames, and publishing local images requires manual re-uploading and link rewriting.",
+ "profiledAt": "2026-12-02",
+ "provider": "Nvidia",
+ "readmeHash": "5083fbbc070cf8476bf9f5156bceeb90ad4bfe3c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Deploy the backend using the file-master-server guide.",
+   "plugin": "file-master-server",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "file-master-server",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "file-master-server API token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Attachment manager that deduplicates, cleans orphans, checks broken links, and migrates files between local vaults and a self-hosted server.",
+ "tags": [
+  "self-hosted",
+  "webp",
+  "watermark",
+  "clipboard",
+  "migration",
+  "excalidraw",
+  "broken-links"
+ ],
+ "textHash": "e012d593ef57e0ff0294d12b170a535a1b28e472"
+}

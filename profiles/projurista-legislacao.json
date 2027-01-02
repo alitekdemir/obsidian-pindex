@@ -1,0 +1,82 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "legal-professionals"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Look up statutory provisions (article, paragraph, inciso, alínea, item) and insert ready-to-paste citations",
+  "Search embedded law text by keywords to locate relevant articles",
+  "Verify statutory citations in a note by code, without a language model",
+  "Expose four MCP tools to Claude Desktop and Claude Code through a local token-protected server",
+  "Install chosen diplomas as vault notes with literal text and verification hash"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Awaiting inclusion in the official community plugin directory; install via BRAT or manually. main.js is about 11 MB because the legislation base is embedded in readable text, parsed only on first use. Desktop only; interface in Brazilian Portuguese; base is a snapshot (version 2026.12.31) with source dates per diploma.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Because the text of an article should not be written from memory but copied from a verified base, as the README states: the idea is one, the wording of an article is copied from a checked base.",
+ "primary": "research",
+ "problem": "Obsidian offers no verified statutory text base, so legal notes quote articles from memory and risk misquotes, revoked wording, or nonexistent provisions.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "68e660fc093b9addf60a8473884e90fd6d4e7199",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "É o irmão do Projurista MCP, que faz o mesmo com súmulas e precedentes qualificados.",
+   "plugin": "Projurista MCP",
+   "type": "inspired"
+  },
+  {
+   "evidence": "\"Conectar ao Claude Desktop\" grava a conexão no arquivo de configuração (com cópia de segurança)",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "\"Copiar comando do Claude Code\" e cole no terminal",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Desktop",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Plugin embedding Brazilian legislation as literal text for deterministic lookup, citation, and verification of legal provisions, plus a local MCP server for Claude.",
+ "tags": [
+  "citations",
+  "mcp",
+  "claude",
+  "claude-code",
+  "local-server",
+  "offline"
+ ],
+ "textHash": "3c0703b5994f0fcb73fcbc4e647e9e9eeb0bd8b8"
+}

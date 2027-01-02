@@ -1,0 +1,65 @@
+{
+ "also": [
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse a note's commit timeline grouped by day",
+  "Compare any two versions with several diff views",
+  "Restore a paragraph, block or whole version with undo",
+  "Search old content to find when text appeared or was removed",
+  "Resolve Git merge conflicts in a note"
+ ],
+ "coreOverlap": {
+  "features": [
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Git commit or sync tool; it only reads existing repository history and never commits for you.",
+ "extras": "Desktop only and needs a vault inside a Git repository; no network, account or telemetry. Lab tools are off by default, and the full feature list is in Chinese in docs/FEATURES_zh.md. MIT license.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "git",
+ "problem": "Obsidian offers no way to browse a note's Git history, find which commit removed a piece of text, or bring back just one paragraph from an older version.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "2280e0f717455ec03fc85cb7ba75b353a5f4010e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "New to Git? Obsidian Git can commit your vault on a schedule.",
+   "plugin": "Obsidian Git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Obsidian Git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Sidebar timeline of a note's Git history with version comparison, paragraph-level restore, undo and a merge-conflict resolver.",
+ "tags": [
+  "version-history",
+  "diff",
+  "conflict-resolution",
+  "undo"
+ ],
+ "textHash": "a8d707a6def356ba66af4f0263fae8a170978ea3"
+}

@@ -1,0 +1,67 @@
+{
+ "also": [
+  "editing",
+  "canvas"
+ ],
+ "audience": [
+  "pen-tablet-users"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Erase handwriting by scribbling over it",
+  "Remove stray dots left by a resting pen",
+  "Turn each erasing behavior on or off in settings",
+  "Undo each erase step with one undo"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Uses parts of Excalidraw that are not a public plugin API, so a future Excalidraw version may break it; not yet tested on real iPad, iPhone or Android devices. Takes over settings from Excalidraw Handwriting Kit on first start, and the design spec is in Japanese at docs/SPEC.md. Makes no network requests.",
+ "intent": "improve",
+ "intentEvidence": "Rub over handwriting in Excalidraw to erase it. No need to switch tools.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted the paper-notebook habit of scribbling over a mistake, because going to the eraser and back breaks the writing flow.",
+ "primary": "drawing",
+ "problem": "Reaching for the eraser tool and switching back interrupts the flow of handwriting in Excalidraw.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "3bfcb0f00e6c850f3020841fc232b63f91ce9037",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It needs the Excalidraw plugin.",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Excalidraw Handwriting Kit",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Excalidraw",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Gesture-based eraser for Excalidraw that removes handwriting you scribble over and clears stray pen dots, without switching tools.",
+ "tags": [
+  "excalidraw",
+  "handwriting",
+  "stylus",
+  "touch",
+  "android",
+  "ios"
+ ],
+ "textHash": "e0e4f2f83063c5a5a9ebc2851e1775d4c61ce50d"
+}

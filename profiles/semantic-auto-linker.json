@@ -1,0 +1,68 @@
+{
+ "also": [
+  "ai",
+  "search"
+ ],
+ "audience": [
+  "researchers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Suggest inline and footer wiki-links for review",
+  "Preview graph impact before applying links",
+  "Explore notes and concepts in 2D/3D semantic space",
+  "Run local semantic search with reranking",
+  "Scan the whole vault in the background with persistent review state"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Despite the name, it does not link automatically; suggestions are reviewed and accepted before any links are written.",
+ "extras": "Desktop-only. Built-in embedding and reranker models download from Hugging Face on first use, then work offline; no telemetry or cloud service. Users upgrading from the older Local fallback must rebuild semantic embeddings.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Obsidian's graph view only shows links already made, and finding related notes in large vaults means manual searching.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "809e914b86cb4478a09aab6d5a113da1c132bbe9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Select the Ollama provider and model.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Local semantic linking tool that suggests wiki-links for review, previews graph impact, and explores related notes in 2D/3D semantic space.",
+ "tags": [
+  "auto-linking",
+  "wikilinks",
+  "semantic-search",
+  "embeddings",
+  "local-first",
+  "offline",
+  "ollama",
+  "3d"
+ ],
+ "textHash": "09f2b2b88bca316d6e9a754e4be7e1b57dc23d0c"
+}

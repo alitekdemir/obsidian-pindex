@@ -1,0 +1,73 @@
+{
+ "also": [
+  "charts",
+  "dates"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Prompt questions one at a time with 1–10 ratings",
+  "Save each score as a number property in the day's daily note",
+  "Create the daily note from a template when it is missing",
+  "Chart averages and streaks over week, month, quarter or year",
+  "Customize question wording, property names and order"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a quiz or flashcard tool; it prompts a fixed list of self-rating questions and stores the scores as note properties.",
+ "extras": "Ships with Marshall Goldsmith's six questions and auto-detects LifeHQ's seven-question template; scores stay in the vault with no internet connection; MIT licensed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "Obsidian has no built-in way to prompt a fixed set of daily self-assessment questions and track the effort scores over time.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "d8cd6b5d0205e310c306c763c69ef57cfba2b773",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "finds the daily note the same way the Daily notes and Periodic Notes plugins do",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If Templater is set to run on new files, it fills in its own parts too",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Daily Questions recognises LifeHQ's daily note template the first time it runs",
+   "plugin": "LifeHQ",
+   "type": "integrates"
+  },
+  {
+   "evidence": "use them in Bases, Dataview or anything else that reads properties",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Guided daily self-rating workflow that asks \"Did I do my best to…?\" questions, saves 1–10 scores as daily note properties, and charts them over time.",
+ "tags": [
+  "daily-notes",
+  "habit-tracking",
+  "journaling",
+  "streaks",
+  "dataview"
+ ],
+ "textHash": "84a20954e77bdc2713d6a6a89debb66d2cc39e66"
+}

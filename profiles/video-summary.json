@@ -1,0 +1,132 @@
+{
+ "also": [
+  "ai",
+  "integrations"
+ ],
+ "audience": [
+  "students",
+  "researchers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Summarize videos into notes",
+  "Generate timestamped transcripts",
+  "Create study flashcards and review schedules",
+  "Search across video transcripts",
+  "Capture video links from a browser extension"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Obsidian 1.11.4+); backend and browser extension are optional; model provider usage is billed; no telemetry; MIT licence.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "video",
+ "problem": "Obsidian has no built-in way to turn a video into a searchable note with a summary and timestamped transcript.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "55bda3f2f17274c7f832f9335ef567b07d6e7b71",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Press ⌘⇧S on a YouTube or Bilibili page and the note lands in your vault.",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Bilibili's AI subtitles need you signed in to bilibili.com in that browser.",
+   "plugin": "Bilibili",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Signed in to Claude Code, Codex or Gemini (Antigravity) on this computer? The plugin writes notes with it",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Codex sends it to OpenAI under your own ChatGPT account",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "agy on this computer sends it to Google Gemini under your own Antigravity account",
+   "plugin": "Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "API keys and local models in Ollama or LM Studio work too.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "API keys and local models in Ollama or LM Studio work too.",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a SiliconFlow key (China site). Its SenseVoiceSmall model is free",
+   "plugin": "SiliconFlow",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Summary model provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Docker Desktop or OrbStack",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "SiliconFlow speech-to-text key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Chromium browser extension",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Bilibili login",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code, Codex, or Antigravity",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Video-to-note plugin that turns links, local recordings and transcripts into notes with a summary, timestamped transcript and key points.",
+ "tags": [
+  "youtube",
+  "bilibili",
+  "transcription",
+  "summarization",
+  "spaced-repetition",
+  "local-llm",
+  "browser-extension"
+ ],
+ "textHash": "942a12e3b1cc727aef09a127bff9c4a588f1a3ac"
+}

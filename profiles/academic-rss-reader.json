@@ -1,0 +1,69 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Collect and update RSS feeds",
+  "Screen papers in five baskets",
+  "Rank screening queue by relevance",
+  "Translate paper titles",
+  "Analyze interest rates by feed"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; requires Obsidian 1.13.0+ and bundled Node.js 22.16+ with node:sqlite. Google title translation uses an unofficial web API and is not for formal citation; LLM use may incur API charges. Further documentation is linked externally.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "The author built it to reduce repetitive triage when deciding which new papers deserve a closer read.",
+ "primary": "research",
+ "problem": "Academic papers from many RSS feeds arrive scattered and exceed what can be inspected immediately, with no queue reflecting personal reading decisions.",
+ "profiledAt": "2026-12-13",
+ "provider": "Google",
+ "readmeHash": "c46049f2c629156e90dac754116aa33b2e1a5af7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Choose Google web translation (default) or an OpenAI-compatible LLM under Title translation.",
+   "plugin": "Google web translation",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Optionally review only pending papers with a user-configured OpenAI-compatible LLM.",
+   "plugin": "OpenAI-compatible LLM",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible LLM API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Desktop RSS reader that collects academic feeds into a local queue, sorts papers by reading decisions, and translates titles.",
+ "tags": [
+  "rss",
+  "doi",
+  "opml",
+  "sqlite",
+  "local-first",
+  "translation",
+  "google-translate",
+  "openai-compatible"
+ ],
+ "textHash": "cfcefbe6340f06100cbe6862c56cff0228f0d9d9"
+}

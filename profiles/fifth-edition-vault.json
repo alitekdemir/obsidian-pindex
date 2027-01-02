@@ -1,0 +1,73 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "ttrpg-game-masters",
+  "ttrpg-players"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Install SRD 5.2.1 rules notes into chosen folders",
+  "Browse rules as Bases catalogs",
+  "Build and level up characters from the rules notes",
+  "Import characters from D&D Beyond",
+  "Roll characters into Atlas VTT scenes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Obsidian 1.11.4 or later). The bundled notes are generated and corrected against the SRD PDF, not a word-for-word copy. The plugin checks raw.githubusercontent.com hourly for new releases unless switched off, and contacts D&D Beyond's character service only when a character is imported by link.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Fifth edition rules content is not in Obsidian as browsable, linked notes, and characters built from it cannot be rolled into a virtual tabletop.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "924021ba261cbd0bf4b06ebee19060194dacfc6f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Rolls go through the Atlas VTT plugin when it is installed.",
+   "plugin": "Atlas VTT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A character you play on D&D Beyond can become a character here, from its link or from a file you save.",
+   "plugin": "D&D Beyond",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Atlas VTT",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "D&D Beyond",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Installs SRD 5.2.1 rules as linked notes and Bases catalogs, builds characters from them, and rolls those characters into Atlas VTT scenes.",
+ "tags": [
+  "dnd-5e",
+  "statblocks",
+  "character-sheet",
+  "dice-roller"
+ ],
+ "textHash": "8d6e0509c7f737633af33c4178eef0da63bf1499"
+}

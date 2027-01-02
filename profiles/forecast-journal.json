@@ -1,0 +1,97 @@
+{
+ "also": [
+  "data",
+  "integrations"
+ ],
+ "audience": [
+  "forecasters",
+  "prediction-market users"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Record probability forecasts with market price snapshots",
+  "Auto-resolve forecasts from Kalshi, Polymarket and Manifold",
+  "Track Brier scores, calibration and skill against the market",
+  "Show live market price cards and forecast charts",
+  "Import Fatebook and PredictionBook exports"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Read-only and no accounts or API keys; only public market prices are read. No telemetry; requests carry only market tickers or slugs. Practice answers are stored in data.json, not as notes. The Bases view needs Obsidian 1.10.3 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "thinking",
+ "problem": "Obsidian has no built-in way to log probability forecasts, compare them with market prices, and measure calibration over time.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "a9bccf62b8ae436aea5f894cffcd8dbb9cd5c940",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "benchmark each one against the live Kalshi, Polymarket or Manifold price",
+   "plugin": "Kalshi",
+   "type": "integrates"
+  },
+  {
+   "evidence": "benchmark each one against the live Kalshi, Polymarket or Manifold price",
+   "plugin": "Polymarket",
+   "type": "integrates"
+  },
+  {
+   "evidence": "benchmark each one against the live Kalshi, Polymarket or Manifold price",
+   "plugin": "Manifold",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Import forecasts from Fatebook or PredictionBook turns each question in an export file into a forecast note",
+   "plugin": "Fatebook",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Import forecasts from Fatebook or PredictionBook turns each question in an export file into a forecast note",
+   "plugin": "PredictionBook",
+   "type": "integrates"
+  },
+  {
+   "evidence": "As on Metaculus, it only covers your first forecast",
+   "plugin": "Metaculus",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Plain frontmatter, so Bases/Dataview can query it too",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Obsidian 1.8.7 or later",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Journal for recording probability forecasts, benchmarking them against live prediction-market prices, auto-resolving, and tracking calibration.",
+ "tags": [
+  "statistics",
+  "dashboard",
+  "live-preview",
+  "reminders",
+  "daily-notes",
+  "yaml"
+ ],
+ "textHash": "2405905049096ce9dc4c03df15324afdf1765f5b"
+}

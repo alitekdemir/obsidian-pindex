@@ -1,0 +1,183 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create a free disposable Mail.tm mailbox in one click with no account",
+  "Connect your own IMAP server (Gmail, Outlook, self-hosted) with OAuth sign-in",
+  "Turn incoming emails into notes with sender, recipients, body and attachments",
+  "Import saved .eml files from any email client as the same notes",
+  "Rebuild notes from their original emails after a template change"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Warning: in Mail.tm mode mail is routed through third-party mail.tm and kept up to 7 days; do not send sensitive information. Documentation lives in a demo vault (online, Open demo vault command, or a zip from Releases), not in the README itself.",
+ "intent": "alternative",
+ "intentEvidence": "Alternative integration: IMAP and ready-made mailbox; not Gmail-only",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no way to capture incoming email as notes, so mail stays in external inboxes and must be copied by hand or routed through hosted services.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "8287ce34859a92611a82be3b5d564f6a0b22d311",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same IMAP goal; ready-made mailbox option; note path/body templates",
+   "plugin": "E-mail Importer (IMAP)",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same IMAP goal; adds HTML bodies, attachments, a ready-made mailbox option and note templates",
+   "plugin": "Email Importer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same IMAP goal; ready-made mailbox option; note path/body templates; one folder",
+   "plugin": "Email Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative integration: IMAP and ready-made mailbox; not Gmail-only",
+   "plugin": "Gmail Mailbox",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Broader than its invoice-only scope: any message becomes a note; no invoice parsing",
+   "plugin": "gogoga Invoice Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Narrower focus: email-to-note; IMAP option",
+   "plugin": "Hints Flow",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Narrower focus: import only, no sending or mail view; ready-made mailbox option; note path/body templates",
+   "plugin": "Mail as Notes",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same forwarded-mail goal; own IMAP account option and note body templates",
+   "plugin": "mail-to-note",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative workflow: forwarded messages become individual notes",
+   "plugin": "MailDump",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same IMAP goal; ready-made mailbox option; note path/body templates; no sending; no .eml copy",
+   "plugin": "Mailstone",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Narrower focus: email-to-note; IMAP option",
+   "plugin": "Messager",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same email-to-note goal; ready-made mailbox or IMAP instead of self-hosted SMTP",
+   "plugin": "Obsidian Email Plugin",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Narrower focus: email-to-note; no Teams/calendar integration",
+   "plugin": "Outlook Teams and Calendar",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Narrower focus: every new message becomes a note automatically; no mail client; ready-made mailbox option",
+   "plugin": "Oxill Mail",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative input: fetches mail from a mailbox instead of importing saved files",
+   "plugin": "Postbox",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Narrower focus: email-to-note only; IMAP and ready-made mailbox; no calendar",
+   "plugin": "Power Desk",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative input: fetches new mail from a mailbox instead of importing an archive",
+   "plugin": "PST Import",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same forwarded-mail goal; ready-made mailbox or own IMAP account",
+   "plugin": "Send Email into Vault",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same forwarded-mail goal; IMAP option and scheduled imports",
+   "plugin": "Sync Emails",
+   "type": "alternative"
+  },
+  {
+   "evidence": "The built-in Mail.tm provider creates a disposable address from the settings, with no signup",
+   "plugin": "Mail.tm",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect Gmail, Outlook or a self-hosted server and keep your mail on infrastructure you already trust",
+   "plugin": "Gmail",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect Gmail, Outlook or a self-hosted server and keep your mail on infrastructure you already trust",
+   "plugin": "Outlook",
+   "type": "integrates"
+  },
+  {
+   "evidence": "install the latest beta with BRAT, by clicking Install via BRAT",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "IMAP server (Gmail, Outlook, or self-hosted)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Google or Microsoft account for OAuth sign-in",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google OAuth client ID",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Email-to-note plugin that turns incoming mail into notes via a one-click disposable mailbox or your own IMAP server, attachments included.",
+ "tags": [
+  "email",
+  "oauth",
+  "outlook",
+  "self-hosted"
+ ],
+ "textHash": "2c1e4436295760d5201b35bfabee52687ee8049b"
+}

@@ -1,0 +1,53 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Close all tabs before the app quits",
+  "Show an empty new tab at launch",
+  "Block the editor area during startup rendering",
+  "Close all document tabs via a command",
+  "Leave sidebars and plugin panels untouched"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Workspaces"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a start-page or new-tab note plugin; it creates no file and only leaves the editor blank.",
+ "extras": "MIT licensed, single-file main.js with no build step. Requires Obsidian 1.4.0 or newer; desktop and mobile. Known limits: the file tree still shows note titles, and enabling the plugin closes the currently open tabs once. Android/tablet installs may need a file manager that shows hidden folders.",
+ "intent": "improve",
+ "intentEvidence": "It closes all document tabs right before the app quits, so the persisted workspace layout is empty",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "For users who care about privacy or only want to quietly browse old notes, so opening the app does not put last session's content on screen or create an \"Untitled\" file.",
+ "primary": "workspaces",
+ "problem": "Obsidian restores the saved workspace layout on launch, so the previously open note appears on screen and an untitled file can be created.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "a079534970d5c342c2e63c038a156ecbc0e32508",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "install the BRAT plugin and run BRAT: Add a beta plugin for testing",
+   "plugin": "Obsidian42 - BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Startup behavior plugin that leaves Obsidian's main area on an empty new tab at launch and adds a command to close all document tabs.",
+ "tags": [
+  "start-page",
+  "tabs",
+  "privacy"
+ ],
+ "textHash": "24cd31f27ff6b953fbd9fed990281880078e3260"
+}

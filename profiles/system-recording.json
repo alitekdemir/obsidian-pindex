@@ -1,0 +1,72 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Record Mac system audio with ScreenCaptureKit without extra audio drivers",
+  "Mix microphone audio into the same recording",
+  "Save recordings as M4A (AAC) or WAV in the vault",
+  "Insert a link to the recording into the note open when recording started",
+  "Offer an API for other plugins to start and stop recordings"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "macOS 13+ Apple Silicon only; first use requires Screen Recording and Microphone permissions. Settings, calendar setup, and plugin API docs are Japanese-only. Recordings stay in the vault and audio is never sent anywhere.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Capturing the other side of a Zoom, Meet, or Teams call normally requires an extra audio driver and fails when you wear headphones.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "dcf86968a83d8783cd72d029f6606771d134e9e8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "reading your events through the Google Calendar API (read-only scope calendar.readonly)",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "system-recorder macOS helper (auto-downloaded from GitHub releases, SHA-256 verified)",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Google",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Calendar OAuth client ID and secret",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "macOS plugin that records system audio from calls together with your microphone and saves the mix as M4A in the vault",
+ "tags": [
+  "macos",
+  "google-calendar",
+  "meeting-notes",
+  "ribbon",
+  "command-palette",
+  "oauth"
+ ],
+ "textHash": "b84c026c47614e6f0ade02260966dbc4a9677048"
+}

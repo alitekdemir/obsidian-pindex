@@ -1,0 +1,56 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [
+  "teams sharing a vault on a network drive"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Scan the vault on a schedule for added, edited, deleted and renamed notes and new folders",
+  "Tell Obsidian to re-index changed paths so file lists, search and Bases catch up",
+  "Limit checks to the whole vault, recently active folders, or chosen folders with subfolders",
+  "Skip excluded files and folders on a skip list",
+  "Show last check time in the status bar and check on demand"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a file sync or sharing tool; it only reads the drive and asks Obsidian to re-read changed paths.",
+ "extras": "Desktop only. Uses parts of Obsidian's desktop file adapter that are not in the public API, checked before use. Turn off Live refresh in Bases Toolbox or Stashpad while this plugin is on so the drive is not read twice. Read-only; if two people edit the same note at once, the last save wins.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "Because changes made from other computers on a network-drive vault never reach Obsidian's file watcher, leaving notes, edits and deletes invisible until restart.",
+ "primary": "syncing",
+ "problem": "Obsidian's file watcher often misses changes made from other computers when the vault lives on a network drive, so those notes stay invisible until Obsidian is restarted.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "67c4b48ab877c21b226b11871d4a8d6904b51805",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "and of time limits on each disk call, comes from Auto Refresh Explorer",
+   "plugin": "Auto Refresh Explorer",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Plugin that scans a vault on a network drive for outside changes and tells Obsidian, so the index updates without a restart.",
+ "tags": [
+  "nas",
+  "windows",
+  "folder-structure",
+  "file-explorer"
+ ],
+ "textHash": "6f98ed3ec401fc74668f7efcfcc29d1c1a6c74f7"
+}

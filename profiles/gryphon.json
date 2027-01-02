@@ -1,0 +1,82 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with Claude, GPT, or Gemini from a sidebar or main tab",
+  "Read, write, edit, and search vault files through tool use",
+  "Run shell commands with per-call approval modals and diff previews",
+  "Block dangerous file paths and commands with an editable rule set",
+  "Load Markdown skills as slash commands"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Formerly published as Hermes; migration steps and a data.json copy are documented. At least one provider credential or local CLI is required. Guardrails are strongest in API-key modes; CLI modes follow the tool's own rules and some features (text marking, provenance) are unavailable or conditional. Multi-window use on one vault has known provenance and chat-history race limitations.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted a dedicated guardrail layer on top of convenience permission modes, so a one-word approval in YOLO mode cannot wipe the vault.",
+ "primary": "ai",
+ "problem": "AI assistants that can edit vault files and run shell commands usually rely only on per-prompt approval, so one careless confirmation can damage notes, git history, or the system.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "0fb3e6e087e8dadb6cd7acdbee646d246111b6e7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "briefly published as Hermes at v1.0.0 and renamed to Gryphon",
+   "plugin": "Hermes",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Spawns a locally-installed claude binary as a subprocess and streams JSON",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Same pattern for OpenAI's codex CLI.",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Same pattern for Google's gemini CLI.",
+   "plugin": "Gemini CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Anthropic, OpenAI, or Google API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "claude, codex, or gemini CLI installed locally",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "AI chat panel that connects a vault to Claude, GPT, or Gemini APIs or local CLIs, reading and editing notes through a guarded tool-use loop.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "claude",
+  "openai",
+  "gemini",
+  "claude-code",
+  "codex",
+  "tool-calling"
+ ],
+ "textHash": "32a1aa46f19f77e231c83f26d9eb109462276939"
+}

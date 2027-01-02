@@ -1,0 +1,92 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Query notes with openCypher (MATCH, aggregates, variable-length paths)",
+  "Type notes and edges with frontmatter types and schema notes, with inheritance",
+  "Render query results as a live labeled graph or table",
+  "Explore the vault in a full-pane graph view with role filters",
+  "Serve the graph to agents via an optional MCP, vector-search and GraphRAG sidecar"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a replacement for Obsidian's core Graph view; it is a separate typed graph view, and the core view is left unchanged.",
+ "extras": "Roles are filters, not access control: whoever can open the files can read what they hide. Full docs, guides and a live demo live outside this README at typedgraph.org.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Obsidian links say that two notes are related, not how, so Typed Graph lets one line say how and lets you ask the vault questions in openCypher.",
+ "primary": "graph",
+ "problem": "Obsidian links say that two notes are related, not how.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "18481490fa347b875ea38514a3eaed87a4b7fedf",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "type:: [[Target]] {props} works like Graph Link Types, so your existing lines keep working",
+   "plugin": "Graph Link Types",
+   "type": "inspired"
+  },
+  {
+   "evidence": "a drop-in replacement for lat.md that also links code into the typed graph",
+   "plugin": "lat.md",
+   "type": "replaces"
+  },
+  {
+   "evidence": "A LadybugDB mirror for full Cypher, local vector search (Ollama), GraphRAG with citations, and an MCP server for agents.",
+   "plugin": "LadybugDB",
+   "type": "integrates"
+  },
+  {
+   "evidence": "local vector search (Ollama)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "so Asciidoctor renders the file exactly as before",
+   "plugin": "Asciidoctor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "BRAT, for beta builds: install Obsidian42 - BRAT, run Add a beta plugin, and enter Volland/typedgraph",
+   "plugin": "Obsidian42 - BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Obsidian42 - BRAT",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Property graph over notes: typed, signed edges with properties, openCypher queries, schema notes, and graph views.",
+ "tags": [
+  "knowledge-graph",
+  "query-language",
+  "mcp",
+  "rag",
+  "ollama"
+ ],
+ "textHash": "f31e38bffbbff1f39634fa036faa1954cdc0c287"
+}

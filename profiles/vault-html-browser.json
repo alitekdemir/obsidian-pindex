@@ -1,0 +1,90 @@
+{
+ "also": [
+  "annotation",
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render local .html/.htm files in tabs on desktop and mobile",
+  "Edit HTML text in place with save, draft discard, and concurrent-change checks",
+  "Annotate pages with highlights, strikethroughs, and persistent comments",
+  "Sync reading position across devices via per-device state files",
+  "Preview embedded images and drag PNGs into Markdown notes on desktop"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an internet web browser; it only opens local .html/.htm files inside the vault.",
+ "extras": "State files contain vault paths and reading activity; keep them private. JavaScript approvals live in local Obsidian storage outside the synced vault. Annotation sync requires version 1.8.0 or later on all devices.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "html",
+ "problem": "Obsidian has no way to open local .html/.htm files inside the vault as readable, editable documents with annotations and cross-device reading state.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "78209810478e3c829738905fd4808c2d6806c0fa",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "When Draw SVG Concept 1.8.0 or later is enabled, the illustration button in the selection toolbar",
+   "plugin": "Draw SVG Concept",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With Dnarts Theme Control 1.3.0 and Agent Client enabled on desktop, ? appears to the right of that button.",
+   "plugin": "Dnarts Theme Control",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It adds the selected text to the chat draft for review.",
+   "plugin": "Agent Client",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin imports existing data.json and Syncthing conflict copies without changing or deleting them.",
+   "plugin": "Syncthing",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Draw SVG Concept",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Dnarts Theme Control",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Agent Client",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Local HTML viewer that opens .html/.htm files with in-place text editing, highlights, strikethroughs, comments, reading position sync, and image previews.",
+ "tags": [
+  "annotations",
+  "highlights",
+  "comments",
+  "reading-progress",
+  "javascript",
+  "hebrew",
+  "russian",
+  "language-learning"
+ ],
+ "textHash": "4a49648fc942decd1da5447aeee02d58f128ff79"
+}

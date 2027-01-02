@@ -1,0 +1,53 @@
+{
+ "also": [
+  "vim"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "segment Simplified Chinese text",
+  "select Chinese words by double-click",
+  "move Vim cursor by Chinese word",
+  "delete text by Chinese word",
+  "manage Jieba WASM component"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Vim mode"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a document or file splitter; it only segments Chinese text for editor selection and Vim cursor movement.",
+ "extras": "The Jieba WASM component is cached in IndexedDB and is not synced by Obsidian Sync.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "editing",
+ "problem": "Obsidian's editor and Vim mode do not segment Simplified Chinese, so double-click cannot select Chinese words and Vim word motions do not stop at Chinese word boundaries.",
+ "profiledAt": "2026-12-04",
+ "provider": "Nvidia",
+ "readmeHash": "0d3e9eb61ace148225d17c90ab6bd3155df93dd3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "other plugins, such as Omnisearch, continue to use this plugin's word splitting.",
+   "plugin": "Omnisearch",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Simplified Chinese word splitting patch that enables double-click selection and word-wise cursor movement in the Obsidian editor and Vim mode.",
+ "tags": [
+  "cjk",
+  "text-selection",
+  "cursor"
+ ],
+ "textHash": "31c13303c2e87f4ca5dd4ec7f16d0aa0743831d0"
+}

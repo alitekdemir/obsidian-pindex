@@ -1,0 +1,72 @@
+{
+ "also": [
+  "integrations",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files and attachments with a GitHub repository",
+  "Commit each sync with a message listing changed files",
+  "Save conflicting GitHub versions as copies under _fit/",
+  "Run auto sync on an interval, on save and on open",
+  "Delete empty folders and empty notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a git client: it syncs through the GitHub REST API without a git binary.",
+ "extras": "Secret storage needs Obsidian 1.11.4 or newer; the token is kept in Obsidian's secret storage rather than data.json. Cleanup of attachments, canvas and code block handling, and .trash purging from File Cleaner Redux are not carried over. Further design notes are in docs/architecture.md and docs/sync-logic.md.",
+ "intent": "alternative",
+ "intentEvidence": "so a vault that used both takes one plugin instead",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To combine FIT's GitHub sync and File Cleaner Redux's cleanup into one plugin, so a vault that used both needs only one.",
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to keep a vault synced to a GitHub repository on phones, and empty folders and notes build up in the vault.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "d163ce9c2565ed2f1f1322dbcd3b758aeb06d914",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It is a fork of FIT by joshuakto, which does the sync",
+   "plugin": "FIT",
+   "type": "fork"
+  },
+  {
+   "evidence": "its cleanup is a port of File Cleaner Redux by husjon",
+   "plugin": "File Cleaner Redux",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "GitHub fine-grained personal access token",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Syncs a vault with a GitHub repository through the REST API on desktop and mobile, and removes empty folders and notes.",
+ "tags": [
+  "github",
+  "android",
+  "ios",
+  "conflict-resolution",
+  "secret-storage"
+ ],
+ "textHash": "32719f29e77d5aa72af16f54952d112b744ede4f"
+}

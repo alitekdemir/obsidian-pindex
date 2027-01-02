@@ -1,0 +1,91 @@
+{
+ "also": [
+  "ai",
+  "git"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Auto-commit, pull and push vault changes via Git",
+  "Scan outbound changes for API keys and secrets",
+  "Copy the master rule file to Claude Code, Cursor, Windsurf and Copilot",
+  "Edit system prompts and project rules in a Brain Manager",
+  "Create GitHub issues from inside Obsidian"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an AI agent that writes or edits notes; it syncs vault files through Git and copies AI rule files to coding tools.",
+ "extras": "Secret scanning is pattern-based and only inspects outbound changes; inbound pulls are not scanned. Public-remote protection works only for github.com and GitHub Enterprise is unsupported. The plugin needs Node fs and child_process access to create symlinks and run git/gh, and the README strongly recommends a private repository.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The README says it bridges the gap between local OS-level AI tools and the Obsidian knowledge base, and lets a new machine be set up in one click.",
+ "primary": "syncing",
+ "problem": "Keeping AI tool rule files, skills and vault content in sync across machines means running Git commands and copying files by hand.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "99eccaaaad0d1a926d403eeeee87b83b26b8c68a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cursor (AppData/Roaming/Cursor/User/.cursorrules / ~/.cursor/.cursorrules)",
+   "plugin": "Cursor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Create GitHub Issues directly from inside Obsidian without ever opening a browser.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Antigravity / Gemini CLI (~/.gemini/config/GEMINI.md)",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "GitHub CLI (gh)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Git-backed sync and configuration manager that pushes vault changes, scans for secrets, and distributes AI rule files to coding tools.",
+ "tags": [
+  "github",
+  "ai-agents",
+  "claude-code",
+  "cursor",
+  "agent-skills",
+  "conflict-resolution",
+  "symlinks"
+ ],
+ "textHash": "b472d0ab357216d857516b6df9cf8408d3a619fd"
+}

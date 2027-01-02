@@ -1,0 +1,87 @@
+{
+ "also": [
+  "pdf",
+  "integrations"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Extract EPUB and PDF metadata",
+  "Enrich metadata from online catalogs",
+  "Rename files using templates",
+  "Create reading notes with frontmatter",
+  "Validate proposed names in a modal"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "README also describes a companion Tauri desktop app and a BRAT beta installation fallback; the plugin states no telemetry and vault-only file access.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "EPUB and PDF files in a vault often have inconsistent filenames and missing or scattered metadata, making them hard to identify and organize.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "42a3f6dfc4f46746f77de4543af8dfa398b72a0b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Open Library | Recherche / fiche ISBN et titre+auteur",
+   "plugin": "Open Library",
+   "type": "integrates"
+  },
+  {
+   "evidence": "BNF (SRU) | Catalogue francophone par ISBN / texte",
+   "plugin": "BNF (SRU)",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Amazon.fr / Amazon.com | Complément de métadonnées par ISBN (pages produit HTML)",
+   "plugin": "Amazon.fr / Amazon.com",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Crossref | Résolution DOI et recherche bibliographique",
+   "plugin": "Crossref",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google Books | Recherche de volumes par ISBN (clé API optionnelle)",
+   "plugin": "Google Books",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Google Books API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Book renaming tool that extracts EPUB and PDF metadata, enriches it via online catalogs, renames files from templates, and creates reading notes.",
+ "tags": [
+  "epub",
+  "ebooks",
+  "isbn",
+  "doi",
+  "crossref",
+  "open-library",
+  "google-books",
+  "rename"
+ ],
+ "textHash": "e98718fa0cd355a2afd4bd3b135a32c5751f7034"
+}

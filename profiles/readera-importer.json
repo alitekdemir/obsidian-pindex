@@ -1,0 +1,63 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import ReadEra library backups (.bak/.zip) with a book selection checklist",
+  "Import single-book quote exports (.txt/.md) from ReadEra's Share quotes feature",
+  "Sync quotes idempotently without overwriting personal notes or frontmatter",
+  "Style highlights as plain Markdown, callouts, <mark>, or inline tags",
+  "Update quote comments and notes from ReadEra edits without duplicating quotes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": null,
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Built to work identically on Desktop and Mobile using only the Obsidian Vault API so plugins like Self-hosted LiveSync sync imported notes across all devices.",
+ "primary": "import",
+ "problem": "ReadEra reading highlights, quotes, and notes live outside Obsidian, and manual copying risks overwriting personal notes and duplicating quotes.",
+ "profiledAt": "2026-12-31",
+ "provider": "PrimeIntellect",
+ "readmeHash": "72a7238034afaa39c0caffb969643ff8df7697cf",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Import book quotes, highlights, and notes from ReadEra backups (.bak / .zip)",
+   "plugin": "ReadEra",
+   "type": "integrates"
+  },
+  {
+   "evidence": "so plugins like Self-hosted LiveSync (CouchDB) automatically sync imported notes across all your devices",
+   "plugin": "Self-hosted LiveSync",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "ReadEra",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Importer that brings ReadEra book quotes, highlights, and notes from backups and text exports into your vault.",
+ "tags": [
+  "quotes",
+  "highlights",
+  "ebooks",
+  "reading"
+ ],
+ "textHash": "c32332aa4046bd7f20a76a9038c4a16c98804323"
+}

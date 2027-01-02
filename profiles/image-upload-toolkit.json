@@ -1,0 +1,78 @@
+{
+ "also": [
+  "images",
+  "publishing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Upload local images (and optionally re-upload web images) to a configured storage service among 10 providers",
+  "Export Markdown with public image URLs copied to clipboard",
+  "Batch-upload multiple images with an optional progress modal",
+  "Compress and resize images locally before upload",
+  "Convert Mermaid diagrams to images during publish"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; mobile unsupported. Imgur requires a self-registered Client ID (the shared anonymous id was removed after rate-limit 403s). Credentials are stored locally in plugin data.json; no telemetry or analytics.",
+ "intent": "improve",
+ "intentEvidence": "obsidian-imgur-plugin - Reference implementation for Imgur upload functionality",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Inspired by the markdown editor MWeb Pro and existing Obsidian upload plugins, per the acknowledgements section.",
+ "primary": "integrations",
+ "problem": "Obsidian keeps note images as local files, so publishing to static sites requires manually re-hosting every image and rewriting links by hand.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "95b4927385441946a029c00517efdb91c8165b30",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin was inspired by the powerful markdown editor MWeb Pro",
+   "plugin": "MWeb Pro",
+   "type": "inspired"
+  },
+  {
+   "evidence": "obsidian-imgur-plugin - Reference implementation for Imgur upload functionality",
+   "plugin": "obsidian-imgur-plugin",
+   "type": "extends"
+  },
+  {
+   "evidence": "obsidian-image-auto-upload-plugin - Inspiration for additional features",
+   "plugin": "obsidian-image-auto-upload-plugin",
+   "type": "inspired"
+  },
+  {
+   "evidence": "create-obsidian-plugin - Tooling for plugin development",
+   "plugin": "create-obsidian-plugin",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "storage service credentials (Imgur Client ID, GitHub token, S3/R2/OSS access keys)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Image uploader that sends local note images to cloud storage and exports Markdown with public image URLs for static-site publishing.",
+ "tags": [
+  "image-hosting",
+  "s3",
+  "github",
+  "cloudflare",
+  "image-compression",
+  "mermaid",
+  "static-site",
+  "batch-processing"
+ ],
+ "textHash": "b667258ee7bd790577582c34b0ba8419b3ddcc2e"
+}

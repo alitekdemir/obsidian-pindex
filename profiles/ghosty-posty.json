@@ -1,0 +1,66 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish, draft or schedule the current note to Ghost",
+  "Upload local images and videos and rewrite their references",
+  "Convert wiki links, comments and embeds to Ghost-compatible HTML",
+  "Sync a post back from Ghost and warn about conflicts",
+  "Archive notes to a folder after publishing"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a ghostwriting or AI drafting tool; it only sends existing notes to a Ghost blog.",
+ "extras": "Installation is manual: copy main.js, manifest.json and styles.css into the plugin folder. Audio and other file types are not uploaded, and the Ghost site's own upload size limit applies.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Getting a note onto a Ghost blog means copying the text out, re-uploading every image and video by hand, and re-entering tags, excerpt and scheduling details.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "f734b4d5fdb4e77d48528f4383b6bfabfef52f9f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Publish your Obsidian notes directly to Ghost blogs",
+   "plugin": "Ghost",
+   "type": "integrates"
+  },
+  {
+   "evidence": "put a YouTube link on a line by itself and it is published as a Ghost embed card",
+   "plugin": "YouTube",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ghost site",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Ghost Admin API Key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Publishes Obsidian notes to Ghost blogs, converting Markdown to HTML, uploading images and videos, and syncing post status back into the note.",
+ "tags": [
+  "blog",
+  "youtube"
+ ],
+ "textHash": "4155bc713f1be11c592c5272c2ddf6c02048a874"
+}

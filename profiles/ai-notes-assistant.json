@@ -1,0 +1,116 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate formatted notes from selected text",
+  "Chat with notes using search and sources",
+  "Review daily notes for a period",
+  "Route raw text into existing or new notes",
+  "Audit notes for gaps and broken links"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "README includes detailed network and privacy disclosure, security notes, known limitations, and optional OpenCode bridge setup; API keys are stored in Obsidian SecretStorage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to send note content to an AI model, get formatted results back, or ask questions over notes with cited sources.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "cf9544ac9b294d527e6c3e5a95126bd3896fb113",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Works with any OpenAI-compatible API (OpenAI, DeepSeek, OpenRouter, Ollama, LM Studio, etc.)",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Works with any OpenAI-compatible API (OpenAI, DeepSeek, OpenRouter, Ollama, LM Studio, etc.)",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Works with any OpenAI-compatible API (OpenAI, DeepSeek, OpenRouter, Ollama, LM Studio, etc.)",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Works with any OpenAI-compatible API (OpenAI, DeepSeek, OpenRouter, Ollama, LM Studio, etc.)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Works with any OpenAI-compatible API (OpenAI, DeepSeek, OpenRouter, Ollama, LM Studio, etc.)",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Yandex AI Studio, GigaChat (OAuth), or the optional local OpenCode bridge",
+   "plugin": "Yandex AI Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Yandex AI Studio, GigaChat (OAuth), or the optional local OpenCode bridge",
+   "plugin": "GigaChat",
+   "type": "integrates"
+  },
+  {
+   "evidence": "or the optional local OpenCode bridge",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Tasks (Obsidian Tasks) (- [ ] items with 📅 due dates, priority emojis",
+   "plugin": "Obsidian Tasks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "API key for the chosen AI provider",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenCode CLI and Node.js 18+ for the optional bridge",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Account with a supported AI provider",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "AI assistant that turns selected text into formatted notes, chats with vault notes using sources, and runs review, routing and audit workflows.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "openai-compatible",
+  "local-llm",
+  "prompts",
+  "summarization",
+  "semantic-search",
+  "opencode"
+ ],
+ "textHash": "74883cff80b4497b6deadaf2205678fb61f4d56d"
+}

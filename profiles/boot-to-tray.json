@@ -1,0 +1,63 @@
+{
+ "also": [
+  "interface",
+  "hotkeys"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add a per-user Windows startup entry for Obsidian",
+  "Hide the window to the system tray on close instead of quitting",
+  "Toggle the window with one system-wide hotkey",
+  "Show a tray icon with a show/hide/quit menu",
+  "Restart Self-hosted LiveSync when it stays disconnected"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Does nothing on macOS and Linux; the window may flash briefly at sign-in before the plugin hides it. Settings are stored per vault and sync with the .obsidian folder, including the Windows startup entry. The Hide to tray and Show window commands were removed in 1.2.0.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Closing Obsidian's window quits the app, so background work such as sync stops unless the window stays open.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "93e680f893b2b91611ec33a3741858f67d98d63e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Restarts its live sync when it stays disconnected",
+   "plugin": "Self-hosted LiveSync",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Windows 10 or 11",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Self-hosted LiveSync",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Windows-only plugin that starts Obsidian in the system tray, hides the window on close instead of quitting, and toggles it with a global hotkey.",
+ "tags": [
+  "windows",
+  "self-hosted",
+  "popout-windows"
+ ],
+ "textHash": "80fe870056177e4a4118dc0baf04f5268bb55b46"
+}

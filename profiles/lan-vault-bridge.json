@@ -1,0 +1,63 @@
+{
+ "also": [
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files bidirectionally over LAN",
+  "Pair devices via QR code or JSON",
+  "Review conflicts and deletions before applying",
+  "Track tombstones to prevent silent deletion",
+  "Restore old file versions or text fragments from host history"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Plain HTTP with no TLS; pairing codes and device keys are stored in plain text; sync is manual and requires Obsidian to be open; the host must be a desktop.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "No cloud, no account, no relay: the desktop serves the vault, the phone connects directly to it.",
+ "primary": "syncing",
+ "problem": "Syncing a vault between a desktop and a phone without cloud, account or relay, while preventing silent deletions and resolving conflicts.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "9de521c5d283990bda1c0ca2ef43d79a27495919",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.13.0 or newer",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Tailscale or ZeroTier",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Bidirectional LAN sync plugin that pairs a desktop host with phone clients, with tombstones, conflict review and host-side history restore.",
+ "tags": [
+  "local-first",
+  "self-hosted",
+  "device-pairing",
+  "qr-code",
+  "conflict-resolution",
+  "version-history",
+  "android",
+  "ios"
+ ],
+ "textHash": "cdb7ed0bbcec213f23f864bcd749b4cb3b2de69c"
+}

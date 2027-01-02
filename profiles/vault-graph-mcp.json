@@ -1,0 +1,93 @@
+{
+ "also": [
+  "ai",
+  "graph"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Serve vault link graph via MCP",
+  "Find notes by keyword search",
+  "Get backlinks and outgoing links",
+  "Find paths between notes",
+  "List hubs, orphans and unresolved links"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Outgoing links",
+   "Graph view",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only and Obsidian must stay open; loopback endpoint uses a token that client configs store in plain text; semantic search and write tools are only in the standalone server.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "AI assistants have no built-in way to query a vault's links, hubs, orphans, or note connections from inside Obsidian.",
+ "profiledAt": "2026-12-09",
+ "provider": "Google",
+ "readmeHash": "17d910bc0f4c257ce22be35733a815afb8c8fe41",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "lets AI assistants such as Claude Code, Cursor and Codex read the link graph of your vault",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "lets AI assistants such as Claude Code, Cursor and Codex read the link graph of your vault",
+   "plugin": "Cursor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "lets AI assistants such as Claude Code, Cursor and Codex read the link graph of your vault",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a JSON file for Cursor and VS Code",
+   "plugin": "VS Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Cursor",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Local read-only MCP server that serves vault link graph, backlinks, paths, hubs, orphans and keyword search to AI assistants.",
+ "tags": [
+  "mcp",
+  "ai-agents",
+  "claude-code",
+  "codex",
+  "backlinks",
+  "knowledge-graph"
+ ],
+ "textHash": "83d6f041892c3f52403e6bea628042fa5b002149"
+}

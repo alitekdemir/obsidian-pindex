@@ -1,0 +1,97 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Start and stop Happy Squid tasks from checkboxes and list items in notes",
+  "Sync task completion both ways between notes and Happy Squid",
+  "Show task goal progress, streaks, daily summaries, and focus figures in notes",
+  "Insert day markers with date forms and daily-note template support",
+  "Send subtasks and note context to Happy Squid when starting tasks"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Daily notes",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not the Happy Squid focus app itself; it only starts tasks from notes and displays Happy Squid's focus data in them.",
+ "extras": "Freemium: journal cards and figures are free, but starting tasks from Obsidian requires Happy Squid Pro; full feature documentation lives at happy-squid.com/documentation.",
+ "intent": "improve",
+ "intentEvidence": "Ticking the checkbox in Obsidian finishes the running task.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Happy Squid's tasks and focus data stay inside its app, so starting tasks from notes and keeping daily summaries in the journal means switching apps or copying by hand.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "873075c5ca7eca059880f39275eb8341e10b9d57",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Press it to start the task in Happy Squid; the button then becomes stop task.",
+   "plugin": "Happy Squid",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The weekly free task can be started in Happy Squid or Raycast.",
+   "plugin": "Raycast",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Our Supabase backend syncs account data and receives task text, note context, and subtasks.",
+   "plugin": "Supabase",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Core Templates: {taskgoal:{{date:YYYY-MM-DD}}}",
+   "plugin": "Core Templates",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Templater: {taskgoal:<% tp.date.now(\"YYYY-MM-DD\") %>}",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Happy Squid account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Happy Squid app or browser extension",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Happy Squid Pro",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Companion for Happy Squid that starts and stops tasks from checkboxes in notes and brings task goals, daily summaries, and focus figures into your journal.",
+ "tags": [
+  "checkboxes",
+  "daily-notes",
+  "focus-mode",
+  "streaks"
+ ],
+ "textHash": "52d835920da80f5ee21f38998d1db823897c16c7"
+}

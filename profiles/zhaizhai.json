@@ -1,0 +1,78 @@
+{
+ "also": [
+  "import",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Capture books and excerpts as Markdown notes",
+  "Import highlights from Kindle, Apple Books, and TauriView",
+  "Build six-step Feynman thinking cards",
+  "Aggregate moods, tags, and reading statistics",
+  "Request optional AI coach reviews"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a web clipper or search tool; it stores books and reading highlights as local Markdown notes.",
+ "extras": "Desktop only (macOS, Windows, Linux); AI coach is off by default and API keys are stored in plain text in plugin data.json; Readwise and WeRead imports are not supported; bundled screenshots show an earlier interface.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "research",
+ "problem": "Highlights captured in Kindle or Apple Books sit outside the vault, with no place to turn them into notes, thinking cards, and reading progress.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "7081f92c6ebe0656f3d4de116782dcd2a94eff24",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Legacy dataviewjs card walls remain supported",
+   "plugin": "Dataview",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Kindle",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Apple Books",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "TauriView",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Local-first plugin that stores books and highlights as Markdown notes, turns excerpts into Feynman thinking cards, and shows reading stats.",
+ "tags": [
+  "reading-tracker",
+  "highlights",
+  "kindle",
+  "apple-books",
+  "statistics",
+  "heatmap",
+  "local-first",
+  "ollama"
+ ],
+ "textHash": "e6d30cd4c640550a0d4ddf17a3f2d8de0f767a19"
+}

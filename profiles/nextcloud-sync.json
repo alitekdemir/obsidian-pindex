@@ -1,0 +1,70 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault bidirectionally with a Nextcloud server",
+  "Detect changes by content hash and Nextcloud sync-token for differential sync",
+  "Merge concurrent edits with diff3 conflict markers and per-file-type strategies",
+  "Track renames via file IDs and route deletions through the Nextcloud trashbin",
+  "Authenticate via Login Flow v2 and restore server-side version history"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": "Not Obsidian's paid Sync service; it syncs your vault with your own Nextcloud server.",
+ "extras": "Japanese translation at README.ja.md; only Nextcloud is supported — other WebDAV servers fall back best-effort and are unsupported; warns against double-managing the vault with another cloud sync such as iCloud Drive; E2EE relies on HTTPS transport only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian cannot sync a vault with a self-hosted Nextcloud server on its own, and generic WebDAV sync plugins risk lost updates, clock-skew false re-uploads, and irreversible deletes.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "3401c541aa7d571e8a96257a111eaa5070dacf18",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "not Set up Obsidian Sync, which is Obsidian's own paid service",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Nextcloud server",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Nextcloud account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Nextcloud app password",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Bidirectional sync between Obsidian vaults and Nextcloud using hash-based change detection and Nextcloud's own APIs.",
+ "tags": [
+  "nextcloud",
+  "webdav",
+  "conflict-resolution",
+  "version-history"
+ ],
+ "textHash": "8d9cd722331a76ff688b2dedbe7534fcf26a7675"
+}

@@ -1,0 +1,84 @@
+{
+ "also": [
+  "search",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with notes and vault using RAG",
+  "Summarize URLs, PDFs, videos and documents",
+  "Research the web with cited answers",
+  "Build slide decks and export to PowerPoint",
+  "Transcribe meetings into minutes and auto-tag notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Tags view",
+   "Slides",
+   "Audio recorder",
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not only a note-organizing or auto-tagging tool; it is a broad AI assistant suite covering chat, research, slides, transcription and more.",
+ "extras": "Free plugin with no telemetry or own server; most AI features need a paid provider API key, though local models (Ollama, LM Studio) need no account. README includes a detailed network-use and privacy disclosure, and points to docs/architecture-map.md in the repo.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The README opens with the claim that notes deserve more than storage and that the plugin turns Obsidian into a thinking partner.",
+ "primary": "ai",
+ "problem": "Notes sit as passive storage; getting summaries, research, transcripts, slides or tags means leaving Obsidian and juggling many separate tools.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "5c4f6df944022ba3c0c71d08c6713ec2578bc244",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Flashcard export for Anki and Brainscape",
+   "plugin": "Anki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Bringing in your recordings, through Plaud's own command-line tool",
+   "plugin": "Plaud",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "AI provider account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "FFmpeg",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "All-in-one AI suite for Obsidian: chat, summarization, web research, slide decks, meeting minutes, narration, tagging and semantic search.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "rag",
+  "semantic-search",
+  "summarization",
+  "transcription",
+  "byok",
+  "auto-tagging"
+ ],
+ "textHash": "bb2cb5a1ab678e91abec17e4c7312c98efee7ead"
+}

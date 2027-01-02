@@ -1,0 +1,86 @@
+{
+ "also": [
+  "ai",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render linked notes as galaxies in Graph view",
+  "Show agent reads, writes, reviews and warnings as node activity",
+  "Send notes or editor selections to Codex for analysis",
+  "Deliver notes to a bound Grok Bot webhook routine",
+  "Replay recent activity and review isolated notes or duplicate titles"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a chat interface for AI agents; it visualizes agent activity in Graph view and dispatches tasks to external bots.",
+ "extras": "Layout runs locally via bundled Rust and WebAssembly; a Demo mode simulates activity without AI requests. Includes a 257-note sample vault. A local event listener with an optional auth token accepts events from other tools. Requires Obsidian 1.7.2+ (1.11.4+ with SecretStorage for Grok Bot delivery). Sending real tasks shares note content with the chosen service and may incur account limits or charges.",
+ "intent": "improve",
+ "intentEvidence": "Open Graph view and watch your linked notes form galaxies around a central black hole.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "graph",
+ "problem": "Obsidian's Graph view shows how notes link together but gives no view of which notes AI agents are working on or how their tasks progress.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "127edec856acc4d82997a8f6af7b8a55dd3aa102",
+ "readmeSource": "README.en.md",
+ "relations": [
+  {
+   "evidence": "send notes to Codex and trace the answer back to its sources",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "In the official Grok Bot client, create a dedicated Webhook routine for the target Bot",
+   "plugin": "Grok Bot",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A note task shares the selected notes’ full text and instructions with OpenAI.",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Codex runtime",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "ChatGPT account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Grok Bot client",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Grok account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Graph view extension that renders linked notes as galaxies and shows AI agent activity, with tasks sent to Codex or Grok Bot.",
+ "tags": [
+  "ai-agents",
+  "codex",
+  "openai",
+  "local-first"
+ ],
+ "textHash": "4b60d4f6bb8fe5c0ababba8b9c1e5b72edebf229"
+}

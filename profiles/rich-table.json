@@ -1,0 +1,62 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Edit spreadsheet-like tables in a YAML code block",
+  "Merge and split cells, resize and reorder rows and columns",
+  "Sort, filter and summarize rows with formulas",
+  "Manage multi-sheet workbooks and external .xlsx files",
+  "View the same rows as Kanban boards or calendars"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Tables are stored in a YAML code block and render only in compatible hosts (Obsidian, plus read-only VS Code, Joplin and Hexo prototypes); GitHub shows them as code. Ships a Claude Code skill and a standalone CLI. Minimum Obsidian version 1.8.7.",
+ "intent": "alternative",
+ "intentEvidence": "A detailed comparison against Obsidian's native Markdown tables and several community table plugins",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tables",
+ "problem": "Native Markdown tables cannot merge cells, type columns, sort, filter, or hold formulas, making complex tabular data hard to manage in Obsidian.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "6bb6cfd10e512e3d4ae297675112da95b78e01e5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A detailed comparison against Obsidian's native Markdown tables and several community table plugins",
+   "plugin": "Advanced Tables",
+   "type": "alternative"
+  },
+  {
+   "evidence": "The repository ships a skill that lets AI assistants such as Claude Code create and modify rich-table blocks",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "List the tasks in your vault with a Tasks-style query",
+   "plugin": "Tasks",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Spreadsheet-like tables in a YAML code block with merged cells, typed columns, sorting, filtering, formulas, multi-sheet workbooks and Kanban/calendar views.",
+ "tags": [
+  "spreadsheet",
+  "excel",
+  "kanban",
+  "yaml",
+  "wikilinks",
+  "sorting"
+ ],
+ "textHash": "4768a3aa339e88e6cdb470d57296c352c44209ce"
+}

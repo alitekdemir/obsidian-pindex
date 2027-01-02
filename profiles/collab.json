@@ -1,0 +1,72 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Share a file or folder by URL",
+  "Sync edits between online peers in real time",
+  "Encrypt connections end-to-end",
+  "Reconnect and sync changes made while disconnected",
+  "Regenerate share URLs and run network diagnostics"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Only Markdown files are synced; images, Bases, Canvases and other files are not. Peers that cannot connect directly need a TURN server, and the README includes instructions for self-hosting signalling, STUN and TURN servers.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "collaboration",
+ "problem": "Obsidian has no built-in way for several people to edit the same note at the same time without sending files through a third-party sync service.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "8efc0e02de9bda2b49fbe7c3401ab7dc0df0a8db",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Collab uses Yjs to sync text over the WebRTC protocols.",
+   "plugin": "Yjs",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Trystero lets us use public Nostr servers for signalling.",
+   "plugin": "Trystero",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Collab on each peer's device",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "TURN server (e.g. ExpressTURN)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Peer-to-peer collaborative editing plugin that syncs shared Markdown files and folders between online peers over encrypted WebRTC connections.",
+ "tags": [
+  "crdt",
+  "end-to-end-encryption",
+  "encryption",
+  "privacy",
+  "local-first",
+  "self-hosted"
+ ],
+ "textHash": "2e1a534b2255a428cd6795b7e6bdf76ffd14cc1e"
+}

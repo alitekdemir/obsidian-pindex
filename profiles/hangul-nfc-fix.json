@@ -1,0 +1,47 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Fix decomposed Korean file and folder names",
+  "Fix decomposed Korean in current note",
+  "Fix decomposed Korean in selection",
+  "Automatically fix new files"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Skips items whose fixed name already exists; only Korean NFD sequences are changed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "macOS stores Korean file names in decomposed form, so synced vaults on Windows, Linux or mobile show broken names, break search, and create duplicate-looking notes.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "ed357bc1af04ecf907b104abd1fb8bc27f184ad0",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Tool that converts decomposed Korean (NFD) file names and note text to composed NFC form.",
+ "tags": [
+  "korean",
+  "macos",
+  "filenames",
+  "unicode"
+ ],
+ "textHash": "8a6dde17d27568ba12ad655af82409741bbe3eda"
+}

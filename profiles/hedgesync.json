@@ -1,0 +1,68 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Push and pull notes to and from HedgeDoc documents",
+  "Live-sync edits both ways with remote cursors and offline merging",
+  "Create HedgeDoc documents from notes and notes from documents",
+  "Browse HedgeDoc history and import missing notes",
+  "Manage per-server accounts and sessions"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general vault-sync or backup tool; it only syncs notes with HedgeDoc documents on a server you configure.",
+ "extras": "Desktop only (Obsidian 1.13 or newer); HedgeDoc 2 is not supported; images are not uploaded or downloaded, so embedded files appear in HedgeDoc as their name.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Notes kept in Obsidian and documents edited collaboratively in HedgeDoc drift apart, with no built-in way to keep both copies current.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "2f40db242fd3ea1f5491305ab0f9d294be2310f2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "by the same rules as Vulcan's HedgeDoc routes (both use hedgesync's core)",
+   "plugin": "Vulcan",
+   "type": "extends"
+  },
+  {
+   "evidence": "Sync Obsidian notes with HedgeDoc documents using frontmatter links and hedgesync",
+   "plugin": "HedgeDoc",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "HedgeDoc 1.10.4 or newer server",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "HedgeDoc account (needed for private notes and browsing history)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Syncs Obsidian notes with HedgeDoc documents through a frontmatter link, with manual push and pull, auto-push and real-time collaborative editing.",
+ "tags": [
+  "self-hosted",
+  "oauth",
+  "secret-storage",
+  "conflict-resolution"
+ ],
+ "textHash": "065f5369a2125c3c010cde01149f73aa66002f71"
+}

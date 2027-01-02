@@ -1,0 +1,64 @@
+{
+ "also": [
+  "templating"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Embed notes and headings with the active note's context",
+  "Substitute current or offset dates into note names and headings",
+  "Embed text ranges and inline content",
+  "Render and convert Quoth code blocks",
+  "Add source attribution and quote styling to embeds"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.15 or later; checkboxes inside embeds are display-only and do not change the original tasks; settings include a Ko-Fi support link.",
+ "intent": "alternative",
+ "intentEvidence": "Full Quoth replacement. Dynbedded renders Quoth code blocks directly",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author says pairing with plugins like Dataview and Buttons was one of the reasons the plugin was created.",
+ "primary": "links",
+ "problem": "Standard embeds run in the embedded note's own context and cannot target date-named notes, partial ranges or deprecated Quoth blocks.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "5f4e4e244c89c98082d07498fbb605d2262f3bf5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Full Quoth replacement. Dynbedded renders Quoth code blocks directly",
+   "plugin": "Quoth",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Based on the general idea from Dynamic Embed.",
+   "plugin": "Dynamic Embed",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Dataview will not only be able to show information referenced from the current note",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Plugin that embeds notes, headings or text ranges so their dynamic content runs in the active note's context, with date-based note names and Quoth block support.",
+ "tags": [
+  "embeds",
+  "wikilinks",
+  "date-format",
+  "dataview"
+ ],
+ "textHash": "04c8d6b7c10c8eaa15a0c461a27377338e493657"
+}

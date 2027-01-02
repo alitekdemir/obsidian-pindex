@@ -1,0 +1,75 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Groups raw numbers and currency amounts for display",
+  "Adds copy buttons for numbers written with separators",
+  "Groups phone numbers and checks IBAN and CLABE bank numbers",
+  "Shows dates, sizes and durations in chosen or relative formats",
+  "Applies user-defined regex rules with show and copy forms"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Full documentation is an interactive demo vault, available online, via an Open demo vault command, or as a downloadable zip; beta versions install through BRAT.",
+ "intent": "alternative",
+ "intentEvidence": "Different goal: shows numbers in another form instead of hiding text; keeps a raw copy form",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "formatting",
+ "problem": "Raw values such as 5539000 or 2026-12-05 are hard to read at a glance, but rewriting them in the note breaks calculators, scripts and copies.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "133aab6541f780f017f60593b66a6b279b56181d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Different goal: shows numbers in another form instead of hiding text; keeps a raw copy form",
+   "plugin": "Dynamic Text Concealer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Reads ISO dates only, with no times; can keep the date beside the relative form",
+   "plugin": "Human Readable Dates",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Needs no prefix and works outside tasks; no colors, and no link to the daily note",
+   "plugin": "Relative Dates",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same render-versus-copy split, for masking; works only on opt-in code spans",
+   "plugin": "Secret Mask",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Renders numbers, phone numbers, bank accounts, dates, sizes and durations in readable groups or formats while notes and copies keep the raw text.",
+ "tags": [
+  "currency",
+  "date-format",
+  "regex",
+  "readability",
+  "localization",
+  "live-preview"
+ ],
+ "textHash": "c618b3b4be48c36a8835d2c05750b3fd9c357090"
+}

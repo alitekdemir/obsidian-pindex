@@ -1,0 +1,69 @@
+{
+ "also": [
+  "templating",
+  "research"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search books by title, author or ISBN as you type",
+  "Create book notes from a custom template",
+  "Fetch or replace covers for existing notes",
+  "Store covers as remote links or downloaded files",
+  "Warn before creating a duplicate note"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Without a Google Books API key, search falls back to Open Library with a smaller catalog and less metadata. Covers are about 140 KB each at 800×800 when downloaded. The plugin contacts googleapis.com, itunes.apple.com and openlibrary.org; the API key is stored locally and no telemetry is used. Works best with gallery views such as Obsidian Bases.",
+ "intent": "alternative",
+ "intentEvidence": "I used Book Search for a while, but it's no longer maintained, and I wanted high-quality covers",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author used Book Search but it is no longer maintained, and wanted high-quality covers and a fast experience on phone and desktop.",
+ "primary": "integrations",
+ "problem": "Existing book search plugins are unmaintained or dated, with small thumbnails and clunky mobile use.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "b2d6212f1e6ab6f68893739451f861d95ed298aa",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "I used Book Search for a while, but it's no longer maintained, and I wanted high-quality covers",
+   "plugin": "Book Search",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Works with Templater.",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Google Books API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Searches books by title, author or ISBN and creates notes from your own template with high-resolution covers.",
+ "tags": [
+  "google-books",
+  "open-library",
+  "apple-books",
+  "isbn",
+  "cover-art",
+  "templater",
+  "gallery"
+ ],
+ "textHash": "6afdb047062744e70a8dbd47fdaf49a8fc0b7056"
+}

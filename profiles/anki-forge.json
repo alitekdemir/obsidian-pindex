@@ -1,0 +1,63 @@
+{
+ "also": [
+  "flashcards"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Find Anki cards in Markdown notes",
+  "Preview creates, updates, and deletions before sync",
+  "Sync cards bidirectionally with Anki",
+  "Copy local media to Anki's media collection",
+  "Map cards to decks using tags, folders, and frontmatter"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Release files include signed GitHub build-provenance attestations for manual installation verification.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian lacks a native way to author Anki flashcards in Markdown and keep them in sync with Anki's review scheduler.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "de46a055d59c4ee33a79ec8cc8fa7c2273d937f5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Anki Forge connects to AnkiConnect at  by default.",
+   "plugin": "AnkiConnect",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Anki",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "AnkiConnect",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Two-way flashcard sync that finds Anki cards in Markdown notes and sends them to Anki via AnkiConnect.",
+ "tags": [
+  "anki",
+  "spaced-repetition",
+  "two-way-sync",
+  "frontmatter"
+ ],
+ "textHash": "baed37fbb350b2fa461e191eaac4fdf5a0114a0c"
+}

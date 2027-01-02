@@ -1,0 +1,60 @@
+{
+ "also": [
+  "theming",
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export the current note to PDF with a live page-break preview",
+  "Apply built-in or custom theme packs to control layout and styling",
+  "Customize colors, fonts, cover height and footer from a schema-driven settings form",
+  "Import and export theme packs as single .zip files",
+  "Render Mermaid diagrams as vector graphics in the format's palette"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, since it relies on Electron's printToPDF. It writes the PDF directly to the path chosen in the system save dialog, outside the vault. Full theme format and rationale live in docs/theme-format.md and docs/format-rationale.md in the repository.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted a PDF exporter whose format is a folder with a stylesheet and a JSON file that can be committed, reviewed in a pull request and handed to a colleague.",
+ "primary": "export",
+ "problem": "Existing PDF exporters for Obsidian offer no portable, versionable format for committing, reviewing and sharing document styling with a team.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "257929d49a8d2747ce5fe7e064e82c194376cdd7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "only Obsidian resolves wikilinks, embeds, callouts and Dataview blocks",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Chrome (for the Pressmark CLI)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "PDF exporter that renders notes through portable theme packs shared with a companion command-line tool.",
+ "tags": [
+  "mermaid",
+  "print",
+  "cli",
+  "multilingual",
+  "typography"
+ ],
+ "textHash": "c062d3f1e61f0a2a90131e356b22e506d87bbccb"
+}

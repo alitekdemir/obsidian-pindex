@@ -1,0 +1,77 @@
+{
+ "also": [
+  "project-management"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Parse natural-language task input into dates, priorities, labels and projects",
+  "Display tasks in list, board, calendar and Gantt views",
+  "Track recurring habits with streaks, completion rates and heatmaps",
+  "Link tasks and habits to goals with key results",
+  "Filter tasks with Todoist-like queries and an overview of overdue work"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not the Obsidian Tasks plugin; it reads the same emoji task format but provides its own Todoist-style views.",
+ "extras": "Requires Obsidian 1.11.4 or later. Only reads tasks from its own folder (Obdoist by default). Obdoist Pro (email reminders, two-way calendar sync) is announced as coming soon and paid through Paddle; AI access is desktop only and off by default. Detailed documentation lives in an external guide, and the plugin shows a support request inside the view.",
+ "intent": "alternative",
+ "intentEvidence": "inspired by the way Todoist organizes tasks",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted tasks to stay as ordinary Markdown lines in the vault, so they remain readable if the plugin is removed.",
+ "primary": "tasks",
+ "problem": "Tasks in Obsidian are plain checkboxes with no inbox, scheduling views, projects, habits or goals to organize them.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "f0d9a50d21ae4c103a1fe5883f581042aafe46bc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "inspired by the way Todoist organizes tasks",
+   "plugin": "Todoist",
+   "type": "inspired"
+  },
+  {
+   "evidence": "It speaks the Obsidian Tasks format. Dates, priorities, recurrence and dependencies use the same emojis",
+   "plugin": "Obsidian Tasks",
+   "type": "extends"
+  },
+  {
+   "evidence": "two-way sync with Google Calendar or Outlook",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Obdoist Pro",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "MCP client such as Claude or Cursor",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Todoist-style task manager over plain Markdown, with Inbox, Today, Upcoming, projects, labels, habits and goals in list, board, calendar and Gantt views.",
+ "tags": [
+  "todoist",
+  "kanban",
+  "gantt",
+  "habit-tracking",
+  "recurring-tasks",
+  "mcp"
+ ],
+ "textHash": "c6be7d7fa2b7361b6583cca7d6e91e26c5bb8b28"
+}

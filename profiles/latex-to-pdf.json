@@ -1,0 +1,59 @@
+{
+ "also": [
+  "latex",
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Compile the LaTeX block of the open note into a PDF",
+  "Build every note named .tex.md in the vault",
+  "Run an installed TeX program or a built-in pdfTeX engine",
+  "Set the output path with the pdf property and the engine in settings",
+  "Report build results and LaTeX errors with line numbers"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a Markdown-to-PDF exporter; it compiles LaTeX code blocks with a TeX engine.",
+ "extras": "Desktop only (not the phone or tablet app). The built-in engine fetches TeX files by name from the third-party service texlive.texlyre.org on first build and caches them in the plugin folder. With an installed program, bibtex and biber are not run, so .bib citations are missing; the built-in engine runs its own BibTeX but has no biber. Only the first LaTeX block in a note is built.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "LaTeX documents kept in notes cannot be built into PDFs from inside Obsidian, and computers without a TeX installation cannot build them at all.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "b3157d30534c8861067d2fe4564f3d2c320e882f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "pdfTeX made into WebAssembly by the SwiftLaTeX project, which runs inside Obsidian",
+   "plugin": "SwiftLaTeX",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "LaTeX program (TeX Live, MacTeX or MiKTeX)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "texlive.texlyre.org file service",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Plugin that compiles the LaTeX code block in a note into a PDF beside the note, using an installed TeX program or a built-in pdfTeX engine.",
+ "tags": [],
+ "textHash": "5c3d35fe58da15e426da17a1ccabab030a3fe8f2"
+}

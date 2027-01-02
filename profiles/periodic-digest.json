@@ -1,0 +1,90 @@
+{
+ "also": [
+  "ai",
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Collect activity from Slack, Google Calendar, Docs, GitHub and local coding agent logs",
+  "Generate Daily, Weekly and Monthly digest notes",
+  "Roll up daily notes into weekly and monthly reviews",
+  "Blend activity collected on two Macs through Obsidian Sync",
+  "Backfill digests across a date range"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Installation is manual: copy main.js, manifest.json and styles.css from the release into the vault. The plugin claims no extra API billing and no telemetry, and runs headless CLI calls in a temporary directory with write tools blocked. Starter prompt presets are provided in English and Japanese.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted to avoid per-token API bills, brittle cloud cron servers and lengthy OAuth setup that other AI journaling setups require.",
+ "primary": "integrations",
+ "problem": "Work activity is scattered across chat, calendars, docs, code hosts and coding agents, so assembling periodic review notes by hand is slow and repetitive.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "2c2cbb2213da4cf0e188528af60b76337bc411ca",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Periodic Notes",
+   "type": "extends"
+  },
+  {
+   "evidence": null,
+   "plugin": "Calendar",
+   "type": "extends"
+  },
+  {
+   "evidence": "both AI activity logs and your handwritten reflections + completed obsidian-tasks items",
+   "plugin": "obsidian-tasks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Google Antigravity (agy), Claude Code, or OpenAI Codex CLI",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Existing AI subscription (Google Antigravity, Claude Code, or ChatGPT)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "gh CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Slack MCP and Google Workspace connectors or MCPs",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Generates Daily, Weekly and Monthly notes by collecting activity from Slack, Google Calendar, Docs, GitHub and local coding agent logs through an AI CLI.",
+ "tags": [
+  "slack",
+  "google-calendar",
+  "github",
+  "claude-code",
+  "codex",
+  "antigravity",
+  "daily-notes",
+  "summarization"
+ ],
+ "textHash": "dfdfb274ad1e71467347060f5965ab8c012b2ef7"
+}

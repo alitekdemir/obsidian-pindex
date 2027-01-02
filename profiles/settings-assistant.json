@@ -1,0 +1,87 @@
+{
+ "also": [
+  "ai",
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Apply settings profiles written in notes",
+  "Show a per-key diff before writing",
+  "Leave recognised secrets out of profiles and chat",
+  "Snapshot files and restore or undo the last apply",
+  "Draft profiles through a local-LLM chat"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Hotkeys"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a helper for the Obsidian settings panel; it rewrites other plugins' data.json and hotkeys.json from profiles or chat suggestions.",
+ "extras": "Version 1 does not cover appearance/CSS or writing app.json, appearance.json, core-plugins.json or community-plugins.json. Snapshots copy files unchanged, secrets included. Secret detection goes by field name and key shape, so a secret under a harmless name without a recognisable pattern is not caught. The chat was measured in mobile emulation on desktop, not yet on a device. Full documentation lives on a separate site.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Plugin settings live in JSON files that are easy to break by hand and hard to undo, with no review step before a change is written.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "efa2ddea0ec7685f11ee1650057faae112128b27",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Endpoints come from the LLM Endpoint Manager if it is installed",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Lessons learned from Config Sync (MIT, xooooooooox/obsidian-config-sync) informed several edge cases.",
+   "plugin": "Config Sync",
+   "type": "inspired"
+  },
+  {
+   "evidence": "an OpenAI-compatible server with a chat model loaded, usually a local one, such as LM Studio, Ollama or MLX",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "an OpenAI-compatible server with a chat model loaded, usually a local one, such as LM Studio, Ollama or MLX",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible chat server (e.g. LM Studio, Ollama, MLX)",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key for the chat server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Profile- and chat-driven editor for plugin settings and hotkeys that shows a diff, leaves out secrets, and saves snapshots to undo.",
+ "tags": [
+  "llm",
+  "local-llm",
+  "diff",
+  "undo",
+  "privacy"
+ ],
+ "textHash": "1c27282c90f02ae6d2b058f6420962c81e07b684"
+}

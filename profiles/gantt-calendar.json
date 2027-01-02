@@ -1,0 +1,79 @@
+{
+ "also": [
+  "project-management",
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Display tasks in day, week, month and Gantt views",
+  "Drag tasks to reschedule and update source notes",
+  "Filter, sort and group tasks with nested rules",
+  "Capture memos and export them as images",
+  "Sync tasks with Feishu Tasks"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not only a Gantt chart or calendar; it also includes memo capture, a home dashboard, focus timer and Feishu task sync.",
+ "extras": "Feishu sync is off by default and can write real remote tasks; local task snapshot stays in Obsidian local storage. Requires Obsidian 1.13.0 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To bring action items from meeting notes and journal ideas onto one calendar so plans can be rescheduled in place.",
+ "primary": "tasks",
+ "problem": "Tasks scattered across notes lack one calendar and Gantt view for scheduling, filtering and reviewing work.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "ac6e08b69c85a71bece1a33ef979f16237fec555",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The Tasks and Dataview plugins are optional.",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The Tasks and Dataview plugins are optional.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect Feishu Tasks",
+   "plugin": "Feishu Tasks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Feishu Tasks",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Feishu account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Visual task manager that shows Tasks-plugin and Dataview tasks in day, week, month and Gantt views, with memo capture and Feishu sync.",
+ "tags": [
+  "gantt",
+  "tasks-plugin",
+  "dataview",
+  "feishu",
+  "time-blocking",
+  "dashboard"
+ ],
+ "textHash": "b4762136794aa4af88811522ffefde5ee597495a"
+}

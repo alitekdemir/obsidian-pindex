@@ -1,0 +1,78 @@
+{
+ "also": [
+  "canvas",
+  "flashcards"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate knowledge-map cards from notes, articles and pasted text",
+  "Review AI-proposed cards, edges and groups as pending diffs",
+  "Connect cards with labeled relationships on an interactive canvas",
+  "Review cards with an FSRS-based spaced repetition schedule in place",
+  "Run a self-hosted local backend with your own API key"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Local backend bootstraps itself on first AI use; Windows and Linux are less tested than macOS; full product and architecture docs live in the repo's docs/ folder.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted the map to be the environment you actually study in, not AI output you read once.",
+ "primary": "ai",
+ "problem": "Sources stay as flat notes, so building a structured map of a topic and then studying it usually means switching between separate tools.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "8fcbae9487b88e4318cbbc7485ba78194d72dd5d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Marble can use either one directly instead of a separate API key",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Marble can use either one directly instead of a separate API key",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python 3.10+ on system PATH",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "LLM provider API key (e.g. Gemini)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code or Codex CLI",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "AI knowledge-mapping plugin that turns notes, articles and pasted text into a canvas of cards and relationships, with in-map spaced repetition.",
+ "tags": [
+  "spaced-repetition",
+  "fsrs",
+  "claude-code",
+  "codex",
+  "local-first",
+  "llm"
+ ],
+ "textHash": "a8424fb72326103c05073bfd7388c6bad93f6dde"
+}

@@ -1,0 +1,167 @@
+{
+ "also": [
+  "tasks",
+  "automation"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Scan tasks and reminders for scheduled alerts",
+  "Maintain an editable local notification queue",
+  "Send delayed and repeating ntfy notifications",
+  "Route messages across multiple chat channels",
+  "Capture Obsidian notices and expose a plugin API"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not only an ntfy sender; it also routes messages through Telegram, Feishu, WeCom, Discord, Slack, Matrix, QQ Bot, and email.",
+ "extras": "Open source and free; public ntfy.sh limits scheduled delay to 3 days; Obsidian must run periodically for long-term or repeating queue handoff; mobile OS can suspend Obsidian.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "Obsidian mobile plugins cannot directly create Android system notifications.",
+ "primary": "integrations",
+ "problem": "Obsidian mobile plugins cannot directly create Android system notifications, so reminders need an external push channel.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "87fd7fdac6a8c5d67a17fab9b974c6fc2d06e974",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "sends reminders to an ntfy topic",
+   "plugin": "ntfy",
+   "type": "integrates"
+  },
+  {
+   "evidence": "across ntfy, Telegram, Feishu, WeCom, Discord, Slack, Matrix, QQ Bot and email",
+   "plugin": "Telegram",
+   "type": "integrates"
+  },
+  {
+   "evidence": "across ntfy, Telegram, Feishu, WeCom, Discord, Slack, Matrix, QQ Bot and email",
+   "plugin": "Feishu",
+   "type": "integrates"
+  },
+  {
+   "evidence": "across ntfy, Telegram, Feishu, WeCom, Discord, Slack, Matrix, QQ Bot and email",
+   "plugin": "WeCom",
+   "type": "integrates"
+  },
+  {
+   "evidence": "across ntfy, Telegram, Feishu, WeCom, Discord, Slack, Matrix, QQ Bot and email",
+   "plugin": "Discord",
+   "type": "integrates"
+  },
+  {
+   "evidence": "across ntfy, Telegram, Feishu, WeCom, Discord, Slack, Matrix, QQ Bot and email",
+   "plugin": "Slack",
+   "type": "integrates"
+  },
+  {
+   "evidence": "across ntfy, Telegram, Feishu, WeCom, Discord, Slack, Matrix, QQ Bot and email",
+   "plugin": "Matrix",
+   "type": "integrates"
+  },
+  {
+   "evidence": "across ntfy, Telegram, Feishu, WeCom, Discord, Slack, Matrix, QQ Bot and email",
+   "plugin": "QQ Bot",
+   "type": "integrates"
+  },
+  {
+   "evidence": "across ntfy, Telegram, Feishu, WeCom, Discord, Slack, Matrix, QQ Bot and email",
+   "plugin": "Email",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It also understands Obsidian Tasks plugin Emoji Format on open task lines.",
+   "plugin": "Obsidian Tasks plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cancip can register its own handler without Ntfy Notifications importing Cancip",
+   "plugin": "Cancip",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Generic Webhook for Codex, Claude Code, custom agents, and automation",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Generic Webhook for Codex, Claude Code, custom agents, and automation",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "ntfy",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Telegram",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Feishu",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Discord",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Slack",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Matrix",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "QQ Bot",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Email gateway",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI webhook token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Notification hub that scans vault tasks and reminders, queues delayed or repeating alerts, and sends them through ntfy and other chat services.",
+ "tags": [
+  "notifications",
+  "reminders",
+  "tasks-plugin",
+  "android",
+  "telegram",
+  "feishu",
+  "discord",
+  "webhook"
+ ],
+ "textHash": "adb354bb45fe0ef2f94e3c3e1440c421e40ada5f"
+}

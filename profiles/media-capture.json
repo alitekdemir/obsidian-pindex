@@ -1,0 +1,74 @@
+{
+ "also": [
+  "audio",
+  "video"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Fetch podcast and video metadata and covers",
+  "Save captures to shared logs, individual notes, or per-show notes",
+  "Apply Markdown templates and write rules",
+  "Log completed tasks into daily notes",
+  "Sync optional services such as Douban, WeRead, and TMDB"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a screen or audio recorder; it saves links to podcasts and videos as Markdown notes.",
+ "extras": "Optional modules are off by default and need their own credentials; credentials can be encrypted with a passphrase and synced across devices; requires Obsidian 1.13.0 or later; a sample vault is provided.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Podcast and video links have no local record in the vault, and their titles, covers and metadata must be copied into notes by hand.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "7cbf0419ab4423a311fad44213900c830a69ce4d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "For Tasks and Dataview queries, logging requires a unique match between the displayed text",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For Tasks and Dataview queries, logging requires a unique match between the displayed text",
+   "plugin": "Tasks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Third-party API keys for optional modules (TMDB, YouTube, WeRead, Amap, Maimemo, DeepSeek)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Douban, NetEase Cloud Music, and WeRead accounts",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Saves podcast episodes and videos from Xiaoyuzhou, Apple Podcasts, Douban, YouTube and Bilibili as local Markdown notes.",
+ "tags": [
+  "podcasts",
+  "youtube",
+  "bilibili",
+  "cover-art",
+  "daily-notes",
+  "encryption"
+ ],
+ "textHash": "746467ddf1b596c221a755dd56cf1b4ca00f5e83"
+}

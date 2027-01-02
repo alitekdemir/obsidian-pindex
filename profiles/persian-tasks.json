@@ -1,0 +1,75 @@
+{
+ "also": [
+  "calendar",
+  "sidebar"
+ ],
+ "audience": [
+  "Persian-speaking users"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "List a day's tasks in a sidebar with open and completed groups",
+  "Toggle tasks with recursive completion of incomplete subtasks",
+  "Show a Jalali date header that opens or creates that day's note",
+  "Configure Jalali or Gregorian daily-note folder and filename profiles",
+  "Hide recognized Obsidian Tasks metadata from rendered titles"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Persian translation of Obsidian Tasks; it is a standalone daily-note task sidebar with Jalali dates that can optionally delegate to Obsidian Tasks.",
+ "extras": "Requires Obsidian 1.13.0 or newer and manual installation of release files; no inline task creation or editing by design; legacy dashboard view persian-tasks-agenda is detached on load; GPL-3.0-only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted daily task management kept focused and minimal in a single sidebar view, with Markdown daily notes as the single source of truth.",
+ "primary": "tasks",
+ "problem": "Daily notes in Jalali-dated vaults have no lightweight way to view and check off that day's tasks without a full vault-wide task query engine.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "0d8a7ded7cb5123c156a9cefebf7e5c9ff7e2584",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "delegates advanced task semantics to Obsidian Tasks whenever a compatible version is enabled",
+   "plugin": "Obsidian Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "enabling Use Persian Calendar profiles in settings automatically follows the active Calendar profile",
+   "plugin": "Persian Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Obsidian Tasks",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Persian Calendar",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Sidebar task view for daily notes with a Jalali date header, bilingual Persian/English UI, and optional Obsidian Tasks and Persian Calendar integration.",
+ "tags": [
+  "persian",
+  "daily-notes",
+  "tasks-plugin",
+  "multilingual",
+  "date-format"
+ ],
+ "textHash": "725840ba2922fb842630a18040bb4820a7c9d8a7"
+}

@@ -1,0 +1,79 @@
+{
+ "also": [
+  "ai",
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Share selected folders with MindGraph Cloud or a self-hosted MindGraph server",
+  "Search shared notes by meaning",
+  "Show conflicts, related notes, and extracted people, decisions, claims and open questions for the open note",
+  "Answer questions using passages from shared notes",
+  "Exclude individual notes with a private command or note property"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a mind-mapping or graph-view tool; it sends shared folders to the MindGraph analysis service and shows the results in a Related panel.",
+ "extras": "Search-only is free on MindGraph Cloud while Full mode consumes paid credits; sharing is blocked in Cloud organizations with more than one member, and a run-on-this-computer mode is planned but not yet available.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian's built-in search matches words rather than meaning, and gives no view of which notes relate to or contradict each other.",
+ "profiledAt": "2026-12-17",
+ "provider": "Decart",
+ "readmeHash": "1aa8dd37be264ecdf471d1ced71249cd98889959",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Share chosen folders with MindGraph and see what relates to the note you're writing.",
+   "plugin": "MindGraph",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "MindGraph Cloud account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "MindGraph server (self-hosted)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "MindGraph server API key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "MindGraph Cloud credits for Full mode",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Integration with the MindGraph service that shares chosen folders, finds related notes and conflicts by meaning, and answers questions from shared notes.",
+ "tags": [
+  "semantic-search",
+  "embeddings",
+  "rag",
+  "self-hosted",
+  "privacy",
+  "api-key",
+  "freemium"
+ ],
+ "textHash": "685dbb66ba0d03e8fd1abfb89ab2cd5faddc4537"
+}

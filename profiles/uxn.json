@@ -1,0 +1,60 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run Uxn and Varvara ROMs in workspace leaves",
+  "Embed a .rom file in a note so it renders inline",
+  "Map leaf resize and leaf-scoped key input to the ROM",
+  "Read and write a working directory through the File device",
+  "Bridge ROM writes to clipboard, theme and Obsidian actions"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Ships no ROMs; only one ROM view runs at a time. Console transport, launcher, host graphs and Volvelle projections are listed as not implemented.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "developers",
+ "problem": "Obsidian cannot run Uxn/Varvara ROMs or give them a working directory to read and write vault files.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "061e58e360dcada664db58abfed4ca1bcf4e4eb8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The layout follows the Volvelle working-directory contract, so Volvelle utilities see spool/, var/, and notes/",
+   "plugin": "Volvelle",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js (desktop, gateway mode only)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Runs Uxn and Varvara ROMs in Obsidian workspace leaves and note embeds, with a File device over a working directory.",
+ "tags": [
+  "embeds",
+  "local-first"
+ ],
+ "textHash": "604b6e9e2d9594b07975bb47f1c95dfadb20ede9"
+}

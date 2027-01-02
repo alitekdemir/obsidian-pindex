@@ -1,0 +1,89 @@
+{
+ "also": [
+  "tasks",
+  "ai"
+ ],
+ "audience": [
+  "students"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Aggregate Southeast University public notices",
+  "Search campus departments, policies, PDFs, and Office attachments",
+  "Answer questions with cited sources using optional DeepSeek AI",
+  "Convert notices into Markdown tasks",
+  "Manage tasks in a list and monthly calendar"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Independent and unaffiliated with Southeast University or Obsidian; requires a local Python backend and desktop Obsidian; AI is optional and may incur fees; data is stored outside the vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Students must check multiple Southeast University websites and manually copy notices, policies, and deadlines into Obsidian.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "bde84e6ca378d65690d69a3bf747a6fe07d0020e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "DeepSeek is the default.",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "允许将本轮问题中的搜索词发送至 Crossref 和用户配置的 SearXNG 服务。",
+   "plugin": "Crossref",
+   "type": "integrates"
+  },
+  {
+   "evidence": "允许将本轮问题中的搜索词发送至 Crossref 和用户配置的 SearXNG 服务。",
+   "plugin": "SearXNG",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python backend",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "DeepSeek or compatible Chat Completions API key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "DeepSeek or compatible model service",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "SearXNG",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Southeast University notice and task manager that collects public notices, answers policy questions with optional DeepSeek AI, and turns notices into tasks.",
+ "tags": [
+  "chinese",
+  "deepseek",
+  "ai-chat",
+  "local-server",
+  "python"
+ ],
+ "textHash": "8bfa4d6ce7d13e3437931d08cadffe3a71453fcd"
+}

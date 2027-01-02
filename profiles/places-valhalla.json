@@ -1,0 +1,70 @@
+{
+ "also": [
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Build routes between waypoints in a block",
+  "Build reachability polygons around a center point",
+  "Read elevation for the points of a track",
+  "Align recorded tracks to the road or path network",
+  "Identify the named ways a track follows"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a standalone routing app; it only provides Valhalla routing services to the Places plugin.",
+ "extras": "See the sandbox for interactive examples, configuration options, and usage details; the README itself contains no usage examples.",
+ "intent": "improve",
+ "intentEvidence": "Routing provider for Places using Valhalla, with directions, isochrones, elevation replacement, track snapping, and track matching.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian's Places plugin cannot compute routes, reachability areas, elevation, or track analysis on maps without a routing provider.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ba193149944a82d3b0c267edcd24b6ae03c5cf0c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Routing provider for Places using Valhalla",
+   "plugin": "Places",
+   "type": "extends"
+  },
+  {
+   "evidence": "Routing provider for Places using Valhalla, with directions, isochrones, elevation replacement, track snapping, and track matching.",
+   "plugin": "Valhalla",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Shared map, overlay, routing, and utility code",
+   "plugin": "places-shared",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Places",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Valhalla",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Valhalla routing provider for Places adding directions, isochrones, elevation, track snapping, and track matching.",
+ "tags": [
+  "maps"
+ ],
+ "textHash": "dd552148a711b4901028257a35d178bd8023e4a4"
+}

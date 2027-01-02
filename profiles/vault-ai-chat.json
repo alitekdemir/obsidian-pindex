@@ -1,0 +1,82 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Index Markdown notes locally with BM25, optional embeddings, and rerank hybrid search",
+  "Chat with any OpenAI-compatible API with streaming and non-streaming fallback",
+  "Suggest related notes and run semantic lookup in sidebar tabs with drag-and-drop links",
+  "Edit notes inline with diff preview before applying or inserting",
+  "Propose file actions through a path-validated diff modal with audit log"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "API key stored in Obsidian Secret Storage/Keychain when available; cloud embeddings, rerank, image OCR, and web search strictly opt-in; no telemetry, advertising, or payment service.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian's built-in search cannot retrieve notes by meaning, and AI chat has no vault context without sending whole notes to external providers.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "b74bb9f8be77fc59f4887b99b03caa213ee5ff67",
+ "readmeSource": "README.md#English",
+ "relations": [
+  {
+   "evidence": "Works with OpenAI, OpenRouter, NaraRouter, Groq, LM Studio, and self-hosted endpoints",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Works with OpenAI, OpenRouter, NaraRouter, Groq, LM Studio, and self-hosted endpoints",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Works with OpenAI, OpenRouter, NaraRouter, Groq, LM Studio, and self-hosted endpoints",
+   "plugin": "NaraRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Works with OpenAI, OpenRouter, NaraRouter, Groq, LM Studio, and self-hosted endpoints",
+   "plugin": "Groq",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Works with OpenAI, OpenRouter, NaraRouter, Groq, LM Studio, and self-hosted endpoints",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Local vault memory and context-aware AI chat that indexes Markdown notes and retrieves passages via hybrid search for any OpenAI-compatible API.",
+ "tags": [
+  "rag",
+  "embeddings",
+  "openai-compatible",
+  "persian",
+  "semantic-search",
+  "ai-chat"
+ ],
+ "textHash": "9b4d251ef1f8416bf4a56f303598a5858affe027"
+}

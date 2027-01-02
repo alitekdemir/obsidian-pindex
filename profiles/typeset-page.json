@@ -1,0 +1,64 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export notes to Word, PDF and Google Docs",
+  "Fix typography during export",
+  "Embed vault and web images",
+  "Generate cover pages and tables of contents",
+  "Render LaTeX math and Mermaid charts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a web publishing tool; it exports Obsidian notes to Word, PDF and Google Docs.",
+ "extras": "Exports are built on the Typeset.page API over the internet; notes and embedded images are sent to an external server and not processed locally.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Obsidian lacks built-in export to formatted Word, PDF and Google Docs documents without external tools like Pandoc.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "303365c40d2d9b26288a2557595b3ba057c52c8b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Export to Google Docs",
+   "plugin": "Google Docs",
+   "type": "integrates"
+  },
+  {
+   "evidence": "No Pandoc to install.",
+   "plugin": "Pandoc",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Export converter that turns Obsidian notes into Word, PDF and Google Docs documents with typography fixes, tables, math and charts.",
+ "tags": [
+  "mermaid",
+  "google-drive",
+  "syntax-highlighting"
+ ],
+ "textHash": "0fc2126042db8210c51f82cba02808fc6a7ecc74"
+}

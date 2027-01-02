@@ -1,0 +1,72 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Import Confluence pages into local Markdown notes on manual trigger",
+  "Show read-only diff preview before writing anything to the note",
+  "Convert Confluence storage format to Markdown with hybrid table support",
+  "Download Confluence attachment images beside the note with host and size limits",
+  "Record pulled page version in note frontmatter"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; API token stored unencrypted in data.json — exclude from shared/synced vaults; pre-1.0.8 'Push to Confluence' action was removed entirely in 1.0.8.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Team documentation lives in Confluence while working notes stay in Obsidian, with no safe read-only way to pull specific pages into local Markdown notes.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "25d0f01e0e41a6972dbdcf52717627b746f36ecc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "imports Confluence pages into local Markdown notes",
+   "plugin": "Confluence",
+   "type": "integrates"
+  },
+  {
+   "evidence": "no external tools such as Pandoc or command-line converters are required",
+   "plugin": "Pandoc",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Confluence",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Confluence API token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "One-way Confluence-to-Markdown importer that pulls pages into local notes with a read-only diff preview before anything is written.",
+ "tags": [
+  "confluence",
+  "api-key",
+  "read-only",
+  "one-way-sync",
+  "diff",
+  "html-to-markdown"
+ ],
+ "textHash": "9f6e48977cb1fa0d689092af604b2daa00bea1cf"
+}

@@ -1,0 +1,61 @@
+{
+ "also": [
+  "syncing",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search deleted files by name and folder",
+  "Filter by folder, type, date, and device",
+  "Preview the last version before deletion",
+  "Restore files individually or in bulk",
+  "Show whether Sync retains file content"
+ ],
+ "coreOverlap": {
+  "features": [
+   "File recovery",
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a local or vault-trash manager; it only shows files deleted through Obsidian Sync.",
+ "extras": "Uses Obsidian's undocumented internal Sync API (checked on Obsidian 1.15.1); if a future version changes it the plugin shows a message and does nothing else. Requires an active Obsidian Sync subscription with the core Sync plugin connected to a remote vault. Makes no network requests and has no telemetry; the Settings tab includes static promotional links.",
+ "intent": "improve",
+ "intentEvidence": "Trash Explorer for Sync shows the same files in a full workspace tab that you can search and sort.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "backup",
+ "problem": "Obsidian Sync keeps deleted files on its server, but the core Deleted files dialog is one long list with no search, filters, or folders.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "1dc44804aecae4dd25447a88a7d4d72ec69307a3",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Obsidian Sync",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "core Sync plugin",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Searchable workspace tab that finds, previews, and restores files deleted through Obsidian Sync.",
+ "tags": [
+  "obsidian-sync",
+  "trash",
+  "version-history",
+  "file-explorer"
+ ],
+ "textHash": "b60f0f6855627fdcce7ef355d2187902732d042d"
+}

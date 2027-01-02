@@ -1,0 +1,61 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish active note to Cloudflare Worker",
+  "Include linked notes by depth",
+  "Upload referenced local assets",
+  "Bind custom domain to Worker",
+  "List and unpublish published notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Creates a private Worker and D1 database in the user's Cloudflare account; individual files are limited to 20 MB and binding a root domain may affect existing routes on that domain.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Obsidian notes stay local, so publishing the active note with its linked pages and assets to a stable web link takes manual setup and uploading.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "a8be4849a42a349b032014b464322ae6a38604a5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Once your Cloudflare account is connected, publish the active Obsidian Markdown note with one click.",
+   "plugin": "Cloudflare",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Cloudflare account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "One-click publisher that publishes the active note and linked pages to a Cloudflare Worker site with a stable link.",
+ "tags": [
+  "cloudflare",
+  "cloudflare-workers",
+  "share-links",
+  "static-site",
+  "wikilinks"
+ ],
+ "textHash": "17a5e09176b013d223297cc06895084c8222a311"
+}

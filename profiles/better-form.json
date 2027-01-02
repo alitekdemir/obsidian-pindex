@@ -1,0 +1,123 @@
+{
+ "also": [
+  "import",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Log workouts in gym, calisthenics, kettlebell, running, swimming and jump rope with RPE and duration",
+  "Track recovery via morning check-ins, readiness scores and sleep, HRV and load trends",
+  "Give training, recovery and nutrition recommendations with sources and evidence labels",
+  "Import runs from GPX, TCX and FIT files, Garmin Connect, Strava and Runna",
+  "Export the weekly plan as .ics events and upcoming runs as .fit workouts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a form builder or note formatter; it is a training log for workouts, recovery and nutrition.",
+ "extras": "Disclaimer: not a medical app, diagnoses nothing; nutrition is an estimate (±10%). Version 0.7.1 in development; only part of the features has been tried in Obsidian so far (Testing status). Interface in English and Czech; the directory notes the plugin passed automated checks but wasn't manually reviewed by Obsidian staff.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian has no built-in way to log workouts, track recovery, or get training and nutrition advice whose sources you can check.",
+ "profiledAt": "2026-12-31",
+ "provider": "PrimeIntellect",
+ "readmeHash": "b272941e6275f944ea0d3b0074ddfd65a7a5ff9e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync has been tried against a real account, including on a phone.",
+   "plugin": "Strava",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Garmin lets you create a free personal key for reading your own data",
+   "plugin": "Garmin Connect",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Runna has no public API, but it shares your plan as a private calendar link",
+   "plugin": "Runna",
+   "type": "integrates"
+  },
+  {
+   "evidence": "steps, sleep duration, HRV, resting heart rate and weight from CSV, Apple Health (export.xml from Export All Health Data)",
+   "plugin": "Apple Health",
+   "type": "integrates"
+  },
+  {
+   "evidence": "strength workout history from Strong and Hevy exports (CSV)",
+   "plugin": "Strong",
+   "type": "integrates"
+  },
+  {
+   "evidence": "strength workout history from Strong and Hevy exports (CSV)",
+   "plugin": "Hevy",
+   "type": "integrates"
+  },
+  {
+   "evidence": "All keys are described in docs/schema.md, with examples for Bases and Dataview.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Elonga doesn't show rMSSD, so without it its Readiness score stands in for the HRV part",
+   "plugin": "Elonga",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Garmin Connect",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Garmin Connect personal API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Strava",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Strava subscription",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Runna",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Apple Health",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Training log for Obsidian: log workouts, track recovery, get daily training and nutrition recommendations with sourced advice in plain Markdown notes.",
+ "tags": [
+  "fitness",
+  "nutrition",
+  "habit-tracking",
+  "streaks",
+  "badges",
+  "goals"
+ ],
+ "textHash": "ea02fe37285b5cf0d5d74a2640a57f4682af2a62"
+}

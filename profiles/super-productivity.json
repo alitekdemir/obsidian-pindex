@@ -1,0 +1,65 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import unchecked daily-note tasks to Super Productivity",
+  "Match hashtags to existing Super Productivity tags",
+  "Count unchecked tasks in status bar",
+  "Skip previously imported tasks",
+  "Test Super Productivity connection"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Access token is saved unencrypted in data.json; desktop-only connection via local REST API, with no background sync or writeback to the daily note.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Tasks written as checkboxes in today's daily note do not appear in Super Productivity's Today view without manual re-entry.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "86ae477c0253bc22c031667d2f65c1fc2bebf82c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect directly to Super Productivity's built-in local REST API.",
+   "plugin": "Super Productivity",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Super Productivity desktop",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Super Productivity local REST API access token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Obsidian plugin that imports unchecked tasks from today's daily note into Super Productivity, matching hashtags to existing tags.",
+ "tags": [
+  "daily-notes",
+  "checkboxes",
+  "rest-api"
+ ],
+ "textHash": "7efb65e53bfa228e5e175a592e663685cab7b994"
+}

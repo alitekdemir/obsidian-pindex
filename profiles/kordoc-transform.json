@@ -1,0 +1,72 @@
+{
+ "also": [
+  "export",
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Convert HWP, HWPX, HWPML, PDF, Excel, Word and PowerPoint files to Markdown",
+  "Preview and edit HWPX paragraph, heading and table-cell text",
+  "Export the current Markdown note to HWPX",
+  "Batch-convert files and watch vault folders for new documents",
+  "Run document tools and expose read-only tools to AI agents via a local MCP server"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; the OCR add-on is Windows x64 only, ships as a separate GitHub-release ZIP and must be reinstalled after every plugin update; an optional completion webhook sends file name, result path and success flag; when HWPX Exporter is enabled its export item takes precedence in the file-explorer menu.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Obsidian cannot open Korean office documents such as HWP, HWPX, PDF, Excel, Word or PowerPoint, so they must be converted outside the vault or with online services before they can be used as notes.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "876f86425905142f1a92fce36a0ac08cacada7b8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "unofficial plugin built on the MIT-licensed kordoc library",
+   "plugin": "kordoc library",
+   "type": "integrates"
+  },
+  {
+   "evidence": "When HWPX Exporter is enabled, its own export item is used",
+   "plugin": "HWPX Exporter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Verbex is currently the only agent host that implements agentinterop v1",
+   "plugin": "Verbex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "kordoc-transform OCR add-on pack (Windows x64)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Offline converter that turns Korean office documents into Markdown notes inside Obsidian, previews and edits HWPX, and exports Markdown back to HWPX.",
+ "tags": [
+  "korean",
+  "docx",
+  "excel",
+  "pptx",
+  "offline",
+  "mcp",
+  "redaction"
+ ],
+ "textHash": "9ae5ace97f64d8087f531e51a96a48081de60b55"
+}

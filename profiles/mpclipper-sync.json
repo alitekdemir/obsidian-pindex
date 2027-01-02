@@ -1,0 +1,71 @@
+{
+ "also": [
+  "integrations",
+  "bases"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Markdown notes one-way from S3-compatible buckets into a local inbox folder",
+  "Inspect live sync progress, history, and failures in the Sync Center dashboard",
+  "Generate .base databases from shared YAML frontmatter across synced notes",
+  "Map cloud prefixes to local folders with live path preview and date-subfolder options",
+  "Export and import settings with secret redaction and schema validation"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not two-way sync; it one-way pulls Markdown notes from S3-compatible cloud storage without overwriting or deleting local edits.",
+ "extras": "Privacy: direct device-to-bucket connections only with no telemetry; credentials and sync state stored locally under <configDir>/plugins/mpclipper-sync/.",
+ "intent": "improve",
+ "intentEvidence": "Create a ready-to-use .base database directly from the Sync Center",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Built for inbox-style clipping workflows where external services write .md files to cloud storage and Obsidian pulls new notes safely without ever overwriting or deleting your local edits.",
+ "primary": "syncing",
+ "problem": "External clipping services write .md notes to S3-compatible cloud storage, but Obsidian has no safe way to pull them into the vault without overwriting local edits or deleting local files.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "3637082e8a13c18c41238806c088b2c506610c28",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Obsidian Bases core plugin required only if opening generated .base files",
+   "plugin": "Obsidian Bases",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "S3-compatible cloud storage bucket (AWS S3, Cloudflare R2, Aliyun OSS, Tencent COS, or MinIO)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "read-only Access Key / Secret Key with ListBucket and GetObject permissions",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Obsidian Bases core plugin",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "One-way incremental sync of Markdown notes from S3-compatible cloud storage into the vault, with a Sync Center dashboard and Bases generator.",
+ "tags": [
+  "s3",
+  "one-way-sync",
+  "inbox",
+  "yaml"
+ ],
+ "textHash": "158430ee09ae3dedded40c4ed2e7bf48c4382031"
+}

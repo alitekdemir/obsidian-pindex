@@ -1,0 +1,67 @@
+{
+ "also": [
+  "editing",
+  "properties"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Edit a link's display text",
+  "Edit target and alias in one pop-up",
+  "Suggest notes and headings for internal targets",
+  "Open the editor with Alt + click or the context menu",
+  "Edit links in properties and Bases"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Properties view",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a link checker or broken-link manager; it only rewrites the text and target of an existing link.",
+ "extras": "Detailed documentation is an interactive demo vault published as a website or downloadable zip; beta builds install via BRAT; the internal id stays edit-link-alias for backward compatibility.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The plugin started as one command that edited a link's alias, then grew to edit a link's text and target together, which prompted a new name.",
+ "primary": "links",
+ "problem": "Changing what a link says or where it points means hunting for the pipe character or brackets in raw Markdown, and links inside properties and Bases are awkward to rewrite.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "047c8b63b4d7bae90866f9018ede025c5e87885b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same goal: pop-up link editing; opens on Alt + click, so plain click still navigates",
+   "plugin": "Better Links",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal, different UI: a pop-up for the alias and the target; plain click still navigates",
+   "plugin": "Better Link Clicker",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Covers part of it: also wikilinks, properties and Reading view; no paste menu, mentions or tags",
+   "plugin": "Smart Links and Tags",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Pop-up editor for a link's display text and target, in notes, properties and Bases, opened by command, context menu or Alt + click.",
+ "tags": [
+  "wikilinks",
+  "aliases",
+  "context-menu",
+  "external-links"
+ ],
+ "textHash": "eafe3173488774534f68b0545663d9f5082e87e6"
+}

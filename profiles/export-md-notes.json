@@ -1,0 +1,82 @@
+{
+ "also": [
+  "images"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export Markdown notes as paginated cards at platform aspect ratios or one full-length long image",
+  "Style exports live with cover, avatar, fonts, colors, textures, watermark and margins",
+  "Auto-fetch video covers for Bilibili/YouTube/Douyin embeds",
+  "Render Dataview and DataviewJS query results in exports",
+  "Convert gif/mp4/mov pages into Live Photos on macOS"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Despite the name, it does not export Markdown files or convert notes to other text formats; it renders notes as images (PNG/JPG/PDF cards or long images).",
+ "extras": "Not yet submitted to the official Obsidian community plugin directory; manual Release install only, with a ~37MB zip due to bundled open-source Chinese fonts (removable via assets/fonts/).",
+ "intent": "alternative",
+ "intentEvidence": "Export MD notes is a derivative work built on top of these MIT-licensed projects",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Obsidian cannot turn a note into a shareable image, so users manually screenshot and stitch pages for social platforms.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "6c75878a7776d84b60006ce1006253879dd700f1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "zhy9495/obsidian-xhs-longform (MIT) — base for paginated card export and mobile support",
+   "plugin": "zhy9495/obsidian-xhs-longform",
+   "type": "fork"
+  },
+  {
+   "evidence": "zhouhua/obsidian-export-image (MIT) — reference for long-image/article export",
+   "plugin": "zhouhua/obsidian-export-image",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Dataview / DataviewJS query results render correctly in exports (requires the Dataview plugin)",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Auto-fetch covers for embedded Bilibili / YouTube / Douyin videos",
+   "plugin": "Bilibili / YouTube / Douyin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Photos app",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Markdown-to-image exporter that renders notes as paginated social-platform cards or one full-length long image, with live preview and local processing.",
+ "tags": [
+  "xiaohongshu",
+  "tiktok",
+  "watermark",
+  "dataview",
+  "handwriting",
+  "macos"
+ ],
+ "textHash": "b169e6d175cb8ee17ce6e8a9748db01a4ab81168"
+}

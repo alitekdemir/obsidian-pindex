@@ -1,0 +1,74 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Rank related notes from a local index",
+  "Search notes by meaning through an embedding endpoint",
+  "Answer questions with grounded RAG chat",
+  "Restructure notes into templates with Smart Apply",
+  "Reformat selected text with mechanical or LLM transforms"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only MCP server exposes the index to agents; plugin API v1 is marked experimental; CLI commands require Obsidian 1.12.2+; full guides live in docs/.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To keep retrieval identical on every synced device without a daemon, VPN or on-device LLM.",
+ "primary": "ai",
+ "problem": "Obsidian's built-in search matches keywords, so finding notes by meaning or asking questions across the vault means leaving the app or sending notes to a cloud service.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "5d25236f1aa735d37a8bfa8746199afe2601c05d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Vault Retrieval reports its LLM calls to it",
+   "plugin": "LLM Lab",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible embedding endpoint (e.g. Ollama)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible chat LLM endpoint (e.g. LM Studio)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key for hosted providers",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Local retrieval plugin that ranks related notes offline, runs semantic search, and chats with your vault through a configurable LLM endpoint.",
+ "tags": [
+  "semantic-search",
+  "rag",
+  "local-llm",
+  "embeddings",
+  "ollama",
+  "mcp",
+  "ai-chat",
+  "offline"
+ ],
+ "textHash": "1b1a9d96816499174c0622741c3994c8550dc6f9"
+}

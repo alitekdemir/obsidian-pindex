@@ -1,0 +1,71 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read notes or selections aloud with system voices",
+  "Export notes or selections as WAV files with downloadable Piper voices",
+  "Transcribe audio files into notes via a local service or Apple Shortcut",
+  "Dictate speech into the editor with live dictation",
+  "Control playback and export from sidebar, status bar, commands and CLI"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an audio recorder or recording interface; it reads notes aloud, exports WAV files and transcribes existing audio.",
+ "extras": "WAV export and downloadable voices are desktop-only; mobile uses an Apple Shortcut. Voice downloads are opt-in, checksum-verified and stored in Obsidian's browser cache. Requires Obsidian 1.16.2 or newer.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To read notes aloud and turn them into WAV files locally, with no cloud, no account and no Python.",
+ "primary": "audio",
+ "problem": "Obsidian has no built-in way to read notes aloud, export speech as audio files, or turn recordings into text without cloud services.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "a00f72bdd7653747931c111085634d392f18c93b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The companion program is audio-ui — speech recognition (Parakeet) running locally on Apple Silicon.",
+   "plugin": "audio-ui",
+   "type": "integrates"
+  },
+  {
+   "evidence": "an Apple Shortcut transcribes audio files and turns text into a spoken-word file",
+   "plugin": "Apple Shortcut",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "audio-ui",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Apple Shortcuts",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Local text-to-speech and transcription tool that reads notes aloud, exports WAV files and transcribes audio files.",
+ "tags": [
+  "text-to-speech",
+  "speech-to-text",
+  "transcription",
+  "apple-shortcuts",
+  "local-first",
+  "offline",
+  "privacy"
+ ],
+ "textHash": "ecc67dcef1107670d75a6cfb9cc84f895c379878"
+}

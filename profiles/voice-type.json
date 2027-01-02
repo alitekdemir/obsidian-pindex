@@ -1,0 +1,72 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Dictate live speech into notes, frontmatter, titles, search bars, and modals",
+  "Transcribe audio and video files offline, singly or in batches with time-range selection",
+  "Record meeting audio as compact WAV alongside live transcripts",
+  "Save transcripts as Markdown notes with customizable frontmatter templates",
+  "Recover partial transcripts after crashes and resume transcription from a timestamp"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "First run downloads the TinyASR engine, Silero VAD, and language packs from GitHub (raw.githubusercontent.com) and caches them in browser storage; works fully offline afterward. License GPL-3.0-or-later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian has no built-in speech-to-text, and cloud transcription services send audio off-device and require internet, API keys, or subscriptions.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "e8cfff57621f97355612635d920dfd23c8bcd5e2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Integrates natively with the Persian Calendar plugin API (with built-in Jalali fallback if not installed).",
+   "plugin": "Persian Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Powered by TinyASR.",
+   "plugin": "TinyASR",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Powered by TinyASR and Silero VAD running inside a dedicated Web Worker",
+   "plugin": "Silero VAD",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Persian Calendar",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Offline, privacy-first speech-to-text plugin with live dictation, audio-file transcription, meeting recording, and Markdown note saving.",
+ "tags": [
+  "speech-to-text",
+  "offline",
+  "transcription",
+  "multilingual",
+  "persian",
+  "privacy"
+ ],
+ "textHash": "1ca2c2d57c7dc89d1c9549db33e50b2ae62e3fc3"
+}

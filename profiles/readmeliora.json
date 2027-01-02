@@ -1,0 +1,68 @@
+{
+ "also": [
+  "research"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync highlights into one note per article",
+  "Save full article text as library notes",
+  "Filter synced items by label or highlight status",
+  "Customize note names, headers and highlights with Nunjucks templates",
+  "Add a line with links to today's daily note after a sync"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Beta; plugin and ReadMeliora account are free. Sync is one-way only and a paired vault can only read. ReadMeliora limits article text to 1,000 per day. Saved text is sanitized, which can leave an invisible character and strip code block languages. Needs Obsidian 1.6.6 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Highlights and saved articles collected in a read-later app stay outside the vault, so they cannot be linked, searched or annotated alongside existing notes.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "6a5c21fcf55abd963c8f3d64d84c5be08b1d8c48",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It connects to readmeliora.com to fetch your highlights, labels, screenshot images",
+   "plugin": "ReadMeliora",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The Logseq plugin has a copy of core/: change it here, then update the copy there.",
+   "plugin": "ReadMeliora for Logseq",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "ReadMeliora account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "One-way sync of ReadMeliora read-later highlights and article text into per-article vault notes, with templates, filters and daily-note links.",
+ "tags": [
+  "read-later",
+  "highlights",
+  "articles",
+  "one-way-sync",
+  "daily-notes",
+  "callouts"
+ ],
+ "textHash": "c818a95598d563de18bbaedce2ac947165f73697"
+}

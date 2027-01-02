@@ -1,0 +1,65 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Display filtered OpenTodo task lists in code blocks",
+  "Complete, edit, reschedule, and delete tasks inline",
+  "Create tasks with quick-add syntax and name suggestions",
+  "Build filter blocks with a visual builder",
+  "Queue offline changes and sync them with the server"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a templating shortcode engine; it renders OpenTodo task lists from filter queries written in opentodo code blocks.",
+ "extras": "Requires Obsidian 1.13.2 or later; tested with OpenTodo 1.25.1. No real-time updates: changes made in the OpenTodo app appear only at the next poll (30 seconds by default). The offline queue has no size limit, and queued edits or deletions cannot be dropped individually. The API token is stored in Obsidian's secret storage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author built it to bridge OpenTodo, used for tasks, and Obsidian, used for notes, so tasks can be shown and changed inside notes.",
+ "primary": "integrations",
+ "problem": "Tasks managed in OpenTodo and notes written in Obsidian live in separate apps, so viewing and updating tasks while writing means switching away.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "fcdb02f543de3d6707b1d1421ddd30c234ca20b2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin uses the same sync protocol as the OpenTodo application",
+   "plugin": "OpenTodo",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenTodo server exposing the v1 API",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenTodo API token with full scope",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Embeds filtered OpenTodo task lists in notes via code blocks, with inline completion, editing, and task creation synced to an OpenTodo server.",
+ "tags": [
+  "query-language",
+  "offline",
+  "quick-capture",
+  "localization"
+ ],
+ "textHash": "842e06a57a7cc49b4f1f560b6bb879b7ee79ba2f"
+}

@@ -1,0 +1,80 @@
+{
+ "also": [
+  "review",
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Review pending agent writes with diffs",
+  "Approve or reject hash-bound changes",
+  "Snapshot and roll back edited notes",
+  "Record a searchable change timeline",
+  "Export audit bundles as JSON or CSV"
+ ],
+ "coreOverlap": {
+  "features": [
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; file bridge is experimental; local API binds to 127.0.0.1 with a Bearer token; no telemetry; not an OS sandbox.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Chat diffs vanish on restart, miss shell changes, and never tell the agent that approval was revoked, leaving no durable record of who changed what.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "41d3caa931f0770c25cf4847561340945e18be81",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "One-click client setup supports 14 clients: OpenCode, Qoder (+ CN), Claude Desktop, Claude Code",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cursor, Cline (CLI + VS Code), Gemini CLI, Windsurf (+ Next)",
+   "plugin": "Cursor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "optional Ollama embeddings are loopback-only with automatic fallback",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "MCP-capable agent client",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Local audit layer that reviews, approves, snapshots and timelines AI agent writes into an Obsidian vault.",
+ "tags": [
+  "ai-agents",
+  "mcp",
+  "diff",
+  "version-history",
+  "timeline",
+  "local-first",
+  "privacy",
+  "provenance"
+ ],
+ "textHash": "56e2fe8497a28973c4dc3acbb9b6ea0a552ee39b"
+}

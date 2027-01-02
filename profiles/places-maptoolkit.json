@@ -1,0 +1,76 @@
+{
+ "also": [
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render Maptoolkit vector maps with outdoor overlays",
+  "Search POIs by text, map bounds or coordinates",
+  "Request elevation samples and visible terrain tiles",
+  "Get directions, route details and isochrones",
+  "Snap and match tracks to roads"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a stand-alone map app; it only supplies Maptoolkit maps and services to the Places plugin.",
+ "extras": "Interactive examples, configuration options and usage details live in the sandbox, not in this README.",
+ "intent": "improve",
+ "intentEvidence": "Map provider for Places using Maptoolkit, with vector maps and outdoor overlays.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Places lacks a Maptoolkit map provider for vector maps, outdoor overlays, POI search, elevation, routing and track matching.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "46c44056b53166b4b9904b5392f0ccfd35034b84",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is not a stand-alone plugin, to use, install along side Places.",
+   "plugin": "Places",
+   "type": "extends"
+  },
+  {
+   "evidence": "Map provider for Places using Maptoolkit, with vector maps and outdoor overlays.",
+   "plugin": "Maptoolkit",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Vector maps and image alignment",
+   "plugin": "maplibre-gl",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Map rendering, overlays, search and routing",
+   "plugin": "places-shared",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Places",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Maptoolkit",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Map provider for Places that adds Maptoolkit vector maps with outdoor overlays, POI search, elevation, routing, isochrones and track matching.",
+ "tags": [
+  "maps",
+  "api-key"
+ ],
+ "textHash": "49accf2b73fbe9ec18b9aca3d6475e1c5d0f19d6"
+}

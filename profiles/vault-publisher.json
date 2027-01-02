@@ -1,0 +1,115 @@
+{
+ "also": [
+  "export",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render notes through Obsidian and serialize static HTML",
+  "Publish sites to GitHub Pages via the Git Data API",
+  "Preserve Dataview, Bases and Mermaid output",
+  "Publish HTML prototypes and referenced assets as-is",
+  "Encrypt sites with a password and add review comments"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only and requires Obsidian 1.7.2 or later; publishing needs a running desktop Obsidian and cannot rebuild on a server. Known issues include unproven scale and no incremental publish for locked sites.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Dataview, Datacore, Bases and Mermaid output exists only inside a running Obsidian, so the author renders notes through Obsidian itself.",
+ "primary": "publishing",
+ "problem": "Publishers that convert Markdown outside Obsidian cannot preserve Dataview, Bases or Mermaid output, and static-site generators leave setup to the user.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "ce0840ccb5ddd04d104737e0cdca02b867531c45",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With Terminus installed, the preview can open there as well as in your system browser",
+   "plugin": "Terminus",
+   "type": "integrates"
+  },
+  {
+   "evidence": "This needs Design Canvas 0.8.2 or later.",
+   "plugin": "Design Canvas",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin commits the built site through the Git Data API and points GitHub Pages at the branch.",
+   "plugin": "GitHub Pages",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Shared comments through GitHub issues.",
+   "plugin": "GitHub issues",
+   "type": "integrates"
+  },
+  {
+   "evidence": "An open comment can be filed as an issue in GitHub, Jira or Asana",
+   "plugin": "Jira",
+   "type": "integrates"
+  },
+  {
+   "evidence": "An open comment can be filed as an issue in GitHub, Jira or Asana",
+   "plugin": "Asana",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A site owner can add their own small sign-in service, a Cloudflare Worker and a GitHub App",
+   "plugin": "Cloudflare Worker",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code sessions running in it can use.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Terminus",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Design Canvas",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Cloudflare",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Publishes an Obsidian vault as a static website rendered by Obsidian, preserving Dataview, Bases and Mermaid output.",
+ "tags": [
+  "static-site",
+  "github-pages",
+  "github",
+  "dataview",
+  "mermaid",
+  "password-protection",
+  "comments"
+ ],
+ "textHash": "2ba60972a35f57461c6e77a0b9ca79e57fe30448"
+}

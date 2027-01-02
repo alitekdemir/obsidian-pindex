@@ -1,0 +1,58 @@
+{
+ "also": [
+  "attachments",
+  "links"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Scan broken wikilinks, embeds, and relative links with fuzzy repair suggestions",
+  "Find orphaned attachments and unlinked notes sorted by byte size",
+  "Lint YAML frontmatter for unclosed blocks, tabs, duplicate keys, and unquoted colons",
+  "Profile community plugins by main.js bundle weight",
+  "Compute a vault health score and detect duplicate notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: free tier with a per-scan repair allowance (10 broken links, 10 orphaned attachments moved to _vaultdoctor-trash/); one-time $15 Pro on up to 3 devices unlocks bulk repairs, duplicate archiving, and Markdown/CSV audit reports. Scanning is 100% local with zero external requests for free users; Pro license validation makes one network call with a 7-day offline grace window. Overview and pricing at limeline.dev.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian has no built-in vault health check, so broken links, orphaned attachments, duplicate notes, and frontmatter errors pile up unnoticed.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "07a3d2d79c2aaebe895adba83823ae3e966eb9c7",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Limeline VaultDoctor Pro",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Local vault health auditor that finds broken wikilinks, orphaned attachments, duplicate notes, frontmatter errors, and heavy plugins.",
+ "tags": [
+  "vault-health",
+  "broken-links",
+  "orphan-notes",
+  "duplicate-detection",
+  "fuzzy-search",
+  "plugin-management"
+ ],
+ "textHash": "afc0f5ee8c6f8659f9c2297e29a3cb46536ac2c9"
+}

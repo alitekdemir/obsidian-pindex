@@ -1,0 +1,69 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "File incoming Telegram messages and attachments into notes using rules",
+  "Answer task-due reports from allowed chats with /tasks commands",
+  "Serve whole notes or sections through custom note commands",
+  "Register and manage the bot's public command menu on Telegram",
+  "Download attachments into media folders and embed them in notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a hosted bot or service; it runs inside Obsidian and needs your own bot token from @BotFather.",
+ "extras": "Desktop only; long polling requires Obsidian to stay open. Bot token stored in plain text in data.json; the command menu is public.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian cannot capture messages sent to a Telegram bot into notes or answer task queries from Telegram without leaving the vault.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "88b2711d68249ff3f8ff685d6ede481570edeae6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Tasks are read in the Tasks plugin's emoji format",
+   "plugin": "Tasks plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin uses the Telegram Bot API for token checks",
+   "plugin": "Telegram Bot API",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Telegram account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "bot token from @BotFather",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Telegram bot connector that files incoming messages and attachments into notes by rules and answers task reports and note sections from allowed chats.",
+ "tags": [
+  "telegram",
+  "tasks-plugin",
+  "due-dates"
+ ],
+ "textHash": "c0974dca86bd492eba07d9e4b330b14a3b22d3e0"
+}

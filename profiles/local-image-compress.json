@@ -1,0 +1,54 @@
+{
+ "also": [
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Compress PNG and JPEG images locally with bundled WASM codecs",
+  "Batch-compress images in a note, folder, or the entire vault",
+  "Auto-compress new images and compress in the background after inactivity",
+  "Move compressed files over originals after creating backups",
+  "Cache processed files and report space savings"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "No network requests, telemetry, accounts, or payments; the README states codecs are bundled WASM in main.js (the manifest says 'system pngquant/mozjpeg'), and mobile inputs are capped at 25 MB / 50 MP with a single worker (desktop: 100 MB / 100 MP).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "images",
+ "problem": "Images embedded in notes can consume large amounts of disk space, and Obsidian has no built-in tool to compress them.",
+ "profiledAt": "2026-12-18",
+ "provider": "Decart",
+ "readmeHash": "47e4599e7dca23d0c46e1476c26a0652ee8e4be0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin temporarily disables the third-party plugin obsidian-paste-image-rename while compressing or moving files.",
+   "plugin": "obsidian-paste-image-rename",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Offline PNG/JPEG compressor using bundled pngquant/mozjpeg WASM codecs, with batch commands, background automation, cache, and pre-move backups.",
+ "tags": [
+  "image-compression",
+  "png",
+  "jpeg",
+  "offline",
+  "batch-processing",
+  "local-first"
+ ],
+ "textHash": "08933f5d9ee93d076840a5c6a11c5f75a136762c"
+}

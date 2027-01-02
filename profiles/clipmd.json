@@ -1,0 +1,92 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync cloud-extracted notes to vault",
+  "Bind account by QR code or API Key",
+  "Apply folder and template settings",
+  "Localize images in synced notes",
+  "Archive creator subscriptions"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Free cloud accounts have quotas and content limits; creator subscriptions require active Pro and permanent credits, and market-build local clipping needs the separate Clip2MD Desktop Tools plugin.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to capture web pages, WeChat shares, images and documents as searchable Markdown notes in the vault.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "844afdb9db93199d14ec6c36e3e6e4ec7a8dcec8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Local clipping extension, ID clipmd-desktop-tools: desktop only, requires the main plugin",
+   "plugin": "Clip2MD Desktop Tools",
+   "type": "extends"
+  },
+  {
+   "evidence": "Bind through WeChat QR authorization or an API Key; bind each device separately.",
+   "plugin": "WeChat",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Clip2MD account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Clip2MD API Key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Clip2MD Plus/Pro plans",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "FFmpeg",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "yt-dlp",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "whisper-cli",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Web clipping plugin that syncs cloud-extracted Markdown from web pages, WeChat shares, images and documents to the vault.",
+ "tags": [
+  "web-clipper",
+  "wechat",
+  "api-key",
+  "qr-code",
+  "xiaohongshu",
+  "bilibili",
+  "youtube",
+  "freemium"
+ ],
+ "textHash": "5fdede60b1ce8e97c864710f35a3bd082ab39aea"
+}

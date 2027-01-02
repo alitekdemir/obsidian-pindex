@@ -1,0 +1,67 @@
+{
+ "also": [
+  "data",
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse book notes as a cover grid or compact list",
+  "Read vault-stored EPUBs in paginated or scrolling mode",
+  "Log reading sessions to notes and Daily Notes",
+  "Download and store book covers for offline use",
+  "Import reading history from CSV exports"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a read-later or slide-deck tool; it manages a book library and reads EPUBs stored in the vault.",
+ "extras": "Part of the Deck Suite of library plugins; online lookups go only to Open Library and can be disabled for full offline use. The README states a 3 MiB cover limit in the features list but a 50 Kb cap in the privacy section.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian has no built-in way to browse a book collection visually, read EPUBs inside the app, or log reading sessions to notes.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "166667e6c02d668b1f9dcc8ad2bcb785205132f1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "User-initiated book searches and missing-metadata lookups",
+   "plugin": "Open Library",
+   "type": "integrates"
+  },
+  {
+   "evidence": "optionally scan a local folder (such as a Calibre archive) for EPUB/PDF/MOBI files",
+   "plugin": "Calibre",
+   "type": "integrates"
+  },
+  {
+   "evidence": "import reading history from Goodreads / StoryGraph CSV exports",
+   "plugin": "Goodreads",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Local book library and reading journal with a cover grid, built-in EPUB reader, and reading-session logging to notes.",
+ "tags": [
+  "epub",
+  "ebooks",
+  "reading-tracker",
+  "reading",
+  "open-library",
+  "daily-notes"
+ ],
+ "textHash": "8d87f1ab30bc277d30f5f5ea8c2a15fb26824d23"
+}

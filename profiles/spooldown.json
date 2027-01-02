@@ -1,0 +1,64 @@
+{
+ "also": [
+  "tasks",
+  "audio"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show open to-dos with owner and due date in a panel",
+  "List topics and recent notes from Spooldown files",
+  "Start a Spooldown recording from a ribbon button or command",
+  "Open a note or topic in the Spooldown app",
+  "Warn when editing a Spooldown file that changes won't sync back"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not the Spooldown app itself; it only reads Spooldown Markdown files in the vault and links back to the app.",
+ "extras": "Free plugin with no account needed; auto-saving every note into a vault folder requires Spooldown Pro, a paid plan in the app. Edits made in Obsidian never go back to the app (reminder shown, can be disabled), and to-dos are displayed but not ticked. The plugin makes no network requests and reads only Markdown files whose front matter schema starts with spooldown.note or spooldown.topic.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Voice notes made in the Spooldown app stay outside Obsidian, so their open to-dos and topics can't be seen there and recordings can't be started from Obsidian.",
+ "profiledAt": "2026-12-19",
+ "provider": "PrimeIntellect",
+ "readmeHash": "12c622e23d4abccd3234b4b15a3432735ea0fe8f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin connects those notes to the app and shows what's in them.",
+   "plugin": "Spooldown",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Spooldown",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Spooldown Pro",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Companion panel for Spooldown voice-note Markdown files: open to-dos, topics and recent notes, plus record and open-in-app actions.",
+ "tags": [
+  "ios",
+  "voice-memos",
+  "action-items",
+  "due-dates"
+ ],
+ "textHash": "de7862ba19587e4123f23891f6dd0a221ee5cafb"
+}

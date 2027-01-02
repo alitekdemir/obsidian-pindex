@@ -1,0 +1,96 @@
+{
+ "also": [
+  "ai",
+  "project-management"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Track project tasks as plain Markdown notes",
+  "Record agent work receipts with repository, branch and commit",
+  "Run verification commands against acceptance criteria",
+  "Queue tasks for human review and closing",
+  "Run goal-mode loops with budgets and stop conditions"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "The Obsidian plugin is one of several harness integrations (Claude Code, Codex, Hermes, Pi, OpenCode, Grok Bot); the medha binary is the runtime and the vault is the ledger, with no service, port or database. Detailed protocol, configuration and FAQ docs live in the repository.",
+ "intent": "alternative",
+ "intentEvidence": "comparison | how it sits next to Backlog.md, Task Master and Beads",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author ran agents all day across Claude Code, Codex and Hermes and found that the work happened but the record did not survive the terminal session.",
+ "primary": "tasks",
+ "problem": "Agent work leaves traces in terminals that get closed, so there is no durable record of who did what, how, and what proves it.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "4d092c2ebd241bf69bb02b99c44e12e3ac8059c4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "comparison | how it sits next to Backlog.md, Task Master and Beads",
+   "plugin": "Backlog.md",
+   "type": "alternative"
+  },
+  {
+   "evidence": "comparison | how it sits next to Backlog.md, Task Master and Beads",
+   "plugin": "Task Master",
+   "type": "alternative"
+  },
+  {
+   "evidence": "comparison | how it sits next to Backlog.md, Task Master and Beads",
+   "plugin": "Beads",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "medha CLI",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "git",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "bash",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "gh (authenticated)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "a reviewer that writes .medha/review.json",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Markdown task ledger for project notes that records agent work with evidence receipts, verification checks and review before a task closes.",
+ "tags": [
+  "ai-agents",
+  "agent-skills",
+  "claude-code",
+  "codex",
+  "plain-text",
+  "local-first",
+  "provenance"
+ ],
+ "textHash": "112973d5bfbc46fef04da44ea3502604b9c4166e"
+}

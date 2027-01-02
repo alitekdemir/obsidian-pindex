@@ -1,0 +1,61 @@
+{
+ "also": [
+  "ai",
+  "properties"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Suggest tags from key terms and proper nouns",
+  "Use vault tags as context for similar terms",
+  "Review and deselect suggestions before adding",
+  "Write selected tags to the YAML tags field",
+  "Configure system prompt and maximum suggestions"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Running the command sends the full note text and the vault's tag list to the configured endpoint, and the provider may charge fees; the API key is kept in Obsidian Secret Storage and only its name is saved in settings. Interface is in Japanese or English based on Obsidian's display language.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tags",
+ "problem": "Tagging notes by hand is slow, and Obsidian has no built-in way to propose tags from a note's content.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "2f1024e16db503f481b51ccb5af9ba8f016edd71",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible Chat Completions API",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key for the provider",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Suggests tags from key terms and proper nouns in the current note using an OpenAI-compatible API, for review before adding to frontmatter.",
+ "tags": [
+  "auto-tagging",
+  "llm",
+  "openai-compatible",
+  "yaml",
+  "byok"
+ ],
+ "textHash": "229d1576134ea40aef979bf0c4607e2e5b8b39c8"
+}

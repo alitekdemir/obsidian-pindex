@@ -1,0 +1,90 @@
+{
+ "also": [
+  "images",
+  "publishing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Auto-upload pasted or dropped images",
+  "Batch-upload, download, and rehost images in notes",
+  "Upload images via PicGo Cloud, PicGo app, or PicGo-Core backends",
+  "Publish notes to PicGo Pages and copy the link",
+  "Update or withdraw published notes anytime"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: some features and higher limits require a paid PicGo Cloud plan; withdrawing a note from PicGo Pages does not delete its uploaded files, and anyone with an uploaded file's link can open it. Max single file size is 100 MiB.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian keeps pasted images as local files with no built-in way to upload them to an image host or publish notes as web pages.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "21720e0212d19eefd650280b26d65c6509c7e334",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sign in to your PicGo Cloud account in settings.",
+   "plugin": "PicGo Cloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Works with PicGo Cloud, the PicGo desktop app (local or remote server), and PicGo-Core CLI.",
+   "plugin": "PicGo desktop app",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Uploading via the picgo CLI and its config",
+   "plugin": "PicGo-Core",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Web Clipper folder watching (Clippings/)",
+   "plugin": "Web Clipper",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "PicGo Cloud account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "PicGo desktop app",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "PicGo-Core CLI",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "PicGo Cloud paid plan",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Image uploader that auto-uploads pasted images via PicGo Cloud, PicGo app, or PicGo-Core, and publishes notes to PicGo Pages.",
+ "tags": [
+  "image-hosting",
+  "cli",
+  "freemium"
+ ],
+ "textHash": "a88218dd89e082039814636dac61c5cce1369831"
+}

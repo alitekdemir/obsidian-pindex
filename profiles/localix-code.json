@@ -1,0 +1,91 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with coding agents beside notes",
+  "Pass the open note, links and tags as context",
+  "Run several agent sessions at once",
+  "Connect to agents on other computers",
+  "Review agent changes and diffs"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a code editor or formatter; it is a chat client for coding agents run by a separate daemon.",
+ "extras": "Plugin talks only to localixd, has no telemetry and installs nothing; the agent may work outside the vault and sends attached content to its provider. Part of a larger MIT-licensed product with Mac, web, Android, VS Code, Figma and Chrome surfaces; full documentation is on an external site.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to run coding agents beside notes with the open note, links and tags as context.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "a54828d357f210cb733c53b33bfb6c3a70a00da0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Run Claude Code, Codex, Antigravity or any ACP agent on your own computers.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Run Claude Code, Codex, Antigravity or any ACP agent on your own computers.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code, Codex, Antigravity, GitHub Copilot, OpenCode or any ACP agent",
+   "plugin": "GitHub Copilot",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code, Codex, Antigravity, GitHub Copilot, OpenCode or any ACP agent",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "review the changes in a browser or in VS Code",
+   "plugin": "VS Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "localixd",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Localix Account",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "agent provider account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Obsidian chat panel that connects to coding agents like Claude Code and Codex through the localixd daemon on your computer.",
+ "tags": [
+  "ai-agents",
+  "claude-code",
+  "codex",
+  "claude",
+  "local-first"
+ ],
+ "textHash": "957a63f2498ea9db7f6f8889e5ba7dc4a1e8aadd"
+}

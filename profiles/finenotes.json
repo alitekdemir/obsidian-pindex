@@ -1,0 +1,99 @@
+{
+ "also": [
+  "pdf",
+  "ocr"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Handwrite with any stylus in real paginated notebooks",
+  "Recognize handwriting on-device for search, titles and links",
+  "Snap drawn shapes and annotate imported PDFs",
+  "Export notebooks and chosen pages as PDF",
+  "Record and transcribe audio while writing"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Do not run InkedMark in the same vault: both open .ink.md files. Notebooks made before 3.0 move to the new page-per-device layout on first save; an older FineNotes opens them read-only until updated. After an update Home may show one card about the developer's iPad app Notesome.",
+ "intent": "alternative",
+ "intentEvidence": "The purpose of this plugin is to be a complete alternative to those note-taking apps.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The author was tired of paid note-taking apps on the App Store such as Goodnotes and Notability, the bad performance of Apple Notes, companies keeping notes in their cloud (which Obsidian fixes), and painful sync compatibility between his Windows PC and Apple devices.",
+ "primary": "writing",
+ "problem": "Obsidian has no way to handwrite notes in real paginated notebooks like Goodnotes, with ink that stays exactly where you wrote it across iPad, phone and laptop.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "76a2ef960926e0e37e46a7ea1d6a1be0e4239a04",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Handwriting notebooks for any stylus, inspired by Goodnotes",
+   "plugin": "Goodnotes",
+   "type": "inspired"
+  },
+  {
+   "evidence": "tired of all the paid note-taking apps on the App Store, such as Goodnotes and Notability",
+   "plugin": "Notability",
+   "type": "alternative"
+  },
+  {
+   "evidence": "combined with the bad performance of Apple Notes as an alternative",
+   "plugin": "Apple Notes",
+   "type": "alternative"
+  },
+  {
+   "evidence": "FineNotes began as a fork of InkedMark by Pascal Crausaz, and has since been rewritten",
+   "plugin": "InkedMark",
+   "type": "fork"
+  },
+  {
+   "evidence": "Coming from GoodObsidian? Your settings carry over the first time FineNotes starts.",
+   "plugin": "GoodObsidian",
+   "type": "replaces"
+  },
+  {
+   "evidence": "On an iPad? Try Notesome, our native app for the same notebooks.",
+   "plugin": "Notesome",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Tools for lined paper, after Stylus Labs Write: erase by line, select by line",
+   "plugin": "Stylus Labs Write",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI service API key (Anthropic, OpenAI, Google, OpenRouter or custom endpoint)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible server such as Ollama or LM Studio",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Handwriting notebooks for any stylus: real pages, paper templates, shape snapping, PDF annotation and pictures, kept as plain Markdown files in the vault.",
+ "tags": [
+  "handwriting",
+  "stylus",
+  "pdf-annotation",
+  "offline",
+  "transcription",
+  "whisper"
+ ],
+ "textHash": "cad2b1cae57f175c38c145d2a351a22dd6b1bcb4"
+}

@@ -1,0 +1,65 @@
+{
+ "also": [],
+ "audience": [
+  "self-hosters",
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Configure the service URL and device token",
+  "Test the connection to the Akashic Records server",
+  "Show connection diagnostics",
+  "Store device tokens in Obsidian secret storage",
+  "Block plain HTTP except for localhost"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a local note archive or knowledge base; it connects the vault to a separately hosted service.",
+ "extras": "Early Phase 0; capture, processing and recall are planned but not implemented. Free and open source under MIT, with no telemetry, ads or payment. The README points to a separate setup guide, roadmap and API contract.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To turn captured material into durable, well-linked knowledge and support active recall through a self-hosted service.",
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to connect a vault to a self-hosted knowledge-processing service and verify that the link works across devices.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "7ea4df90a5ce1090bb44fc1ddf9055fd788a88da",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "install the BRAT plugin, then Add beta plugin → ChronoVortex07/akashic-records",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Akashic Records self-hosted server",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "device access token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Connector that links an Obsidian vault to a self-hosted Akashic Records service and tests the connection from desktop or mobile.",
+ "tags": [
+  "self-hosted",
+  "docker",
+  "secret-storage",
+  "rest-api",
+  "privacy"
+ ],
+ "textHash": "fc521e30f995458a7fb06a86ddcbcaa33bda1194"
+}

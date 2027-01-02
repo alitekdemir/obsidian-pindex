@@ -1,0 +1,82 @@
+{
+ "also": [
+  "ai",
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Transcribe images and PDFs to Markdown",
+  "Stream model output into a sidebar",
+  "Describe images with categories and tags",
+  "Refine transcripts with feedback",
+  "Review changes before overwriting notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Fully offline by default; non-destructive and idempotent; bundled pdf.js; API keys stored in Obsidian keychain; bilingual English/German UI; CLI commands.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Split out of vault-rag because image transcription is not RAG.",
+ "primary": "ocr",
+ "problem": "Images and PDFs in notes are not searchable or editable as text, and manual transcription is slow.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "8941097284b621ef5a1c72b25e4ac5520e20ce05",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Image to Markdown was split out of vault-rag 0.2.0",
+   "plugin": "vault-rag",
+   "type": "fork"
+  },
+  {
+   "evidence": "If the LLM Endpoint Manager plugin is installed, the endpoints (and their keys) come from it instead",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a new note can be passed to a Vault Crews crew",
+   "plugin": "Vault Crews",
+   "type": "integrates"
+  },
+  {
+   "evidence": "LM Studio ignores the request's model field and uses whatever model is loaded",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible vision model server (e.g. LM Studio)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key for hosted endpoints",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Transcribes images and PDFs embedded in notes into Markdown with a local or hosted vision LLM, streaming results into a sidebar.",
+ "tags": [
+  "llm",
+  "local-llm",
+  "vision-models",
+  "transcription"
+ ],
+ "textHash": "73f0899f781b5aa9af53dfca75feb9b4852d6f1b"
+}

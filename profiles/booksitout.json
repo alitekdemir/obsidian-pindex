@@ -1,0 +1,64 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Booksitout library, reviews and reading notes into vault notes",
+  "Create one note per book with status, rating and dates",
+  "Fetch changed books on startup and every 5 minutes (1-60 configurable)",
+  "Preserve user-written content, added properties and tags",
+  "Move untouched notes to trash when a book is deleted in Booksitout"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "One-way sync only (Booksitout to Obsidian); the API token is stored in Obsidian's secret storage per device, and Booksitout logs failed requests (path, IP address, app version). Cover images in notes load from external hosts. README is bilingual Korean/English.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to bring a Booksitout reading library, ratings, reviews and reading notes into vault notes.",
+ "profiledAt": "2026-12-31",
+ "provider": "Decart",
+ "readmeHash": "7e1ef54df1ab087df5c4027964fbcbecba9b4359",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Keeps your Booksitout library in your vault: one note per book",
+   "plugin": "Booksitout",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Booksitout account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Booksitout API token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "One-way sync integration that keeps a Booksitout library in the vault as one note per book with status, rating, dates, review and reading notes.",
+ "tags": [
+  "one-way-sync",
+  "reading-tracker",
+  "reading",
+  "api-key",
+  "secret-storage"
+ ],
+ "textHash": "e1725d6e24e74dc686f6a135141e3371d3dcd7c7"
+}

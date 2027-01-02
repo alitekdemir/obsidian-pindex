@@ -1,0 +1,61 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Bundle the active note, a folder, wikilinks, and backlinks into one prompt",
+  "Show live note, word, and approximate token counts",
+  "Strip YAML frontmatter before copying",
+  "Detect and redact API keys and secrets",
+  "Export as Markdown or XML and save bundles to the vault"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an in-vault AI assistant; it only assembles a prompt bundle that you copy and paste into ChatGPT, Claude, or Gemini yourself.",
+ "extras": "Freemium: the free tier caps bundles at 15 notes; Pro ($15 one-time, up to 5 devices) adds unlimited notes, configurable wikilink hop depth, backlink expansion, XML prompt tags, one-click redaction, and saving bundles to the vault. The README's privacy section is cut off mid-sentence.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Getting several related notes into an AI chat means copying them one by one, with no token count and a risk of pasting in API keys.",
+ "profiledAt": "2026-12-31",
+ "provider": "Decart",
+ "readmeHash": "807afe576f44fac0305fe6896e7765277b129794",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Pro Lifetime license ($15 one-time via Dodo Payments)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "ChatGPT, Claude, or Gemini (to paste the prompt into)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Note bundler that combines notes, folders, wikilinks, and backlinks into a single token-counted Markdown or XML prompt for ChatGPT, Claude, and Gemini.",
+ "tags": [
+  "prompts",
+  "api-key",
+  "redaction",
+  "token-usage",
+  "wikilinks",
+  "backlinks",
+  "local-first",
+  "xml"
+ ],
+ "textHash": "924ab2fb01e9857b9ee43209c9190bd94d5bcf6a"
+}

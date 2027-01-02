@@ -1,0 +1,59 @@
+{
+ "also": [
+  "integrations",
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Translate selected text into a chosen language",
+  "Translate a whole note into a new note file",
+  "Keep Markdown syntax, links, code and front matter out of the request",
+  "Choose between Google Translate, DeepL and MyMemory",
+  "Undo a replacement or insertion in one step"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Free and open source with no paid version. The default Google Translate endpoint is unofficial and may be changed or blocked. No offline translation, no AI models, no Reading view support and no translation while typing. Long notes are split into many requests that services may throttle. The author's shop sells extras for other plugins only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted translation that does not break notes: links, code, properties, tags and tables are never sent to the translator and come back exactly as they were.",
+ "primary": "languages",
+ "problem": "Translating notes usually breaks their Markdown, links and properties, and many tools require an account or send the whole file to a service.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "7522ba0598f26a3eb4714672316c700b2674aa47",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Google Translate, DeepL or MyMemory translation service",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "DeepL",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Translates a selected passage or a whole note into another language through Google Translate, DeepL or MyMemory, leaving links, code, tags and front matter intact.",
+ "tags": [
+  "translation",
+  "deepl",
+  "multilingual",
+  "language-detection",
+  "privacy"
+ ],
+ "textHash": "80c82fc4ca13c353f03175a015557ebe6040e850"
+}

@@ -1,0 +1,73 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with Evon about notes and attached sources",
+  "Rewrite and translate selected text",
+  "Summarize selections and insert or copy the result",
+  "Transcribe voice typing and audio files with Prisma",
+  "Read selections aloud with Timbre speech synthesis"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Cloud processing is off by default in new vaults and must be enabled per vault; usage may incur charges depending on plan; the API key sits in Obsidian's per-vault secret storage, which other installed plugins can access.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian offers no built-in AI chat, rewriting, translation, summarization, dictation, or read-aloud help for notes.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "2edcd38879c66ab1da591cb78796e76066df2f50",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Cloud commands require a Gnani AI account, an API key and an internet connection.",
+   "plugin": "Gnani AI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Gnani AI",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Gnani API key",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Gnani AI credits",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "AI assistant that chats with notes via Evon, rewrites, translates, summarizes text, and transcribes voice memos with Prisma and Timbre.",
+ "tags": [
+  "ai-chat",
+  "speech-to-text",
+  "text-to-speech",
+  "transcription",
+  "translation",
+  "summarization",
+  "voice-memos"
+ ],
+ "textHash": "0387ed246fc620a8d2a4a182115df1f224e2bcea"
+}

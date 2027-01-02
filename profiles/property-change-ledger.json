@@ -1,0 +1,58 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Watch one folder and a list of exact property keys",
+  "Record old and new values with UTC observation times",
+  "Append records to a Markdown ledger file through a serial queue",
+  "Filter recent history by note path fragment and exact key",
+  "Export filtered history to a CSV file at the vault root"
+ ],
+ "coreOverlap": {
+  "features": [
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a finance or accounting tool; the ledger is a Markdown file of property value transitions.",
+ "extras": "Core recording, the ledger and recent history filters are free; named watch profiles, CSV export and status change counts need a GitHub Sponsors payment of $9/month or $29 once. Changes are only observed while the app is open, so edits made while Obsidian is closed are not recorded, and the ledger has no automatic retention limit.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "properties",
+ "problem": "Obsidian keeps only a property's current value, so earlier values of a status, due date or list cannot be reviewed after an edit.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "7e9d6816730649fadf2d2716215efb88118f909e",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "NoteMods Pro via GitHub Sponsors",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Records observed changes to selected note properties in a local Markdown ledger, with history filters, CSV export and status counts.",
+ "tags": [
+  "version-history",
+  "timestamps",
+  "activity-log"
+ ],
+ "textHash": "c7c50c2a7d03929622d0897688b297ec024d5df5"
+}

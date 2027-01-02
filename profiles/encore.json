@@ -1,0 +1,69 @@
+{
+ "also": [
+  "csv",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "List tracks from CSV catalog",
+  "Search and filter tracks",
+  "Rate tracks and add notes",
+  "View album covers and overview figures",
+  "Open tracks in Spotify or YouTube"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Version 0.1.1 tested on desktop (Linux); makes no network requests by default, with Spotify player and album covers off until enabled.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "music",
+ "problem": "Liked tracks from playlist exports have no searchable, rateable list inside Obsidian.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "786321bad32f1727a36f40d22ecc427de9604b3b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The play button on a row opens the track in the Spotify app",
+   "plugin": "Spotify",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A track that is not on Spotify opens a search on YouTube.",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A playlist export from Exportify works as it is",
+   "plugin": "Exportify",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Spotify",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "A music library that lists tracks from CSV files with ratings, notes, search, filters, and Spotify playback links.",
+ "tags": [
+  "spotify",
+  "playlists",
+  "youtube",
+  "local-first"
+ ],
+ "textHash": "bb9d44098b6da541c0b2fcf7e7a4e2eb8941271d"
+}

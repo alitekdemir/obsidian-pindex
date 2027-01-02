@@ -1,0 +1,73 @@
+{
+ "also": [
+  "export",
+  "markdown"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Normalize Chinese Markdown text (blank lines, lists, headings, tables, punctuation)",
+  "Add CJK-Latin spacing and unify Chinese typography",
+  "Detect chapter and section headings and insert page-break separators",
+  "Export notes to Word as rich text with heading styles, tables, and lists",
+  "Protect code blocks, YAML frontmatter, math, and links during formatting"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium honor-system: chapter/end-mark detection free for 100 uses and Word export free for 30 uses, then voluntary-payment soft-lock dialogs; nothing is hard-blocked and quotas are adjustable in settings. Interface and command names are Chinese-only; manual install of three files into .obsidian/plugins/zh-format-master, or BRAT for auto-updates.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Chinese Markdown notes have formatting problems that generic tools mishandle; the author built it to fix them while avoiding the three worst flaws of regex-only approaches (corrupting protected content, multi-cursor corruption, non-idempotent untested output).",
+ "primary": "formatting",
+ "problem": "Chinese Markdown notes have formatting problems that generic tools mishandle, and regex-only approaches corrupt code blocks, YAML, and text under multi-cursor edits.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "36cd57c42f5ed82903d82f1944d808697671abdc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "You can also add the repository via BRAT if you prefer auto-updates.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "before exporting to Word: formats and copies text ready to paste directly into Word, without modifying the note",
+   "plugin": "Word",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Word",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "One-click Chinese Markdown formatter: normalizes Markdown, unifies typography, detects chapter headings, exports to Word, protecting code blocks and YAML.",
+ "tags": [
+  "chinese",
+  "cjk",
+  "typography",
+  "clipboard",
+  "docx",
+  "freemium"
+ ],
+ "textHash": "aef7598d746c378e68f55b27801d9e4ce54b1f70"
+}

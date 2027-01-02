@@ -1,0 +1,62 @@
+{
+ "also": [
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Paste and drag attachments",
+  "Organize files by date",
+  "Back up to S3-compatible storage",
+  "Restore missing attachments",
+  "Export notes with attachments"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not just for images; it also manages videos and PDFs.",
+ "extras": "Supports Obsidian Desktop only; reset deletes all managed local attachments in the attachment folder.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "attachments",
+ "problem": "Obsidian does not organize pasted attachments by date or provide optional private S3-compatible backup and restore for vault files.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "427133d6495c0736c5c22fb8bca2fa73ab45696e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "For Cloudflare R2, use auto as the signing region.",
+   "plugin": "Cloudflare R2",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "S3-compatible storage",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Attachment manager that pastes, drags, and organizes images, videos, and PDFs by date in a vault folder with optional S3-compatible backup.",
+ "tags": [
+  "s3",
+  "cloudflare",
+  "relative-paths",
+  "zip",
+  "local-first"
+ ],
+ "textHash": "8747999e12ec7a4ad7560d3f86f6985bc3033485"
+}

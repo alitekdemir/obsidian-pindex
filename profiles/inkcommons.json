@@ -1,0 +1,79 @@
+{
+ "also": [
+  "writing",
+  "ocr"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create handwritten sketches with pen, mouse, or touch in a drawing editor",
+  "Replay and seek through InkML sketches with playback controls",
+  "Recognise handwriting and copy recognised text in French or English",
+  "Handwrite text in cursive in Live Preview with selectable styles",
+  "Store sketches as InkML attachments with links and editable SVG composites"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview",
+   "Mermaid"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "The recogniser is a research preview: check recognised text before using it. Requires Obsidian 1.13.0 or later; try the sample vault before using it with important notes. Recognition model files download once from Hugging Face and run locally; ink never leaves the device.",
+ "intent": "improve",
+ "intentEvidence": "Live Preview now handwrites headings, rendered callouts and table cells.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "drawing",
+ "problem": "Obsidian notes are typed text; there is no built-in way to draw handwritten sketches inline and replay how they were made.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "26e94f3a33edc30e17a6becd768265ee9f692b66",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "install BRAT (version 1.1.0 or later), and enable it",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin file is about half its previous size, so Obsidian Sync Standard can sync it.",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "downloading them from the InkCommons/inkcommons-recognition-preview repository on Hugging Face",
+   "plugin": "Hugging Face",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Full Ardoisix interoperability is not yet verified.",
+   "plugin": "Ardoisix",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Handwriting sketch plugin that creates and replays InkML sketches, recognises their text, and handwrites Live Preview text in cursive.",
+ "tags": [
+  "handwriting",
+  "stylus",
+  "touch",
+  "svg",
+  "hugging-face",
+  "english"
+ ],
+ "textHash": "16f85ebb4025b4e7da49d7fa59981de4b34a88a5"
+}

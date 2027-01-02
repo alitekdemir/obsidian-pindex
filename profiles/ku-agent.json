@@ -1,0 +1,110 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Answer questions from notes with clickable citations",
+  "Edit notes via agent tools with revertible undo stack",
+  "Orchestrate tasks as approve-before-execute step lists",
+  "Index the vault with hybrid keyword and vector retrieval",
+  "Expose vault notes to external AI clients via MCP or REST gateway"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Privacy: index, history and API keys stay in Vault/.obsidian/plugins/ku-agent/; no bundled keys, telemetry or remote code. Core v2 architecture docs live in docs/CORE-ARCHITECTURE.md; manual beta install via GitHub release files.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian ships no AI assistant: answers aren't grounded in your notes with clickable citations, and there is no agentic note editing or multi-step task orchestration.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "6178f050e9c82c08b751d9e3c89d8665746a58fb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Any endpoint speaking the OpenAI or Anthropic wire protocol works.",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Any endpoint speaking the OpenAI or Anthropic wire protocol works.",
+   "plugin": "Qwen (DashScope)",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Any endpoint speaking the OpenAI or Anthropic wire protocol works.",
+   "plugin": "Zhipu GLM",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Any endpoint speaking the OpenAI or Anthropic wire protocol works.",
+   "plugin": "Moonshot Kimi",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Any endpoint speaking the OpenAI or Anthropic wire protocol works.",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Any endpoint speaking the OpenAI or Anthropic wire protocol works.",
+   "plugin": "Ollama (local)",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Any endpoint speaking the OpenAI or Anthropic wire protocol works.",
+   "plugin": "LM Studio (local)",
+   "type": "integrates"
+  },
+  {
+   "evidence": "exposes them to Codex, OpenCode, Claude Code and other clients via MCP or a localhost REST gateway",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "exposes them to Codex, OpenCode, Claude Code and other clients via MCP or a localhost REST gateway",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "exposes them to Codex, OpenCode, Claude Code and other clients via MCP or a localhost REST gateway",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI- or Anthropic-compatible provider API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "All-in-one AI knowledge assistant: citation-backed RAG chat, tool-using note-editing agent with undo stack, task orchestrator, and local-first hybrid index.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "rag",
+  "embeddings",
+  "tool-calling",
+  "mcp",
+  "local-llm",
+  "openrouter"
+ ],
+ "textHash": "fdb15eb73310fcc6c5ad1ea3aca2d63e0fe1a021"
+}

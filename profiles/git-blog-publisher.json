@@ -1,0 +1,73 @@
+{
+ "also": [
+  "git"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Review selected Markdown changes",
+  "Commit and push selected files",
+  "Configure publishing rules per vault",
+  "Publish deletions, renames, and moves"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only and uses existing Git credentials; sync publish mode uses an external folder sync tool and stores its baseline in local Git config.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Obsidian has no built-in way to review selected Markdown files and commit and push them to a separate blog Git repository.",
+ "profiledAt": "2026-12-16",
+ "provider": "Google",
+ "readmeHash": "b0b6cf199aa2751f9096682123699f2dfadbcebc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Configure one local Git repository per vault, then define publishing rules by Markdown file or directory.",
+   "plugin": "Git",
+   "type": "integrates"
+  },
+  {
+   "evidence": "如果 GitHub、GitLab 等远端收到提交后会触发托管构建",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "如果 GitHub、GitLab 等远端收到提交后会触发托管构建",
+   "plugin": "GitLab",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Git publisher that reviews selected Markdown changes in desktop Obsidian, then commits and pushes them to a configured blog repository.",
+ "tags": [
+  "blog",
+  "github",
+  "gitlab",
+  "hugo",
+  "jekyll",
+  "static-site"
+ ],
+ "textHash": "69543390cb30c7c51d9710fa11b6dfb7f1e95d1d"
+}

@@ -1,0 +1,84 @@
+{
+ "also": [
+  "video"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Follow YouTube channels and playlists",
+  "Organize a local watch queue",
+  "Capture timestamped notes in Markdown",
+  "Import and search captions or transcripts",
+  "Export subscriptions and back up the library"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a YouTube downloader or ad blocker; it organizes subscriptions and timestamped notes around playback.",
+ "extras": "Desktop only. Thumbnails and automatic channel checks are off by default. No Google account or API key is required; an API key is optional for importing older uploads. It does not download videos or block ads.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to follow YouTube channels, queue videos, or link notes to exact moments in a video.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "aba4d89affa5941043cb0007846d1b437411947b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The optional OpenMarks plugin for Obsidian lets you save videos as bookmarks.",
+   "plugin": "OpenMarks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Preview a Google Takeout CSV or try experimental PocketTube group import.",
+   "plugin": "PocketTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Preview a Google Takeout CSV or try experimental PocketTube group import.",
+   "plugin": "Google Takeout",
+   "type": "integrates"
+  },
+  {
+   "evidence": "YouTube resolves the subscription and supplies recent uploads.",
+   "plugin": "YouTube",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "YouTube",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "YouTube Data API key",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "OpenMarks",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "YouTube subscription manager and local watch queue with timestamped Markdown notes.",
+ "tags": [
+  "youtube",
+  "timestamps",
+  "playlists",
+  "bookmarks",
+  "opml"
+ ],
+ "textHash": "75fae56d2e3a689016cb5e5565381827c224b602"
+}

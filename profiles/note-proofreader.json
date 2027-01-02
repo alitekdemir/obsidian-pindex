@@ -1,0 +1,85 @@
+{
+ "also": [
+  "research",
+  "editing"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Fact-check a selected passage with an LLM",
+  "Rewrite incorrect claims in place while keeping your wording",
+  "Verify cited quotes by opening each source page",
+  "Save highlighted PDF copies of cited papers to the vault",
+  "Show source figures, tables and charts of the numbers"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a grammar or spelling checker; it verifies factual claims and rewrites only what is wrong.",
+ "extras": "Free and open source under MIT; no API key needed when using the Claude Code or Codex desktop apps, but phone and tablet use requires an API key; PDF highlighting is marked experimental; needs Obsidian 1.13 or later; interface in English and Chinese; settings and keys are kept in one device-wide copy shared between vaults.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "AI models sometimes invent quotes, so the plugin opens every cited page itself to check that the quote is really there.",
+ "primary": "ai",
+ "problem": "LLM answers about facts are hard to trust and hard to apply to a note, because models can invent quotes and leave you to edit the text yourself.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "c2535fcca4370f41586c1cb63d88d95552132bc9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Install Claude Code or Codex, the official apps from Anthropic and OpenAI.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin starts the Claude Code or Codex you installed, unmodified, through interfaces their makers provide.",
+   "plugin": "Codex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "ChatGPT or Claude plan",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key from DeepSeek, Google Gemini, OpenRouter, Anthropic or another provider",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Fact-checks a selected passage with an LLM, rewrites only the wrong claims in place, and shows the source sentence, table cell or figure as evidence.",
+ "tags": [
+  "llm",
+  "claude-code",
+  "codex",
+  "api-key",
+  "citations",
+  "provenance",
+  "web-search",
+  "pdf-annotation"
+ ],
+ "textHash": "ccc0fbefbc6ec696c8dd37e4e0d56d184aca3be7"
+}

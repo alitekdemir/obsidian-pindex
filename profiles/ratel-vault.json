@@ -1,0 +1,97 @@
+{
+ "also": [
+  "research"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with cited search over vault notes",
+  "Run multi-step research with subagents and MCP tools",
+  "Keep memory and goals as local Markdown across chats",
+  "Create reusable skills from review methods and workflows",
+  "Edit, move, and copy notes under tool permissions"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Backlinks",
+   "Daily notes",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; requires Obsidian 1.13.1+. main.js (~9.2 MiB) exceeds Obsidian Sync's 5 MB per-file limit so it is not synced—install via the community catalog, BRAT, or manual copy. Optional Afdian/Ko-fi sponsorship changes no features.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Lessons and recurring problems buried across years of notes are hard to find by meaning and reuse when planning new projects.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "177eb8de7c2990ffda5ae93ef7519b091c53f31f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The setup skill installs Templater, Dataview, and Day Planner",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The setup skill installs Templater, Dataview, and Day Planner",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The setup skill installs Templater, Dataview, and Day Planner",
+   "plugin": "Day Planner",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Choose DeepSeek, Ollama, or an OpenAI-compatible chat endpoint",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Choose DeepSeek, Ollama, or an OpenAI-compatible chat endpoint",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "MCP can connect external tools such as web search",
+   "plugin": "MCP",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "chat provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Graph-native AI agent for your notes: chat with cited search, multi-step research, memory and skills, and permission-controlled edits.",
+ "tags": [
+  "ai-agents",
+  "agent-skills",
+  "deepseek",
+  "ollama",
+  "claude",
+  "mcp",
+  "embeddings",
+  "rag"
+ ],
+ "textHash": "a8317946a7fe58cba997ca3af95d2fb36c3f2669"
+}

@@ -1,0 +1,82 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Bidirectionally sync an Obsidian vault with Nextcloud",
+  "Detect changes by content hash and Nextcloud file IDs",
+  "Resolve conflicts by merge or deterministic strategies",
+  "Exclude folders, files, and file types from sync",
+  "Browse and restore server-side version history"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Heads-up: settings with little practical value are being progressively removed so the plugin stays simple and hard to misconfigure — a vanished setting is intentional. If you installed a copy before 1.1.1 under the old nextcloud-sync id, uninstall it first or the two plugins fight over the same folder.",
+ "intent": "alternative",
+ "intentEvidence": "originally based on obsidian-nextcloudsync by Daisuke ITO (MIT). It has been developed independently since 1.2.2",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Fork of obsidian-nextcloudsync by Daisuke ITO, developed independently since 1.2.2 to add mobile/Android login resilience, a two-stage connection test, sync session history, folder/extension exclusion rules, sync-only folder whitelists, lazy attachment sync, and mass-delete safety breakers.",
+ "primary": "integrations",
+ "problem": "Obsidian's built-in Sync is a paid service, and generic WebDAV sync plugins treat the server as a dumb file store that can lose concurrent edits and re-upload everything.",
+ "profiledAt": "2026-12-30",
+ "provider": "PrimeIntellect",
+ "readmeHash": "2a8964048d7576e87711d9a80b4584ee085c96db",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "originally based on obsidian-nextcloudsync by Daisuke ITO (MIT). It has been developed independently since 1.2.2",
+   "plugin": "obsidian-nextcloudsync",
+   "type": "fork"
+  },
+  {
+   "evidence": "Installing that one gives you upstream 1.0.8, which does not include this fork's Android login resilience or connection test.",
+   "plugin": "Nextcloud Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Install BRAT, then add this repository (yanqingwang/obsidian-nextcloud-sync-yanc) as a beta plugin.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Nextcloud account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Nextcloud server",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Nextcloud app password",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Bidirectional sync between an Obsidian vault and Nextcloud using Nextcloud's own APIs, with automatic WebDAV fallback.",
+ "tags": [
+  "nextcloud",
+  "webdav",
+  "two-way-sync",
+  "conflict-resolution",
+  "version-history",
+  "self-hosted"
+ ],
+ "textHash": "7f5f9b38c59e87761722c0bd9175422ac1bd73ce"
+}

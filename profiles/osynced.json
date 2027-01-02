@@ -1,0 +1,69 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files across devices through a self-hosted osynced server",
+  "Merge line-wise edits automatically, keeping same-line conflicts inline as marked conflict callouts",
+  "Pair devices without tokens via OAuth device authorization and browser approval",
+  "Deliver changes live over WebSocket with a 30-second poll fallback",
+  "Resolve conflicts with keep-block and keep-all-blocks commands"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "The plugin does nothing without a self-hosted osynced server; the README's Releasing section documents the maintainer's release process (version bump, git tag), not user-facing features.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Syncing a vault across devices with your own server, where same-line edits would otherwise create conflict files or lose changes.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "c51b6321c3b1a741d002c2f34914551da16e17f7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "You need an osynced server. This plugin does nothing on its own.",
+   "plugin": "edv-bartl/osynced-server",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Daemon for folders without Obsidian (e.g. an AI agent's working copy on a Linux box): osyncedd",
+   "plugin": "osyncedd",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "osynced server",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "osyncedd",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Self-hosted sync for an Obsidian vault through your own osynced server, with line-wise merges and inline conflict callouts.",
+ "tags": [
+  "self-hosted",
+  "two-way-sync",
+  "conflict-resolution",
+  "device-pairing",
+  "oauth"
+ ],
+ "textHash": "7e58aaddc1c352f0f43b3bcb46dbddf326c4cf33"
+}

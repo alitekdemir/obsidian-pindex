@@ -1,0 +1,72 @@
+{
+ "also": [
+  "research"
+ ],
+ "audience": [
+  "bible-students"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Read BSB Scripture in a dual-pane reader",
+  "Edit .leaf annotations in CodeMirror source mode",
+  "Query notes and Bible text offline with smart rules",
+  "Render .leaf code blocks inside Markdown notes",
+  "Sync .leaf files with route.bible"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general note-interleaving tool; it is a Bible reader and .leaf annotation editor.",
+ "extras": "Offline by default with zero telemetry; remote sync is opt-in only. Clicking Strong's codes opens an external lexicon page in the browser. Bundled BSB text is CC0 public domain.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "Bible study annotations sit outside Obsidian or in formats that cannot be read, queried and edited next to the Scripture text they annotate.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "71093b12b99c1147934c1565b2038611941b31ef",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Opt-in live sync against your personal Interleaf account using either route.bible OAuth",
+   "plugin": "route.bible",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "route.bible or self-hosted Interleaf Worker",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Interleaf account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Interleaf User API Key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Offline Bible study plugin that reads BSB Scripture beside .leaf annotation files, with highlights, notes, cross-references, queries and optional sync.",
+ "tags": [
+  "bible",
+  "scripture",
+  "annotations",
+  "highlights",
+  "cross-references",
+  "offline"
+ ],
+ "textHash": "e0ec3a0c700267510d11c48f6ac6f000fe4625ab"
+}

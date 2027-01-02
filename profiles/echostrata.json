@@ -1,0 +1,105 @@
+{
+ "also": [
+  "ai",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Record microphone and system audio",
+  "Transcribe audio locally with whisper.cpp",
+  "Generate summaries and action items",
+  "Label speakers as Me and Others",
+  "Insert transcripts into notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "macOS and desktop only; uses Node.js fs and child_process outside Obsidian's vault API, which plugin review flags; requires Homebrew and Xcode Command Line Tools for setup; cloud AI sends transcripts to external providers.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "Meeting tools upload conversations to someone else's servers, so the author built a local tool that keeps audio and transcripts on the user's Mac.",
+ "primary": "audio",
+ "problem": "Meeting tools upload conversations to external servers, and Obsidian has no built-in way to record audio inside a note with local transcription and summary.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "6715b4b853f85d4335bee60fc05a30add04476d1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Inspired by Lecture Transcriber by AbyssLotus.",
+   "plugin": "Lecture Transcriber by AbyssLotus",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Speech recognition: whisper.cpp by Georgi Gerganov, using OpenAI's Whisper models.",
+   "plugin": "whisper.cpp",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Local language models: Ollama.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Optional loopback driver: BlackHole by Existential Audio.",
+   "plugin": "BlackHole by Existential Audio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian desktop",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "macOS",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Homebrew",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Xcode Command Line Tools",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenRouter/OpenAI/Groq/DeepSeek",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Audio recorder that records mic and system audio in Obsidian notes, transcribes with whisper.cpp, and writes summaries and action items via Ollama or cloud AI.",
+ "tags": [
+  "transcription",
+  "speech-to-text",
+  "ollama",
+  "local-first",
+  "macos",
+  "meeting-notes",
+  "summarization",
+  "voice-memos"
+ ],
+ "textHash": "6835b0445e45996cd1690f86fe6f607b17eebfcb"
+}

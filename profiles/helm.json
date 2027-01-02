@@ -1,0 +1,81 @@
+{
+ "also": [
+  "interface",
+  "utilities"
+ ],
+ "audience": [
+  "researchers",
+  "developers",
+  "content-creators"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Organize daily tasks and focus cards",
+  "Track research pipelines and literature reading",
+  "Create semantic canvases and quick notes",
+  "Plan and review multi-platform social media",
+  "Encrypt notes and workspaces locally"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Workspaces",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Kubernetes package manager; it is an Obsidian personal workspace and dashboard.",
+ "extras": "Detailed module guides are in docs/; AI and social gateway features are optional and need user-supplied keys or a self-hosted service; some social features are desktop-only.",
+ "intent": "alternative",
+ "intentEvidence": "Helm 参考了 R529/Noval，并在其工作台、速记卡片与画布代码的基础上继续演进。",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To combine visible order, end-to-end workflows, and local data sovereignty without scattered plugins or cloud workspaces.",
+ "primary": "workspaces",
+ "problem": "Obsidian users must assemble separate plugins and cloud apps for tasks, research, canvases, social planning, and private notes, losing local privacy and a unified daily view.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "aa32f5bb69f92c04021cfd9951ee9e4ee1b83c28",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Helm 参考了 R529/Noval，并在其工作台、速记卡片与画布代码的基础上继续演进。",
+   "plugin": "R529/Noval",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.13.0+",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Self-hosted Helm Social Gateway",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "Local-first Obsidian workspace combining hanging task cards, research pipelines, semantic canvases, social media planning, and AES-256-GCM encrypted notes.",
+ "tags": [
+  "dashboard",
+  "local-first",
+  "encryption",
+  "privacy",
+  "ai-chat",
+  "xiaohongshu",
+  "bilibili",
+  "pomodoro"
+ ],
+ "textHash": "45078fc941849cfcb24698c503540e38d9b8e3d5"
+}

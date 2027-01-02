@@ -1,0 +1,68 @@
+{
+ "also": [
+  "syncing",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Back up entire vault to a dedicated Google Drive folder with 1:1 binary preservation",
+  "Restore vault from Drive onto another device on demand",
+  "Resume interrupted uploads from confirmed byte positions using saved sessions",
+  "Verify uploaded bytes and restored files before replacing targets",
+  "Retry transient network and quota errors with backoff; refresh access tokens after HTTP 401"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a conflict-merging bidirectional sync; Push and Pull are directional backup and restore operations that can overwrite differing files on the destination.",
+ "extras": "Version 1.0.4 removed embedded default OAuth credentials; fresh installations must supply their own Client ID, Client Secret and Refresh Token and keep them private. Manual Push/Pull can overwrite differing files, so keep another verified copy of important files.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "backup",
+ "problem": "Obsidian offers no built-in way to back up an entire vault byte-exactly to Google Drive and restore it on another device without altering file contents.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "87d05341a5fdd08495c8268658f4646fd0215cf6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Back up an Obsidian vault to a dedicated Google Drive folder",
+   "plugin": "Google Drive",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Google Drive",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "OAuth Client ID, Client Secret and Refresh Token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Backup plugin that mirrors an entire vault 1:1 (binary preservation) to Google Drive daily and restores or syncs on demand across devices.",
+ "tags": [
+  "google-drive",
+  "oauth",
+  "api-key",
+  "android",
+  "macos",
+  "windows"
+ ],
+ "textHash": "136b8d437e1afefef756762bceec42b251b07750"
+}

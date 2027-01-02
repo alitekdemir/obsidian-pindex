@@ -1,0 +1,80 @@
+{
+ "also": [
+  "audio",
+  "languages"
+ ],
+ "audience": [
+  "language-learners"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Render EPUB books with adjustable layout, typography and themes",
+  "Annotate passages with highlights, underlines and comment cards",
+  "Ask an AI to explain, translate or comment on selected text",
+  "Translate paragraphs inline and look up words in a dictionary",
+  "Read books aloud with system or cloud voices"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Bilingual English/Chinese README; no telemetry, with a detailed privacy section on which features send data where; API keys stored in the system keychain by default; EPUB content is sanitized and remote images in exported notes are blocked by default.",
+ "intent": "improve",
+ "intentEvidence": "built on foliate-js — the FleurPDF experience for e-books",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To bring the reading and annotation experience of FleurPDF to e-books.",
+ "primary": "annotation",
+ "problem": "Obsidian has no built-in way to read EPUB books, so reading and annotating e-books happens outside the vault.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "d75622a4c90c4308f4c935eca0bcebc1a6072235",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the FleurPDF experience for e-books",
+   "plugin": "FleurPDF",
+   "type": "extends"
+  },
+  {
+   "evidence": "Optional sync with FleurDict; without it, a standalone notebook is used",
+   "plugin": "FleurDict",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible AI provider",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "cloud text-to-speech provider",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "FleurDict",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "EPUB reader that renders books with adjustable layout, highlights, underlines, comments, full-text search, AI annotations, translation and read-aloud.",
+ "tags": [
+  "epub",
+  "ebooks",
+  "annotations",
+  "highlights",
+  "translation",
+  "text-to-speech",
+  "dictionary",
+  "vocabulary"
+ ],
+ "textHash": "f4681439b7904e6eb5d333c76e730c052a36d4de"
+}

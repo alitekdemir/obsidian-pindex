@@ -1,0 +1,58 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Connect to a Moon+ Reader WebDAV backup",
+  "Browse and search cached books offline",
+  "Preview and import highlights and annotations into notes",
+  "Customize import templates with conditional fields",
+  "Insert at cursor, append or replace note content"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Despite the name, it only imports from Moon+ Reader one way; remote backups are never modified and there is no two-way sync.",
+ "extras": "Desktop only and requires Obsidian 1.13.0 or later; version 0.20.0 was a numbering mistake and fixes continue at 0.7.1, so manual reinstall may be needed. No deduplication across sessions, so repeated imports can duplicate content.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Moon+ Reader reading notes sit in WebDAV backups that Obsidian cannot read, so highlights have to be copied into notes by hand.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "0a636749ba992b27c43ea2f9dac0230f8f87e3e4",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Moon+ Reader",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "WebDAV backup service",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Imports highlights and annotations from Moon+ Reader WebDAV backups into Obsidian notes, with book search, previews and templates.",
+ "tags": [
+  "webdav",
+  "highlights",
+  "annotations",
+  "ebooks",
+  "android"
+ ],
+ "textHash": "ea1952950c41e6811557ae6270b32e3daea1beb6"
+}

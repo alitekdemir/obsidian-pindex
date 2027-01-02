@@ -1,0 +1,85 @@
+{
+ "also": [
+  "calendar",
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Capture fleeting thoughts into daily notes",
+  "Render memos as a card feed",
+  "Filter memos by text, tag and date",
+  "Create and complete task cards",
+  "Export cards as images"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Old Memos single-line format is not rendered until migrated with Data health check; migration backs up files to .rememo-backup/. AI tag suggestions run locally via Ollama with no telemetry.",
+ "intent": "alternative",
+ "intentEvidence": "a heavily rewritten fork of Obsidian-Memos",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Obsidian has no dedicated place to quickly capture fleeting thoughts in daily notes and browse them as a feed.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "96fb4c6942948cf6eec0cb6dbaaece8482f9077e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "a heavily rewritten fork of Obsidian-Memos",
+   "plugin": "Obsidian-Memos",
+   "type": "fork"
+  },
+  {
+   "evidence": "import the local semantic index already built by the Copilot plugin",
+   "plugin": "Copilot",
+   "type": "integrates"
+  },
+  {
+   "evidence": "with design inspiration from memos and flomo",
+   "plugin": "flomo",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Daily notes",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Copilot",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Memo plugin that captures fleeting thoughts as card blocks in daily notes and renders them as a filterable feed.",
+ "tags": [
+  "memos",
+  "daily-notes",
+  "quick-capture",
+  "journaling",
+  "local-first",
+  "ollama",
+  "embeddings"
+ ],
+ "textHash": "e1ccb7e252231b6f4d8dd3ebe0726ac9075f7860"
+}

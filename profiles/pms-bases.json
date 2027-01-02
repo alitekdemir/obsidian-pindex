@@ -1,0 +1,67 @@
+{
+ "also": [
+  "bases",
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show tasks on a kanban board with status colors, WIP warnings and due badges",
+  "Draw Gantt charts with dependencies, groups and drag-to-reschedule",
+  "Display tasks in a calendar view",
+  "Create projects and tasks from project views and plan files",
+  "Chat with an AI about project files and apply proposed changes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Relies on internal Bases class names, so Obsidian updates may break parts of it; AI chat sends project files to the chosen provider; the Desktop Agent needs a separate service running on your computer.",
+ "intent": "improve",
+ "intentEvidence": "Manage projects on top of the core Obsidian Bases plugin",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "Core Bases has no built-in way to run projects, so tracking tasks across boards, timelines and calendars needs extra tooling.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "febfd34f5e5b50b9da71fc31d6af06c453a841ef",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Desktop Agent service",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Project management layer on top of core Bases: kanban board, Gantt, calendar, project views, task cards and optional AI chat.",
+ "tags": [
+  "kanban",
+  "gantt",
+  "ai-chat",
+  "byok",
+  "api-key",
+  "openai"
+ ],
+ "textHash": "fe8ff6383f2f58844470c260c5196bc55d062c9c"
+}

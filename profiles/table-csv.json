@@ -1,0 +1,54 @@
+{
+ "also": [
+  "csv",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open CSV and TSV files as tables",
+  "Filter and sort rows without changing the file",
+  "Edit cells, rows, and columns and save to the vault",
+  "Select cells to show sum, average, and count",
+  "Copy and paste ranges through the system clipboard"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a converter between Markdown tables and CSV; it opens CSV and TSV files as tables and saves them back as plain text files.",
+ "extras": "Interface follows the Obsidian language (English, Japanese, German). Column types and widths are stored by the plugin per file and not written into the CSV. No command converts CSV to TSV or back, and .xlsx or .docx files cannot be opened directly. Version history is kept in CHANGELOG.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tables",
+ "problem": "CSV and TSV files in a vault have no table view in Obsidian, so reading, filtering, or changing them means leaving the app or altering the file.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "3e7d3cc19f71cdb1ac31c27080f9e836e88bfa4a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Copy uses the OS clipboard (tab-separated). Paste into Excel, Notepad, or TextEdit.",
+   "plugin": "Excel",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Table viewer and editor that opens CSV and TSV files in a vault as tables, with filtering, sorting, cell editing, and clipboard copy and paste.",
+ "tags": [
+  "tsv",
+  "spreadsheet",
+  "clipboard",
+  "offline",
+  "excel"
+ ],
+ "textHash": "e731c34a633385af13b928cfe3ee5a772f9769e4"
+}

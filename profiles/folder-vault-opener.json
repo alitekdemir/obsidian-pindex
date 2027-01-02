@@ -1,0 +1,56 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open any folder as a vault via command palette, ribbon icon, or OS folder picker",
+  "Open folders through obsidian://open-folder?path=... URIs",
+  "Install, update, and uninstall Windows Explorer context menu entries per-user",
+  "Generate portable obs terminal scripts and register them on User PATH",
+  "Validate configuration and reset plugin settings"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Relies on Obsidian's internal desktop IPC channel (vault-open), which future Obsidian versions could alter or restrict; Windows Explorer context menu and terminal integration are Windows-only and require Obsidian CLI enabled.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "folders",
+ "problem": "Opening an arbitrary folder as an Obsidian vault normally requires manual vault registration, and there is no built-in way to do it from Explorer, a terminal, or a URI.",
+ "profiledAt": "2026-12-19",
+ "provider": "PrimeIntellect",
+ "readmeHash": "db341f154cb186da6008199a53abfe1cd029e606",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Right-click any folder -> Open with Obsidian",
+   "plugin": "Windows Explorer",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian CLI (Obsidian.com)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "A plugin that opens any folder as an Obsidian vault from inside the app, Windows Explorer context menu, or terminal.",
+ "tags": [
+  "windows",
+  "context-menu",
+  "terminal",
+  "obsidian-uri"
+ ],
+ "textHash": "2dd8795104a9201dc708a861c8e3dc64766659b0"
+}

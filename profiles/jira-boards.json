@@ -1,0 +1,84 @@
+{
+ "also": [
+  "canvas"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "View Jira Cloud boards and sprints",
+  "Display JQL search results as tables or boards",
+  "Filter issues by keyword",
+  "Open issue keys in Jira",
+  "Write views to Obsidian canvas files"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Jira editor; this version only reads boards, sprints and JQL lists and does not modify Jira.",
+ "extras": "Not yet in Obsidian's community directory; install manually. The API token is stored in plain text, and this version is read-only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to view Jira Cloud boards, sprints or saved JQL searches alongside notes.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "76f17d4bb287d4b64e895a5189bb94f5d02f0443",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Editing, items as notes and backlinks are planned, following the GitHub Projects plugin.",
+   "plugin": "GitHub Projects",
+   "type": "inspired"
+  },
+  {
+   "evidence": "The GitHub Projects, GitLab Boards and Jira Boards plugins share this canvas code",
+   "plugin": "GitLab Boards",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Needs a Jira Cloud site and an Atlassian API token.",
+   "plugin": "Jira Cloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Jira Cloud",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Atlassian API token",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Atlassian account email",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Read-only viewer that displays Jira Cloud boards, sprints and JQL lists in an Obsidian tab next to notes.",
+ "tags": [
+  "api-key",
+  "kanban",
+  "read-only"
+ ],
+ "textHash": "7bb20236d3d23d4fec3c07794d1dec595ea48cca"
+}

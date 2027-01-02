@@ -1,0 +1,58 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Copy notes to CrossPoint",
+  "Fetch notes from CrossPoint",
+  "Compare file content hashes",
+  "Resolve sync conflicts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Uses plain HTTP to the device WebDAV server on the local network only when a command is run; deletions and renames are never copied.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to copy notes to and from a CrossPoint e-reader over Wi-Fi.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "6f511c0777dada4730be2f9f9fa67d1521386a4e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin talks to the WebDAV server that CrossPoint starts in file transfer mode.",
+   "plugin": "CrossPoint",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "CrossPoint e-reader",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Sync plugin that copies .md and .txt notes between a vault folder and a CrossPoint e-reader over Wi-Fi via WebDAV.",
+ "tags": [
+  "webdav",
+  "ebooks",
+  "ios"
+ ],
+ "textHash": "88abb293cc671cefa676213ee26cbc5abd9a40e1"
+}

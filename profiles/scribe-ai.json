@@ -1,0 +1,79 @@
+{
+ "also": [
+  "automation",
+  "annotation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with notes attached from the note header",
+  "Plan and execute agent tasks with approval mode",
+  "Read, search, and edit notes across the vault",
+  "Run commands, skills, web search, and MCP servers",
+  "Annotate passages with Comment or Remark and discuss them with AI"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a transcription or dictation tool; it runs AI agent tasks over notes with a configured model.",
+ "extras": "Requires Obsidian desktop 1.11.4 or later. The plugin's main file exceeds the 5 MB limit for Obsidian Sync Standard, so install it on each desktop on that plan. Review the workspace, execution mode, and server configuration before granting access.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to run AI agent tasks over notes with a model you configure yourself.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "004f902e680d8fb34cfef96583647302810696d6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Google Cloud authentication can also inspect network interfaces to detect a Google Compute Engine environment.",
+   "plugin": "Google Cloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "remote MCP servers receive tool inputs",
+   "plugin": "MCP servers",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "cloud services",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "MCP servers",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "AI agent chat that reads, searches, and edits notes, runs commands, and uses skills, web search, and MCP servers with a configured model.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "llm",
+  "mcp",
+  "web-search",
+  "tool-calling",
+  "annotations"
+ ],
+ "textHash": "ed49a413fd949f7b2311530c6c063c7db52fc765"
+}

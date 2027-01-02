@@ -1,0 +1,77 @@
+{
+ "also": [
+  "formatting",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Apply text transformations to selected text",
+  "Run AI writing commands on notes",
+  "Clean up Markdown",
+  "Extract actions into editable checklists"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Owner-funded OpenRouter connection; personal API keys and endpoint overrides are ignored. Requires a Constance account; paid credits use Paddle in USD, with a free allowance. Error reports to Datadog may include file paths or content.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian lacks built-in AI writing commands and text transformations for selected text or notes.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "5b5d9195fe7183840184435f155a2579f2816d64",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Requested AI actions send the selected input directly to OpenRouter using the owner-funded connection.",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect your Constance account in plugin settings.",
+   "plugin": "Constance",
+   "type": "integrates"
+  },
+  {
+   "evidence": "New purchases use Paddle and USD.",
+   "plugin": "Paddle",
+   "type": "integrates"
+  },
+  {
+   "evidence": "plugin error reports sent to Datadog",
+   "plugin": "Datadog",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Constance",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Paddle",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Text transformation and AI writing plugin that cleans Markdown and edits selected text or notes through OpenRouter.",
+ "tags": [
+  "openrouter",
+  "text-styling",
+  "llm"
+ ],
+ "textHash": "9fdbcb5bee3a4dd53d14a324c9ae28ea7e93e016"
+}

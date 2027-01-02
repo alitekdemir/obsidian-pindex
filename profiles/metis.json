@@ -1,0 +1,86 @@
+{
+ "also": [
+  "flashcards"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Answer questions about a note with explanations and drawings",
+  "Explain notes with suggested questions to explore deeper",
+  "Quiz you on notes and show which ideas have stuck",
+  "Turn feedback loops into moving diagrams inside the note",
+  "Show topic connections on a board with reasons"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only: developed on macOS, tested on Linux, Windows untested. With Claude it can also write short quotable lines from notes and check note claims on the web with sources; no API key is needed for Claude.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "I created Metis to help me understand the notes I wrote, and to give me a wider way of thinking about the concepts and ideas I want to learn.",
+ "primary": "ai",
+ "problem": "Writing something down is not the same as understanding it, and a chatbot starts from zero instead of from your own notes.",
+ "profiledAt": "2026-12-31",
+ "provider": "PrimeIntellect",
+ "readmeHash": "e061650ac248fdcd82578934848934013abf2f42",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With a local model, Metis talks only to Ollama on your own computer (127.0.0.1:11434).",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Metis starts the Claude Code on your computer",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With the plugin BRAT you can instead add cysu1/metis as a beta plugin.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Claude plan",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Claude account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "AI learning companion that quizzes you on your notes, explains ideas, draws diagrams, and maps topic connections using a local model or Claude.",
+ "tags": [
+  "ollama",
+  "claude",
+  "claude-code",
+  "local-llm",
+  "quizzes"
+ ],
+ "textHash": "58644c0a346024f9d30a787d3de127e9a5b16978"
+}

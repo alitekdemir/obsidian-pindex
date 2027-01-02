@@ -1,0 +1,131 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with the vault through an agent loop of tool calls",
+  "Search and read notes, Bases, Canvas files and folders",
+  "Write, move and edit notes only with approval, change by change",
+  "Manage memory, skills and tasks as editable Markdown notes",
+  "Keep past chats as vault files and expose CLI commands"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Files",
+   "Bases",
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Sensitive-data warning: Koda sends what a request needs to the chosen endpoint, so avoid cloud endpoints in a vault with sensitive data; local servers need CORS enabled. Full documentation lives in a separate documentation index.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no assistant that can search, read and rewrite notes on its own, and cloud AI endpoints put sensitive vault notes at risk.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "5888412f8228f97636c8256d75a610ae971a3313",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With Vault Retrieval installed, Koda adds search by meaning",
+   "plugin": "Vault Retrieval",
+   "type": "integrates"
+  },
+  {
+   "evidence": "values set per model there (sampling, thinking level, context window, answer length) apply in Koda",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Optional: Image to Markdown for reading images with a model that cannot see them",
+   "plugin": "Image to Markdown",
+   "type": "integrates"
+  },
+  {
+   "evidence": "generate_image asks Local Image Generator for a picture and shows it in the chat",
+   "plugin": "Local Image Generator",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Pseudonymizer can help: it replaces names and similar values in your notes with placeholders",
+   "plugin": "Pseudonymizer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude (Anthropic API) works through the LLM Endpoint Manager",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Koda runs against an OpenAI-compatible model you choose, typically one on your own machine (LM Studio, Ollama)",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a local server (LM Studio, Ollama, …) or a hosted provider with an API key",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible chat endpoint with a tool-calling model (LM Studio, Ollama, or hosted provider)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "hosted provider API key",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Vault Retrieval",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Image to Markdown",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Local Image Generator",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Pseudonymizer",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Agentic chat sidebar that searches, reads and writes your vault notes with approval, steered by editable Markdown notes and an OpenAI-compatible local model.",
+ "tags": [
+  "ai-agents",
+  "llm",
+  "local-llm",
+  "ollama",
+  "lm-studio",
+  "openai-compatible",
+  "agent-skills"
+ ],
+ "textHash": "384574123518cfd592e6324f09410d047f24443c"
+}

@@ -1,0 +1,73 @@
+{
+ "also": [
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export one note or a whole folder to Word (.docx) and PDF",
+  "Embed local images inside the exported file",
+  "Render wikilinks, embedded notes, callouts, footnotes and task lists as document content",
+  "Convert [@key] citations to author–date with a References section from .bib",
+  "Preserve Arabic, Hebrew and Persian RTL reading order"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Callouts",
+   "Embeds",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: free tier exports one note at a time forever (never expires, no nagging); Pro is $19 once via license key by email with 14-day money-back, adding folder merge, cover/contents/page numbers, templates and your own .docx template. Honest limits: math stays readable text, remote images become labelled placeholders, Mermaid/Dataview source is kept, CSL style files unsupported. Free version makes zero network calls; Pro license verification against Gumroad is the only network call.",
+ "intent": "alternative",
+ "intentEvidence": "Where Docxwise is stronger, the table says so",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Exporting from Obsidian has had the same complaints for years. DocReady was built to close them.",
+ "primary": "export",
+ "problem": "Exporting Obsidian notes to Word or PDF usually loses images, leaves raw wikilink and callout markup, needs Pandoc and CSL setup for citations, and breaks Arabic RTL reading order.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "32ab24ec1100ae760d13936bfb209896870da6c3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "DocReady Export | Docxwise ($19) | Free exporters / built-in",
+   "plugin": "Docxwise",
+   "type": "alternative"
+  },
+  {
+   "evidence": "How to export Obsidian notes to Word without Pandoc — including why images usually go missing",
+   "plugin": "Pandoc",
+   "type": "replaces"
+  },
+  {
+   "evidence": "the key is checked once against Gumroad's license API",
+   "plugin": "Gumroad",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "DocReady Pro",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Word and PDF exporter that embeds images and notes, renders wikilinks and callouts, converts [@key] citations with .bib References, and keeps Arabic RTL order.",
+ "tags": [
+  "docx",
+  "citations",
+  "bibtex",
+  "arabic",
+  "offline"
+ ],
+ "textHash": "da9cab6310fd0bbad91a2694f4edbc0d571776f4"
+}

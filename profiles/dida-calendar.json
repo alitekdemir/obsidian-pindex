@@ -1,0 +1,66 @@
+{
+ "also": [
+  "calendar",
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Dida365 / TickTick tasks to an Obsidian calendar",
+  "Create, edit, and complete tasks in Day, Week, and Month views",
+  "Link tasks to vault notes and mirror descriptions in managed blocks",
+  "Generate weekly reports grouped by project list",
+  "Sync a selected Dida NOTE list two-way with a vault folder"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.11.4 or newer for the SecretStorage API.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no native way to view or manage Dida365 / TickTick tasks inside a calendar, forcing users to switch apps for planning and review.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "bdac970536c30ecd8f194e3ebdbad1c90a0b3acf",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect directly with a Dida365 / TickTick dp_ API token stored securely in Obsidian's SecretStorage.",
+   "plugin": "Dida365 / TickTick",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Dida365 / TickTick",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Dida365 / TickTick dp_ API token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Calendar and task companion that syncs Dida365 / TickTick tasks into Obsidian with weekly reports and two-way note sync.",
+ "tags": [
+  "weekly-review",
+  "two-way-sync",
+  "api-key",
+  "secret-storage",
+  "wikilinks",
+  "obsidian-uri"
+ ],
+ "textHash": "1cf8657ffe9485269e673dce74692a15a8cfbfd6"
+}

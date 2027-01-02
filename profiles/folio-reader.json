@@ -1,0 +1,105 @@
+{
+ "also": [
+  "flashcards",
+  "formats"
+ ],
+ "audience": [
+  "language learners"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Read reflowable EPUB 2 and EPUB 3 books inside a vault",
+  "Highlight passages and save excerpts under chapter headings in Markdown notes",
+  "Link excerpts back to the exact selection in the book",
+  "Translate excerpts and create or update Anki cards through AnkiConnect",
+  "Share highlights and reading progress across desktops through vault files"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Interface is Simplified Chinese only and requires Obsidian desktop 1.8.7 or later; DRM, scanned and fixed-layout EPUBs are unsupported. Anki writes need a paid Books-Club membership, and cloud translation needs a separate provider account and key. Manual install from release assets.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "Obsidian cannot read EPUB books on its own, so passages from books cannot be captured as linked notes or turned into study cards.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "cd0a160a3d94524dab902f938cb69799c5566ed6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sending new cards or updating existing cards via AnkiConnect requires a Books-Club account",
+   "plugin": "Anki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Anki data goes directly to local AnkiConnect.",
+   "plugin": "AnkiConnect",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Sending or updating Anki cards requires online verification of a Books-Club VIP or SVIP membership.",
+   "plugin": "Books-Club",
+   "type": "integrates"
+  },
+  {
+   "evidence": "They go directly to the selected DeepSeek, Alibaba Cloud Qwen or custom HTTPS endpoint.",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "They go directly to the selected DeepSeek, Alibaba Cloud Qwen or custom HTTPS endpoint.",
+   "plugin": "Alibaba Cloud Qwen",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "AnkiConnect",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Anki",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Books-Club",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Books-Club VIP or SVIP membership",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Cloud translation provider key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "EPUB reader that highlights passages, saves bilingual Markdown excerpts with backlinks to the exact selection, and creates Anki cards.",
+ "tags": [
+  "epub",
+  "anki",
+  "highlights",
+  "annotations",
+  "translation",
+  "backlinks",
+  "reading-progress",
+  "chinese"
+ ],
+ "textHash": "3dceadf21a88ebb33705191722649f2ea07fc27c"
+}

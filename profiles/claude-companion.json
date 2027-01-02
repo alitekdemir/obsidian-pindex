@@ -1,0 +1,94 @@
+{
+ "also": [
+  "research",
+  "search"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with Claude, CLI agents, or local models",
+  "Search notes and PDF passages by keyword and on-device semantics",
+  "Build source-linked research projects with claims, outlines and drafts",
+  "Generate drafts, interactive HTML artifacts, Canvas and Base files",
+  "Review and accept or reject proposed note edits hunk by hunk"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Canvas",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not just a chat window for Claude; it also runs a source-linked research desk and generates Canvas, Base and HTML artifacts.",
+ "extras": "No telemetry; credentials live in Obsidian's encrypted secret storage rather than data.json; the optional MCP bridge binds to 127.0.0.1 with a bearer token and writes disabled by default; HTML artifacts render in a sandboxed iframe with a restrictive content security policy; the repository also ships a separate obsidian-agent project for portable workflows; MIT licensed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To keep sources, drafts and decisions together in the vault where the user already thinks.",
+ "primary": "ai",
+ "problem": "Research and writing spread across many notes and sessions, while AI chat tools sit outside the vault with no source links and no control over what they change.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "07f3de9ea2fcc7a87acf737b9aaa8daa4b06c9c2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "choose a signed-in Claude Code, Codex, OpenCode, or Antigravity CLI on desktop",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama or an OpenAI-compatible endpoint for chat and utility work",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "sends search terms or bibliographic identifiers to OpenAlex, Crossref, arXiv, or Zotero",
+   "plugin": "Zotero",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code, Codex, OpenCode or Antigravity CLI",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or OpenAI-compatible endpoint",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "AI workspace that chats with Claude or local models, searches notes and PDFs, drafts source-linked research, and proposes reviewed note edits.",
+ "tags": [
+  "ai-chat",
+  "claude",
+  "claude-code",
+  "mcp",
+  "ollama",
+  "local-llm",
+  "semantic-search",
+  "rag"
+ ],
+ "textHash": "a5a86fafd9e9c74b13ecb826dfc8946ffce9cb26"
+}

@@ -1,0 +1,61 @@
+{
+ "also": [
+  "workspaces",
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add a searchable command palette to each saved workspace",
+  "Build radial menus with folders, commands, icons, and sector colors",
+  "Reorder sectors with drag cards or arrow buttons",
+  "Rename, delete, or re-icon saved workspaces",
+  "Export and import plugin configuration as JSON"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Workspaces",
+   "Command palette"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Import replaces the current plugin configuration, so export a backup first; the plugin runs locally on desktop and sends no telemetry.",
+ "intent": "improve",
+ "intentEvidence": "adds a searchable command palette and a radial menu to each saved Obsidian workspace",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "commands",
+ "problem": "Saved workspaces have no command palette or radial menu of their own, and Obsidian's standard command palette is not workspace-aware.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "995d27357ad4612d798a37e2d944c0d90112efe5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "adds a searchable command palette and a radial menu to each saved Obsidian workspace",
+   "plugin": "Workspaces",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Workspaces",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Context-aware command palette and radial menu for each saved Obsidian workspace.",
+ "tags": [
+  "command-palette",
+  "ribbon",
+  "color-picker"
+ ],
+ "textHash": "2e8c8fb9d59b4c5a07f4fafda8d6d661eb058adc"
+}

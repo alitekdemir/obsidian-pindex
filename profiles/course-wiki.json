@@ -1,0 +1,83 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Index Markdown vaults",
+  "Verify line-level citations",
+  "Parse Markdown tables",
+  "Expose local MCP server",
+  "Track citation staleness"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Graph view",
+   "Outgoing links",
+   "Backlinks",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Formerly Course Wiki; plugin ID remains course-wiki. BYOK compilation is opt-in and disabled by default.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Typical Obsidian MCP/RAG tools return unverifiable answers, break Markdown tables, and silently go stale when source notes change.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "c83b11f2df2145026389a0fb58d43886e45881d4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "inspired by the Apache-2.0 project jonex-wiki.",
+   "plugin": "jonex-wiki",
+   "type": "inspired"
+  },
+  {
+   "evidence": "exposes the same local index over Model Context Protocol (MCP) to Claude Code",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "exposes the same local index over Model Context Protocol (MCP) to Claude Code, Cursor, Codex",
+   "plugin": "Cursor",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js 20+",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Local MCP server that indexes Obsidian Markdown vaults, verifies line-level citations and tables, and exposes search and evidence tools to AI assistants.",
+ "tags": [
+  "mcp",
+  "claude",
+  "cursor",
+  "codex",
+  "citations",
+  "local-first",
+  "privacy",
+  "knowledge-graph"
+ ],
+ "textHash": "e38c323b439e7e93a69d7607d6961843168f247e"
+}

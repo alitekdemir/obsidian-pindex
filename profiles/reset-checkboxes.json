@@ -1,0 +1,56 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Reset all checkboxes in a note",
+  "Reset checkboxes in selected text",
+  "Reset checkboxes in current section",
+  "Remove task completion and cancellation dates",
+  "Show confirmation dialog before resetting"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Works entirely offline; no network requests or data collection.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Obsidian lacks a built-in command to uncheck all checkboxes in a note, selection, or section at once.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "cb4d067b36018058c02a2e1498496463fca499df",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "completion and cancellation dates added by the Tasks plugin",
+   "plugin": "Tasks plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "in Dataview format ([completion:: 2026-12-18], [cancelled:: 2026-12-18]) are removed.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Command that resets checkboxes in the current note, selected text, or current section, with confirmation and undo.",
+ "tags": [
+  "checkboxes",
+  "recurring-tasks",
+  "command-palette"
+ ],
+ "textHash": "26d430d020048c8f6fe1dfe2fe62aef93abc569d"
+}

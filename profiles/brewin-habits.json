@@ -1,0 +1,64 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Track habits and vices with targets or limits",
+  "Show streaks and a heatmap of past days",
+  "Run routines of habits in order",
+  "Award points and chance-based rewards",
+  "Dock backlog from other Brewin plugins"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "No network use; it reads and writes only its habits folder and the shared backlog folder. Rewards, vices and the cross-plugin backlog can each be switched off in settings, and the three Brewin plugins share figures through notes in one folder.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Every habit is a note, so your history stays yours and readable.",
+ "primary": "tasks",
+ "problem": "Obsidian has no built-in way to track recurring habits, streaks and daily check-ins, and habit data kept in other apps is not stored as readable local notes.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "529326e966553686444981bfcd632c10e80076a1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With Brewin Planner, reminders come through its popup with sound, snooze and ✓ Done.",
+   "plugin": "Brewin Planner",
+   "type": "integrates"
+  },
+  {
+   "evidence": "along with overdue tasks from Brewin Planner and missed workouts from Brewin Fitness",
+   "plugin": "Brewin Fitness",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Brewin Planner",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Habit and vice tracker that stores each habit as a note, with streaks, a year heatmap, routines, reminders, and points spent on chance-based rewards.",
+ "tags": [
+  "habit-tracking",
+  "streaks",
+  "heatmap",
+  "gamification",
+  "reminders"
+ ],
+ "textHash": "0db95a544bfb1a576bbbf6ccb59216d59add1971"
+}

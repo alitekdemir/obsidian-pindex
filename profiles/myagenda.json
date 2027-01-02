@@ -1,0 +1,73 @@
+{
+ "also": [
+  "syncing",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "View events in day, week and month views",
+  "Create and edit events",
+  "Sync events with iCloud and CalDAV",
+  "Subscribe to ICS feeds",
+  "Inject daily events into daily notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Local-only mode needs no account; ICS subscriptions are read-only; account settings are stored locally in data.json and should not be uploaded.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Users need a way to view and edit calendar events in Obsidian and keep them in sync with external calendars.",
+ "profiledAt": "2026-12-13",
+ "provider": "Google",
+ "readmeHash": "c4a917684f4b566ea772bf28688875470a082084",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "sync with iCloud or CalDAV, subscribe to ICS feeds",
+   "plugin": "iCloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "sync with iCloud or CalDAV, subscribe to ICS feeds",
+   "plugin": "CalDAV",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Apple Account for iCloud",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "CalDAV calendar service account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Calendar plugin for viewing and editing events, with two-way iCloud/CalDAV sync, ICS subscriptions, recurring events, and daily-note injection.",
+ "tags": [
+  "caldav",
+  "icloud",
+  "ics",
+  "daily-notes",
+  "recurring-events",
+  "reminders"
+ ],
+ "textHash": "aad002d1aed2b708df308d84bad0a06436694041"
+}

@@ -1,0 +1,54 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import Kindle, Kobo, KOReader and Moon+ Reader highlight export files",
+  "Create one note per book with each highlight formatted as a quote",
+  "Skip highlights already present by block ID or by matching text",
+  "Preserve existing note text, comments and properties on re-import",
+  "Customize note file name, frontmatter and highlight templates"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: Kindle imports are free, while Kobo, KOReader and Moon+ Reader imports, custom frontmatter and highlight templates need the one-time Pro license (not sold in Japan). Importing never uses the network; only license activation contacts Polar. Known limits: no testing on physical devices, and a copied Kobo database with unsynced .sqlite-wal changes may be incomplete.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "E-reader highlight exports are plain-text dumps, and re-importing them risks duplicating highlights or overwriting notes you have already edited.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "89fba424e4e51df64d2ba5d747de8be31a890120",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Passagewise Pro (Polar, US$12 one-time)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Imports Kindle, Kobo, KOReader and Moon+ Reader highlight exports into one note per book, adding only new highlights on re-import.",
+ "tags": [
+  "kindle",
+  "kobo",
+  "highlights",
+  "ebooks",
+  "annotations",
+  "duplicate-detection"
+ ],
+ "textHash": "1550c014559cca7594dec24b959fef5930aa7b42"
+}

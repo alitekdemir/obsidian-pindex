@@ -1,0 +1,59 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Play a Doom-like shooter in three modes",
+  "Fight enemies named after vault notes",
+  "Collect shards, diary pages, and achievements",
+  "Log kills and open the related notes",
+  "Share run stats with the OBSIGAMA hub"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a vault security or encryption tool; it is a playable shooter game that runs inside Obsidian.",
+ "extras": "Desktop only, Obsidian 1.4.0 or newer. Note titles are indexed only when the feature is enabled; the optional OBSIGAMA hub can send run stats to Supabase. A test build numbered 2.1.0 must be replaced manually.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian has no built-in game, and note titles and links are used only for navigation rather than for play.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "efe7bb99b04ff36dda3f010762b676ece54cd08d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect to OBSIGAMA is off by default. If you install the hub and enable the switch",
+   "plugin": "OBSIGAMA",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OBSIGAMA",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "OBSIGAMA account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Doom-like pixel-art shooter game played inside Obsidian, with story, linear path, and endless arena modes.",
+ "tags": [
+  "offline",
+  "supabase"
+ ],
+ "textHash": "1fcc70b9cf543a0687978d832ac2c98663a27280"
+}

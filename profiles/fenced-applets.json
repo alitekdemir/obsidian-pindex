@@ -1,0 +1,111 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Run a note as a small sandboxed React app",
+  "Read and write chosen SQLite and Markdown files in the vault",
+  "Redraw apps automatically when other tools change the data",
+  "Create applets by prompting an AI agent",
+  "Keep hourly copies of databases before changes and restore them in settings"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Security caveats throughout: the sandbox 'is not perfect' with no outside security review; never type a password into an app; possible DNS-lookup leak edge case; needs Obsidian 1.13 or later and is untested on phones; details in SECURITY.md, docs/for-agents.md and AGENTS.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "code",
+ "problem": "Obsidian notes are static text; there is no way to run a small interactive app inside a note that reads and writes your vault's SQLite and Markdown files.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "0926dcc09daafe674605698a0b7d5f6898c3cd9e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The closest to this plugin: apps in HTML and JavaScript, also in a closed box",
+   "plugin": "HTML Playground",
+   "type": "alternative"
+  },
+  {
+   "evidence": "It makes them from a note's properties, and comes with ready-made ones.",
+   "plugin": "Gizmo",
+   "type": "alternative"
+  },
+  {
+   "evidence": "See SQLite data as a dashboard, also on a phone, and change nothing",
+   "plugin": "ReadOut",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Look inside an SQLite file, to see what an agent put there",
+   "plugin": "SQL Viewer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Look inside an SQLite file, to see what an agent put there",
+   "plugin": "SQLite Explorer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Query a CSV file or your notes with SQL",
+   "plugin": "SQLSeal",
+   "type": "alternative"
+  },
+  {
+   "evidence": "an AI agent that can work with files on your computer (Claude Code, Codex, Cursor and so on)",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "an AI agent that can work with files on your computer (Claude Code, Codex, Cursor and so on)",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "an AI agent that can work with files on your computer (Claude Code, Codex, Cursor and so on)",
+   "plugin": "Cursor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With Obsidian Sync, turn on \"Sync all other types\" in Settings → Sync, on each device.",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "AI agent that works with files (Claude Code, Codex, Cursor)",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Obsidian Sync",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Sandboxed React apps that run inside a note over chosen SQLite and Markdown files, made by asking an AI agent.",
+ "tags": [
+  "sqlite",
+  "ai-agents",
+  "claude-code",
+  "codex",
+  "cursor",
+  "svg",
+  "offline"
+ ],
+ "textHash": "9372fb5c7599a6062be114b03b0059632b90934d"
+}

@@ -1,0 +1,82 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search fragrances in local index",
+  "Query online fragrance providers",
+  "Save fragrance notes to vault",
+  "Build local search index",
+  "Look up fragrances by barcode"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Local-only mode works offline with no network use; existing notes are never overwritten; Fragella and RapidAPI have free and paid tiers.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Obsidian has no built-in way to search fragrance catalogs or create structured notes for a fragrance collection.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "7da512d09dfef0fa1470b3acbf9c33a284da0a72",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Fragella ( — optional API key sent as x-api-key.",
+   "plugin": "Fragella",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Scento ( — free, no key or account required.",
+   "plugin": "Scento",
+   "type": "integrates"
+  },
+  {
+   "evidence": "RapidAPI — FragranceFinder / Perfume Dupes API ( — optional RapidAPI key sent as X-RapidAPI-Key.",
+   "plugin": "RapidAPI — FragranceFinder / Perfume Dupes API",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Open Beauty Facts ( — free, no key required.",
+   "plugin": "Open Beauty Facts",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Fragella",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "RapidAPI",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Fragrance database plugin that searches local and online fragrance catalogs and saves notes for each fragrance in the vault.",
+ "tags": [
+  "api-key",
+  "offline",
+  "rest-api",
+  "note-creation",
+  "local-first",
+  "secret-storage"
+ ],
+ "textHash": "9aace2644c972fe320c37dfeb77bc9db4bb5bab7"
+}

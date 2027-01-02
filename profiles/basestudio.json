@@ -1,0 +1,85 @@
+{
+ "also": [
+  "tables",
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Edit many records at once with range selection, fill down and right, and paste from spreadsheets",
+  "Link records between Bases with lookups and rollups saved as Obsidian formulas",
+  "View records in 12 views including board, timeline, calendar, chart, form and mind map",
+  "Run Bases as to-do lists with lists, subtasks, dates and repeats",
+  "Import CSV or exports from Notion, Airtable and Coda, and keep records in .basestudio databases in one file"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: free up to 50 records per Base (read-only beyond, Trash still allowed) and first 20 records in premium views; BaseStudio Pro is a one-time $49 payment ($39 launch offer) covering plugin and desktop app on 5 devices, with a 14-day trial without account or card. In beta with a backup warning; closed source with open file formats (Markdown, .base, SQLite); Obsidian themes do not restyle it; some database tools (export, table rename/duplicate/delete) exist only in the desktop app, which also adds a CLI and MCP server on Mac and Linux.",
+ "intent": "improve",
+ "intentEvidence": "BaseStudio reads and writes Obsidian's own keys: filters, formulas, properties, views, sorting, grouping and summaries.",
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Obsidian's Bases view cannot edit many records at once like a spreadsheet, has no built-in lookups and rollups, lacks timeline, calendar, chart and form views, and offers no saved undo history or databases in one file.",
+ "profiledAt": "2026-12-31",
+ "provider": "PrimeIntellect",
+ "readmeHash": "e4abaed1ab33624c18852dd4b4c0158ba3430da2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "BaseStudio opens the .base files you already have, in an Obsidian tab.",
+   "plugin": "Obsidian Bases",
+   "type": "extends"
+  },
+  {
+   "evidence": "Import a CSV file, or an export from Notion, Airtable or Coda.",
+   "plugin": "Notion, Airtable or Coda",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you use Obsidian Sync, turn on Sync all other types on every device.",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the plugin contacts Polar's license key API (api.polar.sh), the payment provider that issues the keys",
+   "plugin": "Polar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "BaseStudio Pro",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "BaseStudio desktop app",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Spreadsheet-style editor for Obsidian Bases: bulk cell edits, paste from spreadsheets, relations and rollups, 12 views, to-do lists and a local database format.",
+ "tags": [
+  "spreadsheet",
+  "notion",
+  "sqlite",
+  "kanban",
+  "timeline",
+  "subtasks",
+  "recurring-tasks",
+  "freemium"
+ ],
+ "textHash": "020163ff062e4651dbf205668103bba13d5a03c7"
+}

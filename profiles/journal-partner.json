@@ -1,0 +1,81 @@
+{
+ "also": [
+  "dates",
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Highlights HH:MM timestamps in Journal sections",
+  "Captures notes, images, audio and tasks from a sidebar",
+  "Transcribes speech to text with an OpenAI-compatible API",
+  "Reviews writing with yearly heatmaps and stats",
+  "Syncs own X posts into daily notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Audio recorder",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "README is in Chinese; UI supports English and Chinese. Includes a separate Node.js CLI (jp) and iOS Shortcuts integration; X sync only covers recent posts.",
+ "intent": "improve",
+ "intentEvidence": "基于 Daily Notes：自动写入今天日记的 ## Journal 区段",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Daily notes lack a structured way to log timestamped entries and review them over time.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "331a952c338f5200d904594e8a423e82d71b19a9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "基于 Daily Notes：自动写入今天日记的 ## Journal 区段",
+   "plugin": "Daily Notes",
+   "type": "extends"
+  },
+  {
+   "evidence": "把你自己在 X 上发的帖子按时间写进当天日记",
+   "plugin": "X (Twitter)",
+   "type": "integrates"
+  },
+  {
+   "evidence": "可以从任何能打开 URL 的地方（iOS Shortcuts、macOS Shortcuts、命令行 open）一键写入今天的日记",
+   "plugin": "iOS Shortcuts",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Daily Notes",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible transcription API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Journaling companion that highlights timestamps, captures notes, images and audio from a sidebar, transcribes speech, and reviews writing with a heatmap.",
+ "tags": [
+  "journaling",
+  "daily-notes",
+  "timestamps",
+  "speech-to-text",
+  "heatmap",
+  "twitter",
+  "quick-capture"
+ ],
+ "textHash": "43e75bdaa8fe6770abd0171aec79fde0f33727f0"
+}

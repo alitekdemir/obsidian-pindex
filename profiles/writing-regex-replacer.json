@@ -1,0 +1,46 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Replaces text on the current line as you type using configurable regex patterns",
+  "Expands patterns like Jira issue IDs into Markdown links",
+  "Toggles whitespace-prefix matching and deferred replacement per pattern",
+  "Converts $0 references to JavaScript's $& whole-match syntax"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a vault-wide find-and-replace tool; it only rewrites the current line while you are typing.",
+ "extras": "Replacement runs only while typing and only on the current line; patterns use JavaScript's replace syntax, with $0 automatically rewritten to $&.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "autocomplete",
+ "problem": "Obsidian has no built-in way to expand text as you type, so turning patterns like issue IDs into links must be done manually.",
+ "profiledAt": "2026-12-19",
+ "provider": "Decart",
+ "readmeHash": "66bf4661985dc92ed9d9ba560d3aa82482509d7d",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Live regex replacer that rewrites text on the current line as you type, using configurable source and target patterns.",
+ "tags": [
+  "regex",
+  "text-expansion",
+  "auto-linking",
+  "jira",
+  "javascript"
+ ],
+ "textHash": "4361cf3df25d2488e478f74b4eb3d83b6970af4b"
+}

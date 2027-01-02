@@ -1,0 +1,77 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Send notes or selections as prompts to T3 Code agents",
+  "Stream agent replies into notes or inline at the caret",
+  "Chat with agents in right sidebar tabs",
+  "Track notes with active streams in a note inbox",
+  "Let agents search and edit vault notes through checked edits"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Command palette",
+   "Workspaces"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a standalone coding environment; it is a client that connects Obsidian to an existing T3 Code installation.",
+ "extras": "Free plugin; T3 Code and model provider accounts or usage charges are separate. Requires Obsidian 1.13.0 or later. Includes a plugin update checker that contacts a public release notification stream.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian notes cannot be sent to T3 Code agents or receive streamed agent replies without leaving the app.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "6555cd18dac94cf39423de49787be64e455203c7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin connects to an existing T3 Code environment on this computer or another computer",
+   "plugin": "T3 Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "T3 Code with Orchestrator v2",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "T3 account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python 3.10 or later",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Connects Obsidian notes to a T3 Code agent environment to send notes as prompts, stream replies into notes, and chat in the sidebar.",
+ "tags": [
+  "ai-agents",
+  "ai-chat",
+  "claude-code",
+  "codex",
+  "cursor",
+  "opencode",
+  "mcp"
+ ],
+ "textHash": "ebabe0f966133dafddbfffd92c950cd8451068b0"
+}

@@ -1,0 +1,78 @@
+{
+ "also": [
+  "properties",
+  "export"
+ ],
+ "audience": [
+  "archivists"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Create RiC entity notes and document forms",
+  "Link entities through RiC-O relations",
+  "Validate descriptions against RiC-O domains and ranges",
+  "Record a hash-chained custody log of description actions",
+  "Export the collection as RiC-O Turtle or JSON-LD"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "README is in Portuguese. Desktop only: Obsidian 1.7.2+ (1.8.7 for external roots, 1.9 for the Bases catalog). Independent project not affiliated with or approved by the ICA; Portuguese labels and definitions are unofficial working translations. No EAD/AtoM/CSV import and no RiC-O proxies or ordered sequences. No telemetry; network access only for user-supplied https digital objects after clicking View.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "Obsidian has no structured way to record RiC archival entities, their relations and provenance, or to validate and export them as RDF.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "70a854c7ca21026f0a4b157d4fb29164c05c1b60",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "no mesmo formato do plugin Descrição Arquivística: a mesma planilha serve aos dois",
+   "plugin": "Descrição Arquivística",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Dataview / Tasks: Gerar painel de consultas cria Painel do acervo.md",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Kanban: Gerar quadro do fluxo de descrição cria um quadro com uma coluna por estado",
+   "plugin": "Kanban",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Kanban",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Describes archival documents and their contexts as RiC entity notes with RiC-O properties, validation, a custody chain and RDF export.",
+ "tags": [
+  "archiving",
+  "provenance",
+  "dataview",
+  "kanban"
+ ],
+ "textHash": "9d3549182f56bab1a7f9e700985dc99871f72010"
+}

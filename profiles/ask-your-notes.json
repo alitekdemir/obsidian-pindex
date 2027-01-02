@@ -1,0 +1,60 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Attach the active note, a selection, or @-mentioned notes as context",
+  "Send questions to an OpenAI-compatible chat endpoint with streaming replies",
+  "Copy, insert, or regenerate replies, or replace the active note",
+  "Keep separate conversation history per set of referenced notes",
+  "Test the connection and stop or retry requests"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a vault-wide search or indexing tool; it only sends the active note, selection, or notes you attach with @.",
+ "extras": "API key and chat history are stored unencrypted in the plugin's data.json, so the README advises excluding it from sync, backups and version control. Mobile uses non-streaming requests, and generation times out after two minutes.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to ask a language model about the note you are reading and bring the answer back into that note.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "29178e6cc1def69aea0cfbd0ae27b89ee8c85a3e",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "API key for the chosen provider",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Chat panel that sends the active note, selection, or @-mentioned notes to an OpenAI-compatible chat model and lets you insert the reply.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "openai-compatible",
+  "ollama",
+  "deepseek",
+  "openrouter",
+  "byok"
+ ],
+ "textHash": "806e4ec9b9c6b3af4b89d3e53e024872ab87e74e"
+}

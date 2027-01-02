@@ -1,0 +1,67 @@
+{
+ "also": [
+  "files",
+  "review"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Switch notes and file tree between Git worktrees",
+  "List changed files with diffs and Markdown previews",
+  "Mark branch-changed lines in notes and reading view",
+  "Filter worktrees by branch, path or commit message",
+  "Recover open text buffers when a worktree is deleted"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Git worktree manager; it only switches between existing worktrees and never creates, deletes, commits or pushes.",
+ "extras": "Relies on private Obsidian desktop adapter and metadata APIs, so compatibility with newer versions is not guaranteed; graphical macOS and Windows verification is still outstanding. Manual install or BRAT is needed until the community directory listing is published.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "git",
+ "problem": "An Obsidian vault is tied to one folder, so viewing or editing files from another Git worktree means opening a separate vault or window.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "9b277e8e315659d6113e12ac3494394186098663",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "use BRAT to add rohitgirdhar/obsidian-worktree-switcher, select Latest version",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Switches Obsidian's notes and file tree between existing Git worktrees in the same window, with diffs, Markdown previews and inline change marks.",
+ "tags": [
+  "diff",
+  "version-history",
+  "file-explorer"
+ ],
+ "textHash": "4b25234fca77f19f908e3e5890a9833353436131"
+}

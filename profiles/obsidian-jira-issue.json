@@ -1,0 +1,77 @@
+{
+ "also": [
+  "project-management"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Render inline Jira issue links as tags",
+  "List issues in jira-issue blocks",
+  "Run JQL queries as tables or lists",
+  "Count matching issues with jira-count blocks",
+  "Create linked issue notes from a template"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Now maintained by a community team after its original author; full documentation is on an external site and the README's code examples are only links. Credentials can be stored in the OS keychain, encrypted with a master passphrase, or in plain text.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Jira issues live outside the vault, so checking their status or listing them means leaving Obsidian for a browser.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "6370639a2cfaa778f8cc456730b5fb4f1c621b12",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Track the progress of Atlassian Jira issues from your Obsidian notes.",
+   "plugin": "Jira",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The $ji API for scripts and other plugins, e.g. Dataview or Templater.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The $ji API for scripts and other plugins, e.g. Dataview or Templater.",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Atlassian Jira (Cloud or Server/Data Center)",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Jira account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Plugin that renders Atlassian Jira issues, JQL search results and issue counts inside Obsidian notes.",
+ "tags": [
+  "jira",
+  "issue-tracking",
+  "query-language",
+  "dataview",
+  "templater",
+  "encryption"
+ ],
+ "textHash": "efac6f12aa605935323c4259353446ea4e540df4"
+}

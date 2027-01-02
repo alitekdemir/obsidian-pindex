@@ -1,0 +1,64 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Select notes by age, folder, tags and frontmatter properties",
+  "Review notes in a focused window with a daily limit",
+  "Run configurable actions such as move, delete, tag, snooze or apply a template",
+  "Add notes or converted tasks to daily notes and other notes",
+  "Remember notes already reviewed or snoozed today"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a daily-notes journaling or template tool; it builds a review queue from any notes in the vault and can send them to daily notes.",
+ "extras": "Early 0.2.0 release developed and tried in a test vault; interface switches to French when Obsidian is set to French; installable and updatable through BRAT with the repository windboy91/daily-note-review.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "I wanted a dedicated system that would bring my notes back to me and make it simple and organized to review them every day.",
+ "primary": "review",
+ "problem": "Notes accumulate in a vault with no routine for bringing older ones back for review and action.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "53964b5d815c17e6bae01d649fd4f1dc0cf645dd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Tasks are written with Tasks plugin emojis by default; you can switch to Dataview inline fields",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "you can switch to Dataview inline fields ([due:: 2026-01-31]) in the settings",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Filter-driven daily review queue that surfaces notes from the vault and lets you sort them with configurable actions.",
+ "tags": [
+  "daily-notes",
+  "dataview"
+ ],
+ "textHash": "6fd7a19f0c830dbbc9ed54a2bc4da2e5df1f6924"
+}

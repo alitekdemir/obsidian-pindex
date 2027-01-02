@@ -1,0 +1,80 @@
+{
+ "also": [
+  "images",
+  "editing"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Arrange images, videos, diagrams and web embeds in side-by-side rows",
+  "Resize columns, rows and whole blocks by dragging handles",
+  "Wrap text around media and add text columns or text boxes",
+  "Add captions and numbered figure, table and equation cross-references",
+  "Export layouts to PDF and PNG with a print preview"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Live Preview",
+   "Canvas",
+   "Callouts"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.5.0+ (1.6.0+ for the table menu); Reading View is read-only and layouts must start at column 0; no telemetry, but remote media and web embeds load from their source URLs; MIT licensed with docs, FAQ and changelog hosted outside the README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "formatting",
+ "problem": "Obsidian embeds media one per line with little control over size or placement, so putting images, videos and text side by side means hand-writing HTML.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "49b826bacd07d383fb41c3691932e38b611bd947",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Originally inspired by Fall-Makito/visual-media-layout",
+   "plugin": "Fall-Makito/visual-media-layout",
+   "type": "inspired"
+  },
+  {
+   "evidence": "local Excalidraw drawings (requires the Excalidraw plugin)",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "PDF++ rectangle selections (requires the PDF++ plugin)",
+   "plugin": "PDF++",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Excalidraw",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "PDF++",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Plugin that arranges images, videos and text into resizable side-by-side layout blocks stored as plain Markdown embeds inside HTML comments.",
+ "tags": [
+  "drag-and-drop",
+  "embeds",
+  "cross-references"
+ ],
+ "textHash": "161cf7b4f3252815eea720b3403d744e36c0c730"
+}

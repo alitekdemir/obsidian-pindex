@@ -1,0 +1,61 @@
+{
+ "also": [
+  "editing",
+  "markdown"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Display sibling list items as a responsive column grid",
+  "Group items with {col} and {N,col} markers",
+  "Edit cell Markdown inline in Live Preview",
+  "Collapse and expand column headings with a chevron",
+  "Fall back to a plain list for incomplete groups"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Markdown",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Experimental: grouping logic has automated tests but the plugin has not been verified in a running Obsidian instance; test on copies of notes. Distributed through BRAT or manual install from GitHub releases.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "formatting",
+ "problem": "Plain Markdown lists stack items vertically, so side-by-side layouts need tables or HTML that are harder to write and edit.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "a92586dcb7c712c0dea9997c5dad605faeb58c86",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Install and enable the BRAT community plugin.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Renders consecutive sibling list items marked with {col} as a responsive column grid, keeping the source a plain Markdown list.",
+ "tags": [
+  "lists",
+  "multi-column",
+  "live-preview"
+ ],
+ "textHash": "a683d979b0ea2f63d2902d04540df17290f8ddc3"
+}

@@ -1,0 +1,73 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync selected folders to WebDAV or Google Drive",
+  "Filter files with whitelist, blacklist, wildcard and regex rules",
+  "Encrypt file contents and names with rclone-compatible crypt",
+  "Preview uploads, downloads, deletions and conflicts before syncing",
+  "Save conflicting remote versions as timestamped copies"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a bundled rclone binary; it reimplements WebDAV and Google Drive sync plus rclone crypt encryption in browser JavaScript.",
+ "extras": "README is bilingual (English and Chinese). Google Drive setup requires manually creating OAuth credentials and publishing the OAuth app to avoid 7-day refresh token expiry. Privacy details are in a separate PRIVACY.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to sync a vault to a self-hosted WebDAV server or Google Drive with file filtering and end-to-end encryption.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "b37d14405f2ae1da57a62be06860ce0549f62e93",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "optional end-to-end encryption compatible with desktop rclone crypt",
+   "plugin": "rclone",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "WebDAV server (Synology NAS, Nutstore, Nextcloud, AList)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google Drive",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Drive OAuth client ID, client secret and refresh token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Syncs selected vault folders to WebDAV or Google Drive with path filters, optional rclone-compatible encryption, dry-run preview and conflict copies.",
+ "tags": [
+  "webdav",
+  "google-drive",
+  "end-to-end-encryption",
+  "glob-patterns",
+  "regex",
+  "conflict-resolution",
+  "ios"
+ ],
+ "textHash": "0d0e69240debc32fc6c8ef4d39b1da19256f6c36"
+}

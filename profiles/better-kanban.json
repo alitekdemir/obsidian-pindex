@@ -1,0 +1,74 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create Markdown-backed Kanban boards",
+  "Track and update nested tasks at any depth",
+  "Choose checkbox states from a six-column status grid",
+  "Show completion badges and progress rings per list",
+  "Archive cards in an optional rightmost column"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Uses its own plugin ID; the original Kanban plugin must be disabled first because both register the same board view, and data.json plus hotkeys must be migrated manually. Full documentation is hosted on the original Kanban plugin's docs site.",
+ "intent": "alternative",
+ "intentEvidence": "An independent fork of Kanban by mgmeyers and contributors.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "Kanban boards that cannot count nested tasks or compare progress across lists, and nested checkboxes that break when other Markdown processors replace their controls.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "7e70c2e05d721c7c112a995ead6f0c22eccd514c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "An independent fork of Kanban by mgmeyers and contributors.",
+   "plugin": "Kanban",
+   "type": "fork"
+  },
+  {
+   "evidence": "fixes nested checkbox targeting when another Markdown processor, such as Task Genius, inserts replacement controls",
+   "plugin": "Task Genius",
+   "type": "integrates"
+  },
+  {
+   "evidence": "when Checkbox Style Menu is enabled, right-click a card checkbox or a nested task checkbox to choose from that plugin's enabled states",
+   "plugin": "Checkbox Style Menu",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Multistate Checkboxes continues to supply the visuals through the original data-task attributes.",
+   "plugin": "Multistate Checkboxes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ordinary completion toggles still use the Tasks API when available",
+   "plugin": "Tasks API",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Fork of the Kanban plugin that adds nested task tracking, custom checkbox states, and per-list progress badges.",
+ "tags": [
+  "kanban",
+  "checkboxes",
+  "subtasks",
+  "progress-bar"
+ ],
+ "textHash": "e8d294ee6dcb8de78961ea85bde1d070c358ed45"
+}

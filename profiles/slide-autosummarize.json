@@ -1,0 +1,67 @@
+{
+ "also": [
+  "pdf",
+  "import"
+ ],
+ "audience": [
+  "students"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Summarize a PDF slide deck into one Markdown note",
+  "Write slide equations as editable LaTeX",
+  "Crop and embed relevant figures from slides",
+  "Add AI-marked explanations for open questions",
+  "Link notes to matching pages in a reference textbook"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a presentation or slide-deck builder; it converts existing PDF slide decks into Markdown study notes.",
+ "extras": "Free and open source under GPL-3.0-or-later; users pay their AI provider per use, with an estimated cost shown at the top of each note. API keys are stored in the vault's plugin settings file, and the optional embeddings search sends slides and book pages to Google. Full guide, settings and troubleshooting are hosted elsewhere.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Turn lecture slides into notes you can actually study from.",
+ "primary": "ai",
+ "problem": "Lecture slides are terse and hard to study from, and rewriting them into usable notes by hand takes time.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "4591d7a2e9cae27ba7db9dcd614c7dde1b20ae3b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Ollama | Runs on your own computer: no key and no cost per lecture.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Gemini, OpenAI or Anthropic API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Turns a PDF slide deck into a Markdown study note with LaTeX formulas, cropped figures, and AI-marked explanations.",
+ "tags": [
+  "llm",
+  "summarization",
+  "openai",
+  "gemini",
+  "ollama"
+ ],
+ "textHash": "046521ee48ce0d36f31e5e30d8ee48d8d603b696"
+}

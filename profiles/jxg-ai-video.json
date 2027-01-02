@@ -1,0 +1,73 @@
+{
+ "also": [
+  "video",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate videos from text prompts",
+  "Generate videos from images picked from the vault",
+  "Generate videos from start and end frames",
+  "Save generated videos to a configured vault folder",
+  "Configure provider API keys, models, and parameters in settings"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "API keys are stored in plaintext in .obsidian/plugins/jxg-ai-video/data.json; uninstalling the plugin does not delete generated videos. One-click installers are desktop-only; on iOS install via the community marketplace, which requires GitHub access.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no way to generate AI videos from text, images, or start and end frames, forcing users to leave the vault and juggle provider APIs by hand.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "c478321dda35b0711f63eca7a18d94ce76f765c3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Zhipu BigModel | cogvideox-flash | Text-to-video | Official free model ($0 per call)",
+   "plugin": "Zhipu BigModel",
+   "type": "integrates"
+  },
+  {
+   "evidence": "MiniMax Open Platform | MiniMax-Hailuo-02 | Text / image / start-end frame",
+   "plugin": "MiniMax Open Platform",
+   "type": "integrates"
+  },
+  {
+   "evidence": "fal.ai | kling/v4.5-preview/text-to-video | Text-to-video | 3–45 s, 480p/1080p, 7 aspect ratios",
+   "plugin": "fal.ai",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "API key from Zhipu BigModel, MiniMax, or fal.ai",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "paid provider plan for MiniMax or fal.ai models",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Obsidian plugin for AI video generation: text-to-video, image-to-video, and start/end frame to video with your own API keys, saving results to the vault.",
+ "tags": [
+  "minimax",
+  "byok",
+  "api-key"
+ ],
+ "textHash": "74a8d6380f197e3353e78a983542bd140ec94915"
+}

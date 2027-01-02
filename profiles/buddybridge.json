@@ -1,0 +1,68 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with the local WorkBuddy/CodeBuddy CLI in a sidebar panel",
+  "Stream replies with collapsible thinking blocks and tool-call cards",
+  "Inject the current note path as context with each message",
+  "Persist and switch between conversations across restarts",
+  "Auto-detect CLI and Node.js paths and guide CLI re-login with a wizard"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Discontinued at v2.9.3: the platform deemed third-party CLI calls unauthorized and applied risk control to affected accounts; the final release hard-disconnects the transport (no CLI starts, chat history is view-only) and users are told to disable and uninstall it. Desktop only — Windows and macOS supported, Linux untested; requires Obsidian 1.7.2+.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "deprecated",
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": "The author wanted multi-turn Q&A with the assistant without leaving their notes, keeping notes and chat together inside Obsidian.",
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to chat with the WorkBuddy/CodeBuddy assistant or give it access to your vault notes.",
+ "profiledAt": "2026-12-31",
+ "provider": "Decart",
+ "readmeHash": "0c18ee6274ffc8a4d52009a0f5cd4b947cf84c7d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "connects your vault to the local WorkBuddy / CodeBuddy CLI as an AI assistant in a side panel",
+   "plugin": "WorkBuddy / CodeBuddy",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": "Official WorkBuddy / CodeBuddy clients",
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "CodeBuddy CLI (npm package @tencent-ai/codebuddy-code)",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "CodeBuddy / Tencent Cloud account (CLI /login)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "WorkBuddy desktop (for guided setup)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Sidebar AI chat panel that connects Obsidian to the local WorkBuddy/CodeBuddy CLI with streaming replies and note-context injection; discontinued.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "cli",
+  "tool-calling"
+ ],
+ "textHash": "db6e0d1fddf00756f4dd093d0ad4bb4ee0958ffe"
+}

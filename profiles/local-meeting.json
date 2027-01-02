@@ -1,0 +1,113 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Record meetings with microphone and app audio",
+  "Transcribe Korean speech in real time",
+  "Detect and assign Local/Online speakers",
+  "Replay audio by timestamp and rename speakers",
+  "Summarize meetings, extract tasks and dates, save events to macOS Calendar"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires an Apple Silicon Mac with macOS 15+, 16 GB RAM and about 4.5 GB free space; recordings are stored outside the vault in owner-only session folders, and OpenAI summaries send note text to api.openai.com while audio stays local.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian cannot record or transcribe meetings itself, and cloud transcription services require accounts and send audio off-device.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ae5cdf518970aec4e41eacbbdc203bf5e5de7fc1",
+ "readmeSource": "README.en.md",
+ "relations": [
+  {
+   "evidence": "Manual or automatic summaries can send notes, speaker names, transcript text and timestamps to api.openai.com.",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Use your ChatGPT account or a localhost Ollama/MLX-LM server.",
+   "plugin": "Ollama/MLX-LM",
+   "type": "integrates"
+  },
+  {
+   "evidence": "provide a Hugging Face read token in the installer",
+   "plugin": "Hugging Face",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Run Local Meeting Installer once to prepare Python 3.11 and Cohere Transcribe 2.",
+   "plugin": "Cohere Transcribe 2",
+   "type": "integrates"
+  },
+  {
+   "evidence": "run speaker detection later if you keep the recording and install Community-1",
+   "plugin": "Community-1",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Confirm events before saving them to macOS Calendar.",
+   "plugin": "macOS Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "EventKit",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Local Meeting speech engine installer (Python 3.11 and Cohere Transcribe 2)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Hugging Face read token",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "ChatGPT account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or MLX-LM local server",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "macOS Calendar",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "On-device Korean meeting recorder and transcriber with real-time transcription, speaker detection, and optional AI summaries.",
+ "tags": [
+  "korean",
+  "transcription",
+  "speech-to-text",
+  "speaker-diarization",
+  "meeting-notes",
+  "macos",
+  "local-first"
+ ],
+ "textHash": "4cdd44957fe35d8b7ee50c9a5ed4d2acbf9e3e9a"
+}

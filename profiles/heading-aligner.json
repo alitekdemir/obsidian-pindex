@@ -1,0 +1,69 @@
+{
+ "also": [
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Rename notes to match their first H1",
+  "Preview vault-wide renames with a dry run",
+  "Undo recent renames within a session",
+  "Lock notes and exclude folders or patterns from renaming",
+  "Move inline tags into frontmatter (experimental)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free, MIT-licensed, runs fully offline with no telemetry; requires Obsidian 1.13.0+ and is localised in English, Traditional Chinese and Japanese. The tag-to-frontmatter mover is off by default and can modify note content, so the README recommends enabling File Recovery first. The README warns against pairing it with other plugins that rename files from headings or content.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Note filenames drift away from the titles written in their first H1, leaving a vault of mismatched names and stale links.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "32a067abe9605334706d43193502400c48b17d84",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Two-way sync — will fight H1Aligner on every trigger",
+   "plugin": "Filename Heading Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Also renames files from titles; overlapping responsibility",
+   "plugin": "File Title Updater",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Renames files from content; overlapping responsibility",
+   "plugin": "Auto Filename",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Disable its filename rules, or don't use H1Aligner",
+   "plugin": "Linter",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Plugin that renames note files to match their first H1, with trigger modes, locks, dry-run preview, and session undo.",
+ "tags": [
+  "filenames",
+  "rename",
+  "headings",
+  "backlinks"
+ ],
+ "textHash": "f951b15b69ba8f4aa99f5346beb1c9248a2ea99b"
+}

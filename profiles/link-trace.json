@@ -1,0 +1,72 @@
+{
+ "also": [
+  "integrations",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish notes and selected sub-pages to cloud storage as short links",
+  "Track visits, reading progress and active reading time",
+  "Show view trends, visitor estimates and recent visits in a share panel",
+  "Re-publish to the same address while keeping visit history",
+  "Export notes as a static HTML ZIP for offline sharing"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a link checker or backlink tracer; it publishes notes as short web links and reports visit statistics for them.",
+ "extras": "Desktop only, Obsidian 1.13.0+; UI in English and Simplified Chinese. Visit data is sent to the plugin's analytics service (stats.viii.me, fallback stats.tcyeee.top); detailed tracking that stores IPs is opt-in and off by default. Cloud storage, requests and log delivery may incur charges, and the plugin's data.json holds cloud credentials.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Shared note links give no feedback on whether anyone opened them, how far they read, or whether they saw an updated version.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "0a0622a819182b193df8935d90d712fd16142b52",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "GoatCounter history doesn’t transfer.",
+   "plugin": "GoatCounter",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Enable Dataview to export static query results.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Link Trace supports Image Cluster galleries and Bases tables and cards.",
+   "plugin": "Image Cluster",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Aliyun OSS or Tencent COS bucket",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Publishes notes to Aliyun OSS or Tencent COS as short links and reports visit counts, reading progress and view trends.",
+ "tags": [
+  "share-links",
+  "statistics",
+  "zip",
+  "privacy",
+  "static-site"
+ ],
+ "textHash": "31ce942700a6722520c6858851ed263a5743364b"
+}

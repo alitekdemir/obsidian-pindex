@@ -1,0 +1,52 @@
+{
+ "also": [
+  "interface",
+  "hotkeys"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add a chevron to the note header that shows or hides properties",
+  "Hide properties by default each time a note opens",
+  "Toggle properties from a command or a user-assigned hotkey",
+  "Keep properties editable in Obsidian's own panel"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a tool for adding, editing or removing frontmatter properties; it only shows and hides Obsidian's Properties panel.",
+ "extras": "Not yet in Obsidian's community plugin directory; requires Obsidian 1.16.2 or later and relies on undocumented Obsidian internals, so updates can break it. Untested on macOS, Android and iOS. Interface text is English only. No network requests or note changes.",
+ "intent": "improve",
+ "intentEvidence": "Properties stay fully editable, because the plugin uses Obsidian's own panel.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "properties",
+ "problem": "Properties take up space at the top of every note, and Obsidian gives no quick per-note way to collapse or reveal them.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "59a6f900fc7c2fc2c3b3baa370ded050f1f8bee4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With the community plugin BRAT, add the repository PoisonRAR/obsidian-properties-toggle as a beta plugin.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Adds a chevron to the note header and a command to show or hide Obsidian's Properties panel, optionally hiding properties by default.",
+ "tags": [
+  "command-palette",
+  "focus-mode"
+ ],
+ "textHash": "3ee9537245f1d08a44ef03091bb79ca05abcb10c"
+}

@@ -1,0 +1,97 @@
+{
+ "also": [
+  "editing",
+  "tags"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Suggest a title, summary, tags and folder for the open note",
+  "Tidy note text with a change-by-change comparison against the original",
+  "Run custom actions with preview, append or new-note output",
+  "Suggest tags from the vault's existing tags with usage counts",
+  "Merge two notes into a draft that lists contradictions and shared content"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a chat interface; it generates reviewable suggestions for the current note and only writes the parts you accept.",
+ "extras": "Free and open source (MIT), no account or telemetry; API keys are stored in Obsidian's Keychain and do not sync between devices; requires Obsidian 1.13+; answers do not stream; ships an agent skills folder for Claude Code and Codex.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Getting AI help to tidy and organize notes usually means copying text out of Obsidian and pasting changes back by hand, with no review step.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "1fd831aed77b279fff23bfca7a036beea2f57691",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claude Code, Codex and Antigravity run the program you signed in to in a terminal",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code or Codex installed and signed in on your computer (desktop only)",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a local model (Ollama, LM Studio) on your computer",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a local model (Ollama, LM Studio) on your computer",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Antigravity also keeps each conversation, note text included, on this computer",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Model provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio local model",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code, Codex or Antigravity CLI",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Model provider usage fees",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "AI assistant that suggests a title, summary, tags, folder and tidied text for the current note, with per-change review before anything is written.",
+ "tags": [
+  "llm",
+  "local-llm",
+  "ollama",
+  "claude-code",
+  "codex",
+  "auto-tagging",
+  "byok"
+ ],
+ "textHash": "aeed0f5d95c765b10f45c1c893d6e5730f66c952"
+}

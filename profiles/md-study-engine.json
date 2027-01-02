@@ -1,0 +1,98 @@
+{
+ "also": [
+  "flashcards",
+  "ai"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Turn lecture notes into timed mock exams written as Markdown by an AI agent",
+  "Grade free-text answers via copyable AI agent prompts with live results view",
+  "Practice weak topics with mixed exams, repeat-mistakes and not-practiced drills",
+  "Push missed questions to Anki via AnkiConnect and pull review stats",
+  "Track exam dates and readiness in the Study Hub dashboard"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Formerly MD Study Engine; plugin ID and vault folder unchanged. Anki integration is off by default and desktop-only; mobile untested. No API key needed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "review",
+ "problem": "Obsidian stores lecture notes but offers no built-in way to practice them as timed exams with AI grading, weak-topic drills and spaced-repetition follow-up.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "8e3c3c6bbe987eefd1ac06bb2dcb04e5e3a42176",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "require Anki Desktop running with the AnkiConnect add-on installed",
+   "plugin": "AnkiConnect",
+   "type": "integrates"
+  },
+  {
+   "evidence": "so compatible agents (Claude Code, Codex, Cursor, …) can load the full authoring, grading and drill workflow",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "so compatible agents (Claude Code, Codex, Cursor, …) can load the full authoring, grading and drill workflow",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "so compatible agents (Claude Code, Codex, Cursor, …) can load the full authoring, grading and drill workflow",
+   "plugin": "Cursor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Antigravity (desktop app or agy CLI) works with a personal Google account, even on the free plan",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "AI agent with vault file access (Claude Code, Codex, Cursor, Antigravity, …)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Anki Desktop with AnkiConnect add-on",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 18.3+ for the validate.cjs validator CLI",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Claude Pro or higher for Claude Code or Cowork",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Exam-practice plugin that turns lecture notes into timed mock exams graded by an AI agent, with AnkiConnect flashcard sync.",
+ "tags": [
+  "anki",
+  "exam-prep",
+  "active-recall",
+  "ai-agents",
+  "agent-skills",
+  "handwriting"
+ ],
+ "textHash": "b974db6b5e29f2cd7c7e7956f43e14010775c32b"
+}

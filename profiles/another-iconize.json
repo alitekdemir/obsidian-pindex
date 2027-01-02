@@ -1,0 +1,60 @@
+{
+ "also": [
+  "appearance"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show default icons by file kind (note, image, PDF, audio, video)",
+  "Set icons per extension and for individual files or folders",
+  "Assign icons by glob-pattern rules matching name or path",
+  "Pick built-in Lucide icons or type custom emoji as icons",
+  "Keep icons correct in synced vaults with conflict-safe, minimal settings writes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Icons show only in the file explorer (not tabs, titles, bookmarks or search); no icon packs, colors or sizes; relies on Obsidian's internal file explorer structure, so a future Obsidian update could stop icons until the plugin is updated. Needs Obsidian 1.13.4 or later; not tested on iPhone or iPad.",
+ "intent": "alternative",
+ "intentEvidence": "an icon plugin like Iconize by Florian Woelki, written anew for a vault that is synced",
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": "Made for a vault that is synced between devices, so that icons stay right when several devices share the same settings file.",
+ "primary": "icons",
+ "problem": "Obsidian's file explorer shows no icons for files and folders, and icon settings can be lost or overwritten when a vault is synced between devices.",
+ "profiledAt": "2026-12-31",
+ "provider": "Decart",
+ "readmeHash": "032e94de7cbd5cf50b04c3f2fed02f729121a6bf",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "an icon plugin like Iconize by Florian Woelki, written anew for a vault that is synced",
+   "plugin": "Iconize",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Vault sync (Obsidian Sync, a git plugin, or a cloud drive)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "File explorer icon plugin that marks files and folders by kind, extension, glob rules, or one by one, keeping icons correct across synced devices.",
+ "tags": [
+  "file-explorer",
+  "icon-picker",
+  "glob-patterns",
+  "conflict-resolution"
+ ],
+ "textHash": "75a12983a927e780074f055d6733fb57641c9427"
+}

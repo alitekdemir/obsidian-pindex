@@ -1,0 +1,82 @@
+{
+ "also": [
+  "editing",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Edit Markdown table cells in place",
+  "Resize, color, merge, and reorder rows and columns",
+  "Paste tables from spreadsheets and web pages",
+  "Add column types, formulas, totals, and sorting",
+  "Encrypt columns and fold or full-screen large tables"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Diagnostics are desktop-only and stored outside the vault; encrypted columns cannot be recovered if the master password is lost. Website has screenshots and a SKILL.md for AI assistants.",
+ "intent": "improve",
+ "intentEvidence": "Enhance Markdown tables (on by default): turn off to go back to Obsidian's own tables.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tables",
+ "problem": "Obsidian's native Markdown tables are plain and hard to edit, format, and use for structured data.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "d4f110201cda0710d819875ea59468396a9e8bb1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the same format as Meld Encrypt's inline encryption, so either can decrypt it",
+   "plugin": "Meld Encrypt",
+   "type": "integrates"
+  },
+  {
+   "evidence": "An Advanced Tables formula comment (<!-- TBLFM -->) or a block id (^id) under a table is kept as is",
+   "plugin": "Advanced Tables",
+   "type": "integrates"
+  },
+  {
+   "evidence": "exporting a note to an image with the Export Image plugin, tables look the same as in the note",
+   "plugin": "Export Image",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Items other plugins add to the right-click menu (such as adjustable-media's \"Wrap in a layout\") are merged",
+   "plugin": "adjustable-media",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Tables that look and feel like Notion or Feishu docs",
+   "plugin": "Notion",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Paste a table copied from Excel, Numbers, Google Sheets, Feishu or a web page",
+   "plugin": "Feishu",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Notion-style Markdown table editor with cell editing, resizing, colors, formulas, sorting, and encrypted columns.",
+ "tags": [
+  "spreadsheet",
+  "excel",
+  "notion",
+  "feishu",
+  "encryption",
+  "sorting"
+ ],
+ "textHash": "1b7fdcf47d19e33eacc5bc42621e2f4469b600f8"
+}

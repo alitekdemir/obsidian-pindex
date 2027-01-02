@@ -1,0 +1,76 @@
+{
+ "also": [
+  "templating",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Play podcasts and local audio or video files inside Obsidian",
+  "Capture episode timestamps into notes as playable lines",
+  "Create episode notes from a user-controlled template",
+  "Show transcripts beside the player and save them as notes",
+  "Transcribe episodes through an external service with your own key"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not only a note template for episodes; it is a full podcast player with a queue, playlists and downloads.",
+ "extras": "Free and open source under the MIT license; setup guides, FAQ and release notes live in external documentation. Transcription is billed by the chosen provider, not by the plugin. Requires Obsidian 1.13.4 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Podcast listening happens outside Obsidian, so timestamps, transcripts and episode notes have to be copied into the vault by hand.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "7d3037c6629ba0619b6da8c371396f2a6f89709c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Automation. Commands, a JavaScript API, and QuickAdd.",
+   "plugin": "QuickAdd",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ElevenLabs (default)",
+   "plugin": "ElevenLabs",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Transcription service API key (ElevenLabs, Deepgram, OpenRouter, OpenAI or a compatible server)",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Transcription provider",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Podcast player inside Obsidian that plays shows beside your notes, captures timestamps, and creates episode notes and transcripts.",
+ "tags": [
+  "podcasts",
+  "transcription",
+  "timestamps",
+  "rss",
+  "opml",
+  "elevenlabs",
+  "deepgram",
+  "quickadd"
+ ],
+ "textHash": "7dec117d1b9a9d7e32ee8fb178bf38e7e7989106"
+}

@@ -1,0 +1,62 @@
+{
+ "also": [
+  "developers",
+  "formats"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Render md2slides blocks as presentable slides",
+  "Draw animated architecture diagrams from md2arch blocks",
+  "Generate database diagrams and documentation from .dbml files",
+  "Build API docs with a Try it button from OpenAPI or Swagger files",
+  "Read a note aloud"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Slides"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Markdown-to-HTML converter; it renders vault notes and data files as presentable pages inside Obsidian.",
+ "extras": "Diagrams and slides are drawn by external web services (md2arch.cybertechmind.com, md2slides.cybertechmind.com), so they need a network connection; drawing inside notes can be turned off. No account, payment, advertising or telemetry. iPhone and iPad need iOS 16.4 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Vault files are plain text, so presenting slides, drawing architecture diagrams and producing database or API documentation means leaving Obsidian or using separate tools.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "0402323113bc272e6f9e22890e94ce20c9d0787c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A md2arch block is drawn by md2arch.cybertechmind.com",
+   "plugin": "md2arch",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a md2slides block by md2slides.cybertechmind.com, in a frame that is given the text",
+   "plugin": "md2slides",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Turns vault notes, .dbml files and OpenAPI/Swagger files into presentable slides, architecture diagrams, database docs and API docs, and reads notes aloud.",
+ "tags": [
+  "slides",
+  "diagrams",
+  "text-to-speech",
+  "code-blocks"
+ ],
+ "textHash": "6781ac41a7f67418b5eea44218149152f2d973da"
+}

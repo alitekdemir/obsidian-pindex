@@ -1,0 +1,63 @@
+{
+ "also": [
+  "code",
+  "formats"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Edit DBML and PlantUML files in a side-by-side CodeMirror editor",
+  "Render live diagram previews next to the editor",
+  "List diagnostics and jump to the offending line",
+  "Auto-save and export diagrams as SVG or PNG",
+  "Zoom, pan and fit the diagram viewer"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general drawing or whiteboard tool; it edits and previews DBML and PlantUML text files.",
+ "extras": "DBML renders offline; PlantUML diagrams are sent to a PlantUML server, which can be set to your own server for privacy.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian cannot edit or render DBML and PlantUML diagram files, so they have to be written and previewed in separate tools.",
+ "profiledAt": "2026-11-28",
+ "provider": "Particle AI",
+ "readmeHash": "c16afe987d62f8ebe6d73a56daee1c608a250235",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "PlantUML renders through the official PlantUML server protocol",
+   "plugin": "PlantUML",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "PlantUML server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Editor and live preview for DBML and PlantUML diagram files, with diagnostics, auto-save, SVG/PNG export and zoom/pan.",
+ "tags": [
+  "plantuml",
+  "diagrams",
+  "svg",
+  "png",
+  "autosave",
+  "zoom"
+ ],
+ "textHash": "62354de52e9ab2c9e19daf4215887044259a258b"
+}

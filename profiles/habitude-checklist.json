@@ -1,0 +1,77 @@
+{
+ "also": [
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Check off habits in a 7-day grid",
+  "Track streaks and weekly completion rates",
+  "Review weekly per-habit completion and total checks",
+  "Show 30-day and 8-week progress graphs per habit",
+  "Chat with an optional AI coach about habit stats"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general task checklist; it tracks recurring habits in a 7-day grid with streaks and weekly rates.",
+ "extras": "Optional AI coach works with your own cloud API key or local Ollama/LM Studio models; cloud keys are stored in the vault's plugin data.json, not an encrypted store. Share progress posts habit stats to a remote endpoint only when clicked. The README promotes the separate paid Habitude web app through dismissible in-app suggestions, which can be turned off.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Obsidian has no built-in way to track recurring habits, streaks, and weekly completion rates.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "0eceb88d5aca670387f73691c6fe9017d864fb81",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Habitude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Find local models detects chat models in Ollama or LM Studio with no key",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Find local models detects chat models in Ollama or LM Studio with no key",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Gemini, OpenAI, Claude, or OpenRouter API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio for local models",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Habit tracker that keeps habits and daily checks as Markdown files, with a 7-day grid, streaks, weekly review, and an optional AI coach.",
+ "tags": [
+  "habit-tracking",
+  "streaks",
+  "routines",
+  "local-first",
+  "byok",
+  "gemini",
+  "ollama",
+  "statistics"
+ ],
+ "textHash": "b0ca3f38483b15ac69b5df61ae617a84b0efe1a1"
+}

@@ -1,0 +1,84 @@
+{
+ "also": [
+  "links"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create missing notes in default location",
+  "Honor folder paths in links",
+  "Create relative-link notes beside current note",
+  "Block links climbing outside vault",
+  "Pick folder for each new note"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is an interactive demo vault available online, via a desktop command, or as a downloadable zip; beta versions are offered via BRAT.",
+ "intent": "improve",
+ "intentEvidence": "This plugin makes both shapes obey the same setting",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Obsidian ignores the default location for new notes when a missing-note link includes a folder, and mishandles relative links that climb out of the vault.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "dee8308c91ded9fa0da22074ca8abcc7bf172ae5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same creation trigger; decides where the note is created rather than whether",
+   "plugin": "Confirm New Note",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same creation trigger; optional default destination; honors paths and rewrites the resulting link",
+   "plugin": "Create In Chosen Folder",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different trigger: follows a clicked missing link",
+   "plugin": "Link Forge",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different trigger: one clicked link rather than a bulk command",
+   "plugin": "Missing Link File Creator",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Broader link origins: handles clicks on existing unresolved links",
+   "plugin": "Note Auto Creator",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different trigger: one clicked link rather than a bulk command",
+   "plugin": "Note Batcher",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same creation trigger; keeps the linked name; honors folder and relative paths written in the link; folder prompt optional",
+   "plugin": "Unresolved Link Helper",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Note creation fixer that places notes behind missing links in the configured default folder, beside the current note for relative links, or in a chosen folder.",
+ "tags": [
+  "note-creation",
+  "wikilinks",
+  "relative-paths",
+  "folder-structure"
+ ],
+ "textHash": "bf4bfcb53aa5eca47243e01a87038adea12e233c"
+}

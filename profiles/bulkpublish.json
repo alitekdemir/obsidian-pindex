@@ -1,0 +1,70 @@
+{
+ "also": [
+  "publishing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish a note or selection to connected social accounts",
+  "Schedule posts with a date picker or frontmatter",
+  "Upload embedded images and large videos in chunks",
+  "Validate captions against per-platform character limits",
+  "Hold posts for team approval and review the queue"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a batch publisher for many notes; it sends one note or selection to many connected social accounts at once.",
+ "extras": "API key is stored in plain text in the plugin's data.json inside the vault; free plan exists but higher limits, more channels and team features need a paid plan, and X posts use prepaid credits. RSS autoposting is an account-level feature the plugin does not expose.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Getting a note's content onto social platforms means copying it out of the vault and pasting it into each service separately.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "13d2a1620665eadae1b49bdf7e02620c0583bd0b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "BulkPublish account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "BulkPublish API key",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "BulkPublish paid plan and X credits",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Publishes the current note or a text selection to 15 social media platforms through a BulkPublish account, with scheduling and approval.",
+ "tags": [
+  "bluesky",
+  "twitter",
+  "discord",
+  "scheduling",
+  "api-key",
+  "yaml"
+ ],
+ "textHash": "9b61d53d2324fdabc2efefcf9d0fdd70e51d185c"
+}

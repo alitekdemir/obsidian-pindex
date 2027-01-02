@@ -1,0 +1,76 @@
+{
+ "also": [
+  "integrations",
+  "drawing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create and edit shapes, text, frames, arrows and Mermaid diagrams on an open board",
+  "Search the personal Excalidraw library and insert stencils",
+  "Check layouts for overlaps, overflow and disconnected arrows",
+  "Export boards or elements as PNG or SVG for visual inspection",
+  "Align, restack, search and pan/zoom elements"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a standalone MCP server; it runs a local bridge inside Obsidian to the Excalidraw community plugin.",
+ "extras": "Desktop only. The bridge binds to 127.0.0.1 and exposes no arbitrary JavaScript evaluation; clear_scene needs explicit confirmation. stdio clients must download mcp-server.js from release 0.4.0.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "AI assistants have no way to read, modify or visually verify an Excalidraw drawing open in Obsidian.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "f2879e79c2ae5572e9633e40079c46c72516c790",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Requires the Excalidraw community plugin to be installed and enabled.",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you use Antidian, this plugin is detected automatically over local HTTP",
+   "plugin": "Antidian",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Excalidraw",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "MCP client (e.g. Claude Desktop, Antigravity CLI, Antidian)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 18+ (stdio clients only)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Local MCP bridge that lets AI agents create, edit, layout-check and export Excalidraw drawings inside Obsidian.",
+ "tags": [
+  "mcp",
+  "ai-agents",
+  "excalidraw",
+  "diagrams",
+  "tool-calling",
+  "local-server"
+ ],
+ "textHash": "13549be97e633d53d853d72e5d02b151f0de957a"
+}

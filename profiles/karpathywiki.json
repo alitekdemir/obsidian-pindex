@@ -1,0 +1,117 @@
+{
+ "also": [
+  "research"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Ingest notes, PDFs, images, and Office files into entity, concept, and source wiki pages",
+  "Query the wiki in a right-docked side panel with citations and [[wiki-links]] back into the graph",
+  "Lint wiki health and smart-fix duplicates, dead links, orphans, empty pages, and missing aliases",
+  "Render the wiki-link graph in Obsidian's Graph View filtered to the wiki folder and colored by tag",
+  "Run with 15+ LLM providers, local-first via Ollama or LM Studio with no API key"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Privacy caveat: the optional MinerU backend uploads documents to mineru.net, which publishes no retention statement; full data locality requires Ollama or LM Studio. Detailed provider and PDF-OCR guides live in docs/MODEL-GUIDE.md and docs/PDF-OCR-GUIDE.md, with walkthroughs in GitHub Discussions.",
+ "intent": "alternative",
+ "intentEvidence": "Other open-source reimplementations of Karpathy's LLM Wiki idea exist — but none ships as a one-click Obsidian plugin.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Other open-source reimplementations of Karpathy's LLM Wiki idea exist, but none ships as a one-click Obsidian plugin — most are CLI tools, Claude Code skills, or separate desktop apps, so the author built one that runs inside Obsidian with Graph View, ribbons, and command palette included.",
+ "primary": "ai",
+ "problem": "Notes sit in folders, and finding what relates to what means remembering threads you forgot months ago; existing LLM Wiki reimplementations are CLI tools, Claude Code skills, or separate desktop apps rather than one-click Obsidian plugins.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "faaab938187376b61e2252471eb22146af9b3dc2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Andrej Karpathy's LLM Wiki — the original concept",
+   "plugin": "Andrej Karpathy's LLM Wiki",
+   "type": "inspired"
+  },
+  {
+   "evidence": "🟡 Tauri desktop app",
+   "plugin": "nashsu / llm_wiki",
+   "type": "alternative"
+  },
+  {
+   "evidence": "🟡 Claude Code / Codex / OpenCode / Gemini CLI skill",
+   "plugin": "SamurAIGPT / llm-wiki-agent",
+   "type": "alternative"
+  },
+  {
+   "evidence": "🟡 TypeScript CLI pipeline",
+   "plugin": "atomicstrata / llm-wiki-compiler",
+   "type": "alternative"
+  },
+  {
+   "evidence": "what used to be a separate CLI/UI step is a built-in plugin switch",
+   "plugin": "MinerU",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Save web pages (articles, blog posts, Reddit threads, Hacker News, research papers, YouTube transcripts) into any folder of your vault",
+   "plugin": "Obsidian Web Clipper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "query the wiki like a database with DQL",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "version your vault with any Git client",
+   "plugin": "Git",
+   "type": "integrates"
+  },
+  {
+   "evidence": "turn any wiki page into slide decks via Marp frontmatter (marp: true)",
+   "plugin": "Marp Slides",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Use a community plugin like Pandoc Plugin / Docxer / Md Importer / Office Reader if you need inline Office previews",
+   "plugin": "Pandoc Plugin / Docxer / Md Importer / Office Reader",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Point the plugin at oMLX as a Custom OpenAI-Compatible provider with Force PDF support enabled",
+   "plugin": "oMLX",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "LLM provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio for local models",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Karpathy's LLM Wiki as an Obsidian plugin: turns notes and PDFs into an interlinked wiki with entity/concept pages and graph-powered Q&A, local-first.",
+ "tags": [
+  "llm",
+  "knowledge-graph",
+  "wikilinks",
+  "citations",
+  "ollama",
+  "local-first"
+ ],
+ "textHash": "282a926196bbd81ac0757d6c5dc11af6ecd2c6db"
+}

@@ -1,0 +1,78 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Filter and color wiki pages by frontmatter properties, trust tier and freshness",
+  "Review pages: mark stable, verify, set back to draft, deprecate with superseded_by",
+  "Lint OKF conformance, wiki hygiene and project rules, grouped by page",
+  "Filter and decorate Obsidian's file tree with status dots and strikethrough",
+  "Append log.md entries for page actions and manual verbs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an AI plugin: it contains no AI and makes no network requests; the LLM agent writes the wiki outside Obsidian and this plugin only curates it.",
+ "extras": "Contains no AI and makes no network requests; no telemetry, no default hotkeys. Frontmatter edits rewrite only the changed key's lines so every other byte stays identical.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "To cover the human side of Karpathy's LLM Wiki loop: the LLM writes and maintains the wiki, and the human curates, reviews and asks questions.",
+ "primary": "review",
+ "problem": "An LLM agent writes and maintains the wiki in Obsidian, but Obsidian offers nothing for the human who must review pages, sign off on them, retire them and lint the result.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "d7cccc488e03481eace6db57d9c6bbace611f43d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It follows the pattern in Karpathy's LLM Wiki: the LLM writes and maintains the wiki",
+   "plugin": "Karpathy's LLM Wiki",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Your agent (Claude Code, Codex, OpenCode, …) writes the wiki.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Your agent (Claude Code, Codex, OpenCode, …) writes the wiki.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Your agent (Claude Code, Codex, OpenCode, …) writes the wiki.",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Change them with a CSS snippet, e.g. body { --wiki-status-draft: orange; }, or with the Style Settings plugin.",
+   "plugin": "Style Settings",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Tool for the human side of an LLM-maintained wiki stored as an OKF bundle: filter and color pages by properties, review, deprecate, lint and log.",
+ "tags": [
+  "llm",
+  "ai-agents",
+  "yaml",
+  "claude-code",
+  "codex",
+  "opencode"
+ ],
+ "textHash": "50dc8116c72dbf9ac3e02f80f057a6fd2b5b31d8"
+}

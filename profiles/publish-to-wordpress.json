@@ -1,0 +1,99 @@
+{
+ "also": [
+  "publishing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish notes as WordPress posts, pages, or custom post types via REST API or webhook",
+  "Update published posts in place using wp_post_id frontmatter without creating duplicates",
+  "Schedule future publication with wp_date",
+  "Import existing WordPress posts and pages as Markdown notes",
+  "Upload featured and inline images to the WordPress Media Library with deduplication"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "WordPress rejects Application Passwords over plain HTTP, so the site must serve HTTPS; Yoast/Rank Math SEO meta fields are only written when those keys are registered with show_in_rest on the WordPress site.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian cannot send notes to WordPress, so publishing means manual copying that creates duplicate posts and loses images, metadata, and scheduling.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "f74bbe2cac5c462aa331084e8df1e95e7c5f4170",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Publish, update, schedule — and import — WordPress posts and pages directly from Obsidian, via the native WordPress REST API",
+   "plugin": "WordPress",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Switch Backend to Custom webhook (n8n…) and set your endpoint URL(s).",
+   "plugin": "n8n",
+   "type": "integrates"
+  },
+  {
+   "evidence": "via the native WordPress REST API or a custom webhook (e.g. n8n, Make, Zapier)",
+   "plugin": "Make",
+   "type": "integrates"
+  },
+  {
+   "evidence": "via the native WordPress REST API or a custom webhook (e.g. n8n, Make, Zapier)",
+   "plugin": "Zapier",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Maps to Yoast (_yoast_wpseo_title) and Rank Math (rank_math_title) post meta.",
+   "plugin": "Yoast",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Maps to Yoast (_yoast_wpseo_title) and Rank Math (rank_math_title) post meta.",
+   "plugin": "Rank Math",
+   "type": "integrates"
+  },
+  {
+   "evidence": "wraps headings, paragraphs, lists, images, quotes, code blocks, separators, and tables in native WordPress Gutenberg block markup",
+   "plugin": "Gutenberg",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "WordPress",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "WordPress Application Password",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "n8n",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "WordPress publisher that sends notes as posts, pages, or drafts via the REST API or a custom webhook, with scheduling and round-trip import.",
+ "tags": [
+  "webhook",
+  "rest-api",
+  "scheduling",
+  "yaml",
+  "duplicate-detection"
+ ],
+ "textHash": "f4bfe5ee4bae35659dbdd4375cff7197e9fc095f"
+}

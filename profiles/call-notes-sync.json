@@ -1,0 +1,84 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Fetch meetings from the Fathom API",
+  "Create one note per meeting with properties and summary",
+  "Write action items as tasks with owner names",
+  "Resume syncing from the last seen meeting",
+  "Remember deleted notes so they are not recreated"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a device-to-device note sync; it imports Fathom meeting summaries into the vault.",
+ "extras": "Unofficial and not affiliated with Fathom. Core features are free; transcript, templates, daily note link, filters, tags and extra properties need a paid NoteMods Pro sponsorship, which also unlocks other NoteMods plugins. After updates the plugin opens a What's new tab that suggests other NoteMods plugins and Zovo Chat; it can be turned off and sends no data.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Meeting summaries and action items stay inside Fathom, so they cannot be searched, linked or reviewed next to the rest of a vault.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "2d4bc805769453fb506089ca184497a16dc31ede",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Call Notes Sync copies your Fathom meeting summaries into your vault as one note per meeting.",
+   "plugin": "Fathom",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Sign in uses the GitHub device flow.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Fathom",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Fathom API key",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Fathom account",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "NoteMods Pro (GitHub Sponsors)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Unofficial Fathom sync that writes one note per meeting with summary, action items as tasks, participants and a recording link.",
+ "tags": [
+  "meeting-notes",
+  "action-items",
+  "transcription",
+  "api-key",
+  "freemium"
+ ],
+ "textHash": "a0a283b7bdbb3af65c07571ce6c2b9f195da6545"
+}

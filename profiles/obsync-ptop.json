@@ -1,0 +1,59 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files directly between devices over LAN",
+  "Pair devices by fingerprint approval and 6-digit verification code",
+  "Detect conflicts when both sides changed and resolve per file",
+  "Select per-file and per-folder sync scope with exclusions",
+  "Encrypt sync traffic with X25519 key agreement and AES-256-GCM sealed sessions"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Alpha; same-network only with no relay/TURN, one server per vault and no multi-master yet.",
+ "intent": "alternative",
+ "intentEvidence": "Obsync is an alternative that keeps your notes on your devices",
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Obsidian Sync costs $4/month and sends your vault through Obsidian's cloud; Obsync keeps notes on the user's own devices instead.",
+ "primary": "syncing",
+ "problem": "Obsidian Sync costs $4/month and sends the vault through Obsidian's cloud, leaving no free, private way to sync notes between your own devices.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "1eb0ce354dd2cc8d3cf0f3df4c13bdce58ec6644",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Obsidian Sync costs $4/month and sends your vault through Obsidian's cloud.",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "the sync engine, httpd dashboard, and Android app this plugin's engine is ported from",
+   "plugin": "Obsync core (Rust)",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Free, local-first P2P sync that keeps an Obsidian vault in sync between devices over your own network — no cloud, no account.",
+ "tags": [
+  "local-first",
+  "encryption",
+  "conflict-resolution",
+  "device-pairing",
+  "version-history",
+  "mobile"
+ ],
+ "textHash": "1dc3674c0ebdb3631bbad895044861d0ef28a2b3"
+}

@@ -1,0 +1,108 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Bind live Codex, Antigravity, Claude Code, and WorkBuddy threads to named @agent handles",
+  "Store each conversation as an append-only Markdown file with checkbox-gated sending",
+  "Delegate between agents and manage multi-agent Rooms with auto-relay",
+  "Dispatch and steer desktop runs remotely from iOS and Android",
+  "Import threads, manage Room members, and show live status badges in File Explorer"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Task lists",
+   "Live Preview",
+   "Properties view",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a chat-sidebar AI chat plugin; agent threads become plain Markdown files in the vault.",
+ "extras": "BRAT beta install recommended for early adopters; per the maturity disclaimer, Claude Code, WorkBuddy/CodeBuddy, Windows, Linux, Android, and non-iCloud sync backends are implemented and tested but have less daily production mileage than the author's macOS + Antigravity + Codex + iCloud setup.",
+ "intent": "improve",
+ "intentEvidence": "Powered by Obsidian Bases (Agent Hub.base)",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The author built it File over App so agent conversations live as plain Markdown files in the vault, turning Obsidian itself into a multi-agent, multi-device command center.",
+ "primary": "integrations",
+ "problem": "Most AI agent plugins trap conversations inside a closed chat sidebar or force a single-repo mental model.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "e775ffbd29a83691b452427cabb936cff178b92f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Codex CLI (codex, logged in via codex login or Codex Desktop App)",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Antigravity CLI (agy, logged in)",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code CLI (claude, logged in or ANTHROPIC_API_KEY)",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "WorkBuddy / CodeBuddy (auto-detects WorkBuddy.app bundled CLI on macOS/Windows or standalone codebuddy / cbc)",
+   "plugin": "WorkBuddy / CodeBuddy",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Codex CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Antigravity CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "WorkBuddy / CodeBuddy",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "ANTHROPIC_API_KEY",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "CODEBUDDY_API_KEY",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Plugin that turns Codex, Antigravity, Claude Code, and WorkBuddy threads into named @agent contacts and append-only Markdown files with checkbox-gated messaging.",
+ "tags": [
+  "codex",
+  "claude-code",
+  "antigravity",
+  "ai-agents",
+  "checkboxes",
+  "local-first"
+ ],
+ "textHash": "a50dbb38ea170e42ac06aa931f5c6db09e8d17ce"
+}

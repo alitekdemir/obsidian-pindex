@@ -1,0 +1,66 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Assign vault folders to Langdock knowledge bases",
+  "Upload eligible Markdown notes and attachments to their assigned knowledge bases",
+  "Preview planned uploads, updates, and deletions before syncing",
+  "Sync manually, automatically on vault changes, or on a set interval",
+  "Filter synced notes by properties and exclude folders or files"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Image files (JPG, PNG, SVG) are skipped because the Knowledge Folder API rejects image uploads; store them manually in Langdock under Library → Folders. Requires Obsidian 1.12.4 or later on desktop or mobile.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian notes and attachments cannot reach Langdock knowledge bases without manual uploads outside the vault.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "21f84271fdfbd37352b3ac4ef1484e2bd46d59c1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Langdock Sync requires a Langdock workspace and sends HTTPS requests to the Langdock Knowledge Folder API",
+   "plugin": "Langdock",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Classify each attachment with Classificator.",
+   "plugin": "Classificator",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Langdock workspace",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Langdock workspace API key with KNOWLEDGE_FOLDER_API permission",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Syncs selected Markdown notes and attachments from Obsidian folders to Langdock knowledge bases.",
+ "tags": [
+  "yaml",
+  "api-key"
+ ],
+ "textHash": "9bd251e746913fe245f1e101fa9f3ea43843e9aa"
+}

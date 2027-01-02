@@ -1,0 +1,90 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with notes and run AI workflows (compare, outline, edit notes on explicit request)",
+  "Rediscover old notes through Memory retrieval with source links back to originals",
+  "Discover connections while reading via Pagelet background hints or manual discovery",
+  "Turn ideas into articles (@Writing), illustrations (@CreateImage), and light or dark Share Cards",
+  "Capture thoughts quickly, browse records in Records Preview, and view vault Statistics"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Callouts",
+   "Graph view",
+   "Properties view",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.11.4 or later (guide covers PA 3.2.1). The old plugin-management tools named in the manifest description (plugin/theme updates, plugin on/off commands, Memos entry, metadata auto-update) are retired per the README; voice features are still planned with no date. Client source is AGPL-3.0-only from 2.8.0, with separate trademark terms for name, icons, and market identity.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Old notes get forgotten and disconnected, so past reading rarely informs new thinking or becomes work you can keep and share.",
+ "profiledAt": "2026-12-30",
+ "provider": "PrimeIntellect",
+ "readmeHash": "9026c0aa72c0e9f8b5e8a515383022d62c5ecf5e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Share a note from Obsidian to Membase so the assistants you authorize can refer to the same brief.",
+   "plugin": "Membase",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The desktop @blog2ghost workflow can prepare article drafts and media with your configured Ghost credentials.",
+   "plugin": "Ghost",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Desktop graph popovers need Hover Editor; a standard graph view is also available.",
+   "plugin": "Hover Editor",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI service API key",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Hover Editor",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Ghost",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Membase",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "AI assistant for Obsidian: chat with notes, rediscover old notes, find connections while reading, turn ideas into articles, images, and shareable cards.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "openai",
+  "image-generation",
+  "summarization",
+  "quick-capture"
+ ],
+ "textHash": "b29adc42a77d3abbb1e401f92275ad75cad4f24b"
+}

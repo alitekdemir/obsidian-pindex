@@ -1,0 +1,64 @@
+{
+ "also": [
+  "folders"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Builds an index page per top-level folder in _moc/ with subfolder sections plus a home page",
+  "Appends a ranked Related notes block to the end of each note, weighted by shared topics",
+  "Mines candidate topic terms from the vault for optional use as topics",
+  "Detects vault changes by polling when Obsidian file events miss them",
+  "Verifies every write byte-for-byte outside its managed blocks and rolls back on mismatch"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13.0 or later (declarative settings API); older Obsidian versions stay on the last compatible release 0.2.2.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Obsidian never links notes for you, and auto-link plugins that do either edit your text inline or miss files changed outside Obsidian.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "661c9cf5ba74688a0882f4e106a229db4d63224c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With BRAT (updates automatically): install the BRAT plugin",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "it reads templates.json, plugins/templater-obsidian/data.json and daily-notes.json from your Obsidian config folder",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Auto-link plugin that builds per-folder index pages and ranked Related notes blocks at the end of each note, in plain Markdown.",
+ "tags": [
+  "auto-linking",
+  "moc",
+  "wikilinks",
+  "folder-notes",
+  "chinese"
+ ],
+ "textHash": "c095299563eeae2a73b1cd969e0ed08a0e71f96b"
+}

@@ -1,0 +1,57 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync selected notebooks and folders two-way",
+  "Preview changes before the first sync of a selection",
+  "Merge disjoint edits with three-way merge",
+  "Save overlapping local edits as conflict copies",
+  "Soft-delete notes to Trash on both sides"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a to-do or task plugin; it syncs notes with the do-it notes app and does not sync tasks.",
+ "extras": "Sign-in uses OAuth 2.1 with PKCE; the token is stored in Obsidian secret storage where available and unencrypted on older versions. Each device signs in separately, and a vault synced across devices can produce duplicate notes or upload older text. No telemetry, ads or payments. Requires Obsidian 1.8.7 or later; plugin text is English or Brazilian Portuguese. Source is mirrored from a private monorepo, so tests are not in the public repository.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Notes written in do-it and notes written in the vault live apart, with no automatic way to keep both sides in step.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "501a4ea6e03fb5e5abfa5c94758a13dc0933b91a",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "do-it",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "do-it",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Two-way sync between an Obsidian vault and do-it notes, with selective notebooks and folders, a first-sync preview, and three-way merge.",
+ "tags": [
+  "two-way-sync",
+  "conflict-resolution",
+  "oauth",
+  "privacy"
+ ],
+ "textHash": "ab82e8e1634aba64e8113fe338a9ef61dbcdb3bd"
+}

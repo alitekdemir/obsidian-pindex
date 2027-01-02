@@ -1,0 +1,77 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Translate selected text and insert below, replace, or view in a dialog",
+  "Translate whole notes into bilingual, translation-only, or split-view copies",
+  "Render paragraph-by-paragraph translations in reading view without changing the file",
+  "Batch translate folders with cost preflight, skip-existing and resume",
+  "Enforce glossary terms and flag stale translated copies"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "AI API keys are stored locally in data.json, which syncs with the vault if Obsidian Sync or iCloud is used; the README warns about this. Plugin code is MIT, the bundled @dualtran/core engine is MPL-2.0, and the same engine powers a browser extension. The comparison table is dated December 2026.",
+ "intent": "alternative",
+ "intentEvidence": "DualTran combines reading-view bilingual, select/insert/replace, safe whole-note copies, library glossary, folder batch, stale markers and BYOK.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Reading foreign-language notes in Obsidian means leaving the app to translate, and existing translation plugins overwrite text or lack glossary, batch and stale-copy handling.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "09c109e28656d5a51f36211be3d05d04d18cd8d8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Interlinear is reading-only and has no glossary",
+   "plugin": "Interlinear",
+   "type": "alternative"
+  },
+  {
+   "evidence": "the older top plugins have been unmaintained since 2024",
+   "plugin": "Translate",
+   "type": "alternative"
+  },
+  {
+   "evidence": "the immersive plugin's SDK/login path keeps breaking",
+   "plugin": "沉浸式翻译插件",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key (OpenAI, DeepSeek, Moonshot, OpenRouter, etc.)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama (local models)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Bilingual translation plugin that shows translations under the original, makes safe translated copies, and batch-translates folders via Google or BYOK AI.",
+ "tags": [
+  "translation",
+  "multilingual",
+  "byok",
+  "google-translate",
+  "glossary",
+  "batch-processing",
+  "openai-compatible",
+  "local-first"
+ ],
+ "textHash": "256278f47bcd0ed815761406c4b602c5372e043e"
+}

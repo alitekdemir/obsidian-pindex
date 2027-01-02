@@ -1,0 +1,68 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search notes by meaning using a small local embedding model",
+  "Show related notes in a side panel that updates live as you switch or edit notes",
+  "Index the vault on-device with a one-time ~8 MB model download",
+  "Fall back to fast keyword search when offline",
+  "Share the vault as memory with AI assistants via an optional MCP server"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free forever with no accounts, telemetry, or paid tiers; model files are checksum-verified before saving and cached in a hidden .tephro/ folder inside the vault that is safe to exclude from sync.",
+ "intent": "improve",
+ "intentEvidence": "Find notes by what they mean — not just the exact words you typed.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Obsidian's search matches only exact words, so notes that express the same idea differently stay hidden, while AI search plugins demand cloud APIs, billing, or heavy local models.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "592abddf64fdf2e0c8f07b5b3182a6439f68ffbb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "share your vault with AI tools like Claude Desktop or Cursor via Tephro MCP",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "share your vault with AI tools like Claude Desktop or Cursor via Tephro MCP",
+   "plugin": "Cursor",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "tephro-server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Local semantic search engine that finds notes by meaning in milliseconds, shows related notes in a sidebar, and runs fully on-device with zero setup.",
+ "tags": [
+  "semantic-search",
+  "embeddings",
+  "local-first",
+  "offline",
+  "privacy",
+  "mcp",
+  "ai-agents"
+ ],
+ "textHash": "a6ecf12913be738cf94050264f9aa8427507c1a3"
+}

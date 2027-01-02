@@ -1,0 +1,108 @@
+{
+ "also": [
+  "project-management",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse the vault through a home page, folder drawers, and a link graph",
+  "Manage project tasks on status boards and timelines",
+  "Answer questions from notes using search, a local model, or Claude",
+  "Track offers and clients through statuses and follow-ups",
+  "Edit a weekly timetable and view vault statistics"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Bases",
+   "Daily notes",
+   "Backlinks",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, Obsidian 1.15.1 or later; tested on macOS and Linux, Windows untested. Assistant settings and the last fifty answers are stored outside the vault; no telemetry, and network access only when the assistant is configured.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Obsidian's separate views and plugins leave no single place to browse a vault's structure, projects, and statistics together.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "adb527650b376ce00cdbd5d41923e214c350358b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claude: Claude Code's claude program, on your own subscription.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a model on your computer, behind a server that speaks OpenAI's API, such as Ollama or llama.cpp",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a model on your computer, behind a server that speaks OpenAI's API, such as Ollama or llama.cpp",
+   "plugin": "llama.cpp",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Periodic Notes if you use it, else the core plugin",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the data.json of Periodic Notes and of Dataview",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code (claude program)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Claude subscription",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or llama.cpp server",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "git",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "MCP search server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "Multi-page vault dashboard tab with a home page, folders, link graph, project boards and timelines, statistics, and a notes assistant.",
+ "tags": [
+  "dashboard",
+  "kanban",
+  "timeline",
+  "ai-chat",
+  "local-llm",
+  "claude",
+  "statistics"
+ ],
+ "textHash": "0954e9fd63d37b10d0b7d994e03a2cea84b34b8d"
+}

@@ -1,0 +1,51 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync spell-check dictionary with vault word-list notes",
+  "Add selected editor words to dictionary and word list",
+  "Audit unused dictionary words across the vault",
+  "Prune unused dictionary words with confirmation",
+  "Reconcile folder words with dictionary on schedule or demand"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Spellcheck"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a TTRPG spell book; it syncs Obsidian's spell-check dictionary with vault word-list notes.",
+ "extras": "Desktop only; requires Obsidian 1.13.0 or newer; mobile has no spell-check API to sync against.",
+ "intent": "alternative",
+ "intentEvidence": "Spellbook is a fork of the (archived) Dictionary Sync plugin by David V. Kimball.",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "The author built it because custom dictionary words live in Electron's data directory and cannot travel with the vault between devices.",
+ "primary": "editing",
+ "problem": "Obsidian stores custom spell-check words outside the vault, so they cannot sync with the vault across devices.",
+ "profiledAt": "2026-12-07",
+ "provider": "Nvidia",
+ "readmeHash": "ab14274670f264c27508675ae7141f5f834c523e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Spellbook is a fork of the (archived) Dictionary Sync plugin by David V. Kimball.",
+   "plugin": "Dictionary Sync",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Spellbook syncs Obsidian's spell-check dictionary with word-list notes in your vault so custom words travel with your vault.",
+ "tags": [
+  "spellcheck",
+  "context-menu",
+  "local-first"
+ ],
+ "textHash": "bf1b73fe32d245b2af120b7bc320baae1a883aa6"
+}

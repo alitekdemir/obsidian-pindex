@@ -1,0 +1,52 @@
+{
+ "also": [
+  "properties"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Set one of four 0rwx labels on the active note by command",
+  "Remove the ai label property from a note",
+  "Stamp each open note with its label watermark in the top right corner",
+  "Toggle the watermark and unlabeled-note stamps in settings",
+  "Read the ai property case-insensitively so Search and Bases can query it"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an AI that labels notes itself; it only records the label you set by command.",
+ "extras": "The repository itself carries the 0rwx label W (AI collaboration): AI had read and write access and the maintainer reads the code. Warning: writing frontmatter can reformat other properties (tags: [a] becomes a list).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to record how much of a note AI made, so AI involvement in notes goes undisclosed.",
+ "profiledAt": "2026-12-29",
+ "provider": "PrimeIntellect",
+ "readmeHash": "0085b5cd2f8a1e2586eeb6401d97847ae8b4ba73",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The labels come from 0rwx.",
+   "plugin": "0rwx",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "0rwx label recorder that marks how much of a note AI made via the ai frontmatter property, with a watermark stamp on open notes.",
+ "tags": [
+  "provenance",
+  "yaml"
+ ],
+ "textHash": "3756ca9fb049eac47f1ddf4ba91b5cba6bc98a04"
+}

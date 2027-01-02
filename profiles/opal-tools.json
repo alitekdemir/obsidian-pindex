@@ -1,0 +1,71 @@
+{
+ "also": [
+  "tasks",
+  "canvas"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Query notes with a Dataview-like query language",
+  "Mark tasks complete from query results",
+  "Calculate formulas in Markdown tables",
+  "Draw diagrams on local .opalcanvas boards",
+  "Index vault files for Waypoint"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Feature details (formulas, templates, diagrams, shortcuts) live in an external feature catalog; Opal Web is a separate browser editor for the same files; mobile behavior is unverified; compatibility with Dataview, Tasks and Waypoint relies on internal Obsidian interfaces.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "Obsidian has no built-in way to query notes, manage tasks from query results, compute table formulas or draw diagrams, so users must assemble several separate plugins.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "30b47aae5a25caad67a2933a9ada9f50f1f64eba",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The query engine adapts parts of Michael Brenan's Dataview under the MIT license.",
+   "plugin": "Dataview",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Use opal-dataview and opal-tasks to select Opal explicitly alongside Dataview or Tasks.",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "reads Waypoint's data.json for its marker",
+   "plugin": "Waypoint",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Table formulas use Advanced Tables.",
+   "plugin": "Advanced Tables",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 2
+ },
+ "summary": "Toolkit that queries notes, plans tasks, evaluates table formulas and draws diagrams on its own local canvas format.",
+ "tags": [
+  "dataview",
+  "tasks-plugin",
+  "query-language",
+  "diagrams",
+  "local-first"
+ ],
+ "textHash": "9dc6f0f2245079fecaaa08df6158df7a184dcfd2"
+}

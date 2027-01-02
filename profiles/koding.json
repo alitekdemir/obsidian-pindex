@@ -1,0 +1,101 @@
+{
+ "also": [
+  "audio",
+  "flashcards"
+ ],
+ "audience": [
+  "language-learners"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Guides the next action from a one-button desk",
+  "Generates native-voice models with sentence and word timings",
+  "Records takes and converts them with ffmpeg",
+  "Compares a Whisper transcription against the written text",
+  "Runs cloze quizzes in spaced-repetition flashcard format"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a coding or programming tool; it is a Korean language study desk built around recording voice notes.",
+ "extras": "Desktop only; not yet in the community plugin list, so it is installed from a release or with BRAT. Local programs are needed only for model voice, take conversion and the Listener, and each has a Test button in settings. All output stays as plain Markdown and audio files in the vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted a study tool built around output rather than review queues, for people who study in bursts and drop off apps that punish gaps.",
+ "primary": "languages",
+ "problem": "Language apps built around review queues and streaks punish gaps and never produce a finished piece of spoken output.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "6ef732df433f9462b9792fe8d43fc15864b78a9d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claude, ChatGPT, Gemini, NotebookLM or any URL, opened in an Obsidian tab beside your note",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude, ChatGPT, Gemini, NotebookLM or any URL, opened in an Obsidian tab beside your note",
+   "plugin": "ChatGPT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude, ChatGPT, Gemini, NotebookLM or any URL, opened in an Obsidian tab beside your note",
+   "plugin": "Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude, ChatGPT, Gemini, NotebookLM or any URL, opened in an Obsidian tab beside your note",
+   "plugin": "NotebookLM",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With BRAT: add this repository's URL in BRAT.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "edge-tts",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "ffmpeg",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Whisper or whisper-ctranslate2",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Overlay for a Korean study desk that guides one short voice note per session, from seed and correction through model voice, shadowing and recording.",
+ "tags": [
+  "korean",
+  "language-learning",
+  "text-to-speech",
+  "speech-to-text",
+  "whisper",
+  "spaced-repetition",
+  "cloze"
+ ],
+ "textHash": "c827e67f6145633cedbb749a5bd1c302f887d3cf"
+}

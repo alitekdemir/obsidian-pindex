@@ -1,0 +1,68 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search points of interest over OpenStreetMap data",
+  "Resolve search terms to place suggestions and coordinates",
+  "Reverse geocode coordinates to addresses"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a stand-alone geocoding plugin; it only works installed alongside Places.",
+ "extras": "Configuration options, usage details, and interactive examples live in the sandbox, not this README.",
+ "intent": "improve",
+ "intentEvidence": "Search provider for Places using Nominatim, with POI search over OpenStreetMap data.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "The Places plugin needs a search provider for geocoding and POI lookup, and Nominatim offers free geocoding over OpenStreetMap data.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "7954627a933e112eeb27f87317b8789051f91e4a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is not a stand-alone plugin, to use, install along side Places.",
+   "plugin": "Places",
+   "type": "extends"
+  },
+  {
+   "evidence": null,
+   "plugin": "places-shared",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Search provider for Places using Nominatim, with POI search over OpenStreetMap data.",
+   "plugin": "Nominatim",
+   "type": "integrates"
+  },
+  {
+   "evidence": "POI search over OpenStreetMap data",
+   "plugin": "OpenStreetMap",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Places",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Search provider for Places that geocodes locations and searches POIs via Nominatim and OpenStreetMap.",
+ "tags": [
+  "maps"
+ ],
+ "textHash": "a7112dfa3ffcb352d2721e31962cf3831dd9d851"
+}

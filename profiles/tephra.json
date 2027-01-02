@@ -1,0 +1,60 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with an AI agent about the open note",
+  "Share notes and folders with the agent and revoke access",
+  "Review, accept or reject proposed edits and inline comments",
+  "Generate and study flashcards from shared notes",
+  "Run optional web research and exact calculations"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "README warns the plugin is still being tested and that a manual vault backup is mandatory; all code and its security audit were written by AI. No telemetry or account of its own. Requires Obsidian 1.13 or later; interface in English and German.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted isolation before convenience: the agent has no tool to list, search or open arbitrary files, and must ask before opening a linked note.",
+ "primary": "ai",
+ "problem": "AI plugins usually read the whole vault, so getting help on one note means exposing everything; Tephra limits the agent to notes you explicitly share.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "4076b5187336984b5dde69acb9cb10232ea5fef4",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Cloud model provider (Anthropic, OpenRouter or OpenAI-compatible)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Local model server (llama.cpp, LM Studio, Ollama)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Sidebar AI agent that only sees notes you share, proposing or applying edits, leaving inline comments, and generating flashcards.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "local-llm",
+  "privacy",
+  "ollama",
+  "lm-studio",
+  "openrouter"
+ ],
+ "textHash": "9a0b7382d24332325c3deb035f2ecc068e00a97a"
+}

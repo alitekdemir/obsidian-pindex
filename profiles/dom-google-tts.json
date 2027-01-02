@@ -1,0 +1,85 @@
+{
+ "also": [
+  "audio"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read notes aloud",
+  "Read selections aloud",
+  "Save MP3 audio files",
+  "Embed audio players in notes",
+  "Highlight text during mobile playback"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Google may charge for synthesis requests, including replays of discarded audio, and text already sent cannot be retracted; physical iPhone and Android testing is pending and Windows and Linux are untested.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to listen to a note or selection read aloud or to save that reading as audio in the note.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "17bdb57e392362853211ec2084cb074dc248e833",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The player sends passages to Gemini 3.1 Flash TTS Preview when you start or seek.",
+   "plugin": "Gemini 3.1 Flash TTS Preview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Set up your own Google Cloud project, enable Cloud Text-to-Speech, and configure billing if required.",
+   "plugin": "Google Cloud",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Gemini API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Google Cloud project",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Google Cloud billing",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python 3.10 or newer",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "FFmpeg",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Text-to-speech plugin that reads notes and selections aloud with Google voices and can save and embed MP3s on desktop.",
+ "tags": [
+  "text-to-speech",
+  "gemini",
+  "api-key",
+  "android",
+  "ios",
+  "macos"
+ ],
+ "textHash": "f676f4f2842a7caf83d570b96b9cb12a3da94d60"
+}

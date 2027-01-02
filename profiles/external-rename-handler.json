@@ -1,0 +1,73 @@
+{
+ "also": [
+  "folders"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Pair external delete and create events by inode into one rename",
+  "Keep open tabs and the Files pane following renamed or moved files",
+  "Recognize renames made while Obsidian was closed at startup",
+  "Handle whole folders moved or renamed outside Obsidian",
+  "Offer to install Advanced Rename and Delete Handler for link rewriting"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a link-rewriting plugin: since 4.0.0 it only detects external renames and leaves link updates to Advanced Rename and Delete Handler.",
+ "extras": "Desktop-only. Documentation is a demo vault browsable online or via the Open demo vault command; detection works only where the file system preserves inode identity, and only for tracked files whose names do not start with a dot.",
+ "intent": "alternative",
+ "intentEvidence": "Same goal, different detection: pairs by inode; catches renames made while Obsidian was closed",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Obsidian on its own sees a delete followed by a create: the open tab closes and the file arrives as a stranger.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "1f7b693b4eb2f79ec9a05aee796763f186f1f54d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Advanced Rename and Delete Handler owns rename and delete handling for the whole vault",
+   "plugin": "Advanced Rename and Delete Handler",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Same goal, different detection: pairs by inode; catches renames made while Obsidian was closed",
+   "plugin": "Link Keeper",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal, different detection: pairs by inode; finds offline renames by itself; covers notes too",
+   "plugin": "Resource Link Refactor",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Complements it: reacts to every external change automatically; reports renames as renames",
+   "plugin": "File Explorer Reload",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Advanced Rename and Delete Handler",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Detector for renames made outside Obsidian that reports each as a rename instead of delete-plus-create, keeping the file's identity.",
+ "tags": [
+  "file-explorer",
+  "folder-structure"
+ ],
+ "textHash": "19d3a0d3d128270b240ecdbe00a33ede034a58cb"
+}

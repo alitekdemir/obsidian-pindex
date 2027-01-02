@@ -1,0 +1,72 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Keep English notes and vocabulary lists",
+  "Record pronunciations using the microphone",
+  "Plan the week and review lessons in Schedule",
+  "Manage homework with Student notes, Completed and Restore",
+  "Sync classroom lessons with a SEEMUCH teacher by invitation"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free for personal use; lessons may be paid separately by arrangement with the teacher, and the plugin only displays payment records, never processing payments. README warns that no antivirus scan guarantees safety and that invitations, verification IDs and backups must never be posted publicly.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Obsidian lacks a dedicated English-study workspace for notes, vocabulary, pronunciation recordings and homework, and for syncing lessons with a teacher.",
+ "profiledAt": "2026-12-31",
+ "provider": "PrimeIntellect",
+ "readmeHash": "e40f3db7de2ff96abb2b3c7970e724aa6c5a1028",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connected classroom features use Supabase Authentication, its database API and Realtime for sign-in, synchronization and update signals.",
+   "plugin": "Supabase",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Classroom features require a SEEMUCH teacher invitation, a Supabase account created during connection and teacher approval.",
+   "plugin": "SEEMUCH teacher",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Supabase",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "SEEMUCH teacher",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 3
+ },
+ "summary": "English-study plugin for keeping notes, vocabulary, pronunciation recordings and homework, with optional teacher-connected classroom sync.",
+ "tags": [
+  "english",
+  "language-learning",
+  "vocabulary",
+  "pronunciation",
+  "supabase",
+  "scheduling"
+ ],
+ "textHash": "e2062b9754bc7323b26c422d37dcdd7b1db83053"
+}

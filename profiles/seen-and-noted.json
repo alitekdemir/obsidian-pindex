@@ -1,0 +1,119 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Track movies, shows and anime as notes",
+  "Tick episodes and follow show progress",
+  "Rate and review viewings with dates",
+  "Import and export watch history from other services",
+  "Show statistics and a year-in-review picture"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general note-taking or annotation tool; it tracks the movies, shows and anime you watch.",
+ "extras": "Author states the plugin has only been tried with Obsidian's phone display on a computer, and that Trakt, Simkl, MyAnimeList and AniList connections were tested with simulated responses rather than real accounts. Free optional keys (TMDB, OMDb, TheTVDB, DoesTheDogDie) unlock extra data; the plugin is MIT licensed and has no subscription.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Watch history, watchlists and episode progress usually live in outside apps or spreadsheets, so ratings, dates and viewing notes are not kept alongside the rest of a vault.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "3b8fdfd9e8fcc0b803b1db2a7a5ad3c45c1ce42d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Libraries made with Movie and TV show tracker open as they are: the property names are the same.",
+   "plugin": "Movie and TV show tracker",
+   "type": "integrates"
+  },
+  {
+   "evidence": "another tracker plugin of this vault, like Media DB or WatchLog",
+   "plugin": "Media DB",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect Trakt, Simkl, MyAnimeList or AniList to read what you noted there and send what you watch here.",
+   "plugin": "Trakt",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Import from more than thirty sites, like Letterboxd, IMDb, Trakt, TV Time or Netflix.",
+   "plugin": "Letterboxd",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Share a TMDB or IMDb link from your phone to Obsidian or paste it in the search",
+   "plugin": "IMDb",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Watch in Stremio? Connect it with a code and import what you have seen, episodes included.",
+   "plugin": "Stremio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Have a Jellyfin server? Import what you watched there, open a title from its sheet",
+   "plugin": "Jellyfin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "TMDB",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OMDb",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "TheTVDB",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "DoesTheDogDie",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Trakt",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Jellyfin server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Movie and TV tracker that keeps each title as a normal note, with watchlist, episode tracking, ratings, stats, diary and imports from other services.",
+ "tags": [
+  "movies",
+  "tmdb",
+  "letterboxd",
+  "imdb",
+  "trakt",
+  "statistics",
+  "journaling"
+ ],
+ "textHash": "1ac711564a6018a13c13c31904d4eeda3c806e69"
+}

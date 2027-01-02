@@ -1,0 +1,88 @@
+{
+ "also": [
+  "data",
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Arrange, resize and remove widgets on a drag-and-drop grid",
+  "Add widgets from 133 types covering notes, tasks, calendars, KPIs and charts",
+  "Read notes by folder, tag, property or task, plus Bases files and Dataview queries",
+  "Connect outside services such as Notion, Airtable and Google Sheets",
+  "Cross-filter all widgets on a dashboard from one filter"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a pie-chart-only tool; it builds whole dashboards from many widget types, of which pie charts are one.",
+ "extras": "Interface and bundled dashboard packs are in English and Vietnamese. Google sign-in needs the desktop app because it opens a local redirect server on 127.0.0.1. API and sign-in tokens are stored in the plugin's data.json inside the vault. The plugin writes dashboard notes, data tables, a check note and backups into the vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian has no built-in way to arrange notes, tasks, charts and metrics into a single visual dashboard.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "3ba7c67e122c594e12a3c4da53837b3535a7c1c1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "They also read Obsidian Bases (.base files), and Dataview queries when the Dataview plugin is installed.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "You can connect NocoDB, Airtable, Supabase / PostgREST, Notion, Google Sheets, Google Calendar, Google Tasks, Garmin Connect",
+   "plugin": "Notion",
+   "type": "integrates"
+  },
+  {
+   "evidence": "You can connect NocoDB, Airtable, Supabase / PostgREST, Notion, Google Sheets, Google Calendar, Google Tasks, Garmin Connect",
+   "plugin": "Airtable",
+   "type": "integrates"
+  },
+  {
+   "evidence": "You can connect NocoDB, Airtable, Supabase / PostgREST, Notion, Google Sheets, Google Calendar, Google Tasks, Garmin Connect",
+   "plugin": "Google Sheets",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "NocoDB, Airtable, Supabase, Notion, Google or Garmin Connect account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "API token for a connected service or JSON API",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Drag-and-drop dashboard builder with 133 widget types fed by vault notes, Bases, Dataview queries or connected services.",
+ "tags": [
+  "dashboard",
+  "dataview",
+  "notion",
+  "airtable",
+  "google-sheets",
+  "drag-and-drop"
+ ],
+ "textHash": "99571274006a14fabaf12c8df19528779742c430"
+}

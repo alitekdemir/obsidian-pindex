@@ -1,0 +1,60 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [
+  "shogi players"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Render interactive shogi boards from KIF, SFEN, BOD and CSA code blocks",
+  "Navigate moves with controls, keyboard shortcuts and autoplay",
+  "Display variation trees and evaluation graphs",
+  "Search the vault for matching board positions",
+  "Edit comments and link them to notes or moves"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Built-in evaluation engine runs offline on desktop only; mobile can show graphs but not analyze. Installation instructions require building the plugin manually. Standalone .kif/.kifu files open read-only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian notes cannot display or step through shogi game records, so reviewing games and positions means leaving the vault for a dedicated shogi application.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "7a3c5a8e2c5a0addd6f47e1d0e90c646f7ed9ed8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Evaluations are saved in the note in the format of ShogiGUI",
+   "plugin": "ShogiGUI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "records that ShogiGUI or ShogiBoard has analyzed show their graph right away",
+   "plugin": "ShogiBoard",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Renders interactive shogi boards from KIF, SFEN, BOD and CSA code blocks, with move navigation, variation trees, evaluation graphs and position search.",
+ "tags": [
+  "chess",
+  "diagrams",
+  "japanese",
+  "keyboard-navigation",
+  "annotations"
+ ],
+ "textHash": "09e22c6114f5ae57be7386fc1a25cccca1fa75de"
+}

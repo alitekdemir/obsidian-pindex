@@ -1,0 +1,84 @@
+{
+ "also": [
+  "calendar",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Start and stop timers for named paths",
+  "Rate entries and add notes and tags",
+  "Review days, weeks and months as a diary",
+  "Set goals per path and track progress",
+  "Insert live hours blocks and daily totals"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Part of the Obsi family of four Android apps and four plugins; works standalone with no account or server. Settings live in Obsi/ObsiTime/ObsiTime.md.",
+ "intent": "improve",
+ "intentEvidence": "The same timer as ObsiTime on your phone.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To bring the ObsiTime phone timer into Obsidian and read tracked days back like a diary.",
+ "primary": "project-management",
+ "problem": "Obsidian's daily notes record what you wrote but not where the day went or how each part felt.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "34019cd7fd69a7b570ae4b70803d09ef77b1337b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The same timer as ObsiTime on your phone.",
+   "plugin": "ObsiTime",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Hours asks Obsidian Git to push, so the phone has it when you open ObsiTime.",
+   "plugin": "Obsidian Git",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Hours writes the day's totals into the daily note's properties, for Bases and Dataview",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "ObsiTime",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "AutoHotkey v2",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Obsidian Git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Time tracker that writes start and stop entries into daily notes, with ratings, notes, tags, goals and a diary-style review.",
+ "tags": [
+  "time-tracking",
+  "daily-notes",
+  "timestamps",
+  "goals",
+  "dataview"
+ ],
+ "textHash": "653dc830c33851f74911f84bfa8f96c4ce98d5b6"
+}

@@ -1,0 +1,88 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read open tasks with times in Reminder plugin, Kanban, and Tasks plugin formats",
+  "Send reminders to the Vault Reminders server for push notification delivery",
+  "Snooze or mark tasks done from the iPhone notification",
+  "Check off tasks in notes when marked done on the phone",
+  "Pair the vault with the iPhone app using a one-time code"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Companion iPhone app is freemium: free up to 3 alerts a day; Pro in-app purchase ($9.99/year or $24.99 once) removes the daily limit and repeats alerts until checked off. Plugin sends task titles, hashed IDs, priority, and timezone to its server; no accounts or telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian on iPhone cannot alert you when it is not running, so timed tasks in the vault go unnoticed until you open the app.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "602bd61a3a9b9c0ec065cfc9304e526b63465b59",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "You need the Vault Reminders iPhone app to get notifications.",
+   "plugin": "Vault Reminders iPhone app",
+   "type": "integrates"
+  },
+  {
+   "evidence": "sends them to the Vault Reminders server",
+   "plugin": "Vault Reminders server",
+   "type": "integrates"
+  },
+  {
+   "evidence": "because the Tasks plugin must create the next occurrence",
+   "plugin": "Tasks plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Reminder plugin | - [ ] Call Mom (@2026-12-13 18:00)",
+   "plugin": "Reminder plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Kanban | - [ ] Call the marina @{2026-12-20} @@{14:30}",
+   "plugin": "Kanban",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Vault Reminders iPhone app",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Vault Reminders Pro",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Push-notification bridge that sends timed Obsidian tasks to the Vault Reminders iPhone app, with snooze and done-checking from the phone.",
+ "tags": [
+  "reminders",
+  "tasks-plugin",
+  "kanban",
+  "ios",
+  "notifications",
+  "due-dates",
+  "recurring-tasks"
+ ],
+ "textHash": "a260f3239ce17617e0abbaa3699274e58b2851da"
+}

@@ -1,0 +1,66 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read the current note aloud sentence by sentence",
+  "Highlight and scroll to the sentence being read",
+  "Download and choose Piper voices in 58 languages",
+  "Control playback from ribbon, status bar, commands and context menu",
+  "Switch to Microsoft Edge online neural voices"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; the default Piper engine works offline and needs calibre, while the optional Microsoft Edge voices send each sentence to Microsoft through an unofficial interface that may stop working. Setup guide is in HELP.md and opens in-app via the Help command.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian has no way to listen to notes, so long notes can only be read on screen.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "e258cbd354df550c3b6c55271cf56aed390500f2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The speaking is done by the Piper built into calibre (8.8 or newer)",
+   "plugin": "calibre",
+   "type": "integrates"
+  },
+  {
+   "evidence": "each sentence is sent over a WebSocket of its own, as the edge-tts Python project does it",
+   "plugin": "edge-tts",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "calibre 8.8 or newer",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Text-to-speech reader that speaks the current note sentence by sentence with a local Piper voice and highlights the sentence being read.",
+ "tags": [
+  "text-to-speech",
+  "offline",
+  "accessibility",
+  "highlights",
+  "windows",
+  "macos",
+  "linux"
+ ],
+ "textHash": "b30e8774e69f7db57ce4345d411be4cfec6c2083"
+}

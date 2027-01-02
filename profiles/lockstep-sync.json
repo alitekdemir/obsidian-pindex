@@ -1,0 +1,88 @@
+{
+ "also": [
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files two-way across desktop, iOS and Android",
+  "Encrypt note contents and file names end-to-end with a passphrase",
+  "Ask the user to resolve conflicting edits while keeping both versions",
+  "Restore deleted files for thirty days from any device",
+  "Link devices by QR code with revocable per-device tokens"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Requires running a separate server binary on a reachable machine (or Docker); the encryption passphrase is set once per vault and cannot be changed or recovered; a community guide covers Docker setup on a Ugreen NAS.",
+ "intent": "alternative",
+ "intentEvidence": "If you have looked at Obsidian Sync, Remotely Save, Self-hosted LiveSync, Syncthing or Git for this, the difference is below.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Every self-hosted sync asks for something first; Lockstep wants one file on one machine you already have.",
+ "primary": "syncing",
+ "problem": "Syncing a vault across devices usually means a subscription, a third-party cloud, or extra infrastructure such as CouchDB, Docker or a Cloudflare account.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "6d0c416d77bc7fa69205108ac6b59923189fa1ef",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If you have looked at Obsidian Sync, Remotely Save, Self-hosted LiveSync, Syncthing or Git for this, the difference is below.",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Remotely Save wants the cloud storage you were trying to leave.",
+   "plugin": "Remotely Save",
+   "type": "alternative"
+  },
+  {
+   "evidence": "LiveSync wants a CouchDB.",
+   "plugin": "Self-hosted LiveSync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "If you have looked at Obsidian Sync, Remotely Save, Self-hosted LiveSync, Syncthing or Git for this, the difference is below.",
+   "plugin": "Syncthing",
+   "type": "alternative"
+  },
+  {
+   "evidence": "If you have looked at Obsidian Sync, Remotely Save, Self-hosted LiveSync, Syncthing or Git for this, the difference is below.",
+   "plugin": "Git",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Lockstep sync server",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Docker",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Self-hosted two-way vault sync through your own server binary, with end-to-end encryption, conflict prompts and 30-day file restore.",
+ "tags": [
+  "self-hosted",
+  "end-to-end-encryption",
+  "two-way-sync",
+  "conflict-resolution",
+  "docker",
+  "tailscale",
+  "sqlite"
+ ],
+ "textHash": "c767cce93ba64d49949b089c156ea3be389bfde4"
+}

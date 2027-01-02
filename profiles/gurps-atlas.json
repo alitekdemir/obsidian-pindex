@@ -1,0 +1,72 @@
+{
+ "also": [
+  "calendar"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Build GURPS character sheets with point budgets and modifiers",
+  "Run hex-based combat with turn order, manoeuvres and hit calculation",
+  "Move tokens across maps and building floors with travel time",
+  "Plan quests, scenes and events on a campaign timeline",
+  "Import sheets and library entries from GMentor and GCS files"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not only a map viewer; it also builds GURPS character sheets, runs combat turns, rolls dice and plans the campaign timeline.",
+ "extras": "Free and MIT-licensed, with English and Russian interfaces; core features work offline with no telemetry. The player window shares the GM vault and is not an access boundary. GMentor imports and price fetches send HTTPS requests including the character ID. Rulebooks and a full rules database are not included, and GCS import needs manual review of complex rules.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Running a GURPS campaign means juggling character sheets, maps, turn order, dice and a campaign calendar across separate tools.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "97c3c66d11f283e475f74b95863a05a26ff92f97",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Choose Create sheet to create a character or Import from GMentor to import a viewable GMentor link.",
+   "plugin": "GMentor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The importer supports modern .skl, .adq, .eqp, .spl files and sections of .gcs files.",
+   "plugin": "GCS",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GMentor",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "GCS",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Suite for running GURPS campaigns in Obsidian: character sheets, interactive maps, combat turns, dice rolls, encounters and a campaign planner.",
+ "tags": [
+  "character-sheet",
+  "dice-roller",
+  "initiative-tracker",
+  "maps",
+  "timeline",
+  "worldbuilding"
+ ],
+ "textHash": "14c61bef4801007fb3b58a0bde55d44a7028dc64"
+}

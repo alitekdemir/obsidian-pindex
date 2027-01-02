@@ -1,0 +1,95 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Answer vault questions with citations",
+  "Summarize current note and extract key concepts",
+  "Find related notes with semantic search",
+  "Suggest and apply tags",
+  "Compare and merge selected notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Tags view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Notes are sent only to the configured endpoint, the API key is stored locally, and writes require confirmation except tag changes in whitelisted folders.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to ask questions across the vault, find related notes, or compare and merge notes with source citations.",
+ "profiledAt": "2026-12-10",
+ "provider": "Meta",
+ "readmeHash": "aea95a34a43f6259594de21369161d1ec2533634",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Ollama, LM Studio, vLLM, DashScope-compatible mode, one-api/new-api gateways all work.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama, LM Studio, vLLM, DashScope-compatible mode, one-api/new-api gateways all work.",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "searches via Tavily / Bocha / DeepSeek Search (your own API key, configured in a new settings group)",
+   "plugin": "Tavily",
+   "type": "integrates"
+  },
+  {
+   "evidence": "searches via Tavily / Bocha / DeepSeek Search (your own API key, configured in a new settings group)",
+   "plugin": "Bocha",
+   "type": "integrates"
+  },
+  {
+   "evidence": "searches via Tavily / Bocha / DeepSeek Search (your own API key, configured in a new settings group)",
+   "plugin": "DeepSeek Search",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible endpoint with chat and embedding models",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible endpoint API key",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Tavily, Bocha, or DeepSeek Search API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Bilingual Qwen assistant that reads the vault to answer questions, organize notes, and merge selected notes.",
+ "tags": [
+  "qwen",
+  "rag",
+  "semantic-search",
+  "embeddings",
+  "openai-compatible",
+  "web-search",
+  "tavily",
+  "multilingual"
+ ],
+ "textHash": "a999827483f6cb0086ff85ba8b778af3f08334eb"
+}

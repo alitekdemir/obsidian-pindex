@@ -1,0 +1,80 @@
+{
+ "also": [
+  "import",
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import scans from a synced folder or Google Drive",
+  "Add each page to the daily note or a chosen file",
+  "Save the scan photo alongside the text",
+  "Lay out scans with an editable template",
+  "Pick up new scans while Obsidian is open"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general vault-sync tool; it imports handwritten scans made with the Papersync app into notes.",
+ "extras": "Obsidian on desktop only; some AI providers charge for OCR use. No Papersync server, account or telemetry, and the plugin makes no network requests; Google Drive sign-in token is kept in Obsidian's secret storage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Handwritten pages captured on a phone have no direct path into an Obsidian vault as editable Markdown with the original image kept alongside.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "621ce89f6cfd82d2e818afa77ccc2077641b7ca2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Works with Periodic Notes.",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "choose where scans go: Google Drive, or a synced folder",
+   "plugin": "Google Drive",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Papersync app on iPhone or Android",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key from an AI provider chosen in the app",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Imports handwritten pages scanned with the Papersync app into Obsidian as Markdown, added to the daily note or a chosen file with the photo kept.",
+ "tags": [
+  "handwriting",
+  "google-drive",
+  "dropbox",
+  "onedrive",
+  "icloud",
+  "syncthing",
+  "daily-notes"
+ ],
+ "textHash": "ec8ae340d6c775ddcc55b535d6dca977f7cf775d"
+}

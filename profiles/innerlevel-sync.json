@@ -1,0 +1,78 @@
+{
+ "also": [
+  "flashcards",
+  "dates"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Schedule a note's review date and duration through a visual modal",
+  "Batch-schedule review settings for multiple selected notes",
+  "Sync due SRS notes to InnerLevel as action cards, by area or individually",
+  "Capture selected text or the current note as a quick card",
+  "Write and reset review frontmatter safely"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a vault-syncing tool; it pushes selected notes to the external InnerLevel app rather than syncing files between devices.",
+ "extras": "Requires a Supabase project URL and anon key plus InnerLevel credentials; interface is available in English and Spanish; can be installed via BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Review scheduling in Obsidian means hand-editing YAML frontmatter, and there is no way to push those due notes into a separate gamified productivity app.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "6cd769fc881baf08124d63019c18beaf46735d5b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "seamlessly integrates your Obsidian vault notes and Spaced Repetition System (SRS) with the InnerLevel gamified productivity app",
+   "plugin": "InnerLevel",
+   "type": "integrates"
+  },
+  {
+   "evidence": "syncs forged action cards generated from your Obsidian study notes into your InnerLevel card database via Supabase RPC",
+   "plugin": "Supabase",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "InnerLevel",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "InnerLevel account (email and password)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Supabase anon key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Obsidian plugin that sends due spaced-repetition notes and selected captures to the InnerLevel app as action cards, with a visual review scheduler.",
+ "tags": [
+  "spaced-repetition",
+  "supabase",
+  "gamification",
+  "due-dates",
+  "scheduling",
+  "multilingual"
+ ],
+ "textHash": "e545a082b742af79939ac6412604716666a196ab"
+}

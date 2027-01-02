@@ -1,0 +1,48 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Reuse an existing tab when opening a file",
+  "Switch to a file's already-open tab",
+  "Preserve the current tab when opening files",
+  "Jump to linked headings and blocks in reused tabs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Workspaces",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; requires Obsidian Desktop 1.13.0 or later. Wraps Workspace.getLeaf and WorkspaceLeaf.openFile, so compatibility varies with third-party plugins that open files through other paths or wrap the same methods. The README warns to disable the Open in New Tab plugin before testing so both do not intercept the same actions. Makes no network requests, collects no telemetry, and creates no configuration files. The Releasing section is publishing boilerplate rather than plugin documentation.",
+ "intent": "improve",
+ "intentEvidence": "the plugin wraps the public Workspace.getLeaf and WorkspaceLeaf.openFile methods so it can choose a tab",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "navigation",
+ "problem": "Obsidian replaces the current tab's content when you open a file, so notes you want to keep open get overwritten.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "8ec635d20b8365ade72acb14752514e0a4a4c765",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Tab-navigation plugin that keeps the current tab when opening files and switches to a file's existing tab rather than replacing it.",
+ "tags": [
+  "tabs",
+  "file-explorer",
+  "popout-windows",
+  "split-view"
+ ],
+ "textHash": "a7f46530e86af903002d086154761b67bf6f3f05"
+}

@@ -1,0 +1,81 @@
+{
+ "also": [
+  "ai",
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Archive Xiaohongshu favorites into the vault",
+  "Browse saved posts, images, videos and comments",
+  "Search archived posts locally",
+  "Answer questions with an AI provider and cite notes",
+  "Expose archived content to MCP clients with per-scene permissions"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general web clipper; it archives Xiaohongshu favorites, and optionally Bilibili, into the vault.",
+ "extras": "Windows x64 desktop preview with a primarily Chinese interface; setup downloads several hundred MB of tools and keeps them under %USERPROFILE%\\.link-brain; the plugin can read files outside the vault and run commands; AI features and remote MCP are off by default, and annotations stay in the local vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Saved Xiaohongshu favorites stay locked in the app, so they cannot be browsed, searched, or cited from notes.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "baa738d0da2749781dc8ff1b932dad206edb0895",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Light Web Archive archives your Xiaohongshu favorites in an Obsidian vault.",
+   "plugin": "Xiaohongshu",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Sync contacts Xiaohongshu or, optionally, Bilibili and their media servers.",
+   "plugin": "Bilibili",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Local backend (uv, Python, downloaded on setup)",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Xiaohongshu account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "AI provider and vision-model charges",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Archives Xiaohongshu favorites into an Obsidian vault with local browsing, search, and optional AI questions with citations.",
+ "tags": [
+  "xiaohongshu",
+  "bilibili",
+  "mcp",
+  "archiving",
+  "local-first",
+  "ai-chat"
+ ],
+ "textHash": "dc5f0cb88d662630259a615e7b592622b0d6abc8"
+}

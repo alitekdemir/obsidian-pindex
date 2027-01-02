@@ -1,0 +1,80 @@
+{
+ "also": [
+  "integrations",
+  "developers"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Store LLM endpoints with URL, protocol, capabilities and default model",
+  "Keep API tokens in the Obsidian keychain",
+  "Check endpoint reachability and show status reasons",
+  "List server models, detect backend software and assign model profiles",
+  "Expose endpoints to other plugins through an API and command line commands"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an LLM chat client; it only stores, checks and hands out endpoints to other plugins.",
+ "extras": "Any installed plugin can call resolve() and receive an endpoint together with its token, so the trust model depends on installing only trusted plugins. Requires Obsidian 1.16.2+; tokens need a working keychain, otherwise the token field is locked.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted one place to enter a server address and token once for all plugins in a vault.",
+ "primary": "ai",
+ "problem": "Each plugin that talks to a language model asks separately for the same server address and API token, so the same details are entered again for every plugin.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "a3ba9e16d8efbbe1cf09fecd34245c50d085d53c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Ghostline, which suggests the grey word, is a separate plugin; no address was entered there.",
+   "plugin": "Ghostline",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a preset adds the Claude API as an endpoint of its own kind",
+   "plugin": "Anthropic (Claude API)",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "LLM model server (e.g. LM Studio, Ollama, hosted OpenAI-compatible API)",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "A plugin that uses the API",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "API token for hosted services",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Central registry where you enter LLM server addresses, models, capabilities and API tokens once, and other plugins read them through a small API.",
+ "tags": [
+  "llm",
+  "local-llm",
+  "api-key",
+  "secret-storage",
+  "ollama",
+  "lm-studio",
+  "openai-compatible",
+  "claude"
+ ],
+ "textHash": "10fb4dabc0528eb663d0c159b4779c88ac74bc78"
+}

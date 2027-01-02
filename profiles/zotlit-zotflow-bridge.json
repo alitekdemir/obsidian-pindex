@@ -1,0 +1,93 @@
+{
+ "also": [
+  "research",
+  "pdf"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Unify ZotLit and ZotFlow into a Zotero 7 research workspace",
+  "Drag or paste PDF text quotes and cropped figure PNGs into notes with Zotero back-links",
+  "Search all PDF annotations and child notes library-wide with color-slot filters",
+  "Open child notes standalone, deep-scroll parent notes, copy Z-Links, jump to highlights",
+  "Inject semantic color-slot swatches and filter chips into ZotFlow Reader"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "v3.1.0 is under a maintenance freeze (2026-12-20): new Layer 0 feature development moved to the upcoming Taxonomy Zotero Sync companion, while existing users get bugfixes. Installed via BRAT beta or manual release files. Bridge makes zero external internet requests; the Tier 2 Local HTTP API fallback requires Zotero 7's built-in 'Allow other applications on this computer to communicate with Zotero' preference.",
+ "intent": "improve",
+ "intentEvidence": "Registers official zotlit:item-menu, zotlit:attachments-menu, zotlit:annotation-menu, and zotlit:graph-cited-work-menu actions",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "ZotLit and ZotFlow each cover part of the Zotero workflow but don't interoperate, and upstream plugin updates can crash Obsidian or break unrelated features.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "680835a610ab83391ef3616dc4708609ea230602",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Registers official zotlit:item-menu, zotlit:attachments-menu, zotlit:annotation-menu, and zotlit:graph-cited-work-menu actions",
+   "plugin": "ZotLit",
+   "type": "extends"
+  },
+  {
+   "evidence": "Adds a collapsible 📑 Info drawer to every zotflow-zotero-reader-view tab",
+   "plugin": "ZotFlow",
+   "type": "extends"
+  },
+  {
+   "evidence": "Tier 2 fallback reads from Zotero 7 Desktop's official Local HTTP API",
+   "plugin": "Zotero 7",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Automatically inspects companion taxonomy-notetaker slots (zero hard dependency!)",
+   "plugin": "Asstrole/obsidian-taxonomy-notetaker",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Existing users remain supported with bugfixes and ResearcherSuiteRegistry integration.",
+   "plugin": "ResearcherSuiteRegistry",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "ZotLit",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "ZotFlow",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Zotero 7",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Bridge that unifies ZotLit and ZotFlow into a Zotero 7 research workspace with PDF-to-note drag-and-drop, annotation search, and citation popovers.",
+ "tags": [
+  "zotero",
+  "citations",
+  "pdf-annotation",
+  "annotations",
+  "color-coding",
+  "literature-notes"
+ ],
+ "textHash": "3582f1929ec3c555c38aceb97f9621cfea59c830"
+}

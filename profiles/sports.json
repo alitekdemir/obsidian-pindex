@@ -1,0 +1,76 @@
+{
+ "also": [
+  "import",
+  "calendar"
+ ],
+ "audience": [
+  "athletes"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Sync XLSX/ODS training workbooks into the vault",
+  "Generate dashboards, workout logs, goal and weekly reflection notes",
+  "Chart weekly volume, sport minutes and daily activity heatmaps",
+  "Import watch activities from Garmin, Google Health and FIT/TCX/GPX files",
+  "Write weekly reviews and plan recaps back to editable Nextcloud shares"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a sports news or scores tool; it tracks personal training plans, workouts and weekly reviews.",
+ "extras": "Desktop only (Obsidian 1.11.4+) with one active workbook plan at a time; Garmin sync uses unofficial endpoints and is marked experimental; guides are hosted on sports.trainvent.com/docs; parts were built with OpenAI assistance and development is in a private repository; a GitHub Sponsors link appears in settings.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "Training plans live in spreadsheets while workout reflections and progress notes live elsewhere, leaving no single place to review weekly volume and results.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "6acb287c0dda163d5ea0feaf3897d8e331ec7bd1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Optional: use Calcrow for everyday Daily-sheet edits. Calcrow is made by Trainvent.",
+   "plugin": "Calcrow",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Nextcloud or another HTTPS file host",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Garmin",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Google account (Google Health)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Training-plan tracker that syncs XLSX/ODS workbooks into Obsidian dashboards, workout logs, calendars and goal notes.",
+ "tags": [
+  "fitness",
+  "spreadsheet",
+  "excel",
+  "ics",
+  "nextcloud",
+  "heatmap",
+  "goals"
+ ],
+ "textHash": "eef93c77179acb12529fbb3476576064376f841d"
+}

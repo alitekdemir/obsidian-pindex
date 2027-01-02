@@ -1,0 +1,63 @@
+{
+ "also": [
+  "integrations",
+  "dates"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Detect event titles and dates in notes as you type",
+  "Sync detected events to iCloud, Google or CalDAV calendars",
+  "Embed interactive calendar views in a note code block",
+  "Reschedule events by dragging them in the embedded calendar",
+  "Tune detection sensitivity and ban recurring phrases"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.11.4+ for native SecretStorage; credentials are kept in the OS keychain and requests go directly to the calendar provider with no proxy or telemetry. Google sign-in needs a self-created Desktop OAuth client.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Events written in notes have to be retyped into a calendar app, and notes cannot show a live calendar alongside their text.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "e88baa16e86fe86d91d6310256a896dd6d44bce1",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Apple iCloud, Google Calendar or CalDAV account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google OAuth 2.0 Client ID and Client Secret",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Detects calendar events in Markdown notes with local NLP, syncs them to iCloud, Google or CalDAV, and embeds interactive calendar views.",
+ "tags": [
+  "caldav",
+  "google-calendar",
+  "icloud",
+  "natural-language-dates",
+  "local-first",
+  "drag-and-drop"
+ ],
+ "textHash": "7dba726051fa1672dd8214302d3d4358a90de528"
+}

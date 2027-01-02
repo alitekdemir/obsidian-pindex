@@ -1,0 +1,72 @@
+{
+ "also": [
+  "css"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Manage reusable style profiles with global defaults and path-specific overrides",
+  "Apply scoped CSS custom properties to Markdown views without editing themes, snippets, or notes",
+  "Style typography, headings, links, tables, code, blockquotes, callouts, images, and file explorer entries",
+  "Edit styles per file or folder via a quick bar with Apply/Revert drafts",
+  "Import and export stored style configurations"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Callouts",
+   "Themes and CSS snippets"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a theme or snippet editor; it applies scoped CSS custom properties and never edits theme files, snippets, or notes.",
+ "extras": "Safety warning in README: test profiles on a small set of notes before assigning broad path overrides; plugin runs locally with no telemetry, analytics, remote code, images, or fonts.",
+ "intent": "improve",
+ "intentEvidence": "Named callout appearance presets and opt-in multi-column callout layouts.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "appearance",
+ "problem": "Obsidian's Appearance settings only control global basics, leaving no way to save reusable style profiles or per-file, per-folder visual overrides without editing themes or snippets.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "62c9d55084b41e575bf6cae37b630299dea7ad21",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Bar Organizer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "When it is enabled, Style Controller leaves [!multi-column] to MCL; custom layout identifiers can still be styled by Style Controller.",
+   "plugin": "MCL",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Confirm Style Controller does not intercept editor input, keyboard events, or LaTeX Suite context detection.",
+   "plugin": "LaTeX Suite",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Style Controller does not override it with !important.",
+   "plugin": "Obsidian Pro",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Style-profile manager that applies reusable CSS custom properties, path overrides, and visual settings through a native settings interface.",
+ "tags": [
+  "style-settings",
+  "callouts",
+  "typography",
+  "headings",
+  "file-explorer",
+  "multi-column"
+ ],
+ "textHash": "616848d416d6b7f7ab24d2420f81eff495ac56fc"
+}

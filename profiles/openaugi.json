@@ -1,0 +1,79 @@
+{
+ "also": [
+  "audio",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Gather linked notes and backlinks as context",
+  "Parse voice transcripts into atomic notes, tasks, and summaries",
+  "Queue agent tasks as files in the vault",
+  "Distill notes into deduplicated atomic notes",
+  "Publish research notes into a blog post"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Task Dispatch (tmux sessions) is deprecated in favor of the task-file flow and will be removed; the API key is stored in the OS credential store on Obsidian 1.11.4+ and must be re-entered per device; full docs live in an external repo and Discord.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author frames it as augmented intelligence: making a vault's plans, decisions, and research available to agents so they can do useful work, rather than thinking for the user.",
+ "primary": "ai",
+ "problem": "Vault context is scattered across linked notes, backlinks, and voice memos, with no way to gather the right subset and hand it to an AI agent.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "940bc3dd268091f0f30e25f4ced9fd9755cdbf12",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Type @@ in any note to see your recent Claude and Codex desktop chats",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Type @@ in any note to see your recent Claude and Codex desktop chats",
+   "plugin": "Codex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAugi task watcher (openaugi up)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "tmux",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Voice-note and context-gathering plugin that turns transcripts and linked notes into atomic notes, tasks, summaries, or blog posts using OpenAI.",
+ "tags": [
+  "ai-agents",
+  "openai",
+  "claude",
+  "codex",
+  "transcription",
+  "voice-memos",
+  "mcp"
+ ],
+ "textHash": "2d34e2ca43cd53c5ff54b04a65dfd608fca2c351"
+}

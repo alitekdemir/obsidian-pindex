@@ -1,0 +1,64 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync selected vault folder with Dropbox",
+  "Transfer only changed files",
+  "Fetch Dropbox changes incrementally",
+  "Resolve conflicts by newest version",
+  "Connect to Dropbox via OAuth"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Refresh tokens are stored unencrypted in plugin local data; V1 does not propagate deletions and limits single uploads to 150 MB.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "There is no built-in way to manually sync a selected vault folder with Dropbox and transfer only changed files.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "dcccedb05123dc6f94b654d920c33e1da712cd82",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "An Obsidian community plugin for manual, two-way Dropbox sync.",
+   "plugin": "Dropbox",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Dropbox",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Dropbox app key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Manual two-way Dropbox sync plugin that syncs a selected vault folder on demand using Dropbox's change cursor.",
+ "tags": [
+  "dropbox",
+  "two-way-sync",
+  "oauth"
+ ],
+ "textHash": "f16ab22a120bee24a6c49c40a226b961d67116d5"
+}

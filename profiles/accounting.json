@@ -1,0 +1,113 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [
+  "sole-proprietors",
+  "households"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Record and reconcile Beancount transactions",
+  "Generate balance sheets, income statements and dashboards",
+  "Import bank CSV statements and export freee CSV",
+  "Draft entries and read receipts with AI plugins",
+  "Check business rules with OKF ontologies"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "AI and Decisions API features are optional and may incur provider charges; the Japanese tax rule bundle is a sample not professionally reviewed; Google Sheets export is only in the KiokuFlow edition; native iOS and Android testing is still pending.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "finance",
+ "problem": "Obsidian has no built-in way to keep double-entry books, reconcile accounts or produce financial statements from plain-text ledgers.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "9c570fbfed4ec37ad5873721257e558cdcf8b0bb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Enable a compatible version of LLM Hub or Gemini Helper in the same vault.",
+   "plugin": "LLM Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Local LLM Hub (desktop) connects to a server such as Ollama or LM Studio.",
+   "plugin": "Local LLM Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Gemini Helper (desktop and mobile) uses your Gemini API key.",
+   "plugin": "Gemini Helper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Local LLM Hub (desktop) connects to a server such as Ollama or LM Studio.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Local LLM Hub (desktop) connects to a server such as Ollama or LM Studio.",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "LLM Hub",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Local LLM Hub",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Gemini Helper",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "LM Studio",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Gemini API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "OpenRouter account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Double-entry bookkeeping plugin that manages plain-text Beancount ledgers, with transaction forms, reports, CSV import and rule checks.",
+ "tags": [
+  "plain-text",
+  "japanese",
+  "llm",
+  "local-llm",
+  "gemini",
+  "local-first"
+ ],
+ "textHash": "be8cb409f6be69c638f9e4538c68cd20f1b7b23e"
+}

@@ -1,0 +1,81 @@
+{
+ "also": [
+  "tables"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Set the last edited property on any edited note, keeping its existing date format",
+  "Add one dated row a day with the next version number to a history table",
+  "Record edits made in the Properties panel and checkbox clicks in Reading view",
+  "Run optional approval steps (draft, review, approved) with a status property",
+  "List every change across notes and jump to changed headings"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Privacy-first: no AI, nothing leaves the device; asks before adding properties on first start; approval names are a reminder, not a lock.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "properties",
+ "problem": "You change a note, but its date and history table stay old; you forget to update them and cannot trust them.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "590425c661df477746b4765e91583a3f2960c42f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Update modified date, Update time on edit or Linter writes the same property, this plugin leaves that property to it",
+   "plugin": "Update modified date",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Update modified date, Update time on edit or Linter writes the same property, this plugin leaves that property to it",
+   "plugin": "Update time on edit",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Update modified date, Update time on edit or Linter writes the same property, this plugin leaves that property to it",
+   "plugin": "Linter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Template folders set in Obsidian or Templater are skipped.",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Notes made by the Obsi phone apps get only the date, so the app can write them again.",
+   "plugin": "Obsi phone apps",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Opening a note, a Git pull or a sync is not counted as your edit.",
+   "plugin": "Git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Change-log plugin that sets a note's last edited property and adds a dated row with the next version number to its history table whenever you edit it.",
+ "tags": [
+  "timestamps",
+  "version-history",
+  "daily-notes",
+  "checkboxes",
+  "multilingual"
+ ],
+ "textHash": "75325b382188b0d8678c5d01b7764d833b4351fd"
+}

@@ -1,0 +1,67 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files with a GitHub repository branch over HTTPS",
+  "Plan and apply safe pulls and pushes with conflict review",
+  "Classify local and remote changes against a stored baseline",
+  "Store the GitHub token in Obsidian SecretStorage",
+  "Keep recovery snapshots before local writes and deletions"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a relay server or hosted service; it talks directly to GitHub over HTTPS from the device.",
+ "extras": "Requires an existing GitHub repository and branch (unborn repositories are not supported); files over 25 MiB are skipped; no relay server, analytics or telemetry; token is stored only through Obsidian SecretStorage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian mobile users cannot run native Git, so keeping a vault in a GitHub repository needs a Git-free sync path that does not silently overwrite ambiguous changes.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "1d7d00656adcf8b73d5ad28d14dc52e251241556",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "To install directly from the GitHub releases instead, use BRAT with this repository URL",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub fine-grained personal access token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Syncs one Obsidian vault to a GitHub repository branch over HTTPS using GitHub's APIs, without running Git on the device.",
+ "tags": [
+  "github",
+  "two-way-sync",
+  "conflict-resolution",
+  "secret-storage",
+  "ios",
+  "android"
+ ],
+ "textHash": "a909b2b6810071de4f925e4323cfa62f34b5a83d"
+}

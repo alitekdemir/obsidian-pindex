@@ -1,0 +1,67 @@
+{
+ "also": [
+  "audio"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render ABC tunes as staff notation",
+  "Add movable-do sol-fa syllables under the notes",
+  "Draw Kodály stick rhythm notation above the staff",
+  "Play back tunes with recorded instruments and lit-up notes",
+  "Toggle staff, sol-fa and rhythm layers per block via buttons or fence options"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Warns that only one plugin can show abc blocks, so other ABC plugins must be turned off to reuse existing abc blocks; playback downloads instrument recordings from midi-js-soundfonts on GitHub Pages and needs an internet connection, and chord symbols in the tune are not played.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "music",
+ "problem": "Obsidian's ABC plugins show plain abc blocks without Kodály sol-fa syllables or stick rhythm notation for music teaching.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "c480eadcccb3c580f244f446e8f167eb7f046688",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "abcjs laid the tune out differently from how the plugin read it",
+   "plugin": "abcjs",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the instrument recordings are downloaded from midi-js-soundfonts on GitHub Pages",
+   "plugin": "midi-js-soundfonts",
+   "type": "integrates"
+  },
+  {
+   "evidence": "black ink on cream paper (the cream thesession.org uses)",
+   "plugin": "thesession.org",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "midi-js-soundfonts on GitHub Pages",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "ABC tune renderer adding Kodály teaching layers: sol-fa syllables under the notes and stick rhythm notation above them, each layer switchable per block.",
+ "tags": [
+  "chords",
+  "guitar",
+  "lyrics"
+ ],
+ "textHash": "70d3a12091a782e274ebd6b5055acd58d3a85cca"
+}

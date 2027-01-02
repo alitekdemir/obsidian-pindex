@@ -1,0 +1,48 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Load note metadata while other plugins start",
+  "Cache and verify an Android file inventory in the background",
+  "Reuse the file list to speed tab restoration and large plugin reads",
+  "Open the selected note ahead of queued reads",
+  "Compare startup times on the device"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Workspaces"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a plugin manager; it only moves itself to the front of the plugin list and caches file lists to speed startup.",
+ "extras": "Uses internal Obsidian APIs; note contents are not cached and inventories stay on the device. Android file-list optimization can be turned off if verification fails, and search or query results may be incomplete during verification. Windows support requires Obsidian 1.16.2.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian startup waits for plugin loading and full file scans, delaying access to notes, especially in large vaults on Android.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "3ccdd55c483190dad375f9eda0677cd955e88ed9",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Startup accelerator that loads note metadata early and caches Android file lists so large vaults open before the file scan finishes.",
+ "tags": [
+  "android",
+  "windows",
+  "local-first"
+ ],
+ "textHash": "82aa5aa76217f53fa996a97bf3476da794a50a20"
+}

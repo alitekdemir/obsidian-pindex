@@ -1,0 +1,64 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import finished meetings from the Soufflé Mac app as notes",
+  "Re-run import to bring changes without duplicating notes or overwriting your edits",
+  "Update unchanged note sections while preserving edited sections, properties and tags",
+  "Follow renamed meetings and relocated notes via the souffle_id property",
+  "Restore deleted notes through the Deleted notes setting"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a cooking or recipe plugin; it files finished meetings from the Soufflé Mac app as notes.",
+ "extras": "Mac-only; requires Soufflé 0.24.0 or later in the Applications folder and Obsidian 1.13 or later; listed in Obsidian as Souffle without the accent; made by the author of the Soufflé app, not by Obsidian; cannot write back to Soufflé.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Meetings finished in the Soufflé Mac app cannot become Obsidian notes, and re-importing would duplicate notes or overwrite what you wrote in them.",
+ "profiledAt": "2026-12-31",
+ "provider": "PrimeIntellect",
+ "readmeHash": "f0fff47a93df5aa5d34d5deb5cf99fa80535bb91",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "An Obsidian plugin that files your finished meetings from Soufflé as notes.",
+   "plugin": "Soufflé",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It starts souffle-mcp, a small program inside the Soufflé app.",
+   "plugin": "souffle-mcp",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Soufflé",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Importer that files finished meetings from the Soufflé Mac app as notes and keeps your edits on re-import.",
+ "tags": [
+  "meeting-notes",
+  "macos",
+  "mcp",
+  "transcription",
+  "action-items"
+ ],
+ "textHash": "a15c64b586fdad2b3c8eb28f9618cfa50474fba1"
+}

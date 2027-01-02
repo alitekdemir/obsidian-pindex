@@ -1,0 +1,66 @@
+{
+ "also": [
+  "video",
+  "annotation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read synchronized transcripts alongside media playback",
+  "Navigate recordings through timestamped transcript text with segment highlighting and automatic scrolling",
+  "Edit transcript text inline or in the native Markdown editor",
+  "Annotate transcripts with comments, notes, and callouts",
+  "Organize transcripts with chapters, speakers, and saved display profiles"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Outline"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a speech-recognition transcription generator; it works with existing transcripts prepared with external tools rather than creating them.",
+ "extras": "In active development: mobile support unverified, workspace recovery and semantic position synchronization incomplete, exports partially implemented. The YouTube IFrame API script runs remote executable code in the plugin's host context (unresolved security risk); iOS playback requires a separately deployed GitHub Pages player page.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian offers no way to read, navigate, and edit timestamped transcripts synchronized with media playback, leaving recordings disconnected from their notes.",
+ "profiledAt": "2026-12-19",
+ "provider": "PrimeIntellect",
+ "readmeHash": "3d55ba75a999f90c8582bd43ee540ccedf01a1d7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "YouTube playback alongside transcripts, with an optional separate video window on desktop",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Export previews for Markdown, TXT, JSON, YouTube chapters and Media Extended links are implemented but incomplete",
+   "plugin": "Media Extended",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "YouTube",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Interactive workspace for reading, navigating, editing, and annotating synchronized audio and video transcripts in Markdown.",
+ "tags": [
+  "youtube",
+  "annotations",
+  "callouts",
+  "localization"
+ ],
+ "textHash": "e7d582099bb87637e1131ecd2f6e76441bbb6765"
+}

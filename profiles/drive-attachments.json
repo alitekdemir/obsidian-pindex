@@ -1,0 +1,71 @@
+{
+ "also": [
+  "attachments",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Upload dropped or pasted files to Google Drive",
+  "Insert Drive-link notes with inline previews for images, videos and PDFs",
+  "Browse, search and organize Drive files in a sidebar",
+  "Reuse an existing Drive file when the same content is uploaded again",
+  "Move a note's existing vault attachments to Drive"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; the secure sign-in is not available on phones. Requires a one-time 10–15 minute setup creating your own Google Cloud project and OAuth client JSON. Sign-in credentials and the Drive search index are stored in the vault's plugin data.json and drive-index.json, which the README advises excluding from git.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted the vault kept for notes rather than for storing large files, so sync and backups stay light.",
+ "primary": "integrations",
+ "problem": "Attachments such as images, PDFs and videos bloat the vault, slowing sync and inflating backups.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "bb58e0e6ca3520a76bd69ab582c52ee82f68fadc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Inspired by and building on the ideas of Google Drive Folder Link by Andrew Marconi",
+   "plugin": "Google Drive Folder Link",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Google Drive",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Picker API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Uploads dropped or pasted files to your own Google Drive and inserts durable Drive-link notes, with a sidebar Drive browser and duplicate detection.",
+ "tags": [
+  "google-drive",
+  "duplicate-detection",
+  "oauth"
+ ],
+ "textHash": "9e9cad065aa0008151c307e894496b7a9b68665c"
+}

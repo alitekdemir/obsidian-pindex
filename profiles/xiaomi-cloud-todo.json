@@ -1,0 +1,67 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show pending and completed Xiaomi todos in a sidebar",
+  "Add and edit todos with reminders, repeat rules and subtasks",
+  "Complete and restore todos and check off subtasks",
+  "Sync manually or on a timer with an offline cache",
+  "Search todos by title or subtask"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general cloud sync or backup tool; it only reads and writes Xiaomi Notes todos.",
+ "extras": "Desktop only, requires Obsidian 1.13.0 or later; unofficial third-party API that may break if Xiaomi changes fields. Copies the Xiaomi session cookie to a user-level config folder outside the vault; end-to-end encrypted todos show a lock and cannot be edited. Reminder times are stored but notifications are not scheduled by the plugin.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Xiaomi Notes todos live only in the Xiaomi web app, so there is no way to view or manage them next to your notes inside Obsidian.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "5578bdbb4b9e9f89d1f8bddc4509fc3273f939b5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "把小米笔记里的「待办」放进 Obsidian 右侧边栏",
+   "plugin": "Xiaomi Notes",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Web viewer (core plugin)",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Xiaomi account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Sidebar panel that syncs Xiaomi Notes todos through Obsidian's built-in Web viewer session, letting you add, edit, complete and delete them.",
+ "tags": [
+  "reminders",
+  "subtasks",
+  "recurring-tasks",
+  "checkboxes",
+  "offline",
+  "privacy"
+ ],
+ "textHash": "096cf154ab9ac04be897dc2c121c5f3fe27c6fee"
+}

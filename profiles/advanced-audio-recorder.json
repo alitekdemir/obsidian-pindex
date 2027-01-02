@@ -1,0 +1,63 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Record audio with pause, resume, multi-track, and system audio capture",
+  "Play recordings in a waveform player with bookmarks, chapters, and timestamp links",
+  "Transcribe recordings with cloud or local whisper.cpp engines and speaker labels",
+  "Clean up audio and convert or split files between formats",
+  "List all vault recordings in a Bases table"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.14.4 or newer; multi-track recording, local whisper.cpp transcription, and input device selection are desktop-only; full documentation lives in a separate docs folder; MIT licensed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian's core Audio recorder only captures audio, leaving playback controls, transcription, and audio file management to other tools.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "f2ee90cee6b5b63ec007e328e058ed9609a81665",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Turn Obsidian's own Audio recorder off.",
+   "plugin": "Audio recorder",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Transcription or LLM provider API key (OpenAI, Deepgram, Gemini, Mistral, AssemblyAI, Anthropic)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Audio recorder and player with transcription, speaker labels, cleanup, format conversion, and a recordings base.",
+ "tags": [
+  "transcription",
+  "speech-to-text",
+  "whisper",
+  "speaker-diarization",
+  "voice-memos",
+  "openai",
+  "deepgram"
+ ],
+ "textHash": "f55b1658c571061371695d1bc0d2f61e12cd3b06"
+}

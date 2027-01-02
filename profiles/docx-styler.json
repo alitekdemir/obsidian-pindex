@@ -1,0 +1,61 @@
+{
+ "also": [
+  "formats"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export the current note to a .docx file",
+  "Map Markdown headings, inline formatting, lists, tables, callouts, code blocks, footnotes and embedded images to Word styles",
+  "Compile a folder and its subfolders into one Word file",
+  "Apply a Word template, cover page, table of contents and figure/table captions",
+  "Set page size, font and font size for the export"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a .docx editor; it only exports notes into new Word files.",
+ "extras": "Free features work offline and never use the network; Pro costs 19 USD one-time and covers up to 5 devices; the license check is in public code and could be removed.",
+ "intent": "alternative",
+ "intentEvidence": "No Pandoc or other software to install.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Obsidian cannot produce Word documents that use real Word styles, and the usual route requires installing Pandoc or other software.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "5bcdf9e1dde35634debeee61a6bf53093ebbb271",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "No Pandoc or other software to install.",
+   "plugin": "Pandoc",
+   "type": "alternative"
+  },
+  {
+   "evidence": "The plugin contacts only Gumroad's license verify API (api.gumroad.com)",
+   "plugin": "Gumroad",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Docx Styler Pro license (Gumroad)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Note exporter that writes Word .docx files with real Word styles on desktop and mobile, without Pandoc.",
+ "tags": [
+  "docx",
+  "freemium"
+ ],
+ "textHash": "a6f1f37091af57507a5ca2ccd99e4c7492720664"
+}

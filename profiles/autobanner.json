@@ -1,0 +1,59 @@
+{
+ "also": [
+  "images"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Set per-note banners from a vault folder, direct image URL, or wikilink",
+  "Fetch random or specific images from open-access sources (AIC, The Met, CMA, V&A, Bing daily, Library of Congress, Wikimedia, NASA)",
+  "Pull images from optional API-key sources Unsplash and Pexels",
+  "Adjust banner width, fade, black-and-white, height, and position per note",
+  "Migrate legacy banner frontmatter keys into a single banner-style property"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "API keys are optional (only Unsplash and Pexels need them) and are stored locally in data.json; all other sources are open-access with no keys. Legacy banner-y/-h/-full/-fade/-bw frontmatter keys are migrated automatically on edit.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "appearance",
+ "problem": "Obsidian has no built-in way to display a banner image at the top of a note.",
+ "profiledAt": "2026-12-22",
+ "provider": "Decart",
+ "readmeHash": "59f1f0e2aef14fdd3321c3e2a11529c404ca1af3",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Unsplash Access Key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Pexels API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Banner-setting plugin that adds per-note header images from vault folders, open-access museum and photo sources, or direct URLs.",
+ "tags": [
+  "banner",
+  "unsplash",
+  "api-key",
+  "wikilinks",
+  "drag-and-drop",
+  "yaml"
+ ],
+ "textHash": "20b542a61840b089b9f86d2ac45f64e77a47b3c5"
+}

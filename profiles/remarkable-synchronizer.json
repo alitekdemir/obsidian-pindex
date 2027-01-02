@@ -1,0 +1,67 @@
+{
+ "also": [
+  "syncing",
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Connect to the reMarkable cloud with a one-time code",
+  "Render .rm v6 stroke data to PNG, JPEG or WebP images",
+  "Browse, search and download notebooks from a sidebar panel",
+  "Export notebooks as PDFs, highlight notes and typed-text notes",
+  "Import local .rmdoc files and run scheduled background sync"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Despite the name, it downloads notebook pages from the reMarkable cloud into the vault rather than editing notes on the device.",
+ "extras": "Mobile support is described as experimental; tokens are kept in Obsidian secret storage; a one-time release-notes dialog appears after updates; installable via BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Handwritten reMarkable notebooks stay on the device and are not available as files inside an Obsidian vault.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "c5dab3b0eb675fe7b3d694ae5c67efce39333c43",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "connects to the reMarkable cloud to list, download, and sync notebook pages as images",
+   "plugin": "reMarkable cloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "connect to a self-hosted rmfakecloud server as an alternative to the official cloud",
+   "plugin": "rmfakecloud",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "reMarkable account with cloud sync enabled",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "rmfakecloud server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Connects to the reMarkable cloud to list, download and sync notebook pages into the vault as images, PDFs and notes.",
+ "tags": [
+  "handwriting",
+  "annotations"
+ ],
+ "textHash": "3f08c9c853629fa6a1221f6907f6bc6448fef721"
+}

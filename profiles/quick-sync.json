@@ -1,0 +1,71 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes and attachments",
+  "Encrypt data end-to-end",
+  "Merge conflicts line by line",
+  "Pair devices with links",
+  "Store ciphertext on own server"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is in Russian; no hosted service is offered.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Users need to sync notes and attachments across devices without losing offline edits or exposing plaintext to the server.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "7f2f7f670b3b1266536322baf9ef4742f07edf73",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "One Go binary and PostgreSQL; the admin panel is built in.",
+   "plugin": "PostgreSQL",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "own server",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "PostgreSQL",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "HTTPS reverse proxy",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Self-hosted note sync with end-to-end encryption and git-style line-level merging.",
+ "tags": [
+  "self-hosted",
+  "end-to-end-encryption",
+  "encryption",
+  "two-way-sync",
+  "conflict-resolution",
+  "device-pairing",
+  "offline"
+ ],
+ "textHash": "56c910527dafd6ef3905ae4fdc7db69d8c10d9f0"
+}

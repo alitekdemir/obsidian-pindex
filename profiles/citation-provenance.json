@@ -1,0 +1,89 @@
+{
+ "also": [
+  "review",
+  "writing"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Audit notes, folders, and .docx/.odt manuscripts for citation integrity",
+  "Verify verbatim quotes against vault PDFs, literature notes, Zotero, or ZotFlow sources",
+  "Flag wrong page numbers, missing locators, unverified quotes, and missing or orphan references",
+  "Check retractions, errata, and preprint supersession via Crossref and OpenAlex on demand",
+  "Export audit certificates as Markdown or CSV"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Public Beta: back up your vault and Zotero library first. Part of the Aporia Atelier suite (L4 Provenance layer); synthetic example in docs/demo-draft.md, test scope in TESTING.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "research",
+ "problem": "Academic writers cannot verify that quotations match their sources, cite correct pages, and appear in reference lists without manually cross-checking PDFs and references.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "020fb38c2e9838aafaede88fb3fd002fa9030970",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Zotero Desk (Layer 0), Zotero 7–11, and legacy ZotFlow integrations are 100% optional",
+   "plugin": "Zotero Desk",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Zotero local API (optional) at (Zotero 7–11 running on the same computer)",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ZotFlow cached PDFs (optional) from the local zotflow-dev IndexedDB files store",
+   "plugin": "ZotFlow",
+   "type": "integrates"
+  },
+  {
+   "evidence": "byte-identical provenance-core.js with Zotero Citation Provenance",
+   "plugin": "Zotero Citation Provenance",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "ZotFlow",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Zotero Desk",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Auditor for academic drafts that verifies verbatim quotes against sources, page locators, reference lists, and retracted sources, offline by default.",
+ "tags": [
+  "citations",
+  "academic-writing",
+  "zotero",
+  "crossref",
+  "openalex",
+  "doi",
+  "literature-notes"
+ ],
+ "textHash": "897d602d99d82c1f6943019557496fffaefdcc89"
+}

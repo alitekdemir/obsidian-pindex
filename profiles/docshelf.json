@@ -1,0 +1,77 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Register external files and folders into a shared shelf",
+  "Browse Markdown and HTML reports in Obsidian or a browser",
+  "Edit registered Markdown and HTML wording in place",
+  "Copy exact source-line permalinks and references",
+  "Track read/unread status and pin documents"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop beta; Windows and Linux are not yet verified. HTML may run scripts. No telemetry or account requirement. Includes an agent skill and a Claude Code hook.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Project notes and agent-generated reports spread across repositories become a chore to find and read, and there was no easy way to point an agent at exact lines.",
+ "primary": "files",
+ "problem": "Project documents and agent reports live in separate repositories outside the vault, making them hard to find, read, and discuss line by line.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "b106959a2437cf4a400efb8829d517b7a9a0e84b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A Claude Code hook does this after every edit Claude makes",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "brings your Markdown, HTML, and published Claude Artifacts into one shelf",
+   "plugin": "Claude Artifacts",
+   "type": "integrates"
+  },
+  {
+   "evidence": "providing a way to select the lines, similar to GitHub permalink",
+   "plugin": "GitHub",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js 24 or newer",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Shelf that registers external Markdown and HTML files from repositories for viewing, in-place editing, and exact-line links without copying them into the vault.",
+ "tags": [
+  "claude",
+  "ai-agents",
+  "agent-skills",
+  "local-first"
+ ],
+ "textHash": "44d08190aaa86c41a419f0afae6dfd7adf73011f"
+}

@@ -1,0 +1,83 @@
+{
+ "also": [
+  "tasks",
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Send dated tasks in notes to one chosen Google Calendar",
+  "Read due and scheduled dates in Tasks plugin and Dataview styles",
+  "Create timed or all-day events from task dates",
+  "Follow edits, completions, deletions, and calendar-side deletions",
+  "Send on demand or automatically every set number of minutes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (local sign-in listener); sign-in token and event list stored unencrypted in the plugin's data.json inside the vault; Google shows an unverified-app screen with a 100-person limit until review.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Dated tasks in notes never reach a calendar on their own, so due dates stay buried in the vault.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "d04fcdbb9a4510a6cd650e99672d3f385a669e9f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sends the dated tasks in your notes to one Google Calendar you choose.",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the Tasks plugin style: - [ ] Send the invoice 📅 2026-12-05 (due 📅, scheduled ⏳)",
+   "plugin": "Tasks plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the Dataview style: - [ ] Send the invoice [due:: 2026-12-05]",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "one-time licence key (19 USD)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google OAuth client ID and secret (own Google Cloud project)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "One-way sender of dated tasks in notes to one Google Calendar you choose; free up to 20 tasks, one-time licence key removes the limit.",
+ "tags": [
+  "google-calendar",
+  "oauth",
+  "one-way-sync",
+  "tasks-plugin",
+  "dataview",
+  "freemium"
+ ],
+ "textHash": "994832ec9a81ebdebcb52f0c904778aae17c82a7"
+}

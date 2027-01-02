@@ -1,0 +1,67 @@
+{
+ "also": [
+  "tasks",
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Track projects, tasks, owners, and due dates",
+  "Filter open items by owner",
+  "Show deadlines in calendar and Today view",
+  "Manage routine, daily-task, and people pages",
+  "Import and export Excel records"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a case-file manager; it manages projects, tasks, owners, and schedules in vault files.",
+ "extras": "UI is currently Chinese; records are stored under 99-System/bigcase; Excel actions are always user-initiated; the plugin refuses writes if the older internal build bigcase-manager-3 is also enabled.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "Obsidian's core task features do not manage projects, owners, schedules, routines, and Excel import/export in one vault-based interface.",
+ "profiledAt": "2026-12-01",
+ "provider": "Baidu",
+ "readmeHash": "b7d8dedeb9891ecf0f9bb618b39f9f7b5272df51",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "settings of an older internal build of this plugin (id bigcase-manager-3)",
+   "plugin": "bigcase-manager-3",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js 20+",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "pnpm",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Vault-based project and task manager that tracks projects, owners, deadlines, routines, and people, with calendar and Excel import/export.",
+ "tags": [
+  "due-dates",
+  "scheduling",
+  "excel",
+  "local-first",
+  "chinese"
+ ],
+ "textHash": "33a3aa663ace14256294571b37f0f57e807c284c"
+}

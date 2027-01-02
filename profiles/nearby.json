@@ -1,0 +1,75 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show notes, quotes and saved words matching the paragraph at the cursor",
+  "Insert links, quotes and words into the note by click, drag or right-click",
+  "Filter results by note kind and search notes and words by typed query",
+  "Match pieces by meaning with an optional on-device model",
+  "Read note kinds from properties, tags, URLs and folders"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Page preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Deprecated: merged into Clips, which keeps the same behavior; Nearby settings carry over automatically and Nearby reuses Clips's meaning model if present. The meaning model potion-base-4M (Minish Lab, MIT) is downloaded once from huggingface.co only when Get it is pressed in Settings.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "deprecated",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "While writing a paragraph you cannot easily surface the vault notes, quotes and saved words that relate to it without leaving the note to search.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "31a63409a86a3aaeae785012742b0fe069d9a52a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Nearby is now part of Clips Nearby gets no more updates.",
+   "plugin": "Clips",
+   "type": "replaces"
+  },
+  {
+   "evidence": "so Sidebar Jump's Vim keys move through cards and words",
+   "plugin": "Sidebar Jump",
+   "type": "integrates"
+  },
+  {
+   "evidence": "This works with notes from Web Clipper, Book Search, movie trackers and notes you type yourself.",
+   "plugin": "Web Clipper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "This works with notes from Web Clipper, Book Search, movie trackers and notes you type yourself.",
+   "plugin": "Book Search",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": "Clips",
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Side pane that shows the notes, quotes and saved words from your vault that fit the paragraph you are writing.",
+ "tags": [
+  "semantic-search",
+  "vocabulary",
+  "quotes"
+ ],
+ "textHash": "3389935ea78823e900cbfc6eae0c213be3af79e5"
+}

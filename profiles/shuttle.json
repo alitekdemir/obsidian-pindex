@@ -1,0 +1,64 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Encrypt notes and attachments before upload",
+  "Sync vault changes across devices over WebSocket",
+  "Merge text conflicts and preserve conflicting file versions",
+  "Sync community plugin settings between devices",
+  "Host a sync server with Docker and SQLite"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Server is AGPL-3.0-only; no hosted service or payment; settings sync is off by default and never updates the plugin's own code.",
+ "intent": "alternative",
+ "intentEvidence": "The goal is feature, performance and usability parity with Obsidian Sync",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "To match Obsidian Sync in features, performance and usability while supporting multiple remote storage types.",
+ "primary": "syncing",
+ "problem": "Obsidian lacks a built-in, self-hosted, end-to-end encrypted sync option for vaults across devices.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "1a3f83a4b347e1ecf31b901df50bdc95f1f76c13",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The goal is feature, performance and usability parity with Obsidian Sync",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Docker",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Shuttle server account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "End-to-end encrypted sync plugin for Obsidian vaults through a self-hosted server or S3-compatible storage, with conflict merging and settings sync.",
+ "tags": [
+  "self-hosted",
+  "end-to-end-encryption",
+  "docker",
+  "s3",
+  "local-first"
+ ],
+ "textHash": "4be7af99784dbf8e7d49c39976ab5b63d6b3eb5f"
+}

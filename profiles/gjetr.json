@@ -1,0 +1,109 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run agents in herdr or herdr-core runtimes",
+  "Open an agent's terminal as a tab",
+  "Render Claude Code and Codex sessions as Markdown",
+  "Start agents from the sidebar or file explorer",
+  "Reach the same agents from phone and tablet"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Detailed docs live in the repository's docs/ folder; the plugin installs nothing itself, including the phone relay, and mobile pairing needs a desktop that already has the agent machine set up. The plugin id was herdr through 0.5 and settings carry over to gjetr.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To make Obsidian an agentic workspace where agents work in the vault, next to your notes.",
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to run long-lived coding agents and watch their sessions next to your notes, so that work happens in a separate terminal.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "1944ab1e45142194798f0de89de7537b9f66f629",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Agents run in herdr-core or herdr with your own CLIs, flags and config",
+   "plugin": "herdr-core",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Agents run in herdr-core or herdr with your own CLIs, flags and config",
+   "plugin": "herdr",
+   "type": "integrates"
+  },
+  {
+   "evidence": "for Claude Code and Codex, as a native view that renders the session as Markdown",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Codex gets the same view on herdr-core: start it as Codex (managed)",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "it reaches herdr-core through gjetr-relay, a small program on the machine the agents run on",
+   "plugin": "gjetr-relay",
+   "type": "integrates"
+  },
+  {
+   "evidence": "published to your Tailscale network only and paired with each phone",
+   "plugin": "Tailscale",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "herdr or herdr-core",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "gjetr-relay",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Tailscale",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "voice provider API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Runs persistent coding agents such as Claude Code and Codex in your vault through herdr or herdr-core, with terminal tabs and a Markdown session view.",
+ "tags": [
+  "ai-agents",
+  "claude-code",
+  "codex",
+  "terminal",
+  "ssh",
+  "tailscale",
+  "transcription",
+  "text-to-speech"
+ ],
+ "textHash": "677ab69df1be71e95864824358794cde9f103884"
+}

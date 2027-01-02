@@ -1,0 +1,64 @@
+{
+ "also": [
+  "ttrpg",
+  "sidebar"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "List session recaps by campaign, newest first",
+  "Browse party, NPC, faction, place and other entries",
+  "Insert the latest recap link and first paragraph into a note",
+  "Show the newest recap through a loremonkey-latest code block",
+  "Sort sessions by the loremonkey-date property or a date in the note name"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a session recorder or transcriber; it only displays and inserts notes that the LoreMonkey app exports.",
+ "extras": "The plugin is free, needs no account and makes no network connections; the LoreMonkey app requires an account, and its AI recaps need a paid plan after a free trial. Notes must be exported from LoreMonkey into the vault before the plugin shows anything.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Recaps and campaign notes exported from LoreMonkey sit in the vault as ordinary files, with no way to browse them by campaign or pull the latest recap into prep notes.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "48d8699d83f1d9b0871c4ddf96a4bdee4798d122",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The notes come from LoreMonkey, a Windows app for tabletop RPG groups.",
+   "plugin": "LoreMonkey",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "LoreMonkey",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "LoreMonkey AI plan",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Panel and commands that browse tabletop RPG session recaps exported by the LoreMonkey app and insert the newest recap into a note.",
+ "tags": [
+  "transcription",
+  "summarization"
+ ],
+ "textHash": "a537a6bc87624369425a6bd89560da791a98eb2a"
+}

@@ -1,0 +1,70 @@
+{
+ "also": [
+  "integrations",
+  "images"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Upload local images to Alibaba Cloud OSS, AWS S3 or PicList",
+  "Copy Markdown with hosted image links",
+  "Save exported Markdown to Downloads or copy a .md file",
+  "Expose export and analysis tools over a local MCP server",
+  "Check local configuration without uploading"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; Windows tested, macOS and Linux untested. Free, but the chosen image host may require an account or payment. MCP is off by default and uses a private token; exports return the whole note including properties and comments.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Sharing a note's Markdown breaks its local image embeds, and fixing those links by hand means uploading each image separately.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "a67fc61a4b26d339148bef22092ecf4f4edbcb22",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It tries to find Node.js, the CLI, and your desktop PicList configuration automatically.",
+   "plugin": "PicList",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "PicList desktop and PicList CLI with Node.js",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Alibaba Cloud OSS or AWS S3 bucket",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "MCP client such as Codex, Claude Code or Cursor",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Desktop plugin that uploads a note's local images to your own OSS, S3 or PicList host and copies the Markdown with online image links.",
+ "tags": [
+  "image-hosting",
+  "s3",
+  "mcp",
+  "claude-code",
+  "codex"
+ ],
+ "textHash": "e3f45fc81bb8e407d7f2894905f6d64808b64a79"
+}

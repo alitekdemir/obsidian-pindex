@@ -1,0 +1,63 @@
+{
+ "also": [
+  "markdown",
+  "syntax"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Check code blocks in all notes or the current note",
+  "List unclosed blocks, merged blocks, and misspelled languages with line numbers and block sizes",
+  "Fix broken fences in place: close unclosed blocks and separate merged ones",
+  "Correct misspelled languages keeping case and trailing text",
+  "Mark problems as fine and skip folders in settings"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a code linter; it checks fence structure and language names, not the code inside blocks.",
+ "extras": null,
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "code",
+ "problem": "Code blocks break quietly: an unclosed fence turns the rest of a note into code, a stray language line merges two blocks, and a misspelled language loses highlighting, with no built-in way to find or fix them.",
+ "profiledAt": "2026-12-19",
+ "provider": "PrimeIntellect",
+ "readmeHash": "9d64e7d43f131d459aef8a3216cf745f8fe72f13",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Code block names your installed plugins render, like dataview, tasks or ad-warning, count as known",
+   "plugin": "dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Code block names your installed plugins render, like dataview, tasks or ad-warning, count as known",
+   "plugin": "tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Code block names your installed plugins render, like dataview, tasks or ad-warning, count as known",
+   "plugin": "ad-warning",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Checker for Markdown code blocks that finds unclosed fences, merged blocks, and misspelled languages, lists them with line numbers, and fixes them in place.",
+ "tags": [
+  "code-blocks",
+  "syntax-highlighting"
+ ],
+ "textHash": "98498260e26fb97fc3a61c4d7c5bbc3069922ad4"
+}

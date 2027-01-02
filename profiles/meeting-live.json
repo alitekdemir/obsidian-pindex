@@ -1,0 +1,100 @@
+{
+ "also": [
+  "ai",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Record meeting audio locally in the vault",
+  "Transcribe speech in real time with cloud or local services",
+  "Generate periodic AI stage summaries and final minutes",
+  "Name speakers and correct transcript text",
+  "Convert existing recordings into structured notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a video-conferencing tool; it records, transcribes, and summarizes meetings inside notes.",
+ "extras": "Desktop only; developed and tested on macOS, with Windows and Linux untested. Requires Obsidian 1.11.4 or later. Cloud services need your own accounts and keys; local sherpa-onnx and whisper.cpp options are available.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian has no built-in way to record a meeting, transcribe it live, and turn the transcript into structured notes and minutes.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "62d4b47d1530a8a572508804f1357044b4bce8aa",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Volcengine speech. Supports hotwords, a meeting background and a sentence-pause setting",
+   "plugin": "Volcengine speech",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Deepgram. Model nova-3; the language follows Recognition language",
+   "plugin": "Deepgram",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AssemblyAI. Live model universal-3-5-pro",
+   "plugin": "AssemblyAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI and Groq files. whisper-1 (OpenAI) and whisper-large-v3 (Groq) are the defaults.",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "add Local (sherpa-onnx) for live transcription and Local Whisper (whisper.cpp) for recorded files.",
+   "plugin": "sherpa-onnx",
+   "type": "integrates"
+  },
+  {
+   "evidence": "add Local (sherpa-onnx) for live transcription and Local Whisper (whisper.cpp) for recorded files.",
+   "plugin": "whisper.cpp",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Alibaba Cloud Bailian. Live uses qwen-audio-3.1-asr-flash-streaming",
+   "plugin": "Alibaba Cloud Bailian",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Speech recognition and language model service API keys",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "sherpa-onnx or whisper.cpp for local transcription",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Live meeting workspace in notes that records locally, transcribes in real time, and generates AI stage summaries and minutes.",
+ "tags": [
+  "meeting-notes",
+  "transcription",
+  "speech-to-text",
+  "summarization",
+  "local-first",
+  "privacy",
+  "whisper",
+  "deepgram"
+ ],
+ "textHash": "f20453f767d57c1d7e98885cdc14e86c652aa0f2"
+}

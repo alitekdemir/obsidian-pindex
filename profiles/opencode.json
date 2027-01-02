@@ -1,0 +1,68 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run the OpenCode CLI in an embedded terminal",
+  "Browse, preview and restore past sessions",
+  "Export conversation threads to Markdown notes",
+  "Drop notes and folders into the terminal as context",
+  "Switch an active session between terminal and web UI"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a code editor or syntax tool; it runs the external OpenCode CLI agent inside an embedded terminal.",
+ "extras": "Platform support is uneven: Linux tested on three distros, Windows in beta (needs Node.js on PATH for the PTY helper), macOS experimental. Known issues include upstream OpenCode bugs, large-image paste timeouts, large session previews, and shortcut conflicts with Obsidian defaults.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Working with the OpenCode coding agent on a vault means leaving Obsidian and manually passing note paths as context.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "a168b99f372964efcc3ab336e01aea7afc1aa1ac",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Terminal integration approach inspired by polyipseity/obsidian-terminal",
+   "plugin": "polyipseity/obsidian-terminal",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenCode CLI",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Embeds the OpenCode CLI in an Obsidian terminal, with session history, one-click restore, Markdown export and an embedded Rune web UI.",
+ "tags": [
+  "opencode",
+  "cli",
+  "terminal",
+  "ai-agents",
+  "local-server"
+ ],
+ "textHash": "214b7b65186582dc78a5eca0760a8062efaeb4f1"
+}

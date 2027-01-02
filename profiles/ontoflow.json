@@ -1,0 +1,87 @@
+{
+ "also": [
+  "data",
+  "thinking"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Index vault notes into a knowledge graph",
+  "Surface contradictions, gaps and forgotten connections",
+  "Queue findings for manual accept or reject",
+  "Connect external LLMs over MCP",
+  "Export the graph as JSON-LD or GraphML"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: free plan includes one initial indexing, 30 credits per month and the weekly report; extraction beyond that needs a paid plan bought on the vendor's site. Hosted processing is the default (zero content retention), with a bring-your-own-endpoint option for local models. Browsing the database, export, the weekly report and local MCP work without a hub account. Collecting from folders outside the vault and from Bear is desktop-only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Notes pile up without anyone noticing claims that contradict each other, concepts that are linked but never explained, or the same idea written twice.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "5b12f058e45b606c7b16a1f418d68964dadbd3cb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "external AIs such as Claude or GPT connect to your knowledge over MCP",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Bring your own endpoint (Ollama, vLLM, LM Studio) and note content never leaves your machine",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Notes outside Obsidian (plain Markdown folders, Logseq, Bear, OneNote, Evernote, Notion, Google Drive, Dropbox, GitLab, GitHub, Jira and Confluence)",
+   "plugin": "Logseq",
+   "type": "integrates"
+  },
+  {
+   "evidence": "only Notion takes an internal integration token",
+   "plugin": "Notion",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "OntoFlow hub account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "BYO LLM endpoint key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "OntoFlow paid plan",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "AI service that indexes your vault into a knowledge graph and surfaces contradictions, gaps and forgotten connections for you to review.",
+ "tags": [
+  "knowledge-graph",
+  "llm",
+  "mcp",
+  "local-llm",
+  "ollama",
+  "sqlite",
+  "byok"
+ ],
+ "textHash": "d70c3d1f303ca7f411fa725028e179e372c79e75"
+}

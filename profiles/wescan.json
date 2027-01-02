@@ -1,0 +1,64 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import excerpts, vocabulary, and recordings from a smart pen into the vault",
+  "Browse device items grouped by type and source in a data-manager view",
+  "Review imported vocabulary as flashcards with mastery marks",
+  "Insert live-note scanned text at the cursor via quick capture",
+  "Delete imported items from the device without touching vault files"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a document or image scanner; it imports excerpts, vocabulary, recordings, and live-note text from smart pens over the local network.",
+ "extras": "Desktop-only (Obsidian 1.6.6+ on Windows/macOS/Linux); only the EverSCAN YX-C02 pen on firmware YX2.0.44 is verified, with the protocol reverse-engineered from the official mobile app; other vendors and device types are planned but unsupported, and the official mobile app must be disconnected first.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Smart pens keep scanned excerpts, vocabulary, and recordings in a pending-sync queue that only the vendor's mobile app can reach, so desktop Obsidian users have no way to import them.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "19400a4a5d641b5024c556c22398c267d0539548",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Imported vocabulary can be reviewed as word cards, matching PenSync's flashcard review",
+   "plugin": "PenSync",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Today the only verified device is the EverSCAN pen",
+   "plugin": "EverSCAN",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "EverSCAN pen",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Imports excerpts, vocabulary, recordings, and live-note text from compatible smart pens into Obsidian over local Wi-Fi.",
+ "tags": [
+  "device-pairing",
+  "translation",
+  "language-learning",
+  "dictionary",
+  "quick-capture"
+ ],
+ "textHash": "f268b8af0b10f10b6cf85097f906b2435359ced7"
+}

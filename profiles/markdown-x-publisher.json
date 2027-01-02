@@ -1,0 +1,92 @@
+{
+ "also": [
+  "publishing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Preview converted Markdown articles with automatic updates while editing",
+  "Upload body images from vault images, Obsidian embeds, and directly downloadable online images",
+  "Crop cover images to a fixed 5:2 ratio from article or local images",
+  "Save X Article drafts using an existing signed-in Chrome profile",
+  "Resume interrupted saves without duplicate image uploads"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Despite the name, it only saves X Article drafts; publishing happens manually in X.",
+ "extras": "The plugin interface and dialogs are currently in Chinese; free and open source, requires no X Developer API key or AI service; Obsidian mobile unsupported.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian notes cannot be saved directly as X Article drafts; converting Markdown, uploading images, and working in X's editor is manual work.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "29e1646485a1dfe56090db4e3168ebd1daf54e01",
+ "readmeSource": "README.en.md",
+ "relations": [
+  {
+   "evidence": "The plugin launches your locally installed Playwright MCP to connect to Chrome.",
+   "plugin": "Playwright MCP",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Saving sends article content and images to X.",
+   "plugin": "X",
+   "type": "integrates"
+  },
+  {
+   "evidence": "connects to your regular Chrome profile and uses its signed-in X account",
+   "plugin": "Chrome",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The official Playwright MCP and Chrome extension, installed as described below.",
+   "plugin": "Playwright Chrome extension",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Google Chrome",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 18+",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Playwright MCP",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Playwright Chrome extension",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "X account signed in to Chrome with Article permission",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Plugin that previews Markdown notes and saves them as X Article drafts using your Chrome session.",
+ "tags": [
+  "twitter",
+  "mcp",
+  "chinese"
+ ],
+ "textHash": "576c562a2e0ed3d6a8c0d0145f3ee54a591c7f8d"
+}

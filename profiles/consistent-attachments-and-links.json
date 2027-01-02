@@ -1,0 +1,55 @@
+{
+ "also": [
+  "links",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Move attachments along with their notes",
+  "Update links in notes, properties and canvases on rename or move",
+  "Delete unused attachments and empty folders",
+  "Report broken links, misplaced attachments and incompatible names",
+  "Convert between wikilinks and Markdown links with relative paths"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Format converter"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Warns that the plugin moves, renames and deletes files and advises backing up the vault first; versions 4.0.0 to 6.0.0 had removed most features, which are restored in the current version.",
+ "intent": "improve",
+ "intentEvidence": "Since version 3.0.0 the plugin uses the setting of Obsidian itself",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "attachments",
+ "problem": "Moving, renaming or deleting notes in Obsidian leaves attachments orphaned and links broken, especially when links must also work outside Obsidian.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "a82cd87b6a6e074968060966e7dff2033114b6e4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "While the plugin Advanced Rename and Delete Handler is enabled, moves and deletions are left to it",
+   "plugin": "Advanced Rename and Delete Handler",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Plugin that moves attachments with their notes, updates links on rename or move, and checks the vault for broken links and misplaced attachments.",
+ "tags": [
+  "wikilinks",
+  "broken-links",
+  "relative-paths"
+ ],
+ "textHash": "3612f7e8c7eb5730b0f8804bf3deea88e3542238"
+}

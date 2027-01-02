@@ -1,0 +1,66 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Synchronize vault bidirectionally with Cloudflare R2",
+  "Encrypt files using ML-KEM-1024 and AES-256-GCM",
+  "Hide vault paths in encrypted remote manifest",
+  "Resolve sync conflicts with configurable strategies",
+  "Trigger sync on interval, edit, or startup"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Encryption passphrase cannot be recovered if lost; credentials are stored locally in data.json and excluded from synchronization.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "To protect long-lived vault data against harvest-now-decrypt-later attacks by adversaries storing encrypted backups until quantum computers can break RSA and ECC.",
+ "primary": "syncing",
+ "problem": "Vaults synced to cloud storage can leak note titles and folder names and remain vulnerable to harvest-now-decrypt-later attacks.",
+ "profiledAt": "2026-12-10",
+ "provider": "Google",
+ "readmeHash": "69dea0403efedb2c085dd5fee280adf1207379bc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Direct Cloudflare R2 integration: Pure TypeScript AWS Signature Version 4 (SigV4) client built on Obsidian's requestUrl API",
+   "plugin": "Cloudflare R2",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Cloudflare account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Cloudflare R2 API token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Bidirectional vault sync plugin that encrypts files with ML-KEM-1024 and AES-256-GCM and stores them in Cloudflare R2.",
+ "tags": [
+  "cloudflare",
+  "s3",
+  "encryption",
+  "end-to-end-encryption",
+  "two-way-sync"
+ ],
+ "textHash": "5177f9144a42f0af7ff4db9ddd83325f54907d71"
+}

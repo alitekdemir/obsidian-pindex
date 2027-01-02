@@ -1,0 +1,102 @@
+{
+ "also": [
+  "templating",
+  "writing"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Route prompts across 9 HTTP LLM providers and 5 desktop CLI agents",
+  "Author slash-command blueprints visually in Blueprint Studio",
+  "Preview AI write proposals as unified diffs before applying",
+  "Pronounce headwords and selections in Reading View and Live Preview",
+  "Run offline demo and suite diagnostics via F4 Organon Suite Doctor"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Public Beta: back up your vault and Zotero library before use; offline test scope and Public Beta limitations are documented in TESTING.md; machine-readable citation metadata in CITATION.cff.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in multi-provider AI workbench, so researchers must juggle separate LLM providers, CLI agents, and unsafe AI writes without diff review or pronunciation reading.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "188cdb6a43e51aa33d9b705fb922a9cf29bcb309",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Automatically detects companion plugins via window.__researcherSuiteRegistry to ground active Zotero Desk items",
+   "plugin": "Zotero Desk",
+   "type": "integrates"
+  },
+  {
+   "evidence": "let Organon inherit your existing SecretStorage keys read-only from Taxonomy Triage",
+   "plugin": "Taxonomy Triage",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Vault Fleet Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "links directly to Citation Provenance Auditor",
+   "plugin": "Citation Provenance Auditor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "share packs interchangeably with Atelier Organon for Zotero 7–11",
+   "plugin": "Atelier Organon for Zotero 7–11",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "LLM provider API key (Gemini, Claude, OpenAI, OpenRouter, Groq, DeepSeek)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio local server",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Desktop CLI agent binary (agy, claude, gemini, codex)",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Aporia Atelier companion plugins (Zotero Desk, Taxonomy Triage)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Multi-model AI workbench with CLI agent router, visual Blueprint Studio, diff-before-apply guard, and click-to-pronounce reader for the Aporia Atelier suite.",
+ "tags": [
+  "llm",
+  "ai-agents",
+  "slash-menu",
+  "diff",
+  "pronunciation",
+  "text-to-speech",
+  "zotero",
+  "citations"
+ ],
+ "textHash": "6bb56b0f09c69418683ee863137943d8490202b5"
+}

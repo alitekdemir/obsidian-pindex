@@ -1,0 +1,75 @@
+{
+ "also": [
+  "calendar",
+  "project-management"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show events and work sessions on a daily timeline",
+  "Manage tasks on a Kanban board with statuses, ordering and subtasks",
+  "Track work sessions with start, pause, resume and finish controls",
+  "Group tasks and events under projects with goals and filters",
+  "Sync tasks and events with Google Calendar & Tasks"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a theming or light-mode tool; it is a daily planner with a timeline, task board and projects.",
+ "extras": "Google sync needs Obsidian 1.11.4+ and the CLI needs 1.12.2+; mobile Google sign-in requires an optional sign-in service; interface available in ten languages; the dashboard can be embedded in a note as a code block; README warns to back up before use.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Obsidian has no single view that ties a day's calendar events, tasks, projects and actual work time together.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "c29037a6a219ae26e9fbb3d1dbfa6581638b1845",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Choose Settings → Daylight → Google Calendar & Tasks → Connect to Google.",
+   "plugin": "Google Calendar & Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Add the Daylight skill (written in Japanese) to an agent such as Claude Code",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Google Calendar & Tasks",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Daily dashboard combining a timeline of events and work sessions, a Kanban task board, projects and time tracking, all stored as Markdown notes.",
+ "tags": [
+  "kanban",
+  "time-tracking",
+  "google-calendar",
+  "daily-notes",
+  "timeline",
+  "cli",
+  "claude-code"
+ ],
+ "textHash": "3ec3f1ebc71f6dca8a0de12909e5f5e7774226ee"
+}

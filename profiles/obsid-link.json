@@ -1,0 +1,57 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Copy an obsid.net shareable link for the current note",
+  "Open the current note through the obsid.net redirect",
+  "Choose whether the ribbon icon copies or opens",
+  "Toggle the ribbon icon on or off"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a Microsoft or Office-format tool; it only turns Obsidian deep links into clickable HTTPS links through obsid.net.",
+ "extras": "Opening a link sends the vault name and note path to obsid.net, and chat apps generating link previews may request the URL; note contents are never sent. The README warns against sharing links whose vault or note names are confidential.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Obsidian deep links use the obsidian:// scheme, which chat apps and email clients often strip or refuse to make clickable.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "7706e1f7a24fd82bf9f73df0605283d78c314781",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin is a thin Obsidian wrapper around obsid.net",
+   "plugin": "obsid.net",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "obsid.net",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Adds commands and a ribbon button that copy or open an obsid.net HTTPS link wrapping the current note's obsidian:// deep link.",
+ "tags": [
+  "share-links",
+  "obsidian-uri",
+  "clipboard",
+  "cloudflare-workers"
+ ],
+ "textHash": "31db1dbb35295bdc690a4935eb66da7988c8fbab"
+}

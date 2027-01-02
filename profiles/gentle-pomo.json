@@ -1,0 +1,81 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Runs animated Pomodoro focus and break sessions",
+  "Links sessions to Tasks plugin tasks",
+  "Logs sessions to daily Dataview-readable files",
+  "Tracks daily focus goals and status",
+  "Plays optional YouTube lofi music"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Beta release (v0.7.7); optional YouTube music is the only network use; parts were developed with AI assistance.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Obsidian lacks a calm, task-aware Pomodoro timer that logs focus sessions in a queryable daily format.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "d63b32ba10ec389ed86460e2f601545f12e12c07",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Tasks: the task picker reads its format.",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Dataview: reads the daily log; the Log tables buttons give code for it.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Paste a YouTube video, live stream or playlist link, and play it from the timer panel.",
+   "plugin": "YouTube",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "YouTube",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Calm Pomodoro timer with animated themes, Tasks plugin integration, daily Dataview-readable logs, focus goals, and optional YouTube lofi music.",
+ "tags": [
+  "pomodoro",
+  "time-tracking",
+  "timer",
+  "tasks-plugin",
+  "dataview",
+  "daily-notes",
+  "youtube"
+ ],
+ "textHash": "fe74a24aefeb2b7ae2f25437e30bb23f571773b1"
+}

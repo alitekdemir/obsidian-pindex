@@ -1,0 +1,77 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Expose seventeen vault tools to MCP clients over Streamable HTTP",
+  "Read, write, append, and delete vault files through Obsidian APIs",
+  "Search vault notes with field-aware BM25 indexing",
+  "Manage frontmatter, links, and broken links",
+  "Serve local HTTPS with bearer-token authentication"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Search",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Plain HTTP is blocked unless explicitly enabled for trusted loopback testing; create_folder and move_file are unreleased and plugin-required; detailed configuration, security, and npm-package docs live in linked pages.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "MCP clients have no secure local way to read and write an Obsidian vault through Obsidian's own APIs.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "93aecdb4baa45fa77e283130c4ab79bbf570f9e3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Tries plugin HTTP/HTTPS REST first.",
+   "plugin": "@a2rg/obsidian-mcp",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "MCP client with Streamable HTTP support",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 22 or later",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "npm",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Bun",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Local bridge exposing seventeen Obsidian vault read and write tools to MCP clients over Streamable HTTP with bearer-token auth.",
+ "tags": [
+  "mcp",
+  "ai-agents",
+  "llm",
+  "local-server"
+ ],
+ "textHash": "9b4e3690a7bc5dfaffcbc41cdb90bd9b0733714a"
+}

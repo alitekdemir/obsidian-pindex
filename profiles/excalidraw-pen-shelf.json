@@ -1,0 +1,67 @@
+{
+ "also": [
+  "interface",
+  "editing"
+ ],
+ "audience": [
+  "digital artists"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Switch pens with one tap from a shelf beside the Excalidraw toolbar",
+  "Fold the shelf into a corner button while writing",
+  "Undo and redo with two- and three-finger taps",
+  "Keep fingers panning and zooming while a pen draws",
+  "Assign single-key shortcuts for eraser, color, width and lasso"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a note or file shelf; it is a floating pen palette for the Excalidraw drawing surface.",
+ "extras": "Uses non-public Excalidraw APIs that a future Excalidraw version may break; tested only with simulated pen and touch input and mobile emulation, not on real iPad or Android devices; design notes are in a Japanese SPEC.md; makes no network requests.",
+ "intent": "improve",
+ "intentEvidence": "This plugin brings that part to Excalidraw, on a pen tablet and on an iPad.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted the pen-switching and finger-panning behavior of a paper notebook app inside Excalidraw.",
+ "primary": "drawing",
+ "problem": "In Excalidraw, changing pen color takes several taps, and a finger meant to scroll the canvas can leave an unwanted stroke.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "1c5143d490b7ca057c3e8c41930acc4f792ab4b9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It needs the Excalidraw plugin.",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "On its first start, this plugin takes over the settings that belong to it",
+   "plugin": "Excalidraw Handwriting Kit",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Excalidraw",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Floating pen shelf beside the Excalidraw toolbar for pen tablets and iPads, with one-tap pen switching, finger panning and tap undo.",
+ "tags": [
+  "excalidraw",
+  "stylus",
+  "touch",
+  "toolbar",
+  "handwriting"
+ ],
+ "textHash": "0c7939cd9ba647fd857fcf53d8bacc78ab080420"
+}

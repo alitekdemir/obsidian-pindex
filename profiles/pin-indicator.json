@@ -1,0 +1,54 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Swap the more options button icon to a lock while the note is pinned",
+  "Color the button red when pinned and restore the default when unpinned",
+  "Track pinned state separately for each pane",
+  "Add a red lock marker after the title on mobile native interface",
+  "Ignore attempts to close a pinned tab on mobile"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a note-locking or file-pinning tool; it only makes Obsidian's native pinned-tab state visible on the note header button.",
+ "extras": "No settings, no stored data, no network or filesystem access; requires Obsidian 1.4.0+. On Obsidian 1.16+ phones with the native interface enabled, the button color cannot be applied, so the icon still changes and a small red lock is added after the note title instead.",
+ "intent": "improve",
+ "intentEvidence": "Obsidian has a Pin feature that keeps a tab from being closed.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "On a phone the tab bar is narrow enough that the pin hint is effectively invisible, so there is no way to tell at a glance whether the current note is pinned.",
+ "primary": "interface",
+ "problem": "Obsidian's only cue that a tab is pinned is a small tab-bar icon, which is effectively invisible on a phone's narrow tab bar.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "5aa7d8a8620f2903c60dd947ba46aec5f0737130",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Several community plugins deal with pinned notes, but none of them surface the native pinned state in the note itself.",
+   "plugin": "Pinned Tabs Customizer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Several community plugins deal with pinned notes, but none of them surface the native pinned state in the note itself.",
+   "plugin": "Pinned Files",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Shows a red lock icon on a note's more options button while its tab is pinned, making the pinned state visible in the note header.",
+ "tags": [
+  "badges",
+  "android",
+  "ios"
+ ],
+ "textHash": "60d6656eec18d37c86d6e8a86086081be7f06377"
+}

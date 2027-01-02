@@ -1,0 +1,63 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read notes aloud sentence by sentence",
+  "Start playback from a clicked sentence in reading view",
+  "Cache synthesized audio per sentence in IndexedDB",
+  "Batch-pregenerate audio through a persistent queue",
+  "Connect multiple TTS providers and the system voice"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a voice recorder or dictation tool; it only reads existing notes aloud with text-to-speech.",
+ "extras": "Cloud providers need their own API keys or accounts; the built-in system voice serves as an offline fallback. Also installable through BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian cannot read notes aloud on its own, and cloud text-to-speech re-synthesizes the same text repeatedly, causing playback gaps and wasted requests.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "d4bf29120ef98f46511f7215e21e144c8974e133",
+ "readmeSource": "README.md#English",
+ "relations": [
+  {
+   "evidence": "add this repository to BRAT",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "TTS provider API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "TTS provider account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Text-to-speech reader that plays notes aloud sentence by sentence, with click-to-start playback, highlighting, per-sentence caching and a background pregeneration queue.",
+ "tags": [
+  "text-to-speech",
+  "openai",
+  "deepseek",
+  "offline"
+ ],
+ "textHash": "bcb9e3bf662d8113b642e488c55aebe93cc6f1d9"
+}

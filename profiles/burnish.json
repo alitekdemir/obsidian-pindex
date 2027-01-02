@@ -1,0 +1,80 @@
+{
+ "also": [
+  "editing",
+  "formatting"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Rewrite notes or selections with LLM presets and custom prompts",
+  "Preview per-hunk diffs and accept or reject changes",
+  "Merge and deduplicate several meeting notes into one",
+  "Generate Mermaid diagrams, Markdown tables and Maps of Content",
+  "Run batch and scheduled actions with snapshot history and rollback"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: bring-your-own-key use is free and unlimited, while the optional hosted gateway has Free and Pro ($5/month or $25/year) tiers; keys are kept in Obsidian secret storage and a cost guard warns before very large notes are sent.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "LLM rewrites of notes can silently alter code, math, frontmatter and structure, with no way to review each change or undo the result cleanly.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "fe0bf992b5031108fed4b720bcd68dfa018db328",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "a local server such as Ollama / LM Studio / vLLM",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a local server such as Ollama / LM Studio / vLLM",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "LLM provider API key (Anthropic or OpenAI-compatible)",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Burnish hosted account (email sign-up)",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Burnish Pro subscription",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "AI note-rewriting plugin that sends a note or selection to an LLM, previews per-hunk diffs, and applies accepted edits as a single undo step.",
+ "tags": [
+  "llm",
+  "diff",
+  "prompts",
+  "mermaid",
+  "byok",
+  "freemium",
+  "version-history",
+  "batch-processing"
+ ],
+ "textHash": "804c0f6deaa8b0fdfcbb5aa3fa94cff2e6fdcc8f"
+}

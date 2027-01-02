@@ -1,0 +1,68 @@
+{
+ "also": [
+  "data",
+  "project-management"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render tagged Markdown tasks as interactive cards",
+  "Edit due dates, projects, labels, priorities and repeat rules on cards",
+  "Query tasks into filtered, grouped and sorted lists",
+  "Display tasks as an Eisenhower matrix",
+  "Quick-add tasks from natural language text"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a flashcard or spaced-repetition tool; it renders Markdown tasks as interactive cards.",
+ "extras": "Query lists and the matrix need Dataview; single cards work without it. Maintained by one person since 2023, Apache 2.0 license, Chinese README available.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Plain Markdown tasks hold little visible context, with no built-in way to browse due dates, projects and priorities as cards or sort them into a prioritization matrix.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "17ded77aed48bb395ce003463664fb74b0cd0e75",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Query lists and the matrix also require Dataview.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Tasks from the Tasks plugin keep their original emoji or Dataview fields until you edit them",
+   "plugin": "Tasks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Turns tagged Markdown tasks into interactive cards with dates, projects, labels and recurrence, plus Dataview-powered list and matrix views.",
+ "tags": [
+  "dataview",
+  "eisenhower-matrix",
+  "due-dates",
+  "priorities",
+  "natural-language-dates",
+  "inline-fields"
+ ],
+ "textHash": "255db4f3a5f862b8ce7d56ec7daa95c0b67d7543"
+}

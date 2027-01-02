@@ -1,0 +1,71 @@
+{
+ "also": [
+  "images"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Embed .xmind mind maps via code blocks, %%xmind-pal%% comments, or frontmatter properties",
+  "Render XMind preview thumbnails on an interactive pan-and-zoom canvas",
+  "Open maps in a near-fullscreen modal viewer with zoom slider and touch panning",
+  "Refresh embeds after external edits without reloading the note",
+  "Render online via XMind's embed viewer iframe with background preloading"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a mind-map editor; it only embeds and previews existing .xmind files in notes.",
+ "extras": "Online mode sends .xmind file data to XMind's embed service via postMessage; thumbnail mode needs no network and no data leaves the device.",
+ "intent": "improve",
+ "intentEvidence": "Embed and preview .xmind mind map files directly in your Obsidian notes.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian cannot display .xmind mind map files natively, forcing users to leave their notes and open them in the XMind app to view or edit them.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "f9122a9596eb54c8bb944fd4f5f7bcb273564cc2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Editing requires opening the file in the external XMind app.",
+   "plugin": "XMind",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Uses the xmind-embed-viewer library to render .xmind files via an iframe pointing to XMind's embed service.",
+   "plugin": "xmind-embed-viewer",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "XMind",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "XMind embed service",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Embedder and previewer for .xmind mind map files that renders them in notes via code blocks, comments, or frontmatter properties.",
+ "tags": [
+  "mind-map",
+  "embeds",
+  "thumbnails",
+  "image-viewer",
+  "zoom"
+ ],
+ "textHash": "4dcf4c94af4daae4b31ba5446373ff47971b702b"
+}

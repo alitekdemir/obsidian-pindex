@@ -1,0 +1,55 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes and attachments to a WebDAV repository",
+  "Detect conflicts and pick local or remote versions with a diff preview",
+  "Probe WebDAV server capabilities and guard remote HEAD updates",
+  "Show pending changes, commit history, logs, and capabilities in a sync center",
+  "Force push or force pull to recover from unresolvable conflicts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Real sync is disabled by default and runs in planning-only mode until enabled in settings; no manual merge editor, rollback/reflog UI, garbage collection, or large-file chunking yet; status bar is desktop-only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Syncing a vault to a WebDAV server without overwriting remote files or losing concurrent edits.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "d82712674afbc08bba0a211f45f172ac839ddc5b",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "WebDAV server",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Experimental WebDAV sync plugin that stores notes and attachments as content-addressed commits with conflict detection and a resolution workspace.",
+ "tags": [
+  "webdav",
+  "conflict-resolution",
+  "version-history",
+  "diff",
+  "secret-storage"
+ ],
+ "textHash": "850a96c378be56a01fe400ef5607c9337d4f8306"
+}

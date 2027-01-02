@@ -1,0 +1,87 @@
+{
+ "also": [
+  "integrations",
+  "audio"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Scroll notes as a teleprompter in a floating see-through window or an Elgato Prompter",
+  "Track your voice while reading aloud, scrolling and highlighting to keep your place",
+  "Control playback from a phone remote, Stream Deck, pedals, or a local WebSocket API",
+  "Rehearse against section target times with takes, countdown timer, and fit-to-target speed",
+  "Read scripts aloud with local TTS engines or opt-in ElevenLabs"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only. The Stream Deck plugin itself is built but not released; the plugin side already serves its commands over the local WebSocket server. Full threat model in ATTACKSURFACE.md; the phone-remote link is unencrypted, use on a trusted network only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "video",
+ "problem": "Obsidian gives you no way to read a note aloud as a teleprompter script — keeping your place by voice, floating it over a video call, or timing rehearsals.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "a787db1cb4fa0956a786f020260d69b6b83bf690",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The voice-tracking matcher (speech-to-script alignment) is ported from jlecomte/voice-activated-teleprompter (MIT)",
+   "plugin": "jlecomte/voice-activated-teleprompter",
+   "type": "fork"
+  },
+  {
+   "evidence": "Stream Deck integration — the plugin side is in this release",
+   "plugin": "Stream Deck",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OBS integration — start/stop recording synced with teleprompter playback",
+   "plugin": "OBS",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ElevenLabs (cloud, opt-in, bring-your-own-key)",
+   "plugin": "ElevenLabs",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "ElevenLabs",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OBS",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Stream Deck",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Teleprompter inside Obsidian that scrolls notes with voice-tracked highlighting, a floating see-through window, phone remote, Stream Deck, and rehearsal timer.",
+ "tags": [
+  "speech-to-text",
+  "text-to-speech",
+  "elevenlabs",
+  "citations",
+  "bibtex",
+  "timer",
+  "pronunciation"
+ ],
+ "textHash": "a2f1899a2e7dd9760819606553eb86680cacb3b9"
+}

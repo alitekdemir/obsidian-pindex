@@ -1,0 +1,56 @@
+{
+ "also": [
+  "tags"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Validate note frontmatter, tags, and file metadata against JSON Schema Draft 7 rules",
+  "Group validation issues by note in a sidebar view with rule name, JSON path, and error message",
+  "Select rules by tag, frontmatter property, folder, or filename using selector schemas",
+  "Re-validate automatically on metadata changes and schema file edits",
+  "Lint vaults from the command line without running Obsidian"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13.0 or later; validation runs locally with no network access, and note body content is not validated yet.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "properties",
+ "problem": "Obsidian has no built-in way to enforce consistent frontmatter properties or tags across notes, so missing or inconsistent metadata goes unnoticed.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "a41723582ba9f01fd36d1dbc43a1ac3eb5ece1e8",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Bun",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Validator that checks note frontmatter, tags, and file metadata against JSON Schema Draft 7 rules stored in a vault config file.",
+ "tags": [
+  "yaml",
+  "cli",
+  "offline"
+ ],
+ "textHash": "140336f53d86ecfb6b2127eb1f8baf861c6a6e4b"
+}

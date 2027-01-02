@@ -1,0 +1,60 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Replace plugin files by drag-and-drop or ZIP archive",
+  "Compare installed version with GitHub releases, tags or manifest",
+  "Step major, minor and patch versions in manifest.json",
+  "Create, restore and prune per-plugin backups",
+  "Export release bundles as folder or ZIP"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a code editor or general developer dashboard; it manages installed plugin folders, versions and backups.",
+ "extras": "Desktop-only (isDesktopOnly, minimum app version 1.4.0); backups are stored locally and are not a cloud backup; ZIP export needs a system zip utility; interface available in English and Persian (RTL).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted plugin developers to handle the repetitive parts of their workflow from one place.",
+ "primary": "developers",
+ "problem": "Maintaining a plugin under development means manually copying files into its folder, editing manifest versions, and restarting Obsidian, with no built-in backup or version comparison.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "13460437083e0f63c5df37ebe1f9611fe290d698",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "check the latest GitHub Release, tag, or repository manifest and compare it with the installed version",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GitHub",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Desktop workspace for plugin developers: drag-and-drop or ZIP file replacement, GitHub version checks, version stepping, backups and quick reload.",
+ "tags": [
+  "github",
+  "plugin-management",
+  "zip",
+  "persian"
+ ],
+ "textHash": "3624bdc1f7bd6a8b411c2fa33c86f5783c93f2f7"
+}

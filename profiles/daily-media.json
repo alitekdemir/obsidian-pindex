@@ -1,0 +1,75 @@
+{
+ "also": [
+  "attachments",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Compress local images to WebP",
+  "Upload media to Tencent Cloud COS",
+  "Transcode videos in the cloud and generate poster frames",
+  "Replace local embeds with remote media links",
+  "Move unused local attachments to Trash"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a daily-notes media tool; it uploads note media to Tencent Cloud COS and rewrites the embeds.",
+ "extras": "Credentials are kept in Obsidian's SecretStorage (requires Obsidian 1.11.4+) and must be entered per device; cloud setup steps live in docs/tencent-cloud-setup.md; inserted URLs are public-read, so anyone with the link can open the file.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Local media attachments bloat the vault and are awkward to keep available across devices such as Android phones and desktops.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "aca16aceeaf8cb9895ad60e534098fb50fe3bda4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "upload images, videos, and audio in your notes to Tencent Cloud COS",
+   "plugin": "Tencent Cloud COS",
+   "type": "integrates"
+  },
+  {
+   "evidence": "兼容旧版 Tencent COS for Imgur 历史链接",
+   "plugin": "Tencent COS for Imgur",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Tencent Cloud COS bucket",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Tencent Cloud SecretId and SecretKey",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Tencent Cloud CI video transcoding",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Uploads note images, videos and audio to Tencent Cloud COS, replacing local embeds with remote links and trashing unused attachments.",
+ "tags": [
+  "image-compression",
+  "webp",
+  "thumbnails",
+  "duplicate-detection",
+  "android"
+ ],
+ "textHash": "3a004c0227e357684d9114aff7da8beaec6ae90f"
+}

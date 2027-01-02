@@ -1,0 +1,94 @@
+{
+ "also": [
+  "search",
+  "code"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Arrange widgets on a 10x5 grid with drag resize and move, never overlapping",
+  "Create buttons that open or create notes, bases, canvases, graphs, daily notes and websites",
+  "Run .py and .js files with python or node, showing output as a notice",
+  "Search vault file names with category filter, scope folder and a directory panel",
+  "Show notes in Window widgets with read/edit toggle and automatic saving"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only because scripts need Node; the plugin creates files and runs local programs, so only run files you trust.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "I made it because I wanted my vault to open on something I can click.",
+ "primary": "interface",
+ "problem": "Obsidian opens on nothing clickable, so launching notes, files or scripts means hunting through folders and commands instead of tapping a home screen.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "62070c244b7d52da0c227fa0ab435721b1ea2c22",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Website: opens a URL in an Obsidian Web viewer tab when that core plugin is enabled",
+   "plugin": "Web viewer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Clicking a .py or .js file runs it with python or node and shows the output as a notice.",
+   "plugin": "python",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Clicking a .py or .js file runs it with python or node and shows the output as a notice.",
+   "plugin": "node",
+   "type": "integrates"
+  },
+  {
+   "evidence": "takes the accent color of the theme you are using (Blue Topaz, AnuPpuccin and so on)",
+   "plugin": "Blue Topaz",
+   "type": "integrates"
+  },
+  {
+   "evidence": "takes the accent color of the theme you are using (Blue Topaz, AnuPpuccin and so on)",
+   "plugin": "AnuPpuccin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "python",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "node",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Web viewer",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "A phone-style home screen for your vault: a 10x5 grid of configurable widgets for notes, files, code, search and more.",
+ "tags": [
+  "dashboard",
+  "launcher",
+  "widgets",
+  "start-page",
+  "python",
+  "javascript"
+ ],
+ "textHash": "1385c35b7a7c595c108c7f127416e88b8e464d10"
+}

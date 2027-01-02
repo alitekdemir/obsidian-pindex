@@ -1,0 +1,66 @@
+{
+ "also": [
+  "import",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create and edit Markdown workout session notes",
+  "Review training totals in week, month and year calendars",
+  "Import openGym JSON backups from OneDrive or USB via ADB",
+  "Merge imported workouts by ID and hold conflicting edits for review",
+  "Embed photos and videos in workout journals"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Obsidian 1.5.0+), installed manually from release files; English and Simplified Chinese interface; optional Liquid Glass appearance settings; no telemetry; notes alone cannot rebuild the index, so data.json and seed.json must be backed up too.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To let users log sets on the phone in the gym, then import completed workouts at the desk and add context, photos and reflections in Obsidian.",
+ "primary": "calendar",
+ "problem": "Workouts logged on a phone in the gym have no place in the vault to add context, photos and reflections, and no calendar view for reviewing training over time.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "0df6546a9a0ce89b1751bf2aa4c579ae9d906714",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "We strongly recommend pairing Aftergym with openGym.",
+   "plugin": "openGym",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "openGym",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Android platform tools (adb)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Workout journal that keeps one Markdown note per session, reviews training in week, month and year calendars, and imports openGym backups.",
+ "tags": [
+  "fitness",
+  "journaling",
+  "one-way-sync",
+  "onedrive",
+  "android",
+  "local-first"
+ ],
+ "textHash": "a88dbc63b87905b82e00cd4223b47f8db4c28440"
+}

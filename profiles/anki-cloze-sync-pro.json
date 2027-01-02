@@ -1,0 +1,73 @@
+{
+ "also": [
+  "flashcards"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Markdown flashcards inside Anki_START/Anki_END blocks to Anki via AnkiConnect",
+  "Support five card types: Q/A, code practice, single/multiple choice, image occlusion, cloze",
+  "Pull Anki-side edits back into Markdown with three-way conflict detection and a side-by-side resolver",
+  "Import local images, audio, and video into Anki media",
+  "Convert LaTeX formulas to Anki MathJax"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a vault or file sync tool; it syncs only flashcards inside Anki_START/Anki_END blocks to Anki.",
+ "extras": "Desktop-only; Anki must stay running during sync. AnkiConnect has no authentication by default and the README warns not to expose its port publicly. Independently maintained fork (MIT) developed with AI assistance; community-store listing still pending ('after it is listed').",
+ "intent": "alternative",
+ "intentEvidence": "This project is forked from joeyyu123/obsidian-anki-cloze-sync and has been further developed, refactored, and extended",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian notes cannot become Anki flashcards without re-entering them in Anki, risking duplicate cards, lost review history, and accidental syncs of ordinary notes.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "f2482e729467c97673fa22ddb8a645f074e23df3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This project is forked from joeyyu123/obsidian-anki-cloze-sync and has been further developed, refactored, and extended",
+   "plugin": "joeyyu123/obsidian-anki-cloze-sync",
+   "type": "fork"
+  },
+  {
+   "evidence": "Anki Desktop with the AnkiConnect add-on installed.",
+   "plugin": "AnkiConnect",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian Desktop 1.5.7 or newer (desktop-only)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Anki Desktop",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "AnkiConnect",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Flashcard sync that pushes Markdown cards inside Anki_START/Anki_END blocks to Anki via AnkiConnect, updating notes by Anki-ID with bidirectional sync and conflict resolution.",
+ "tags": [
+  "anki",
+  "cloze",
+  "spaced-repetition",
+  "image-occlusion"
+ ],
+ "textHash": "2e1e40e4fe856d94734a48bcd53f0db594d42338"
+}

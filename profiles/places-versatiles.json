@@ -1,0 +1,67 @@
+{
+ "also": [
+  "navigation",
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Load vector map tiles, glyphs, sprites, and styles from the configured VersaTiles server",
+  "Search points of interest by term, returning place suggestions and coordinates",
+  "Reverse-geocode coordinates to the nearest named feature",
+  "Request elevation tiles along a track for elevation profiles",
+  "Provide satellite imagery and terrain layers"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a stand-alone map app; it only supplies map and search data to the Places plugin, which must be installed alongside it.",
+ "extras": "Interactive examples, configuration options, and usage details live in the sandbox linked from the README, not in the README itself.",
+ "intent": "improve",
+ "intentEvidence": "Map and search provider for Places using VersaTiles, with vector maps, satellite imagery, terrain, and elevation profiles.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Places cannot display maps or search places without a provider, and VersaTiles vector maps, satellite imagery, terrain, and elevation profiles are missing.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "dd890131e99a8f0880d16f02f980c633dc556a90",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is not a stand-alone plugin, to use, install along side Places.",
+   "plugin": "Places",
+   "type": "extends"
+  },
+  {
+   "evidence": "Map and search provider for Places using VersaTiles",
+   "plugin": "VersaTiles",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Places",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "VersaTiles server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 2,
+  "focus": 5
+ },
+ "summary": "Map and search provider for Places using VersaTiles, with vector maps, satellite imagery, terrain, and elevation profiles.",
+ "tags": [
+  "maps"
+ ],
+ "tagsBy": "particle-ai/particle-1:free",
+ "textHash": "c811f78f3154999b1fd393452102c64597ee337b"
+}

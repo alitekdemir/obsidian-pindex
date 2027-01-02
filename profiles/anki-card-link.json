@@ -1,0 +1,85 @@
+{
+ "also": [
+  "flashcards"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open Anki searches from Obsidian via note IDs, card IDs, text, or custom queries",
+  "Sync Markdown Basic, Cloze, and single/multiple-choice cards to Anki decks",
+  "Navigate from Anki cards back to the source note and card line",
+  "Mask answers and explanations in reading-mode and editor review",
+  "Import question banks from PDF, DOCX, XLSX, CSV with OCR and optional cloud AI"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Cloud AI is off by default and calls may incur charges; Feishu app credentials sit in plugin data.json ('Do not share data.json'); review masks are 'a visual review aid, not encryption'; full setup guides live outside this README, and mobile combinations are not all physically tested despite isDesktopOnly: false.",
+ "intent": "alternative",
+ "intentEvidence": "Version 1.2.0 no longer requires Advanced URI for newly synchronized cards",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Anki flashcards and Obsidian notes live in separate apps, so keeping cards in sync, opening Anki searches from notes, and jumping back to the source line means manual copying and fragile URIs.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "9d881409290077e9c214ed31533d7333c0fadf1e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Desktop synchronization and Anki search opening require Anki Desktop and AnkiConnect, add-on code 2055492159",
+   "plugin": "AnkiConnect",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Advanced URI is not required for newly synchronized cards in version 1.2.0 and later.",
+   "plugin": "Advanced URI",
+   "type": "replaces"
+  },
+  {
+   "evidence": "The command Sync current note to Feishu publishes the active editor content to a Feishu Docx document",
+   "plugin": "Feishu",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Anki Desktop",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "AnkiConnect",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI provider secret",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Feishu app credentials",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Obsidian-to-Anki search links, Markdown-to-Anki card sync, Anki-to-Obsidian source navigation, answer masks, and question-bank import with optional cloud AI.",
+ "tags": [
+  "anki",
+  "spaced-repetition",
+  "cloze",
+  "quizzes",
+  "excel",
+  "feishu"
+ ],
+ "textHash": "981fe83442581b7d2de65dbfd4bb21f989a6e59b"
+}

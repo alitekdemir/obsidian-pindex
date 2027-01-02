@@ -1,0 +1,53 @@
+{
+ "also": [
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Lay out reading view in screen-height columns",
+  "Lock scrolling to whole pages",
+  "Show page numbers and jump to a page by number",
+  "Remember the last page read in each file",
+  "Configure column count or width, gap and vertical margin"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not about table columns; it lays out the whole note in screen-height columns in reading view.",
+ "extras": "Relies on the non-public renderer fields renderExtra and renderExtraMinPx, which are checked and restored when the layout is switched off; shows a notice and does nothing where column-height and column-wrap are unsupported (old installers, iOS); rendering the whole note at once can be slow for very long notes.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Reading view renders only the sections near the visible area, so a column layout would reflow and jump while scrolling, and long notes have no book-like paging.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "6e86710cfc0a4089e3e660cf54481713293ee1d9",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Chromium 145 or later (recent Obsidian installer)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Reading-view layout that arranges a note into screen-height columns and pages, scrolling one screen at a time.",
+ "tags": [
+  "multi-column",
+  "reading-view",
+  "scrolling",
+  "pagination",
+  "keyboard-navigation"
+ ],
+ "textHash": "460c3482227c46972f99f94709b6a5e41267dbdf"
+}

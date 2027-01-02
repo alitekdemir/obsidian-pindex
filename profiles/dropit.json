@@ -1,0 +1,88 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Receive links, text, images, videos and files from phone, browser and terminal as vault notes",
+  "Send notes, PDFs and images from the vault to other devices via right-click or commands",
+  "Catch up missed items on reopen and retry failed syncs, downloads and deliveries",
+  "Write received items as new notes, appended to one note, or into today's daily note",
+  "Hand received items to a command-line AI agent or run an Obsidian command after arrival"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: free plan limits 7 items/day, 10 MB files, 2 devices, items kept 7 days; optional one-time paid plan raises limits. Received content is treated as untrusted input throughout; keep .obsidian/plugins/dropit/data.json out of vault sync so synced copies do not double-receive.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Getting links, photos, text and files from your phone, browser or terminal into your vault as notes is slow and manual, and sending vault files back out to your phone is awkward.",
+ "profiledAt": "2026-12-19",
+ "provider": "PrimeIntellect",
+ "readmeHash": "5edd1c3bf8d39a4508b742e5d098528be39805c8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "your folder, date format and template from the Daily notes plugin",
+   "plugin": "Daily notes plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Templater templates are handed to Templater",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "QuickAdd",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "dropit account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "command-line AI agent (Claude Code, Codex CLI, Grok CLI, Gemini CLI, Pi)",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "dropit paid plan",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sync service that sends links, text, images, videos and files from phone, browser or terminal into vault notes, and vault files out to devices.",
+ "tags": [
+  "quick-capture",
+  "inbox",
+  "device-pairing",
+  "two-way-sync",
+  "ai-agents",
+  "claude"
+ ],
+ "textHash": "6afc4bba825c8e5199dd1fcf0662d9612e811779"
+}

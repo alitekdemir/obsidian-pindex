@@ -1,0 +1,75 @@
+{
+ "also": [
+  "editing",
+  "code"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Edit JSON values and structure in a tree view",
+  "Preserve comments and formatting in .jsonc files",
+  "Render JSON code blocks as collapsible trees",
+  "Validate files against a JSON Schema",
+  "Repair invalid JSON with an LLM"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Optional LLM repair sends the broken block to a configured endpoint; schema validation is opt-in; conflicts with other plugins that claim the .json extension.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built for personal use, released because it might be useful to others.",
+ "primary": "json",
+ "problem": "Obsidian has no structured way to view or edit JSON files and shows JSON code blocks as plain text.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "04db5e92832ebb9ff5a739571d5790315d89f8d4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With the LLM Endpoint Manager plugin installed, the endpoint, its API key and the model come from there",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible LLM endpoint (LM Studio, Ollama, hosted provider)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "LLM endpoint API key",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Tree and source editor for .json and .jsonc files that preserves comments and renders JSON code blocks as collapsible trees.",
+ "tags": [
+  "code-blocks",
+  "llm",
+  "touch",
+  "keyboard-navigation",
+  "undo",
+  "comments"
+ ],
+ "textHash": "64f66d3a084ae9afe069e2978c183e3aa2f47c51"
+}

@@ -1,0 +1,70 @@
+{
+ "also": [
+  "interface",
+  "hotkeys"
+ ],
+ "audience": [
+  "pen-tablet users",
+  "digital artists"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Open a radial menu at the pointer",
+  "Run commands, open submenus or send keys from items",
+  "Assign a separate menu to each hotkey",
+  "Open the menu by press and hold in Excalidraw drawings",
+  "Import and export menus as JSON"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Command palette",
+   "Hotkeys"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not pen-only: the menu also opens with a mouse, touch, keyboard or a ribbon button on phones and tablets.",
+ "extras": "Relies on app.commands and parts of Excalidraw that are not public plugin APIs; items turn gray if a command is unavailable. Tested on Linux and in mobile emulation, not yet on real iOS or Android devices. Japanese spec in docs/SPEC.md. No network use or note access.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted one tablet button to reach many commands, opened right under the pen tip, with the menu kept independent of any personal setup.",
+ "primary": "commands",
+ "problem": "A pen tablet or tablet button can send only a few hotkeys, so reaching many commands while working with a pen is slow.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "e4ec7a70801b85008e9f710c12a3a981a4aa493a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Opens by press and hold in an Excalidraw drawing, and from a small button at its edge.",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Press and hold used to be part of Excalidraw Handwriting Kit.",
+   "plugin": "Excalidraw Handwriting Kit",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Excalidraw",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Radial menu that opens at the pen or mouse pointer and runs commands, submenus or key presses from tappable items.",
+ "tags": [
+  "stylus",
+  "touch",
+  "excalidraw",
+  "context-menu"
+ ],
+ "textHash": "c0a417adae326a7646ebfedc8b1297089612b095"
+}

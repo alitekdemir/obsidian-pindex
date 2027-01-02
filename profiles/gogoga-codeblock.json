@@ -1,0 +1,69 @@
+{
+ "also": [
+  "editing",
+  "syntax"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Adds a title bar with language picker, editable title, copy and collapse buttons",
+  "Shows line numbers and highlighted lines per block",
+  "Folds long code blocks and collapses them to the title bar",
+  "Indents, outdents and aligns code while typing",
+  "Formats code blocks through the optional gogoga Code Formatter"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Formatting needs the separate gogoga Code Formatter plugin. A bundled SKILL.md lets AI tools write the block parameters. The plugin warns when another code block plugin overlaps its display or key handling and offers to turn off the overlapping part.",
+ "intent": "improve",
+ "intentEvidence": "turn off to get Obsidian's original code blocks",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "code",
+ "problem": "Fenced code blocks in Obsidian have no title, line numbers, folding or language-aware indentation, which makes long code hard to read and edit.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "a3580dff81263cccab09f13df124fdf38d32650b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "gogoga Code Formatter is an optional plugin with its own installation instructions.",
+   "plugin": "gogoga Code Formatter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "In Claude Code, or another tool that supports Agent Skills, copy the skills/gogoga-codeblock folder",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "gogoga Code Formatter",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Adds a title bar, line numbers, highlighted lines, folding and indentation helpers to Markdown code blocks while keeping them plain.",
+ "tags": [
+  "code-blocks",
+  "syntax-highlighting",
+  "folding",
+  "indentation",
+  "agent-skills"
+ ],
+ "textHash": "9b26a9f5d522fb068a189c3c68fc315d434868c3"
+}

@@ -1,0 +1,128 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with Hermes Agent or the CodeBuddy CLI as an AI agent in your vault",
+  "Approve file writes, edits, shell commands and MCP calls in chat bubbles",
+  "Reference notes, files, subagents and MCP servers with @ in messages",
+  "Show line-level diffs of agent edits with one-click undo",
+  "Rewrite selected note text inline with AI"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Despite the name, it no longer connects to the WorkBuddy desktop app; it runs the official CodeBuddy CLI or Hermes Agent instead.",
+ "extras": "Desktop only (Windows/macOS); Linux unsupported. The WorkBuddy desktop app backend is dropped because chatting with the same account signs WorkBuddy out; versions 2.9.0 and earlier lack this protection. Exported settings contain the Hermes API key in plain text.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to chat with an AI agent inside the vault while it reads and edits your notes with your approval.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "6966bcfa86995b72d9cc00f56f5e840de4ce6399",
+ "readmeSource": "README.en.md",
+ "relations": [
+  {
+   "evidence": "CodeBuddy: the CLI behind this plugin's CodeBuddy backend.",
+   "plugin": "CodeBuddy",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Hermes Agent: the agent behind this plugin's Hermes backend.",
+   "plugin": "Hermes Agent",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Workbuddian's UI follows its design patterns (no code copied).",
+   "plugin": "Claudian",
+   "type": "inspired"
+  },
+  {
+   "evidence": "early versions referenced or used parts of its implementation; the current version has been rewritten independently.",
+   "plugin": "BuddyBridge",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Claude Code | claude-agent-acp | npm i -g @agentclientprotocol/claude-agent-acp, plus Claude Code | Tested",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Kimi Code | kimi acp | npm i -g @moonshot-ai/kimi-code | Tested",
+   "plugin": "Kimi Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Qwen Code | qwen --acp | npm i -g @qwen-code/qwen-code | Tested",
+   "plugin": "Qwen Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Codex | codex-acp | npm i -g @agentclientprotocol/codex-acp | Untested",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenCode | opencode acp | npm i -g opencode-ai | Untested",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "DeepSeek Harness | dsh --profile acp | npm i -g @deepseek-ai/dsh | Untested",
+   "plugin": "DeepSeek Harness",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "CodeBuddy CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Hermes Agent",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "CodeBuddy account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "model provider API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Chat panel that runs Hermes Agent or the CodeBuddy CLI as an AI agent in your vault, with tool approvals, @-note references and inline edits with diffs.",
+ "tags": [
+  "ai-chat",
+  "ai-agents",
+  "tool-calling",
+  "mcp",
+  "claude-code",
+  "kimi",
+  "qwen"
+ ],
+ "textHash": "45686775dfe7de66c9d1af23827b88aafff0bc03"
+}

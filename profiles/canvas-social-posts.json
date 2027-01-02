@@ -1,0 +1,86 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create a preview card from a pasted post or video URL",
+  "Preview posts from LinkedIn, X, Threads, YouTube, Substack, Instagram and TikTok",
+  "Resize cards to reveal more of a long post",
+  "Insert a card from the command palette",
+  "Keep the original link readable when the plugin is disabled"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a tool for publishing notes to social media; it only embeds previews of public posts inside Canvas.",
+ "extras": "Desktop only, requires Obsidian 1.15.1 or later, and inline insertion relies on Obsidian's internal Canvas API. Cards are standard Canvas text nodes. No telemetry, accounts or API keys; preview data is kept in memory for up to five minutes. Users of the earlier canvas-x-posts test build must disable it first.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "canvas",
+ "problem": "A pasted social post link in Canvas is only a bare link, with no preview of the post text, image or video.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "26d346b756f5ecce380283abd452170a6550eb26",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Public posts, feed updates, and direct embed URLs",
+   "plugin": "LinkedIn",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Public post links",
+   "plugin": "X / Twitter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Public post links and /t/ links, including threads.net",
+   "plugin": "Threads",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Watch links, Shorts, livestream links, youtu.be, and embed URLs",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Public newsletter articles and Notes, including articles on a publication's custom domain",
+   "plugin": "Substack",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Public photo posts, carousels, and Reels",
+   "plugin": "Instagram",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Public videos and share links that TikTok resolves",
+   "plugin": "TikTok",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Pastes public social post or video URLs into Obsidian Canvas to create movable cards with live platform previews and a link to the original.",
+ "tags": [
+  "twitter",
+  "youtube",
+  "instagram",
+  "tiktok",
+  "threads",
+  "embeds"
+ ],
+ "textHash": "17e0d770165f39c078664447b97d76ad15b5fd14"
+}

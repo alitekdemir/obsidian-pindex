@@ -1,0 +1,82 @@
+{
+ "also": [
+  "writing",
+  "export"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Build vault-local libraries from folders of PDFs and Word files",
+  "Insert citations in any CSL style using Pandoc syntax",
+  "Maintain numbered footnotes and a bibliography box in each note",
+  "Paste copied passages as quotations with citations and page numbers",
+  "Copy notes to Word with formatted citations and real footnotes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Footnotes view",
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Windows, macOS, Linux); works offline with no account or telemetry; the library is a CSL-JSON file in the vault. Interface and citations in English, Italian, Spanish, French and German.",
+ "intent": "alternative",
+ "intentEvidence": "No Zotero or other reference manager needed.",
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "research",
+ "problem": "Obsidian has no built-in way to manage sources, insert styled citations, or keep footnotes and bibliographies consistent across notes.",
+ "profiledAt": "2026-12-22",
+ "provider": "Decart",
+ "readmeHash": "81bcbcaa23cb678469fff5525b15791172fe4737",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "No Zotero or other reference manager needed.",
+   "plugin": "Zotero",
+   "type": "alternative"
+  },
+  {
+   "evidence": "To read web pages inside Obsidian, turn on the core plugin Web viewer",
+   "plugin": "Web viewer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Copy a note and paste it into Word: citations come formatted, footnotes become real Word footnotes",
+   "plugin": "Word",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Web viewer (core plugin)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Microsoft Word",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Citation manager that builds a vault-local library from PDFs, Word files and web pages and cites them in any CSL style with footnotes and bibliographies.",
+ "tags": [
+  "citations",
+  "pandoc",
+  "docx",
+  "doi",
+  "isbn",
+  "academic-writing",
+  "zotero"
+ ],
+ "textHash": "794e1d4fdf0838de8a02a94d88d376de50145256"
+}

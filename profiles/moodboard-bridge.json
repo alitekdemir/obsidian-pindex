@@ -1,0 +1,86 @@
+{
+ "also": [
+  "canvas",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Send browser images and videos to a chosen Canvas",
+  "Arrange incoming cards in non-overlapping columns",
+  "Export a moodboard as a self-contained web page",
+  "Share a moodboard as a link through Share Note",
+  "Download streamed videos with yt-dlp"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a moodboard editor of its own; it moves browser media into Obsidian Canvas boards and exports or shares them.",
+ "extras": "Runs a local server on 127.0.0.1:27183 while enabled; browser extensions are French only; a separate Windows installer script bundles unmodified copies of Share Note and Relay; no telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Media found on websites has to be downloaded and placed into an Obsidian Canvas by hand, which is slow for building moodboards.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "860e0fba559e0a10d831b28d37bedf14600cb3d5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Share a moodboard as a link, with the Share Note plugin.",
+   "plugin": "Share Note",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Works in folders shared with Relay, so several people can fill the same moodboard.",
+   "plugin": "Relay",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Firefox or Chrome browser extension",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "yt-dlp",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "ffmpeg",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Share Note",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Relay",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Browser-extension bridge that sends images and videos from Firefox or Chrome into an Obsidian Canvas moodboard, with web page export and link sharing.",
+ "tags": [
+  "browser-extension",
+  "share-links",
+  "yt-dlp",
+  "ffmpeg"
+ ],
+ "textHash": "511205129874286ca2cb66364ff8bb857f0709e8"
+}

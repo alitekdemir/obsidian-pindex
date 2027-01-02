@@ -1,0 +1,60 @@
+{
+ "also": [
+  "sidebar",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Collect recurring checklists in a sidebar",
+  "Tick steps off in the sidebar or the note",
+  "Reset finished checklists automatically",
+  "Time each step of a timed checklist",
+  "Write run notes with Dataview-queryable frontmatter"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Pomodoro or billable-hours timer; it times each step of a recurring checklist to show which steps take longest.",
+ "extras": "Desktop only. No session persistence: an in-progress timer is lost if Obsidian closes or crashes mid-run, though already-timed steps are saved. Nested checklist items are not rolled up into their parent's time.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Recurring checklists scattered across notes are tedious to find and reset, and there is no record of which steps take the most time.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "380fb59960978e93bd7e7e31cf3057fc4debd84f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Each run note has frontmatter properties that Dataview can query directly, with no DataviewJS needed",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "All these commands can be bound to a hotkey in Obsidian's Hotkeys settings, or to a button with the Commander plugin.",
+   "plugin": "Commander",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sidebar that gathers recurring checklists, ticks steps off in the note, resets finished lists, and times each step of timed lists.",
+ "tags": [
+  "checkboxes",
+  "time-tracking",
+  "dataview",
+  "recurring-tasks"
+ ],
+ "textHash": "61ec7600bfc2b4fff2586be5bb9e175ba7279067"
+}

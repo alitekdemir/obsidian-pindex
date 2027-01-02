@@ -1,0 +1,81 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Push task reminders and digests to DingTalk on daily, weekly, or cron schedules",
+  "Dispatch per-owner messages to individual recipients",
+  "Send through group bot webhooks, enterprise app robots, or a personal DingTalk CLI account",
+  "Assign owners via inline tags, trailing names, file tag rules, and folder rules",
+  "Customize message templates with {{placeholders}} overridable per plan"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Credentials (webhooks, signing secrets, client secrets) are stored in plain text in <vault>/.obsidian/plugins/task-push-dingtalk/data.json; the README warns never to commit or share that file. No telemetry; only rendered reminder text is sent to DingTalk, never note contents.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian tasks stay trapped inside the vault; there is no scheduled way to deliver task reminders, digests, or per-owner summaries to DingTalk.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "20710dc14d8cceb14bc77cd1d5fae9b14f9c9f2c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Reads Obsidian Tasks syntax without modifying your notes.",
+   "plugin": "Obsidian Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Requires the DingTalk CLI on the same machine",
+   "plugin": "DingTalk CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "DingTalk group bot webhook and signing secret",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "DingTalk enterprise app Client ID and secret",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "DingTalk CLI",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "DingTalk account with CLI data access allowed by the organisation",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Scheduled push of Obsidian tasks to DingTalk as a group bot, enterprise app robot, or personal account via the DingTalk CLI.",
+ "tags": [
+  "tasks-plugin",
+  "reminders",
+  "scheduling",
+  "due-dates",
+  "webhook"
+ ],
+ "textHash": "0616e3471ccc41b0aeda60b41eb2955c37fb5509"
+}

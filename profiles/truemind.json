@@ -1,0 +1,79 @@
+{
+ "also": [
+  "search",
+  "graph"
+ ],
+ "audience": [
+  "traders"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Draw notes as brain, treemap, radial and tree views",
+  "Colour nodes by folder, tag, age, links or kind",
+  "Search as you type and open a quick bar",
+  "List new, unlinked and long-unopened notes",
+  "Open a note beside the map with its backlinks"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an AI chat tool: the map and search run without a model, and model-written answers are opt-in.",
+ "extras": "Desktop only (uses Node). Not yet in Community plugins, so install is manual. Network use is opt-in: model answers, OpenTimestamps seals, a local assistant server on 127.0.0.1:3847, browser capture on 127.0.0.1:3848 and connected search. A Chrome extension and a macOS helper in the repository are not part of a store install.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "So that what you learned from recorded trading days stays in sight and you can read a lesson again before repeating the mistake.",
+ "primary": "visualization",
+ "problem": "Notes, lessons and rules get buried in folders, so it is hard to see how they connect or which ones you have not looked at in a while.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "0c130095f5a673e112219695fce835b881d929f7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The memory map of the trueVISION ecosystem: your lessons, trade journals, rules and notes",
+   "plugin": "trueVISION",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code (~/.claude), Codex (~/.codex), Antigravity and Gemini CLI (~/.gemini), LM Studio chats",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama or LM Studio on your computer, or Anthropic, OpenAI, Google, DeepSeek or Mistral",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "API key for a chosen model provider (Anthropic, OpenAI, Google, DeepSeek, Mistral)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio for local model answers",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 2
+ },
+ "summary": "Desktop-only plugin that draws vault notes as a searchable brain, treemap, radial or tree map, with colour coding, quick search and unopened-note hints.",
+ "tags": [
+  "knowledge-graph",
+  "local-graph",
+  "claude-code",
+  "lm-studio"
+ ],
+ "textHash": "a37d11602a18a1115bd45ed733a558fcda0eaa3b"
+}

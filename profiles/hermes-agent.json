@@ -1,0 +1,75 @@
+{
+ "also": [
+  "integrations",
+  "graph"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Stream chat replies from a local Hermes Agent gateway in a sidebar",
+  "Send the current note or selection as chat context",
+  "Let the agent read, write and search vault files through tool approvals",
+  "Save and restore chat history across reloads",
+  "Build a semantic relationship graph of vault notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Distributed via BRAT from GitHub releases. The README warns that the gateway's API server exposes the agent's full toolset to anyone holding the key, and that mobile use needs CORS and HTTPS. The smart graph is described as an alternative to Obsidian's native Graph View, and the plugin is stated to be separate from Claudian and not a replacement for it.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to talk to a local AI agent that can read and edit vault files, so working with an agent means leaving the app.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "8a3b7cdcf72bfcfe5951b76c60635f9ec89a0132",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin talks to the local Hermes gateway (started by Hermes Desktop) over its HTTP API",
+   "plugin": "Hermes Desktop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a Claudian-style meta bar shows, left to right",
+   "plugin": "Claudian",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Hermes Agent gateway (Hermes Desktop or CLI)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "API_SERVER_KEY",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sidebar chat client for a locally running Hermes Agent gateway that streams replies, sends note context, and builds a semantic vault graph.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "local-llm",
+  "ai-agents",
+  "knowledge-graph",
+  "openai-compatible"
+ ],
+ "textHash": "502b9bb8c80a6a210b827b660133081f3b79563c"
+}

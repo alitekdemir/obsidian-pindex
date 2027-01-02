@@ -1,0 +1,78 @@
+{
+ "also": [
+  "tasks",
+  "calendar"
+ ],
+ "audience": [
+  "students",
+  "researchers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Canvas assignments, grades and announcements",
+  "Create per-course notes with task lines",
+  "Generate a This week note with upcoming due dates",
+  "Export an .ics calendar feed of deadlines",
+  "Preserve user text outside managed blocks"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an Obsidian Canvas whiteboard plugin; it syncs with the Canvas LMS learning management system.",
+ "extras": "Free and open source (MIT); no telemetry; writes only to managed HTML-comment blocks, preserving user text outside them.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to import Canvas LMS assignments, grades, announcements and due dates into vault notes.",
+ "profiledAt": "2026-12-02",
+ "provider": "Nvidia",
+ "readmeHash": "e1a61a0a765a39a26a1f229f75fad22cb5525bba",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the format the Tasks plugin reads",
+   "plugin": "Tasks plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Canvas Companion and Lecture Companion use the same Courses/<Course>.md note names",
+   "plugin": "Lecture Companion",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Canvas LMS",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Canvas personal access token",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Canvas account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Canvas sync tool that writes Canvas LMS assignments, grades, announcements and due dates into per-course notes, a weekly note and an .ics feed.",
+ "tags": [
+  "due-dates",
+  "local-first",
+  "read-only",
+  "api-key",
+  "tasks-plugin"
+ ],
+ "textHash": "689510a312df244f1fe9a62f94927833fe1c9da4"
+}

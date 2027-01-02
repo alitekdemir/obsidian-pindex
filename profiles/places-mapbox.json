@@ -1,0 +1,72 @@
+{
+ "also": [
+  "navigation",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render Mapbox vector map styles and tiles",
+  "Search points of interest and addresses",
+  "Build directions between waypoints",
+  "Generate isochrone reachability polygons",
+  "Snap recorded tracks to roads and paths"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Not standalone; must be installed alongside Places. Usage charges may apply, and search results are for temporary use by default, with saving to notes depending on the user's Mapbox agreement. Configuration and examples are in the Places sandbox rather than the README.",
+ "intent": "improve",
+ "intentEvidence": "This is not a stand-alone plugin, to use, install along side Places.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Places has no map surface of its own, so users need a provider that supplies Mapbox tiles, search, routing and terrain data.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "9b15bd1e1d99d852d8dfe49aae43b381896cae09",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is not a stand-alone plugin, to use, install along side Places.",
+   "plugin": "Places",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Places",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Mapbox account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Mapbox public access token",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Mapbox",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Map provider for the Places plugin that renders Mapbox vector maps and adds POI search, directions, isochrones, elevation and track snapping.",
+ "tags": [
+  "maps",
+  "3d"
+ ],
+ "textHash": "a6aeb51387d518d29afb0fc1a26be1f47472b4c2"
+}

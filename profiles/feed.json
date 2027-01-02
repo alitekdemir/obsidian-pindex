@@ -1,0 +1,60 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Subscribe to RSS, Atom and JSON feeds",
+  "Organize subscriptions into folders",
+  "Track read, starred and saved article states",
+  "Save articles to a vault folder as Markdown",
+  "Import and export subscriptions with OPML"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Keeps data.json small by caching fetched article bodies per device in vault-scoped IndexedDB, staying under Obsidian Sync Standard's 5 MB file limit; cross-device sync requires enabling installed community plugins in Obsidian Sync settings.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built so subscriptions, folders, read/starred/saved states and pinned articles sync across desktop and mobile devices with Obsidian Sync.",
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to follow feeds or keep a reading list of articles, with read and starred states, alongside your notes.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "2683d6803638da839b3e23891d047747c9b8314e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "inspired by Shelf",
+   "plugin": "Shelf",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Obsidian Sync",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "RSS, Atom and JSON Feed reader that keeps subscriptions and read/starred/saved states in a synced data file and saves articles as Markdown notes.",
+ "tags": [
+  "rss",
+  "opml",
+  "obsidian-sync",
+  "read-later"
+ ],
+ "textHash": "f342251ab2b7aedbc67fd852053159666d43427d"
+}

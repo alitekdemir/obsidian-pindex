@@ -1,0 +1,59 @@
+{
+ "also": [
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Save open tabs as a named context",
+  "Switch between saved contexts",
+  "Update the current context in place",
+  "Restore tabs replaced by the last switch",
+  "Create, view and delete contexts in a management modal"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Workspaces"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an AI context or prompt manager; it saves and restores groups of open tabs.",
+ "extras": "Requires Obsidian 1.8.7 or later. Tab layout arrangement is not preserved across devices; missing or unsynced files stay in a context until it is saved over.",
+ "intent": "improve",
+ "intentEvidence": "avoids the workspace.json inconsistency issue in Core Workspaces",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The README says the path-based design avoids the workspace.json inconsistency issue in Core Workspaces when syncing a vault across devices.",
+ "primary": "workspaces",
+ "problem": "Core Workspaces keeps layout in workspace.json, which conflicts when a vault syncs between devices, and rearranging tab groups by hand is tedious.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "a21f5218788fa80c02ccb0caea3b96c3c73693e5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "BRAT will automatically track and download the latest version of Contexts for you",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Saves open tabs as named contexts and switches between them, storing only relative file paths so contexts work across synced devices.",
+ "tags": [
+  "tabs",
+  "obsidian-sync",
+  "command-palette"
+ ],
+ "textHash": "0b742bff4f6762d6abcd9a98d736b1776ff21b8a"
+}

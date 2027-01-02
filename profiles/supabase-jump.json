@@ -1,0 +1,78 @@
+{
+ "also": [
+  "integrations",
+  "collaboration"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes and attachments to a Supabase project",
+  "Merge concurrent edits with live cursors and presence",
+  "Keep version history and restore deleted notes",
+  "Save conflict copies when two devices diverge",
+  "Sync settings, themes and plugins across devices"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": "Not a Supabase database client or SQL console; it syncs vault files through your own Supabase project.",
+ "extras": "Unofficial sync method; the free Supabase plan is enough, and self-hosting is documented in a separate guide. The README warns against running it alongside other sync tools such as iCloud, Syncthing or Remotely Save on the same vault, and notes that synced plugin settings may include API keys.",
+ "intent": "alternative",
+ "intentEvidence": "this is an unofficial way to sync and back up your notes. Obsidian Sync is the official option.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Official Obsidian sync is a paid service with no live co-editing, and users who want their notes on their own hosted backend have no built-in way to do it.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "b88967c530c9c8d44a0524d89e695cfee9f13997",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "this is an unofficial way to sync and back up your notes. Obsidian Sync is the official option.",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Supabase account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Supabase project (hosted or self-hosted)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Supabase project URL and anon key",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Supabase personal access token for automatic database setup",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Syncs a vault to your own Supabase project in real time, with live co-editing, version history, conflict copies and attachment storage.",
+ "tags": [
+  "supabase",
+  "crdt",
+  "conflict-resolution",
+  "self-hosted",
+  "version-history",
+  "docker"
+ ],
+ "textHash": "7f40476225beb35db60e2e3e0683027bc6aa0288"
+}

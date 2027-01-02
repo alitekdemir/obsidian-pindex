@@ -1,0 +1,55 @@
+{
+ "also": [
+  "languages"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Match Korean initial consonants in the Quick Switcher",
+  "Match Korean initial consonants in the Search view",
+  "Highlight matched syllables in suggestion lists",
+  "Combine syllables and initial consonants in mixed queries",
+  "Toggle choseong matching per surface in settings"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Quick switcher",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "100% local: no network requests, no account or payment, no telemetry; hooks into Obsidian's internal Quick Switcher modal and Search view with fallback to native behavior.",
+ "intent": "improve",
+ "intentEvidence": "Choseong Search adds choseong-aware matching to both search surfaces while leaving every other query to Obsidian.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Obsidian's built-in matching compares typed characters with note-name characters, so Korean initial consonants like ㅇㅅㄷㅇ find nothing.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "b4e7fcb81bc0afb537f6a23efdb80eb85870a117",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Install and enable the BRAT plugin in Obsidian.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Korean initial-consonant (choseong) search for the Quick Switcher and Search view that matches file names, paths, and aliases.",
+ "tags": [
+  "korean",
+  "unicode",
+  "aliases",
+  "fuzzy-search"
+ ],
+ "textHash": "40029c1a102ef628c66df99f8ce67aa0930de437"
+}

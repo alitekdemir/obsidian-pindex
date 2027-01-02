@@ -1,0 +1,64 @@
+{
+ "also": [
+  "dates"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Record pass activations and remaining uses",
+  "Show time left, days to deadline and latest next start",
+  "Warn about overlapping passes and unused uses",
+  "Export .ics calendar reminders and in-app reminders",
+  "Render a Countdown view for Bases and a code block count"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a password manager; it counts down uses and deadlines of a multi-use pass.",
+ "extras": "Free and MIT licensed, no network requests, account or key; one pass type per vault; in-app reminders only appear while Obsidian is open; ships agent skill files for Claude Code and Codex; Obsidian 1.8.7–1.9.x need version 1.4.1.",
+ "intent": "alternative",
+ "intentEvidence": "the data.json of the older tracker it grew out of (povo-7day-tracker)",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The plugin started with a Japanese mobile data bundle (52 uses of 7-day unlimited data, to be activated by 24 August 2027).",
+ "primary": "utilities",
+ "problem": "Prepaid bundles of fixed-length uses with a last activation date give no record of how many uses remain or when the next one must start.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "31b8c4e4dd63929ea7d3cdc4a88bf84e2397ef6e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the data.json of the older tracker it grew out of (povo-7day-tracker)",
+   "plugin": "povo-7day-tracker",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Copy the folder into ~/.claude/skills/ for Claude Code",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "~/.codex/skills/ for Codex",
+   "plugin": "Codex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Panel, status bar and reminders that count down a multi-use pass: uses left, time left, and the latest start for the next use.",
+ "tags": [
+  "countdown",
+  "reminders",
+  "ics",
+  "notifications"
+ ],
+ "textHash": "42c6d8a566e4847a20ecab99161fc231e6c6d2d8"
+}

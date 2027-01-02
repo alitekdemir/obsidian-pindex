@@ -1,0 +1,101 @@
+{
+ "also": [
+  "images"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate images from text prompts with built-in SD-Turbo or SDXL-Turbo models",
+  "Send prompts to local A1111-compatible servers or ComfyUI workflows",
+  "Run ComfyUI tasks including edit, variation, inpaint, sketch, references, and upscale",
+  "Save results as attachments or notes with generation details",
+  "Browse and reload past generation recipes from history"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not strictly local: besides the on-device engine, it can send prompts to a local server, ComfyUI, or Apple's Image Playground.",
+ "extras": "Built-in engine needs a WebGPU GPU with 16-bit shaders; mobile supports only Image Playground; no API keys are accepted; models download from Hugging Face on demand; exposes an API and CLI commands for other plugins.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to generate images, so users must leave the app and use cloud services or separate tools.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "63ca23c5df29f8a9d6122e930aa062bb5fddeb6b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "an image endpoint of the LLM Endpoint Manager if that plugin is installed",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "in DrawPad if it is installed, otherwise in a built-in canvas",
+   "plugin": "DrawPad",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Draw Things, AUTOMATIC1111, Forge, or SD.Next over their shared A1111-compatible HTTP API",
+   "plugin": "Draw Things / AUTOMATIC1111 / Forge / SD.Next",
+   "type": "integrates"
+  },
+  {
+   "evidence": "point it at your own running ComfyUI server and a vault folder of workflows",
+   "plugin": "ComfyUI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It runs through Apple's Image Playground via a Shortcut you install once",
+   "plugin": "Apple Image Playground",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Draw Things, AUTOMATIC1111, Forge, or SD.Next",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "ComfyUI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Apple Shortcuts (Image Playground)",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "DrawPad",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Image generator that runs SD-Turbo models on your GPU or sends prompts to a local server, ComfyUI, or Apple Image Playground.",
+ "tags": [
+  "image-generation",
+  "local-first",
+  "privacy",
+  "apple-shortcuts"
+ ],
+ "textHash": "f2b9daec3c9c7e28bd5a04ef73b2240ebaee4ff2"
+}

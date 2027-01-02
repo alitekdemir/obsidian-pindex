@@ -1,0 +1,100 @@
+{
+ "also": [
+  "video",
+  "bases"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Archive podcast and YouTube metadata into searchable notes and databases",
+  "Ingest feeds from Podcast Index, Apple Podcasts, RSS URLs, and YouTube channels",
+  "Stream podcast audio and HLS video with a built-in Preview player",
+  "Import Podcasting 2.0 chapters, transcripts, funding, and show notes",
+  "Link podcast episodes and RSS feeds to their YouTube counterparts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a media downloader or RSS reader; it archives podcast and YouTube metadata into searchable notes and streams media by default.",
+ "extras": "Desktop only for now; run on one computer per vault. Free under GPL-3.0 with optional paid licenses planned; no telemetry.",
+ "intent": "alternative",
+ "intentEvidence": "Downlink prioritizes knowledge management, whereas RSS Dashboard prioritizes consumption",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Downlink was created with a commercial audience in mind, especially podcast production companies, seeking a local, permanent store of XML metadata.",
+ "primary": "audio",
+ "problem": "Podcast and YouTube creators have no local, searchable archive of their already published content and metadata outside the platforms' own tools.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "112d928341af1d498fb5070a49d2bf713a922733",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Downlink requires only the Obsidian Bases core plugin to function.",
+   "plugin": "Obsidian Bases",
+   "type": "extends"
+  },
+  {
+   "evidence": "Downlink prioritizes knowledge management, whereas RSS Dashboard prioritizes consumption",
+   "plugin": "RSS Dashboard",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Add feeds from both the Podcast Index and Apple Podcasts",
+   "plugin": "Podcast Index",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Apple Podcasts: receives your search terms when you search for a podcast to add.",
+   "plugin": "Apple Podcasts",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the YouTube Data API provides channel, video, and playlist details, using your own API key",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you choose to import captions, you also sign in with your Google account.",
+   "plugin": "Google",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Obsidian Bases",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "YouTube Data API v3 key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Knowledge management system that automatically archives podcast and YouTube metadata into searchable databases from feeds.",
+ "tags": [
+  "podcasts",
+  "youtube",
+  "rss",
+  "transcripts",
+  "archiving",
+  "xml",
+  "api-key",
+  "oauth"
+ ],
+ "textHash": "0849803bb076f58063b83cf962a2b989af33a5f9"
+}

@@ -1,0 +1,102 @@
+{
+ "also": [
+  "annotation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read EPUB, MOBI, AZW3, FB2, FBZ, CBZ, and TXT ebooks in the reader with TOC jump, dual-page, and scroll modes",
+  "Excerpt highlights, thoughts, and notes into Markdown, Canvas, Excalidraw, or Weave decks with book anchors",
+  "Trace bidirectionally between book passages and excerpt notes via anchor jumps",
+  "Manage a bookshelf with import, covers, progress, search/filter, reading status, and multiple views",
+  "Export chapters and excerpts to Markdown and expose a public API for chapter text and excerpt notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not EPUB-only despite the plugin id: it also reads MOBI, AZW3, FB2, CBZ, and TXT.",
+ "extras": "Freemium: essential reading/bookshelf/excerpt flow is free; Premium is buy-once via a reader activation code (an activated Weave Review license can be inherited), with 3-day trials on some premium features. One of three Weave-family plugins (Reader, Review, Incremental Reading) forming read → capture → schedule → review; docs in multiple languages with tutorials on Bilibili/Xiaohongshu.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "formats",
+ "problem": "Obsidian cannot read ebooks in-vault, so reading and excerpts stay locked inside closed reading apps instead of living in vault notes.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "9dc4176be651e9bb19dd1eae5120e0995ce0997b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Installing Weave Review adds spaced-repetition cards, incremental-reading calendar hooks, Reader AI shortcuts, and license inheritance.",
+   "plugin": "Weave Review",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Reading queue / calendar | Weave Incremental Reading (+ this plugin for EPUB chapter resume)",
+   "plugin": "Weave Incremental Reading",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Obsidian Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Note Definitions compatibility (dotted body marks and click popovers; requires Note Definitions)",
+   "plugin": "Note Definitions",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Weave Review",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Weave Incremental Reading",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Obsidian Excalidraw",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Note Definitions",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI API key for Reader AI shortcuts via Weave Review",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Weave Reader Premium activation code",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Multi-format ebook reader for the vault: read EPUB/MOBI/AZW3/FB2/CBZ/TXT, excerpt into Markdown, Canvas, Excalidraw or Weave decks with book anchors.",
+ "tags": [
+  "epub",
+  "excalidraw",
+  "mind-map",
+  "highlights",
+  "annotations",
+  "freemium"
+ ],
+ "textHash": "773f274723bac90747df408cc2df7c07fda26d35"
+}

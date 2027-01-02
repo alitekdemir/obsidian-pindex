@@ -1,0 +1,76 @@
+{
+ "also": [
+  "developers"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Record local LLM calls from sibling plugins as JSON lines in rotating daily trace files inside the vault",
+  "Rate recordings good or poor with tags, notes and corrections in the LLM Lab view",
+  "Compare two prompt versions blind with sign-test verdicts via the opt-in Compare tab",
+  "Mask Bearer tokens, endpoint keys and PII patterns before anything is written",
+  "Skip calls that drew on notes from excluded folders"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an LLM chat or playground; it records calls other plugins make and sends nothing on its own (only the opt-in Compare tab sends, on its button).",
+ "extras": "Traces are exactly as confidential as the notes and prompts that produced them; masking is pattern-only, not a general anonymizer and not audited to any compliance standard. Statistics and the dataset export dialog are not built yet. Docs live in a separate documentation index plus AGENTS.md, SECURITY.md, CHANGELOG.md; German version at README.de.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "So that good answers can be rated and turned into evaluation or fine-tuning material, since sibling plugins kept no record of how well their local LLM calls went.",
+ "primary": "ai",
+ "problem": "Plugins that talk to local LLMs keep no record of how well those calls actually go, so good answers cannot be rated or turned into evaluation or fine-tuning material.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "9db78251f0edbf327cc43d29e9f60faebb69850a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The first consumer is vault-rag.",
+   "plugin": "vault-rag",
+   "type": "integrates"
+  },
+  {
+   "evidence": "(from the LLM Endpoint Manager or a list in the settings)",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "another plugin that calls the LLM Lab API (first consumer: vault-rag)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "reachable chat endpoint (LLM server) for the Compare tab",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "endpoint API key for the Compare tab",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Recorder for local LLM calls made by sibling plugins: one JSON line per call inside the vault, with ratings, masking, and an opt-in prompt-comparison tab.",
+ "tags": [
+  "llm",
+  "local-llm",
+  "privacy",
+  "redaction",
+  "prompts"
+ ],
+ "textHash": "a67ad6c38b93ef5b90c2c41eca7a48809bd41df9"
+}

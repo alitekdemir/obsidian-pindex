@@ -1,0 +1,76 @@
+{
+ "also": [
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Find a note's main words automatically and highlight each in its own color",
+  "Highlight words you pick yourself, per note, in Reading view and while writing",
+  "Show a signals panel that counts matches and jumps between them",
+  "Store each note's word list and settings in its properties",
+  "Share one signal list across many notes through links"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Closed source with a license that forbids reverse engineering; free now but a later version may cost money; called Note Signals before version 0.3.0; editing signals rewrites note properties and drops YAML comments.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "Obsidian offers no way to see a note's main words at a glance or highlight each keyword in its own color with a panel to jump between matches.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "e6ebb94d4a56c2080b40076c2358099d635074ae",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With the BRAT plugin, add kim-dongryeong/chameleon-signal-obsidian; BRAT then also installs updates.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you use the Style Settings plugin, the same twenty colors appear there under Chameleon Signal.",
+   "plugin": "Style Settings",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Vivid, the default, has full-strength colors with black and white text, in the style of the browser extension Multi Highlight.",
+   "plugin": "Multi Highlight",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Style Settings",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Keyword highlighter that finds a note's main words, colors each one, keeps a per-note word list, and jumps between matches from a sidebar panel.",
+ "tags": [
+  "highlights",
+  "color-coding",
+  "korean",
+  "english",
+  "style-settings"
+ ],
+ "textHash": "05d567ee30937404d50efc08b336848e039a1d8d"
+}

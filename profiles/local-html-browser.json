@@ -1,0 +1,58 @@
+{
+ "also": [
+  "files",
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Open local HTML files and websites in tabs",
+  "Reload pages when saved files change",
+  "Save pages as notes that reopen the live page",
+  "Provide bookmarks, history, find in page and zoom",
+  "Block external traffic or browse incognito"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not limited to local files; it also opens websites and localhost dev servers in the same tabs.",
+ "extras": "Desktop only and requires Obsidian 1.12.7 or newer. Falls back to an iframe when webviews are unavailable, which breaks many sites. Local pages need Allow local file access to load modules and data files, which lets them read other files on the computer.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author runs a local HTML app for daily tasks off file:// and wanted it inside Obsidian instead of in a separate browser.",
+ "primary": "interface",
+ "problem": "Obsidian cannot run local HTML apps with real browser behavior, so users have to leave it for a separate browser window.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "12ce050ef1717d22305d76aa331220e778d1f85d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With BRAT, add pranavshantagiri/obsidian-browser-plugin.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Browser pane that opens local HTML files, localhost servers and websites in tabs beside notes, with live reload and saved page notes.",
+ "tags": [
+  "webview",
+  "tabs",
+  "bookmarks",
+  "privacy",
+  "local-first"
+ ],
+ "textHash": "0706bdc56af3a1675140f29a5cc338bcddd77906"
+}

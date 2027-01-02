@@ -1,0 +1,73 @@
+{
+ "also": [
+  "calendar",
+  "markdown"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Turn Markdown notes into drag-and-drop todo lists",
+  "Add sections, item notes, tags, stars, dates and repeats",
+  "Show dated items from all lists in a Schedule calendar",
+  "Sync dated items to Google Calendar, iCloud, Fastmail, Nextcloud or CalDAV",
+  "Embed a list inside another note"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Calendar sync is off by default; the README documents network use, an OAuth proxy for Google, and limits such as Sync conflict files and iOS picture drops. Tested by hand only on macOS, Windows, iOS and Android phones.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Obsidian checkboxes are plain text, so there is no card-based task app with drag-and-drop, item notes and device alerts that keeps the file as Markdown.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "bb9330c84b8579d10728658e17761b5c2047c1b1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Works alongside the Tasks plugin: uses Tasks' ⏳ scheduled dates and leaves other Tasks fields intact",
+   "plugin": "Tasks",
+   "type": "extends"
+  },
+  {
+   "evidence": "connect Google Calendar, Apple iCloud, Fastmail, Nextcloud or a custom CalDAV account",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "connect Google Calendar, Apple iCloud, Fastmail, Nextcloud or a custom CalDAV account",
+   "plugin": "Apple iCloud",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Google Calendar, Apple iCloud, Fastmail, Nextcloud or a CalDAV account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Todo-list view over plain Markdown notes, with sections, item notes, drag-and-drop, gallery view, a schedule calendar and optional calendar sync.",
+ "tags": [
+  "tasks-plugin",
+  "drag-and-drop",
+  "checkboxes",
+  "caldav",
+  "google-calendar",
+  "icloud"
+ ],
+ "textHash": "4eaa11460b3761be085e19c7aa0c4f629f9409c2"
+}

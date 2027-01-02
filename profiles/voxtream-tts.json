@@ -1,0 +1,53 @@
+{
+ "also": [
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read selected Markdown and PDF text aloud",
+  "Synthesize speech locally on CPU",
+  "Clone voices from short MP3 or YouTube clips",
+  "Control playback speed, volume, and segments",
+  "Manage the local Python runtime and model files"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Setup downloads several gigabytes and requires about 10 GB of free disk space; runtime and voice samples are stored outside the vault, and Linux support is experimental.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian has no built-in way to read selected notes or PDF text aloud offline with a local speech model.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "c54123cacf29563781b32493c2f9d122ba457320",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The cutter sends the video ID to YouTube to get the audio stream URL and downloads audio",
+   "plugin": "YouTube",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Local text-to-speech plugin that reads selected Markdown and PDF text aloud using the VoXtream3 model on CPU.",
+ "tags": [
+  "text-to-speech",
+  "offline",
+  "youtube",
+  "multilingual",
+  "local-first"
+ ],
+ "textHash": "0f078d19d5050e58a6e4fe2d16b69eb9aaf67391"
+}

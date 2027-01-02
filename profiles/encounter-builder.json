@@ -1,0 +1,64 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Totals encounter XP against 5E and Pathfinder 2e budgets",
+  "Suggests the 329 SRD 5.2.1 monsters by name while typing",
+  "Changes creature counts with − / + buttons in the note",
+  "Warns about risky encounter composition",
+  "Writes an initiative block for Quick Initiative"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a statblock or bestiary manager; it totals XP budgets and writes an initiative list, keeping only name, CR, AC, HP and initiative.",
+ "extras": "Free and offline: no network, accounts or data collection. A browser demo runs the real plugin code on a sample note. The settings tab shows one fixed line linking the maker's paid Tabletop Toolkit bundle (DM Screen, Mapsmith Pro, Solo Oracle Pro, Bulkhead).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Balancing a tabletop fight means adding up XP budgets by hand, then entering the same combatants again into an initiative tracker.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "f377accc3c77c200f60ad38b5bae3639af8f8670",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "When it looks right, Start fight hands it to Quick Initiative.",
+   "plugin": "Quick Initiative",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A linked note gives its CR from a cr field in its frontmatter, the way Fantasy Statblocks writes it",
+   "plugin": "Fantasy Statblocks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Quick Initiative",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Note code block that totals party and monster XP against 5E or Pathfinder 2e encounter budgets and passes the fight to Quick Initiative.",
+ "tags": [
+  "dnd-5e",
+  "statblocks",
+  "initiative-tracker"
+ ],
+ "textHash": "e9d294e1727534b2426afacb5646fd5afd45d743"
+}

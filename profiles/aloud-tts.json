@@ -1,0 +1,60 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Speak highlighted note text through a chosen TTS provider",
+  "Highlight the active sentence and skip sentence by sentence during playback",
+  "Cache generated audio in the vault with a configurable duration",
+  "Export selected text to audio files and embed audio from clipboard text",
+  "Play text from the clipboard via commands"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Supports a custom OpenAI-compatible endpoint under an advanced setting; README links to provider pricing pages.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Notes are silent, so users who want to listen to their writing have no built-in way to convert note text to speech with playback controls.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "40b2ae1b286ffc01345a0a47758e571e61adb2b1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "an OpenAI compatible API server that has an /v1/audio/speech endpoint. For example openedai-speech",
+   "plugin": "openedai-speech",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "API key from a supported TTS provider (OpenAI, Google Gemini, Hume AI, ElevenLabs, Fish Audio, Azure, MiniMax, AWS Polly)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Text-to-speech plugin that reads highlighted note text aloud through cloud TTS providers, highlighting the active sentence as it plays.",
+ "tags": [
+  "text-to-speech",
+  "openai",
+  "elevenlabs",
+  "gemini",
+  "minimax",
+  "api-key"
+ ],
+ "textHash": "90567b7ee695fe10d67fd29355cadbd6be62a0f1"
+}

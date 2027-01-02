@@ -1,0 +1,66 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Register and edit book notes with separate editions",
+  "Look up bibliographic data by ISBN, title or product URL",
+  "Browse, filter, archive and restore the bookshelf",
+  "Show ownership and wish status on supported bookstore pages",
+  "Generate a Bases book list with several views"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a note-properties tool; \"props\" here means book records such as editions, ownership and wishes.",
+ "extras": "Interface is in Japanese. Requires Obsidian 1.13.7 or later on Windows or Linux desktop; the companion browser extension is installed and paired separately, and neither runs on mobile. The README details network requests, files written outside the vault, and consent handling, and states there is no telemetry, ads, accounts or payments.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Knowing which editions of a book you already own or want means checking each Japanese bookstore page by hand, with no single record kept in the vault.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "c398df8c9ebb7c21881b81f89d57ab0d28e57ed4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Look up bibliographic data by ISBN or title in the National Diet Library Search",
+   "plugin": "National Diet Library Search",
+   "type": "integrates"
+  },
+  {
+   "evidence": "版元ドットコムで旧版のISBNを調べる (Look up earlier ISBNs on Hanmoto.com)",
+   "plugin": "Hanmoto.com",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Chrome or another Chromium-based browser",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Book catalog that keeps one note per book with editions, ownership and wishes, and checks them on Japanese bookstore pages via a browser extension.",
+ "tags": [
+  "isbn",
+  "japanese",
+  "reading-tracker",
+  "browser-extension",
+  "local-first"
+ ],
+ "textHash": "b175243d9dbdd60b9cc67fa0c33ce1553eabd840"
+}

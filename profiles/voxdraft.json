@@ -1,0 +1,75 @@
+{
+ "also": [
+  "ai",
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Record voice from a floating, draggable bar",
+  "Transcribe speech with a chosen speech-to-text provider",
+  "Polish text with a chosen AI model and style",
+  "Format polished text as Markdown with headings, lists and highlights",
+  "Insert text at the cursor or create a dated note with the audio"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Bilingual English/Chinese README; MIT fork of AI Voice Polish with the original copyright retained. Both a speech-to-text provider and a polishing model must be configured before recording. If the original transcription can no longer be found when polishing finishes, the polished text is copied to the clipboard instead.",
+ "intent": "alternative",
+ "intentEvidence": "VoxDraft began as a fork of AI Voice Polish by PangTouyu717",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author forked AI Voice Polish to add support for multiple polishing providers and models, a style switcher on the floating bar, and safer note handling.",
+ "primary": "audio",
+ "problem": "Obsidian has no built-in way to turn spoken input into polished, formatted Markdown notes.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "377fb996f289c11ed3b3738d6a36dc1cb8b78883",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "VoxDraft began as a fork of AI Voice Polish by PangTouyu717",
+   "plugin": "AI Voice Polish",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Speech-to-text provider key (SiliconFlow, Qwen/DashScope, or Volcengine)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Polishing model key (DeepSeek, Qwen, OpenAI, Gemini, Kimi, GLM, Doubao, SiliconFlow)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Voice recorder that transcribes speech, polishes it with an AI model, and inserts the result at the cursor or into a new dated note.",
+ "tags": [
+  "speech-to-text",
+  "transcription",
+  "openai",
+  "deepseek",
+  "gemini",
+  "ollama",
+  "qwen",
+  "android"
+ ],
+ "textHash": "3a11b28f60e889ac21369e0222c395935b50a4a8"
+}

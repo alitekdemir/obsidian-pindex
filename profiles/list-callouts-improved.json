@@ -1,0 +1,87 @@
+{
+ "also": [
+  "editing",
+  "formatting"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Turn list items into colored callouts",
+  "Replace callout characters with icons",
+  "Color highlights that start with a callout trigger",
+  "Trigger callouts from tags",
+  "Import callouts from Callout Manager"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Callouts"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not Obsidian's blockquote callouts; it styles list items and highlights that start with a trigger character or tag.",
+ "extras": "Uses a new plugin id, so settings from the original List Callouts do not carry over; an Import from List Callouts button migrates them. Custom SVG icons are read from the vault's .obsidian/icons folder and require a restart or plugin toggle.",
+ "intent": "alternative",
+ "intentEvidence": "This project is a fork of obsidian-list-callouts by @mgmeyers",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author forked the original because it had seen no activity since September 2024 and appeared abandoned, to keep it working with current Obsidian versions and continue feature development.",
+ "primary": "appearance",
+ "problem": "List items in Obsidian cannot carry a colored, icon-marked callout, and the original List Callouts plugin is no longer maintained.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "874bd0ce87eece0086b196e5bb877620666d1719",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This project is a fork of obsidian-list-callouts by @mgmeyers",
+   "plugin": "obsidian-list-callouts",
+   "type": "fork"
+  },
+  {
+   "evidence": "the settings tab offers an Import from Callout Manager button",
+   "plugin": "Callout Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "This follows List Callouts Tags, without replacing character callouts",
+   "plugin": "List Callouts Tags",
+   "type": "inspired"
+  },
+  {
+   "evidence": "This is the same folder Iconize uses",
+   "plugin": "Iconize",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Callout padding and background intensity can be adjusted with the Style Settings plugin.",
+   "plugin": "Style Settings",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Style Settings",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Callout Manager",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Fork of List Callouts that turns a configurable character or tag at the start of a list item into a colored callout with an optional icon.",
+ "tags": [
+  "callouts",
+  "color-coding",
+  "highlights",
+  "svg",
+  "style-settings"
+ ],
+ "textHash": "c9ef73427565d3eac9676531ad2267120b8c9091"
+}

@@ -1,0 +1,82 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Pick attachments and linked notes in a dependency tree",
+  "Rewrite links so they resolve inside the bundle",
+  "Export as folder, ZIP, EPUB or PDF",
+  "Start from a note, selection, folder or whole vault",
+  "Add a README, copy message text and log exports"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is an interactive demo vault published as a website; beta builds are installed through BRAT; the plugin was renamed from Advanced Markdown Export but keeps the id advanced-markdown-export.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Gathering a note together with its attachments and linked notes for sharing usually means collecting files by hand and repairing links afterwards.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "bd3830c879fec1d43336a6f37ae08963b0292003",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same EPUB output; different selection: notes reached through links, picked in a tree",
+   "plugin": "EPUB Exporter",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same ZIP goal; per-file selection; mobile too",
+   "plugin": "Export Markdown ZIP",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlapping formats (Markdown bundle, EPUB, PDF); adds: linked notes and attachments offered in a tree",
+   "plugin": "Document Exporter",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same bundle goal; reviewed file tree with per-file choices; no depth setting",
+   "plugin": "Linked Note Exporter",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different output: separate notes with attachments, or an EPUB or PDF; no merged Markdown or XML",
+   "plugin": "Smart Export",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Exports a note with its attachments and linked notes, picked in a checkbox tree, as a folder, ZIP, EPUB or PDF with working links.",
+ "tags": [
+  "zip",
+  "epub",
+  "dataview"
+ ],
+ "textHash": "1a894fd8a58378e784fa5c9d1ac27ba9536efc56"
+}

@@ -1,0 +1,81 @@
+{
+ "also": [
+  "ai",
+  "tasks"
+ ],
+ "audience": [
+  "Chinese-speaking users"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Capture daily journal entries with photos into one file per day",
+  "Auto-fill moods, tags, people and cover images with AI",
+  "Show entries on journal, magazine and board homepages with mood map and search",
+  "Move person, thing and idea entries into linked notes and tidy their wording",
+  "Track to-dos and write weekly, monthly and yearly summaries"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Interface, AI prompts and city list are Chinese only. Smart fill needs a free ModelScope account with identity verification; daily credits require signing in to ModelScope that day and expire after 24 hours. The README includes the author's invitation link and credit estimates, notes that illustrations are AI-generated, and recommends the optional Crumbs Journal theme. Requires Obsidian 1.11.4 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Journaling in Obsidian means manually creating daily files, tagging entries and tracking moods, with no ready-made journal homepage or automatic summaries.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "cad0131e4998984dfd8a11509a5a1c91b54b69dc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "We recommend using the plugin with Crumbs Journal, a theme designed to go with it",
+   "plugin": "Crumbs Journal",
+   "type": "extends"
+  },
+  {
+   "evidence": "It uses ModelScope's free service",
+   "plugin": "ModelScope",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "ModelScope account (with linked Alibaba Cloud account)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "ModelScope access token",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Git repository with an HTTP(S) remote",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Chinese-language daily journal plugin that captures moments, uses AI to fill in moods, tags and pictures, and gathers them on a homepage.",
+ "tags": [
+  "journaling",
+  "daily-notes",
+  "mood-tracking",
+  "chinese",
+  "image-generation",
+  "summarization"
+ ],
+ "textHash": "f184a175d9f865c756091c893341355cc374aed3"
+}

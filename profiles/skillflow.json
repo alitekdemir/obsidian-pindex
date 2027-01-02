@@ -1,0 +1,88 @@
+{
+ "also": [
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Run saved AI prompt Skills as one-click menu actions on selected notes",
+  "Create custom Skills stored as Markdown files in the vault with replace, insert-after, append, new-note and modal write modes",
+  "Proofread selected text or whole notes with model review before overwriting",
+  "Organize tags by merging model suggestions into the YAML frontmatter tags property",
+  "Connect OpenAI, Anthropic, DeepSeek, OpenRouter, Ollama or custom OpenAI-compatible models"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a flowchart or skill-tree plugin; it runs saved AI prompts as one-click menu actions on notes.",
+ "extras": "Stores API keys in .obsidian/plugins/skillflow/data.json — keep out of shared copies and public repos; remote providers may charge per request; menu labels and the creation guide are Chinese ({{lang}} fixed to zh).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no way to run saved AI prompts on selected notes as one-click actions, so repetitive prompt workflows force you to open a chat window and paste text manually.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "99c25bc07aef3f5821e1e8929570f1089e75e426",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Choose OpenAI, Anthropic, DeepSeek or OpenRouter and enter an API key.",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Choose OpenAI, Anthropic, DeepSeek or OpenRouter and enter an API key.",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Choose OpenAI, Anthropic, DeepSeek or OpenRouter and enter an API key.",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Choose OpenAI, Anthropic, DeepSeek or OpenRouter and enter an API key.",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For local use, start Ollama with a model installed and select Ollama.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI, Anthropic, DeepSeek or OpenRouter API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "LLM-powered AI skills run as one-click menu actions on notes: save prompts as reusable Skills that transform selected text without opening a chat window.",
+ "tags": [
+  "llm",
+  "prompts",
+  "openai",
+  "anthropic",
+  "deepseek",
+  "openrouter",
+  "ollama"
+ ],
+ "textHash": "77d72c7d8a974de3e3dcf7030c31f57365e02d48"
+}

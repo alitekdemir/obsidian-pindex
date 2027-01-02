@@ -1,0 +1,76 @@
+{
+ "also": [
+  "tasks",
+  "project-management"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Write board edits back to note frontmatter",
+  "Run kanban boards with swimlanes, WIP limits, and drag-and-drop cards",
+  "Schedule work on calendar and Gantt timelines with drag-to-reschedule",
+  "Compute formulas, roll-ups, saved filters, and move-rule automation across notes",
+  "Read inline fields, task checkboxes, and linked properties Bases can't see"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: the free Lite tier is a fully usable Kanban board; Premium is $29 one-time via Buy Me a Coffee, license key emailed automatically and pasted in Settings → Bases Power Pack → License for instant offline unlock with no account or server. Premium commands open an in-view unlock screen instead of hiding from the palette.",
+ "intent": "improve",
+ "intentEvidence": "Most Bases boards only display your notes. Bases Power Pack writes the changes back",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Most Bases boards only display notes without writing changes back, and Bases lacks planning views like calendar and Gantt.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "0e4acd24840e9a7a582c36566cc1ae433a66748a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "adds the planning views Bases doesn't ship",
+   "plugin": "Bases",
+   "type": "extends"
+  },
+  {
+   "evidence": "takes a DQL query and writes a .base file plus the matching view",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "including the Tasks-plugin emoji shorthand (📅 🛫 ⏳ ✅ ⏫), updated in place",
+   "plugin": "Tasks-plugin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Bases Power Pack Premium license",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Kanban, calendar, Gantt, pivot, and dashboard views for Obsidian Bases that write changes back to note frontmatter, offline.",
+ "tags": [
+  "kanban",
+  "gantt",
+  "timeline",
+  "dashboard",
+  "dataview",
+  "tasks-plugin",
+  "inline-fields",
+  "checkboxes"
+ ],
+ "textHash": "3e8a3585fd0d5633d2ff4585750050d40e63293a"
+}

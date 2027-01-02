@@ -1,0 +1,90 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search books across four providers",
+  "Create book notes from search results",
+  "Download cover images to the vault",
+  "Detect duplicate ISBN13 notes vault-wide",
+  "Mark reading status with date stamps"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates",
+   "Search",
+   "Command palette",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "YES24 attribution is mandatory and cannot be disabled; the Aladin used-book price check ends with the provider shutdown in v2.0.0.",
+ "intent": "alternative",
+ "intentEvidence": "Successor to anpigon/obsidian-book-search-plugin (unmaintained).",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "To replace the unmaintained obsidian-book-search-plugin and solve the Naver Book Search API end-of-life with a Korean-first book note workflow.",
+ "primary": "integrations",
+ "problem": "The Naver Book Search API ends in 2026 and the previous book search plugin is unmaintained, leaving no Korean-first metasearch tool for book notes.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "9540898d0a191dcbc059a28924c557b7d0e9b3d1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Successor to anpigon/obsidian-book-search-plugin (unmaintained).",
+   "plugin": "anpigon/obsidian-book-search-plugin",
+   "type": "replaces"
+  },
+  {
+   "evidence": "YES24 | API Key (required) | 20,000/day | developers.yes24.com",
+   "plugin": "YES24",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Kakao | REST API Key (required) | 30,000/day | developers.kakao.com",
+   "plugin": "Kakao",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google Books (foreign primary)",
+   "plugin": "Google Books",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Open Library (foreign covers/ISBN)",
+   "plugin": "Open Library",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Templater <% %> blocks are preserved for post-creation execution",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "YES24 API Key or Kakao REST API Key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Book note maker that searches YES24, Kakao, Google Books, and Open Library in parallel to create Korean-first book notes.",
+ "tags": [
+  "korean",
+  "isbn",
+  "google-books",
+  "reading",
+  "reading-tracker",
+  "citations"
+ ],
+ "textHash": "fc7c262587a8dd2dbf776211ee5fa8e0f7070d76"
+}

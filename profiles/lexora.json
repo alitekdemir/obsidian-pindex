@@ -1,0 +1,89 @@
+{
+ "also": [
+  "flashcards",
+  "audio"
+ ],
+ "audience": [
+  "Chinese-speaking English learners"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Subscribe to Bilibili, YouTube, podcast, RSS and article feeds",
+  "Generate lessons that pick out new words and long sentences",
+  "Replay each sentence from its source audio or video",
+  "Collect words with in-note highlighting and hover cards",
+  "Review collected words with FSRS scheduling"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Interface is in Chinese. Core plugin is free; Pro adds transcription, advanced review modes and higher quotas. No telemetry; a daily GitHub release check can be turned off and the plugin never updates itself.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Obsidian offers no built-in way to mine vocabulary and sentences from articles, podcasts and videos and then review them with spaced repetition.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "0679912f7b1b059a6575bde5d8e2e5f7608a69ae",
+ "readmeSource": "README.md#English",
+ "relations": [
+  {
+   "evidence": "download ecdict.csv from ECDICT, put it in your vault",
+   "plugin": "ECDICT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "opt-in Eudic sync",
+   "plugin": "Eudic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI TTS with your own keys",
+   "plugin": "OpenAI TTS",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "ECDICT dictionary file (ecdict.csv)",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Lexora Pro subscription",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Lexora Pro account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 3
+ },
+ "summary": "English-learning plugin that turns feeds, media and notes into lessons with word books, in-note highlighting, hover cards and FSRS review.",
+ "tags": [
+  "language-learning",
+  "vocabulary",
+  "spaced-repetition",
+  "fsrs",
+  "bilibili",
+  "youtube",
+  "transcription"
+ ],
+ "textHash": "854bf5824a1df629e24cf3fe1d157a66c3c6da1f"
+}

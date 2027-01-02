@@ -1,0 +1,107 @@
+{
+ "also": [
+  "ai",
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with DeepSeek models, rendering Markdown and math",
+  "Convert PDFs and images to Markdown with MinerU",
+  "Collaborate on local Jupyter notebooks in real time",
+  "Search and read public web pages with the DeepSeek API",
+  "Reference a local paper library and import arXiv papers"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer",
+   "Audio recorder",
+   "Math",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a chat-only DeepSeek wrapper; it also converts PDFs and images to Markdown with MinerU and collaborates on local Jupyter notebooks.",
+ "extras": "Desktop-only; requires Obsidian Desktop 1.12.7 or later. Conversations are stored as plain JSON in <vault>/.obsidian/plugins/simple-deepseek/conversations/ and travel with vault sync; API keys are encrypted outside the vault. No plugin telemetry; see PRIVACY.md for the full data flow.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in AI chat, PDF-to-Markdown conversion, or live Jupyter notebook collaboration.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "326161937d683a7889315ca65ea8e3b4d7327d32",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Chat requires a DeepSeek account and API key.",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "File to Markdown requires a separate MinerU account and token and uses your MinerU quota.",
+   "plugin": "MinerU",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install jupyterlab, jupyter-collaboration, and ipykernel into the same Python environment.",
+   "plugin": "Jupyter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Automatic import supports arXiv.",
+   "plugin": "arXiv",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "DeepSeek",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "DeepSeek",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "DeepSeek",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "MinerU",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "MinerU token",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "jupyterlab, jupyter-collaboration, ipykernel",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Desktop-only Obsidian plugin for DeepSeek chat, MinerU PDF-to-Markdown conversion, and optional Jupyter notebook collaboration.",
+ "tags": [
+  "deepseek",
+  "ai-chat",
+  "arxiv",
+  "web-search",
+  "speech-to-text",
+  "text-to-speech",
+  "python"
+ ],
+ "textHash": "7b8cdbd32749e263df4d7f3c8ad15919ca73bb10"
+}

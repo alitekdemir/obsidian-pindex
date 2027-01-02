@@ -1,0 +1,71 @@
+{
+ "also": [
+  "publishing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Send the current note to Ghost as a draft",
+  "Publish or schedule notes through a publishing dialogue",
+  "Update existing Ghost posts by re-sending notes with post-id",
+  "Upload local images to Ghost with duplicate caching",
+  "Configure posts via note properties (frontmatter)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Ghost Pro Starter tier prohibits custom integrations; the author recommends upgrading to the Publisher tier before use, and Obsidian does not sync secrets between devices.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian cannot publish notes to a Ghost blog, so users copy content manually and cannot update posts from the vault.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "b60c2f2911b9c83e41f098666b338e6835581a0f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin was inspired by Jay Nguyen's obsidian-ghost-publish plugin.",
+   "plugin": "obsidian-ghost-publish",
+   "type": "inspired"
+  },
+  {
+   "evidence": "send, publish, and update your notes to sites running Ghost",
+   "plugin": "Ghost",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ghost",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Ghost staff access token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Plugin that sends, publishes, and updates Obsidian notes to Ghost blogs using staff access tokens.",
+ "tags": [
+  "blog",
+  "api-key",
+  "secret-storage",
+  "email",
+  "scheduling"
+ ],
+ "textHash": "eb9b835db33097e92779905d01e0532711a1f21c"
+}

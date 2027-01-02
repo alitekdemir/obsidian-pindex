@@ -1,0 +1,86 @@
+{
+ "also": [
+  "ai",
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render notes as 2D/3D semantic contour maps",
+  "Compute embeddings and UMAP layout",
+  "Search vault semantically with ranked badges",
+  "Name peaks with LLM or TF-IDF fallback",
+  "Overlay wikilinks and timeline playback"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Obsidian v1.8.7+); local offline mode requires extra local_runner.js and local_tokenizer.js and downloads ONNX runtime from jsDelivr on first use. No telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Rebuilt from first principles to cut repository and vault plugin footprint down to ~1% or less.",
+ "primary": "visualization",
+ "problem": "Obsidian's graph view shows links but not semantic similarity, so thematic clusters and knowledge peaks are hard to see.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "c975f9a2af6091d00989349731bf8c7458f735a9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible embedding API or local ONNX model",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "LLM API key for summit naming",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Semantic topographic map that renders vault notes as 2D/3D contour landscapes from embeddings, UMAP, and KDE.",
+ "tags": [
+  "embeddings",
+  "semantic-search",
+  "3d",
+  "knowledge-graph",
+  "timeline",
+  "local-llm",
+  "openai-compatible",
+  "offline"
+ ],
+ "textHash": "9c5dd1c958730090a295648f0a92cd0ea933f17d"
+}

@@ -1,0 +1,87 @@
+{
+ "also": [
+  "research"
+ ],
+ "audience": [
+  "chemists",
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Import and annotate Bruker 1D NMR spectra",
+  "Draw and export chemical structures and reactions",
+  "Build reagent tables and calculate reaction quantities",
+  "Manage reagent stock and lab experiments",
+  "Run lab calculations and export records"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not only an NMR spectrum viewer; it also draws chemical structures and manages reagent stock, experiments and lab calculations.",
+ "extras": "Traditional Chinese interface; desktop only and tested only on Windows; no telemetry, accounts or paid features; network access only for optional Google Sheets and PubChem lookups.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "science",
+ "problem": "Obsidian has no built-in way to read NMR spectra, draw chemical structures, or manage reagent and experiment records.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "ebd51ec1eec09e3e2259a3958dedcebc0e1452d2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It imports processed Bruker TopSpin 1D data (pdata/<n>/1r, procs, acqus) read-only from a folder",
+   "plugin": "TopSpin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "可直接複製到 ChemDraw 或從 ChemDraw 貼上",
+   "plugin": "ChemDraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "PubChem (pubchem.ncbi.nlm.nih.gov): receives a CAS number, name or structure to find a molecular weight",
+   "plugin": "PubChem",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google Sheets (docs.google.com): reads the stock list link you enter",
+   "plugin": "Google Sheets",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Google Sheets",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "PubChem",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "ChemDraw",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "Offline Traditional Chinese chemistry lab suite that imports Bruker 1D NMR data, draws structures, and records experiments in notes.",
+ "tags": [
+  "chemistry",
+  "offline",
+  "local-first",
+  "privacy",
+  "excel"
+ ],
+ "textHash": "a46937a2781a67995063adc12df10bc30bac9b19"
+}

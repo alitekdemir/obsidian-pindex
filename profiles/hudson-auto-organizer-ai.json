@@ -1,0 +1,78 @@
+{
+ "also": [
+  "files",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "File notes into folders using per-vault rules",
+  "Send notes to manual destinations from the right-click menu",
+  "Route notes to folders with AI suggestions",
+  "Preview files and lines before applying changes",
+  "Undo the last organize run"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only. AI actions run through an owner-funded OpenRouter connection; personal API keys and endpoint overrides are ignored. AI planning needs a Constance account and paid organize-run credits, while manual filing and local duplicate checks work without them. Error reports are sent to Datadog.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "folders",
+ "problem": "Filing notes into a folder structure by hand is slow and error-prone, especially across a large vault.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "151bd8106fbea68adb7d210223279e9fc5a1e6ad",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "AI actions use the owner-funded OpenRouter connection.",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AI planning uses a connected Constance account and organize-run credits",
+   "plugin": "Constance",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenRouter",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Constance account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Organize-run credits",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Rule-based note organizer that files notes into folders by rules, manual picks or AI suggestions, with previews and undo.",
+ "tags": [
+  "folder-structure",
+  "para",
+  "openrouter",
+  "duplicate-detection",
+  "batch-processing",
+  "undo"
+ ],
+ "textHash": "0504e39ce2835d7c49b98fa8bc0cbd37bbc97687"
+}

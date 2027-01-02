@@ -1,0 +1,72 @@
+{
+ "also": [
+  "integrations",
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files to Google Drive or OneDrive",
+  "Merge concurrent Markdown edits in three-way merge",
+  "Resolve conflicts side by side from the status bar",
+  "Propagate deletions through tombstones",
+  "Share folders with invited accounts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free with no paid tier; Google sign-in uses a shared OAuth app registered by the developer, with the token kept in local data.json. Not real-time collaboration, no sync while Obsidian is closed, iOS pulls only on open, and attachments over 10MB are skipped. Shared-group invitations are described in the Traditional Chinese section.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted free sync with no third-party server, so notes only ever live in the user's own cloud account.",
+ "primary": "syncing",
+ "problem": "Keeping a vault in step across devices inside the user's own cloud account, without a third-party server and without overwriting or losing notes when two devices change the same file.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "ea603a7224fb9e3d229fb2cd5fe8939cdf246e08",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync your Obsidian vault to your own Google Drive or OneDrive, across all your devices.",
+   "plugin": "Google Drive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google Drive and OneDrive providers; one target or both at once (double backup).",
+   "plugin": "OneDrive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install and enable BRAT from the community directory.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google or Microsoft account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Syncs an Obsidian vault to the user's own Google Drive or OneDrive using hash-based diffing, three-way Markdown merge and conflict copies.",
+ "tags": [
+  "google-drive",
+  "onedrive",
+  "conflict-resolution",
+  "oauth",
+  "multilingual"
+ ],
+ "textHash": "2823ddbb96d894efe816ff50fc4b81c5efb7238f"
+}

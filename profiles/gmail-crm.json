@@ -1,0 +1,112 @@
+{
+ "also": [
+  "calendar",
+  "graph"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Gmail contacts, calendar activity, and message metadata into the vault",
+  "Create people and company notes from Gmail metadata",
+  "Track contact activity, relationship scores, and reconnect-worthy contacts",
+  "Explore a local People intelligence workspace and CRM table",
+  "Open personal and shared People graphs inside an Obsidian tab"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a vault-to-vault people-note sync; it pulls Gmail, calendar, and contact data into the vault and optionally pushes to a hosted People graph.",
+ "extras": "Desktop only, requires Obsidian 1.15.0+; OAuth credentials, API keys, and contact indexes are stored unencrypted in vault plugin data or Markdown files; full setup, commands, scoring, and troubleshooting live in a separate plugin guide.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Make the network you've spent years building more useful.",
+ "primary": "integrations",
+ "problem": "Obsidian vaults hold notes but no Gmail, calendar, or contact context, so relationship history and reconnect opportunities stay locked outside the vault.",
+ "profiledAt": "2026-12-19",
+ "provider": "PrimeIntellect",
+ "readmeHash": "df6a967778fe91fa083662d39ebc125239c717f2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Gmail sync requires a Google account and Google OAuth authorization.",
+   "plugin": "Gmail",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Calendar event read access",
+   "plugin": "Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "read-only Google Contacts access",
+   "plugin": "Google Contacts",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Optionally enrich people notes with Anthropic using your own API key.",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The optional hosted People graph requires a separate People sign-in and internet access",
+   "plugin": "People",
+   "type": "integrates"
+  },
+  {
+   "evidence": "People on Cloudflare, optional: opening the graph connects to the hosted People deployment",
+   "plugin": "Cloudflare",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The separately installed PeopleGraph CLI is optional.",
+   "plugin": "PeopleGraph CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "People sign-in",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "PeopleGraph CLI",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "push token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "People-data sync plugin that brings Gmail activity, meeting history, and people notes into Obsidian to track relationships and find reconnect reasons.",
+ "tags": [
+  "email",
+  "google-calendar",
+  "anthropic",
+  "api-key",
+  "cloudflare"
+ ],
+ "textHash": "e0bb4c39716617ad298a181b25407fa597cb7851"
+}

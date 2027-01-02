@@ -1,0 +1,70 @@
+{
+ "also": [
+  "publishing",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Preview note conversion locally before publishing",
+  "Publish notes or folders to a Notion database",
+  "Map YAML properties to Notion columns",
+  "Filter content by callouts and heading sections",
+  "Save reusable publishing profiles"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Obsidian 1.11+); no two-way sync or automatic backup, and updating a page replaces all its body blocks and can clear previously published properties; no analytics or paid features; English and Korean menus.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to send chosen notes to Notion while controlling which properties and blocks leave the vault.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "e631888ecc90496be19082dfa4088be32cc4e895",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "turns selected Markdown notes into pages in a Notion database",
+   "plugin": "Notion",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Notion",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Notion account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Notion internal integration token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Publishes selected Markdown notes or folders to a Notion database with local preview, YAML property mapping and callout filters.",
+ "tags": [
+  "notion",
+  "yaml",
+  "callouts",
+  "batch-processing",
+  "secret-storage"
+ ],
+ "textHash": "213902566b745ee4de054e98b35db5bcd9a7269f"
+}

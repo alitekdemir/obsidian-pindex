@@ -1,0 +1,68 @@
+{
+ "also": [
+  "formatting"
+ ],
+ "audience": [
+  "guitarists",
+  "musicians"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Render chords over lyrics from a songsheet code block",
+  "Draw strumming patterns and chord diagrams",
+  "Draw tablature from alphaTex and ASCII tab",
+  "Import and export ChordPro songs",
+  "Transpose songs, change capo and autoscroll"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a music player or audio tool; it renders chord sheets, diagrams and tablature from a code block.",
+ "extras": "Works offline and makes no network requests; PDF export needs the desktop app; source-mode highlighting relies on an undocumented CodeMirror 5 feature; docs, a syntax playground and release notes are on the plugin's website.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "music",
+ "problem": "Chord sheets kept as plain text lose their chord alignment and cannot show strumming patterns, chord diagrams or tablature next to the lyrics.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "7552eb55b4cfd7e6743f0d5d8ac46bfa617b0cc2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Tablature with rhythm, written in alphaTex and drawn by alphaTab",
+   "plugin": "alphaTab",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ChordPro is the plain-text format most chord apps and songbook tools read and write",
+   "plugin": "ChordPro",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian desktop app",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Renders a songsheet code block as a chord sheet with chords over lyrics, strumming patterns, chord diagrams and tablature for four fretted instruments.",
+ "tags": [
+  "guitar",
+  "chords",
+  "lyrics"
+ ],
+ "textHash": "dbadc664215718b1b71f3a0db91db1bb4a081c5a"
+}

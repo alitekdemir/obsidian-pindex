@@ -1,0 +1,98 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Syncs notes, folders and attachments two-way with Google Drive in the background",
+  "Resolves conflicts by merging independent edits or keeping both versions for review",
+  "Encrypts file contents before upload in optional encrypted vault mode",
+  "Restores earlier synced versions from a file's menu",
+  "Queues local changes made offline until reconnection"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Drive encryption is beta and has not received an independent security audit; back up the vault before enabling it. Upgrading from Tether 1.x requires backing up, pausing sync and updating all devices before resuming.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Syncing a vault across devices usually means paying for a subscription or routing notes through a separate sync server; Tether syncs through your own Google Drive instead.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "7ec5f836dc9742385988b46546a042be0779f6c4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Files go straight between your device and your Google Drive folder.",
+   "plugin": "Google Drive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supports Handwriting's ink files and editor alignment.",
+   "plugin": "Handwriting",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Syncs Homepage dashboard settings and Iconize folder icon assignments.",
+   "plugin": "Homepage",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Syncs Homepage dashboard settings and Iconize folder icon assignments.",
+   "plugin": "Iconize",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Cloud OAuth client credentials",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Handwriting",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Homepage",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Iconize",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Free, open-source plugin that syncs your Obsidian vault with Google Drive using your own Google Cloud credentials.",
+ "tags": [
+  "google-drive",
+  "two-way-sync",
+  "conflict-resolution",
+  "encryption",
+  "version-history",
+  "offline",
+  "oauth"
+ ],
+ "textHash": "c5bec3721a532292dee6acbf3b3c79e7a1879baa"
+}

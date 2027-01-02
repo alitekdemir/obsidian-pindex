@@ -1,0 +1,119 @@
+{
+ "also": [
+  "annotation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search and read Markdown notes, then discuss the results with the model",
+  "Review create/edit actions as accept-or-reject cards with diffs, undoable from saved snapshots",
+  "Chat over notes, Canvas, Excalidraw, PDF, and book views via the Quick Composer",
+  "Annotate selected note text inline with highlights, margin dots, and numbered badges",
+  "Generate notes from a Knap template with JSON or CSV records after reviewing samples"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Source-available UNcore license, not open source; commercial use, modification, and redistribution need written permission. API keys default to Obsidian Keychain and stay on-device unless the explicit synced-plaintext fallback is chosen.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in AI assistant that can search, understand, and update notes while keeping clear control over what it changes.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "d66ef86447e499a02e5e9a602f9eb5b598373166",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If UNreader or UNmemos is installed, entry rows also let you select RSS articles or memo cards.",
+   "plugin": "UNreader",
+   "type": "integrates"
+  },
+  {
+   "evidence": "UNmemos management now includes permanent deletion by exact memo ID",
+   "plugin": "UNmemos",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install the separate UNagent Connect 0.2.1 package and follow its installation and pairing guide.",
+   "plugin": "UNagent Connect",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For Codex or Claude Code on the same computer, open Settings → UNbot → Connections → External AI communication.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For Codex or Claude Code on the same computer, open Settings → UNbot → Connections → External AI communication.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The optional WeChat connection is configured under Settings → UNbot → Connections → WeChat connection on a computer.",
+   "plugin": "WeChat",
+   "type": "integrates"
+  },
+  {
+   "evidence": "内置 teach 预设改编自 Matt Pocock 的 skills",
+   "plugin": "Matt Pocock's skills",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "model provider API key",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "UNreader",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "UNmemos",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "WeChat",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex or Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 22.13+",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "AI assistant that searches, reads, and updates notes using your own model provider, with approval controls over file changes.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "byok",
+  "annotations",
+  "mcp",
+  "wechat",
+  "semantic-search"
+ ],
+ "textHash": "6059f5d42a8d68d152500f4d66d21166310a9f34"
+}

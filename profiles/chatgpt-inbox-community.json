@@ -1,0 +1,94 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create Markdown notes in the vault from ChatGPT or compatible MCP clients",
+  "Receive queued notes with verified delivery receipts through a paired HTTPS relay",
+  "Create notes with obsidian://new Lite links",
+  "Receive JSON requests from a GitHub repository with version-checked edits, recoverable trash and attachments",
+  "Publish a read-only copy of one folder to a separate branch for AI clients to read"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Unique note creator"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an official Obsidian or OpenAI product; the plugin ships no hosted relay, ChatGPT connector, or public relay service.",
+ "extras": "Not manually reviewed by Obsidian staff; no public relay included or configured; setup interface currently uses Spanish labels; files sent through GitHub remain in that repository's history; do not reuse a private test relay or its credentials.",
+ "intent": "alternative",
+ "intentEvidence": "This candidate consolidates the private receiver features into the public plugin ID chatgpt-inbox-community.",
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to receive notes created by ChatGPT or another MCP client, with delivery receipts and folder permissions.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "29951c21d19e4e0643efd0274a080e860cc4da7c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Create Markdown notes in your current Obsidian vault from ChatGPT or another compatible MCP client.",
+   "plugin": "ChatGPT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Advanced GitHub mode reads request JSON files using GET requests to the repository you configure.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Disable the old receiver, then enable Community and verify version, one note, an edit/conflict, trash/restore and image/file integrity",
+   "plugin": "private chatgpt-inbox",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "self-hosted HTTPS relay backed by PostgreSQL",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "ChatGPT account or MCP client allowed to use custom MCP write tools",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "GitHub repository",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub fine-grained read-only Contents token",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "separate writer that creates requests in the GitHub repository",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Markdown note receiver that creates notes in the vault from ChatGPT or another MCP client via a paired relay, Lite links, or a GitHub inbox.",
+ "tags": [
+  "mcp",
+  "ai-chat",
+  "github",
+  "oauth",
+  "device-pairing",
+  "secret-storage",
+  "ios",
+  "note-creation"
+ ],
+ "textHash": "af28e165d360e309c0c17e294737e08f5119767f"
+}

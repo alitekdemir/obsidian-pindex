@@ -1,0 +1,63 @@
+{
+ "also": [
+  "markdown"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Convert frontmatter record cards into Canvas text cards",
+  "Sort cards into colored group frames by type",
+  "Lay out cards in rows and grow group frame height",
+  "Trigger conversion by toggle, drag-and-drop, or command"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.4.0+ and the Canvas core plugin; group frames must already exist in the .canvas file or cards are skipped with a notice. Cards are snapshots and do not sync with later md edits; frontmatter parsing supports only simple scalars; the plugin writes the .canvas file on disk, so an open canvas tab must be reopened; setting changes require an Obsidian restart. Runs on desktop and mobile (isDesktopOnly: false).",
+ "intent": "improve",
+ "intentEvidence": "这个插件补上这一环",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "The author wanted book/film/TV/podcast/travel/tech card walls because native Canvas file nodes cannot form a neat card wall and official Canvas does not convert md to text cards or sort them by type.",
+ "primary": "canvas",
+ "problem": "Dragging a Markdown note into Canvas only creates a file node that shows the whole note with properties and no fixed size, and Canvas cannot convert md to text cards or group them by type, so a tidy card wall is not possible.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "a7df313a11a2281852a3c12c862a1ec597978d68",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "需要原生 Canvas 功能（核心插件）",
+   "plugin": "Canvas",
+   "type": "extends"
+  },
+  {
+   "evidence": "安装 BRAT 插件，添加本仓库地址",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Canvas core plugin",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Frontmatter-driven converter that turns Markdown record cards into compact Canvas text cards, sorted into colored group frames by type.",
+ "tags": [
+  "card-view",
+  "gallery",
+  "yaml"
+ ],
+ "textHash": "7114c92d0f125e64839deba715bcc39e6540cc9a"
+}

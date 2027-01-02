@@ -1,0 +1,57 @@
+{
+ "also": [
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export a note to typeset PDF",
+  "Copy an AI prompt for a new template",
+  "Test and save AI-written Typst templates",
+  "Convert embeds, math, callouts, tasks and Mermaid diagrams",
+  "Pass note properties to templates"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a Typst-to-Markdown converter; it exports notes to PDF using Typst templates.",
+ "extras": "The plugin file is about 20 MB because the compiler and fonts are bundled; Obsidian Sync Standard does not sync files over 5 MB, so it must be installed on each computer. The plugin itself never contacts an AI service, but some exports download images, fonts or Typst packages over the network.",
+ "intent": "alternative",
+ "intentEvidence": "there is no Pandoc, LaTeX or Typst to install",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Producing a designed PDF from a note usually means installing Pandoc, LaTeX or Typst and writing templates by hand.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "07f2055e371c476427e3e36d8c896c88b3db2864",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "there is no Pandoc, LaTeX or Typst to install",
+   "plugin": "Pandoc",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "AI assistant (ChatGPT, Claude, Gemini, Cursor)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Exports notes to typeset PDF using Typst templates and a built-in compiler, with no Pandoc, LaTeX or Typst install.",
+ "tags": [
+  "mermaid",
+  "prompts",
+  "ai-chat"
+ ],
+ "textHash": "3cb06f4b2ca9910826f30751f96f6bee0554b535"
+}

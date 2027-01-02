@@ -1,0 +1,64 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open .pptx, .docx and .xlsx files in an Obsidian tab",
+  "Convert documents to PDF with headless LibreOffice",
+  "Auto-refresh the preview when the file changes on disk",
+  "Jump to the page or slide that changed",
+  "Navigate the PDF with zoom, thumbnails and keyboard controls"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only. LibreOffice is a ~300–500MB dependency that the settings tab can download and install to a chosen folder; each conversion starts a fresh LibreOffice process and takes about 15–20s. The Windows and Linux installer paths are described as less battle-tested than the macOS one.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "formats",
+ "problem": "Office documents in a vault can only be read by launching PowerPoint, Word or Excel, so they cannot be viewed next to notes inside Obsidian.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "2b7c4e012f4ef4f03d72e26dd37fb2f642591af4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Renders locally via a headless LibreOffice install (no window ever opens)",
+   "plugin": "LibreOffice",
+   "type": "integrates"
+  },
+  {
+   "evidence": "edits made by an external tool or an AI agent (e.g. Claude Code CLI editing the file directly)",
+   "plugin": "Claude Code CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "LibreOffice",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Converts .pptx, .docx and .xlsx files to PDF with a local LibreOffice install and shows them in a custom in-app viewer that refreshes on change.",
+ "tags": [
+  "pptx",
+  "docx",
+  "excel",
+  "spreadsheet",
+  "claude-code"
+ ],
+ "textHash": "5cf445cfb2f321eccba9c3965a32274031e09498"
+}

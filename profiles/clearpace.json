@@ -1,0 +1,83 @@
+{
+ "also": [
+  "calendar"
+ ],
+ "audience": [
+  "runners"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Build race training plans from 5K to marathon",
+  "Explain each planned session",
+  "Import runs from files or Garmin",
+  "Compare completed runs against the plan",
+  "Let AI apps read and change plans"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a pace timer or metronome; it builds and tracks a full race training plan.",
+ "extras": "Alpha: works end to end but untested over a full training block, and the note format may change before 1.0. Needs Obsidian 1.13.0 or later. Garmin key is stored in Obsidian's secret storage; AI access is off by default, computer-only, and opens a local port. Not medical advice and not designed for runners under 18. AGPL-3.0; guides are linked separately and the app UI follows Obsidian's language (English, Spanish, Catalan).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "Runners have no way inside Obsidian to build a structured race training plan and check it against the runs they actually did.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "294529833fe7210faab1672347e43de9a92beb72",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Add your runs from files or Garmin, and ClearPace matches them to the plan.",
+   "plugin": "Garmin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude, ChatGPT and other AI apps can read your training and change your plan.",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude, ChatGPT and other AI apps can read your training and change your plan.",
+   "plugin": "ChatGPT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Garmin",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Garmin Connect API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "AI app such as Claude or ChatGPT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Running race planner that builds 5K-to-marathon training plans as vault notes, explains each session and compares plans with recorded runs.",
+ "tags": [
+  "fitness",
+  "goals",
+  "scheduling",
+  "mcp",
+  "claude",
+  "local-first",
+  "multilingual"
+ ],
+ "textHash": "4e8adeee9778a2cf5dc314beffa4f49f2d13c5fa"
+}

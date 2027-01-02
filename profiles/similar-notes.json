@@ -1,0 +1,88 @@
+{
+ "also": [
+  "ai",
+  "links"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show semantically similar notes at the bottom of the active note and in a sidebar view",
+  "Search the vault by meaning from the command palette or sidebar toolbar",
+  "Insert links to similar notes with a ;; trigger or a one-click link button",
+  "Run embedding models locally, through Ollama, OpenAI-compatible APIs, or Gemini",
+  "Export the active note's similar-notes results to a JSON file for external agents"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Index is stored in IndexedDB per device and does not sync; API keys are saved in plain text in the vault's data.json; mobile installs default to OpenAI because built-in models can crash low-memory phones; the default desktop model downloads about 90 MB on first use.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Notes can only be found by keyword or title, so related notes you did not think to look for stay hidden.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "255381e1bfb40c5c238d6f4a1c09ea4cb6b39301",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Supports any Ollama embedding model.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supports any OpenAI-compatible embedding API.",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supports Google's Gemini embedding API on mobile and desktop.",
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenRouter offers embedding models from multiple vendors through one OpenAI-compatible API",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Supports any Sentence Transformer model from Hugging Face that ships ONNX weights.",
+   "plugin": "Hugging Face",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible or Gemini API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Finds semantically similar notes with local or cloud embedding models, showing them at the bottom of the note and in a sidebar, plus semantic search.",
+ "tags": [
+  "semantic-search",
+  "embeddings",
+  "ollama",
+  "openai",
+  "gemini",
+  "local-first"
+ ],
+ "textHash": "68f048385c3503ffb26bd495e50e1ea8c12fc628"
+}

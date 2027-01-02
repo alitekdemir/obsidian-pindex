@@ -1,0 +1,67 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Expose the current file's bookmarks as bookmark-typed Bases formula values via file.bookmarks()",
+  "Test whether the current file has bookmarks with file.hasBookmarks()",
+  "Return full escaped bookmark paths via bookmark.path(), bookmark.fullPath() and bookmark.full_path()",
+  "Return the immediate parent group via bookmark.folder() and aliases, and zero-based positions via bookmark.position()",
+  "Render bookmarks as clickable links that reveal and highlight them in the Bookmarks view"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Bookmarks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Reads internal, undocumented Bookmarks and Bases structures, so an Obsidian update may make it register nothing or return empty values instead of failing; failures are silent and nothing is written to the developer console; developer documentation is in README-DEV.md.",
+ "intent": "improve",
+ "intentEvidence": "Adds Bases formula objects for the bookmarks of the current file.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Bases has no native way to filter, group or display rows by bookmark membership.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "4ce7f36602545150eb974e9931ed1f50ec9de7b7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "registers into the Bases formula registry",
+   "plugin": "Bases",
+   "type": "extends"
+  },
+  {
+   "evidence": "reads the Bookmarks core plugin's internal bookmark tree",
+   "plugin": "Bookmarks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bookmarks",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Bases formula objects exposing the current file's Bookmarks-panel bookmarks for filtering, grouping, sorting and display in Bases views.",
+ "tags": [
+  "bookmarks",
+  "sorting"
+ ],
+ "textHash": "9350e332d0135d5ffa1171267ef6f7855507b21a"
+}

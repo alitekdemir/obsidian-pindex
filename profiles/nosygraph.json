@@ -1,0 +1,69 @@
+{
+ "also": [
+  "project-management",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Build persistent graph views from note properties",
+  "Expand relationship badges into linked notes",
+  "Embed and nest graph lenses",
+  "Schedule notes on a Gantt timeline",
+  "Export graph views as PNG"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop release 0.4.2; mobile users should stay on 0.3.1. Requires Obsidian 1.5.3 or later. Works locally with no network requests. Known risks include multi-file edits and newer nested lens workflows.",
+ "intent": "improve",
+ "intentEvidence": "Create persistent graph notes that store runtime graph state in an o3graph code block.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "graph",
+ "problem": "Obsidian's graph view is not persistent or structured around note properties, and it offers no way to schedule linked notes as a timeline.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "80a2295c48d9fce0dbe660a11a8e521552de012d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you use the Style Settings plugin, try NosyGraph → Gantt → Minimum row height at 64 px.",
+   "plugin": "Style Settings",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Graph and Gantt workspace that builds expandable relationship graphs from note properties and schedules the same notes on a timeline.",
+ "tags": [
+  "gantt",
+  "knowledge-graph",
+  "timeline",
+  "scheduling",
+  "wikilinks",
+  "yaml",
+  "png"
+ ],
+ "textHash": "e35f526f8f3046dc65dbc7df7a291964f7566572"
+}

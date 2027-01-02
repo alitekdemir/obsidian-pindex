@@ -1,0 +1,71 @@
+{
+ "also": [
+  "links"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Lint Dotted Folgezettel IDs, previous links and sequence rules in a panel",
+  "Create next notes, branches and chains with IDs and previous links",
+  "Put unplaced notes to sleep in a Sleeping folder",
+  "Find similar notes via Voyage embeddings to place unplaced notes",
+  "Show lint issues for one note or all main notes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a navigation or map tool; it lints and orders a Dotted Folgezettel Zettelkasten's note IDs and links.",
+ "extras": "Similar notes (off by default) sends note titles and bodies to Voyage, which trains on them unless you opt out (needs a payment card on file); the key is kept per device in Obsidian's secret storage, and embeddings live in a compass-embeddings folder at the vault root. Status bar count is desktop only; requires Obsidian 1.13.0 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "outlining",
+ "problem": "Obsidian has no way to keep a Folgezettel Zettelkasten's note sequence consistent, so IDs, branches and previous links drift unchecked.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ebaadb5ca913d11ad9aea4dd537c60a09899b504",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It uses Voyage, an online service, with your own key.",
+   "plugin": "Voyage",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Obsidian Sync syncs it only with Sync all other types on.",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Voyage API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Voyage account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Linter for a Dotted Folgezettel Zettelkasten: checks IDs, previous links and sequence rules, creates next, branch and chain notes, and sleeps unplaced notes.",
+ "tags": [
+  "zettelkasten",
+  "headings",
+  "filenames",
+  "orphan-notes",
+  "embeddings",
+  "semantic-search",
+  "note-creation"
+ ],
+ "textHash": "8448de1d3ae3026b9edf46750e9222c23e1ad94e"
+}

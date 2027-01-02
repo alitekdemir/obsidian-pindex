@@ -1,0 +1,59 @@
+{
+ "also": [
+  "integrations",
+  "formats"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Convert PDF, Word, PPT, Excel and image files to Markdown",
+  "Split and merge PDFs longer than 200 pages",
+  "Write extracted images to an images/ sidecar folder",
+  "Run conversions in the background",
+  "Test the MinerU API connection from settings"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13.0 or later; a free API tier is mentioned. Detailed user guide, API notes and a separate Python batch converter live in the repository rather than the README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Obsidian has no built-in way to turn PDFs, Office documents or images into editable Markdown notes.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "bf45dea7bbe2aa9dba6346c731ed752ad92a33fa",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Let MinerU's accurate-parse API and Obsidian work together",
+   "plugin": "MinerU",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "MinerU API token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Right-click converter that sends PDFs, Office files and images to the MinerU parse API and saves Markdown plus an images folder next to the original.",
+ "tags": [
+  "docx",
+  "pptx",
+  "excel",
+  "api-key"
+ ],
+ "textHash": "cd7224958c581aba08042d956a098256fea17dbe"
+}

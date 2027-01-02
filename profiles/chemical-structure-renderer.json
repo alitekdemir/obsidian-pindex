@@ -1,0 +1,73 @@
+{
+ "also": [
+  "images"
+ ],
+ "audience": [
+  "chemists",
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Render SMILES strings as PNG or SVG images",
+  "Lay out multiple structures in captioned grids",
+  "Copy a structure's SMILES by clicking or focusing its image",
+  "Configure output format, render server, maximum width and dark-mode handling"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Structures are sent to an EPAM-hosted Ketcher/Indigo server by default; self-hosting instructions are marked 'in progress'. The README warns it conflicts with Obsidian-Chem because both transform 'smiles' code blocks.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To enable visualization of chemical structures directly in Obsidian notes.",
+ "primary": "science",
+ "problem": "Obsidian notes cannot display chemical structures from SMILES notation, so chemistry notes need images produced elsewhere.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "1e7c63ff1d17cc84928353a047b4db888304e0a4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "empowered by Ketcher, Indigo, and inspired by Obsidian-Chem",
+   "plugin": "Obsidian-Chem",
+   "type": "inspired"
+  },
+  {
+   "evidence": "This plugin, empowered by Ketcher, Indigo",
+   "plugin": "Ketcher",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Indigo draws bonds at 37 px to keep bond lengths and atom labels consistent.",
+   "plugin": "Indigo",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ketcher + Indigo render service",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Renders SMILES and CXSMILES strings in 'smiles' code blocks as PNG or SVG chemical structure images using a Ketcher/Indigo server.",
+ "tags": [
+  "chemistry",
+  "svg",
+  "png",
+  "code-blocks",
+  "live-preview"
+ ],
+ "textHash": "df700560d6579cf15311c1bf9f08da1ecb299ab4"
+}

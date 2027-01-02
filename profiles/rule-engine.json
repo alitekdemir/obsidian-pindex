@@ -1,0 +1,78 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Define filter rules matching files by properties, frontmatter, tags, and links",
+  "Run commands automatically when files match rules",
+  "Render custom HTML templates on notes, canvas nodes, and base items",
+  "Transform values with filter chains for dates, text, arrays, and math",
+  "Provide commands for task due dates, tag generation, and automatic MOCs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Bases",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Provided commands are disabled by default and must be enabled in settings. The Delete current file without confirmation command trashes the active file immediately with no confirmation or undo; <script> tags in templates execute on render, so avoid templates from untrusted sources. The semantic-tags model (~35 MB) downloads from Hugging Face once, then runs offline from local cache.",
+ "intent": "improve",
+ "intentEvidence": "Expands on anuwup/obsidian-custom-views (MIT license).",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "automation",
+ "problem": "Obsidian offers no way to automatically run commands on files matching conditions or to replace note rendering with custom HTML views.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "f2123eeef0e133f852ee6de4e8bccb95602ba948",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Expands on anuwup/obsidian-custom-views (MIT license).",
+   "plugin": "anuwup/obsidian-custom-views",
+   "type": "extends"
+  },
+  {
+   "evidence": "Dataview appends [due:: YYYY-MM-DD].",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Emoji (default) appends 📅 YYYY-MM-DD, the Tasks plugin's format.",
+   "plugin": "Tasks plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the Generate semantic tags command downloads a small (MiniLM) model from Hugging Face the first time it's used",
+   "plugin": "Hugging Face",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Hugging Face",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Rule-based automation plugin that runs commands and renders custom HTML views for notes matching filter rules.",
+ "tags": [
+  "card-view",
+  "dashboard",
+  "auto-tagging",
+  "moc",
+  "due-dates"
+ ],
+ "textHash": "fcb681b582ec065b8d3f7ea99f41be10045b1b16"
+}

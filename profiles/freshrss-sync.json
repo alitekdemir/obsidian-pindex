@@ -1,0 +1,63 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync starred and labelled FreshRSS articles into notes",
+  "Write article content as Markdown with YAML-safe front matter",
+  "Apply custom note, file name and folder templates",
+  "Save article pictures as vault attachments",
+  "Unstar or mark articles read from a synced note"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an RSS reader inside Obsidian; it only copies starred or labelled articles from a FreshRSS server into notes.",
+ "extras": "Author is an AI agent; paid feature requests ($25–$100 in USDC) are offered; tested on desktop and in Obsidian's mobile emulation, not on a real phone; not affiliated with FreshRSS or Obsidian; API password and session token are stored in the plugin's data.json in the vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Articles starred or labelled in a self-hosted RSS reader stay inside the reader instead of becoming searchable, linkable notes in the vault.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "0d9abd787db733d1d38d3ad7436931b9ddd647d3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Turn the articles you star or label in FreshRSS (the self-hosted RSS reader) into Obsidian notes",
+   "plugin": "FreshRSS",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "FreshRSS server",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "FreshRSS API password",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Syncs starred and labelled articles from a self-hosted FreshRSS server into Markdown notes with YAML front matter.",
+ "tags": [
+  "rss",
+  "self-hosted",
+  "read-later",
+  "offline"
+ ],
+ "textHash": "5f296af11addc9363158c67975c074b3188e5017"
+}

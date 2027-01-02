@@ -1,0 +1,46 @@
+{
+ "also": [
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Copy canvas image cards to the clipboard",
+  "Copy images from the file list",
+  "Copy images from image tabs",
+  "Copy images as PNG"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only and needs Obsidian 1.16 or later; has no settings, makes no network requests and never changes vault files. Animated GIFs are copied as a still PNG, and on a canvas it works on image cards, not images inside a note shown there.",
+ "intent": "improve",
+ "intentEvidence": "Obsidian has a Copy image option for images in notes, but not for image cards on a canvas",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted the same Copy image option Obsidian offers for images in notes to work on canvas image cards, file list images and image tabs, and notes that Obsidian 1.16 changed the canvas right-click menu, which stopped some plugins from adding a copy option there.",
+ "primary": "images",
+ "problem": "Obsidian's Copy image only works for images inside notes, leaving canvas image cards, file list images and images opened in their own tab without a way to copy them.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "43c267fb136111ab0c9cc0e45ac6219b83476cc2",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Adds a right-click Copy image command for canvas image cards, file list images and image tabs, copying the picture to the clipboard as PNG.",
+ "tags": [
+  "clipboard",
+  "png"
+ ],
+ "textHash": "98acfad523dca057fdccf43879e31c6daba588e0"
+}

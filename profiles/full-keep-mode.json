@@ -1,0 +1,74 @@
+{
+ "also": [
+  "tasks",
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show notes as a board of coloured, pinned cards",
+  "Import notes, labels and sub-items from Google Keep exports",
+  "Edit Keep-style checklists with indentation and a ticked-items section",
+  "Pin, colour, label, archive and set reminders on notes",
+  "Search notes and open them over the board"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a read-only or lock mode; it recreates Google Keep's card board and checklists inside Obsidian.",
+ "extras": "Google Takeout imports lose note order and checklist sub-items; the bundled Python script keeps them but needs Python and a one-time Google sign-in code. Reminders only fire while Obsidian is open. Requires Obsidian 1.10 or later; the board is stored as a Bases .base file.",
+ "intent": "alternative",
+ "intentEvidence": "It's just like Google Keep, but in Obsidian",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built for people coming to Obsidian from Google Keep who want a board that looks and works like the one they already know.",
+ "primary": "interface",
+ "problem": "Obsidian has no Keep-style card board with colours, pins, labels, archive, reminders and indented checklists, and no way to bring Google Keep notes across.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "01695e39c7288598e72c020d95354b8207c51e1d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Run Import from Google Keep (or use the button in the plugin's settings) and choose an export of your notes.",
+   "plugin": "Google Keep",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Google Keep export (Takeout or the bundled Python script)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Google Keep-style board for Obsidian: coloured, pinned cards, labels, archive, reminders and Keep checklists, plus a Google Keep importer.",
+ "tags": [
+  "card-view",
+  "checkboxes",
+  "drag-and-drop",
+  "dark-mode",
+  "reminders",
+  "color-coding"
+ ],
+ "textHash": "f4e011c6ac54f11e042df3f951aee3fe104bf0c3"
+}

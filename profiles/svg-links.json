@@ -1,0 +1,50 @@
+{
+ "also": [
+  "images"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Make <a> links inside embedded SVG files clickable",
+  "Open the linked note, resolving hrefs the same way as wikilinks",
+  "Open obsidian://, mailto: and other external links",
+  "Show the link target on hover and open in a new tab with Ctrl or middle-click"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Needs Obsidian 1.16.0 or later and has no settings; tested on desktop only, mobile untested. Never modifies notes or SVG files; ignores file: and javascript: schemes and in-SVG #id links.",
+ "intent": "improve",
+ "intentEvidence": "Obsidian shows ![[diagram.svg]] as a plain image, so links inside the file do nothing.",
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Obsidian renders embedded SVGs as plain images, so links inside the file do nothing when clicked.",
+ "profiledAt": "2026-12-30",
+ "provider": "Decart",
+ "readmeHash": "48785ead41ca04ae2dc0da25a4f5ff5bf6683fa3",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Link activator for embedded SVG files that opens the linked note or web page when a shape is clicked in Reading view, Live Preview or image zoom.",
+ "tags": [
+  "svg",
+  "embeds",
+  "wikilinks",
+  "obsidian-uri",
+  "external-links",
+  "diagrams"
+ ],
+ "textHash": "14fbcec905637f59998b4381c222004e53753665"
+}

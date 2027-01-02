@@ -1,0 +1,58 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render vector maps with styles, glyphs, sprites, and tiles",
+  "Search POIs and resolve coordinates",
+  "Build directions between waypoints and isochrone polygons around a center point",
+  "Read elevation for coordinates and load terrain DEM tiles for 3D relief",
+  "Snap tracks to the road network and identify the named ways a track follows"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a stand-alone map plugin; it only supplies Stadia Maps data to Places and must be installed alongside it.",
+ "extras": "Not stand-alone: install alongside Places. Interactive examples, configuration options, and usage details are in the sandbox, not this README.",
+ "intent": "improve",
+ "intentEvidence": "Map provider for Places using Stadia Maps",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Places cannot display maps or run map services without a provider; this plugin supplies Stadia Maps tiles, search, routing, elevation, and terrain data.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "931ae4a4c085a9edfb3f183912d9fbcf259ddd19",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is not a stand-alone plugin, to use, install along side Places.",
+   "plugin": "Places",
+   "type": "extends"
+  },
+  {
+   "evidence": "Map provider for Places using Stadia Maps",
+   "plugin": "Stadia Maps",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Places",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Stadia Maps provider for Places: vector maps, POI search, directions, isochrones, elevation, 3D terrain, track snapping, and track matching.",
+ "tags": [
+  "3d"
+ ],
+ "textHash": "f924162803a14b02a4b759d76520b82ff9fdf90a"
+}

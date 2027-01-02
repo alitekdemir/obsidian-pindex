@@ -1,0 +1,69 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Letterboxd films into notes with covers, ratings and status",
+  "Sync Goodreads books into notes with covers, ratings and status",
+  "Import Letterboxd export ZIP and Goodreads export CSV",
+  "Restore deleted notes from settings",
+  "Sync on open, every 6 hours, or on demand via command, ribbon icon or settings button"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a two-way sync: sync goes one way and nothing is ever sent back to Letterboxd or Goodreads.",
+ "extras": "Warns that Goodreads book sync can stop until the plugin is updated if their shelf widget changes; the export import keeps working.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to bring your Letterboxd films and Goodreads books in as notes you can link to from your own writing.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "7e9e45febc773289da956516f2692b69a8563fcd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "letterboxd.com, for the public feed of the username you entered",
+   "plugin": "Letterboxd",
+   "type": "integrates"
+  },
+  {
+   "evidence": "www.goodreads.com, for the public shelf widget of the profile you entered",
+   "plugin": "Goodreads",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Letterboxd",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Goodreads",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Letterboxd films and Goodreads books as individual Obsidian notes with covers, ratings and reading status.",
+ "tags": [
+  "movies",
+  "reading",
+  "cover-art",
+  "one-way-sync",
+  "zip"
+ ],
+ "textHash": "cd698cf1d625bf3c072abfa08fdf9202fc0c7f83"
+}

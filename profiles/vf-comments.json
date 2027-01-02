@@ -1,0 +1,84 @@
+{
+ "also": [
+  "collaboration",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add comments to Markdown documents as footnote references plus plain Markdown comment files",
+  "Comment on Excalidraw diagrams and PDFs, including comment bubbles at specific locations",
+  "Track headings that ask for decisions and jump between them",
+  "Navigate comment states, jump to passages, and mark comments seen",
+  "Write agent instructions into AGENTS.md so AI agents reply in the right shape"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Footnotes view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Format rules live in SPEC.md and examples/ holds sample vaults; no network access or telemetry. On mobile the plugin stays off unless the experimental per-device toggle is on, and Excalidraw/PDF commenting is 'a little experimental'. Heavy footnote users may find comment markers messy in those documents.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The author wanted to mark up documents with comments in a 'just Markdown' way, found nothing that suited the need, and found collaborating with Agents/LLMs on Markdown documents the killer use case.",
+ "primary": "annotation",
+ "problem": "Obsidian lacks a way to mark up documents with comments that stay plain Markdown any editor, tool, or AI agent can read and write.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "5dedcc0f64447688fcd4848e481c368ded760a7c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Interacting with multiple collaborators on a document, a la a Word or Google Doc.",
+   "plugin": "Word",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Interacting with multiple collaborators on a document, a la a Word or Google Doc.",
+   "plugin": "Google Doc",
+   "type": "inspired"
+  },
+  {
+   "evidence": "so agents such as Codex and Claude Code reply in the right shape",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "so agents such as Codex and Claude Code reply in the right shape",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "VF Comments allows commenting on Excalidraw diagrams and PDFs.",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Comment plugin that marks up Markdown, Excalidraw and PDF documents with footnote references plus plain Markdown comment files in the vault.",
+ "tags": [
+  "annotations",
+  "comments",
+  "ai-agents",
+  "claude-code",
+  "codex",
+  "excalidraw",
+  "pdf-annotation"
+ ],
+ "textHash": "1f9abe512dd989e573223385950dc5860200b6f9"
+}

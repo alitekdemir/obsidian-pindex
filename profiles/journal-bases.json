@@ -1,0 +1,87 @@
+{
+ "also": [
+  "review"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse and inline-edit notes of a single period type in a custom Base view",
+  "Drill down hierarchically across period types in a multi-column review view",
+  "Create missing period notes via placeholders and Templater templates",
+  "Mark periodic reviews as done, cascading to child periods",
+  "Sync settings with the Periodic Notes plugin"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13.0 or later; on older versions the plugin will not load because the settings pane uses the declarative settings API.",
+ "intent": "improve",
+ "intentEvidence": "This Obsidian plugin adds two custom view types for daily, weekly, monthly, quarterly, and yearly notes.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Journaling and periodic reviews are powerful but labor-intensive practices requiring discipline, so the author built dedicated views to codify and ease the review process.",
+ "primary": "bases",
+ "problem": "Journaling and periodic reviews are labor-intensive: reviewing daily notes weekly, weekly monthly, and so on up the hierarchy requires manually opening and comparing many notes across period types.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "911adf970acb0efa9ef3652d5fb5efed232c10c7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Automatically syncs settings when Periodic Notes plugin is enabled",
+   "plugin": "Periodic Notes plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Full integration for template-based note creation",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Provides daily notes for Life Tracker commands (works in both views)",
+   "plugin": "Life Tracker",
+   "type": "integrates"
+  },
+  {
+   "evidence": "multi-column layout (inspired by Andy Matuschak's sliding panes)",
+   "plugin": "Andy Matuschak's sliding panes",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Periodic Notes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Life Tracker",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Custom Base views for journaling and periodic reviews across daily, weekly, monthly, quarterly, and yearly notes.",
+ "tags": [
+  "journaling",
+  "periodic-notes",
+  "daily-notes",
+  "weekly-review",
+  "templater"
+ ],
+ "textHash": "3853f52dadcca76222f762d6851bd7e96ac45606"
+}

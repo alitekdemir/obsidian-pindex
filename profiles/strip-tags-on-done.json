@@ -1,0 +1,53 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Remove chosen tags from a task when it changes from open to completed",
+  "Keep other tags on the task line in place",
+  "Strip chosen tags from already-completed tasks in the current note via command",
+  "Skip code blocks and inline code",
+  "Work in Live Preview, Source mode, Reading view, desktop and mobile"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general tag or HTML stripper; it removes only the chosen tags from task lines when they are completed.",
+ "extras": "Reopening a task does not bring its tag back; undo right after checking if it was a mistake.",
+ "intent": "improve",
+ "intentEvidence": "Removes the tags you choose from a task at the moment you complete it.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "tags",
+ "problem": "Tasks marked pending with a tag such as #todo keep showing up in tag searches and the tag pane after they are finished.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ec3b864e556f044f61c7320ebafa3c896dee4e17",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Works in Live Preview, Source mode and Reading view, and with checkboxes toggled by other plugins.",
+   "plugin": "Tasks plugin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Plugin that removes chosen tags from a task the moment it is completed, keeping them only while the task is open.",
+ "tags": [
+  "checkboxes",
+  "nested-tags",
+  "tasks-plugin"
+ ],
+ "textHash": "a4bacf06daff4e90fa710bd229b0b92025b9fa34"
+}

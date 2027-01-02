@@ -1,0 +1,65 @@
+{
+ "also": [
+  "integrations",
+  "finance"
+ ],
+ "audience": [
+  "freelancers",
+  "small-business owners"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Insert invoice properties and items table into a note",
+  "Calculate subtotal, discount, tax, total and balance due from the note",
+  "Look up US sales tax rates by ZIP code or state",
+  "Generate invoice, quote, purchase order and packing slip PDFs",
+  "Generate receipt, donation receipt and rent receipt PDFs"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a receipt scanner or editor of existing receipts; it builds invoice and receipt PDFs from notes.",
+ "extras": "Free plan allows 300 documents a month; totals and sales tax lookups need no account. The API key is stored in plain text in the plugin's data.json. Sales tax rates cover general goods only, and the README advises checking the state's own lookup for filing.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Obsidian has no built-in way to turn note content into invoice or receipt PDFs or to compute line totals and US sales tax.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "ea26f9da23d153071ae387d68f808c216b11e952",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "ReceiptEdit API",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "ReceiptEdit API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "ReceiptEdit account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Turns a note into an invoice or receipt PDF through the ReceiptEdit API, and calculates totals and US sales tax by ZIP code.",
+ "tags": [
+  "api-key",
+  "byok",
+  "privacy"
+ ],
+ "textHash": "4e983bc343710cf256c1b963f5cb6af20b6af580"
+}

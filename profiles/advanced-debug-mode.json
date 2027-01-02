@@ -1,0 +1,65 @@
+{
+ "also": [],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Keep long stack traces across callbacks and await",
+  "Open DevTools on mobile and at startup on desktop",
+  "Toggle any plugin's debug messages from a view, command or toggle",
+  "Let tasks run while paused on breakpoints and list debug switches",
+  "Record plugin load times, freezes, CPU profiles and heap evidence"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not just a toggle for Obsidian's debug mode; it is a debugging toolkit for stack traces, DevTools, notices and performance diagnostics.",
+ "extras": "Documentation is an interactive demo vault browsable online, via the Open demo vault command, or as advanced-debug-mode-demo-vault.zip from Releases; beta versions install via BRAT.",
+ "intent": "alternative",
+ "intentEvidence": "Alternative mobile DevTools through eruda; long stacks, debug namespaces, switches and task timeouts",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "developers",
+ "problem": "Obsidian's console shows only the throwing frame for errors inside callbacks, the mobile app has no DevTools, and plugin debug messages must be enabled by typing console commands.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "6744fdd7a47fe672c3375a13afd46e216b4173ae",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Alternative mobile DevTools through eruda; long stacks, debug namespaces, switches and task timeouts",
+   "plugin": "vConsole",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Ported into this plugin, which adds the evaluation and onload split, min, median and max over the startups",
+   "plugin": "Startup Metrics Logger",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Different scope; does not open DevTools by itself; adds mobile DevTools through eruda",
+   "plugin": "Auto DevTools",
+   "type": "alternative"
+  },
+  {
+   "evidence": "adds mobile DevTools through eruda",
+   "plugin": "eruda",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Debugging toolkit keeping long stack traces across callbacks and await, adding mobile DevTools, debug message toggles, and startup, freeze, CPU and memory diagnostics.",
+ "tags": [
+  "plugin-management",
+  "vault-health"
+ ],
+ "textHash": "3324c9c42df1c49ce8f3afd462857ab829a1f446"
+}

@@ -1,0 +1,73 @@
+{
+ "also": [
+  "export",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Prepare public Markdown copies of selected notes",
+  "Preview derived Markdown, links, images and diffs before writing",
+  "Strip EXIF and PNG metadata from uploaded images",
+  "Resolve or redact unpublished wikilinks across batches",
+  "Commit or open pull requests to a GitHub Astro repository"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Verified on Windows desktop only (Obsidian 1.11.5+); macOS, Linux and mobile unsupported. One machine per publication index; avoid concurrent sync of plugin data. Security, privacy and status details live in separate SECURITY.md, docs/PRIVACY.md and docs/STATUS.md files.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Publishing vault notes to a static site risks leaking private wikilinks, metadata and image details, and editing source notes directly.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "1ff2cfa2c6c8d33c77f080775a6375fc79c78204",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Turn selected Obsidian notes, blog posts, and images into verified public copies for GitHub-hosted Astro repositories.",
+   "plugin": "Astro",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Requires a GitHub account, write access to an Astro repository",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub account with write access to an Astro repository",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Fine-grained GitHub Personal Access Token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Publishes selected vault notes and images as reviewed public Markdown copies to GitHub-hosted Astro repositories.",
+ "tags": [
+  "github",
+  "astro",
+  "static-site",
+  "exif",
+  "privacy",
+  "github-pages"
+ ],
+ "textHash": "ec53396cbfe74b96e4e536e164dfa81d861c2452"
+}

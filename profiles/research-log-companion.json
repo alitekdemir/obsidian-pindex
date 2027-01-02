@@ -1,0 +1,67 @@
+{
+ "also": [
+  "science"
+ ],
+ "audience": [
+  "academics",
+  "researchers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Append typed log entries with automatic provenance",
+  "Show a timeline of entries grouped by week",
+  "Compare two runs side by side",
+  "Find runs by parameter value",
+  "Export reproducibility cards and weekly reports"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an AI research assistant; it appends provenance-stamped entries to a log note and answers queries without a model.",
+ "extras": "Desktop only (Obsidian 1.7.2+); git runs locally and never contacts the remote, so private repositories work. No accounts, API keys or telemetry; MIT licensed. Part of the author's Companion suite of local-first plugins.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "research",
+ "problem": "A result is only reproducible if the commit, parameters and data versions behind it are recorded, and writing those by hand is tedious and usually skipped.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "876a80607c621cde3a9f3ee6bbc4b1da64c28b6f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "an optional weekly report uses a local model through Ollama",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "git",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Append-only lab notebook that logs experiments, results, decisions and ideas with git commit, parameters, data hashes and figures filled in automatically.",
+ "tags": [
+  "provenance",
+  "ollama",
+  "local-llm",
+  "citations",
+  "academic-writing"
+ ],
+ "textHash": "c17416bede0913d0d62ac3369ffb4e6181689b6a"
+}

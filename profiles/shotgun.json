@@ -1,0 +1,85 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with local AI (Ollama, llama.cpp) or Google Gemini",
+  "Scope which notes and folders the AI can read or search",
+  "Review AI edits in an approve/reject diff modal with one-click revert",
+  "Create new Markdown notes under Shotgun/Artifacts without overwriting vault notes",
+  "Browse saved threads and export conversations to Markdown"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only plugin (isDesktopOnly: true) requiring Obsidian 1.13.0 or newer.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in AI assistant, and users want AI help with research and writing without exposing private notes to cloud services or letting AI edit notes unreviewed.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "8f71b634fa30c843046d7275e401bcaff2d95262",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect to a local Ollama server and discover installed models.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect to a local llama-server instance with automatic model discovery and optional API key authentication.",
+   "plugin": "llama.cpp",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Automatic model discovery from your API key (no hardcoded model list).",
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Allows Gemini models to search the web and read URLs mentioned in chat.",
+   "plugin": "Google Search",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "llama.cpp",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Gemini API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "AI assistant for Obsidian running local models (Ollama, llama.cpp) or Google Gemini, with scoped vault access and approve/reject edit review.",
+ "tags": [
+  "ollama",
+  "llama-cpp",
+  "gemini",
+  "ai-chat",
+  "local-llm",
+  "privacy"
+ ],
+ "textHash": "aba181a7c02a848a581a3ab45f1a7a01b4511bca"
+}

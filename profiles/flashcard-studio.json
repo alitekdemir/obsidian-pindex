@@ -1,0 +1,73 @@
+{
+ "also": [
+  "integrations",
+  "review"
+ ],
+ "audience": [
+  "students"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Write flashcards directly in Markdown notes",
+  "Review due cards with FSRS scheduling and daily limits",
+  "Run timed exams with question maps and scores",
+  "Sync decks and review progress with Anki",
+  "Generate cards from notes and PDFs with an AI provider"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Works offline; network is used only for opt-in features (update notice, AI card generation, AI answer checking, AnkiConnect). Review history is stored one file per device per month to avoid sync conflicts. Beta builds can be installed through BRAT. MIT licensed.",
+ "intent": "alternative",
+ "intentEvidence": "Compared with Spaced Repetition 1.16.0 (26 December 2026)",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "flashcards",
+ "problem": "Studying notes as flashcards usually means copying them into a separate app, losing the link between the note and the review schedule.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "f282a57d76acd916049f84ccd235c8e2dec5861a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Two-way sync with Anki desktop through AnkiConnect, for the decks you choose.",
+   "plugin": "Anki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Your cards and due dates carry over, and you can switch back.",
+   "plugin": "Spaced Repetition",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Anki desktop with AnkiConnect",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI provider",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Spaced-repetition flashcard plugin that turns Markdown notes into cards and reviews them with FSRS scheduling, exams, statistics and Anki sync.",
+ "tags": [
+  "spaced-repetition",
+  "fsrs",
+  "anki",
+  "cloze",
+  "image-occlusion",
+  "statistics"
+ ],
+ "textHash": "65cd5315ca063d2261b40b703515175cc15b504d"
+}

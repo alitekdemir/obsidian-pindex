@@ -1,0 +1,90 @@
+{
+ "also": [
+  "canvas",
+  "images"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create cards with cover images",
+  "Group cards into decks",
+  "Search cards and decks fuzzily",
+  "Add bookmarks and videos to cards",
+  "Print decks as PDF or physical cards"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Works offline with no account or telemetry; API keys are kept in Obsidian secret storage and are not synced; full guide and vault format spec are linked elsewhere.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "flashcards",
+ "problem": "Plain text notes lack a visual cover that helps recall ideas quickly at a glance.",
+ "profiledAt": "2026-12-12",
+ "provider": "Google",
+ "readmeHash": "b4959db48574d804b74e001b966ebf717f4326fb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Pick a cover from Pixabay's free images",
+   "plugin": "Pixabay",
+   "type": "integrates"
+  },
+  {
+   "evidence": "generate one with your own Gemini key",
+   "plugin": "Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Links and YouTube videos on a card",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "order real cards from The Game Crafter",
+   "plugin": "The Game Crafter",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Pixabay API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Gemini API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Game Crafter API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Visual card organizer that stores decks of cover-image cards as Markdown files for quick recall.",
+ "tags": [
+  "active-recall",
+  "card-view",
+  "cover-art",
+  "image-generation",
+  "gemini",
+  "youtube",
+  "fuzzy-search"
+ ],
+ "textHash": "ffdcea21c40aae819a5a47574bc1f35d788b26cb"
+}

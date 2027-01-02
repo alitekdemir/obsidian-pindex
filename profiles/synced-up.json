@@ -1,0 +1,61 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "sync vault with Dropbox folder",
+  "compare file content using content hashes",
+  "preview changes before applying them",
+  "keep both versions when conflicts occur",
+  "resume interrupted syncs atomically"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free and open source; not affiliated with Dropbox; installs via BRAT until accepted into the community plugin list.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Sync tools that compare modification times cause phantom changes and missed edits on iOS, and interrupted syncs can leave vaults in a broken state.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "12e56b0f5aea3775ae72d66130d1baec1cba1e63",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Reliable two-way sync between an Obsidian vault and a Dropbox folder",
+   "plugin": "Dropbox",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Dropbox",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Two-way sync plugin that mirrors an Obsidian vault with a Dropbox folder using content hashes and incremental cursors.",
+ "tags": [
+  "dropbox",
+  "ios",
+  "ipad",
+  "iphone",
+  "two-way-sync",
+  "oauth",
+  "local-first"
+ ],
+ "textHash": "d5f87e8a30e3ff4118866cbf25ebe0ca78b02ca9"
+}

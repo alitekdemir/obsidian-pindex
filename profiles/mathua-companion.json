@@ -1,0 +1,66 @@
+{
+ "also": [
+  "export",
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export a Mathua study vault into an Obsidian folder",
+  "Import Markdown notes into Mathua with a preview and confirmation step",
+  "Store a scoped personal access token",
+  "Configure export and import folder paths"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a math typesetting or live-sync tool; it only exchanges files with the Mathua study app on demand.",
+ "extras": "File exchange only: never deletes notes and never writes scheduling state back to Mathua, whose FSRS review state stays the source of truth. Exports omit lesson prose, expected answers, attempt history and private model history; imported notes enter the document library as untrusted reference text. Tokens need vault:export or vault:import scopes, and both actions count against plan limits.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Notes and study material cannot be moved between Obsidian and Mathua without a manual file exchange.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "ab5b404ea50de8323d077db57570eb2ea4a0a1af",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It writes a Mathua study vault into an Obsidian folder and sends Markdown notes",
+   "plugin": "Mathua",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Mathua deployment with vault endpoints",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Mathua personal access token",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Mathua Plus",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Plugin that exports a Mathua study vault into an Obsidian folder and sends Markdown notes from Obsidian to Mathua for preview and import.",
+ "tags": [
+  "fsrs",
+  "spaced-repetition"
+ ],
+ "textHash": "8493ceb6e318c68a851eedbcf39cb9b0097c8498"
+}

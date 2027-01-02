@@ -1,0 +1,61 @@
+{
+ "also": [
+  "publishing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open the Bloomtype workspace in a right-side view from the ribbon or command palette",
+  "Synchronize the active Markdown note through a restricted postMessage bridge with 450 ms debounce",
+  "Switch themes, colors, and desktop or mobile preview modes inside the side view",
+  "Copy rendered rich text directly to the WeChat editor",
+  "Sync local images referenced by the note when enabled in settings"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a direct WeChat publisher; it previews in Bloomtype and copies rich text for manual pasting into the WeChat editor.",
+ "extras": "Desktop only, requires Obsidian 1.13.0+. Note content is sent to the configured HTTPS service; notes over 5 MB are not synced and over-limit images are skipped with a prompt.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian offers no preview of how Markdown will look in the WeChat public-account editor, forcing manual restyling and pasting before publishing.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "eda678c1e9d74ef7873deeec8d2c97e2caa3417d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It opens Bloomtype in a right-side view, synchronizes the active Markdown note",
+   "plugin": "Bloomtype",
+   "type": "integrates"
+  },
+  {
+   "evidence": "copies compatible rich text to the WeChat editor",
+   "plugin": "WeChat",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Bloomtype",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Side panel that previews the active Markdown note in Bloomtype, shows the WeChat layout, and copies styled rich text to the WeChat editor.",
+ "tags": [
+  "wechat",
+  "clipboard"
+ ],
+ "textHash": "7de088bc93ca399732d8cd2434faed9e01ea9d07"
+}

@@ -1,0 +1,59 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show a daily quote card in the sidebar",
+  "Turn to another quote, copy it, or search quotes by word, author or book",
+  "Insert today's quote into the current note with credit",
+  "Collect lines tagged #quote from vault notes",
+  "Embed a quotebook block in a note for a chosen date"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a quote-writing or citation tool; it displays a daily quote card and reads existing lines tagged #quote.",
+ "extras": "Ships with 779 quotes from 200 books; works with no setup; reads notes only and writes nothing except an inserted quote; includes a Python extractor script and a test recipe for running in a hidden copy of Obsidian.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted a daily quote from the books he has read, shown on a card, and built it to read the same #quote lines his LifeHQ setup already uses.",
+ "primary": "interface",
+ "problem": "Obsidian has no built-in way to surface a quote a day, and quotes saved across book notes stay buried in the vault.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "d69a9aa4473987c013a37714778959e74a70079a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin reads exactly those lines, in exactly that format.",
+   "plugin": "LifeHQ",
+   "type": "integrates"
+  },
+  {
+   "evidence": "quotes you add with LifeHQ's QuickAdd: Quote command show up here a moment later",
+   "plugin": "QuickAdd",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sidebar card that shows a daily quote from a bundled collection or from lines tagged #quote in your notes.",
+ "tags": [
+  "quotes",
+  "widgets",
+  "daily-notes",
+  "reading"
+ ],
+ "textHash": "dfc6c0c23d4335583eae83c4bec6dcd8f9b6c741"
+}

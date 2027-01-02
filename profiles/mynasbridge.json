@@ -1,0 +1,72 @@
+{
+ "also": [
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Connect to a self-hosted NAS via registration or account sign-in with device authorization",
+  "Show NAS overview with authenticated calendar and vault-sync connection checks",
+  "Browse calendar and create or edit events with recurrence, reminders, and attendees",
+  "Create server-routed daily notes",
+  "Sync the vault with SHA-256 inventory, three-way reconciliation, resumable uploads, ranged downloads, and conflict resolution"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "Daily notes"
+  ],
+  "level": "full"
+ },
+ "disambiguation": "Not a hosted NAS service or VPN provider; it is only the Obsidian client, with server, enrollment service, VPN, and hosting as separate components.",
+ "extras": "Safety warnings: synchronization is not a backup; do not run this plugin and another synchronization engine as concurrent writers for the same vault; mobile background execution is not guaranteed; the plugin does not install or configure a VPN, grant SSH access, or provide a hosted service.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in client for self-hosted NAS vault sync, calendar, and daily-note workflows over a private network.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "f92bb9e6af0437223999ee01173f92cda097523e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A private network path such as a self-hosted VPN or Tailscale.",
+   "plugin": "Tailscale",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "compatible self-hosted NAS API",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "private network path such as a self-hosted VPN or Tailscale",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "NAS account via registration or sign-in with email and password verification",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 3
+ },
+ "summary": "Open-source Obsidian client for a self-hosted NAS: overview, calendar, daily notes, and optional private vault synchronization.",
+ "tags": [
+  "self-hosted",
+  "tailscale",
+  "daily-notes",
+  "conflict-resolution",
+  "two-way-sync"
+ ],
+ "textHash": "bfc294bca92212ff7bd14b404fdecd078969ab5c"
+}

@@ -1,0 +1,80 @@
+{
+ "also": [
+  "images",
+  "utilities"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Import external-path images into the vault",
+  "Rename garbled image files and update links",
+  "Typeset CJK/English/formula spacing and punctuation",
+  "Reformat QQ/WeChat chat logs",
+  "Convert, deduplicate and clean up image files"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Chinese guide linked; renamed from absolute-image-transfer in v1.3.0; warns to back up before bulk operations and not to Ctrl+Z after renaming; clipboard file copy supports Windows and macOS only; pngquant is an external GPL binary not bundled.",
+ "intent": "alternative",
+ "intentEvidence": "implemented here, no Clear Unused Images needed",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built for a note-taking spec where languages are separated by one character width, punctuation stays tight, and Chinese and numbers stay tight.",
+ "primary": "formatting",
+ "problem": "Obsidian has no built-in way to bring external-path images into the vault, clean up image files, or normalize mixed Chinese/English/formula typography and pasted chat logs.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "dae6947f64a618bca46aa7ee0797661db0d79d9f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "implemented here, no Clear Unused Images needed",
+   "plugin": "Clear Unused Images",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Image Toolkit and Image Context Menus both behave this way",
+   "plugin": "Image Toolkit",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Image Toolkit and Image Context Menus both behave this way",
+   "plugin": "Image Context Menus",
+   "type": "alternative"
+  },
+  {
+   "evidence": "paste a thread copied from bgm.tv, or run 从 bgm.tv 网页导入讨论到当前笔记",
+   "plugin": "bgm.tv",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "pngquant",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Tidying toolkit that imports external images, renames garbled files, converts and deduplicates images, and typesets CJK/English/formula text and chat logs.",
+ "tags": [
+  "cjk",
+  "chinese",
+  "image-compression",
+  "clipboard",
+  "batch-processing",
+  "duplicate-detection"
+ ],
+ "textHash": "0bcedbaa57ac080c63f68194785994aa3b130cfa"
+}

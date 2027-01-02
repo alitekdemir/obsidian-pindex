@@ -1,0 +1,79 @@
+{
+ "also": [
+  "charts",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Log workout sets with weight, reps and notes",
+  "Follow Markdown workout plans and repeating splits",
+  "Track personal records and estimated one-rep max charts",
+  "Review exercise history and weekly training summaries",
+  "Export training data to CSV, JSON and SVG charts"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general journaling or daily-notes tool; it logs strength-training sets, plans and exercise history.",
+ "extras": "Early preview; native mobile and live Sync testing are pending. Ships a standalone browser app that shares the vault folder with the plugin, and warns that workout data is stored as monthly CSV files, so simultaneous edits to a month on different devices should be avoided.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian has no built-in way to record strength-training sets, track personal records, or review exercise history over time.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "832a80cf730912070876cacc13917e9726e6b0ca",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Use the command-line JSON importer to bring in workouts from FitNotes or another tracker.",
+   "plugin": "FitNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For Garmin runs and MTB rides, select Settings → Rep Journal → Garmin agent integration",
+   "plugin": "Garmin Connect",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js 22.18 or later",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Garmin Connect",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Garmin Connect Personal API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Obsidian CLI",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Workout tracker that logs sets, follows Markdown training plans, charts estimated one-rep maxes and personal records, and exports training data.",
+ "tags": [
+  "fitness",
+  "cli",
+  "llm",
+  "statistics"
+ ],
+ "textHash": "b4965cea8271721accc871fa068d3238af268b77"
+}

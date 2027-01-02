@@ -1,0 +1,57 @@
+{
+ "also": [
+  "export",
+  "formats"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create and edit .deck slide files in a tab",
+  "Add text boxes, shapes, tables, pictures, charts and LaTeX equations",
+  "Manage slides, master slide, templates, transitions and layers",
+  "Embed slides in notes with page and width options",
+  "Export decks to .pptx files"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Slides",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a JSON editor for notes; it edits .deck slide files, which are stored as JSON inside a zip container.",
+ "extras": "Tested only on macOS with Obsidian 1.13.7; other platforms untested. Export is one-way: .pptx files cannot be opened or imported. Embeds rely on an undocumented Obsidian API (app.embedRegistry). Only one plugin can handle .deck files. No network use, no telemetry or accounts; licensed GPL-3.0-or-later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "canvas",
+ "problem": "Obsidian has no built-in way to author slide decks with shapes, tables and charts, show individual slides inside notes, or export them as PowerPoint files.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "f5b039bbf71bdf16e5ca6b9114ae0b3ed02a70c3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "export them as PowerPoint files",
+   "plugin": "PowerPoint",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Slide editor for .deck files that edits text, shapes, tables, charts and equations, embeds slides in notes, and exports decks to PowerPoint.",
+ "tags": [
+  "slides",
+  "pptx",
+  "embeds",
+  "offline",
+  "local-first"
+ ],
+ "textHash": "3c730e271d0f8e5983d817ae7755c97a1f227ad9"
+}

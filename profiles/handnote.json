@@ -1,0 +1,92 @@
+{
+ "also": [
+  "annotation",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Capture pressure-sensitive handwriting",
+  "Annotate imported PDF and Office documents",
+  "Write ink on Markdown notes",
+  "Build infinite whiteboards from paged notes",
+  "Collaborate with AI agents through MCP"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Math",
+   "Hotkeys",
+   "Command palette",
+   "Files",
+   "Sync",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not only handwritten notes: it also annotates imported documents and Markdown notes and works with AI agents via MCP.",
+ "extras": "MIT-licensed with no account, subscription or telemetry; optional cloud services use your own keys. main.js is about 6.5 MB, so Obsidian Sync's Standard plan does not sync the plugin file—install it on each device from Community plugins.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "drawing",
+ "problem": "Obsidian lacks native pressure-sensitive handwriting, document annotation, and AI agent collaboration for handwritten ink.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "410cad5df98349ff6eff9499e6f6b1bed3e18f43",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Your client can download handnote-mcp@0.3.0 via npx.",
+   "plugin": "handnote-mcp",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Handwritten-math recognition is available through MyScript with your own keys",
+   "plugin": "MyScript",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI, Anthropic, Google Gemini, DeepSeek, Alibaba Cloud Qwen, or any OpenAI-compatible endpoint",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Chrome or Chromium",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI provider key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "MyScript key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Handwriting and document annotation plugin for Obsidian with optional AI agent collaboration via MCP.",
+ "tags": [
+  "mcp",
+  "ai-agents",
+  "annotations",
+  "local-first"
+ ],
+ "textHash": "5ec3831681134000eac75efd3f05f69df0a8cc0c"
+}

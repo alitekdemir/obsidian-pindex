@@ -1,0 +1,88 @@
+{
+ "also": [
+  "import",
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse recipe cards",
+  "Search recipe notes offline",
+  "Scale recipe servings",
+  "Run step-by-step cooking timers",
+  "Import recipes from website links"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a cooking tutorial or social recipe app; it manages Markdown recipe notes inside an Obsidian vault.",
+ "extras": "Experimental price comparison and shopping plan are off by default; core features work fully offline. Optional AI integrations can incur costs or use quota.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian has no built-in way to browse recipe notes as cards, scale servings, run step-by-step timers while cooking, or import recipes from links.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "5ae44d067b70c06b00a8db4a2182f6741daceabc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "if the community plugin Obsidian Git is installed, Better Cooking runs its pull command",
+   "plugin": "Obsidian Git",
+   "type": "integrates"
+  },
+  {
+   "evidence": "adjustable with the Style Settings plugin",
+   "plugin": "Style Settings",
+   "type": "integrates"
+  },
+  {
+   "evidence": "sends the link or text to your own scheduled task through Anthropic's API",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "starts a workflow in your own repository through the GitHub API",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Obsidian Git",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic or OpenAI-compatible AI provider",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Claude API, GitHub Actions, or AI provider",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Recipe manager that browses, searches and cooks Markdown recipe notes with timers, shopping lists, servings calculator and link import.",
+ "tags": [
+  "offline",
+  "anthropic",
+  "claude",
+  "github",
+  "ollama"
+ ],
+ "textHash": "18c8402a1d93ec53a3618f12c20c15e321ead3f2"
+}

@@ -1,0 +1,70 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with local AI agents inside the vault",
+  "Rewrite selections with inline edit and diff preview",
+  "Group sessions into projects with shared memory",
+  "Schedule agent tasks at a set time or interval",
+  "Let agents message and start other sessions"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not Claude-only: it also runs Codex and other local agents, and adds projects, scheduling and widgets beyond chat.",
+ "extras": "Desktop only, Obsidian v1.13.0+; no telemetry; the plugin API is marked experimental; Grok Build 1.x support ends March 6, 2027.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Local AI agents run outside Obsidian, so working on vault notes means copying content back and forth between the app and a terminal.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "01089fc5effaab59bf13067df47505e46466a7fd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "your input, attached files, images and tool call outputs go to the provider you choose: Anthropic (Claude)",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "your input, attached files, images and tool call outputs go to the provider you choose: Anthropic (Claude), OpenAI (Codex)",
+   "plugin": "Codex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "A supported agent such as Claude Code, Codex, Grok, Antigravity, OpenCode, Pi or DeepSeek Harness",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Compatible subscription or API provider for the chosen agent",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 3
+ },
+ "summary": "Embeds Claude Code, Codex and other local AI agents in Obsidian so they can read, write and search vault notes and run commands.",
+ "tags": [
+  "claude-code",
+  "codex",
+  "ai-agents",
+  "ai-chat",
+  "llm",
+  "inline-editing"
+ ],
+ "textHash": "b07a7adc82f7e128c0ef74ca26d4900854c595a2"
+}

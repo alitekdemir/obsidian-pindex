@@ -1,0 +1,66 @@
+{
+ "also": [
+  "pdf",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert document embeds from a search modal",
+  "Render .paperless stub files as inline PDFs",
+  "Create notes from paperless recognized text and metadata",
+  "Upload PDFs to paperless-ngx and replace them with stubs",
+  "Synchronize stub file names with server titles"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a vault storage or sync backend; it embeds documents from a paperless-ngx server into notes.",
+ "extras": "Requires Obsidian 1.16.2+; the API token is kept in Obsidian's keychain and falls back to plain text in data.json if the keychain refuses it; on mobile requests go through requestUrl, which follows redirects and can pass the token to another server; fetching document text stores it in the vault as plain text; desktop command line commands are included.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted documents readable in the flow of writing without creating public share links for sensitive paperwork such as tax records, contracts or medical files.",
+ "primary": "integrations",
+ "problem": "Public paperless-ngx share links have no login, so sensitive documents would sit in plain text in notes and in the vault's git history.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "6cfc0bc1535e6422a593975abd23121c24ffa6b6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Embed documents from your paperless-ngx instance directly in your notes",
+   "plugin": "paperless-ngx",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "paperless-ngx",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "paperless-ngx API token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Embeds documents from a paperless-ngx server into notes as .paperless stub files, fetched with an API token and cached in the vault.",
+ "tags": [
+  "api-key",
+  "embeds",
+  "offline",
+  "cli"
+ ],
+ "textHash": "d98a9c79b87b2068e0900e46cc3b43b53af6072b"
+}

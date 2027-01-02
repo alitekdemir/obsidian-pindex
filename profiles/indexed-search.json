@@ -1,0 +1,72 @@
+{
+ "also": [
+  "developers"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Narrow core Search queries with a trigram index",
+  "Keep the index in IndexedDB across restarts and crashes",
+  "Support core query syntax including regex, file:, path:, tag: and CJK short words",
+  "Expose a typed API that answers core Search queries for other plugins",
+  "Turn narrowing off with one setting"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a separate search box or search engine; it only narrows the notes core Search reads.",
+ "extras": "Documentation is an interactive demo vault published as a website and a downloadable vault; beta builds are installed through BRAT; debug messages are hidden by default.",
+ "intent": "improve",
+ "intentEvidence": "Makes core Search fast on large vaults, with exactly the results core gives.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Core Search has no index, so every query reads every note and runs the matcher on each one, which is slow on large vaults.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "a1a414f3eb589cdb7f83dc3452323710bd226019",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same goal, different engine: keeps core Search's pane, syntax and exact results",
+   "plugin": "Omnisearch",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal, different engine: keeps core Search's pane, syntax and exact results",
+   "plugin": "CFR Find",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal, different engine: no separate search box or ranking; core Search answers",
+   "plugin": "Fast Find 10K",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Complements it: changes no control, makes the search itself faster",
+   "plugin": "Advanced search",
+   "type": "extends"
+  },
+  {
+   "evidence": "Complements it: no interface of its own",
+   "plugin": "Core Search Assistant",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Trigram index stored in IndexedDB that speeds up Obsidian's core Search on large vaults while returning exactly core's results.",
+ "tags": [
+  "cjk",
+  "regex"
+ ],
+ "textHash": "de17a2247586f78ad2037bf634305c0b7d63a7e6"
+}

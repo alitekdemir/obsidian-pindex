@@ -1,0 +1,91 @@
+{
+ "also": [
+  "sidebar"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Browse agent session histories",
+  "Stream OpenCode v2 sessions live",
+  "Send prompts and interrupt runs",
+  "Embed session dashboards in notes",
+  "Attach markdown notes to sessions"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; spawns sqlite3 and zstd locally and talks to local OpenCode servers. No telemetry; read-only access to agent history files outside the vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to browse local AI agent session histories or chat with them from inside notes.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "91076f384b6cde84953204b0624242b3f6909e94",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Browse your OpenCode v2 sessions directly in Obsidian",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "read-only connectors for OpenCode v1, Claude Code, Codex CLI, and Cursor Agent histories",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "read-only connectors for OpenCode v1, Claude Code, Codex CLI, and Cursor Agent histories",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "read-only connectors for OpenCode v1, Claude Code, Codex CLI, and Cursor Agent histories",
+   "plugin": "Cursor Agent",
+   "type": "integrates"
+  },
+  {
+   "evidence": "exposes an API (globalThis.vibed) for e.g. Datacore JSX consumers",
+   "plugin": "Datacore JSX",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenCode",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "sqlite3",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "zstd",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Agent-session browser that embeds OpenCode, Claude Code, Codex, and Cursor dashboards and live chats inside Obsidian notes.",
+ "tags": [
+  "ai-agents",
+  "claude-code",
+  "codex",
+  "local-first",
+  "mcp"
+ ],
+ "textHash": "e54ad41bda9d8983b70e9b624b0ded71cd727836"
+}

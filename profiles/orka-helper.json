@@ -1,0 +1,69 @@
+{
+ "also": [
+  "calendar",
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Set to-do statuses and lanes from a right-click menu",
+  "Roll yesterday's open to-dos into today's daily note",
+  "Run a focus timer with custom minutes or classic rounds",
+  "Show a calendar and day, month and year progress rings",
+  "Keep section letter numbering correct on long notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "The Today, Deck, Waiting and Background features only appear when those notes exist; the ORKA pane remembers which panels are open per device rather than in synced settings. Tests run with node --test.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To be the plugin half of the ORKA theme: the theme draws, the plugin does the rest.",
+ "primary": "tasks",
+ "problem": "The ORKA theme lays out a one-page daily dashboard but cannot change a to-do's status, carry unfinished tasks into a new day, or time a focus session.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "59f7123ab9ac10826055d91f631230df90db8ddc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin half of the ORKA theme. The theme draws; this does the rest.",
+   "plugin": "ORKA theme",
+   "type": "extends"
+  },
+  {
+   "evidence": "Works in reading view, Live Preview and Dataview lists.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "ORKA theme",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 2
+ },
+ "summary": "Companion plugin for the ORKA theme that adds a to-do status menu, focus timer, daily-note rollover, calendar and progress rings.",
+ "tags": [
+  "daily-notes",
+  "pomodoro",
+  "timer",
+  "rollover",
+  "dashboard"
+ ],
+ "textHash": "659212941012790dc37bc2d2c82d1642e8b66bf5"
+}

@@ -1,0 +1,75 @@
+{
+ "also": [
+  "canvas",
+  "drawing"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Convert natural math terms to LaTeX inline without $ delimiters",
+  "Insert interactive SVG geometry figures in notes and Canvas",
+  "Preview exact rational arithmetic results as ghost text",
+  "Synthesize Canvas cards into a linear Markdown proof",
+  "Convert Canvas edge logic shorthand to math symbols"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "macOS Force Touch haptics require compiling a local Swift helper via Settings > Compile Helper (swiftc -O -framework AppKit); without it the plugin falls back to visual snap pulses. isDesktopOnly: true; all processing local with zero network requests and zero telemetry.",
+ "intent": "improve",
+ "intentEvidence": "All editor features (IME LaTeX conversion, inline arithmetic, inline geometry) work seamlessly inside Canvas text cards.",
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "math",
+ "problem": "Rigorous math work in Obsidian forces manual LaTeX delimiters, constant mode-switching between typing, drawing, and computing, and tools that break note portability.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "c27846949d75fa7f73c0ca74e83d61ae17488795",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Add beta plugin repository: highping1009/obsidian-math-flow.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GoodNotes-style Hold-to-Shape live adjustment",
+   "plugin": "GoodNotes",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "swiftc",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Math problem-solving suite: IME-like LaTeX conversion without $, trackpad SVG geometry with haptics, exact inline arithmetic, Canvas proof synthesis.",
+ "tags": [
+  "ime",
+  "svg",
+  "diagrams",
+  "macos",
+  "chinese",
+  "calculator"
+ ],
+ "textHash": "3609b57c6aa144c56d3e9b18fadd4b65aa517a61"
+}

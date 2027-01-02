@@ -1,0 +1,54 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Lock the entire vault or specific folders with passwords",
+  "Re-lock paths automatically after a configurable idle timeout",
+  "Block further attempts after repeated failed passwords",
+  "Generate emergency recovery codes for forgotten passwords",
+  "Hide protected folders from the File Explorer until unlocked"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not disk encryption; it locks Obsidian's interface only, notes remain readable plain Markdown on disk.",
+ "extras": "UI-level protection only: notes stay plain Markdown on disk and readable outside Obsidian or with plugins disabled; Ghost Mode hides folders only in File Explorer, not Search, Quick Switcher, Graph View, Backlinks, or embeds; keep the recovery code offline.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian vaults are plain Markdown folders with no built-in lock, leaving notes exposed to casual access on shared devices or shoulder-surfing.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "b562e1ede3a6c9be201e0d0b8e2443d0fbe39206",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "pair StoneGate with OS full-disk encryption or file-level encryption (e.g., Cryptomator) rather than relying on a UI lock alone",
+   "plugin": "Cryptomator",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Password lock screen that protects the whole vault or individual folders, with idle timeouts, brute-force lockouts, recovery codes, and stealth mode.",
+ "tags": [
+  "password-protection",
+  "privacy",
+  "arabic",
+  "localization"
+ ],
+ "textHash": "d8d6201450f42406b39dbe9bffa435658a80f5f5"
+}

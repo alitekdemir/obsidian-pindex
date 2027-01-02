@@ -1,0 +1,70 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Reads Markdown files and computes writing statistics entirely on-device",
+  "Draws eleven analytics pages: Today, Lanes, Overview, Strata, Moon, Year, Review, Map, Insight, Memo, Data",
+  "Exports share cards, weekly cards, and Markdown annual and weekly reports",
+  "Scores notes with editable weights and tracks measured or estimated focus time"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Word count"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Also ships a Zotero host (pulsewright-2.0.0.xpi) with a seven-question reading panel that writes answers into item child notes; a Windows installer and zip attach to releases.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The author built it for their own vault after three years of notes because questions like 'how much did I actually write this month' or 'did I ever open that essay again' went unanswered.",
+ "primary": "data",
+ "problem": "Obsidian's backlinks and graph view cannot answer questions like how much you wrote this month or which weeks were empty, and the dashboards tried demanded sign-ups or licence checks first.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "e671e20e39dce1fe950b67b2572d3b140e2aaab7",
+ "readmeSource": "README.md#English",
+ "relations": [
+  {
+   "evidence": "It calls Zotero's in-process item API only — no local HTTP server, no outbound requests.",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Also installable via BRAT using yhjes2019/pulsewright.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible endpoint",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Local-only analytics dashboard that reads your Markdown notes, computes writing statistics, and draws eleven pages of charts, heatmaps and reports.",
+ "tags": [
+  "zotero",
+  "dashboard",
+  "heatmap",
+  "local-first",
+  "privacy"
+ ],
+ "textHash": "2d0cafb75b8728973a8bb8ad7b7f50cc81d35983"
+}

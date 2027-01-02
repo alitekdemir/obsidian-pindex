@@ -1,0 +1,67 @@
+{
+ "also": [
+  "csv",
+  "tables"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render echarts fenced blocks as interactive charts",
+  "Render svg fenced blocks as sanitized diagrams",
+  "Render csv fenced blocks as sortable tables",
+  "Render qr fenced blocks as QR codes",
+  "Insert chart templates, create charts from tables, and export images"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general content renderer; only echarts, svg, csv and qr fenced code blocks render — other code blocks stay plain.",
+ "extras": "Works fully offline with no network requests or script execution (ECharts JavaScript-only features such as formatter functions are unsupported); UI ships English and 简体中文; CLI API contract lives in doc/cli-public-api.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "charts",
+ "problem": "Obsidian leaves echarts, svg, csv and qr fenced code blocks as plain code, so their charts, diagrams, tables and QR codes never render inside notes.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "3bb31a9030382ee108b2e093ebacba53d69922f2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Tree-shaken bundle, registered once at load, no CDN",
+   "plugin": "ECharts",
+   "type": "integrates"
+  },
+  {
+   "evidence": "using the same self-discovery convention as moyu-mode",
+   "plugin": "moyu-mode",
+   "type": "inspired"
+  },
+  {
+   "evidence": "such as the gogoga-image plugin's image menu — receive it through the file-menu event",
+   "plugin": "gogoga-image",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Renders echarts, svg, csv and qr fenced code blocks as interactive charts, safe diagrams, sortable tables and QR codes in reading view and live preview.",
+ "tags": [
+  "svg",
+  "qr-code",
+  "code-blocks",
+  "diagrams",
+  "sorting",
+  "offline"
+ ],
+ "textHash": "30dceacfe785e734949f54b3aedf3f05961c94b6"
+}

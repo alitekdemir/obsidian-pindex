@@ -1,0 +1,57 @@
+{
+ "also": [
+  "import",
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Save X posts as notes with tags and templates",
+  "Download images and videos locally",
+  "Browse clips in a gallery with filters and search",
+  "Replace tags across multiple notes",
+  "Customize note templates and media display sizes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Uses FxTwitter and vxTwitter public APIs; no X login or API key is required. Gallery browsing and tag replacement are local, and media downloads are restricted to twimg.com hosts.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to capture X posts with their media into notes, so users must copy text and download images manually.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "fed68c63d354c99b380a73acb18bfa959bdce871",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Clipping sends the account handle (or i) and post ID in an HTTPS GET request to FxTwitter",
+   "plugin": "FxTwitter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If that fails, the plugin tries vxTwitter (api.vxtwitter.com).",
+   "plugin": "vxTwitter",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Plugin that saves X (Twitter) posts as Obsidian notes, optionally downloading images and videos, with a gallery for browsing and searching clips.",
+ "tags": [
+  "twitter",
+  "web-clipper",
+  "gallery"
+ ],
+ "textHash": "e4de1344e79110d2e84206cb06094120f1b57c26"
+}

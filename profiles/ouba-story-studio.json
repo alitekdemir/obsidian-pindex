@@ -1,0 +1,68 @@
+{
+ "also": [
+  "review",
+  "export"
+ ],
+ "audience": [
+  "fiction-writers",
+  "character-card-designers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Flag AI fiction cliches and pacing metrics in a note",
+  "Validate Tavern V2/V3 character card frontmatter and macros",
+  "Estimate character card and lorebook token budgets",
+  "Detect unreachable or risky lorebook triggers",
+  "Copy cleaned chapter text for audiobook narration"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not only a prose linter; it also validates Tavern character cards and cleans chapters for audiobook export.",
+ "extras": "All scanning and validation runs locally with zero telemetry; companion browser tools on ouba.art are optional and opened only on click or via a toggle. Community plugin listing is pending approval; also installable via BRAT or manual release files. A separate Ouba Story Toolkit exists for VS Code / Open VSX.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Fiction writers working with LLMs have no local way to spot cliched AI prose, check Tavern character cards, or strip Markdown before narration.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "e148feed384b98bed864a24fff58699cf3b715d5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Includes a quick link to Ouba AI Slop Checker for 400+ phrase scoring in the browser.",
+   "plugin": "Ouba AI Slop Checker",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Links directly to Ouba Character Card Token Validator for PNG chara chunk inspection and exact BPE counts.",
+   "plugin": "Ouba Character Card Token Validator",
+   "type": "integrates"
+  },
+  {
+   "evidence": "opens Ouba Story-to-Audiobook Studio for free browser-local Kokoro-82M multi-voice synthesis",
+   "plugin": "Ouba Story-to-Audiobook Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 2
+ },
+ "summary": "Offline toolkit that flags AI-fiction cliches and pacing, validates Tavern character card frontmatter, and copies cleaned chapters for audiobook export.",
+ "tags": [
+  "fiction",
+  "character-sheet",
+  "llm",
+  "text-to-speech",
+  "local-first",
+  "yaml"
+ ],
+ "textHash": "c1c8b71e8cf22285ae470f98546518eca8e8b9c0"
+}

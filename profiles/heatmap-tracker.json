@@ -1,0 +1,68 @@
+{
+ "also": [
+  "data",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render dated notes as interactive year-at-a-glance heatmaps",
+  "Insert and edit heatmaps through a form modal with live preview, no YAML",
+  "Open or create the note behind each square on click",
+  "Export tracked data and daily notes as Markdown or HTML reports",
+  "Show statistics, streaks, and custom insights in a dedicated tab"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a standalone tracker or journaling app; it visualizes data already in your notes as heatmaps.",
+ "extras": "Needs Obsidian 1.4.0+; the Bases view needs Obsidian 1.10+. Codeblocks require the Dataview plugin. Exported HTML reports containing math load KaTeX stylesheets from jsDelivr.",
+ "intent": "alternative",
+ "intentEvidence": "Heatmap Tracker began as a rewrite of the excellent heatmap-calendar-obsidian by Richardsl, and grew from there.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "It began as a rewrite of heatmap-calendar-obsidian by Richardsl and grew from there.",
+ "primary": "visualization",
+ "problem": "Obsidian keeps daily data in notes but offers no year-at-a-glance view, so streaks, trends, and gaps in habits, mood, or workouts stay invisible.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "6408531b80a6585e9d5352a8f0ea5eacd5f67a2c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Heatmap Tracker uses Dataview to read data out of your notes.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Your existing renderHeatmapCalendar(...) blocks keep working — Heatmap Tracker provides that function too",
+   "plugin": "heatmap-calendar-obsidian",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Interactive heatmap plugin that turns dated notes into GitHub-style contribution grids for tracking habits, mood, fitness, finances, and more.",
+ "tags": [
+  "dataview",
+  "daily-notes",
+  "habit-tracking",
+  "streaks",
+  "statistics"
+ ],
+ "textHash": "63f8dbe27c34fdf323e103e2dcd6553322a49de7"
+}

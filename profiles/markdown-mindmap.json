@@ -1,0 +1,59 @@
+{
+ "also": [
+  "charts",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render leveled mind maps from frontmatter links",
+  "Switch the same notes between map, gantt and kanban views",
+  "Detect and spotlight feedback loops in causal-loop diagrams",
+  "Filter, search, collapse and save named views",
+  "Export the current view to HTML or Excalidraw"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not only a mind-map renderer; the same block also draws gantt charts, kanban boards and causal-loop diagrams.",
+ "extras": "A VS Code extension shares the same core but lacks the toolbar, collapse toggles and note dialog; pre-release builds are distributed through BRAT. The README lists explicit limits, including folder-only sources, no drag-to-reschedule, and lossy Excalidraw export.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To avoid a second copy of the data: every map is rebuilt from the notes each time it is opened, so the picture cannot drift from the source.",
+ "primary": "visualization",
+ "problem": "Parent and child links kept in frontmatter stay invisible as a picture, and drawing them by hand means maintaining a second copy of the data.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "ca0cd0706719ad5770594f21df6425fb8ae0e97b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Project Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The same core drives a VS Code extension",
+   "plugin": "VS Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Renders mind maps, gantt charts, kanban boards and causal-loop diagrams from links already stored in notes' frontmatter, defined in a code block.",
+ "tags": [
+  "mind-map",
+  "diagrams",
+  "gantt",
+  "kanban",
+  "excalidraw"
+ ],
+ "textHash": "4d1dbbc4cd1d9c58f779e92d7fa34539de15a093"
+}

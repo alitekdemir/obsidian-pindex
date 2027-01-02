@@ -1,0 +1,69 @@
+{
+ "also": [
+  "charts",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Aggregate tracked time across the vault by day, week, month and year",
+  "Show period reports inside notes through code blocks",
+  "Display the same time as charts in a dashboard",
+  "Sort time into categories and targets based on note tags",
+  "Carry monthly balance over and mark days off, vacation and sick days"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a time tracker itself; it only adds up time recorded by Super Simple Time Tracker.",
+ "extras": "Needs Obsidian 1.11.0 or later; detailed guides and contracts are hosted outside the README. On a new major version it fetches that release's notes once from the GitHub API and shows them in a notice.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "data",
+ "problem": "Time tracked note by note with Super Simple Time Tracker stays scattered, with no vault-wide view of where the hours went.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "593c6cff50d203b462eae9c7803bc697a29ff18a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It is a companion to Super Simple Time Tracker by Ellpeck, which does the tracking.",
+   "plugin": "Super Simple Time Tracker",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Dataview | finding the notes and their tags",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Super Simple Time Tracker",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Companion plugin that totals time tracked by Super Simple Time Tracker across the vault, with period reports, charts, categories and targets.",
+ "tags": [
+  "time-tracking",
+  "dataview",
+  "statistics",
+  "dashboard"
+ ],
+ "textHash": "0d4428b51548c815d7c8325e28cbc4c191400e20"
+}

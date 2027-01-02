@@ -1,0 +1,89 @@
+{
+ "also": [
+  "integrations",
+  "export"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Publish notes to a Micropub site",
+  "Convert links into formatted citations with a reference list",
+  "Upload images with alt text",
+  "Manage drafts, updates and withdrawals",
+  "Strip comments, tags and Obsidian-only blocks"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, Obsidian 1.13 or later. The token is kept in Obsidian's keychain rather than the plugin settings file. The plugin directory health report flags shell execution (for pandoc) and direct filesystem access (for the bibliography, citation style and images). Free, with donations via Liberapay; code on Codeberg with a copy on GitHub.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Copying a note from Obsidian to a blog breaks its citation links, leaves private comments and Obsidian-only markup in the text, and gives no way to update the post later.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "e08630e714ef2a638c4851e9efa914466f1388f4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Paper Trail turns your Zotero library into a reading queue, with a note for each paper.",
+   "plugin": "Paper Trail",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Both plugins read a note with the same code",
+   "plugin": "Due Credit",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It reads a note the same way In the Open does, with the same code.",
+   "plugin": "Take the Floor",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "pandoc 3.6.4 or later",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "a website that supports Micropub",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Micropub token from your site",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Zotero with Better BibTeX auto-export",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Publishes a note to a Micropub website, turning its links into formatted citations with a reference list and leaving Obsidian-only syntax behind.",
+ "tags": [
+  "pandoc",
+  "zotero",
+  "bibtex",
+  "citations",
+  "blog"
+ ],
+ "textHash": "d7c20d8df8f5ac992d7accd23a83607885d50b8c"
+}

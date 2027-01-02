@@ -1,0 +1,80 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Mirror docs folders of many repositories one-way into a small vault",
+  "Show a sync plan in the sidebar and wait for confirmation before writing",
+  "Delete and overwrite only files it mirrored, tracked per device",
+  "Hold back Markdown files with new <% %> commands until approved",
+  "Expose command-line commands for status, plan, sync and cancel"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a publishing or two-way sync tool: it copies repository docs one-way into a read-only vault and never writes back to the repositories.",
+ "extras": "Desktop-only plugin (isDesktopOnly: true) because it reads source folders with Node.js; full documentation lives in the repo's docs/ folder following the Diátaxis scheme; mirror into one vault from one device only, since each device keeps its own record and two devices would overwrite each other's files.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Docs living in many repositories are hard to read in Obsidian: copying them by hand is tedious, and a two-way sync would write vault edits back into the source repos.",
+ "profiledAt": "2026-12-31",
+ "provider": "PrimeIntellect",
+ "readmeHash": "1ef912aac27d67e25b3388f1e606b52d6dd64e76",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Needs the Pseudonymizer plugin in this vault.",
+   "plugin": "Pseudonymizer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "(a plugin such as Templater can run it)",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For reading on the phone: Obsidian Sync (or another way to sync the vault).",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The plugin reads the source folders with Node.js, so it does not load on mobile.",
+   "plugin": "Node.js",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Pseudonymizer",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Obsidian Sync",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "One-way mirror that copies the docs folders of many repositories into a small Obsidian vault for reading on desktop and phone.",
+ "tags": [
+  "one-way-sync",
+  "read-only",
+  "reading-view",
+  "cli"
+ ],
+ "textHash": "c2582ead0f847cf9da7f659096057e6c587ac2e7"
+}

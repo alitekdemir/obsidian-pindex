@@ -1,0 +1,74 @@
+{
+ "also": [
+  "formatting"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render platform-specific previews of the active note",
+  "Copy inline-styled HTML with plain-text fallback for WeChat and Toutiao",
+  "Export Xiaohongshu notes as 3:4 PNG cards or a ZIP of all pages",
+  "Copy rich text and plain text for X with a media checklist",
+  "Manage multiple creator profiles and {{variable}} substitution"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Despite the name, it does not send or publish notes; it only prepares formatted previews and clipboard content for manual pasting.",
+ "extras": "Desktop only. Does not log in to platforms, store credentials, or call publishing APIs; the user pastes and publishes manually. main.js is attached to GitHub Releases rather than committed, and the author accepts WeChat Pay tips.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Notes pasted into social platform editors lose their styling and layout, so creators have to reformat headings, images, code and tables by hand.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "435faaf009f8c09e05f8820baaaf37af9cad9716",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the primary source for the six WeChat themes and parts of the compatible layout structure",
+   "plugin": "gzh-design-skill",
+   "type": "inspired"
+  },
+  {
+   "evidence": "the primary source for Xiaohongshu templates, themes, pagination, and preview interactions",
+   "plugin": "Note to RED",
+   "type": "inspired"
+  },
+  {
+   "evidence": "the reference for Toutiao structure, styling, and ProseMirror paste compatibility",
+   "plugin": "Spider Media",
+   "type": "inspired"
+  },
+  {
+   "evidence": "referenced for its multi-platform product organization",
+   "plugin": "ximen-notetomp",
+   "type": "inspired"
+  },
+  {
+   "evidence": "referenced for its X long-form “rich-text copy plus native media upload” workflow",
+   "plugin": "md-to-x-article-skill",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Formats the active note into platform-specific previews and clipboard content for WeChat Official Accounts, Toutiao, Xiaohongshu, and X.",
+ "tags": [
+  "wechat",
+  "xiaohongshu",
+  "twitter",
+  "clipboard",
+  "png",
+  "zip"
+ ],
+ "textHash": "cb2b5eadb1150a24a9914b1b89c365eb73f46eda"
+}

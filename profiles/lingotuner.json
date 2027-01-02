@@ -1,0 +1,84 @@
+{
+ "also": [
+  "editing",
+  "writing"
+ ],
+ "audience": [
+  "neurodivergent users"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Rewrite text along four style dials",
+  "Apply a free-text note that outranks the dials",
+  "Stream results from an OpenAI-compatible local server",
+  "Review changes and write results back to the selection or note",
+  "Keep round history, request history and saved presets"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a translation or grammar checker; it rewrites the style of a text along four dials while keeping its information.",
+ "extras": "Needs CORS enabled on the server for streaming; a mid-size model is recommended because very small models tend to shorten text. Also ships command-line commands, a plugin API, note snapshots before writing, and an optional logbook and history folder.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author describes the plugin as an interpreter between neurodivergent and neurotypical communication styles, which differ along a few well-described dimensions.",
+ "primary": "ai",
+ "problem": "Restyling a text for a different reader means rewriting it by hand, and hosted AI tools send the text off the machine.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "fc72bf726f0e462065f011a545a86a5253a15930",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With the Koda plugin installed, Continue in Koda carries the rounds into a chat there.",
+   "plugin": "Koda",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Every call is also reported to LLM Lab if that plugin is installed.",
+   "plugin": "LLM Lab",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With the LLM Endpoint Manager installed, allow it there.",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible local server (LM Studio, Ollama or MLX)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key for a hosted provider",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Koda",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Panel that rewrites a selection, note or pasted text in a chosen communication style using four dials and a local LLM.",
+ "tags": [
+  "llm",
+  "local-llm",
+  "openai-compatible",
+  "lm-studio",
+  "ollama",
+  "prompts",
+  "claude"
+ ],
+ "textHash": "1fe4dc6c1b755273fe796dc228ee33818a463cc7"
+}

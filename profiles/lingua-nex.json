@@ -1,0 +1,130 @@
+{
+ "also": [
+  "flashcards"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Look up words offline in local MDX/MDD dictionaries",
+  "Save words to vocabulary books with review state",
+  "Review words with two-step spaced repetition",
+  "Pronounce words via .mdd audio, online audio, or TTS",
+  "Fetch AI explanations from OpenAI-compatible providers"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Not yet listed in the community plugin directory at README time; install manually or via BRAT. Privacy-first: no telemetry, and API keys can be kept memory-only via the persist-secrets switch.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Obsidian has no built-in way to look up words in offline dictionary files or review vocabulary with spaced repetition.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "e282ba09b37581b17cdbeac874b7f21f9e84b32e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Eudic sync — push vocabulary to Eudic (manual).",
+   "plugin": "Eudic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Pronunciation — local .mdd audio first, then Youdao / Free Dictionary audio, then system TTS.",
+   "plugin": "Youdao",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Online sources — Youdao, Free Dictionary, and sentence translation (MyMemory / Baidu Translate), each toggleable.",
+   "plugin": "Free Dictionary",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Online sources — Youdao, Free Dictionary, and sentence translation (MyMemory / Baidu Translate), each toggleable.",
+   "plugin": "MyMemory",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Online sources — Youdao, Free Dictionary, and sentence translation (MyMemory / Baidu Translate), each toggleable.",
+   "plugin": "Baidu Translate",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AI explanations — OpenAI-compatible providers: OpenAI, DeepSeek, Moonshot (Kimi), Zhipu GLM, Qwen, Groq, Ollama (local).",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AI explanations — OpenAI-compatible providers: OpenAI, DeepSeek, Moonshot (Kimi), Zhipu GLM, Qwen, Groq, Ollama (local).",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AI explanations — OpenAI-compatible providers: OpenAI, DeepSeek, Moonshot (Kimi), Zhipu GLM, Qwen, Groq, Ollama (local).",
+   "plugin": "Moonshot (Kimi)",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AI explanations — OpenAI-compatible providers: OpenAI, DeepSeek, Moonshot (Kimi), Zhipu GLM, Qwen, Groq, Ollama (local).",
+   "plugin": "Zhipu GLM",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AI explanations — OpenAI-compatible providers: OpenAI, DeepSeek, Moonshot (Kimi), Zhipu GLM, Qwen, Groq, Ollama (local).",
+   "plugin": "Qwen",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AI explanations — OpenAI-compatible providers: OpenAI, DeepSeek, Moonshot (Kimi), Zhipu GLM, Qwen, Groq, Ollama (local).",
+   "plugin": "Groq",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AI explanations — OpenAI-compatible providers: OpenAI, DeepSeek, Moonshot (Kimi), Zhipu GLM, Qwen, Groq, Ollama (local).",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Eudic token",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Eudic",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Offline dictionary lookup from local MDX/MDD dictionaries with vocabulary books and spaced-repetition review, on desktop and mobile.",
+ "tags": [
+  "mdx",
+  "spaced-repetition",
+  "vocabulary",
+  "language-learning",
+  "offline",
+  "pronunciation"
+ ],
+ "textHash": "21afdc124d1000b251d5a90f4a2d0c17d2554dd1"
+}

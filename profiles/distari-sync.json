@@ -1,0 +1,66 @@
+{
+ "also": [
+  "import",
+  "research"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Import selected Distari projects as Markdown files",
+  "Rewrite paper and note links as Obsidian wiki links",
+  "Download inline note images into project Assets folders",
+  "Write dated conflict copies for locally edited files",
+  "Run automatic import every 30 minutes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a two-way sync: it only imports from Distari to Obsidian and never uploads local edits or deletes local files when a Distari item disappears.",
+ "extras": "iOS untested as of 0.2.3; the plugin is free, but Distari's service has paid plans and credits (importing spends none); release state and QA details live in VERSIONS.md and RELEASE.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Distari papers, summaries, and notes live only in the Distari web app, so they cannot be read, linked, or kept alongside an Obsidian vault.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "24daf93bdd0cdb151794962022aa0ff1556b4f9c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Distari maintains this official plugin as a first-party Distari client",
+   "plugin": "Distari",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Distari",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Distari personal access token with read scope",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Markdown importer for Distari papers, summaries, and notes: papers get bibliographic frontmatter and current summaries, notes become separate wiki-linked files.",
+ "tags": [
+  "one-way-sync",
+  "wikilinks",
+  "citations",
+  "api-key"
+ ],
+ "textHash": "a14f72dcc54834527f0500d45d0ce9f6023d7edb"
+}

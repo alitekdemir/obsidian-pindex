@@ -1,0 +1,88 @@
+{
+ "also": [
+  "writing",
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run AI actions on selections and whole notes",
+  "Chat with vault notes and cite sources",
+  "Stream inline answers and ghost text suggestions",
+  "Review agent edits in diffs and revert them",
+  "Track run history and CLI usage limits"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Command palette",
+   "Search",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; one logged-in CLI is required, notes sent as context leave the computer to the provider, and per-run deny rules for excluded notes work only with Claude Code.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in AI writing or vault chat that uses an existing local agent CLI subscription without an API key.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "337b4ad1dba758842940e489f20d23bc6862b034",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "powered by the agent CLI you already use: Claude Code, OpenAI Codex or Google Gemini CLI.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It needs one of these installed and logged in: Claude Code, OpenAI Codex CLI or Gemini CLI.",
+   "plugin": "OpenAI Codex CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code, OpenAI Codex CLI and Google Gemini CLI, each with its own path",
+   "plugin": "Google Gemini CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI Codex CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google Gemini CLI",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "AI writing and chat tool that runs local Claude Code, Codex or Gemini CLI agents inside Obsidian to edit and answer from vault notes.",
+ "tags": [
+  "claude-code",
+  "codex",
+  "gemini-cli",
+  "ai-chat",
+  "ai-agents",
+  "ghost-text",
+  "llm"
+ ],
+ "textHash": "4be1adaf7f44ea4e228b5c6215e2b22c0449633c"
+}

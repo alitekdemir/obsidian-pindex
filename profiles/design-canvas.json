@@ -1,0 +1,88 @@
+{
+ "also": [],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Design interfaces on an infinite canvas with frames, shapes, text, auto layout, components and tokens",
+  "Save designs as plain .design files in the vault with Git version history",
+  "Embed designs in notes and link layers to notes, decisions and comments",
+  "Run a local MCP agent server so coding agents can read and edit designs",
+  "Export frames as PNG, PDF, SVG, HTML or JSX and build them in a codebase"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not Obsidian's Canvas core feature: it designs interfaces in .design files rather than arranging notes on a canvas.",
+ "extras": "No telemetry; the agent server is off until enabled, listens only on 127.0.0.1 with a changeable token, and the daily GitHub new-version check can be turned off in settings.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "So designs sit beside the notes, research and decisions they answer, versioned with Git and kept as local plain files with no account or cloud.",
+ "primary": "canvas",
+ "problem": "Designs are made in separate apps, away from the notes, research and decisions they belong to, with no Git version history or local plain files in the vault.",
+ "profiledAt": "2026-12-31",
+ "provider": "PrimeIntellect",
+ "readmeHash": "67435fc59b186985361bca02167ccfb2acfa1168",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With the Terminus plugin, a note can become a design, and one design can have a team of agents.",
+   "plugin": "Terminus",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With Vault Publisher, notes that embed a design, page or frame publish with the picture in place.",
+   "plugin": "Vault Publisher",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The agents start as Claude Code sessions in Terminus.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Version history with Git.",
+   "plugin": "Git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Terminus",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Design tool for interfaces on an infinite canvas in Obsidian: frames, auto layout, components, tokens, shaders and effects saved as plain .design files.",
+ "tags": [
+  "mcp",
+  "claude-code",
+  "ai-agents",
+  "version-history",
+  "embeds",
+  "svg",
+  "local-server"
+ ],
+ "textHash": "8262713210d240975c9878718d78eedb6436ecb3"
+}

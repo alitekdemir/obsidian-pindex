@@ -1,0 +1,91 @@
+{
+ "also": [
+  "sidebar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Restyle Obsidian's UI into a Typora-like layout",
+  "Keep note properties just below the outline in the left sidebar",
+  "Open links in place in single-page mode without piling up tabs",
+  "Set a home note and return to it with Back",
+  "Configure left sidebar layouts with up to four reorderable panels"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Outline",
+   "Properties view",
+   "Graph view",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop 1.13.0+ only; on first enable it closes extra tabs and splits and empties the left sidebar, and disabling the plugin will not reopen closed tabs or restore the sidebar automatically — save a Workspaces layout first.",
+ "intent": "alternative",
+ "intentEvidence": "Transform UI into a Typora-like style",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "appearance",
+ "problem": "Obsidian's default layout scatters note status (outline, properties, draft flags) across tabs and sidebars, and following links piles up tabs instead of reading notes in place.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "0b728d3a1661f1977d9138615f31df80db1914ba",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Transform UI into a Typora-like style",
+   "plugin": "Typora",
+   "type": "alternative"
+  },
+  {
+   "evidence": "To keep a copy of your layout, enable the Workspaces core plugin.",
+   "plugin": "Workspaces",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Check that Outline comes first and File properties comes second.",
+   "plugin": "Outline",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Switch that panel to File properties to see the draft status.",
+   "plugin": "Properties view",
+   "type": "integrates"
+  },
+  {
+   "evidence": "To browse folders again, enable the Files core plugin and add its panel.",
+   "plugin": "Files",
+   "type": "integrates"
+  },
+  {
+   "evidence": "enable the Graph view core plugin and change the second panel in Default to Local graph",
+   "plugin": "Graph view",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Outline",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Properties view",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "UI overhaul that restyles Obsidian like Typora, pinning note status panels to the left sidebar and content to the right.",
+ "tags": [
+  "tabs",
+  "wysiwyg"
+ ],
+ "textHash": "110149ac87a5cc8dcb06fd426b37535f6ba0067c"
+}

@@ -1,0 +1,68 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vaults with remote Git repositories",
+  "Resolve merge conflicts visually",
+  "Stage and commit individual files or hunks",
+  "Preview sync plans before applying changes",
+  "Manage .gitignore rules and pre-commit checks"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.15.1 or later; no local Git binary is required and desktop and mobile are supported.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian lacks built-in two-way version-control sync to remote Git hosts, especially on mobile where a local Git binary is unavailable.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "7d65bff808a71cf966e4fc5d2d5159151a1f35bd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync your vault to a Gitee, GitHub, GitLab, or Gitea repository.",
+   "plugin": "Gitee, GitHub, GitLab, and Gitea",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Gitee, GitHub, GitLab, or Gitea account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Personal access token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Two-way Git sync plugin that connects Obsidian vaults to Gitee, GitHub, GitLab, or Gitea repositories without requiring a local Git binary.",
+ "tags": [
+  "github",
+  "gitlab",
+  "gitea",
+  "two-way-sync",
+  "version-history",
+  "secret-storage",
+  "local-first"
+ ],
+ "textHash": "8d050c3b5031bbb17166f1f08720ccdb96582ace"
+}

@@ -1,0 +1,100 @@
+{
+ "also": [
+  "publishing",
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync note edits in real time with automatic CRDT merging",
+  "Share folders with viewer or editor permissions",
+  "Publish notes and folders as a website with public, token or login access",
+  "Connect AI agents through an MCP server and agent keys",
+  "Run on a self-hosted Docker server or the hosted service"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a personal vault-sync tool; it syncs only notes and folders shared with collaborators through a Team Relay server.",
+ "extras": "Hosted service at entire.vc or self-hosting with Docker Compose; README documents all network connections and states no telemetry is collected.",
+ "intent": "alternative",
+ "intentEvidence": "Publishing means paying $8/month for Obsidian Publish with limited control",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted teams to keep using Obsidian for collaboration and publishing instead of replacing it with Notion or Confluence.",
+ "primary": "collaboration",
+ "problem": "Sharing notes with a team means exporting or switching to Notion or Google Docs, and publishing costs a monthly fee with limited control.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "501aec570ca26691cd8062a370b27e263a588e53",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Publishing means paying $8/month for Obsidian Publish with limited control",
+   "plugin": "Obsidian Publish",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Collaborating means switching to Notion or Google Docs",
+   "plugin": "Notion",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Collaborating means switching to Notion or Google Docs",
+   "plugin": "Google Docs",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Obsidian Sync | Notion | Google Docs | Team Relay",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Pair with Local Sync for repo /docs ↔ vault sync",
+   "plugin": "EVC Local Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect AI agents to Team Relay with the Team Relay MCP server",
+   "plugin": "Team Relay MCP server",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Team Relay server (self-hosted or hosted)",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "entire.vc hosted account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Agent Key for MCP agent access",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Real-time collaboration and web publishing plugin: CRDT-based shared editing, folder sharing with permissions, and one-click site publishing.",
+ "tags": [
+  "crdt",
+  "self-hosted",
+  "mcp",
+  "ai-agents",
+  "conflict-resolution",
+  "offline",
+  "share-links"
+ ],
+ "textHash": "c230691a451d314bd0046d78573b45a752a6a8f0"
+}

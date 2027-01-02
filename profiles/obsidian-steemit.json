@@ -1,0 +1,71 @@
+{
+ "also": [
+  "publishing",
+  "import"
+ ],
+ "audience": [
+  "Steemit users"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Publish notes to Steemit",
+  "Import Steemit posts into notes",
+  "Back up all posts of an account",
+  "Manage multiple accounts and posting keys",
+  "Upload vault images and set reward beneficiaries"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.11.4 or later; posting keys are stored in Obsidian's Keychain and can be read by other plugins in the vault; uploaded images are public and may not be removable; a footer linking to the plugin is appended to published posts.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian notes cannot be posted to Steemit or pulled back into the vault without leaving the app.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "4dc09f14d383b3f27317479deb1486c539310c9b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Post directly to your Steemit from Obsidian.",
+   "plugin": "Steemit",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Images that a Dataview query shows are listed too.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Steemit account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Steemit private posting key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Steemit integration that publishes notes, imports posts, backs up accounts, and manages posting keys and images.",
+ "tags": [
+  "archiving",
+  "image-hosting",
+  "secret-storage",
+  "privacy"
+ ],
+ "textHash": "c2194ddbe4ba5a8bf38f6ed0b55e5dc789f43f9f"
+}

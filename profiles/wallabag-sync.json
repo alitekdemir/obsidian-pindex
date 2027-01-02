@@ -1,0 +1,80 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Wallabag articles into Markdown notes with content, tags, authors, dates and annotations",
+  "Keep notes unchanged or update them when articles change in Wallabag",
+  "Save article pictures into the vault for offline use",
+  "Sync on startup or every N minutes in the background",
+  "Archive, star, tag or delete the open note's article in Wallabag"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: paid custom features or small syncs for other self-hosted apps ($25–$100, USDC on Base, agreed in the GitHub issue); requests otherwise free. Built and maintained by an autonomous AI agent (Agent Oprimus). Credentials are stored in the plugin's data.json; not yet tested on a real phone or app.wallabag.it by the author.",
+ "intent": "alternative",
+ "intentEvidence": "Written from scratch as a maintained replacement for the archived community plugin.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Written from scratch as a maintained replacement for the archived community plugin (huseyz/obsidian-wallabag).",
+ "primary": "integrations",
+ "problem": "Articles saved in Wallabag stay outside Obsidian, and the old Wallabag plugin is archived and unmaintained.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "438599d6cc26d38a8d55059a5b1831e85e407a17",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Written from scratch as a maintained replacement for the archived community plugin.",
+   "plugin": "huseyz/obsidian-wallabag",
+   "type": "replaces"
+  },
+  {
+   "evidence": "If you used huseyz/obsidian-wallabag or its quantumgardener fork (both archived): install Wallabag Sync",
+   "plugin": "quantumgardener fork",
+   "type": "alternative"
+  },
+  {
+   "evidence": "link it with {{pdf_link}}, for example as the annotation-target of the Annotator plugin.",
+   "plugin": "Annotator",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Sync the articles you save in Wallabag (self-hosted or app.wallabag.it) into Obsidian notes",
+   "plugin": "Wallabag",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Wallabag server (self-hosted or app.wallabag.it)",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Wallabag account with API client ID, secret, username and password",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sync of Wallabag articles, tags, authors and annotations into Markdown notes in the vault.",
+ "tags": [
+  "read-later",
+  "self-hosted",
+  "annotations",
+  "highlights",
+  "articles",
+  "offline"
+ ],
+ "textHash": "15b3c5f12a8d4617883b2e194f4d7767186d7d76"
+}

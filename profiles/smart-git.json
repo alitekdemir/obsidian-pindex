@@ -1,0 +1,73 @@
+{
+ "also": [],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "stage and unstage lines and hunks",
+  "rewrite commit history",
+  "resolve merge and rebase conflicts",
+  "manage files, branches, commits and stash",
+  "work inside submodules"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; not in the community directory yet, so it must be installed manually from a release.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "git",
+ "problem": "Obsidian has no built-in git interface for staging, committing, and managing history inside the vault.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "6a17a8932276e41ab09108932ec26f744f0283b7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Ported from Smart Git, the same panel for the Herdr desktop app.",
+   "plugin": "Smart Git",
+   "type": "fork"
+  },
+  {
+   "evidence": "Inspired by lazygit (MIT, © Jesse Duffield).",
+   "plugin": "lazygit",
+   "type": "inspired"
+  },
+  {
+   "evidence": "The graph lanes follow herdr-git-graph (MIT).",
+   "plugin": "herdr-git-graph",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "git",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "ssh-agent",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Lazygit-style git panel that stages lines, rewrites history, resolves conflicts, and works inside submodules in the sidebar.",
+ "tags": [
+  "diff",
+  "keyboard-navigation",
+  "version-history",
+  "undo"
+ ],
+ "textHash": "53dc316a2bf784e530a03c40204765e1f1f20d53"
+}

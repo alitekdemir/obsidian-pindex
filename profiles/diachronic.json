@@ -1,0 +1,77 @@
+{
+ "also": [
+  "editing",
+  "markdown"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Save and compare per-note versions (stands)",
+  "Mark edits as word-level CriticMarkup suggestions",
+  "Accept, reject, and comment on changes in a sidebar",
+  "Send notes back and take over returned rounds",
+  "Optionally correct text with a chosen language model"
+ ],
+ "coreOverlap": {
+  "features": [
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Optional AI correction sends note text to a user-chosen endpoint; stands are Markdown files that appear in search and graph unless excluded; includes a command-line interface and Koda integration.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "review",
+ "problem": "Obsidian has no built-in way to review another person's edits to a Markdown note, accept or reject changes word by word, and keep a record of each review round.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "07c7263dbb69211cd54dd23d12ac7ad35f82735c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With Koda installed, Diachronic offers it three tools",
+   "plugin": "Koda",
+   "type": "integrates"
+  },
+  {
+   "evidence": "one from LLM Endpoint Manager if it is installed, otherwise one from the list in Diachronic's settings",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Koda",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "language model endpoint",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Track-changes system for Markdown notes with per-note saved stands, word-level CriticMarkup suggestions, comments, and a review sidebar.",
+ "tags": [
+  "criticmarkup",
+  "diff",
+  "version-history",
+  "comments",
+  "annotations"
+ ],
+ "textHash": "c3fc2493b40755364dea0726ce7d8f05cb80ed58"
+}

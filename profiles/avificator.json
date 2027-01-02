@@ -1,0 +1,65 @@
+{
+ "also": [
+  "images",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Convert pasted or dropped images to AVIF",
+  "Rename images with a title and date template",
+  "Update wiki and Markdown image links",
+  "Keep or remove EXIF and XMP metadata",
+  "Switch between convert, rename and off modes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an image viewer or gallery; it only converts and renames images pasted or dropped into notes.",
+ "extras": "Requires Obsidian Desktop 1.13.0 or newer and does not run on phones; originals are deleted permanently after the link is updated, and animated or multi-page images are never converted.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "attachments",
+ "problem": "Obsidian can't display HEIC photos, and pasted images stay as large PNG or JPEG files with generic names.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "1e999ebad49dccf3d21391a0a14db2a9e08734d2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "There is also AVIFicator Standalone, which does the same on computers and phones without ImageMagick",
+   "plugin": "AVIFicator Standalone",
+   "type": "alternative"
+  },
+  {
+   "evidence": "AVIFicator converts images you paste or drop into Obsidian notes to AVIF with ImageMagick",
+   "plugin": "ImageMagick",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "ImageMagick 7 (magick command)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Converts images pasted or dropped into notes to AVIF with ImageMagick and renames them from a template, updating the link.",
+ "tags": [
+  "image-compression",
+  "heic",
+  "exif",
+  "filenames",
+  "rename"
+ ],
+ "textHash": "b9fafd6413ab27af3c86f8fa3fe192749bb6da0e"
+}

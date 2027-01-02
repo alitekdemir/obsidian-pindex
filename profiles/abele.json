@@ -1,0 +1,113 @@
+{
+ "also": [
+  "tasks",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Manage tasks, logs and journals as linked notes",
+  "Track finances and time entries",
+  "Run AI agents with scoped vault access",
+  "Write and run JavaScript scripts and automations",
+  "Organize image galleries and charts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates",
+   "Bases",
+   "Sync",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is inside the plugin rather than the README; development is agent-driven and bugs are expected; sync requires a self-hosted server; keys are stored in Obsidian's keychain.",
+ "intent": "alternative",
+ "intentEvidence": "The time tracker is my replacement for Toggl",
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted to consolidate all the functionality they need into a single plugin, after years of building helpers that were hard to adapt to other workflows.",
+ "primary": "utilities",
+ "problem": "Productivity workflows in Obsidian are spread across many separate plugins and folder trees, so related notes, tasks and records are hard to keep connected.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "b2eadd937a49c93104a44151554cf2620358ed44",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "it depended heavily on the Dataview API",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "I used to use Templater, which is powerful, but I didn't find it convenient",
+   "plugin": "Templater",
+   "type": "alternative"
+  },
+  {
+   "evidence": "I used to use Firefly III, but I missed the linking Obsidian gives you",
+   "plugin": "Firefly III",
+   "type": "alternative"
+  },
+  {
+   "evidence": "The time tracker is my replacement for Toggl",
+   "plugin": "Toggl",
+   "type": "alternative"
+  },
+  {
+   "evidence": "GitHub issues, pull requests with their diffs, discussions, comparisons and files opened from links in notes",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google, iCloud or Outlook by their secret calendar link",
+   "plugin": "Google",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI model provider key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Brave web search key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub token",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "CalDAV account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "self-hosted abele-sync server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "All-in-one productivity plugin that turns tasks, logs, journals, transactions and time entries into linked notes, with AI agents and scripts.",
+ "tags": [
+  "ai-agents",
+  "time-tracking",
+  "journaling",
+  "daily-notes",
+  "templater",
+  "dataview",
+  "mcp"
+ ],
+ "textHash": "c5160cd91eae621bec98b9b8a8578be1330cdf79"
+}

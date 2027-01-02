@@ -1,0 +1,83 @@
+{
+ "also": [
+  "integrations",
+  "git"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes and attachments with a private GitHub branch",
+  "Merge independent Markdown edits and keep both copies on conflicts",
+  "Restore earlier note versions from commit history",
+  "Use system Git on desktop or direct GitHub on mobile",
+  "Optionally sync settings, themes, and CSS snippets"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general Git branch manager; it syncs vault files and attachments through a selected GitHub branch.",
+ "extras": "Requires Obsidian 1.11.4 or later. Direct GitHub mode skips Git metadata, hidden directories, plugin programs and credentials, and workspace layouts; GitHub limits Git blobs to 100 MiB; conflict comparison supports UTF-8 Markdown up to 512 KiB and 10,000 lines per version.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to sync notes and attachments across devices through a private GitHub branch while preserving both sides of conflicting edits.",
+ "profiledAt": "2026-12-01",
+ "provider": "Baidu",
+ "readmeHash": "5abfe6f1165343457835eedf9a2d901468a13126",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync notes and attachments between desktop and mobile through a private GitHub repository.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The sync panel uses system Git with an existing desktop checkout.",
+   "plugin": "Git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GitHub",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub fine-grained token",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Git-based vault sync plugin that syncs notes and attachments with a private GitHub branch on desktop and mobile, keeping both copies when edits conflict.",
+ "tags": [
+  "github",
+  "two-way-sync",
+  "conflict-resolution",
+  "version-history",
+  "offline"
+ ],
+ "textHash": "039b7c86e6f92ced3081c73c99c0397cf0491d3c"
+}

@@ -1,0 +1,67 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Syncs vault files both ways with a Google Drive folder",
+  "Links a phone by pasting a one-time setup token and code",
+  "Keeps both versions as conflict copies named with device and time",
+  "Stops sync when a large share of files disappears at once",
+  "Syncs a Drive folder shared by someone else"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "One-time setup takes about 15 minutes and requires creating a free Google Cloud project with the Drive API enabled and the OAuth consent screen set to In production. The plugin requests full Google Drive access. Android is untested. Enabling config-folder sync uploads other plugins' data.json files, which may hold API keys.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to keep a vault identical across devices through the user's own Google Drive storage.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "a2930911781e63a92673dfaed37cadaf2e312da8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Keep your Obsidian notes the same on all your devices by saving them in your own Google Drive.",
+   "plugin": "Google Drive",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google OAuth client ID and client secret",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Two-way sync between an Obsidian vault and a Google Drive folder, using the user's own Google OAuth credentials on desktop and iOS.",
+ "tags": [
+  "google-drive",
+  "two-way-sync",
+  "oauth",
+  "ios",
+  "conflict-resolution",
+  "privacy"
+ ],
+ "textHash": "0ed599085c2a8adadf544b441facfa7226e1704d"
+}

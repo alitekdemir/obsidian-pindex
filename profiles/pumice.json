@@ -1,0 +1,63 @@
+{
+ "also": [
+  "publishing",
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files with a self-hosted server over one persistent WebSocket",
+  "Browse sync history and recover earlier file versions",
+  "Take automatic local snapshots with retention",
+  "Publish selected folders to a site with custom domain and appearance options",
+  "Share vaults and collaborate on published sites with other accounts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "Publish"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Requires a separately run pumice-server (Python/Twisted) and Obsidian 1.13.4+; the vault's folder name is its identity on the server, so every device must use the same folder name. Plugin code and plugin data sync are off by default because they carry executable code and possible plaintext secrets.",
+ "intent": "improve",
+ "intentEvidence": "modeled on Obsidian's own built-in Sync plugin, so an edit on one device shows up on another right away",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted sync to be instant regardless of how many files the vault contains.",
+ "primary": "syncing",
+ "problem": "Vaults have no way to sync instantly across devices, keep version history and publish selected folders through a server the user runs themselves.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "bfa513c84786e872a14a823f4d24dddcd2f36073",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "modeled on Obsidian's own built-in Sync plugin",
+   "plugin": "Obsidian's own built-in Sync plugin",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "pumice-server",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Self-hosted sync plugin that keeps a vault in sync with a pumice-server over a persistent WebSocket, with version history, publishing and vault sharing.",
+ "tags": [
+  "self-hosted",
+  "obsidian-sync",
+  "version-history",
+  "end-to-end-encryption",
+  "conflict-resolution"
+ ],
+ "textHash": "cb8276d55ef648333f6da624857299e49359aff6"
+}

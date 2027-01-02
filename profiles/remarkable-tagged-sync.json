@@ -1,0 +1,120 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync tagged reMarkable notebooks, PDFs and EPUBs into mapped vault folders as Markdown notes",
+  "Transcribe handwriting locally via Apple Vision, a self-run local server, or a managed local model",
+  "Extract PDF highlights, underlines and margin notes as quoted annotations with stable block IDs",
+  "Send notes and PDFs from the vault to the tablet for markup and sync back",
+  "Write tablet highlights back to Zotero and push highlights to Readwise"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: core sync is free; Tagged Sync Pro (€24 one-time, no subscription) gates cloud transcription, unlimited tag mappings, direct USB/Wi-Fi sync without the reMarkable cloud, Zotero write-back, Readwise push and Actions tasks. Desktop only; sync is one-way reMarkable to Obsidian by design, and the plugin is unofficial, not affiliated with reMarkable AS.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Handwritten reMarkable notes, PDF annotations and EPUB highlights stay locked on the tablet and never reach Obsidian as searchable Markdown.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "e2d8c7f720789fe62ab175c993bd16e47ade4af1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Readwise",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The lines are in the format of the Tasks plugin",
+   "plugin": "Tasks plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install and start Ollama, LM Studio, or any other server that speaks the OpenAI /chat/completions API",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "reMarkable account with cloud sync",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "zotero.org API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Zotero desktop app",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Readwise account with API access",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Readwise access token",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Tagged Sync Pro licence",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio local server",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "cloud transcription provider API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "One-way sync of tagged reMarkable notebooks, PDFs and EPUBs into Obsidian as Markdown, with locally transcribed handwriting and quoted highlights.",
+ "tags": [
+  "zotero",
+  "readwise",
+  "tasks-plugin",
+  "ollama",
+  "handwriting",
+  "epub",
+  "pdf-annotation",
+  "ssh"
+ ],
+ "textHash": "ef85f39392a26021eb3dcbe9ea3c7f6f504b7e81"
+}

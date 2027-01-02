@@ -1,0 +1,63 @@
+{
+ "also": [
+  "import",
+  "charts"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import Apple Health Export.zip or Export.xml as a stream",
+  "Show metric tiles, time series charts and workouts in a dashboard",
+  "Compare two metrics on one chart",
+  "Embed metric charts, figures and tables in notes via code block",
+  "Write health values into daily note properties"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (isDesktopOnly); no network calls; the derived health-cache.json in the plugin folder holds health data and the README tells users to gitignore it; CLI answers include health data; documentation, getting-started and troubleshooting pages live outside the README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Apple's Export.xml easily reaches several gigabytes and ordinary XML parsers load all of it into memory and crash, so the author parses it as a stream and stores only compact daily aggregates.",
+ "primary": "integrations",
+ "problem": "Apple Health exports run to several gigabytes of XML that ordinary parsers cannot load, and the data has no view inside Obsidian.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "4b69a6cfa46553a64d3d8f486cb6d6074a1a4a0e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "so Bases and Dataview can combine them with the rest of your vault",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Apple Health export (Export.zip or Export.xml from the iPhone Health app)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Imports Apple Health export files and shows metrics, workouts and sleep as charts, tables and note code blocks.",
+ "tags": [
+  "fitness",
+  "dashboard",
+  "statistics",
+  "svg",
+  "daily-notes",
+  "cli"
+ ],
+ "textHash": "070eb7c6bbe012728acfffcd2595466995988f86"
+}

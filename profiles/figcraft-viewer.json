@@ -1,0 +1,67 @@
+{
+ "also": [
+  "images",
+  "attachments"
+ ],
+ "audience": [
+  "designers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "View .figcraft design files with zoom and pan",
+  "Embed whole designs, frames, pages, or named layers",
+  "Crop a selected area and copy its embed link",
+  "Open a design in FigCraft for editing",
+  "Set embed width in pixels"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Unofficial plugin, desktop only, tested only on Windows (macOS and Linux untested). Embedding relies on an Obsidian feature that is not part of its public API. Drawn images are cached in a temporary folder outside the vault and deleted after 7 days; no network use or data collection.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian cannot display FigCraft design files, so designs cannot be reviewed or referenced inside notes.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "e23d7fb3bb97c79dd07be6eafbeb3bb2dea073b7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin draws designs with the figcraft-cli program that comes with it",
+   "plugin": "FigCraft",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "FigCraft",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "figcraft-cli",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Viewer for FigCraft design files that embeds whole designs, single frames, or cropped areas in notes.",
+ "tags": [
+  "embeds",
+  "image-viewer",
+  "cli"
+ ],
+ "textHash": "8db204d53742bd0583a44607f805d56b32cdbe73"
+}

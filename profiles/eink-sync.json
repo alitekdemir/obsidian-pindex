@@ -1,0 +1,100 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync reMarkable documents and notebooks over SFTP or Syncthing",
+  "Extract PDF text highlights into markdown notes with backlinks",
+  "Render pen strokes and notebook pages as embedded PNG images",
+  "Manage the tablet library from the sidebar: browse, search, archive, delete",
+  "Run local handwriting OCR to make notebook pages searchable"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Despite the name, it syncs reMarkable tablets only, not e-ink devices in general.",
+ "extras": "Enabling Developer Mode for SSH factory-resets the tablet, so back up first.",
+ "intent": "alternative",
+ "intentEvidence": "No reMarkable Cloud required.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "reMarkable documents, notebooks, and highlights stay trapped on the tablet or require reMarkable Cloud to reach Obsidian.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "642ba5cd0729ec4db7fd3de0f3fa1a856aab8664",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "No reMarkable Cloud required.",
+   "plugin": "reMarkable Cloud",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Provides continuous background sync as an alternative to SFTP",
+   "plugin": "Syncthing",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The Search handwriting (OCR) setting needs Tesseract plus two Python packages.",
+   "plugin": "Tesseract",
+   "type": "integrates"
+  },
+  {
+   "evidence": "E-Ink Sync uses rmscene to parse those files and PyMuPDF to match highlight coordinates with PDF text.",
+   "plugin": "rmscene",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Extracts text from PDF pages and renders page images",
+   "plugin": "PyMuPDF",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Notes written by the pre-rename plugin (which used <!-- remarkable-bridge:start/end -->) are still recognised",
+   "plugin": "remarkable-bridge",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python 3.10+",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "reMarkable SSH access",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Syncthing",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Tesseract 5.x",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "reMarkable-to-Obsidian sync that transfers documents, notebooks, and highlights over SFTP or Syncthing, no reMarkable Cloud required.",
+ "tags": [
+  "syncthing",
+  "ssh",
+  "highlights",
+  "backlinks",
+  "handwriting",
+  "tesseract"
+ ],
+ "textHash": "60a5010fab40b7470354653228f1f891c9eef827"
+}

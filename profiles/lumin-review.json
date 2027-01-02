@@ -1,0 +1,60 @@
+{
+ "also": [
+  "review",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export a note to PDF and upload it to Lumin",
+  "Download reviewer comments into a new feedback note",
+  "Group comments under the matching note headings",
+  "Turn each comment into a tickable task with author, page and date",
+  "Open the reviewed document in the browser"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.11.4 or later; making a PDF from a note only works on desktop. Uploads are capped at 20 MB on free Lumin plans and 200 MB on paid plans. The share link for reviewers must be turned on in Lumin itself, since the API does not offer it. The API key is stored in Obsidian's secret storage as lumin-api-key.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Reviewers who don't use Obsidian can't comment on a note directly, and their feedback has to be gathered back into the vault by hand.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "155a75ac5efb57c9fdb9a09536258c69be4c67eb",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Lumin account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Lumin API key",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Lumin",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Sends a note as a PDF to Lumin for outside review, then writes returned comments into a new note grouped by the sections they cover.",
+ "tags": [
+  "comments"
+ ],
+ "textHash": "f8b2f2e24dd1423a856e84bc82939a2003cefc57"
+}

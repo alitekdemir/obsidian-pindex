@@ -1,0 +1,73 @@
+{
+ "also": [
+  "backup",
+  "collaboration"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes in real time across PC, mobile, and web devices",
+  "Sync attachments and configuration files across devices",
+  "Share notes via one-click links with friends",
+  "Restore notes to historical versions and recover trash contents",
+  "Provide REST and MCP services to build a personal AI knowledge base"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Requires deploying the separate Fast Note Sync Service server; the configuration sync feature is in testing phase; large attachments may cause sync delays.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Keeping notes, attachments, and settings synced across PC, mobile, and web without manually copying files or losing offline edits.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "fdaf373d4fef2d60a72fcdd338b238c6ae83ea59",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Requires a standalone server: Fast Note Sync Service",
+   "plugin": "Fast Note Sync Service",
+   "type": "integrates"
+  },
+  {
+   "evidence": "you can directly use a third-party repository (like WebDav) for certain types of attachments without uploading via the server",
+   "plugin": "WebDav",
+   "type": "integrates"
+  },
+  {
+   "evidence": "also supports backup, mirroring, and Git synchronization",
+   "plugin": "Git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Fast Note Sync Service",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 3
+ },
+ "summary": "Real-time multi-device sync plugin for Obsidian vaults with backup, version history, shareable links, and REST/MCP integrations via a standalone server.",
+ "tags": [
+  "mcp",
+  "rest-api",
+  "webdav",
+  "self-hosted",
+  "version-history",
+  "conflict-resolution"
+ ],
+ "textHash": "4910b2247200addee100773b13af76146e4e735f"
+}

@@ -1,0 +1,146 @@
+{
+ "also": [
+  "integrations",
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Run ready-made AI actions on selected text",
+  "Save AI chats into Markdown notes",
+  "Maintain long-term memory as vault notes",
+  "Connect to Claude Code, Codex, API gateways and local LLMs",
+  "Use mail and calendar connectors from chat and instructions"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer",
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No telemetry or Neurodian account; API keys are kept in Obsidian secret storage. Formerly Claude Note CLI. Verified on macOS only; Windows and Linux are supported by design but not yet verified.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian notes lack built-in AI actions and a durable, searchable record of AI conversations.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "a22ac6b0aec54dc8bbc0e5c3a591ca3891a42583",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Runs the Claude Code and Codex programs you installed and signed in to",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Codex runs your local codex exec non-interactively with the Codex sign-in chosen in the settings",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Choose the provider OpenRouter, then pick the service you use",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "run on a model on your own computer with Ollama or LM Studio",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Gmail, Google Calendar, Google Drive, Notion, Slack, GitHub and many more",
+   "plugin": "Gmail",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Gmail, Google Calendar, Google Drive, Notion, Slack, GitHub and many more",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "if another plugin already draws music-abc blocks (such as ABC Music Notation), that plugin keeps drawing them",
+   "plugin": "ABC Music Notation",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the checklist of Manage tasks is written in the Tasks plugin’s format",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The Dataview format ([due:: 2026-12-10]) can be chosen instead",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "question::answer lines for Spaced Repetition",
+   "plugin": "Spaced Repetition",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenRouter or another API gateway",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "ffmpeg",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "yt-dlp",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "whisper.cpp",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "AI assistant and action suite that runs ready-made AI actions on notes, saves chats as notes, and connects to Claude Code, Codex, API gateways or local LLMs.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "claude-code",
+  "codex",
+  "openrouter",
+  "local-llm",
+  "mcp",
+  "transcription"
+ ],
+ "textHash": "fd2bbe9413ed4e843b10f9099fffed53276aa856"
+}

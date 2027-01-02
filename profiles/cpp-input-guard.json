@@ -1,0 +1,53 @@
+{
+ "also": [
+  "editing",
+  "markdown"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Escapes <, [, *, _, ==, backslash and preprocessor # while typing",
+  "Applies the same escaping rules to pasted text",
+  "Repairs a note, a selection or the whole vault",
+  "Skips fenced code blocks, inline code and YAML frontmatter",
+  "Backs up notes before repair and restores earlier versions"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a C++ compiler, linter or code checker; it only escapes Markdown trigger characters in note text.",
+ "extras": "Bilingual README in English and Chinese; MPL-2.0; escaping rewrites the note source so raw text gains backslashes; works in edit mode only, so existing notes need a repair run; vault-wide repair also scans backup folders kept inside the vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "formatting",
+ "problem": "Markdown gives a second meaning to characters C++ uses constantly, so angle brackets swallow text, brackets vanish, == highlights, asterisks become emphasis and #include lands in the tag pane.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "bdef8dddd749b17f7c1cbe9bc5a2a4a57bc666d1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "add Yaki-Blake/Cpp-Input-Guard as a beta plugin via BRAT",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Escapes Markdown trigger characters such as <, [, *, _, == and preprocessor # in C++ notes as you type or paste, and repairs existing notes.",
+ "tags": [
+  "code-blocks",
+  "highlights"
+ ],
+ "textHash": "09b0cc159122c00560bfdb18a14689c1183c2269"
+}

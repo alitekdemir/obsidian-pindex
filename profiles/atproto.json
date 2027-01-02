@@ -1,0 +1,73 @@
+{
+ "also": [
+  "integrations",
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files between devices through an AT Protocol account",
+  "Encrypt contents, names, folders and dates on the device before upload",
+  "Keep, compare and restore versions of each file, including deleted ones",
+  "Merge concurrent edits and keep both sides of a conflict",
+  "Expose sync, history and conflict commands to the Obsidian command line interface"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "full"
+ },
+ "disambiguation": "Not a reader for AT Protocol posts; it syncs the vault itself through an AT Protocol account.",
+ "extras": "No published version yet: the plugin must be built and copied into the vault by hand. Needs Obsidian 1.13 or later and a server offering AT Protocol Spaces. Nothing is ever erased from the server, so history only grows; a first sync can take days at 1,000 uploads a day. The README documents what the server can still see and what encryption does not protect, and warns that the Obsidian CLI can read notes and keys.",
+ "intent": "alternative",
+ "intentEvidence": "Compare with the other plugins that sync through the AT Protocol",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Syncing a vault through an AT Protocol account usually means no version history, no restore of deleted files and no way to compare conflicting edits.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "c5a0670726491ec27d0a12ef9dba73ca924efb96",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Compare with the other plugins that sync through the AT Protocol",
+   "plugin": "PDS Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Compare with the other plugins that sync through the AT Protocol",
+   "plugin": "ATProto Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Compare with the other plugins that sync through the AT Protocol",
+   "plugin": "ATProto Spaces Sync",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "AT Protocol account on a server that offers Spaces",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Encrypted vault sync through an AT Protocol account, with version history, conflict handling and deleted-file restore.",
+ "tags": [
+  "end-to-end-encryption",
+  "version-history",
+  "conflict-resolution",
+  "cli",
+  "bluesky"
+ ],
+ "textHash": "805db51c0b82a7418a9bfe87ef2a30ec759969ac"
+}

@@ -1,0 +1,83 @@
+{
+ "also": [
+  "research",
+  "writing"
+ ],
+ "audience": [
+  "academics",
+  "researchers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Search references across multiple bibliography databases",
+  "Insert Pandoc-style citations and note links",
+  "Create and re-sync literature notes from Handlebars templates",
+  "Import Zotero PDF annotations and highlights into notes",
+  "List cited references in a sidebar for the active note"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "README documents network use, file and clipboard access, and states no telemetry; bibliography files may be read from outside the vault on desktop; full documentation lives in the docs/ directory.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to search a reference library, insert formatted citations, or generate and update literature notes from reference metadata.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "44dd7807b58dcebeb63204c7c9d5caf77deaa59a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "it can load references live from a running Zotero or from Readwise",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "import highlights and documents from Readwise as citable entries",
+   "plugin": "Readwise",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Export your bibliography from Zotero + Better BibTeX, Mendeley, or Paperpile",
+   "plugin": "Better BibTeX",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Readwise",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Readwise access token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Searches Zotero, Readwise and bibliography files to insert citations, links and templated literature notes into Obsidian.",
+ "tags": [
+  "zotero",
+  "citations",
+  "readwise",
+  "bibtex",
+  "literature-notes"
+ ],
+ "textHash": "6949fe7f6a3c4827e89f6a0953930a462df6f51b"
+}

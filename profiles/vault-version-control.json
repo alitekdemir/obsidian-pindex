@@ -1,0 +1,62 @@
+{
+ "also": [
+  "attachments",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Stage files and create Git commit snapshots",
+  "Browse file history and restore earlier versions",
+  "Compare text files with side-by-side diffs",
+  "Manage branches and fetch or push to a remote",
+  "Clean up orphaned attachments, empty folders and trash"
+ ],
+ "coreOverlap": {
+  "features": [
+   "File recovery",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an automatic backup or cloud sync service; it drives a local Git repository and also bundles attachment cleanup tools.",
+ "extras": "Desktop only (Obsidian 1.7.2+, Git 2.29+); attachment cleanup features work without a repository. TypeScript source is kept in a private repository, only compiled files are public. Optional donation links, no telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "git",
+ "problem": "Tracking note versions and cleaning up stray attachments normally means leaving Obsidian for a terminal or external Git client.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "5717b86e249c77f2daddf2e3b086391d60538ee6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin uses the installed Git executable",
+   "plugin": "Git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 2
+ },
+ "summary": "Desktop plugin that manages a vault's local Git history — commits, file history, diffs, branches and remotes — plus attachment cleanup tools.",
+ "tags": [
+  "version-history",
+  "diff",
+  "trash",
+  "broken-links"
+ ],
+ "textHash": "1ba631cf3d9bbdfd0a3cd541998e84a83c94eb83"
+}

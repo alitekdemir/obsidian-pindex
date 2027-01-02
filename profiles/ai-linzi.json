@@ -1,0 +1,114 @@
+{
+ "also": [
+  "integrations",
+  "publishing"
+ ],
+ "audience": [
+  "content creators",
+  "business coaches"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with AI Linzi in a sidebar",
+  "Search vault files locally",
+  "Create and update notes with confirmation",
+  "Generate article illustrations",
+  "Format and publish WeChat articles"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only and requires Obsidian 1.11.4 or later. Cloud features need an AI Linzi account and connection key, and some AI features need paid credits. Local program execution is disabled by default. The public repository is a thin client; prompts and orchestration are closed source.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian users working with a business-coaching service lack an in-app assistant that can search their vault, create content, and publish to WeChat without leaving Obsidian.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "6854051c8d4597230836d848a6afc9b21afd4a6a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Format WeChat articles and send them to a configured WeChat draft box.",
+   "plugin": "WeChat",
+   "type": "integrates"
+  },
+  {
+   "evidence": "When a user explicitly selects Fish Audio for Article to Video narration",
+   "plugin": "Fish Audio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "checks for existing Node.js 22+, FFmpeg/FFprobe, and HyperFrames 0.8.15 installations",
+   "plugin": "HyperFrames",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "AI Linzi account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI Linzi connection key",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "AI Linzi credits or paid entitlement",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "WeChat",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Fish Audio API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 22+",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "FFmpeg/FFprobe",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "HyperFrames 0.8.15",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "AI assistant that connects a business-coaching service to a local Obsidian vault for chat, search, content creation, illustrations, and WeChat publishing.",
+ "tags": [
+  "ai-chat",
+  "wechat",
+  "xiaohongshu",
+  "agent-skills",
+  "rag",
+  "image-generation",
+  "local-first",
+  "privacy"
+ ],
+ "textHash": "fc9cb93adf19682523048c22cc8bd32b4e0d7059"
+}

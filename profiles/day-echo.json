@@ -1,0 +1,77 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Display daily notes as a scrollable month or year timeline",
+  "Open source notes or create today's note from the timeline",
+  "Rate energy and mood into note YAML properties",
+  "Record location and weather into daily note properties",
+  "Jump between previous and next daily entries in the editor"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, requires Obsidian 1.13.0+. Location and weather recording is on by default and sends coordinates to BigDataCloud/Open-Meteo, or your IP to ip-api.com over unencrypted HTTP; the feature sits under a settings section labeled 'Advanced (Beta)'. With custom date formats, the today-button and ratings can create a second file for the same day.",
+ "intent": "improve",
+ "intentEvidence": "In Settings → Core plugins, enable Daily notes. Check its New file location.",
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Obsidian has no built-in way to browse daily notes as one continuous journal; entries stay scattered as separate files.",
+ "profiledAt": "2026-12-21",
+ "provider": "Decart",
+ "readmeHash": "17dd3349738cd1b6a2448f1544ed8ff261287297",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Day Echo reads that folder and its subfolders on startup.",
+   "plugin": "Daily notes",
+   "type": "extends"
+  },
+  {
+   "evidence": "Day Echo sends coordinates to BigDataCloud for a place name",
+   "plugin": "BigDataCloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "falls back to IP lookup via ip-api.com over HTTP",
+   "plugin": "ip-api.com",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Open-Meteo receives coordinates for weather forecasts.",
+   "plugin": "Open-Meteo",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Daily notes (core plugin)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Timeline view that gathers daily notes into a scrollable month or year journal, with mood, energy, location and weather recording.",
+ "tags": [
+  "daily-notes",
+  "timeline",
+  "journaling",
+  "mood-tracking",
+  "weather",
+  "yaml"
+ ],
+ "textHash": "b497ecbd6f1efa35f2d353487616213d15851ade"
+}

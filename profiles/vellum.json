@@ -1,0 +1,72 @@
+{
+ "also": [
+  "canvas"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Lay out app screens on device frames with blocks and items",
+  "Share screen JSON files with a coding agent",
+  "Review agent changes and mocks before accepting",
+  "Measure, snap and annotate layouts",
+  "Export screens as PNG, SVG or PDF"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a paper or writing tool; it lays out app screens on device frames for coding agents.",
+ "extras": "Distributed as a beta plugin via BRAT; ships a VELLUM.md agent guide and a Claude Code skill. Network is used only to show https images.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "drawing",
+ "problem": "Mockups made in chat artifacts or canvases live in the conversation, so hand edits are lost and agent changes replace the page without review.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "b4433b6691de1ab2c2dbb8612cfdde8b6e3077c5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Any agent that reads and writes files will do: Claude Code, Codex, Cursor.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Any agent that reads and writes files will do: Claude Code, Codex, Cursor.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Any agent that reads and writes files will do: Claude Code, Codex, Cursor.",
+   "plugin": "Cursor",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "coding agent (Claude Code, Codex, Cursor)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Design tool that lays out app screens on real device frames as small JSON files a coding agent can read, edit and build from.",
+ "tags": [
+  "ai-agents",
+  "claude-code",
+  "codex",
+  "cursor",
+  "png",
+  "svg"
+ ],
+ "textHash": "e6a0f3e6aab172bcab329b0e34bbf1120e1096f6"
+}

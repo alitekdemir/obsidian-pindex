@@ -1,0 +1,71 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create clickable JW Library links from typed Bible references via /b command mode or silent mode",
+  "Insert Bible quotes for links from imported Bibles or wol.jw.org online fallback",
+  "Convert jwpub://, publication, and jw.org web links to jwlibrary:// links offline",
+  "Link unlinked plain-text Bible references in a selection",
+  "Customize link styling, language, and Bible quote templates"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Slash commands"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.13.0 or later. README lists known conflicts with Iconize and Various Complements; full language list and adding languages live in LOCALIZATION.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Bible references typed in notes stay plain text with no way to open them directly in JW Library.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "eba052750b4cd0117bea582ea3af6a9d6d18a4ad",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Instantly create, convert, and enrich Bible references with direct links to JW Library.",
+   "plugin": "JW Library",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the plugin requests the chapter from wol.jw.org using the book, chapter and language",
+   "plugin": "wol.jw.org",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "JW Library",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "wol.jw.org",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Bible reference linker that turns typed references into clickable JW Library links, inserts quotes, converts existing links, and links unlinked references.",
+ "tags": [
+  "bible",
+  "scripture",
+  "quotes",
+  "multilingual",
+  "offline"
+ ],
+ "textHash": "ab751745c9390205e794ced193dafc67822f43bf"
+}

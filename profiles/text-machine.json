@@ -1,0 +1,94 @@
+{
+ "also": [
+  "integrations",
+  "writing"
+ ],
+ "audience": [
+  "newsletter writers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Collect links from Gmail labels and RSS/Atom feeds",
+  "Extract article text, authors, and publication dates",
+  "Select and rewrite articles with customizable AI prompts",
+  "Generate a Markdown newsletter note with citations and links",
+  "Create a black-and-white illustration through OpenAI"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general text editor or formatter; it collects sources and drafts an illustrated newsletter.",
+ "extras": "Free and MIT-licensed; AI API usage is billed separately. Requires a manually placed Google OAuth client file. It prepares a note for review and does not publish to Substack.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Building a curated, cited newsletter from email alerts and feeds requires switching tools and manually copying links and article text.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "9051f23bc62e1511ce9c3add9864d4790fb4a3f0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connexion Gmail : cette version exige un client OAuth Google pour ordinateur, avec l’API Gmail activée.",
+   "plugin": "Gmail",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Les réglages reprennent le fonctionnement de Finition",
+   "plugin": "Finition",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Une adresse Substack est convertie en adresse de flux.",
+   "plugin": "Substack",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Gmail",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google OAuth client",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Collects articles from Gmail labels and RSS feeds, then uses AI to draft an illustrated Markdown newsletter note in the vault.",
+ "tags": [
+  "email",
+  "rss",
+  "openai",
+  "anthropic",
+  "claude-code",
+  "codex",
+  "image-generation"
+ ],
+ "textHash": "dffbfdfd2a2a2631a549c53df6e3578bf3cdd0fd"
+}

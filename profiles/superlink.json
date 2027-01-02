@@ -1,0 +1,86 @@
+{
+ "also": [
+  "import",
+  "annotation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import highlights and digests from .snbak backups",
+  "Merge highlights into Bookdrop book notes or separate SuperLink notes",
+  "Save handwritten comments as cropped images or recognized text",
+  "Browse and read .note notebooks in a viewer with page thumbnails and links",
+  "Insert recognized text or page images into a Markdown note"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general link or backlink tool; it moves Supernote reading data into the vault and displays Supernote notebooks.",
+ "extras": "Folder access outside the vault and Apple handwriting recognition are desktop-only; iPad and phone use vault files only. Claude handwriting recognition sends data to api.anthropic.com with the user's own key. Beta builds are installable through BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Reading done on a Supernote e-ink device stays on the device, so its highlights, digests and handwritten comments never reach the vault where book notes live.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "c87361e7d93bf858d1ce7984194507fcde90dd1b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If you have a book note made with Bookdrop, highlights go into that note",
+   "plugin": "Bookdrop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ExCalibre writes under ### Calibre in the same ## Highlights section",
+   "plugin": "ExCalibre",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Parsing and rendering of .note/.mark files uses Brandon Philips' supernote-typescript",
+   "plugin": "supernote-typescript",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Supernote device",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Dropbox, Google Drive, OneDrive or Supernote Cloud",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Bookdrop",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Imports Supernote book highlights, digests and handwritten comments into Obsidian notes, and opens .note notebooks in a built-in viewer.",
+ "tags": [
+  "highlights",
+  "handwriting",
+  "e-ink",
+  "dropbox",
+  "epub",
+  "claude"
+ ],
+ "textHash": "637d6f540bdb112253eb57efe40829b9d935fc35"
+}

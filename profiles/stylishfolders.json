@@ -1,0 +1,77 @@
+{
+ "also": [
+  "files",
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show folders as nested color-coded cards",
+  "Add custom subfolders, labels and colors",
+  "Save and apply JSON folder templates",
+  "Move, rename, merge and delete files",
+  "Create notes, canvases, bases and code files from cards"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not only a folder-color theme; it also moves, renames, merges and deletes real files in the vault.",
+ "extras": "Changes real files: applying a template, removing a folder from the hierarchy or renaming a folder moves folders and files in the vault. Drag and drop needs a mouse or stylus; touch screens are not supported. The VSCode/Terminal buttons and the settings shortcut use internal Obsidian APIs and fall back to a notice.",
+ "intent": "improve",
+ "intentEvidence": "The navigator opens in the left sidebar, next to the native file explorer",
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "folders",
+ "problem": "The native file explorer gives no color, labels or custom structure, so large folder-based vaults are hard to scan at a glance.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "336c863d1018b2958fa281337a1d27b884f4180f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "VSCode Editor (vscode-editor) – opens the file with that plugin's editor.",
+   "plugin": "VSCode Editor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Terminal (terminal) – runs one of that plugin's \"open terminal\" commands.",
+   "plugin": "Terminal",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "VSCode Editor",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Terminal",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Folder navigator that shows the vault as colored, collapsible cards with custom subfolders, JSON templates and file actions.",
+ "tags": [
+  "color-coding",
+  "folder-structure",
+  "file-explorer",
+  "drag-and-drop",
+  "zettelkasten"
+ ],
+ "textHash": "d7312112f4662ae2c93a8044185de23ccdc5943d"
+}

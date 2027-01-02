@@ -1,0 +1,67 @@
+{
+ "also": [
+  "publishing",
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Preview local .html files with relative assets",
+  "Edit HTML source and search within the page",
+  "Publish HTML to self-hosted links that sync on save",
+  "Assign custom slugs with 302 redirects for old URLs",
+  "Password-protect shared pages"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not only a link-sharing tool; it also previews, edits, and searches local HTML files fully offline.",
+ "extras": "Sharing needs the bundled Cloudflare Worker + D1 backend deployed (free tier); local reading and editing make no network requests. README also includes a Chinese section.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "html",
+ "problem": "Obsidian cannot open .html files natively, and sharing a rendered HTML page means exporting and re-uploading it by hand after every edit.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "28fe4c1f8a19da8ebb98f0ecb1da0c769e9344ed",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "uploaded to your self-hosted Cloudflare Worker + D1 database",
+   "plugin": "Cloudflare Worker",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Cloudflare Worker + D1 backend",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Worker API token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Previews, edits, and searches local HTML files in the vault and publishes them to self-hosted links that auto-sync on save.",
+ "tags": [
+  "self-hosted",
+  "cloudflare-workers",
+  "share-links",
+  "password-protection",
+  "offline"
+ ],
+ "textHash": "6ed317b491317c84b93e7c5ba0d03cc3eaade939"
+}

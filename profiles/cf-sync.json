@@ -1,0 +1,76 @@
+{
+ "also": [
+  "collaboration"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes and attachments across devices",
+  "Edit same Markdown note concurrently",
+  "Show live cursors and selections",
+  "Store latest files in R2 bucket",
+  "Sync offline changes on reconnect"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "No end-to-end encryption; the server can read synced content stored as regular files in R2. Cloudflare charges may apply, and collaboration latency targets are unmeasured and still need testing.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Users need a way to sync a vault across devices and edit the same note concurrently through a server they host themselves.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "b98f44e82f3a742e76216ac61ddd246606cd6d7b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "syncs notes and attachments across devices using Cloudflare Workers, Durable Objects, and R2",
+   "plugin": "Cloudflare Workers",
+   "type": "integrates"
+  },
+  {
+   "evidence": "using Workers, Durable Objects, R2, and Cloudflare Access with Managed OAuth",
+   "plugin": "Cloudflare Access",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Cloudflare account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 24",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Self-hosted sync plugin that syncs notes and attachments across devices via Cloudflare Workers, Durable Objects, and R2, with concurrent editing.",
+ "tags": [
+  "cloudflare",
+  "cloudflare-workers",
+  "self-hosted",
+  "two-way-sync",
+  "offline",
+  "oauth",
+  "ios",
+  "android"
+ ],
+ "textHash": "b68e29b6ed0f9466e331754f69ce1e862ca94056"
+}

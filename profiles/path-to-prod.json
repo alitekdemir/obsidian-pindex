@@ -1,0 +1,72 @@
+{
+ "also": [
+  "integrations",
+  "visualization"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Forecast goal and epic completion dates",
+  "Simulate stage durations with Monte Carlo",
+  "Match comparable historical Jira tickets",
+  "Render sprint-aware Gantt timelines",
+  "Alert on important work versus targets"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a deployment or release-automation tool; it only forecasts when Jira work will reach production.",
+ "extras": "Requires Obsidian 1.11.4 or later; settings appear in Settings search on 1.13+. No telemetry or developer-operated server. Jira token stored in Obsidian SecretStorage, but older data.json backups may retain plaintext tokens that should be rotated. Forecast dates are probabilistic planning aids, not commitments.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "Teams need probabilistic completion dates for Jira goals and epics inside Obsidian but lack a story-point-free way to model capacity and calendars.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "d1fee7e9bbf80f10d935c7b8259f5823272f2197",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Reads goal and historical tickets with configurable JQL.",
+   "plugin": "Jira",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Jira",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Jira token (personal access token or API token)",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Atlassian account (for Cloud API token Basic auth)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Forecasting plugin that predicts Jira goal and epic completion dates across development, staging, and production using capacity-aware simulation.",
+ "tags": [
+  "jira",
+  "gantt",
+  "milestones",
+  "scheduling",
+  "ics"
+ ],
+ "textHash": "aa51a6b8a832b230e9b5eadcf524143c8cb38d08"
+}

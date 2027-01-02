@@ -1,0 +1,90 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish notes as web pages",
+  "Share Bases, canvases, and drawings",
+  "Manage share links and revocation",
+  "Apply themes and encryption to shared pages",
+  "Control sharing from note properties"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Publish",
+   "Canvas",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "GitHub Pages sharing is public; encrypted notes still upload images and drawing fonts unencrypted, shared Bases publish all matching rows, CMDSPACE is invite-only, and full manuals are linked externally.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Obsidian notes stay local, so sharing a single note, Base, canvas or drawing as a web page requires choosing a host and privacy settings.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "e0230ceff037e6dc0b0164ab60d8c3721a3cec8a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Use GitHub Pages by default or choose a compatible managed/self-hosted backend.",
+   "plugin": "GitHub Pages",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Share Excalidraw drawings, canvases (pan/zoom viewer), and Bases (evaluated tables/cards), not just notes.",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The CMDSPACE managed instance is invite-only.",
+   "plugin": "CMDSPACE",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Diagrams on shared pages are drawn by Pele (MIT, Obsidian), loaded from jsDelivr at the version pinned in vendor/cmds-pele/cmds-pele.version.json.",
+   "plugin": "Pele",
+   "type": "integrates"
+  },
+  {
+   "evidence": "falling back to Mermaid for any diagram Pele cannot draw.",
+   "plugin": "Mermaid",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub Pages",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "CMDSPACE",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Publishing plugin that shares notes, Bases, canvases and Excalidraw drawings to the web via GitHub Pages or other backends.",
+ "tags": [
+  "github-pages",
+  "share-links",
+  "end-to-end-encryption",
+  "excalidraw",
+  "mermaid",
+  "self-hosted",
+  "supabase"
+ ],
+ "textHash": "3e6209953373de46a953da871729e908b18dca3d"
+}

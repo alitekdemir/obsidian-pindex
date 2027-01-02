@@ -1,0 +1,75 @@
+{
+ "also": [
+  "backup",
+  "collaboration"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files through S3-compatible storage, WebDAV or Google Drive",
+  "Encrypt file contents and the file list with a passphrase",
+  "Resolve conflicts with side-by-side diffs and a three-way merge editor",
+  "Restore past versions, deleted files and whole-vault timeline points",
+  "Share folders and edit notes live through a self-deployed relay"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Markdown-only sync tool; it syncs the whole vault, including attachments, settings, plugins, snippets and themes.",
+ "extras": "Real-time features (instant sync, live editing, presence, shared folders, share links) need an optional relay the user deploys to their own Cloudflare account; Google Drive sign-in also needs that relay and a Google Cloud OAuth client. The README states there is no telemetry and lists exactly which services the plugin contacts. A roadmap names future work: streaming large files, Canvas sync and a relay that runs outside Cloudflare.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Users who want their vault on storage they control have no encrypted, conflict-aware way to keep devices in step without a hosted sync service.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "98befcf30155df5078c2d3be0ca199479b574329",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Excalidraw drawings sync the same way (Excalidraw plugin 2.x).",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Storage provider account (S3-compatible, WebDAV or Google Drive)",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Cloudflare account for the relay",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Google Cloud OAuth client for Google Drive sign-in",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "End-to-end encrypted vault sync through your own S3, WebDAV or Google Drive storage, with conflict resolution, file history and optional real-time collaboration.",
+ "tags": [
+  "end-to-end-encryption",
+  "s3",
+  "webdav",
+  "google-drive",
+  "cloudflare-workers",
+  "conflict-resolution",
+  "version-history"
+ ],
+ "textHash": "ff14b8e5facc517e9074a44fcea9c108a6af0083"
+}

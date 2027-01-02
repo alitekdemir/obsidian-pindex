@@ -1,0 +1,73 @@
+{
+ "also": [
+  "pdf",
+  "annotation"
+ ],
+ "audience": [
+  "reMarkable tablet users"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Copy reMarkable handwriting, text and images from a Weft library onto a revised PDF",
+  "Match pages between the original and revised PDF, even when pages moved",
+  "Review matches and choose destinations for changed, blank, inserted or repeated pages",
+  "Save a new annotated PDF beside the original, leaving both source files unchanged",
+  "Store the Weft API key in Obsidian's secret storage"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Security notice: versions 1.1.0 and earlier send the whole API key to a retired API; upgrade to 1.2.0+ before linking a current key and revoke any key already used there. Limits: PDFs up to 650 pages and 128 MiB, no password-protected PDFs; requires Obsidian 1.11.4+ and Weft's encrypted V3 relay; self-hosted relays supported.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to move handwriting and annotations made on one PDF version onto a newer revision of that document.",
+ "profiledAt": "2026-12-22",
+ "provider": "Decart",
+ "readmeHash": "6f91b2460dc209ee635d78f9e7dfb24e865cc5ad",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Weft",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Weft copies editable reMarkable handwriting, text and images from an encrypted library",
+   "plugin": "reMarkable",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Weft (with encrypted V3 relay)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Weft API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Integration that copies editable reMarkable handwriting from a Weft library onto a revised PDF in the vault, saving a new annotated PDF.",
+ "tags": [
+  "pdf-annotation",
+  "handwriting",
+  "e-ink",
+  "api-key",
+  "encryption",
+  "secret-storage"
+ ],
+ "textHash": "cd4cd9a3b4960a1b044e383056a1e0bc14f95da3"
+}

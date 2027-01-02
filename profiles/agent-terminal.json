@@ -1,0 +1,120 @@
+{
+ "also": [
+  "ai",
+  "developers"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run AI coding agents in terminal",
+  "Launch agents with quick commands",
+  "Share instructions across agents",
+  "Let agents control Obsidian via CLI",
+  "Add current note to agent prompt"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "First terminal open asks to download the node-pty engine from GitHub releases; desktop only on Obsidian 1.13.1 or later; agents run with user permissions and permission-skipping commands can edit files without asking.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in terminal for launching AI coding agents next to notes or sharing one set of instructions across them.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "d8c3075b79f45c35ed7e42be14f29aad2b42b33b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claude Code | CLAUDE.md | .claude/skills/",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Codex CLI | AGENTS.md | .agents/skills/",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "opencode | AGENTS.md | .agents/skills/, .claude/skills/",
+   "plugin": "opencode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Antigravity CLI | GEMINI.md, AGENTS.md | .agents/skills/",
+   "plugin": "Antigravity CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama must be running (the Ollama app or ollama serve).",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Agents work with your vault through the official Obsidian CLI",
+   "plugin": "Obsidian CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "when the Dataview plugin is enabled, Dataview queries",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "opencode",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Antigravity CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Obsidian CLI",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Terminal inside Obsidian for running AI coding agents like Claude Code, Codex and opencode with shared vault instructions.",
+ "tags": [
+  "claude-code",
+  "codex",
+  "opencode",
+  "ollama",
+  "antigravity",
+  "ai-agents",
+  "terminal",
+  "cli"
+ ],
+ "textHash": "0eba4683eef99c22042a5a2565dbe03b456faddb"
+}

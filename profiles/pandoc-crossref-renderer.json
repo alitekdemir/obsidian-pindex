@@ -1,0 +1,67 @@
+{
+ "also": [
+  "links",
+  "writing"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Number equations, figures, tables, sections and code listings",
+  "Render bracketed cross-references with prefixes and compressed ranges",
+  "Jump to a definition by clicking a rendered number",
+  "Complete @eq: references from a suggestion list",
+  "Override prefixes, separators and caption templates via YAML or settings"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a Pandoc export pipeline or filter runner; it only renders cross-reference numbers inside Obsidian.",
+ "extras": "No network calls, account or external executable needed for rendering; Pandoc and its filter are only used for export and compatibility tests. Supports a line-based subset of pandoc-crossref syntax; PDF export, mobile and custom themes are unverified.",
+ "intent": "alternative",
+ "intentEvidence": "This is a line-based subset of pandoc-crossref.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "markdown",
+ "problem": "Pandoc Markdown cross-reference syntax such as [@fig:key] and {#eq:key} stays literal text in Obsidian, with no numbering, navigation or completion.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "61514001831881863e0e648a38160fc49eb94f6d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is a line-based subset of pandoc-crossref.",
+   "plugin": "pandoc-crossref",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Pandoc",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "pandoc-crossref",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Renders Pandoc-style cross-references in Obsidian, numbering equations, figures, tables, sections and code listings in Live Preview and Reading view.",
+ "tags": [
+  "cross-references",
+  "academic-writing",
+  "live-preview",
+  "reading-view",
+  "code-blocks"
+ ],
+ "textHash": "af42562dad081f97a0a57ba611341a8f15a09914"
+}

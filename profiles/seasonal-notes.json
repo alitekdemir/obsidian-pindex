@@ -1,0 +1,77 @@
+{
+ "also": [
+  "dates",
+  "templating"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create a note for each season from a template",
+  "Open previous and next season, weekly, monthly and yearly notes",
+  "Show today's date, current season and progress in a sidebar panel with calendar",
+  "Add a season property to new and existing periodic notes",
+  "Provide a Base that lists a season's monthly, weekly and daily notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a collection of seasonal or holiday content; it creates planning notes for each season of the year.",
+ "extras": "Makes no network requests and reads Periodic Notes and Daily notes settings without changing them; the calendar code is adapted from Calendar by Liam Cain under the MIT License.",
+ "intent": "improve",
+ "intentEvidence": "Periodic Notes has commands with the same names, but they only appear while that kind of note is open",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Obsidian's periodic notes are organized by day, week, month and year, with no built-in way to plan or navigate a year by season.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "b7b23338693095263dadf88696f7e21ece226a81",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "These commands use the format, folder and template from Periodic Notes, and create the note if it doesn't exist.",
+   "plugin": "Periodic Notes",
+   "type": "extends"
+  },
+  {
+   "evidence": "The calendar in the Now panel is adapted from Calendar by Liam Cain, used under the MIT License.",
+   "plugin": "Calendar by Liam Cain",
+   "type": "inspired"
+  },
+  {
+   "evidence": "With Templater, if that plugin is on",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Periodic Notes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Creates a planning note for each season, adds a season property to periodic notes, and shows the current season in a sidebar panel with calendar.",
+ "tags": [
+  "daily-notes",
+  "templater",
+  "week-numbers",
+  "date-format"
+ ],
+ "textHash": "263e5322d34036fdc9146d6040cc66fd130dbde1"
+}

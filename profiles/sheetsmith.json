@@ -1,0 +1,73 @@
+{
+ "also": [],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Design grid-based sheet layouts",
+  "Write custom formulas for sheet fields",
+  "Store characters as plain markdown notes",
+  "Track modifiers with sources",
+  "Create read-only character snapshots"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Bases",
+   "Command palette",
+   "Graph view",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Rewrites note bodies; parser has little mileage outside the author's vaults. Uses deprecated execCommand('insertText') for prose fields.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Obsidian has no native tool for building interactive, formula-driven character sheets for tabletop RPGs.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "d7bd0ffd7183915895480904a0e914b75d57494e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Queryable with Bases and Dataview.",
+   "plugin": "Bases",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Queryable with Bases and Dataview.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Grid-based character sheet builder that defines custom formulas and stores characters as plain markdown notes.",
+ "tags": [
+  "character-sheet",
+  "dnd-5e",
+  "dataview"
+ ],
+ "textHash": "1c14154962a0e7061e4ad61eb6fe94651c3677b9"
+}

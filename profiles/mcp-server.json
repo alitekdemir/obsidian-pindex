@@ -1,0 +1,84 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Serve the vault over local Streamable HTTP",
+  "Read, create, edit, rename and delete notes",
+  "Search notes and content with filters",
+  "Read and save attachments, including images",
+  "Restrict access with token auth and path/tag blacklists"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Search",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Marked Beta and installable through BRAT; Obsidian Desktop must stay open while the server runs. Auth token is generated locally and should be kept out of chats and version control. append_daily_note refuses to auto-create a note when tag blacklist rules and a daily-note template are both in use.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "AI clients have no direct access to a vault, so users must copy notes into chats and paste edits back by hand.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "992c8f8429f38c91b5947c75d034e6c3cda45d8c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Obsidian MCP Server connects Claude Code, Cursor and other AI clients to your notes",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Add to ~/.cursor/mcp.json (global) or .cursor/mcp.json (workspace)",
+   "plugin": "Cursor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Desktop does not natively support Streamable HTTP in its config file. Use the mcp-remote proxy",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenClaw does not yet support MCP natively. Use the bundled OpenClaw skill instead",
+   "plugin": "OpenClaw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install BRAT from Community Plugins.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "MCP client (Claude Code, Cursor, Windsurf, Claude Desktop, OpenClaw)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Local MCP server plugin that lets AI clients such as Claude Code and Cursor read, search, create and edit notes in an Obsidian vault.",
+ "tags": [
+  "mcp",
+  "ai-agents",
+  "claude-code",
+  "cursor",
+  "codex",
+  "local-server"
+ ],
+ "textHash": "e81a017757fba28940c2db8db85bdf1e205500ec"
+}

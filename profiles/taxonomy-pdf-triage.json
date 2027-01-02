@@ -1,0 +1,119 @@
+{
+ "also": [
+  "pdf",
+  "research"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Highlights PDFs and notes with taxonomy colors using AI or offline heuristics",
+  "Verifies proposed quotes word-for-word against the PDF text layer",
+  "Builds Excalidraw, SVG, and PDF visual books and slide decks",
+  "Exports literature matrices, PRISMA cards, NotebookLM packets, and REFI-QDA files",
+  "Manages research objectives, study packs, and share kits in a command center"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Slides",
+   "Callouts"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not just a taxonomy classifier; it is a research workflow suite with highlighting, visual books, and sharing tools.",
+ "extras": "Public Beta; README advises backing up the vault and Zotero library first. Works offline with no API key; optional AI providers include Gemini, Claude, OpenAI-compatible endpoints, and local Ollama/LM Studio. Zero telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Researchers need a way to apply a consistent color taxonomy to PDFs and notes while keeping every extracted quote verifiable against the source.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "bf9bba8099569a6140fec976bf9fca0f7bb1232d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "integrates seamlessly with Taxonomy Note-Taker, Taxonomy Constellation, Citation Provenance Auditor, Vault Fleet Sync, ZotLit, ZotFlow, and Excalidraw",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Native Personal & Group Zotero Desk integration",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "integrates seamlessly with Taxonomy Note-Taker",
+   "plugin": "Taxonomy Note-Taker",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Taxonomy Constellation",
+   "type": "integrates"
+  },
+  {
+   "evidence": "export pure-JS SQLite 3 Anki .apkg decks",
+   "plugin": "Anki",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Google Gemini API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic Claude API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Excalidraw",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Anki",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "Optional AI first-pass PDF and note highlighter that verifies quotes verbatim, builds visual books, and exports research artifacts.",
+ "tags": [
+  "pdf-annotation",
+  "highlights",
+  "llm",
+  "byok",
+  "excalidraw",
+  "zotero",
+  "anki",
+  "fsrs"
+ ],
+ "textHash": "1ec62a1883fea37b1f6acf429f039a2e8e035456"
+}

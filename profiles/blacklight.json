@@ -1,0 +1,66 @@
+{
+ "also": [
+  "links"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Run dataview and dataviewjs blocks in the background",
+  "Add their links to the graph view",
+  "Show them in the backlinks and outgoing links panels",
+  "Recompute the current note or every note on command",
+  "Exclude folders and notes from processing"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Backlinks",
+   "Outgoing links"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, Obsidian 1.16.2 or later. Warns that every dataview and dataviewjs block in the vault runs in the background on enable, sync or import, and that dataviewjs blocks that modify notes, write files or call servers run each time; cache.json and data.json live in the plugin folder and travel with a synced or published vault. The plugin itself sends nothing over the network; a dataviewjs block may. Graph and panels are fed through undocumented parts of Obsidian, so an Obsidian update may break them.",
+ "intent": "improve",
+ "intentEvidence": "Blacklight runs the blocks in the background and adds their links there.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "graph",
+ "problem": "Obsidian only counts links written in a note, so links shown by Dataview lists and tables are ignored by the graph and the link panels.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "e83d04fbda31a43b67fd4aa5f9721a311a86e6dd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The Dataview community plugin, enabled.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview JavaScript queries setting",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Plugin that reveals Dataview-generated links in the graph, backlinks and outgoing links panels by running dataview blocks in the background.",
+ "tags": [
+  "dataview",
+  "backlinks",
+  "javascript"
+ ],
+ "textHash": "0b7a6739cbc278f962fab119e0092a77c4b92cc9"
+}

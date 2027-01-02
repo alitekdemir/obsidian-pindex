@@ -1,0 +1,54 @@
+{
+ "also": [
+  "latex",
+  "editing"
+ ],
+ "audience": [
+  "academics",
+  "students"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Edit rendered math formulas in place",
+  "Delete whole structures with one Backspace",
+  "Expand typed shortcuts into LaTeX",
+  "Jump between formula slots in four modes",
+  "Color nested brackets and preview inline math"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Math",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a LaTeX compiler or document export tool; it edits math formulas inside notes.",
+ "extras": "Ships 194 built-in input rules importable and exportable via rules.json, with a JavaScript rule API that receives live parse-tree context; settings and UI in English and Simplified Chinese; per-feature toggles and keybinds can be disabled to coexist with plugins that intercept Tab or Backspace; AGPL-3.0.",
+ "intent": "improve",
+ "intentEvidence": "Keep inline and block formulas rendered while editing directly in Obsidian Live Preview",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Traditional math helpers match flat strings with hundreds of regex patterns that break when braces, fractions, radicals and environments nest deeply.",
+ "primary": "math",
+ "problem": "Regex-based math helpers break on deeply nested LaTeX and drop back to raw TeX as soon as the cursor enters a formula.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "cca336cc7dfa163ab21b10ef3eeaa4f6f58735b6",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Structure-aware LaTeX math editor that parses formulas into a live tree for in-place WYSIWYG editing, atomic deletion and shortcut expansion.",
+ "tags": [
+  "wysiwyg",
+  "live-preview",
+  "javascript",
+  "regex",
+  "color-coding"
+ ],
+ "textHash": "66ac27fa2f65b99877b24956b63dfe080e9a4ec4"
+}

@@ -1,0 +1,76 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search notes and attachments by meaning across the vault",
+  "Answer questions with cited passages in a pinned sidebar",
+  "Index attachments including PDFs, Office files, and OCR'd images",
+  "Ask about selections or open notes with local chat models",
+  "Open cited PDFs at the right page and preview source passages"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a note viewer or reading lens; it indexes the vault for semantic search and local-model question answering.",
+ "extras": "Desktop only. Free, no account, API key, or telemetry; model downloads are separate from the plugin. Sends note text and vault-relative paths to local servers on 127.0.0.1 and keeps a vector index in Obsidian's IndexedDB outside the vault — read Privacy and limits before indexing private material. OCR is off by default and macOS-only; embedding and chat models must be downloaded from the Ollama registry (BGE-M3 default).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Obsidian's search matches keywords rather than meaning, and getting answers from your notes normally means sending them to cloud AI services or reading manually.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "fff668be1ac091725516d2a2ad1dd80eb71736f2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Note Lens sends text and vault-relative file paths to the Ollama server on this computer.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Choose llama.cpp in Note Lens and refresh the model list.",
+   "plugin": "llama.cpp",
+   "type": "integrates"
+  },
+  {
+   "evidence": "enable Recognize text with macOS Vision and run Update index",
+   "plugin": "Apple Vision",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "llama.cpp",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Semantic search across notes and attachments with cited answers in a pinned sidebar, powered by local Ollama and llama.cpp models.",
+ "tags": [
+  "ollama",
+  "llama-cpp",
+  "semantic-search",
+  "rag",
+  "embeddings"
+ ],
+ "textHash": "8de9269a98be943ea44c9ea25e94ab0f3bfcbabf"
+}

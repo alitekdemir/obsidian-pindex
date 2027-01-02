@@ -1,0 +1,86 @@
+{
+ "also": [
+  "editing",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read and edit .crv notes in four view modes",
+  "Render Carve syntax with theme-aware highlighting",
+  "Convert Markdown notes to Carve",
+  "Resolve wiki links, embeds, includes and backlinks",
+  "Review CriticMarkup changes and export to HTML, Markdown, PDF or slides"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Outline",
+   "Properties view",
+   "Tags view",
+   "Word count",
+   "Page preview",
+   "Quick switcher",
+   "Templates",
+   "Slides"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Visual editing mode is experimental; raw HTML is disabled; core Graph, Backlinks and global search do not index .crv metadata.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "formats",
+ "problem": "Obsidian has no native support for the Carve markup language, so .crv notes cannot be rendered, edited or linked like Markdown notes.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "2664781901f9f7b46f5b902334c5ab8ac3c7fd7a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With the Style Settings plugin, open Settings → Style Settings → Carve syntax colors",
+   "plugin": "Style Settings",
+   "type": "integrates"
+  },
+  {
+   "evidence": "when Citation library names a CSL-JSON file (a Better BibTeX export, say)",
+   "plugin": "Better BibTeX",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Present as slides shows the note as reveal.js slides in a new tab.",
+   "plugin": "reveal.js",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Style Settings",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Better BibTeX",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Plugin for reading and editing .crv notes in the Carve markup language, with source, reading, live split and visual modes.",
+ "tags": [
+  "syntax-highlighting",
+  "live-preview",
+  "wikilinks",
+  "criticmarkup",
+  "slides",
+  "backlinks"
+ ],
+ "textHash": "342c01ff6e01c323702e305c92fe3ab194099a39"
+}

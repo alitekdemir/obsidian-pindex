@@ -1,0 +1,77 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Cast spells and attacks from Atlas statblocks onto maps",
+  "Draw animated spell areas, walls, light, and darkness",
+  "Roll attacks, saves, and damage by game system",
+  "Apply damage and conditions to creatures",
+  "Manage lasting effects, rounds, and custom spell libraries"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Fan-made and unofficial; not endorsed by Atlas VTT, Atlas Online, JB2A, or Boss Loot. Formerly Spell Effects for AtlasVTT. Free because of JB2A's licence. Fetches animation packs from GitHub on first use; Download everything is about 1.3 GB. Relies on Atlas internals, so Atlas updates can break it.",
+ "intent": "improve",
+ "intentEvidence": "Spells, attacks and a bit of flair for your Atlas VTT maps.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Atlas VTT maps have no built-in way to cast spells with animated areas and resolve the resulting attacks, saves, and damage.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "109a6448783bac914497ab5438fadfe141f5b9c6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Spells on the map as Atlas's own areas, so players see them in the player view",
+   "plugin": "Atlas VTT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Animations from JB2A's and Boss Loot's (BLFX) free packs, picked for you, for attacks too.",
+   "plugin": "JB2A",
+   "type": "integrates"
+  },
+  {
+   "evidence": "BLFX — Boss Loot FX Assets (free pack), by the Boss Loot team, used with their permission",
+   "plugin": "Boss Loot",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Atlas VTT",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Add-on for Atlas VTT maps that casts spells and attacks with animated areas, walls, light, darkness, and optional dice rolls.",
+ "tags": [
+  "dnd-5e",
+  "statblocks",
+  "dice-roller",
+  "animations"
+ ],
+ "textHash": "658ac37d615c345f0c05c9521fe243f78f5ef19e"
+}

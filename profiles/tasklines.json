@@ -1,0 +1,76 @@
+{
+ "also": [
+  "bases",
+  "project-management"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show inline tasks as table, board, calendar or timeline",
+  "Filter, sort and group tasks by task or note fields",
+  "Edit, complete and add tasks in place",
+  "Bulk-edit selected tasks",
+  "Convert Dataview task queries to Bases"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free, no account and no network access; requires Obsidian 1.13 or newer with Bases enabled, and older versions get a reduced 1.0.2.",
+ "intent": "improve",
+ "intentEvidence": "Tasklines adds a view to Bases with one row per checkbox task in the notes a base selects",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To manage the inline tasks users already write without requiring one note per task or a new syntax.",
+ "primary": "tasks",
+ "problem": "Inline tasks are scattered across notes, and Bases cannot show or edit them as task rows.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "68e35c2956c2e569fa3b41d01bb6887c13af5314",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "when the Tasks plugin (7.2.0 or later) is enabled, Tasklines asks it to complete tasks",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Tasklines reads and writes Tasks plugin emoji and Dataview fields",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Bases view plugin that shows inline checkbox tasks as a table, board, calendar or timeline, with note properties as columns and in-place editing.",
+ "tags": [
+  "tasks-plugin",
+  "dataview",
+  "checkboxes",
+  "due-dates",
+  "priorities",
+  "subtasks",
+  "eisenhower-matrix",
+  "gantt"
+ ],
+ "textHash": "3805eddb8b77f7670a7dca5e5d69faf04c1afa0c"
+}

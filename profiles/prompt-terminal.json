@@ -1,0 +1,90 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "ask AI questions about vault notes",
+  "preview and apply text edits",
+  "draft daily notes from work logs",
+  "switch between AI model providers",
+  "cite and jump to referenced notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Search",
+   "Slash commands",
+   "Command palette"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a terminal emulator; it is an AI chat sidebar for vault questions, edit previews, and daily notes.",
+ "extras": "API keys use Obsidian SecretStorage; chat history stays plaintext on device; no telemetry. Requires Obsidian desktop 1.11.4+.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Users cannot ask AI questions about their vault, preview proposed edits before applying them, or draft daily notes from work logs inside Obsidian.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "6c3c9def0298ef6384dd442968e74860c3a23501",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Put the Codex CLI on PATH. Run codex login with file-based credentials.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Paste your OpenAI API key and click Save key.",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Save your Anthropic API key to use Claude.",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Start Ollama with a downloaded model.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "AI model provider (OpenAI, Anthropic, Ollama, Codex, or OpenAI-compatible)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI or Anthropic API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "OpenAI, Anthropic, or Codex account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "AI chat plugin that answers questions about your vault, previews edits, and drafts daily notes using your choice of model.",
+ "tags": [
+  "ai-chat",
+  "openai",
+  "anthropic",
+  "ollama",
+  "codex",
+  "daily-notes"
+ ],
+ "textHash": "fd1162076862933aa6424ddf68c48b291d6479e8"
+}

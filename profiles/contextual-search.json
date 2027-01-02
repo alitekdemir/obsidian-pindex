@@ -1,0 +1,81 @@
+{
+ "also": [
+  "math"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Rank vault notes with Okapi BM25 full-text search",
+  "Decompose German compound words for matching",
+  "Fuzzy-match typos with vault-wide 3-gram search",
+  "Equate LaTeX formulas across notations",
+  "Filter results by frontmatter metadata fields and prioritize aliases"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Optional local vector index directory must be configured in Settings for hybrid neural + BM25 ranking; otherwise live in-memory indexing is used.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Originally developed as part of Academic Work and split into a standalone plugin so it can be installed and updated independently.",
+ "primary": "search",
+ "problem": "Obsidian's built-in search cannot rank by Okapi BM25, decompose German compounds, fuzzy-match typos, equate LaTeX notations, prioritize aliases, or filter frontmatter metadata offline.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "34ef0998cc49a7ccb16cb45a69a7ae0cba939737",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Originally developed as part of Academic Work and split into a standalone plugin",
+   "plugin": "Academic Work",
+   "type": "fork"
+  },
+  {
+   "evidence": "Frontmatter fields (matching Structured Graph)",
+   "plugin": "Structured Graph",
+   "type": "integrates"
+  },
+  {
+   "evidence": "compatible with Academic Work, Structured Graph, and Breadcrumbs",
+   "plugin": "Breadcrumbs",
+   "type": "integrates"
+  },
+  {
+   "evidence": "plus LaTeX-Suite live inline expansion",
+   "plugin": "LaTeX-Suite",
+   "type": "integrates"
+  },
+  {
+   "evidence": "auto-detect from Templater or Obsidian's core Templates plugin",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "auto-detect from Templater or Obsidian's core Templates plugin",
+   "plugin": "Obsidian's core Templates plugin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Offline hybrid vault search: BM25 ranking, German compound decomposition, fuzzy matching, LaTeX formula equivalence, alias prioritization, and metadata filters.",
+ "tags": [
+  "offline",
+  "fuzzy-search",
+  "embeddings",
+  "yaml"
+ ],
+ "textHash": "a4a462f0791996979dbf7a95eb4dcd4dc6c80369"
+}

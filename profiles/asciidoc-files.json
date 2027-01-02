@@ -1,0 +1,87 @@
+{
+ "also": [
+  "editing",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open .adoc files in tabs",
+  "Edit AsciiDoc source with highlighting",
+  "Render preview using Asciidoctor.js",
+  "Follow cross references and anchors",
+  "Render Mermaid diagrams locally"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Page preview",
+   "Live Preview",
+   "Outline",
+   "Backlinks",
+   "Outgoing links"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: Pro includes, outline/links panel, and HTML export need NoteMods Pro via GitHub Sponsors. Mobile is not tested. Core search, backlinks, outgoing links, and graph read Markdown only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "formats",
+ "problem": "Obsidian does not open AsciiDoc files with a source editor and rendered preview, so .adoc documents lack a native editing and reading workflow.",
+ "profiledAt": "2026-12-07",
+ "provider": "Baidu",
+ "readmeHash": "2ae784ab00d287e99c647553a1695d2953f11b1c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The preview uses Asciidoctor.js for headings, tables, admonitions, lists, footnotes and source blocks.",
+   "plugin": "Asciidoctor.js",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The CodeMirror 6 editor highlights titles, attributes, block delimiters, comments, lists, admonition labels, macros and inline marks.",
+   "plugin": "CodeMirror 6",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Pro needs the GitHub account that sponsors.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.13.4 or newer",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "NoteMods Pro",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account that sponsors theluckystrike",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "AsciiDoc file viewer and editor that opens .adoc and .asciidoc files in tabs with a source editor and rendered preview.",
+ "tags": [
+  "mermaid",
+  "syntax-highlighting",
+  "live-preview",
+  "source-mode",
+  "cross-references",
+  "freemium"
+ ],
+ "textHash": "abb4c2fd312ef822675ad5329fdec707a27eb090"
+}

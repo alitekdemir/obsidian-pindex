@@ -1,0 +1,88 @@
+{
+ "also": [
+  "review",
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with a local or CLI language model about attached notes",
+  "Attach notes, selections, folders and attachments as context",
+  "Propose edits as diffs approved hunk by hunk",
+  "Run built-in proofread, garden-path and fact-check presets",
+  "Search the web through a chosen provider"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, requires Obsidian 1.15.1 or later. AGPL-3.0-or-later. No telemetry or update checks; API keys are kept in Obsidian's secret storage. Claude Code and Codex bridges are off by default and are checked against the installed CLI version before use.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Reviewing writing with a language model usually means copying text out of the vault and pasting edits back, with no control over what the model sees or changes.",
+ "profiledAt": "2026-11-29",
+ "provider": "Particle AI",
+ "readmeHash": "d1cb50f79e9e6331f890063aefca2ecf9b7b2e21",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Lektor's design drew on two MIT-licensed Obsidian plugins: LLM Hub",
+   "plugin": "LLM Hub",
+   "type": "inspired"
+  },
+  {
+   "evidence": "reviewing proposed edits block by block",
+   "plugin": "Smart Composer",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama or another local model server",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex CLI",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Tavily, Exa or Brave search API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Claude or ChatGPT subscription",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sidebar chat that reviews notes with a local or CLI language model and applies edits only after hunk-by-hunk approval.",
+ "tags": [
+  "llm",
+  "ollama",
+  "claude-code",
+  "codex",
+  "proofreading",
+  "diff",
+  "local-llm",
+  "web-search"
+ ],
+ "textHash": "795f93fca9ef7875c2d5b1a08d46515ca7715403"
+}

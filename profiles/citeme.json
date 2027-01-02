@@ -1,0 +1,81 @@
+{
+ "also": [
+  "research"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Search scholarly databases by query, DOI, or books-only filter",
+  "Insert citations in 59 styles as in-text, bibliography, both, or Pandoc citation keys",
+  "Maintain a References section per note with duplicate detection",
+  "Check note references against scholarly databases and mark found, to review, or not found",
+  "Create citation notes with paper metadata as properties"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Freemium limits: anonymous searches share CiteMe's 500 searches per 24 hours per network, and reference checks without a token cover up to 10 references and 5 checks a month per network; longer lists need a token or payment (CiteMe Pro subscription or Thesis Pass). The CiteMe token is stored in data.json inside the vault, so keep it out of shared or published vaults. Springer Medizin Psychologie is the one CiteMe style left out.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian offers no built-in way to search academic databases, insert style-formatted citations, or verify references without leaving the app.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "57ba98148fb75ccb28ddc822d5a106616a47e8a6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin connects to the CiteMe API",
+   "plugin": "CiteMe",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Pandoc then formats the citations and the reference list",
+   "plugin": "Pandoc",
+   "type": "integrates"
+  },
+  {
+   "evidence": "as Better BibTeX does, give the plugin a file of its own, because the next export would overwrite its entries",
+   "plugin": "Better BibTeX",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "CiteMe token",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Pandoc",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "CiteMe Pro",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Citation plugin that searches scholarly databases, inserts formatted citations in 59 styles, maintains References sections, and checks note references.",
+ "tags": [
+  "citations",
+  "bibtex",
+  "doi",
+  "pandoc",
+  "academic-writing"
+ ],
+ "textHash": "06cc6fc62cabfbebcbf44799275c2a1977723616"
+}

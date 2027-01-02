@@ -1,0 +1,66 @@
+{
+ "also": [
+  "integrations",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search Douyin by keyword and filter results",
+  "Import pasted share links and image posts as Markdown notes",
+  "Queue extractions with timed retries and background jobs",
+  "Import SRT, VTT or TXT transcripts offline",
+  "Generate study notes from a note through a Chat Completions endpoint"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general web clipper: Douyin is the only supported online platform in this release.",
+ "extras": "UI is in Chinese; formerly named Yue Douyin Knowledge; the local companion is needed for capture and search but not for the note-organizing tab; the optional organizing model may incur charges; no telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Douyin captions, transcripts and metadata have to be copied by hand into Obsidian, with no way to search, queue or review captures from inside the app.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "10e7e79bab06b4ae3051c3d890eb375a095c1ed1",
+ "readmeSource": "EN.md",
+ "relations": [
+  {
+   "evidence": "Douyin is the only supported online platform in this release.",
+   "plugin": "Douyin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Source Scout local companion service (Python 3.11+, FFmpeg, Chrome)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Chat Completions endpoint key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Searches Douyin by keyword or pasted links and saves selected videos and image posts as local Markdown notes with transcripts.",
+ "tags": [
+  "chinese",
+  "web-clipper",
+  "transcription",
+  "subtitles",
+  "llm",
+  "summarization"
+ ],
+ "textHash": "0d98c86ef94e86ad7e33821cd9288f917cbeac9c"
+}

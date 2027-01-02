@@ -1,0 +1,66 @@
+{
+ "also": [
+  "import",
+  "ai"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Convert handwritten PDFs to Markdown",
+  "Convert images embedded in notes to Markdown inline",
+  "Render recognized equations as LaTeX",
+  "Track conversion progress with a progress bar",
+  "Configure AI provider, model, DPI, retries and file conflict handling"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "API keys are read only from environment variables and never stored on disk; a full Obsidian restart is required after setting them. A free offline option runs a local OCR model through Ollama. The README includes a model recommendation table and benchmark results.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "While studying control theory, the author liked handwriting on the iFlytek Smart Notebook but found organizing those notes in Obsidian frustrating because native OCR handled formulas poorly.",
+ "primary": "ocr",
+ "problem": "Handwritten notes stored as PDFs or images cannot be edited in Obsidian, and built-in OCR misreads mathematical formulas.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "99311070ada2e04331b742038ec66e3f58967732",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Provider → Local (Ollama / LM Studio / llama.cpp)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI, Alibaba Qwen, Google Gemini or Anthropic Claude API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama / LM Studio / llama.cpp",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Obsidian plugin that converts handwritten PDFs and images into Markdown with LaTeX formulas using cloud or local vision AI models.",
+ "tags": [
+  "handwriting",
+  "openai",
+  "ollama",
+  "local-llm"
+ ],
+ "textHash": "d78b7ff39d6e24f4c6f344034f806311b478a11f"
+}

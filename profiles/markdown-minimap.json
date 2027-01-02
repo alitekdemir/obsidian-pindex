@@ -1,0 +1,60 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render a scaled-down whole-note view in the editor pane",
+  "Jump anywhere by clicking or dragging the minimap",
+  "Name the section on hover before clicking",
+  "Scroll the note with the wheel over the minimap",
+  "Follow folds, theme, and per-note toggles"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": null,
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "To render the whole note independently of the editor's DOM and make the minimap agree with the note through anchors shared by both, rather than scaling the document by a single ratio.",
+ "primary": "navigation",
+ "problem": "Minimaps that clone the editor's DOM only capture the on-screen part of virtualized long notes, so past a certain length the minimap stops being a usable scrollbar.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "279e4906cdfed07f02ec9cf84e6c7754bbfc6222",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the panel runs the same tokenizer over fenced blocks and frontmatter and emits the same classes",
+   "plugin": "Prism",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Source mode takes every line's height from CodeMirror",
+   "plugin": "CodeMirror",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Minimap panel for Markdown notes inside the editor pane: a scaled-down whole-note view you can click or drag to jump anywhere in the note.",
+ "tags": [
+  "code-blocks",
+  "syntax-highlighting",
+  "headings",
+  "folding",
+  "live-preview",
+  "source-mode",
+  "reading-view"
+ ],
+ "textHash": "1ec7233305862bbd8e386c42a93de5189cf21a1c"
+}

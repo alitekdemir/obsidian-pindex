@@ -1,0 +1,102 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Sew parent-child links between notes through visual sessions or commands",
+  "Bookmark graph nodes and sew active notes to bookmarked nodes from any note",
+  "Explore tags via clustered tag overview and foldable tag mindmap with branch renaming",
+  "Generate AI note summaries on hover via any OpenAI-compatible provider",
+  "Expose the note graph to external AI agents through a local multi-vault MCP server"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Bookmarks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; animated backgrounds execute user-created backgrounds/*.js snippets via new Function ('only create or edit snippets you trust'); the minified core bundle ships without original TypeScript source or sourcemaps; no telemetry, background calls or auto-update.",
+ "intent": "improve",
+ "intentEvidence": "transforms the local graph into a live project context for you and your AI agents",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "graph",
+ "problem": "Obsidian's local graph is a generic visualization: notes cannot be structured as parent-child project context, and AI agents have no precise view of what you are working on without scanning the whole vault.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "1ed85ad5be4f2107b173e4461402a8616572f223",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "pin board with TaskNotes integration",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "exposes your note graph to external AI agents (Claude Code, OpenCode, Gemini, etc.)",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "exposes your note graph to external AI agents (Claude Code, OpenCode, Gemini, etc.)",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Paste into ChatGPT, Claude or Gemini, and you are ready.",
+   "plugin": "Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Paste into ChatGPT, Claude or Gemini, and you are ready.",
+   "plugin": "ChatGPT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Paste into ChatGPT, Claude or Gemini, and you are ready.",
+   "plugin": "Claude",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you prefer direct config for your coding agent (Claude Code, OpenCode, Cursor):",
+   "plugin": "Cursor",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Local graph tool that sews parent-child note relationships, bookmarks nodes, explores tags, and exposes the graph to AI agents through a built-in MCP server.",
+ "tags": [
+  "local-graph",
+  "mcp",
+  "ai-agents",
+  "claude-code",
+  "markmap",
+  "mind-map",
+  "byok",
+  "bookmarks"
+ ],
+ "textHash": "c09b7d0f8613dea0dea6ca80176071b43924bd8e"
+}

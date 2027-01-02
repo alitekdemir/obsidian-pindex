@@ -1,0 +1,63 @@
+{
+ "also": [
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Upload pasted or dropped images to an external host",
+  "Insert image links into notes",
+  "Batch-upload local images in a note",
+  "List past uploads to re-copy or delete links",
+  "Fall back to saving failed uploads in the vault"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Free use is capped at 20 images an hour and 60 a day per person plus a shared daily limit, with a 90 MB per-file limit; a free account with an upload-only key uses its own limits. The service is not available in every country. Links and delete links of the last 200 uploads are stored in the plugin's data.json, and uploaded images are visible to anyone with the link.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Images kept in a vault are local files that cannot be shared by link, so getting a hosted image URL for a note takes a separate upload step.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "ef0d6982ff0fad471ae898d9cb59eebffd065ec4",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "YourImageShare",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "YourImageShare free account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "upload-only key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Uploads pasted or dropped images to the YourImageShare service and inserts a link in the note, falling back to keeping the file in the vault.",
+ "tags": [
+  "image-hosting",
+  "clipboard",
+  "drag-and-drop",
+  "privacy",
+  "freemium"
+ ],
+ "textHash": "504592e09948dae8b30da04448f164f5406a60af"
+}

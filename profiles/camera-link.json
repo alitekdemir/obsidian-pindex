@@ -1,0 +1,80 @@
+{
+ "also": [
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Capture webcam photos into notes",
+  "Control camera pan tilt and zoom",
+  "Insert photos into gallery callouts",
+  "Crop photos with framing presets",
+  "Store captures in vault or WebDAV"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Callouts",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "WebDAV password is stored in plain text in data.json and WebDAV folders cannot be listed, limiting fill-gallery and numbering; camera starts only on manual power press and bug reports are off by default.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "images",
+ "problem": "Obsidian has no built-in way to capture a series of webcam photos from a fixed desk camera and insert them into a note as a gallery.",
+ "profiledAt": "2026-12-15",
+ "provider": "Google",
+ "readmeHash": "7cb05df6c582b5b22be19c23fbeee5384569d8b0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Optional WebDAV destination for a NAS on the LAN, alongside the vault",
+   "plugin": "WebDAV",
+   "type": "integrates"
+  },
+  {
+   "evidence": "eleven palette commands to bind to a Ulanzi D200 key or a Logitech Craft Crown",
+   "plugin": "Ulanzi D200",
+   "type": "integrates"
+  },
+  {
+   "evidence": "eleven palette commands to bind to a Ulanzi D200 key or a Logitech Craft Crown",
+   "plugin": "Logitech Craft Crown",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Webcam",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "WebDAV server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Webcam capture panel that takes photos, controls PTZ cameras, and inserts them into notes as a gallery.",
+ "tags": [
+  "gallery",
+  "callouts",
+  "embeds",
+  "jpeg",
+  "webp",
+  "webdav",
+  "zoom",
+  "quick-capture"
+ ],
+ "textHash": "228d13abefda7c9305f583b2ff95c542cc6c30bb"
+}

@@ -1,0 +1,74 @@
+{
+ "also": [
+  "writing",
+  "appearance"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Mark text as human, AI-written or quoted with inline markers",
+  "Colour text by model family or by author",
+  "Set each kind of author in its own typeface",
+  "Report human, AI and quote shares in the status bar",
+  "Export signed notes to PDF, Pandoc, Publish and iA Writer"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Notes stay readable as ordinary Markdown without the plugin; the full syntax is in docs/SPEC.md and a guide in docs/GUIDE.md. Ships an Agent Skill and a Node.js command (rakkan sign, rakkan lint). Makes no network requests and collects no data.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "Notes co-written with AI or built from quotes keep no record of which words came from a model, which from the author, and which from a source.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "6206c593d323bdbdb4ef54187572b402f829a8a3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "to and from iA Writer's Markdown Annotations",
+   "plugin": "iA Writer",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Search that ignores markers, in Obsidian's search, the find bar and Omnisearch",
+   "plugin": "Omnisearch",
+   "type": "integrates"
+  },
+  {
+   "evidence": "to a note without markers, to Pandoc, to Obsidian Publish",
+   "plugin": "Pandoc",
+   "type": "integrates"
+  },
+  {
+   "evidence": "pages clipped with Obsidian Web Clipper are saved as signed quotes",
+   "plugin": "Obsidian Web Clipper",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js 18 or later",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Plugin that marks each passage of a note as written by you, by an AI model, or quoted, using plain-text inline markers, and colours or sets it in type.",
+ "tags": [
+  "provenance",
+  "typography",
+  "ai-agents",
+  "pandoc"
+ ],
+ "textHash": "9ab2e96e62123604e9c16b4cfc05f9bb7ddc4f75"
+}

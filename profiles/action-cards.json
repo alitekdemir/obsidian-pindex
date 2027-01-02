@@ -1,0 +1,79 @@
+{
+ "also": [
+  "commands"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Build card dashboards and inline buttons in Markdown",
+  "Preview buttons live while editing before saving",
+  "Save and reuse design presets for cards and inline buttons",
+  "Trigger actions from buttons: open notes and websites, search vault, run commands, copy text, create notes from templates, toggle properties",
+  "Export and import presets between vaults as JSON"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Templates",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not flashcards or a card game; it renders clickable action buttons and card grids inside notes.",
+ "extras": "Version 2.0.0 removes JavaScript execution from notes; existing js buttons are disabled and the old permission is ignored. Requires Obsidian 1.5.7 or later; migrate from With Buttons before installing.",
+ "intent": "alternative",
+ "intentEvidence": "The plugin ID changed from with-buttons to action-cards. Obsidian treats them as separate plugins.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Obsidian has no built-in way to add clickable buttons or card dashboards to notes.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "f98b6708541d1d5e575193f75ff6997fe54da1d5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin ID changed from with-buttons to action-cards.",
+   "plugin": "With Buttons",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Basic dv.current() fields work without Dataview.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Search requires the Search core plugin.",
+   "plugin": "Search",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Search",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Card dashboard and inline button builder that previews shortcuts live and saves them as plain Markdown with reusable design presets.",
+ "tags": [
+  "dashboard",
+  "card-view",
+  "start-page",
+  "live-preview",
+  "color-palette",
+  "dataview"
+ ],
+ "textHash": "55deb220b0ec2599503c6e95d9d45b177752b427"
+}

@@ -1,0 +1,74 @@
+{
+ "also": [
+  "publishing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes and attachments between desktop and mobile",
+  "Review conflicting edits and merge separate Markdown edits automatically",
+  "Recover deleted files and browse version history",
+  "Publish and unpublish notes to a public destination",
+  "Repair sync and inspect the sync log"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "Publish",
+   "File recovery"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Hosted sync is freemium: free 14-day trial, then a paid subscription; sync is not end-to-end encrypted; settings sync can install code from other devices, enable only on trusted vaults.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Keeping notes and attachments in sync between desktop and mobile through your own server, with conflicting edits to review and earlier versions to recover.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "0d16523396a09afe96ae0ac051e2522c7e40f449",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The hosted Diwan service requires GitHub sign-in.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Diwan account",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Diwan hosted sync subscription",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Diwan server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sync plugin that keeps notes and attachments in sync between desktop and mobile via a Diwan server, with conflict review and version recovery.",
+ "tags": [
+  "two-way-sync",
+  "conflict-resolution",
+  "version-history",
+  "self-hosted",
+  "trash",
+  "github"
+ ],
+ "textHash": "33f443fb09806d4cb47aa5f8aba4130fb66dc9ab"
+}

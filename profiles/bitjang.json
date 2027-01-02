@@ -1,0 +1,86 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Lock the whole Obsidian vault window behind biometrics or a backup password",
+  "Unlock with Touch ID, Windows Hello, Android fingerprint, or Face ID",
+  "Auto-lock after inactivity and after the app backgrounds on phones",
+  "Hide notes while Obsidian starts via a CSS snippet",
+  "Pair helper apps for Android fingerprint and iOS Face ID unlock"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Themes and CSS snippets",
+   "Command palette"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not encryption; it only covers the Obsidian window so someone looking at the screen cannot read notes.",
+ "extras": "Early 0.x release written for one person's vaults; made with generative AI; unofficial and not affiliated with Obsidian; Bitjang 0.1.10 or earlier can be bypassed after an Obsidian update.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The README's status note says it was written for one person's vaults.",
+ "primary": "utilities",
+ "problem": "Obsidian has no screen lock, so anyone at your computer or holding your phone can read open notes on screen while the vault window is unlocked.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "c90100f6da93707879f44bb172d34e8472ba10bb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "a small helper app, Bitjang for Obsidian (io.github.jihoon416.bitjang, source in android/), checks the fingerprint and signs the request",
+   "plugin": "Bitjang for Obsidian (io.github.jihoon416.bitjang, source in android/)",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Installed community plugin list: on. It carries the plugin files and the password hash (data.json).",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "On Linux it checks the type, owner and permissions of fprintd-list and fprintd-verify before running them.",
+   "plugin": "fprintd",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Bitjang for Obsidian Android helper app",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "iOS helper app built with Xcode",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Apple ID",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "fprintd",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Password or biometric lock screen for an Obsidian vault: Touch ID, Windows Hello, Android fingerprint, or Face ID, with a backup password.",
+ "tags": [
+  "password-protection",
+  "privacy",
+  "android",
+  "ios",
+  "macos",
+  "windows"
+ ],
+ "textHash": "de69a70091e694e6293ab88832f1a4aa56e18f3b"
+}

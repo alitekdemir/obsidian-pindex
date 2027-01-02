@@ -1,0 +1,51 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert the configured number of spaces on Tab",
+  "Read Obsidian's own Indent visual width setting",
+  "Leave tab-indented notes and existing text untouched",
+  "Open an interactive demo vault from a command"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a tab-to-space converter or a tab display-width setting; it only changes how many spaces one indent inserts.",
+ "extras": "Documentation is an interactive demo vault available as a website, a command, or a zip download; debug messages are hidden by default; beta versions install via BRAT.",
+ "intent": "improve",
+ "intentEvidence": "Makes one indent insert as many spaces as your configured Indent visual width, instead of a hardcoded four.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "editing",
+ "problem": "With Indent using tabs turned off, Obsidian inserts exactly four spaces on Tab no matter what Indent visual width is set to.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "d229ff5ded9fde4d1814a7e1c15acdb9c77fb515",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same goal; follows the core Indent visual width instead of a setting of its own",
+   "plugin": "Indent with Spaces",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative indentation: keeps spaces; changes their count per indent",
+   "plugin": "Simple Tab Indent",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Editor patch that makes Tab insert spaces matching Obsidian's Indent visual width instead of a fixed four.",
+ "tags": [
+  "indentation"
+ ],
+ "textHash": "01b39bb74cb14ef03691ba6239092542951e80e6"
+}

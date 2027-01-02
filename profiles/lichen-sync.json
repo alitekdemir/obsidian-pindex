@@ -1,0 +1,59 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Lichen wikis into a chosen vault folder",
+  "Push new and edited notes back to Lichen",
+  "Sync jpg, png, gif and webp images to and from an attachments folder",
+  "Keep local versions of conflicting edits in a conflicts folder",
+  "Log in with an atmosphere account to sync private wikis and edits"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general vault sync tool; it only syncs Lichen wikis with a vault folder.",
+ "extras": "Public wikis sync without an account; login happens through a browser handoff and the session is kept in Obsidian's secret storage. A separate CLI (lichen-wiki) does the same sync from a terminal. The README lists every network endpoint contacted and states no telemetry is collected.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Lichen wiki notes could not be edited or kept as local Markdown files inside an Obsidian vault.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "4c26ccc618f46391a91130d9f126ea020e4579dc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Edit your Lichen wikis from Obsidian.",
+   "plugin": "lichen.wiki",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "atmosphere account (e.g. Bluesky handle)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Two-way sync between Lichen wikis and vault folders, mapping each wiki to a folder and each note to a Markdown file named after its title.",
+ "tags": [
+  "two-way-sync",
+  "wiki",
+  "bluesky",
+  "conflict-resolution",
+  "secret-storage"
+ ],
+ "textHash": "c5269c0194a7c94b8699ff3030c571a6f09aab00"
+}

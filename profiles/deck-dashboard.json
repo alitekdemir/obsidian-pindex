@@ -1,0 +1,131 @@
+{
+ "also": [
+  "tasks",
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Build draggable widget-grid dashboards from .dashboard files",
+  "Show task notes as Kanban cards, Gantt timelines, and charts",
+  "Run Dataview DQL and DataviewJS queries and counters on widgets",
+  "Display iCal, Google Calendar, and Gmail widgets with sign-in",
+  "Search notes with AI and delegate Kanban cards to Claude Code"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not flashcards or a card game; it builds widget-grid dashboards from .dashboard files.",
+ "extras": "Google sign-in and Claude Code are desktop only; Google OAuth needs a client you create yourself in Google Cloud; credentials are kept in Obsidian's secret storage on 1.11.4+ and data.json should stay out of public repositories.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Obsidian opens on notes and folders with no at-a-glance view, so tasks, calendar and notes stay scattered across separate views.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ffc32733bb52e31d5fc4574eac39622c671c9258",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The result of any Dataview DQL or DataviewJS query",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "or the events of a Markwhen .mw file",
+   "plugin": "Markwhen",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code CLI or an Anthropic API key",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Your Google Calendar events",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Your Gmail inbox; opens a mail pane with threads, labels, attachments and AI reply drafts",
+   "plugin": "Gmail",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Creates a spreadsheet and reads/writes the task rows",
+   "plugin": "Google Sheets",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A .base file (Obsidian Bases), optionally one of its views, shown the same way as ![[file.base]] in a note",
+   "plugin": "Obsidian Bases",
+   "type": "extends"
+  },
+  {
+   "evidence": "A daily notes folder, or the core Daily notes plugin",
+   "plugin": "Daily notes",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code CLI",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google Cloud OAuth client",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Obsidian Bases core plugin",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Obsidian Daily notes core plugin",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Draggable widget-grid dashboards that combine tasks, Dataview queries, Bases, notes, calendar, and mail on one home screen.",
+ "tags": [
+  "dashboard",
+  "kanban",
+  "gantt",
+  "dataview",
+  "google-calendar",
+  "ics",
+  "email",
+  "claude-code"
+ ],
+ "textHash": "d04729a2ad3477d36136d642e5a999431afb15e0"
+}

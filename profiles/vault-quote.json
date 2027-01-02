@@ -1,0 +1,83 @@
+{
+ "also": [
+  "integrations",
+  "search"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Register local vaults and restrict sources by folder, tag, or saved profile",
+  "Index Markdown and run local BM25 and Chinese bigram search",
+  "Extract cited rules and generate project briefs",
+  "Serve retrieval through HTTP API, CLI, and six MCP tools",
+  "Provide browser and client panels for search and diagnostics"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only; client integrations are installed separately; the local service binds to loopback and stores tokens in plaintext; BM25 search is lexical, not semantic; no disk index cache.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To let AI coding assistants retrieve relevant vault content on demand instead of handing the whole knowledge base to the model.",
+ "primary": "ai",
+ "problem": "AI coding assistants cannot easily use local Obsidian notes as scoped, read-only reference material without copying or exposing entire vaults.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "cdf9d66c274fbc0193e9c8d58e0ebe1f56dc81f5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Codex 面板可直接添加当前库以外的本机文件夹",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code 接入和 Codex CLI 通过六个 MCP 工具及对话显示文本结果",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "DeepSeek Harness 提供图示知识库侧栏",
+   "plugin": "DeepSeek Harness",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian desktop",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "AI coding client (Codex, Claude Code, DeepSeek Harness, or MCP client)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 18+",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Desktop plugin that exposes registered local Obsidian vaults as read-only, locally indexed reference sources for AI coding assistants via MCP and HTTP.",
+ "tags": [
+  "mcp",
+  "ai-agents",
+  "codex",
+  "claude-code",
+  "deepseek",
+  "local-first"
+ ],
+ "textHash": "471f13fce6dc5750100a1081300657205b37f372"
+}

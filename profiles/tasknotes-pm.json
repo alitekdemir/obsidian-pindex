@@ -1,0 +1,70 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Schedule finish-to-start dependencies between TaskNotes tasks",
+  "Enforce project deadlines with backward scheduling of children",
+  "Render a Gantt timeline of project hierarchies",
+  "Retain project colors across TaskNotes Kanban and Gantt views",
+  "Sync open tasks to Google Calendar through TaskNotes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Works entirely within the active vault with no network requests; Google Calendar sync delegates to TaskNotes, which retains all OAuth credentials and calendar settings. Release process and requirements live in RELEASING.md and Tasknotes-PM-requirements.md.",
+ "intent": "improve",
+ "intentEvidence": "Tasknotes-PM is an Obsidian companion plugin for TaskNotes.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "TaskNotes tasks have projects and dependencies but no automatic scheduling of finish-to-start chains, deadline enforcement, or a timeline view.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ccd5db2c0ad610d4317c9fd5e691249552b8afbd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Tasknotes-PM is an Obsidian companion plugin for TaskNotes.",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "asks the installed TaskNotes plugin to run TaskNotes' own local Google Calendar sync",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "TaskNotes companion plugin that schedules finish-to-start project dependencies, enforces deadlines, renders a Gantt timeline, and retains project colors.",
+ "tags": [
+  "tasknotes",
+  "gantt",
+  "scheduling",
+  "due-dates",
+  "google-calendar",
+  "color-palette"
+ ],
+ "textHash": "161d4381ee1e1f87689d17f55a4958ae7ff4ae2a"
+}

@@ -1,0 +1,87 @@
+{
+ "also": [
+  "ai",
+  "git"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Render vault projects as a 3D city with lenses and filters",
+  "Launch Claude Code, Codex CLI, or Antigravity CLI with project context",
+  "Track Git activity and live agent sessions",
+  "Publish project schema and inventory to AGENTS.md",
+  "Inspect dependencies, quests, and warnings per project"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; makes no network requests; the agent layer can be turned off in vault mode; full frontmatter reference lives in SCHEMA.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Project state, Git activity, and running AI agents are scattered across notes and terminals with no single visual overview in Obsidian.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "df9198aa21991f9b76e35bcbc121665c50339614",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Terminal Launcher for launching Claude Code, Codex CLI, Antigravity CLI, or a custom agent command",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code and Codex CLI have ready-to-paste hooks.",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Terminal Launcher for launching Claude Code, Codex CLI, Antigravity CLI, or a custom agent command",
+   "plugin": "Antigravity CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Antigravity CLI",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "3D city view of vault projects that launches AI coding agents and tracks Git activity.",
+ "tags": [
+  "3d",
+  "ai-agents",
+  "claude-code",
+  "codex",
+  "antigravity"
+ ],
+ "textHash": "2529c20636e6164725edd63a02dbdb50654f3ac1"
+}

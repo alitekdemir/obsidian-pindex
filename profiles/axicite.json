@@ -1,0 +1,108 @@
+{
+ "also": [
+  "ai",
+  "integrations"
+ ],
+ "audience": [
+  "academics",
+  "researchers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Index PDFs, notes and Zotero collections into a linked wiki",
+  "Answer questions from your own sources with quoted passages",
+  "Insert citations into Overleaf and keep the supporting quote",
+  "Check quotes and numbers in a draft against the cited source",
+  "Suggest new papers and warn about retracted citations"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Closed source and free; Windows only, and the plugin does nothing without the separate desktop program. Only Gemini has been tried with real answers so far; Claude and Ollama pass tests with made-up answers. The README lists what data leaves the computer and notes that AI answers and judges can be wrong.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "research",
+ "problem": "Recalling a passage read weeks ago and keeping track of which quote supports which sentence in a draft is slow and manual.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "cdab9f0f9730b5f5c4ba300a98daca5df73654e1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "puts the citation into Overleaf",
+   "plugin": "Overleaf",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the Zotero collections you pick, with your highlights and comments",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Every night Axicite asks OpenAlex, a free catalogue of research, what came out",
+   "plugin": "OpenAlex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Once a week it asks Crossref, the register of papers, whether a paper you cite was retracted",
+   "plugin": "Crossref",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Axicite can also read Google Scholar's alerts",
+   "plugin": "Google Scholar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Axicite desktop program (Windows)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Gemini or Claude API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Axicite for Overleaf browser extension",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Research assistant that indexes your PDFs and notes into a linked wiki, answers questions from them, and tracks citations into Overleaf.",
+ "tags": [
+  "citations",
+  "rag",
+  "semantic-search",
+  "zotero",
+  "openalex",
+  "gemini",
+  "ollama",
+  "literature-notes"
+ ],
+ "textHash": "6d5ff57b2bf6a116023a2b587c8e48b276c1f6b5"
+}

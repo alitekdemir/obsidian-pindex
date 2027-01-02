@@ -1,0 +1,53 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Connect to QwenNote Minutes through OAuth 2.1",
+  "Backfill historical summaries and run incremental startup sync",
+  "Write notes with YAML frontmatter and sanitized filenames",
+  "Skip empty summaries and never overwrite or re-download local notes",
+  "Store OAuth credentials in Obsidian's encrypted secret storage"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a two-way sync tool; it only pulls read-only summaries into the vault and never uploads local content.",
+ "extras": "Requires Obsidian 1.13.0 or later; mobile sign-in needs a manual copy-paste of the 127.0.0.1 callback URL, and each device must sign in separately because tokens are never synced with the vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "AI meeting summaries from QwenNote Minutes stay in the cloud, with no way to keep them as searchable Markdown notes inside an Obsidian vault.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "85cfece9b25a1f7ed78cb53f0b4a6323575bc0d9",
+ "readmeSource": "README.en.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "QwenNote Minutes (通义听悟) account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "One-way sync of personal QwenNote Minutes AI summaries into the vault as read-only Markdown notes with YAML frontmatter.",
+ "tags": [
+  "meeting-notes",
+  "transcription",
+  "oauth",
+  "mcp",
+  "read-only"
+ ],
+ "textHash": "18b11712705acbe71e217f81ad7249259b3a30b0"
+}

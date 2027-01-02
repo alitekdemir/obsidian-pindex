@@ -1,0 +1,87 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Plot 2D and 3D functions from expressions",
+  "Plot implicit, polar, and parametric curves",
+  "Plot complex functions and colour cubes",
+  "Check ODE and PDE solutions numerically",
+  "Export graphs as SVG or PNG"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Math"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Does not symbolically solve ODEs or PDEs; it checks a given solution numerically. Requires Obsidian Desktop.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "math",
+ "problem": "Obsidian notes have no built-in way to create mathematical graphs from typed expressions without writing plot code.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "d879d6df60e04cf2961a22056ac067b8a88a4710",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Several expressions per graph, each in its own colour, Desmos-style.",
+   "plugin": "Desmos",
+   "type": "inspired"
+  },
+  {
+   "evidence": "like MATLAB's slice plots.",
+   "plugin": "MATLAB",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Octave, if you enable it, samples numerically through octave-cli",
+   "plugin": "Octave",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Powered by MathLive; its fonts are bundled, so nothing is downloaded.",
+   "plugin": "MathLive",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GNU Octave CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "LuaLaTeX",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Poppler",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Math graph plotter that creates 2D, 3D, complex, and ODE/PDE plots from a form and inserts them as SVG in notes.",
+ "tags": [
+  "3d",
+  "tikz",
+  "svg",
+  "png"
+ ],
+ "textHash": "af131bac9d55302083190c00f8bfcaf625881d64"
+}

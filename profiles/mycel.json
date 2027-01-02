@@ -1,0 +1,85 @@
+{
+ "also": [
+  "collaboration",
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault notes and attachments across devices, merging edits offline",
+  "Share notes and folders with contacts to edit or read, with live cursors",
+  "Share notes and folders through browser links without an account",
+  "Keep version history, trash, and Time Machine restores",
+  "Back up vaults to a self-hosted backup server on a schedule"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery",
+   "Publish"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Mirror repo: development, tests and docs live in johnnyjack123/mycel-dev; bugs and ideas go there, not here. All code written by AI (Claude); security audited by AI, not a human security expert. Still being tested - back up your vault before installing. AGPL-3.0.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Keeping a vault in sync across several devices and editing notes together live, without conflicts or overwrites, end-to-end encrypted through a server you run yourself.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "6acf606d001697433049e407f0c7ec9398ea7ad1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "hands it to restic, which encrypts it again into a repository",
+   "plugin": "restic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "through rclone Google Drive, OneDrive, Dropbox, Nextcloud and most others",
+   "plugin": "rclone",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Mycel sync server",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "account on the Mycel sync server",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Docker",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Mycel backup server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Self-hosted plugin that syncs your vault across devices with CRDTs and shares notes and folders for live collaboration, end-to-end encrypted.",
+ "tags": [
+  "crdt",
+  "end-to-end-encryption",
+  "self-hosted",
+  "docker",
+  "version-history",
+  "offline"
+ ],
+ "textHash": "4c65a6d78a45d1e525961fed05c4516d0b5bdb71"
+}

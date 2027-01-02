@@ -1,0 +1,56 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show staged and unstaged changes live",
+  "Stage files and show word-level diffs",
+  "Commit changes from a commit box",
+  "Pull and push the current branch",
+  "Browse commit history with inline diffs"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only and requires git on PATH with the vault in a git repository; automatic fetch, pull, and push act only while the Git pane is open, and exact runtime API semantics are documented in How Better Git works.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "git",
+ "problem": "Obsidian has no built-in way to see vault git changes, stage files, or commit, pull, and push from inside the app.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "0d70674fa36d89c9f90be4a897b1e2873c748535",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin runs the git program, which mobile Obsidian cannot do.",
+   "plugin": "git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "git",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Git pane that shows vault changes live and lets you stage, diff by word, commit, pull, push, and browse history.",
+ "tags": [
+  "diff",
+  "version-history"
+ ],
+ "textHash": "491743a4fb4c623b29ab78b96d0c870c010a5a90"
+}

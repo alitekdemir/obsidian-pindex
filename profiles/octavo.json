@@ -1,0 +1,136 @@
+{
+ "also": [
+  "annotation",
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read EPUB, PDF, MOBI, AZW3, FB2 and CBZ books with themes, fonts and layouts",
+  "Save highlights as Markdown callouts in the book's note with links back to passages",
+  "Organize a library with shelves, collections, covers and an Up next list",
+  "Turn highlights into thinking questions, fill-in-the-blank cards and quote cards",
+  "Import highlights from Annotator, Weave, Elton, Kindle, KOReader and Readest"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Bases",
+   "Search",
+   "Page preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: the reader is free and offline, while Octavo Pro is an optional paid plan for hosted services (cloud library, OCR, natural voices, KOReader sync, hosted AI); one static ad in settings only, no telemetry, AGPL-3.0 open source.",
+ "intent": "alternative",
+ "intentEvidence": "Moving from PDF++ or Annotator",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "Obsidian cannot read EPUB or PDF books itself, so reading with highlights that live in the vault requires external apps or PDF-only annotators.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "fcecd65cc4b9028583f4fc5c1549926e6ec49dd3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Make Octavo your PDF viewer",
+   "plugin": "PDF++",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Annotator highlights come across with Import highlights → Annotator (colours and comments included).",
+   "plugin": "Annotator",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Importers bring in highlights from Annotator, Weave, Elton, Kindle, KOReader, Readest and others.",
+   "plugin": "Weave",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Importers bring in highlights from Annotator, Weave, Elton, Kindle, KOReader, Readest and others.",
+   "plugin": "Elton",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Importers bring in highlights from Annotator, Weave, Elton, Kindle, KOReader, Readest and others.",
+   "plugin": "Kindle",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Importers bring in highlights from Annotator, Weave, Elton, Kindle, KOReader, Readest and others.",
+   "plugin": "KOReader",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Importers bring in highlights from Annotator, Weave, Elton, Kindle, KOReader, Readest and others.",
+   "plugin": "Readest",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Blank word turns a highlight into a fill-in-the-blank card for the Spaced Repetition plugin",
+   "plugin": "Spaced Repetition plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install the BRAT plugin, choose \"Add beta plugin\" and enter meaLuda/OctavoRelease.",
+   "plugin": "BRAT plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "optional AI (your own API key or a local model through Ollama)",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Anthropic or OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Octavo Pro",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Octavo account",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Spaced Repetition plugin",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT plugin",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Full-featured EPUB and PDF book reader whose highlights become linked Markdown notes in your vault.",
+ "tags": [
+  "epub",
+  "highlights",
+  "reading",
+  "spaced-repetition",
+  "text-to-speech",
+  "kindle"
+ ],
+ "textHash": "e31aa71140bbd000fcd3af80cf193e1efe351f14"
+}

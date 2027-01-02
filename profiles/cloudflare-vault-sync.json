@@ -1,0 +1,58 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files to a Cloudflare R2 bucket",
+  "Preview pending uploads, downloads and deletions before writing",
+  "Detect conflicts and offer keep-device, keep-remote or keep-both choices",
+  "Run automatic syncs on edit, startup, timer and window focus",
+  "Exclude paths with glob patterns and skip oversized files"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Credentials are stored only in the plugin's local data file and never uploaded; the free R2 tier is described as sufficient; the README warns against running two sync solutions on the same vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Users who want their notes kept in storage they control, including large attachments, have no built-in way to sync a vault to their own bucket without silent overwrites.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "46905f81e6aebf26fe900f95b1497730528cdb62",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Cloudflare account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "R2 API token (Access Key ID and Secret Access Key)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Syncs a vault across desktop and mobile through a Cloudflare R2 bucket the user owns, with a change preview and conflict resolution.",
+ "tags": [
+  "cloudflare",
+  "s3",
+  "conflict-resolution",
+  "android",
+  "ios"
+ ],
+ "textHash": "da3e2d9b07bebad433bd58b740bea8761afcc162"
+}

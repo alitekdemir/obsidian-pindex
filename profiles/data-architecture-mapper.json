@@ -1,0 +1,73 @@
+{
+ "also": [
+  "json"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Discover Kafka Connect connectors and data-platform config files",
+  "Build data-flow graph with lineage and blast radius",
+  "Validate configuration with confidence and evidence",
+  "Generate Mermaid diagrams and Markdown/JSON docs",
+  "Compare JSON files, folders, or environments"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Run script executes a vault-local Bash file under the user's desktop account with network and file access outside the vault; export commands run in the user's terminal. Free with an optional Ko-fi donation button. Additional docs referenced: ARCHITECTURE.md, IMPLEMENTATION_PROGRESS.md, COMMUNITY_PLUGIN_SUBMISSION.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian has no built-in way to see the structure, data-flow dependencies, and configuration problems of a Kafka Connect or data-platform setup spread across config files.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "70d6fdb1d47d2f782ca6e00ec939e23f505474ec",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A copied connector export command contacts the Kafka Connect endpoint you configure when you run it",
+   "plugin": "Kafka Connect",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "curl and jq",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "kubectl",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Bash (macOS/Linux) for Run script",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Local-first plugin that discovers Kafka Connect and data-platform architecture from vault configs into inventories, graphs, validation, and docs.",
+ "tags": [
+  "mermaid",
+  "yaml",
+  "docker",
+  "diagrams",
+  "local-first"
+ ],
+ "textHash": "344bed4e66594824b016c65af01989c988e12894"
+}

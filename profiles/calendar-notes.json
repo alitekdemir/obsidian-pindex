@@ -1,0 +1,80 @@
+{
+ "also": [
+  "syncing",
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Mirror CalDAV events and tasks as notes",
+  "Mirror CardDAV contacts as notes",
+  "Sync collections on an interval with dry-run previews",
+  "Write event, task and contact changes back through confirmed commands",
+  "Adopt existing notes by matching server entries"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Tested end-to-end against Radicale; mailbox.org and Nextcloud are intended targets but not yet verified live. Passwords are stored in Obsidian's secret storage. Includes a versioned plugin API and read-only command line commands. No telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Calendars, tasks and contacts usually live on a server you never see from inside Obsidian — not linkable, not queryable, not part of your vault.",
+ "primary": "integrations",
+ "problem": "Calendars, tasks and contacts live on a server outside Obsidian, so they are not linkable, queryable or part of the vault.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "7748cea3eddff4e994913c07229751d707ecb81a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "written the way TaskNotes expects it",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With the pseudonymizer plugin, a calendar or address book can be written with placeholders",
+   "plugin": "pseudonymizer",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "CalDAV/CardDAV server",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "CalDAV/CardDAV account with Basic Auth",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "pseudonymizer",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Mirrors CalDAV events, tasks and CardDAV contacts as Markdown notes, with explicit previewed commands for writing changes back.",
+ "tags": [
+  "caldav",
+  "carddav",
+  "contacts",
+  "privacy",
+  "ics"
+ ],
+ "textHash": "baa54861a110a14dac99610cdd9c61b39778d7aa"
+}

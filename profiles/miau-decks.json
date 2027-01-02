@@ -1,0 +1,106 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "Magic: The Gathering players",
+  "Commander players"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Import card lists and public Moxfield decks",
+  "Track owned copies, quantities, and comments",
+  "Analyze mana curve and card functions",
+  "Suggest similar and upgrade cards",
+  "Fetch card prices from MYP Cards and LigaMagic"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a presentation or flashcard deck tool; it manages Magic: The Gathering card decks.",
+ "extras": "Also available as a Chrome/Brave extension; interface and documentation are in Portuguese; ReefAPI price queries consume paid credits; no telemetry or plugin account.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian has no built-in way to manage Magic: The Gathering deck lists, card ownership, prices, and deck analysis.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "e90411127ebfb5c882332094bbbccde495cc1973",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Scryfall (api.scryfall.com e CDN de imagens): ao abrir/importar decks, o plugin consulta nomes das cartas em lotes",
+   "plugin": "Scryfall",
+   "type": "integrates"
+  },
+  {
+   "evidence": "um link HTTPS de deck público do Moxfield",
+   "plugin": "Moxfield",
+   "type": "integrates"
+  },
+  {
+   "evidence": "MYP Cards (mypcards.com): somente ao clicar Consultar/Atualizar, o nome da carta",
+   "plugin": "MYP Cards",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ReefAPI/LigaMagic (api.reefapi.com): somente ao clicar Consultar/Atualizar, é enviado o nome da carta e a chave ReefAPI",
+   "plugin": "LigaMagic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "O link EDHREC vem de related_uris.edhrec do Scryfall",
+   "plugin": "EDHREC",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Scryfall",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Moxfield",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "ReefAPI key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "ReefAPI account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "ReefAPI credits",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "MYP Cards token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Visual Magic: The Gathering deck manager that imports lists, tracks owned copies, analyzes composition, and suggests cards.",
+ "tags": [
+  "inventory",
+  "currency",
+  "api-key",
+  "external-links"
+ ],
+ "textHash": "c1620b147f977e4db5947c8890684d4d7bf1f04e"
+}

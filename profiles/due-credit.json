@@ -1,0 +1,87 @@
+{
+ "also": [
+  "research",
+  "writing"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Export notes to Word, PDF and Markdown through pandoc",
+  "Convert links to bibliography keys into formatted citations and a reference list",
+  "Insert citations from a .bib file with a picker or by typing @",
+  "Show citations as they read in Live Preview and Reading view",
+  "Warn before export about links that would come out as plain text"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, Obsidian 1.13 or later. Free under EUPL-1.2; source on Codeberg with a GitHub copy. Exports are refused inside the vault, and the plugin makes no network connections. Citations are plain text, not updatable Zotero fields.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Links to paper notes work inside Obsidian but become dead links once a chapter is sent to a supervisor or journal as a Word file.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "1b83e884f62cb60a18bf8345b21326f43b7c4920",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Works well with Paper Trail, which turns your Zotero library into a reading queue",
+   "plugin": "Paper Trail",
+   "type": "integrates"
+  },
+  {
+   "evidence": "In the Open publishes a note as a post on your own website",
+   "plugin": "In the Open",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Take the Floor presents a note as slides, with your speaker notes on your own screen",
+   "plugin": "Take the Floor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "export a .bib file from Zotero with Better BibTeX",
+   "plugin": "Better BibTeX",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "pandoc 3.6.4 or later",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "TeX distribution with xelatex, or typst, for PDF export",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Zotero with Better BibTeX, for a .bib bibliography",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Exports notes to Word, PDF or Markdown through pandoc, turning links to bibliography keys into citations with a reference list.",
+ "tags": [
+  "pandoc",
+  "citations",
+  "zotero",
+  "bibtex",
+  "docx"
+ ],
+ "textHash": "6db56aaf21400331b133f1508227228b58d3d706"
+}

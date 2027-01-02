@@ -1,0 +1,90 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [
+  "neurodivergent users"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Awards XP for ticked checkboxes, habits and weekly reviews in daily notes",
+  "Tracks levels and streaks with monthly freeze tokens",
+  "Drops deterministic loot rewards on level-up",
+  "Reveals lore fragments per level from packs",
+  "Provides an optional local chat companion"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Optional chat is off by default and makes no network connection until enabled; all XP, streak, loot and lore logic runs locally. Includes CLI commands, JSON export/import, and bilingual English/German UI.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built for ADHD and autism, with freeze tokens, a linear-quadratic XP curve and every escalating feature off by default.",
+ "primary": "tasks",
+ "problem": "Gamification plugins often punish missed days with hard streaks and nagging notifications, which can be discouraging for neurodivergent users.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "6b5d64e3d9b8dd5c15030db4f83109854bd246a4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The defaults match TaskNotes' own defaults, but they are yours to change",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If you have the LLM Endpoint Manager plugin installed, the chat takes its endpoints and model from there",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If the plugin Koda Agent is installed as well, two things are added",
+   "plugin": "Koda Agent",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Koda Agent",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible endpoint (LM Studio or Ollama)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Gamification plugin that turns ticked checkboxes and habits in daily notes into XP, levels, streaks with freeze tokens, loot drops and lore.",
+ "tags": [
+  "habit-tracking",
+  "streaks",
+  "daily-notes",
+  "tasknotes",
+  "pomodoro",
+  "local-llm"
+ ],
+ "textHash": "3a837cfeec6cc5771b534c77040bb28b36c70b39"
+}

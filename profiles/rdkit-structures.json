@@ -1,0 +1,59 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [
+  "chemists"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Render smiles, smarts and reaction code blocks as structure drawings",
+  "Highlight every match of a SMARTS pattern in each molecule",
+  "Show molecular properties such as formula, weight, cLogP and TPSA",
+  "Draw reactions with reactants, agents over the arrow and products",
+  "Copy a structure's SMILES, SMARTS or reaction string, or its SVG drawing"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview",
+   "Themes and CSS snippets"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "RDKit's WebAssembly build is bundled in main.js (about 3.3 MB), so it works offline; the plugin never reads vault files or the clipboard and needs Obsidian 1.13 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "science",
+ "problem": "Obsidian can hold chemical structure strings in notes but cannot draw them, so structures have to be rendered elsewhere and pasted in as images.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "dbd99290e0f8966bc36715a444115c9d77f7e71a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Structures are drawn by RDKit through RDKit.js.",
+   "plugin": "RDKit.js",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Renders SMILES, SMARTS and reaction SMILES code blocks as chemical structure drawings with RDKit, with substructure highlighting and molecular properties.",
+ "tags": [
+  "chemistry",
+  "code-blocks",
+  "svg",
+  "offline",
+  "clipboard",
+  "dark-mode"
+ ],
+ "textHash": "7235e649138e9d49d2f251e76258311bc5512592"
+}

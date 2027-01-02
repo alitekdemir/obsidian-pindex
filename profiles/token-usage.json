@@ -1,0 +1,78 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Track Claude Code token usage from local JSONL files",
+  "Show live sidebar stats and limit rings",
+  "Generate HTML dashboards and Markdown reports",
+  "Archive daily usage summaries in the vault",
+  "Export usage data as CSV and project-tree reports"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general token counter; it tracks Claude Code usage from local session files.",
+ "extras": "Optional status-line or polling scripts provide official Anthropic limit percentages; without them, limit rings show counted tokens and reset time. The HTML dashboard loads Chart.js from the jsDelivr CDN.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To make Claude Code token usage visible inside Obsidian for cost awareness and workflow optimization, without API access or separate dashboards.",
+ "primary": "integrations",
+ "problem": "Claude Code's token usage is buried in local JSONL files, and existing dashboards require API access or sit outside the user's Obsidian workflow.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "8731e1517713e328c188b738379a06571210d7c5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "tracks Claude Code token consumption from locally stored session files",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Claude Pro or Max subscription",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code CLI",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Token usage tracker that reads Claude Code's local JSONL session files and displays live token statistics, dashboards, reports, and archives in Obsidian.",
+ "tags": [
+  "claude-code",
+  "claude",
+  "token-usage",
+  "dashboard",
+  "heatmap",
+  "local-first",
+  "privacy"
+ ],
+ "textHash": "18c3067c91ae5ce3e41b5f396148e756ddb6272b"
+}

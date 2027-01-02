@@ -1,0 +1,65 @@
+{
+ "also": [
+  "appearance"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Adjust heading sizes, heading and paragraph spacing, letter spacing and base text size live",
+  "Set heading, body and code font stacks as system stacks or custom CSS font-family values",
+  "Pick accent, link and inline-code text colours separately for light and dark",
+  "Toggle readable line width, hide inline title and compact file explorer rows",
+  "Apply presets, reset all, and export or import settings as JSON via a text area"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Themes and CSS snippets"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general Obsidian restyler; it only writes Calm Page's own CSS variables and does nothing unless Calm Page is the active theme.",
+ "extras": "Works on desktop and mobile; no network requests, telemetry, Node or Electron APIs, or file-system access (import/export uses a text area only). Controls need Calm Page 1.0.7+ for letter spacing, compact rows and hide inline title, and 1.0.8+ for body and code fonts.",
+ "intent": "improve",
+ "intentEvidence": "Live controls for the Calm Page theme: type scale, colours and layout, changed without a reload.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "theming",
+ "problem": "Tuning the Calm Page theme means editing its CSS variables by hand and reloading to see changes.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "c0a46602853a04e0cdd3e01afc059669805c17d8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It only writes the theme's own CSS variables to document.body and toggles one class on it.",
+   "plugin": "Calm Page",
+   "type": "extends"
+  },
+  {
+   "evidence": null,
+   "plugin": "Claude Doc",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Calm Page theme",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Companion plugin giving live controls for the Calm Page theme's type scale, colours and layout without a reload.",
+ "tags": [
+  "typography",
+  "color-palette",
+  "dark-mode",
+  "claude"
+ ],
+ "textHash": "41e99e34588fe39e6def5496a2345e2a454a9fc4"
+}

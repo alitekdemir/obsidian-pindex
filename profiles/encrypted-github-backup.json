@@ -1,0 +1,72 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Encrypt vault contents, attachments, filenames, and folder paths locally before upload",
+  "Push encrypted snapshots to a GitHub repository",
+  "Restore vaults via browser decryptor or offline recovery CLI",
+  "Run scheduled unattended backups with stored token and passphrase"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a tool for backing up GitHub repositories; it backs up your Obsidian vault to GitHub.",
+ "extras": "Passphrase cannot be recovered if lost; token and passphrase are stored in the plugin's data.json so scheduled backups run unattended, and the plugin directory should not be synced to untrusted cloud services. Meant for small vaults since GitHub recommends repositories under ~1 GB.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "backup",
+ "problem": "Backing up an Obsidian vault to GitHub or cloud storage exposes note contents, attachments, filenames, and folder paths in plaintext.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "dd13a5d8b8cb768a904dc1c63771e8be3d860f06",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "client-side encrypted backups for your Obsidian vault pushed directly to GitHub — no server required",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Use the standalone offline recovery CLI (obsidian-encrypted-github-backup-cli)",
+   "plugin": "obsidian-encrypted-github-backup-cli",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Open the hosted minimal decryptor at obsidian-backup.alexboden.ca",
+   "plugin": "obsidian-backup.alexboden.ca",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub fine-grained personal access token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Zero-trust client-side encrypted backups of an Obsidian vault pushed directly to GitHub, with browser and terminal recovery tools.",
+ "tags": [
+  "github",
+  "encryption",
+  "end-to-end-encryption",
+  "privacy"
+ ],
+ "textHash": "8ea94fdac118a54d036c4537e06a8605676d5ee5"
+}

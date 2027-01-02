@@ -1,0 +1,77 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Switch to the previous or next tab with horizontal swipes on the note area or bottom navigation bar",
+  "Jump to the last active tab by swiping up on the navigation bar or editor toolbar",
+  "Restore cursor, selection, scroll position, and soft keyboard state when returning to a tab",
+  "Sync line-based scroll and cursor positions across devices through per-device state files",
+  "Expand the native navigation bar from a compact navigation island handle that folds back after idle"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Command palette",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Warns that state files contain vault paths and reading activity and should be kept private; devices running the old plugin version cannot read new state files, so reload the plugin on each device after upgrading.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "navigation",
+ "problem": "On mobile, switching between open tabs and returning to your last tab is awkward, and Obsidian loses cursor, scroll, and keyboard state when switching tabs.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "279ec3c3b25f3fa1f3fc29f1f7c4e96468709415",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "synced vaults (e.g. Syncthing, Obsidian Sync) resume at the same place across devices and app restarts",
+   "plugin": "Syncthing",
+   "type": "integrates"
+  },
+  {
+   "evidence": "synced vaults (e.g. Syncthing, Obsidian Sync) resume at the same place across devices and app restarts",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ignores system edge-back gestures, open sidebars, modals, text selections, Excalidraw/Canvas, and horizontally scrollable tables/code blocks",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Syncthing",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Obsidian Sync",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Mobile tab switcher with swipe gestures, a navigation island, cursor and scroll preservation, and cross-device position sync.",
+ "tags": [
+  "ios",
+  "android",
+  "syncthing",
+  "obsidian-sync",
+  "scrolling"
+ ],
+ "textHash": "e0a79f9a09fd28ed719f106cd04a068960b6e3c1"
+}

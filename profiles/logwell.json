@@ -1,0 +1,95 @@
+{
+ "also": [
+  "calendar",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add tasks by typing a sentence; Quick Add reads date, time, repeat, list, tags, priority and duration as you type",
+  "Organize tasks into lists, sections, nested tags and board columns, with subtasks, priorities and linked description notes",
+  "Reschedule tasks by dragging them on week and month calendar views",
+  "Sort tasks by urgency and importance in an Eisenhower matrix",
+  "Run timed focus rounds with breaks and track habits with check-ins, streaks, goals and reminders"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Despite the name, not a journaling or logging tool; it is a task manager with calendar, habits and focus features.",
+ "extras": "README notes AI was used throughout development for code, tests and documentation. Full documentation, troubleshooting and release notes live outside the README. Phone and tablet support is new and still made for a larger screen; calendar sync is beta and computers only, AI app connection desktop only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "It is for people who plan their days in Obsidian and want their tasks next to their notes.",
+ "primary": "tasks",
+ "problem": "Obsidian keeps notes but not tasks, so people who plan their days in Obsidian have no tasks next to their notes.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "36cf0b76e72ba42fb7e0f566d7082966c9ae4cb1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Optional TickTick sync, off until you turn it on.",
+   "plugin": "TickTick",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Optional calendar sync (beta) with iCloud, Nextcloud and other CalDAV calendars.",
+   "plugin": "iCloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Optional calendar sync (beta) with iCloud, Nextcloud and other CalDAV calendars.",
+   "plugin": "Nextcloud",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Optional calendar sync (beta) with iCloud, Nextcloud and other CalDAV calendars.",
+   "plugin": "CalDAV calendars",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "TickTick",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "CalDAV calendar",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "AI app",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI app connection key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Task manager bringing tasks, calendar, Eisenhower matrix, focus timer and habits into one tab, kept in one database file in the vault.",
+ "tags": [
+  "ticktick",
+  "caldav",
+  "eisenhower-matrix",
+  "pomodoro",
+  "habit-tracking",
+  "recurring-tasks",
+  "natural-language-dates",
+  "kanban"
+ ],
+ "textHash": "b9b43470cc92d0c5405cdd0c50f29d3039c35700"
+}

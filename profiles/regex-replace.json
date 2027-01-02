@@ -1,0 +1,79 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Preview regex matches before replacing",
+  "Replace regex in one note or a selection",
+  "Replace across the whole vault with per-file review",
+  "Undo an entire vault-wide replace run",
+  "Save and apply multi-step pipeline rulesets"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free (buy-me-a-coffee). Requires Obsidian 1.13.0+ for the settings tab; version 1.1.5 remains available for older releases. README cautions that a regex can match more text than intended — check the highlighted preview before applying. Everything runs locally; note content is not sent to external services.",
+ "intent": "improve",
+ "intentEvidence": "Capability | Obsidian's built-in replace | Regex Replace",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Bulk-editing thousands of notes is unsafe with Obsidian's built-in replace, which lacks regular expressions, match preview, and undo of a vault-wide run.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "4a5d3bf819f95dc8df181d0cbc15e5d4d451eeeb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Import from regex-pipeline to read every ruleset file in <vault>/.obsidian/regex-rulesets/",
+   "plugin": "regex-pipeline",
+   "type": "integrates"
+  },
+  {
+   "evidence": "bindable to a hotkey or a Commander / Editing Toolbar button",
+   "plugin": "Commander",
+   "type": "integrates"
+  },
+  {
+   "evidence": "bindable to a hotkey or a Commander / Editing Toolbar button",
+   "plugin": "Editing Toolbar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The replacement understands the same case operators as sed, vim and VS Code.",
+   "plugin": "sed",
+   "type": "inspired"
+  },
+  {
+   "evidence": "The replacement understands the same case operators as sed, vim and VS Code.",
+   "plugin": "vim",
+   "type": "inspired"
+  },
+  {
+   "evidence": "The replacement understands the same case operators as sed, vim and VS Code.",
+   "plugin": "VS Code",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Regex find and replace in one note or across the vault, with match preview, per-file review, and undo of the whole run.",
+ "tags": [
+  "find-and-replace",
+  "batch-processing",
+  "undo",
+  "text-selection"
+ ],
+ "textHash": "20c106c831cbcd016c62dc3f51339998c6f9621c"
+}

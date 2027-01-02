@@ -1,0 +1,72 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes, settings, attachments and folders with a companion server",
+  "Resolve conflicts with 3-way merge or a visual diff editor",
+  "Push or pull a single file from the file menu",
+  "Browse, compare and restore note and settings history",
+  "Recover from sync log failures with suggested actions"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Fork of Fast Note Sync using plugin ID fast-note-sync-rev, so it must be re-enabled and hotkeys re-bound when switching from upstream; older servers fall back to a compatibility protocol; donation links (Ko-fi, WeChat Pay) are included.",
+ "intent": "alternative",
+ "intentEvidence": "this Altered fork was created to keep improving daily usability",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Because the original project has been updated infrequently, this Altered fork was created to keep improving daily usability.",
+ "primary": "syncing",
+ "problem": "Multi-device vault sync can silently overwrite edits, lose changes on conflicts, and give no clear way to recover when a sync fails.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "00e4f182237f4599f5390a21f47bea10c5f790eb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Derived from Fast Note Sync by haierkeys",
+   "plugin": "Fast Note Sync",
+   "type": "fork"
+  },
+  {
+   "evidence": "Companion server: Fast Note Sync Service (Altered v3.10.302)",
+   "plugin": "Fast Note Sync Service",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Fast Note Sync Service (Altered) companion server",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "server token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Fork of Fast Note Sync that syncs a vault in real time with a companion server, adding conditional commits, conflict resolution and history.",
+ "tags": [
+  "conflict-resolution",
+  "version-history",
+  "mcp",
+  "rest-api",
+  "self-hosted"
+ ],
+ "textHash": "c36ccc2f09154ee433075d713ab03b633883aa98"
+}

@@ -1,0 +1,51 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Queue a URL as a spool job and a PENDING table row",
+  "Normalize URLs before hashing them",
+  "Open the cached Markdown copy of a saved URL",
+  "Undo a queued fetch from the notice",
+  "Report state notices for pending, saved, missing or invalid URLs"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Despite the name, it never fetches pages or opens network connections; it only writes queue files and opens already-cached copies.",
+ "extras": "Pages are only retrieved by the separate volvelle-gateway; gateway mode needs desktop Node.js and cannot open files outside the vault, so it reports the target path in a notice instead.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to hand an external URL to a local read-later pipeline and later reopen the saved Markdown copy.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "14537ccf050c429b15ce05964759145e35dbaa1b",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "volvelle-gateway",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Queues a URL into a local spool for the Volvelle read-later gateway and opens the cached Markdown copy when one exists.",
+ "tags": [
+  "read-later",
+  "local-first",
+  "quick-capture"
+ ],
+ "textHash": "d6c7c1ae424aec393bfacf03644ff624693a2719"
+}

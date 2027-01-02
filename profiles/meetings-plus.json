@@ -1,0 +1,116 @@
+{
+ "also": [
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Subscribe to ICS calendar feeds",
+  "Display today's meetings in a sidebar",
+  "Create pre-filled meeting notes from events",
+  "Integrate meeting lists into daily notes",
+  "Harvest tasks and questions from meeting notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Outgoing links",
+   "Task lists",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a video-conferencing or meeting-hosting tool; it only subscribes to ICS calendars and creates meeting notes.",
+ "extras": "Part of the Plus Plugin Family; free, open-source, local-first; no telemetry or third-party services; works on mobile via pure ICS over HTTPS.",
+ "intent": "alternative",
+ "intentEvidence": "The existing Outlook Meeting Notes plugin requires Outlook and Obsidian to be open simultaneously",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Creating meeting notes from calendar events requires keeping Outlook open and dragging events between apps, which is fragile and slow.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "2ea3c9fe4ce804aefc428e0611c33a6bfbde71b8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The existing Outlook Meeting Notes plugin requires Outlook and Obsidian to be open simultaneously",
+   "plugin": "Outlook Meeting Notes",
+   "type": "alternative"
+  },
+  {
+   "evidence": "if Templater is installed and enabled, your <% %> tokens run after Meetings Plus substitutes its own {{variables}}",
+   "plugin": "Templater",
+   "type": "extends"
+  },
+  {
+   "evidence": "Harvested tasks are ordinary checkboxes in the meeting note, so Tasks Plus and Obsidian Tasks show them",
+   "plugin": "Tasks Plus",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Meetings Plus and HyperCap share meeting notes, so one meeting has one note no matter which app made it",
+   "plugin": "HyperCap",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Bases need Obsidian 1.9 or later and the Bases core plugin",
+   "plugin": "Bases",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Daily notes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Periodic Notes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Tasks Plus",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Obsidian Tasks",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "HyperCap",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Calendar subscription tool that turns ICS events into pre-filled meeting notes in Obsidian with one click.",
+ "tags": [
+  "ics",
+  "outlook",
+  "google-calendar",
+  "icloud",
+  "wikilinks",
+  "daily-notes",
+  "templater"
+ ],
+ "textHash": "9180d804f7a1ae7686960832ddcbdb22a8bb2fc7"
+}

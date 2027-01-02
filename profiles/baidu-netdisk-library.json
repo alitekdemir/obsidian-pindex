@@ -1,0 +1,80 @@
+{
+ "also": [
+  "import",
+  "ocr"
+ ],
+ "audience": [
+  "academics",
+  "researchers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Browse and search Baidu Netdisk folders from a sidebar",
+  "Preview cloud PDFs in an Obsidian tab without downloading",
+  "Crop screenshots in the preview and OCR them into index cards",
+  "Convert PDF and .docx files to Markdown with pause and cancel",
+  "Export a folder tree as a Markdown directory with cloud links"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a local book library or file sync tool; it browses Baidu Netdisk in the cloud and converts files on demand.",
+ "extras": "Requires registering a personal Baidu Netdisk Open Platform app and completing device-code or QR authorization; screenshot OCR is desktop-only and falls back to copying the image to the clipboard when no API key is set. A detailed Chinese setup guide is kept in docs/.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built for users who sync notes through iCloud but keep large PDF, ancient-text and Word research material in Baidu Netdisk.",
+ "primary": "integrations",
+ "problem": "Large PDFs and research documents kept in Baidu Netdisk have to be downloaded into the vault, bloating local storage and iCloud or Obsidian Sync.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "1f84a0481867428df709afeda1bc6e900876263f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "connects your vault directly to your personal Baidu Netdisk (百度网盘) without syncing large PDFs/books into local storage",
+   "plugin": "Baidu Netdisk",
+   "type": "integrates"
+  },
+  {
+   "evidence": "recognize text via your own OpenAI-compatible Vision API",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Baidu Netdisk",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Baidu Netdisk Open Platform AppKey and SecretKey",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible Vision API",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Connects a vault to a personal Baidu Netdisk account to browse, search and preview cloud files, OCR excerpts into cards, and convert PDF or .docx to Markdown.",
+ "tags": [
+  "docx",
+  "oauth",
+  "api-key",
+  "openai-compatible",
+  "vision-models"
+ ],
+ "textHash": "faa2f61ed5a1e584e713ef25f0686e45713092f9"
+}

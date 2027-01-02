@@ -1,0 +1,75 @@
+{
+ "also": [
+  "integrations",
+  "files"
+ ],
+ "audience": [
+  "self-hosters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes and attachments with an OpenCloud server over WebDAV",
+  "Apply ordered extension and regex rules to include or exclude files",
+  "Detect remote changes with SSE, polling, and ETag reconciliation",
+  "Resolve conflicts by choosing local or remote versions",
+  "Show per-file sync status icons in the file explorer"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires an OpenCloud server with folder ETag propagation, conditional updates and MOVE with Overwrite: F. Deletion propagation is off by default; Reset local from NAS permanently deletes local content without backup. No end-to-end encryption.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to sync a vault with a self-hosted OpenCloud server while selectively including notes and referenced attachments.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "8ac1de0cf1d5255ee659ee90b944339108c5a194",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "An Obsidian-only plugin for fast, selective synchronization with your own OpenCloud server.",
+   "plugin": "OpenCloud",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenCloud server",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "OpenCloud account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenCloud app token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Two-way WebDAV sync plugin for a self-hosted OpenCloud server with rule-based file selection, attachment handling, and conflict resolution.",
+ "tags": [
+  "webdav",
+  "conflict-resolution",
+  "self-hosted",
+  "nas",
+  "regex",
+  "cloudflare"
+ ],
+ "textHash": "63ccac6f46fdb5ddb81501cd7696df32af871fe7"
+}

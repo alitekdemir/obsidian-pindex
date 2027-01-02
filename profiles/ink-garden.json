@@ -1,0 +1,95 @@
+{
+ "also": [
+  "visualization",
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Track word additions and writing sessions",
+  "Grow a 3D folder garden with goals",
+  "Run focus and Pomodoro timers",
+  "Back up selected notes to GitHub",
+  "Explore notes for duplicates and cleanup"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Word count"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a plant-care or gardening tool; the garden is a 3D visualization of writing activity by folder.",
+ "extras": "Free and open source under MIT. GitHub backup requires a private repository and a token or GitHub CLI; data.json stores personal paths and session times. Weekly suggestions and guided cleanup are preview features.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Obsidian shows word counts but not how writing activity accumulates over time, across folders, or how to back up selected notes to GitHub.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "df6e6c999293f63fdb016c353e1b4742f0fb3ec8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Keep the Rhythm supplies positive daily word changes, note paths, a word goal",
+   "plugin": "Keep the Rhythm",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Calendar supplies a supported explicit week start and can convert words per dot",
+   "plugin": "Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "On desktop, the optional Ollama button lists models on localhost.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "back up selected notes to GitHub",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GitHub CLI",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub token",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Writing tracker that grows a 3D folder garden from word additions, with goals, focus timer, note exploration, and selective GitHub backups.",
+ "tags": [
+  "3d",
+  "word-count",
+  "statistics",
+  "github",
+  "pomodoro",
+  "goals",
+  "heatmap",
+  "time-tracking"
+ ],
+ "textHash": "ab7497b44eb39f827b8b083679080f795bc95a17"
+}

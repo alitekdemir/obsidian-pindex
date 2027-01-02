@@ -1,0 +1,63 @@
+{
+ "also": [
+  "properties",
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Display frontmatter titles across the app",
+  "Find notes by title in Quick Switcher",
+  "Rewrite link text to note titles",
+  "Show folder titles from index notes",
+  "Configure title templates and display locations"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Quick switcher",
+   "Files",
+   "Search",
+   "Backlinks",
+   "Bookmarks",
+   "Graph view",
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a frontmatter or properties editor; it only reads a title field and changes how titles display.",
+ "extras": "Keeps original filenames and paths and does not add titles to aliases; a title value must be a string, number, or list, otherwise it falls back to the filename. Provides an API for other plugins.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "navigation",
+ "problem": "Notes named with timestamps, random IDs, or other non-readable schemes are hard to navigate and search by filename.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "1486ae099eb22f7b21cb2fe4b55bec8fcac999a8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Install via the BRAT plugin and point it at this repository.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Plugin that shows a title from a note's frontmatter throughout Obsidian without renaming the underlying file.",
+ "tags": [
+  "filenames",
+  "aliases",
+  "wikilinks",
+  "backlinks",
+  "bookmarks",
+  "yaml"
+ ],
+ "textHash": "4168291c283205991f24f92b281b6c0611d27ada"
+}

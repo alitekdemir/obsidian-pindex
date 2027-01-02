@@ -1,0 +1,75 @@
+{
+ "also": [
+  "formats"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Export notes with pandoc to PDF, Word, ODT, HTML, LaTeX or Markdown",
+  "Show every parameter, its origin, the exact command and a live log in a dialog",
+  "Translate Obsidian wikilinks, embeds, comments and callouts with an editable Lua filter",
+  "Check missing bibliography, CSL files, embeds and PDF engines before running",
+  "Save per-note export settings in the gutenpress frontmatter key"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a publishing or print-layout tool; it runs pandoc to export notes to document formats.",
+ "extras": "Desktop only; does not work on mobile. Ships no binaries; starts pandoc directly without a shell and makes no network requests itself.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Built for people who do not want a black box between their manuscript and the final file.",
+ "primary": "export",
+ "problem": "Exporting notes to other formats hides pandoc's parameters, command and errors behind a black box, making exports hard to reproduce or debug.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "6ad1a348e23b4da9a0fa4406faace920ccba7bef",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Export Obsidian notes with pandoc: PDF, Word, ODT, HTML, LaTeX or Markdown.",
+   "plugin": "pandoc",
+   "type": "integrates"
+  },
+  {
+   "evidence": "pandoc-crossref for @fig:, @tbl: and @sec: references.",
+   "plugin": "pandoc-crossref",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "pandoc 3.1.7 or later",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "PDF engine (tectonic, TeX Live, MacTeX or MiKTeX)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "pandoc-crossref",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Pandoc export tool: a transparent dialog shows every parameter, the exact command and a live log, then exports to PDF, Word, ODT, HTML, LaTeX or Markdown.",
+ "tags": [
+  "pandoc",
+  "citations",
+  "manuscript",
+  "docx"
+ ],
+ "textHash": "66fbec70a1614cb8ab24d51415ce36b62159cb14"
+}

@@ -1,0 +1,97 @@
+{
+ "also": [
+  "calendar",
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Plan tasks on month, week, day, and agenda calendars",
+  "Link tasks and subtasks to Markdown notes",
+  "Sync task lists with Dida365, CalDAV, or WebDAV",
+  "Sync Markdown checkboxes with task lists",
+  "Browse and follow CCF conference and journal deadlines"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a calendar event client; it plans tasks and excludes CalDAV events.",
+ "extras": "All features are free; donations are optional. The Android app is a debug-signed test build with device and live Dida365 tests pending. Local tasks are stored in the plugin data file, so back up plugin data and linked notes.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Obsidian has no built-in calendar for scheduling tasks and keeping them tied to Markdown notes.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "68b33ff2b810fb9a5fd674fb08e4347d52b33f97",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The KotaraCal plugin connects directly to your Dida365 account",
+   "plugin": "Dida365",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "CalDAV",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "WebDAV",
+   "type": "integrates"
+  },
+  {
+   "evidence": "To sync with Android, connect both devices to the same Dida365 list, CalDAV task calendar or dedicated WebDAV folder.",
+   "plugin": "KotaraCal Android app",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Dida365 account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Dida365 API token",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "CalDAV server",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "WebDAV server",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "KotaraCal Android app",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Task calendar that plans tasks, links them to Markdown notes, and optionally syncs with Dida365, CalDAV, or WebDAV.",
+ "tags": [
+  "caldav",
+  "webdav",
+  "checkboxes",
+  "subtasks",
+  "tasknotes"
+ ],
+ "textHash": "ad5191187dbde40db6dcef2635c83d418fd7f895"
+}

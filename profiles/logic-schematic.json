@@ -1,0 +1,68 @@
+{
+ "also": [
+  "visualization",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Build logic graphs from node templates with automatic or incremental layout",
+  "Link nodes to notes and read confidence values from note properties",
+  "Simulate confidence changes using AND, OR and other operators",
+  "Embed graphs in notes and export them to PDF, PNG or JPG",
+  "Feed graphs from Dataview queries, timers, triggers and WebSocket outputs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an electronics or circuit-diagram tool; it builds confidence-weighted logic graphs for decision support.",
+ "extras": "Desktop only (Obsidian 1.5.0+); free to install and use but redistribution requires permission; MCP server and WebSocket output are off by default; running an AI agent sends instructions, task and connected inputs to a user-configured endpoint that may charge for usage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "thinking",
+ "problem": "Note properties and task progress sit in separate notes with no way to see how changes in those inputs affect the confidence of a conclusion.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "2318650849063cb38cf5936127952167ec25ecaa",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "使用 Dataview 查询需要另行安装并启用 Dataview。",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible endpoint",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Node-graph tool that maps causal relationships between notes, uses note properties and task progress as inputs, and simulates how confidence changes.",
+ "tags": [
+  "diagrams",
+  "dataview",
+  "mcp",
+  "ai-agents",
+  "openai-compatible"
+ ],
+ "textHash": "a36b562138615e86ad0fb7d37411578b93bae33a"
+}

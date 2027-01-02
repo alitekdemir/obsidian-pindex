@@ -1,0 +1,66 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [
+  "pen-tablet-users",
+  "ipad-users"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Straighten a held stroke into a line, cornered line, or curve",
+  "Adjust angle and length without lifting the pen",
+  "Show shape buttons for arrowheads and line types",
+  "Drag handles to edit corners and ends afterwards",
+  "Connect stroke ends to nearby lines"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Takes over settings from Excalidraw Handwriting Kit on first start, which must be turned off; relies on non-public Excalidraw APIs that may break; no hotkeys assigned by default; not yet tested on real iPad, iPhone or Android devices; detailed spec in docs/SPEC.md (Japanese).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted the paper-notebook behaviour where holding the pen still makes a line straight, and also needed lines with corners for circuit diagrams and card connections.",
+ "primary": "drawing",
+ "problem": "Handwritten diagrams need straight lines, but switching to the line tool for each one is slow.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "28d64c5ae8e7f90a773e55aa8fa69fd530251356",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It needs the Excalidraw plugin.",
+   "plugin": "Excalidraw",
+   "type": "extends"
+  },
+  {
+   "evidence": "It was part of one larger plugin, Excalidraw Handwriting Kit. It is separate now",
+   "plugin": "Excalidraw Handwriting Kit",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Excalidraw",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Pen-hold gesture tool for Excalidraw that turns a stroke into a straight line, a line with corners, or a smooth curve.",
+ "tags": [
+  "excalidraw",
+  "handwriting",
+  "stylus",
+  "touch"
+ ],
+ "textHash": "51b05c1c01030e437c0bcb48a119d2a3741fc728"
+}

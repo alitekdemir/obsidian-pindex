@@ -1,0 +1,57 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Mark Copilot Agent chats with status icons from the chat header",
+  "Prefix chat titles with the marker icon in Copilot's chat list",
+  "Attach the marker's meaning as a hidden instruction to the next message",
+  "Search Copilot chats by title and full message text",
+  "Customize marker icons, names, order, and agent instructions"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only. Relies on Copilot v4's internal Agent session manager rather than a public API; if that interface changes, the plugin stops title/context integration, leaves chats untouched, and reports the compatibility problem in its settings. The hidden instruction does not alter the visible message or the saved Markdown transcript, and marker state lives in the plugin's own data.json.",
+ "intent": "improve",
+ "intentEvidence": "A small desktop companion plugin for Obsidian Copilot Agent.",
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Copilot Agent chats have no built-in way to carry a status marker or tell the agent what that marker means, and Copilot's chat search does not cover full message text.",
+ "profiledAt": "2026-12-17",
+ "provider": "Decart",
+ "readmeHash": "1e8cdbdce2c09d7d073e95087bfb3249a12d918a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A small desktop companion plugin for Obsidian Copilot Agent.",
+   "plugin": "Obsidian Copilot",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Obsidian Copilot (v4)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Companion plugin for Obsidian Copilot that marks Agent chats with status icons and quietly injects each marker's meaning into the next message.",
+ "tags": [
+  "ai-chat",
+  "ai-agents",
+  "prompts"
+ ],
+ "textHash": "755b59b45b29820126f9570187147a5b10817749"
+}

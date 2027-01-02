@@ -1,0 +1,62 @@
+{
+ "also": [
+  "git",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files through a private GitHub repo",
+  "Encrypt file contents with AES-256-GCM before pushing",
+  "Approve, revoke and rotate per-device encryption keys",
+  "Resolve conflicts by picking one of two decrypted versions",
+  "Unlock a new device with a passphrase or recovery key"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "File names and folder structure are not encrypted, only contents. Losing both the recovery key and the passphrase means permanent data loss. The README warns to back up the plaintext vault and use a new repo before enabling encryption, and not to run the original Git Sync on the same vault. Distributed via BRAT or manual install.",
+ "intent": "alternative",
+ "intentEvidence": "Fork of Git Sync (Livan Kumar, MIT) — keeps all the original sync features, adds an encryption layer on top.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Syncing a vault through a GitHub repo leaves note contents readable to anyone with repo access, and the original Git Sync has no encryption layer.",
+ "profiledAt": "2026-11-28",
+ "provider": "Particle AI",
+ "readmeHash": "14ba2f9d2bdfe75d2a411cc36a51b130890052d3",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Fork of Git Sync (Livan Kumar, MIT)",
+   "plugin": "Git Sync",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Fork of Git Sync that syncs a vault through a private GitHub repo with AES-256-GCM end-to-end encryption of file contents.",
+ "tags": [
+  "github",
+  "end-to-end-encryption",
+  "encryption",
+  "device-pairing",
+  "conflict-resolution"
+ ],
+ "textHash": "fdd564f69978338e8e308fab5fc4c98c78247bef"
+}

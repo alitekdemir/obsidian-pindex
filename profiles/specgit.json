@@ -1,0 +1,78 @@
+{
+ "also": [
+  "collaboration",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync a vault or one folder to a GitHub repository",
+  "Co-edit notes live with cursors and conflict cards",
+  "Comment inline on selected text and apply suggestions",
+  "Review, approve, and publish changes from a Status panel",
+  "Upload a local vault or folder to a new GitHub repository"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general Git client; it syncs a linked folder to GitHub through specgit's service and never runs commits or branches for you.",
+ "extras": "Freemium: the MIT-licensed plugin is free with a Free plan (1 active repository, 5 publishes a week); Pro and Pro Plus add unlimited repositories, Group together reviews, and unlimited MCP editing. The web app and realtime service are closed source. Sign-in token is stored in Obsidian's encrypted SecretStorage (Obsidian 1.11.5+).",
+ "intent": "alternative",
+ "intentEvidence": "Sync a GitHub vault across desktop and phone without obsidian-git conflicts.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Sharing notes with people who don't use Obsidian and keeping a vault in step with GitHub across devices without manual commits, branches, or merge conflicts.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "f55d47f095d3a07b02e1c6dab76ed6fb0eccf8dd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync a GitHub vault across desktop and phone without obsidian-git conflicts.",
+   "plugin": "obsidian-git",
+   "type": "alternative"
+  },
+  {
+   "evidence": "join your live Obsidian note room from Claude, ChatGPT, Cursor, Gemini, or Grok using the specgit MCP server",
+   "plugin": "Claude, ChatGPT, Cursor, Gemini, Grok",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "specgit account (GitHub sign-in)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "GitHub repository",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "specgit Pro or Pro Plus plan",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Real-time collaboration and GitHub sync for a vault or single folder, with inline comments, review, and publish from Obsidian.",
+ "tags": [
+  "github",
+  "conflict-resolution",
+  "comments",
+  "mcp",
+  "ai-agents"
+ ],
+ "textHash": "b769519d5734440a69e9988f045a24166492c5a7"
+}

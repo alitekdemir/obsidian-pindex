@@ -1,0 +1,72 @@
+{
+ "also": [
+  "properties",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Validate notes against schemas",
+  "Lint vault for structural drift",
+  "Normalize frontmatter and tags",
+  "Apply reversible bulk patches and repairs",
+  "Export vault inventory and relationship indexes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a code-building or note-generation tool; it lints and repairs the structure of notes already in the vault.",
+ "extras": "Requires Obsidian 1.10.0 or newer; the full documentation, walkthroughs and example packs are installed into the vault rather than kept in the README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Knowledge systems naturally drift over time, so the author built Forge to keep a vault consistent, queryable and repairable through practical maintenance.",
+ "primary": "utilities",
+ "problem": "Metadata and structure drift as notes, templates and workflows change, which breaks Dataview queries, Bases, dashboards and exports.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "d33d2d388ef6fae6a4e055633adb0e0689b1ecc9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Forge: Rename Dataview Folder | Safely update Dataview folder references",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With Advanced Metadata Cache and its Block metadata module enabled, Forge also validates properties attached to individual headings or blocks.",
+   "plugin": "Advanced Metadata Cache",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Advanced Metadata Cache",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 2
+ },
+ "summary": "Schema-driven maintenance toolkit that lints vault structure, normalizes frontmatter and tags, and applies reversible bulk patches.",
+ "tags": [
+  "yaml",
+  "dataview",
+  "batch-processing",
+  "vault-health"
+ ],
+ "textHash": "efa0569a7437d277f748acb656810fc63a685672"
+}

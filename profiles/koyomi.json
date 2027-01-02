@@ -1,0 +1,66 @@
+{
+ "also": [
+  "calendar"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Embed today's and tomorrow's events in any note with a gcal block",
+  "Show a month calendar with event colors and holidays",
+  "Add, edit, and delete events, including repeating events",
+  "Set event notifications delivered by Google Calendar",
+  "Refresh events automatically when opening a note or returning to the app"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Setup requires creating your own Google Cloud OAuth client (several steps); repeating events and time zones are not yet verified on a real device, and Windows and Android are untested. No telemetry; sign-in tokens are removed after seven days of inactivity.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": "The author wants Obsidian to act as a doorway to outside services, starting with the everyday calendar, so many features are reachable from one screen you designed.",
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to view or manage Google Calendar events from inside your notes, so you must switch apps to handle your schedule.",
+ "profiledAt": "2027-01-01",
+ "provider": "Decart",
+ "readmeHash": "98bf0db4f16ec595938a9bff7c048b4226751ba0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Your events stay in Google Calendar, and Koyomi connects them to the notes where you need them.",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google Cloud OAuth client",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Google Calendar integration that embeds today's events and a month calendar in notes via gcal blocks, with add, edit, delete, and notifications.",
+ "tags": [
+  "google-calendar",
+  "oauth",
+  "notifications",
+  "recurring-events",
+  "timezones",
+  "privacy",
+  "japanese"
+ ],
+ "textHash": "aa321e6405951e2ec44dd9b0176c95dad79037cc"
+}

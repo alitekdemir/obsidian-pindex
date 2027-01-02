@@ -1,0 +1,104 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with vault-grounded AI assistant",
+  "Read and semantically search notes",
+  "Propose diff edits for approval",
+  "Create, move, and trash vault files",
+  "Switch local and cloud model providers"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, requires Obsidian 1.13 or later; plugin is free but cloud providers are metered to the user's key or plan, and beta builds are offered through BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in AI chat that reads vault notes before answering or proposes edits for review.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "5be1e14b128a2411934670b6e5df0b1f1fb1149a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "LM Studio with a model loaded. No account, no key.",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "An API key from console.anthropic.com. Metered, billed to you.",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The Claude Code CLI installed and signed in. Uses your subscription, no key.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "An API key from platform.openai.com. Metered, billed to you.",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A ChatGPT plan. Sign in with ChatGPT in your browser, once per vault.",
+   "plugin": "ChatGPT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "LM Studio",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code CLI",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "ChatGPT plan",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "AI writing assistant chat panel that reads and semantically searches vault notes, answers grounded in them, and proposes reviewed edits.",
+ "tags": [
+  "ai-chat",
+  "rag",
+  "semantic-search",
+  "knowledge-graph",
+  "lm-studio",
+  "claude-code",
+  "openai",
+  "local-llm"
+ ],
+ "textHash": "a553e69f2a4572e9a1d7c4cdd283db2386ebe756"
+}

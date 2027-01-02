@@ -1,0 +1,91 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [
+  "language learners"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Look up words in local MDX and web dictionaries",
+  "Save vocabulary with example sentences and source locations",
+  "Practice dictation from word lists or scanned notes",
+  "Import and export word lists in several formats",
+  "Record and play pronunciation audio"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer",
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Pronunciation sync is off by default and writes unencrypted batches to voice-sync/; mobile dictionary files are limited to 128 MiB and loaded into memory.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Looking up words while reading and turning them into practice usually requires leaving Obsidian or manually copying definitions and examples.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "7b27ef3b2efa437d4c9f2951155b6309acfa4016",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It supports local MDX dictionaries, web dictionaries and optional YouGlish video examples.",
+   "plugin": "YouGlish",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Eudic word list writes one word per line.",
+   "plugin": "Eudic",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Youdao XML includes word, definition, tags and language.",
+   "plugin": "Youdao",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Anki text defaults to Word, Meaning and Tags.",
+   "plugin": "Anki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Obsidian Git transports those batches.",
+   "plugin": "Obsidian Git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "YouGlish",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Obsidian Git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Vocabulary lookup and dictation tool that queries local MDX and web dictionaries, saves words with example sentences, and drills them by ear.",
+ "tags": [
+  "vocabulary",
+  "dictionary",
+  "language-learning",
+  "pronunciation",
+  "anki",
+  "youdao",
+  "epub"
+ ],
+ "textHash": "3ada103e31d65126d82886fee2c829f04fd7bbe5"
+}

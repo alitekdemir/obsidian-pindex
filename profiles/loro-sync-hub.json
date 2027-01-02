@@ -1,0 +1,71 @@
+{
+ "also": [
+  "collaboration"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files and attachments with a self-hosted server",
+  "Merge concurrent text edits with CRDTs",
+  "Sync supported Obsidian configuration such as workspace layouts",
+  "Browse, search and edit vault notes in a web app",
+  "Manage per-key vault access and history snapshots"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Early development version; the README warns not to use it as the only copy of a production vault. The server is a separate Next.js app deployed with Docker Compose, and architecture details live in docs/architecture.md.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Vaults can only be synced through the vendor's service, with no self-hosted option for syncing files and editing notes from a browser.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "e352ebcff947559ab74f532739c4c2ec028cb10a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "To upgrade an existing installation of Obsidian Sync Hub, follow the migration steps first.",
+   "plugin": "Obsidian Sync Hub",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Sync Hub server",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Sync Hub server account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Device API key",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Self-hosted sync plugin that keeps vault files, attachments and settings in sync with a server and lets users edit notes in a web app.",
+ "tags": [
+  "crdt",
+  "self-hosted",
+  "local-first",
+  "conflict-resolution",
+  "docker"
+ ],
+ "textHash": "45932d144cf0ba130f1201160836062d46116a1f"
+}

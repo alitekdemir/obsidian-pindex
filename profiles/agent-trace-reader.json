@@ -1,0 +1,87 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Auto-discovers Codex rollouts under $CODEX_HOME or ~/.codex, including archived sessions",
+  "Browses sessions grouped by recency with title, cwd, id, archive, and path search",
+  "Views traces as Conversation, Explorer, Trajectory, and Raw",
+  "Inspects structured JSON with lazy tree expansion, paging, JSON Pointer navigation, and key/value/path search",
+  "Reads generic .json, .jsonl, and .ndjson files in the vault"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an AI agent runner or chat client; it only reads local agent trace files read-only and offline.",
+ "extras": "Community Plugins listing is planned but not yet available; install via BRAT or GitHub Releases until listed. README warns agent traces can contain secrets and that Markdown rendering may load remote images.",
+ "intent": "alternative",
+ "intentEvidence": "This project originally began with a modified version of the MIT-licensed viggomeesters/obsidian-json-viewer.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no way to inspect local Codex agent traces or structured JSON/JSONL files as readable conversations, timelines, and structured data.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "09dddb84b39c48c74645f49006d0ece6fdfb2a5c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This project originally began with a modified version of the MIT-licensed viggomeesters/obsidian-json-viewer.",
+   "plugin": "viggomeesters/obsidian-json-viewer",
+   "type": "fork"
+  },
+  {
+   "evidence": "The Explorer uses interface patterns inspired by Langfuse and Pydantic Logfire, without copying their UI source code.",
+   "plugin": "Langfuse",
+   "type": "inspired"
+  },
+  {
+   "evidence": "The Explorer uses interface patterns inspired by Langfuse and Pydantic Logfire, without copying their UI source code.",
+   "plugin": "Pydantic Logfire",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Auto-discovers Codex rollouts under $CODEX_HOME or ~/.codex, including both sessions/ and archived_sessions/",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Until the Community Plugins listing is available, install the current public release with BRAT",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Read-only, offline reader for local Codex agent traces and JSON/JSONL files, with conversation, explorer, trajectory, and raw views.",
+ "tags": [
+  "codex",
+  "ai-agents",
+  "offline",
+  "read-only",
+  "local-first",
+  "privacy"
+ ],
+ "textHash": "a8aff49bc29bc870e4bacad3fd6aa4be5d952097"
+}

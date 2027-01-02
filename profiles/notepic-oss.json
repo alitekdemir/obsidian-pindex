@@ -1,0 +1,61 @@
+{
+ "also": [
+  "images",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Resize and align images in Live Preview",
+  "Download linked images into a chosen folder",
+  "Upload selected images to S3-compatible storage and update note links",
+  "Find and delete unreferenced attachments",
+  "Compress images and test bucket connections"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian desktop 1.8.7 or later. Storage credentials are saved in plain text in the plugin's data.json inside the vault. A companion NotePic CLI handles batch publishing. MIT licensed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "attachments",
+ "problem": "Image links are awkward to resize or align, externally hosted images are not stored in the vault, and removing a link leaves the attachment behind as an orphan.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "c98217b73c6045f36e2da3a0b8db81e3ac12fdb9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "For batch publishing from Markdown, MDX, or HTML files, see NotePic CLI.",
+   "plugin": "NotePic CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "S3-compatible storage bucket",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Manages vault images: resizes and aligns them in Live Preview, downloads linked images, uploads to S3-compatible storage, and finds unused attachments.",
+ "tags": [
+  "s3",
+  "image-compression",
+  "cloudflare"
+ ],
+ "textHash": "ccc81f44af90015ded6475dd697dab6ad8cfe1a3"
+}

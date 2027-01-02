@@ -1,0 +1,90 @@
+{
+ "also": [
+  "annotation",
+  "research"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Pin GitHub or local Git line ranges as permalinks",
+  "Build collapsible outlines of code ranges and annotations",
+  "Annotate functions, calls, and Rust types in Markdown",
+  "Review and merge offline Neovim reading rounds",
+  "Export flows and Excalidraw cards from code notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian Desktop 1.8.7 or later. Optional Neovim 0.10+ bridge, local Git checkout, Excalidraw, and GitHub CLI for publishing. Chinese guides are linked.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "code",
+ "problem": "Reading source code in Obsidian lacks a way to pin exact commit lines, group them into a collapsible outline, and keep annotations attached to the code.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "66a62a60f386e17f69b65f5b81b712cd8a8d88b6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Offline reading rounds in Neovim",
+   "plugin": "Neovim",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Paste onto an Obsidian Excalidraw canvas with Cmd+V or Ctrl+V.",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Paste a GitHub permalink to see the exact lines from a specific commit.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Neovim",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Excalidraw",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "GitHub CLI",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Source-code reading workbench that turns GitHub or local Git permalinks into expandable, annotatable Markdown outlines.",
+ "tags": [
+  "github",
+  "annotations",
+  "rust",
+  "neovim",
+  "excalidraw"
+ ],
+ "textHash": "99275a6976570ceda220ee2e787da385d7d261a3"
+}

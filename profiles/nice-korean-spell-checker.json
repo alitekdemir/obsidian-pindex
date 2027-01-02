@@ -1,0 +1,78 @@
+{
+ "also": [
+  "writing",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Check Korean spelling in a whole note or a selection",
+  "Review original, suggestion and explanation one at a time in a modal",
+  "Edit a suggestion before applying it",
+  "Skip words or add them to an ignore dictionary",
+  "Log applied corrections to a note as a table"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Spellcheck"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No API keys are bundled; keys are stored locally in plugin data and note text is sent only to the chosen provider. A correction-enabled Bareun key requires registering a payment card. README is bilingual (English and Korean) and includes a donation link.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Korean notes have no in-editor way to find spacing and grammar errors and apply corrections one by one.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "15b0530f3078734fb7985235630b85bc6de9e7d5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Bareun.ai — Korean spell-check API (recommended; free tier available)",
+   "plugin": "Bareun.ai",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google Gemini — LLM-based checking (requires your own Gemini API key)",
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Bareun API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Gemini API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Bareun.ai account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Korean spell checker that reviews suggested fixes one at a time in a modal, using Bareun.ai or Google Gemini as the backend.",
+ "tags": [
+  "korean",
+  "spellcheck",
+  "proofreading",
+  "gemini",
+  "api-key",
+  "byok"
+ ],
+ "textHash": "305df781304995afc8c7e20f0b176ada9ff6fe7e"
+}

@@ -1,0 +1,77 @@
+{
+ "also": [
+  "integrations",
+  "links"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Map connections between notes",
+  "Write linked map notes as a World",
+  "Chat with vault in Obsidian sidebar",
+  "Check selected text against World sources",
+  "Show graph views of note connections"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Sidebar",
+   "Command palette",
+   "Backlinks",
+   "Outgoing links"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a file navigator; it maps connections between notes and exposes them as private AI memory.",
+ "extras": "The companion Bevia app is proprietary and not open source; the plugin code is open. Desktop only. The app sends one daily usage report (counts, install id, version, platform) but no note content.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian notes stay isolated unless users manually link them, making it hard to see agreements, changes, and sources across a vault.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "a9bf22da00b250ad4bf5ab9b8852ea5110471e57",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin needs the Bevia app running on your computer.",
+   "plugin": "Bevia app",
+   "type": "integrates"
+  },
+  {
+   "evidence": "connect your own AI app (Claude, ChatGPT, Cursor and others) to Bevia over MCP",
+   "plugin": "Cursor",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Bevia app",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI service key (Claude, ChatGPT, Gemini, etc.)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "A vault-mapping plugin that links related ideas across notes and exposes them as private AI memory through a sidebar chat and graph views.",
+ "tags": [
+  "mcp",
+  "local-first",
+  "wikilinks",
+  "citations",
+  "local-llm",
+  "ai-chat"
+ ],
+ "textHash": "407725750a3e1866c9e87168c46db4a097fad10c"
+}

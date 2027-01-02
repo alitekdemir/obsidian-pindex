@@ -1,0 +1,88 @@
+{
+ "also": [
+  "import",
+  "attachments"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Download notes and media from WebDAV",
+  "Route attachments into a dedicated folder",
+  "Format ingested notes with templates",
+  "Generate daily summary notes",
+  "Transfer settings via encrypted token"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "Daily notes",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a two-way sync tool; it only pulls from WebDAV into one folder and never uploads.",
+ "extras": "Manifest description says optional upload, but README states no PUT, POST, or DELETE code exists.",
+ "intent": "alternative",
+ "intentEvidence": "Most sync tools for Obsidian (like Remotely Save, LiveSync, or Git) perform full bidirectional synchronization.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "The author cites data leakage, deletion propagation, and vault clutter from bidirectional sync tools.",
+ "primary": "syncing",
+ "problem": "Two-way sync can leak private notes, propagate deletions to ingestion servers, and clutter the vault.",
+ "profiledAt": "2026-12-06",
+ "provider": "Baidu",
+ "readmeHash": "a1d128745a4865029801d1f3c42b9ebd719ba88b",
+ "readmeSource": "README.md#English",
+ "relations": [
+  {
+   "evidence": "Most sync tools for Obsidian (like Remotely Save, LiveSync, or Git) perform full bidirectional synchronization.",
+   "plugin": "Remotely Save",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Most sync tools for Obsidian (like Remotely Save, LiveSync, or Git) perform full bidirectional synchronization.",
+   "plugin": "LiveSync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Most sync tools for Obsidian (like Remotely Save, LiveSync, or Git) perform full bidirectional synchronization.",
+   "plugin": "Git",
+   "type": "alternative"
+  },
+  {
+   "evidence": "let Templater execute <% ... %> scripts after SyncNode substitutes its placeholders.",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "WebDAV server",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Pull-only WebDAV ingestion plugin that downloads notes and media into one folder, routes attachments, and formats notes with templates.",
+ "tags": [
+  "webdav",
+  "one-way-sync",
+  "daily-notes",
+  "templater",
+  "callouts",
+  "encryption",
+  "self-hosted"
+ ],
+ "textHash": "53941aa03c4c06d69299ae02c5177ca325e00feb"
+}

@@ -1,0 +1,107 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Save Telegram text, photos, links and voice notes to today's daily note",
+  "Chat with context from your profile note and the last 7 days of daily notes",
+  "Switch between Claude Code, Anthropic API and OpenAI-compatible model backends",
+  "Update your profile note's Recently section with approval buttons",
+  "Send voice replies and transcribe voice messages (optional)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Telegram account mirror or chat importer; you message a bot you create with @BotFather, and it writes to your daily note.",
+ "extras": "Warns it is not therapy and does not replace real people; full walkthroughs live in separate guides (Getting started, Private tools, Chinese README); exclude data.json and runtime-state.json when syncing the vault publicly.",
+ "intent": "alternative",
+ "intentEvidence": "Built on Telegram Inbox by icealtria, released under GPL-3.0.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Capturing quick thoughts from your phone into your daily note, and chatting with an AI that already knows your recent notes, both require leaving Obsidian or re-explaining context.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "574c40c4bccf7fabc33f36819c7f90fb25994197",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Built on Telegram Inbox by icealtria, released under GPL-3.0.",
+   "plugin": "Telegram Inbox",
+   "type": "fork"
+  },
+  {
+   "evidence": "Agent Deck: enable under Settings → Context sources (off by default).",
+   "plugin": "Agent Deck",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Nautilus Spiral: unlocks /now and ? schedules, capacity and Pomodoro, weekly /review trends",
+   "plugin": "Nautilus Spiral",
+   "type": "integrates"
+  },
+  {
+   "evidence": "nautilus-notify: adds quick-action buttons on /now, /wait and /review, plus reminder phrases and scheduled pushes through the same bot.",
+   "plugin": "nautilus-notify",
+   "type": "integrates"
+  },
+  {
+   "evidence": "using the folder and format from Obsidian's Daily notes plugin (or Periodic Notes)",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code installed and signed in locally",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install and sign in to BreezeBlue (Windows guide: docs.breezeblue.ai/cli)",
+   "plugin": "BreezeBlue",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Obsidian Daily notes plugin or Periodic Notes",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Telegram bot token from @BotFather",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "model backend (Claude Code, Anthropic API, or OpenAI-compatible service)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "voice command tool (e.g. BreezeBlue or whisper-cli)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Private desktop Telegram bot that saves your messages to today's daily note and chats using your profile note and recent daily notes.",
+ "tags": [
+  "telegram",
+  "daily-notes",
+  "ai-chat",
+  "claude",
+  "ollama",
+  "whisper"
+ ],
+ "textHash": "b6718a00b807d4654387cf32b123c06753987f49"
+}

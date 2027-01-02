@@ -1,0 +1,77 @@
+{
+ "also": [
+  "backup",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files two-way with Google Drive",
+  "Merge conflicting text edits with three-way merge",
+  "Resolve conflicts in a dedicated tab and inline editor bar",
+  "Monitor sync status and logs",
+  "Pause, resume, and run full scans"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Uses a Cloudflare Worker OAuth relay; the drive.file scope means the plugin only sees files it created; no sync while the desktop window is minimized; filename case collisions across operating systems are an open issue.",
+ "intent": "alternative",
+ "intentEvidence": "This plugin is a complete rewrite of Vault-Share v1.x.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Written in Go and WebAssembly to test whether that is a viable platform for Obsidian.",
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to back up a vault to Google Drive and keep it synced across devices without a separate sync service.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "9c3152af6cc7990a462a34cca3d319206bf150e5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin is a complete rewrite of Vault-Share v1.x.",
+   "plugin": "Vault-Share v1.x",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Shares local vault with Google Drive and, through it, with other Obsidian devices.",
+   "plugin": "Google Drive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "with the indispensible BRAT plugin directly from GitHub",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google Drive",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Two-way sync plugin that mirrors a vault to a Google Drive folder and keeps other devices using the same folder in sync.",
+ "tags": [
+  "google-drive",
+  "two-way-sync",
+  "conflict-resolution",
+  "oauth",
+  "cloudflare-workers"
+ ],
+ "textHash": "d179f481e62560f96d638ba3153fb1d8c54ed76d"
+}

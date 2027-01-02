@@ -1,0 +1,103 @@
+{
+ "also": [
+  "review",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Review #card and cloze flashcards in a sidebar",
+  "Schedule reviews with built-in FSRS-6/FSRS-5 or AnkiConnect",
+  "Sync phone answers to desktop Anki through Upstash Redis",
+  "Ask a Socratic Tutor about a card via BYOK LLM or Agent Deck",
+  "Harvest questions from journals into a card inbox"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a mind-mapping or graph visualization tool; it is a flashcard review panel with an optional 2.5D map view.",
+ "extras": "Zero telemetry; network requests only to user-configured services. Optional features need Anki + AnkiConnect + Flashcards, Upstash Redis, or a BYOK LLM key. MIT license; further specs in DESIGN.md and the GitHub Wiki.",
+ "intent": "improve",
+ "intentEvidence": "maps block IDs via Flashcards' flashcards frontmatter property",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author's stated vision is to unite a Cognitive Delta Loop that turns human–AI conversation deltas into durable notes with an Architectural Cognitive Map built on cognitive science.",
+ "primary": "flashcards",
+ "problem": "Reviewing flashcards written in Obsidian notes normally means moving them into Anki or another app, with no built-in scheduling, tutoring, or way to turn journal questions into cards.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "73947d470dc72ad730d713a7c48352a049f7bcda",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connects to local Anki via AnkiConnect",
+   "plugin": "Anki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "maps block IDs via Flashcards' flashcards frontmatter property",
+   "plugin": "Flashcards",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Dispatches the card + context straight to Agent Deck when installed on desktop",
+   "plugin": "Agent Deck",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Anki",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "AnkiConnect",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Flashcards",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Upstash Redis",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Agent Deck",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "LLM API key (OpenAI-compatible, Claude, Gemini)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Flashcard review panel for #card and ==cloze== notes with FSRS scheduling, optional AnkiConnect sync, an AI tutor, and a 2.5D memory map.",
+ "tags": [
+  "anki",
+  "fsrs",
+  "spaced-repetition",
+  "cloze",
+  "active-recall",
+  "byok",
+  "gamification",
+  "3d"
+ ],
+ "textHash": "6f83a4c057c73d5dbbfee5375f9ee3fd68c3e02e"
+}

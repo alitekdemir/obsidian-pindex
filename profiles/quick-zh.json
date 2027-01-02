@@ -1,0 +1,117 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Translate full Markdown notes into Chinese",
+  "Preview translated paragraphs as they complete",
+  "Compare translated paragraphs with original text",
+  "Preserve links, code blocks, and math",
+  "Update translations or save separate copies"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Text is sent to the chosen third-party provider and users bear their own API charges; on macOS, Codex checkpoints containing source and translated text are stored locally until saving or removal.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Obsidian has no built-in way to translate a full Markdown note into Chinese while preserving links, code blocks, and math.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "60c02ca72ce00d242a701c3f00eb2344e2608d0c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "save it as Markdown with Obsidian Web Clipper, then click 译 in Obsidian.",
+   "plugin": "Obsidian Web Clipper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google Translate is the default and needs no API key.",
+   "plugin": "Google Translate",
+   "type": "integrates"
+  },
+  {
+   "evidence": "DeepL | Your DeepL API key | Supports DeepL Free and Pro endpoints",
+   "plugin": "DeepL",
+   "type": "integrates"
+  },
+  {
+   "evidence": "DeepSeek | Your DeepSeek API key | Official endpoint, model presets, non-thinking translation, and retry handling",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "This option requires the Codex CLI signed in with ChatGPT.",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI | Your OpenAI API key | Official endpoint and model presets",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude | Your Anthropic API key | Official Claude Messages API and model presets",
+   "plugin": "Claude",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "DeepL API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "DeepSeek API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex CLI",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "ChatGPT subscription",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Markdown note translator that converts full notes into Chinese with live paragraph preview and bilingual comparison.",
+ "tags": [
+  "translation",
+  "chinese",
+  "google-translate",
+  "deepl",
+  "deepseek",
+  "openai",
+  "claude",
+  "api-key"
+ ],
+ "textHash": "62ff6cf183978c0b448100ebc6e12c797f059354"
+}

@@ -1,0 +1,65 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import a transcript as a Markdown note with frontmatter and speaker-attributed paragraphs",
+  "Pull a daily digest into a digest note or the day's daily note",
+  "Auto-sync newly completed transcriptions on an interval",
+  "Filter imports by minimum score and category",
+  "Re-import notes in place using the stored source_id and marker section"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a transcription tool; it only pulls transcripts and digests from a SolScribe server into the vault.",
+ "extras": "Plugin is free; the self-hosted server is free for personal non-commercial use and needs a one-time $49 license for commercial use. HTTPS with a trusted certificate is required unless plain HTTP is explicitly allowed per origin; the earlier self-signed certificate bypass is retired.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Transcripts and digests produced by a self-hosted transcription server stay on the server, with no way to bring them into a vault as linked, updatable notes.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "c54c33d1186e9bfdede2c3f0bcefba2ecb8f710a",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "SolScribe server (v1.7+)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "SolScribe API key (read scope)",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "SolScribe commercial server license",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Imports transcripts and daily digests from a self-hosted SolScribe transcription server into the vault as Markdown notes.",
+ "tags": [
+  "transcription",
+  "self-hosted",
+  "speech-to-text",
+  "daily-notes",
+  "whisper"
+ ],
+ "textHash": "1a6180f9a5219814acb1e56ab0f9d005a909005f"
+}

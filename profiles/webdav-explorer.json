@@ -1,0 +1,65 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse WebDAV servers",
+  "Generate Markdown links by drag-and-drop",
+  "Preview videos and images",
+  "Upload and download files",
+  "Rename files and folders"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Recommends CORS configuration on the WebDAV server for real-time preview, with an authorization and blob fallback when CORS is not supported.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to browse a WebDAV server, preview its files, or insert links to them in notes.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "82ac86f6f38913b8825a021ef689d337bbef4224",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Preview videos and images directly within Obsidian (Videos require Media Extended plugin)",
+   "plugin": "Media Extended",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "WebDAV server",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Media Extended",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "WebDAV file browser that connects to a WebDAV server to browse, preview, upload, download, and rename files and generate Markdown links by drag-and-drop.",
+ "tags": [
+  "webdav",
+  "drag-and-drop",
+  "file-explorer"
+ ],
+ "textHash": "b6538bf1ca582802103244865d45e13aa27ab3d9"
+}

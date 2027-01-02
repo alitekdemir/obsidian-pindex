@@ -1,0 +1,98 @@
+{
+ "also": [
+  "review",
+  "integrations"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Turn research excerpts into spaced-review cards",
+  "Schedule reviews using FSRS-7",
+  "Trace evidence from drafts to sources",
+  "Insert excerpts and sources beside draft paragraphs",
+  "Share review cards as PNG images"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "AI assistance is disabled by default and contacts the chosen provider only on explicit user actions; cross-device review-state conflicts require manual resolution with Node.js scripts, and syncing only Markdown files omits the processing pool and scheduling data.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "flashcards",
+ "problem": "Obsidian has no built-in way to schedule spaced-repetition reviews for research excerpts or trace evidence from drafts back to their sources.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "25089185c62d7a5a84e06939a8b20a7b586d12da",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "漫读可把文献摘录送进加工池",
+   "plugin": "漫读",
+   "type": "integrates"
+  },
+  {
+   "evidence": "研贴可把网页和聊天摘录送入加工池",
+   "plugin": "研贴",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "漫读",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "研贴",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "DeepSeek",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Spaced-repetition and evidence-tracing tool that turns research excerpts into FSRS-scheduled review cards and links drafts to their sources.",
+ "tags": [
+  "fsrs",
+  "spaced-repetition",
+  "cloze",
+  "citations",
+  "literature-notes",
+  "ollama"
+ ],
+ "textHash": "bba98dfb3e6fbc09031e8dc2c660d3b73d06dd30"
+}

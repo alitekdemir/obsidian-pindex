@@ -1,0 +1,49 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create ZIP backups of the vault on demand, on startup, or on shutdown",
+  "Save multiple backup profiles, selected per device",
+  "Exclude vault-relative files and folders from backups",
+  "Enforce retention policies (keep last N, keep within days, AND/OR modes)",
+  "List existing backups matching the filename template"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; not compatible with mobile. If Obsidian was updated using an older installer without Node.js 18+/Electron 25+, Obsidian must be reinstalled to update the embedded runtime.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "backup",
+ "problem": "Obsidian has no built-in local ZIP backup of the whole vault, and old backups accumulate without automatic cleanup.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "6f80024481cabc3e23f53482fa8970b10d650f22",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian Desktop 1.4.5+ with an installer containing Node.js 18+ (Electron 25+)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Local backup plugin that creates ZIP archives of the entire vault with automatic retention management.",
+ "tags": [
+  "archiving",
+  "local-first",
+  "dotfiles"
+ ],
+ "textHash": "8bab7b9e4147aad1bceb333a47422ed9deda8e9b"
+}

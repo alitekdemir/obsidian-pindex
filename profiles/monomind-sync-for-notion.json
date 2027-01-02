@@ -1,0 +1,72 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Push a note to its Notion page, creating the page on first push",
+  "Pull Notion changes into a note after reviewing plus and minus lines",
+  "Keep one note and its Notion page synced both ways while Obsidian is open",
+  "Link a note to an existing Notion page, or pull a Notion page into a new note",
+  "Push, pull or link notes from the file explorer, including multi-select"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a vault-wide sync; it syncs one note at a time, only when you choose.",
+ "extras": "Free and open source under GPLv3 with an attribution term; desktop only, mobile not supported yet; creating the Notion connection requires a workspace owner; not affiliated with Notion or Obsidian.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to sync individual notes with Notion pages without vault-wide sync or manual copying.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "02ca5256c60d24cb1d409d5e2327060f2ebc2b3c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync single Obsidian notes with Notion pages, when you want to.",
+   "plugin": "Notion",
+   "type": "integrates"
+  },
+  {
+   "evidence": "To LLM Wiki Sync by jiho-0629, whose work showed how useful careful syncing between Obsidian and Notion can be.",
+   "plugin": "LLM Wiki Sync by jiho-0629",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Notion",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Notion connection token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Per-note sync with Notion: push a note to its page, pull changes back, or keep the two in sync, one page at a time.",
+ "tags": [
+  "notion",
+  "two-way-sync",
+  "one-way-sync",
+  "conflict-resolution",
+  "diff",
+  "backups"
+ ],
+ "textHash": "50abd452bf71e834d72a0cbbce31e90a9e84534b"
+}

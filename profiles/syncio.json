@@ -1,0 +1,57 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files across devices",
+  "Encrypt files before upload",
+  "Sync selected plugins and themes",
+  "Keep conflict copies",
+  "Transfer connection settings to another device"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Files larger than 256 MiB are not synced, sync is not a full backup, and deletions propagate to other devices; make a backup before first sync.",
+ "intent": "improve",
+ "intentEvidence": "SyncIO keeps your Obsidian vault in sync across your devices.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian vaults need to sync across devices through a server the user runs and controls.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "21b1228e90e4d176985ee20b11b27505577fb7e3",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "SyncIO server",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "SyncIO slot secret and password",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Self-hosted sync plugin that syncs vault files across devices via a user-run server, with optional encryption.",
+ "tags": [
+  "self-hosted",
+  "encryption",
+  "two-way-sync",
+  "conflict-resolution"
+ ],
+ "textHash": "5de6fa6f8e654e99679194fa9c71c19328c4c80c"
+}

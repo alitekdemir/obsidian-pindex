@@ -1,0 +1,78 @@
+{
+ "also": [
+  "autocomplete"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with vault notes",
+  "Generate inline autocomplete suggestions",
+  "Connect MCP servers and coding agents",
+  "Apply reviewed write-back with rollback",
+  "Run skills and scheduled prompts"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Slash commands",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; uses Node/Electron APIs. More documentation is linked outside the README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in AI chat that uses vault notes as context and writes edits back only after review.",
+ "profiledAt": "2026-12-16",
+ "provider": "Google",
+ "readmeHash": "47ba87dbe1871e252d562d7b812b24033f0b4861",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "drive a local coding agent (omp) from the sidebar like a resident teammate",
+   "plugin": "omp",
+   "type": "integrates"
+  },
+  {
+   "evidence": "dispatch tasks to coding agents (Codex CLI, ACP agents) via the run_agent tool",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API key",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "omp",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "AI assistant that chats with vault notes in a sidebar or standalone page, with skills, MCP tools, autocomplete and reviewed write-back.",
+ "tags": [
+  "ai-chat",
+  "ai-agents",
+  "mcp",
+  "openai-compatible",
+  "ghost-text",
+  "llm"
+ ],
+ "textHash": "6c2e4a52c0f957e2edc6d7383bc34c57dbed095e"
+}

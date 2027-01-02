@@ -1,0 +1,64 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Syncs vault files with SyncUp Notes in both directions, including file deletions",
+  "Uploads files when Obsidian opens, about two seconds after a save, and once a minute by default",
+  "Shares the open note and expanded folders with the SyncUp Notes web page through .syncup/view.json",
+  "Keeps .obsidian, .git, and node_modules on the device",
+  "Shows a notice when a file exceeds the SyncUp plan's size limit"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Back up your vault before the first sync; on mobile keep Obsidian open until sync finishes; maximum file size depends on your SyncUp plan.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "An Obsidian vault cannot stay in sync with SyncUp Notes on other devices without manually copying files.",
+ "profiledAt": "2026-12-19",
+ "provider": "PrimeIntellect",
+ "readmeHash": "b493edb936ce0fb1c11cfc3655e25582e7700bc4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync your Obsidian vault with SyncUp Notes on desktop, iPhone, iPad, and Android.",
+   "plugin": "SyncUp Notes",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "SyncUp account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "SyncUp application password",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Two-way sync between an Obsidian vault and SyncUp Notes across desktop, iPhone, iPad, and Android.",
+ "tags": [
+  "two-way-sync",
+  "ios",
+  "android"
+ ],
+ "textHash": "40076954f74a76841807a028b7305065ad401b60"
+}

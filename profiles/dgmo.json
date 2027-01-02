@@ -1,0 +1,76 @@
+{
+ "also": [
+  "charts"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render dgmo code blocks as inline diagrams",
+  "Support 50+ chart types from plain text",
+  "Edit diagrams in place with live redraw",
+  "Embed live links to externally hosted diagrams",
+  "Insert starter diagram blocks from the command palette"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "All diagram parsing, layout, and rendering are local and offline; only live links contact api.diagrammo.app.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Exported diagram images are not searchable or diffable and go stale, while Obsidian lacks native plain-text diagram rendering.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "4d059f3f73541d899f7ec5fcb867f4da0377f773",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Every drawing chart type in @diagrammo/dgmo renders in Obsidian",
+   "plugin": "@diagrammo/dgmo",
+   "type": "integrates"
+  },
+  {
+   "evidence": "This plugin renders the exact same DGMO that powers the Diagrammo desktop app",
+   "plugin": "Diagrammo desktop app",
+   "type": "integrates"
+  },
+  {
+   "evidence": "and the online editor (any browser, nothing to install)",
+   "plugin": "Diagrammo online editor",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Diagrammo app",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "api.diagrammo.app",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Diagrammo Diagrams renders dgmo code blocks as inline diagrams in Obsidian notes, supporting 50+ chart types from plain text.",
+ "tags": [
+  "maps",
+  "mind-map",
+  "genealogy",
+  "timeline",
+  "kanban"
+ ],
+ "textHash": "97f7a36eba7f817ccf3e0a257c6a333534f9afb8"
+}

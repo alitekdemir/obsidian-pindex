@@ -1,0 +1,80 @@
+{
+ "also": [
+  "writing",
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Check grammar and spelling via a LanguageTool server",
+  "Underline mistakes and apply suggested corrections",
+  "Check automatically as you type",
+  "Look up and insert German or English synonyms",
+  "Manage a personal dictionary shared with Obsidian's spellcheck"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Spellcheck"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free public API is rate-limited to 20 requests per minute and 20,000 characters; checks send the checked text to the configured server. Author discloses AI-assisted development; secure API key storage requires Obsidian 1.11.4+.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian's built-in spellcheck only flags unknown words; it offers no grammar rules, style suggestions, or context-aware corrections.",
+ "profiledAt": "2026-12-17",
+ "provider": "Decart",
+ "readmeHash": "040d039dfdf23f9c5c7c5f7f555256e96fd4d392",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Check grammar and spelling with LanguageTool without leaving Obsidian.",
+   "plugin": "LanguageTool",
+   "type": "integrates"
+  },
+  {
+   "evidence": "German synonyms come from OpenThesaurus.",
+   "plugin": "OpenThesaurus",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "LanguageTool server (free public API, Premium, or self-hosted)",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "LanguageTool Premium",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "LanguageTool Premium API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Grammar and spell checker that sends text to a LanguageTool server (public, premium, or self-hosted) and underlines mistakes with clickable suggestions.",
+ "tags": [
+  "proofreading",
+  "spellcheck",
+  "language-detection",
+  "synonyms",
+  "self-hosted",
+  "api-key",
+  "secret-storage",
+  "privacy"
+ ],
+ "textHash": "6a81cbda931ff30f45a282fe8d56b8040ca74ec7"
+}

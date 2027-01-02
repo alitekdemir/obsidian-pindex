@@ -1,0 +1,66 @@
+{
+ "also": [
+  "collaboration"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync whole vault between devices",
+  "Relay encrypted mailbox bundles",
+  "Share folders with other people",
+  "Merge concurrent Markdown edits",
+  "Restore files from per-file history"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Back up the vault before the first sync; iOS cannot sync in the background and RTCPeerConnection support is not yet confirmed on a real device.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Users need a way to sync a whole vault between their own devices, including attachments and settings, without a relay seeing note content.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "79181fdd344f282b02d6c0cd1c230667953309f6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "through a self-hosted relay on Cloudflare Workers",
+   "plugin": "Cloudflare Workers",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Cloudflare account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Cloudflare API token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Peer-to-peer vault sync plugin that syncs whole vaults between devices via WebRTC or an encrypted Cloudflare relay.",
+ "tags": [
+  "cloudflare-workers",
+  "end-to-end-encryption",
+  "self-hosted",
+  "two-way-sync",
+  "version-history"
+ ],
+ "textHash": "b1ee1cc63a43f95428a60c7cbec117b56dc4226f"
+}

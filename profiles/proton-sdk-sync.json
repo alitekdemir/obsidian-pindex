@@ -1,0 +1,72 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync the vault two-way with Proton Drive",
+  "Detect and resolve three-way conflicts",
+  "Preserve renames and version history",
+  "Run a headless daemon on Linux servers",
+  "Share files with Proton public links"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": "Not a developer SDK; it is an end-user vault sync plugin built on Proton's Drive SDK.",
+ "extras": "Not yet in the community directory: install manually or via BRAT. README warns the plugin can delete vault files and has had no external audit, advising a restorable backup. No telemetry and no paid tiers. Directory review flags direct filesystem access (desktop only), clipboard use, and a bundled new Function in ttag.",
+ "intent": "alternative",
+ "intentEvidence": "This is a fork of obsidian-proton-sync.",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to keep a vault synced through Proton Drive with end-to-end encryption and conflict handling.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "205c801478ff83e1672c791618dc9dbb0c680519",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is a fork of obsidian-proton-sync.",
+   "plugin": "obsidian-proton-sync",
+   "type": "fork"
+  },
+  {
+   "evidence": "built on Proton's official Drive SDK.",
+   "plugin": "Proton Drive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With BRAT you can add ondreu/proton-sdk-sync instead",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Proton account with Drive",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Two-way encrypted sync between an Obsidian vault and Proton Drive, with three-way conflict detection and a headless Linux daemon.",
+ "tags": [
+  "end-to-end-encryption",
+  "two-way-sync",
+  "conflict-resolution",
+  "version-history",
+  "nas",
+  "linux"
+ ],
+ "textHash": "bd7e9fb4c2b5c4116988fc5116a96c3512d13ca9"
+}

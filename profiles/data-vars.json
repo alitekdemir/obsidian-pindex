@@ -1,0 +1,70 @@
+{
+ "also": [
+  "templating",
+  "json"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Show live JSON values and formulas in notes",
+  "Edit data values in place from the note",
+  "Expand each blocks into tables and lists",
+  "Name formulas with define blocks",
+  "Check notes for broken references and invalid JSON"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a properties or variable manager; values come from a JSON file and formulas are evaluated in the note text.",
+ "extras": "Requires Obsidian 1.13 or later. The same checker runs from the command line with Node.js 20+ for CI and git hooks, and the README includes instructions for AI agents. Beta versions are available through BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "Made for documents that describe data owned by something else: a product spec next to the config file the app reads, a design document next to the data a game or simulation loads, a price list next to its source.",
+ "primary": "data",
+ "problem": "Notes that quote numbers from a JSON data file go stale when the data changes, and broken references stay hidden until someone reads the note.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "49d2176b2e24635ef37330aa5edaf8c299ab06f0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "to try changes before they're released, install the BRAT plugin",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js (version 20 or later)",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Note plugin that renders live JSON data values and formulas, edits them in place, and checks notes for broken references.",
+ "tags": [
+  "javascript",
+  "placeholders",
+  "cli",
+  "local-first",
+  "live-preview",
+  "query-language"
+ ],
+ "textHash": "eba20f1531e04e5fe7d2a8ede56e103e48022380"
+}

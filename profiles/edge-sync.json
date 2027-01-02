@@ -1,0 +1,63 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files across devices through a self-hosted Cloudflare Worker",
+  "Encrypt file contents, paths and metadata end to end",
+  "Pair new devices with QR codes, links or short codes",
+  "Merge concurrent edits with 3-way merge and write conflict files",
+  "Keep and garbage-collect per-file version history"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": "Not a Microsoft Edge browser sync tool; it syncs Obsidian vaults through a self-hosted Cloudflare Worker.",
+ "extras": "Requires deploying your own Cloudflare Worker and completing an admin bootstrap; runs on the Cloudflare Workers free plan; installable via BRAT; UI in Chinese, English, Japanese and Korean.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Cross-device vault sync normally depends on paid hosted storage, leaving no option for users who want to run their own encrypted sync server.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "3c9eac918ea2718938f105eabfd7df384ebf07f9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Bitwarden-Style Single Master Password E2EE",
+   "plugin": "Bitwarden",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Cloudflare Workers (self-hosted server)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Self-hosted, end-to-end encrypted vault sync across desktop and mobile, using Cloudflare Workers, QR pairing and 3-way merge.",
+ "tags": [
+  "end-to-end-encryption",
+  "cloudflare-workers",
+  "self-hosted",
+  "conflict-resolution",
+  "qr-code",
+  "version-history",
+  "sqlite"
+ ],
+ "textHash": "21676a95235964bdb4e62dad73869892f4c2e744"
+}

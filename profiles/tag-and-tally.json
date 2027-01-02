@@ -1,0 +1,66 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Roll inline dice with Tag and Tally resolution mechanics",
+  "Search the bundled rulebook from a sidebar",
+  "Generate NPCs, creatures and scenes from sentence generators",
+  "Draw from random tables and card decks",
+  "Run an optional local-model AI chat and inline commands"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a note-tagging or counting tool; it supports the Tag and Tally tabletop RPG system.",
+ "extras": "Maps, clocks and trackers were split out into separate plugins from version 0.3.0; the last all-in-one release is 0.1.54. The AI sidebar and inline AI commands stay inert until a local model server is configured, and all AI traffic goes only to the URL the user sets. Requires Obsidian 1.13.0 or newer.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Running a rules-light tabletop RPG session in Obsidian means juggling dice, rule lookups, random tables and NPC ideas outside the vault.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "5eaa7e4125cafdfd358c5e9960d4f439fbe9e6bc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "To draw hexcrawls, dungeons, pointcrawls and citycrawls in your notes, install Crawl Mapper",
+   "plugin": "Crawl Mapper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install Clocks and Trackers from Settings → Community plugins → Browse to get clickable boxes:, circles:, clocks: and tally: widgets",
+   "plugin": "Clocks and Trackers",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "LM Studio or another local OpenAI-compatible model server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Toolkit for running Tag and Tally tabletop RPG sessions: dice resolution, searchable rulebook, NPC generator, random tables, decks, and optional local AI help.",
+ "tags": [
+  "dice-roller",
+  "random-tables",
+  "character-sheet",
+  "local-llm",
+  "lm-studio"
+ ],
+ "textHash": "c1ef52354b8ee3e88d696f547648d4f041e6e399"
+}

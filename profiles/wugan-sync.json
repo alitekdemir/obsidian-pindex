@@ -1,0 +1,75 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files end-to-end encrypted across desktop and mobile devices",
+  "Sync Obsidian configuration and plugins across platforms with per-platform isolation",
+  "Connect S3-compatible, Cloudflare R2, Aliyun OSS, and WebDAV storage back ends",
+  "Browse, preview, and restore cloud history versions of the current note",
+  "Review bulk changes before applying them to the vault"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Warns to try it in a separate test vault first and keep an offline backup; encrypted configuration exports contain storage credentials and must be protected; the storage cleanup preview is strictly read-only and never deletes remote objects; the storage provider can still observe object sizes, counts, and timing metadata.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian vaults have no seamless, end-to-end encrypted way to sync across desktop and mobile devices using the user's own cloud storage.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "bcdbb5188f36df220b582e8b9aa7424888f14433",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It supports S3-compatible storage, Cloudflare R2, Aliyun OSS, and WebDAV.",
+   "plugin": "Cloudflare R2",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Aliyun OSS uses bucket-name subdomains with a region such as cn-hangzhou",
+   "plugin": "Aliyun OSS",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For WebDAV, enter the full HTTPS URL of an existing directory, the username, an app password, and an optional prefix",
+   "plugin": "WebDAV",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "cloud storage account with access credentials (S3-compatible, Cloudflare R2, Aliyun OSS, or WebDAV)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js 22+",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "End-to-end encrypted sync plugin that mirrors an Obsidian vault to S3-compatible, Cloudflare R2, Aliyun OSS, or WebDAV storage across devices.",
+ "tags": [
+  "encryption",
+  "end-to-end-encryption",
+  "s3",
+  "cloudflare",
+  "webdav",
+  "conflict-resolution"
+ ],
+ "textHash": "22f3825b0dd0b603bacb546fc972d363e1da3a44"
+}

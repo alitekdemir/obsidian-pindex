@@ -1,0 +1,75 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Run Claude Code conversations in a side panel",
+  "Approve edits and commands as cards with diffs",
+  "Rename or move notes with links kept",
+  "Search notes by tag, property, heading or folder",
+  "Save, resume, branch and export conversations"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Search",
+   "Backlinks",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free, unofficial and not affiliated with Anthropic; the plugin itself makes no network requests or telemetry, but everything Claude reads goes to Anthropic through the CLI. Desktop only (Obsidian 1.8.7+), Codex support planned, and further docs (SECURITY.md, COMPARISON.md, RELEASE_NOTES.md) live in the repository.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built for a vault used as a second brain, so the agent works through Obsidian's API and keeps links intact.",
+ "primary": "ai",
+ "problem": "Agent plugins that treat a vault as a folder of text files break links on rename and give no review step before edits or shell commands run.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "ce4ecc5a726a3f469328c726b26c48debd3fe97d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Gummy Agent Panel runs Claude Code in a side panel in Obsidian",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code CLI (installed and logged in)",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Anthropic account with a Claude plan",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Side panel that runs the Claude Code CLI inside Obsidian, with approval cards for edits and commands and vault tools for links and properties.",
+ "tags": [
+  "claude-code",
+  "claude",
+  "ai-agents",
+  "ai-chat",
+  "tool-calling",
+  "privacy"
+ ],
+ "textHash": "26b5e8e13f981da2a454d295226f1ab27b7d4387"
+}

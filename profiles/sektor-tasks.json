@@ -1,0 +1,69 @@
+{
+ "also": [
+  "calendar",
+  "review"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Group tasks by configurable sector tags on a board with Inbox, Today, Upcoming and sector views",
+  "Capture tasks via quick inbox field, brain dump, pasted lists, and selected lines",
+  "Edit tasks in a dialog for title, sector, priority, due date, labels, and repeat",
+  "Run guided daily, weekly, and monthly reviews sector by sector",
+  "Plan the year with appointments and milestones by quarter in the same file"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "All code is AI-generated in collaboration with Claude; the README advises reviewing the code before trusting it with notes. A Google 'secret address' iCal URL is stored in the plugin's data.json inside the vault. Descriptions, attachments, sub-tasks and deadlines are unsupported by design. The manifest description still says it requires the Tasks plugin, but the README states it is no longer needed since 1.5.0.",
+ "intent": "alternative",
+ "intentEvidence": "The Tasks plugin is no longer needed since 1.5.0 (you can keep it installed; the file format is the same).",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Many task plugins manage their own data format; Sector Tasks keeps everything as plain, readable lines in one Markdown file in the Tasks emoji syntax so the file stays a single source of truth you can read, edit, and search with or without the plugin.",
+ "primary": "tasks",
+ "problem": "Many task plugins manage their own data format and organize tasks by project, so the task file cannot be read, edited, or searched like any other note.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "b51961742ec81edb95a1fce395127bf328d17cfc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The Tasks plugin is no longer needed since 1.5.0 (you can keep it installed; the file format is the same).",
+   "plugin": "Tasks plugin",
+   "type": "replaces"
+  },
+  {
+   "evidence": "show events from one or more online calendars next to your tasks, read-only",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "online calendar via iCal address",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Task dashboard and year planner that groups tasks by configurable time-sector tags in a single Markdown file.",
+ "tags": [
+  "tasks-plugin",
+  "kanban",
+  "recurring-tasks",
+  "due-dates",
+  "priorities",
+  "quick-capture",
+  "time-blocking"
+ ],
+ "textHash": "33da0d245ecb05b8f1b38628931a725b6bd96063"
+}

@@ -1,0 +1,73 @@
+{
+ "also": [
+  "pdf",
+  "formats"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Preview .pptx, .docx, .xlsx, .xls and 130+ code formats with syntax highlighting, zoom and pan",
+  "Find text across slides, speaker notes, Word documents, workbook sheets and code",
+  "Copy slides or export decks, Word documents and workbooks as Markdown notes",
+  "Add Word-style margin comments and highlights saved as sidecar Markdown notes in File-Notes/",
+  "Comment on PDF selections inside Obsidian's PDF viewer and list annotated files in a comment-index Base"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; needs Obsidian 1.14+ on Windows, macOS or Linux, and a full restart after install because file types register at startup. PDF comments rely on non-public Obsidian internals, switch off with a notice if an update breaks them, and stay off while PDF++ is enabled; scanned PDFs without a text layer cannot be commented. Windows-only EMF/WMF slide images are converted via PowerShell temp folders; otherwise nothing leaves the vault and no network requests are made.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "Obsidian cannot open Office files or most code formats, other preview plugins render slides as pixels so text cannot be selected or copied, and there is no Word-style margin commenting on files or PDFs that lives in the vault as Markdown.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "23c4530de9e5e01fa0d780c3b6b2af5766b92a91",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It also stays off while PDF++ is enabled.",
+   "plugin": "PDF++",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Word-style margin comments. Select text, run Comment on selection (or your hotkey for it), write a note.",
+   "plugin": "Word",
+   "type": "inspired"
+  },
+  {
+   "evidence": "converted to PNG through PowerShell and the built-in .NET imaging library",
+   "plugin": "PowerShell",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "PowerShell",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Previewer for Office and 130+ code files with selectable slide text, plus Word-style margin comments on files and PDFs saved as Markdown sidecar notes.",
+ "tags": [
+  "pdf-annotation",
+  "annotations",
+  "docx",
+  "excel",
+  "syntax-highlighting",
+  "sidecar-files"
+ ],
+ "textHash": "86c07ba753b92c3f5c58735b9456cc9dd7fb0547"
+}

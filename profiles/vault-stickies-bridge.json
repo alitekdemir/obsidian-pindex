@@ -1,0 +1,70 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Mark the folder managed by Vault Stickies with a badge",
+  "Open the app's board, new sticky, and sticky list through vaultstickies:// links",
+  "Open notes as stickies from the context menu, tab menu, and command",
+  "Run Remotely Sync or Remotely Save from the app's sync button",
+  "Take turns with the app's own sync to avoid conflict copies"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a sticky-notes editor; it only connects Obsidian to the separate Vault Stickies app.",
+ "extras": "Installable via BRAT or manually; the sync button and turn-taking only work when Remotely Sync or Remotely Save is installed, and the plugin reads and writes only its own .stickies*.json files.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Notes in the Vault Stickies app's folder are separate from Obsidian, and syncing the same vault from both sides at once creates needless conflict copies.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "d3c01d9b6aeb30771242c176364eff0d8c12d709",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "runs the sync command of Remotely Sync (remotely-secure)",
+   "plugin": "Remotely Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "or of Remotely Save (remotely-save) when that is the one installed",
+   "plugin": "Remotely Save",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Vault Stickies (Windows or Android app)",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Remotely Sync or Remotely Save",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Bridge that links Obsidian to the Vault Stickies desktop and Android apps, marking the managed folder and coordinating sync.",
+ "tags": [
+  "sticky-notes",
+  "android",
+  "windows",
+  "obsidian-uri"
+ ],
+ "textHash": "cfc85130ece748b8be464499cb20d32b39f2e3ee"
+}

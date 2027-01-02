@@ -1,0 +1,60 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Run an agent loop over the vault with 19 read, search and write tools",
+  "Preview each write as a diff and wait for confirmation",
+  "Undo a round of edits by replaying recorded before/after text",
+  "Checkpoint every step and resume interrupted tasks on mobile",
+  "Load vault skills and bounded working memory progressively"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a local model runner; the agent loop runs inside Obsidian, but inference goes to an OpenAI-compatible endpoint you configure.",
+ "extras": "Ships with no built-in provider and sends nothing until an API key is entered; notes read during a task are sent to the configured endpoint. Read-only mode disables all write tools. Most design docs are in Chinese.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built for using Obsidian on a phone and letting the model read and write the whole vault instead of copy-pasting text into a chat box.",
+ "primary": "ai",
+ "problem": "Chat-based AI workflows force you to copy note text out of Obsidian, and mobile users have no way to let a model read and write the vault directly.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "1f1ed67990ce090075bf756ec576f6d73fa3f8c7",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API key",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible model endpoint with tool calling",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "In-vault AI agent that searches and edits notes through 19 tools, previews every write as a diff, and resumes interrupted runs on mobile.",
+ "tags": [
+  "ai-agents",
+  "llm",
+  "openai-compatible",
+  "tool-calling",
+  "diff",
+  "undo",
+  "android"
+ ],
+ "textHash": "26d2c6507aed441d55f8ff0c0119e1c029411a6d"
+}

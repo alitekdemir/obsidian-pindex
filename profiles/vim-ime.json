@@ -1,0 +1,47 @@
+{
+ "also": [
+  "languages"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Keep the system input method active in Vim normal mode",
+  "Map Korean jamo to the Latin keys at the same QWERTY position",
+  "Make the editor non-editable outside insert mode so keys arrive uncomposed",
+  "Resend non-Latin letters as their Latin equivalents"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Vim mode"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an input method of its own; it keeps your system input method on and remaps Korean keystrokes to Latin keys in Vim normal mode.",
+ "extras": "Relies on Obsidian's built-in Vim adapter, which is not a public API, so it may break; tested only with the macOS Korean 2-Set input source; f, t and r cannot take Korean characters and replace mode leaves a stray letter; no settings, no network, no file access.",
+ "intent": "improve",
+ "intentEvidence": "Use Obsidian's Vim normal mode without switching off your input method.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "vim",
+ "problem": "With a Korean input method active, Vim normal-mode keys arrive as composed Korean characters instead of the Latin commands, so users must switch input sources before navigating.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "389a0a4091cfe3cf42f3daea709abce13f2eb71d",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Plugin that lets Obsidian's Vim normal mode accept Korean input-method keystrokes by resending them as the Latin keys at the same QWERTY position.",
+ "tags": [
+  "korean",
+  "ime",
+  "keyboard-layout",
+  "cjk"
+ ],
+ "textHash": "9d43a0ecfb02a4f05c297a421cf9ace9a21599e5"
+}

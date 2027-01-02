@@ -1,0 +1,76 @@
+{
+ "also": [
+  "ai",
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Extract a title and summary from a clipped link with an AI provider",
+  "Pick a knowledge-base note and section for the link",
+  "Insert a table row and move the inbox note to trash",
+  "Create a new subject-area note when no existing note fits",
+  "Process the whole inbox in one batch and undo the last filing"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a link checker or bookmark manager; it files clipped web links into knowledge-base notes as table rows.",
+ "extras": "Requires Obsidian 1.13.0 or later; routing, configuration and troubleshooting details live on separate documentation pages. Each link uses roughly 1000 tokens across the AI calls.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Clipped links collect in an inbox because deciding which knowledge-base note and section each one belongs in is manual work.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "384a0adcee0644d0935671dbd8e275e6ab88f404",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Clip a web page into your Inbox folder, via Obsidian Web Clipper or any other method",
+   "plugin": "Obsidian Web Clipper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install BRAT if you haven't already",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Anthropic, OpenRouter or OpenAI-compatible API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Obsidian Web Clipper",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "AI filer that extracts a title and summary from a clipped link and inserts a table row into the right knowledge-base note and section.",
+ "tags": [
+  "web-clipper",
+  "llm",
+  "claude",
+  "ollama",
+  "openrouter",
+  "summarization"
+ ],
+ "textHash": "f26b492ac5fa671f3a1bcb99bb256afc5c32e61a"
+}

@@ -1,0 +1,93 @@
+{
+ "also": [
+  "calendar",
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render Google Calendar events in daily and weekly notes",
+  "Send selected Tasks-plugin lines to a Google Tasks list",
+  "Poll Google Tasks and check off matching vault tasks",
+  "Filter synced tasks by priority, dates, tags and folders",
+  "Set OAuth client, timezone and sync intervals"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Google Drive or Google Docs sync for note files; it renders calendar events and syncs task lines.",
+ "extras": "You must create a Google Cloud project and OAuth client yourself. Tokens in a Testing consent screen expire after seven days until the app is published. Plugin settings hold the refresh token, so vault plugin data should be treated as private. Polling runs only while Obsidian is open, and calendar pulls are raised to a 5-minute minimum.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian notes show no view of the day's Google Calendar events, and tasks written in Tasks-plugin syntax are not available in Google Tasks.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "06228d79b30506856086c11a76b33c87f9dc28d2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Working with the Tasks plugin, it sends chosen tasks in Obsidian to Google Tasks",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Periodic Notes, if you want daily and weekly notes to carry the blocks",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "pulls the event for the specific day or week from Google Calendar",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "sends chosen tasks in Obsidian to Google Tasks for easier access everywhere",
+   "plugin": "Google Tasks",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Cloud OAuth client ID and secret",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Periodic Notes",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Renders Google Calendar events in periodic notes and two-way syncs selected Tasks-plugin lines with a Google Tasks list.",
+ "tags": [
+  "google-calendar",
+  "tasks-plugin",
+  "periodic-notes",
+  "oauth",
+  "two-way-sync"
+ ],
+ "textHash": "f7a2b233c4d4c9b5d7d4bd3afcb062945017e83d"
+}

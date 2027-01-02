@@ -1,0 +1,62 @@
+{
+ "also": [
+  "ttrpg"
+ ],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Push changed notes and embedded media to a RoleCall game",
+  "Pull notes written or edited on RoleCall back into the vault",
+  "Keep GM/ folder notes private unless explicitly enabled",
+  "Stamp NPC, group, quest and place notes with rc_id properties",
+  "Remove deleted notes from RoleCall on the next push"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Warns that %%comments%% and > [!secret] callouts inside a published note are not hidden on RoleCall — secrets belong in GM/. No automatic or background sync yet; push and pull are manual.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "GMs need campaign notes on RoleCall's campaign site for players without ever exposing private GM prep.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "7aad8375e7bcc91dd899372fde47c15f966f8330",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "syncs your TTRPG campaign notes to a RoleCall game",
+   "plugin": "RoleCall",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "RoleCall",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "RoleCall API token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "TTRPG campaign-note sync plugin that pushes Published/ notes to a RoleCall game while keeping GM/ notes private.",
+ "tags": [
+  "two-way-sync"
+ ],
+ "textHash": "71ac0a30ffb241e425b0bb5ce8b741fb643d3d87"
+}

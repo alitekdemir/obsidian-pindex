@@ -1,0 +1,92 @@
+{
+ "also": [
+  "commands"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Hide, show, or hover-reveal interface elements",
+  "Add custom command buttons to the explorer, tab bar, and status bar",
+  "Reorder and hide status bar items",
+  "Customize native explorer button colors and icons",
+  "Adjust mobile navigation controls"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Search",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Part of the Vault CMS project; the README also mentions Zeku, a paid desktop writing app from the same developer. Toggle icons for third-party commands update reliably only if the command implements checkCallback.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built as part of the Vault CMS project.",
+ "primary": "interface",
+ "problem": "Obsidian's interface elements take up space and cannot be individually hidden or revealed on hover, and there is no built-in way to place custom command buttons in the explorer, tab bar, or status bar.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "c8229ffd47aca719f86dd7b45e5973a1518caa37",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "most \"hide\" features in this plugin are based on this plugin",
+   "plugin": "Hider",
+   "type": "inspired"
+  },
+  {
+   "evidence": "custom command buttons in explorer and tab bar, command execution interceptor patterns, and color picker UI patterns",
+   "plugin": "Commander",
+   "type": "inspired"
+  },
+  {
+   "evidence": "status bar item reordering, hiding, and drag-and-drop functionality",
+   "plugin": "Status Bar Organizer",
+   "type": "inspired"
+  },
+  {
+   "evidence": "the \"Properties\" section and icon management logic were inspired by this plugin",
+   "plugin": "Iconic",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Baseline theme for the animation effects and some feature ideas",
+   "plugin": "Baseline",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Meridian theme for the auto-hide animations for the file explorer icons and nav bar auto-hide reveal",
+   "plugin": "Meridian",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Adrenaline theme for the auto-collapsing sidebar treatment",
+   "plugin": "Adrenaline",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Lumines theme for the additional hiding elements logic",
+   "plugin": "Lumines",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Hides, shows, or hover-reveals Obsidian interface elements and adds custom command buttons to the explorer, tab bar, and status bar.",
+ "tags": [
+  "ribbon",
+  "toolbar",
+  "file-explorer",
+  "android",
+  "ios"
+ ],
+ "textHash": "c0e9f5a0a6f8c9102d7b53cc42f50fcfe6948748"
+}

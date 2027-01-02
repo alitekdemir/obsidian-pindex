@@ -1,0 +1,80 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files with a private GitHub repository",
+  "Authorize each device with GitHub Device Flow",
+  "Resolve conflicting edits file by file",
+  "Back up local files before replacement or deletion",
+  "Exclude sensitive and device-specific files from synchronization"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Private repositories only; public repositories are rejected. An existing sync state cannot be switched to another repository. Local backups are not uploaded.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to sync a vault to a private GitHub repository without installing Git, using a command line, or running a separate sync server.",
+ "profiledAt": "2026-12-07",
+ "provider": "Particle AI",
+ "readmeHash": "3c4e74b44cec62f7e1890dc307c13e4a9c9904ed",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "connects Obsidian directly to GitHub using a GitHub App",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "No Git installation, command line, or separate sync server is required.",
+   "plugin": "Git",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GitHub",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "GitHub App",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Sync plugin that connects an Obsidian vault to a private GitHub repository through a GitHub App, with per-file conflict resolution and local backups.",
+ "tags": [
+  "github",
+  "two-way-sync",
+  "version-history",
+  "conflict-resolution",
+  "local-first",
+  "offline",
+  "secret-storage"
+ ],
+ "textHash": "6cf55e2ef59a801c072604317e3ca3931e22b22a"
+}

@@ -1,0 +1,104 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Publish Markdown notes to Nostr as long-form articles (NIP-23 kind 30023)",
+  "Update a published article by publishing the note again under the same identifier",
+  "Save private encrypted drafts (NIP-37) readable only by the author",
+  "Upload embedded and feature images to a Blossom server",
+  "Sign events through a NIP-46 remote signer without the private key reaching Obsidian"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Renamed from Obstrlish at 0.2.2 (plugin id and folder stay obstrlish; repo moved to threenine/nostrlish after 0.5.0). Versions before 0.2.0 stored the nsec unencrypted in data.json; the README warns to rotate the key if it may have been copied, since deleting it does not remove it from sync history, backups or Git. Obsidian 1.11 or 1.12 installs Nostrlish 0.2.5, the last version supporting them.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Writers who keep their work in Obsidian have no way to publish it to Nostr as long-form articles under their own identity without leaving the app.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "659d1e023c1dc0623715e2897bd49d24fd398eb5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Install and enable the BRAT community plugin.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "in Amber, allow only what Nostrlish uses",
+   "plugin": "Amber",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a signer such as a Bancwr bunker or nsec.app",
+   "plugin": "Bancwr",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Symudol on iPhone can notify you when a request is waiting.",
+   "plugin": "Symudol",
+   "type": "integrates"
+  },
+  {
+   "evidence": "such as Bancwr, Symudol, Amber or nsec.app",
+   "plugin": "nsec.app",
+   "type": "integrates"
+  },
+  {
+   "evidence": "nsec.app, Amber and Primal can.",
+   "plugin": "Primal",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "NIP-46 remote signer (Bancwr, Symudol, Amber or nsec.app)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Blossom server",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Nostr relay list (NIP-65) with at least one write relay",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Nostr client to set up the relay list",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Obsidian plugin that publishes Markdown notes to Nostr as long-form articles (NIP-23, kind 30023) through a NIP-46 remote signer.",
+ "tags": [
+  "articles",
+  "drafts",
+  "encryption",
+  "image-hosting",
+  "privacy"
+ ],
+ "textHash": "6767265133efc2de420757a4af7952d31c9f14ef"
+}

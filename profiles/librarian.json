@@ -1,0 +1,67 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create book notes from Open Library search or manual entry",
+  "Track reading status, start and end dates, and re-reads",
+  "Rate books and browse a cover gallery with shelves",
+  "Show reading statistics and a yearly reading challenge",
+  "Capture quotes with page numbers and block IDs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a citation or reference manager; it tracks books you read, your reading progress, and quotes.",
+ "extras": "Network disclosure: searching sends typed text to Open Library, and missing-cover lookup sends ISBN, title and author; Goodreads import and export use only local files.",
+ "intent": "alternative",
+ "intentEvidence": "provides a local-first alternative to services like Goodreads",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted a local-first way to track books inside the vault instead of using a service like Goodreads.",
+ "primary": "research",
+ "problem": "Obsidian has no built-in way to catalog books, log reading progress and dates, rate what you read, and see reading statistics.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "897bc6eac6a3fafcb18cfb3ba7cff46e99d55ea0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "provides a local-first alternative to services like Goodreads",
+   "plugin": "Goodreads",
+   "type": "alternative"
+  },
+  {
+   "evidence": null,
+   "plugin": "Open Library",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Open Library",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Book-tracking plugin that creates book notes from Open Library, tracks reading status and ratings, and shows library stats.",
+ "tags": [
+  "reading-tracker",
+  "reading",
+  "open-library",
+  "isbn",
+  "quotes",
+  "statistics"
+ ],
+ "textHash": "a83550034e1bb67b6307fb513fee1f64339475d5"
+}

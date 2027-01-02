@@ -1,0 +1,102 @@
+{
+ "also": [
+  "git"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault with a private GitHub repository via REST API on desktop and mobile",
+  "Sync with Cloudflare R2 or S3-compatible buckets using WebCrypto AWS SigV4 signing",
+  "Resolve conflicts line-by-line or preserve conflicted copies safely",
+  "Schedule background auto-sync and sync on startup",
+  "Restore individual files from point-in-time snapshots"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: free GitHub sync forever; one-time $19 Pro (up to 3 devices) unlocks R2/S3 sync, auto-sync, conflict resolver, and snapshots. Privacy: requests go directly from Obsidian to GitHub or the R2/S3 endpoint with no Limeline proxy; Pro license activation and validation go through Creem with a 7-day offline grace window. Overview and pricing at limeline.dev.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Keeping an Obsidian vault in sync across desktop and mobile normally requires git CLI, SSH keys, or terminal setup, which mobile devices cannot run natively.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "aff980abe5c01797b084de65241ba978c2f5a2b7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Sync your Obsidian vault directly with a private GitHub repository",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cloudflare R2 & S3-compatible sync: Pure WebCrypto AWS SigV4 signing works on desktop and mobile",
+   "plugin": "Cloudflare R2",
+   "type": "integrates"
+  },
+  {
+   "evidence": "pairs cleanly with Cloudflare R2's 10GB free tier, AWS S3, Backblaze B2, or MinIO",
+   "plugin": "AWS S3",
+   "type": "integrates"
+  },
+  {
+   "evidence": "pairs cleanly with Cloudflare R2's 10GB free tier, AWS S3, Backblaze B2, or MinIO",
+   "plugin": "Backblaze B2",
+   "type": "integrates"
+  },
+  {
+   "evidence": "pairs cleanly with Cloudflare R2's 10GB free tier, AWS S3, Backblaze B2, or MinIO",
+   "plugin": "MinIO",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Free users make zero requests to Creem.",
+   "plugin": "Creem",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GitHub",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub fine-grained personal access token",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Limeline VaultSync Pro",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Cloudflare R2 or S3-compatible bucket",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Vault sync plugin that syncs an Obsidian vault with a private GitHub repository or S3-compatible bucket across desktop and mobile without terminal setup.",
+ "tags": [
+  "github",
+  "s3",
+  "cloudflare",
+  "conflict-resolution",
+  "ios",
+  "android"
+ ],
+ "textHash": "e902bad3c68d7bf0f4b442b676d135f64d65d301"
+}

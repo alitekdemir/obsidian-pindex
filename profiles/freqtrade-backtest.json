@@ -1,0 +1,57 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Auto-wrap pasted backtest output in a backtest code block",
+  "Render Freqtrade backtest report tables as styled tables in Reading view and Live Preview",
+  "Split the Win Draw Loss Win% column into four separate compact columns",
+  "Move pairs with 0 trades to the end of the pair list before TOTAL",
+  "Show only the percentage in the Drawdown column of STRATEGY SUMMARY"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": null,
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "tables",
+ "problem": "Raw Freqtrade backtest output pasted into a note stays unreadable plain text with no table structure.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "9ae950fb4c6e08d01d8a4433ab9219690a14094d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "turns raw Freqtrade backtest output into clean, readable tables",
+   "plugin": "Freqtrade",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Freqtrade",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Table renderer that turns raw Freqtrade backtest output into clean, styled tables and auto-wraps pasted output in a backtest code block.",
+ "tags": [
+  "statistics",
+  "clipboard",
+  "terminal"
+ ],
+ "textHash": "efb5640e751991e488ff625a7e9bb3abed6f0bde"
+}

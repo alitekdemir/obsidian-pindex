@@ -1,0 +1,84 @@
+{
+ "also": [
+  "autocomplete"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Microsoft 365 contacts",
+  "Sync Google contacts",
+  "Import CSV and vCard contacts",
+  "Autocomplete people as links",
+  "Create person notes on first mention"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Outgoing links",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Microsoft and Google sync each require your own app registration/OAuth client; Google sign-in works on desktop only, and credentials are kept in Obsidian secret storage outside the vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian does not suggest contacts from Microsoft 365, Google, or files when linking people, so person notes and links must be created manually.",
+ "profiledAt": "2026-12-09",
+ "provider": "Google",
+ "readmeHash": "b675296d597dd08d705243875975d5cce983cd5b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It syncs from Microsoft 365 (your Outlook contacts and the people you work with)",
+   "plugin": "Microsoft 365",
+   "type": "integrates"
+  },
+  {
+   "evidence": "from Google (your Google contacts and the people you email in Gmail)",
+   "plugin": "Google",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Microsoft 365 account",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Microsoft Entra app registration",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Cloud OAuth client",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Contact sync plugin that autocompletes people from Microsoft 365, Google, or files as links and creates a person note on first mention.",
+ "tags": [
+  "contacts",
+  "outlook",
+  "oauth",
+  "aliases",
+  "wikilinks",
+  "duplicate-detection",
+  "email"
+ ],
+ "textHash": "d0424ee003d76236d6cfa87b95b2d6ae891757e6"
+}

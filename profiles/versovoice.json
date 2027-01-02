@@ -1,0 +1,63 @@
+{
+ "also": [
+  "ai",
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Filter sensitive notes locally before sending",
+  "Preview what would be sent and what is held back",
+  "Sync vault notes to Verso in batches",
+  "Exclude folders, ignored notes and .versoignore entries",
+  "Connect by account link or API key"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a voice or dictation tool; it pushes vault notes to the Verso service to draft LinkedIn posts.",
+ "extras": "Key is stored in plain text in the plugin data file; files over 25MB are skipped; large vaults are sent 2000 notes at a time; Obsidian must stay open unless the vault folder is also chosen in Verso; automatic sync starts off for connections made before version 1.1.0.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "So you write from things you actually did instead of from an empty box.",
+ "primary": "integrations",
+ "problem": "Turning the work already recorded in a vault into LinkedIn post drafts is manual, and handing notes to an outside service risks sending secrets or private details.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "9d1a1a1dd698e6ae0a992a6484997139eccb796f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "You need a Verso account. Verso writes drafts; a person decides what gets published.",
+   "plugin": "Verso",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Verso account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Verso key (vrs_...)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Sends selected vault notes to the Verso service, which drafts LinkedIn posts from them, after filtering sensitive files on the local machine.",
+ "tags": [
+  "privacy",
+  "api-key",
+  "local-first"
+ ],
+ "textHash": "d1bced9e768014e022a3f55e7894a6db6c540c14"
+}

@@ -1,0 +1,57 @@
+{
+ "also": [
+  "dates"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync created and updated front-matter properties with file ctime and mtime",
+  "Debounce front-matter updates while a note is being edited",
+  "Backfill missing timestamp properties to all existing notes with one command",
+  "Exclude chosen folders from updates",
+  "Skip Excalidraw, Canvas, and non-Markdown files"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Warning: modifies vault files — back up before enabling; known multi-device sync conflict issues when Obsidian runs on two devices; full settings reference and user guide live in docs/.",
+ "intent": "alternative",
+ "intentEvidence": "This plugin is a simplified reimplementation of the update-time-on-edit plugin.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The original update-time-on-edit plugin did not integrate well with Obsidian Publish, so the author reimplemented it as a simplified version.",
+ "primary": "properties",
+ "problem": "Front-matter creation and update times go stale or need manual upkeep as notes change, and editors refresh mid-edit when timestamps are written too eagerly.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "4258a94769d9b574fc8eb6c464e8bc241c220610",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This plugin is a simplified reimplementation of the update-time-on-edit plugin.",
+   "plugin": "update-time-on-edit",
+   "type": "alternative"
+  },
+  {
+   "evidence": "It was originally created to work around the fact that the original plugin did not integrate well with Obsidian Publish",
+   "plugin": "Obsidian Publish",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Background plugin that keeps front-matter created and updated properties in sync with file ctime and mtime timestamps.",
+ "tags": [
+  "timestamps",
+  "yaml"
+ ],
+ "textHash": "c4c45ec79db92f46e80fcfab8c1efae820734eb3"
+}

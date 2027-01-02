@@ -1,0 +1,77 @@
+{
+ "also": [
+  "ai",
+  "code"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run TypeScript, shell, and AI cells from notes",
+  "Isolate each cell in a container",
+  "Write results back under each cell",
+  "Schedule workflows on a cron schedule",
+  "Enforce per-note permissions and mounts"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; requires Obsidian 1.13.0 or later. Executes code from notes with per-note permissions and hardened containers; the README warns to run only trusted workflows. Detailed documentation lives in separate linked files (docs/plugin.md, scheduling, CLI, specs).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "automation",
+ "problem": "Obsidian cannot run code or automated workflows from inside notes on its own.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "7e7412dbd90a769e740a029478f030e239a615e6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "call OpenAI or Anthropic with your own key",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "call OpenAI or Anthropic with your own key",
+   "plugin": "Anthropic",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Container engine (Docker, Podman, Colima, or Apple container)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI or Anthropic API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "OpenAI or Anthropic account with paid API access",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Workflow runner that executes TypeScript, shell, and AI cells embedded in Markdown notes, each in its own container, and writes results back under each cell.",
+ "tags": [
+  "docker",
+  "openai",
+  "scheduling",
+  "cli",
+  "terminal"
+ ],
+ "textHash": "caa9ab64d61c5715a56921eaafbe9ca1020a4b89"
+}

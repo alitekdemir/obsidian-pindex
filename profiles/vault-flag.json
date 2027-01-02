@@ -1,0 +1,51 @@
+{
+ "also": [
+  "appearance"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Display a colored bar with the vault's name and emoji across the top of every window, including pop-outs",
+  "Prefix window titles with the vault's emoji and name for switchers and window menus",
+  "Derive a default name and color from the vault name without any setup",
+  "Store per-vault settings in one shared table that survives synced settings"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; tested solely on macOS with Obsidian 1.14 in windowed and full-screen mode, untested on Windows and Linux. The shared settings table exposes the names of all synced vaults in plaintext in data.json. Release files carry GitHub build attestations since 0.1.1.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": "The author runs several full-screen vaults at once (main, per-client, side projects) and wanted each window to show the vault's identity in the same place without giving up synced themes and settings.",
+ "primary": "interface",
+ "problem": "Multiple open vaults look identical in Cmd+Tab, Mission Control and window menus, all labeled just \"Obsidian\", so picking the right window is a guessing game.",
+ "profiledAt": "2026-12-18",
+ "provider": "Decart",
+ "readmeHash": "c99c96a90aab5d4a682e576c5dbe89e0f75e5b64",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "I use the Settings Profiles plugin to keep the same theme, plugins and plugin settings in all my vaults",
+   "plugin": "Settings Profiles",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Colored top bar and window-title prefix that show each vault's emoji and name so open vaults can be told apart at a glance.",
+ "tags": [
+  "multi-vault",
+  "color-coding",
+  "popout-windows",
+  "macos"
+ ],
+ "textHash": "b01e6e8fd8ee1a3225fe483e2fc441336405803a"
+}

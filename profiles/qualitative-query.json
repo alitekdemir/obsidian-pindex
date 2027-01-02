@@ -1,0 +1,80 @@
+{
+ "also": [
+  "search",
+  "ai"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Save questions and search the vault for matching passages",
+  "Score passages with Jev against a question or sentence",
+  "Save selected passages as a note with block embeds and backlinks",
+  "Compare two questions and find passages arguing against an answer",
+  "Mark passages read and report what is new since"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Embeds",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an AI answer generator; it finds and scores existing passages without generating answers.",
+ "extras": "Jev scoring is freemium (charges may apply under your plan); detailed how-to guides live outside the README; phone flows untested; requires Obsidian 1.11.4 or newer.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "research",
+ "problem": "Obsidian's search returns files, not the passages that answer a question, and connecting sources to a saved selection is manual.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "5f56ee2d5059c22ec8bad51d7bef590bb5e4ea88",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Jev scoring requires a TypeSafe account and API key.",
+   "plugin": "Jev",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The explicit model download contacts Hugging Face and sends no vault text or Jev key.",
+   "plugin": "Hugging Face",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Jev API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "TypeSafe",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "TypeSafe API use",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Qualitative query tool that finds source passages answering saved questions, scores them with Jev, and saves selections as block-embedded notes.",
+ "tags": [
+  "embeddings",
+  "semantic-search",
+  "block-references",
+  "backlinks"
+ ],
+ "textHash": "d652355b08c15e011c77f77a0f0de9e50767621b"
+}

@@ -1,0 +1,107 @@
+{
+ "also": [
+  "editing",
+  "languages"
+ ],
+ "audience": [
+  "French-language writers",
+  "editors"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Highlight repetitions, clichés, stereotypes and monotonous sentence lengths",
+  "Detect tricolons, cadences, connectors and sentence forms",
+  "Correct French spelling and grammar with Grammalecte or Neuronal",
+  "Harmonize punctuation, spacing and apostrophes",
+  "Look up synonyms, definitions, antonyms, rhymes and citations; run optional AI corrections and synonyms"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Spellcheck"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general text formatter; it analyzes French style and corrects spelling, grammar and punctuation.",
+ "extras": "Free; AI features are optional and may incur provider costs; dictionaries and models are downloaded from GitHub; beta versions are tested via BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "French writers lack an in-editor way to spot repeated words, clichés and monotonous sentence rhythms while also correcting grammar and punctuation.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "a4800df7b2dee3562074e15a7b488057c10f3002",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Choisir Grammalecte ou Neuronal dans le menu ♫",
+   "plugin": "Grammalecte",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Codex apparaît dans Modèle par défaut et Modèle pour ce prompt.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code peut aussi servir aux corrections et synonymes",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Avec Ollama ou un autre serveur compatible OpenAI",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "BRAT sert à tester les versions bêta",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Grammalecte",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic or OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex CLI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or OpenAI-compatible local server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "French style checker and corrector that highlights repetitions, clichés, monotonous rhythms and tricolons, and offers grammar, punctuation and dictionary tools.",
+ "tags": [
+  "proofreading",
+  "spellcheck",
+  "synonyms",
+  "citations",
+  "local-llm",
+  "claude",
+  "codex"
+ ],
+ "textHash": "f2aa4491ad39d64d5b6cc3f24bee0f1740fecdb2"
+}

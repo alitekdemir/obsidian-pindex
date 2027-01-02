@@ -1,0 +1,99 @@
+{
+ "also": [
+  "automation",
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with Gemini about vault notes",
+  "Build and run multi-step workflows",
+  "Search vault content with RAG",
+  "Check ontology rules and tests",
+  "Connect MCP servers and agent skills"
+ ],
+ "coreOverlap": {
+  "features": [
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free and open-source; requires a Google Gemini API key (free or paid). Some features, including image generation and certain models, need a paid plan. Google Search grounding disables automatic chat saving. Edit history is stored in memory and cleared on restart.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian users want to query and modify their vault with an AI assistant, automate multi-step note tasks, and search notes semantically without leaving the app.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "fa3f11f732ec408567e49e552bbc3c30e266fc7c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Dashboard Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Gemini Helper automatically registers its available non-image Gemini models with Discussion Hub.",
+   "plugin": "Discussion Hub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "In Accounting, open Settings → Accounting → Decisions API, choose the model and account",
+   "plugin": "Accounting",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install speech-popup and a microphone button appears above the send button.",
+   "plugin": "speech-popup",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A new plugin obsidian-llm-hub has been created with CLI and multiple LLM provider support",
+   "plugin": "obsidian-llm-hub",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Google Gemini API key",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "speech-popup",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Tavily API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Brave Search API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "AI assistant for Obsidian that adds Gemini chat, workflow automation, RAG search, MCP tools, and ontology rule checking.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "rag",
+  "semantic-search",
+  "mcp",
+  "agent-skills",
+  "tool-calling"
+ ],
+ "textHash": "8ccb0ea5436caf9a74b77ea3ef620bb515dbeccc"
+}

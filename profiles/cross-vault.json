@@ -1,0 +1,72 @@
+{
+ "also": [
+  "search",
+  "links"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search other vaults' note titles, aliases, paths, and contents",
+  "Create notes in another vault with chosen vault, title, and folder",
+  "Insert obsidian:// links to notes in other vaults at the cursor",
+  "Move open files and their attachments to another vault",
+  "Apply Note Types templates, save folders, and fields when creating typed notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "iPhone file access is undocumented and an Obsidian update could break it; iCloud vaults are unsupported on iPhone; Android is untested; the plugin makes no network requests.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Obsidian's plugin API only covers the open vault, so notes in other vaults cannot be searched, created, linked, or moved without leaving the current vault.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "66db170ff5d27e44117af53cae04e579477aca9b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If the other vault uses Note Types, pick one of its types to use its template, save folder and fields.",
+   "plugin": "Note Types",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The only Templater command filled in is <% tp.file.title %>.",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Note Types",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Plugin for searching, creating, linking, and moving notes across other vaults without leaving the current one.",
+ "tags": [
+  "multi-vault",
+  "obsidian-uri",
+  "note-creation",
+  "templater"
+ ],
+ "textHash": "628e8fbdf426f9bab31f0afe172666f1d44d66a6"
+}

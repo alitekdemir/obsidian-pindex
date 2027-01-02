@@ -1,0 +1,58 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show a speech-bubble count of linked conversations in the note header",
+  "List linked conversations with title, provider and activity date",
+  "Reopen a chosen conversation in Claudian without closing the note",
+  "Rescan the conversation index on demand or every minute",
+  "Switch the interface language between English and Simplified Chinese"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not note-to-note backlinks; it only lists and reopens Claudian chat sessions whose stored primary note is the current note.",
+ "extras": "Needs Obsidian 1.13.0 or later and Claudian (tested with 2.3.66). Reopening chats requires enabling 'Allow other plugins to use the plugin API' in Claudian's advanced settings, which also lets other plugins send prompts; counts work with it off. Only the primary note stored in linkedContentPath counts, and moved notes are matched only when the filename is unique. The plugin reads session metadata into memory and makes no network requests.",
+ "intent": "improve",
+ "intentEvidence": "Install and enable Claudian in the same vault.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Conversations held in Claudian are tied to notes, but from the note itself there is no way to see which chats belong to it or jump back into them.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "6e675039418e6f08e4fce492ea4ac607c7bec1a1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This independent add-on reads local .claudian/sessions/**/*.meta.json files into memory.",
+   "plugin": "Claudian",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Claudian",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Header badge and list that show, and reopen, the Claudian chat conversations linked to the note you are reading.",
+ "tags": [
+  "backlinks",
+  "ai-chat"
+ ],
+ "textHash": "5e53f9dec6b8180e1644f68f3c0ab1243fbe4452"
+}

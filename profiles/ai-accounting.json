@@ -1,0 +1,78 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Draft ledger entries from receipt photos and notes with an AI service",
+  "Import bank and payment app CSV statements, parsed on the device",
+  "Track multi-currency amounts with fetched or typed exchange rates",
+  "Set monthly budgets and review spending in charts",
+  "Export the ledger to CSV and show ledgers in a Bases view"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not double-entry bookkeeping or business accounting; it records personal expenses and income in Markdown tables.",
+ "extras": "Free and MIT-licensed with no account or analytics; AI use is optional and billed by the user's own provider. Keys are stored in Obsidian's Keychain, and the README lists exactly what is sent to AI providers and to frankfurter.app for exchange rates. Requires Obsidian 1.13 or later; interface is English or Chinese. Stated limits: account balances are not modelled and transactions cannot be moved between months.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "finance",
+ "problem": "Recording spending from receipts and bank statements means retyping dates, amounts, currencies and categories into notes by hand.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "05d4839a4d47b412980602af33a85d331bc828e9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Copy the whole folder into ~/.claude/skills/ for Claude Code or ~/.codex/skills/ for Codex.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Copy the whole folder into ~/.claude/skills/ for Claude Code or ~/.codex/skills/ for Codex.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Free, from frankfurter.app, cached in the plugin folder",
+   "plugin": "frankfurter.app",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider key (OpenAI, Anthropic, Gemini, DeepSeek and others)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Local model server such as Ollama or LM Studio",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "AI-assisted expense ledger that drafts entries from receipt photos, notes and CSV statements into monthly Markdown tables you confirm.",
+ "tags": [
+  "budgeting",
+  "currency",
+  "llm",
+  "byok",
+  "api-key",
+  "ollama",
+  "local-llm"
+ ],
+ "textHash": "c927ff53ef429abda00c907adc752a800f8144f0"
+}

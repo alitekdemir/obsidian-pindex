@@ -1,0 +1,75 @@
+{
+ "also": [
+  "links",
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Update links and display text on rename or move",
+  "Move and rename attachment folders with their note",
+  "Delete a note's own attachments and empty folders",
+  "Rewrite HTML, Bases and property paths",
+  "Sweep the vault for empty folders"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a bulk file renamer; it handles the link, attachment and folder follow-up when you rename, move or delete a note.",
+ "extras": "Every behavior is off by default; a one-click recommended settings preset turns on the main ones. Full documentation is an interactive demo vault rather than the README, and beta builds install through BRAT.",
+ "intent": "improve",
+ "intentEvidence": "Obsidian updates the links pointing at a renamed note and stops there.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Obsidian updates links on rename but leaves attachment folders, empty folders and paths in HTML, Bases and properties broken or orphaned.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "65da564e6277f536c0c4a1962425cc0451a03037",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same lifecycle goal; arbitrary existing layouts; shared attachments; include/exclude paths",
+   "plugin": "Attachment Manager",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative grouping: derives attachments from links and configured folders",
+   "plugin": "File Bundles",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlapping Bases paths, plus links, attachments and HTML paths in notes; no undo history of its own",
+   "plugin": "Base Path Updater",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Broader sweep: whole vault, deepest first, in one command",
+   "plugin": "Remove Empty Folders",
+   "type": "alternative"
+  },
+  {
+   "evidence": "install the latest beta with BRAT, by clicking Install via BRAT",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Plugin that keeps links, attachments and folders in step when notes are renamed, moved or deleted, including paths Obsidian does not update.",
+ "tags": [
+  "rename",
+  "wikilinks",
+  "broken-links",
+  "folder-structure"
+ ],
+ "textHash": "41152a36dd259fc8e065aaa6341e9f2c05593174"
+}

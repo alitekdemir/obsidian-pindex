@@ -1,0 +1,74 @@
+{
+ "also": [
+  "formats"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render Bloomnote Markdown blocks",
+  "Render collages and image groups",
+  "Play voice memos with transcripts",
+  "Show health, weather, and map cards",
+  "Display timed tasks and media cards"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No telemetry or background API requests; map tiles are optional and fall back to an offline grid when off or unavailable.",
+ "intent": "improve",
+ "intentEvidence": "Render Markdown notes exported from Bloomnote inside Obsidian's Reading View and Live Preview",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Bloomnote-exported Markdown shows as raw fences and comments in Obsidian instead of styled cards, maps, and media.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "32c0647ca2cac7d6173fc7e6c94c0b84f4caf0a8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Render Markdown notes exported from Bloomnote inside Obsidian's Reading View and Live Preview",
+   "plugin": "Bloomnote",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the plugin loads standard raster map tiles from OpenStreetMap",
+   "plugin": "OpenStreetMap",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Bloomnote",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenStreetMap",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Bloomnote Markdown block renderer that displays exported cards, collages, voice memos, health rings, weather, and timed tasks in Reading View and Live Preview.",
+ "tags": [
+  "sidecar-files",
+  "live-preview",
+  "reading-view",
+  "local-first",
+  "voice-memos",
+  "maps",
+  "weather",
+  "fitness"
+ ],
+ "textHash": "eb38b22e273d97cf68b3cd87bb8399718b8b8c3b"
+}

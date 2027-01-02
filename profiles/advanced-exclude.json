@@ -1,0 +1,69 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Hide files and folders with gitignore patterns",
+  "Remove excluded files from Obsidian's index",
+  "Exclude files or folders from the Files pane context menu",
+  "Explain which pattern line excluded a path",
+  "Compose named pattern profiles with @import"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Warns that excluded files behave as if they do not exist, which can affect Obsidian Sync and Obsidian Publish; full documentation is an interactive demo vault hosted outside the README, and beta builds are installed via BRAT.",
+ "intent": "improve",
+ "intentEvidence": "where the built-in Excluded files setting only dims them",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Obsidian's built-in Excluded files setting only dims files, so excluded notes still show up in the Files pane, search, backlinks and graph.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "93f12bde32358e3290e651f15bf316fa27d8fcf2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same exclusion goal; removes files from the index too; synced patterns, profiles, validation",
+   "plugin": "Ignore",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same exclusion goal; keeps file names unchanged",
+   "plugin": "File Ignore",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same exclusion goal; uses gitignore syntax; no vault renaming",
+   "plugin": "Sieve",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Plugin that hides files and folders throughout Obsidian using gitignore-style patterns, with global, per-device and profile-based rules.",
+ "tags": [
+  "glob-patterns",
+  "file-explorer"
+ ],
+ "textHash": "31836ac089e191850639910930396354284c298a"
+}

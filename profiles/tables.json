@@ -1,0 +1,66 @@
+{
+ "also": [
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create interactive tables",
+  "Manage rich column types",
+  "Sort and filter table rows",
+  "Embed tables in notes",
+  "Export tables to CSV"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Graph view",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Previously named 'Tables'; stores each table in a single JSON file; warns users to back up vaults regularly.",
+ "intent": "alternative",
+ "intentEvidence": "without creating a Markdown note for every row like Obsidian Bases or Dataview need.",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "tables",
+ "problem": "Obsidian has no built-in interactive table editor, so structured data either needs a note per row or complex queries.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "e9c86a6bf149da14825044f22bf614c16d28601d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "without creating a Markdown note for every row like Obsidian Bases or Dataview need.",
+   "plugin": "Obsidian Bases",
+   "type": "alternative"
+  },
+  {
+   "evidence": "without creating a Markdown note for every row like Obsidian Bases or Dataview need.",
+   "plugin": "Dataview",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Tables integrate with Obsidian's graph view through note link columns and [[wikilinks]] in text cells",
+   "plugin": "Obsidian Graph View",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Tablecraft creates interactive, single-file tables with rich column types, formulas, sorting, filtering, and embeds inside Obsidian vaults.",
+ "tags": [
+  "wikilinks",
+  "embeds",
+  "ai-agents",
+  "local-first"
+ ],
+ "textHash": "50bcfa77f08501a36a03d0cfc0a7873fa483ab64"
+}

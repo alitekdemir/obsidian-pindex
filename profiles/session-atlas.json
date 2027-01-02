@@ -1,0 +1,98 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Search prompts across Claude Code, Codex, OpenCode and Antigravity sessions",
+  "Watch running agents on live cards with conversation, reply field and card actions",
+  "Resume a session in another agent or continue it in an Atlas terminal tab",
+  "Show usage statistics: tokens, active time, cache hits and estimated cost",
+  "Run agents in Obsidian terminal tabs with colour groups and Agent Mail"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an AI chat or model plugin; it catalogs and resumes sessions of external coding agents.",
+ "extras": "macOS 12+ and Obsidian desktop only; local catalog server on 127.0.0.1:8787 shared across vaults, so run the same Atlas version in every vault; OpenCode needs exactly 2.3.2 for conversation import and live cards; no Atlas account, no telemetry; MIT, donation-supported.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Lost agent sessions are hard to find again: you cannot search past prompts across agents, watch running agents, or continue a session in another agent from inside Obsidian.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "76f465e2c94cf003ab4babdb6fae87ab021dac33",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Checked with Claude Code 2.1.358, codex-cli 0.179, OpenCode 2.3.2",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Codex approvals from other terminals add a permission-request hook to ~/.codex/hooks.json",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenCode needs exactly 2.3.2 for importing a conversation from another agent",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Antigravity (agy) supports search, agent settings, new tabs and Resume.",
+   "plugin": "Antigravity",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenCode",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Antigravity",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "python3",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Session catalog that searches, watches and resumes Claude Code, Codex, OpenCode and Antigravity agent sessions, with live cards, workspaces and usage stats.",
+ "tags": [
+  "claude-code",
+  "codex",
+  "opencode",
+  "antigravity",
+  "ai-agents",
+  "terminal",
+  "statistics"
+ ],
+ "textHash": "1dfbfd8db40433c4de6a7e754bacdaaf27f650f7"
+}

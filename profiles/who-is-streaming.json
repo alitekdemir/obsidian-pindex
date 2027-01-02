@@ -1,0 +1,89 @@
+{
+ "also": [
+  "properties"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search movies and series across several metadata providers",
+  "Save streaming availability and metadata as note properties",
+  "Read library titles and watch history from Jellyfin",
+  "Explore cast, crew and filmographies",
+  "Discover new titles and render movie and people blocks"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a live-streaming or broadcasting tool; it looks up where movies and TV series can be watched.",
+ "extras": "README includes a table of network requests and data sent to each external service; viewing stats can be restyled with a CSS snippet.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Notes about films and shows carry no information on where to watch them or who made them, so that data has to be looked up and copied in by hand.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "3b2e63f6ab6e45d256c698279f8b1065a1076310",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Search, discover and identify titles, load availability, artwork, credits and profiles.",
+   "plugin": "TMDB",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Streaming availability from Movie of the Night and JustWatch.",
+   "plugin": "Movie of the Night",
+   "type": "integrates"
+  },
+  {
+   "evidence": "TV data from TVmaze under CC BY-SA.",
+   "plugin": "TVmaze",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Read library titles, availability and watch history.",
+   "plugin": "Jellyfin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Wikipedia biographies require Wikidata.",
+   "plugin": "Wikidata",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "TMDB API key or token",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Movie of the Night API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Jellyfin server",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Looks up streaming availability and metadata for movies and TV series, saves them as note properties, and renders movie and cast cards.",
+ "tags": [
+  "movies",
+  "tmdb",
+  "wikipedia",
+  "api-key",
+  "cover-art"
+ ],
+ "textHash": "b32be248e115955fde5d77c4d4da13ba47d645b8"
+}

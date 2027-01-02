@@ -1,0 +1,83 @@
+{
+ "also": [
+  "ai",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render interactive Plotly charts from YAML/JSON code blocks",
+  "Fit charts to note width and PDF export",
+  "Provide read-only agent tools to suggest, build, check and read charts",
+  "Profile and analyze CSV and Markdown table data",
+  "Generate charts from DataviewJS and vault data"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Fork of obsidian-plotly (MIT). Agent tools use the author's agentinterop v1 convention, currently implemented only by Verbex; HWPX export requires HWPX Exporter 0.9.36 or later.",
+ "intent": "alternative",
+ "intentEvidence": "It is a fork of obsidian-plotly by Dmitriy Shulha (MIT), updated to Plotly.js 4 and D3 7.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Forked obsidian-plotly to update to Plotly.js 4 and D3 7 and add width fitting, PDF export support and agent tools.",
+ "primary": "charts",
+ "problem": "Obsidian has no built-in way to render interactive Plotly charts from note code blocks, and LLM agents lack tools to build and validate chart blocks against vault data.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "5f2887cd801e69eb48f552fd487dfaca13757871",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It is a fork of obsidian-plotly by Dmitriy Shulha (MIT), updated to Plotly.js 4 and D3 7.",
+   "plugin": "obsidian-plotly",
+   "type": "fork"
+  },
+  {
+   "evidence": "Paired with Verbex, an AI agent for Obsidian, you describe the chart you need in plain words",
+   "plugin": "Verbex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "This needs the Dataview plugin with Enable JavaScript queries turned on in its settings.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "HWPX Exporter 0.9.36 or later draws both plotly and chart-hands-static blocks into the HWPX document as pictures.",
+   "plugin": "HWPX Exporter",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Dataview",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Verbex",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "HWPX Exporter",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Plotly chart renderer that draws interactive charts from YAML/JSON blocks, fits them to note width and PDF export, and provides read-only tools for LLM agents.",
+ "tags": [
+  "dataview",
+  "llm",
+  "ai-agents"
+ ],
+ "textHash": "f0791c2e806998c07bdb5adff8574caeeab1af1d"
+}

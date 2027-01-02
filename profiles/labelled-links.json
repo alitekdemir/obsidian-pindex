@@ -1,0 +1,73 @@
+{
+ "also": [
+  "properties",
+  "data"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Label links with a relation from a property key or inline field",
+  "Derive inverse labels in memory without writing them into notes",
+  "List a note's outgoing, incoming and rule-derived relations in a pane",
+  "Show a label badge on links in Live Preview and Reading view",
+  "Expose relations to other plugins through a typed API"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Outgoing links",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a tool for renaming links or editing their display text; the label is a relation name stored in a property or inline field.",
+ "extras": "Full documentation is an interactive demo vault, available as a website, through an in-app command, or as a downloadable zip; beta versions install via BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "A plain wikilink shows that two notes are connected but not how, and writing the reverse relation into the other note means maintaining the same fact twice.",
+ "profiledAt": "2026-12-23",
+ "provider": "Particle AI",
+ "readmeHash": "01d4e27add05f35ae2c3ba9474b45c54c94a0bfa",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Same typed-link goal; inverses stay in memory; composition rules, sub-labels and query API",
+   "plugin": "Minder Nexus",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps on relations; in-memory inverses and link labels; no reciprocal property writes",
+   "plugin": "Relate",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative syntax: ordinary properties and inline fields remain readable without the plugin",
+   "plugin": "Typed Links",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps on typed relations; link badges and inverse-label sentences; leaves hierarchy navigation to Breadcrumbs",
+   "plugin": "Breadcrumbs",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Labels links with a relation taken from a property key or inline field, shows the inverse label from the other note, and lists all relations in a pane.",
+ "tags": [
+  "wikilinks",
+  "backlinks",
+  "inline-fields",
+  "yaml",
+  "cross-references"
+ ],
+ "textHash": "2737d03adb43ccd2cf97b7d82748f7eaff13cc4a"
+}

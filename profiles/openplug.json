@@ -1,0 +1,60 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "chinese-speaking-users"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Search official plugin and theme directories by name, author or ID",
+  "Install plugins and themes through mirror downloads with SHA-256 verification",
+  "Intercept the official Add to Obsidian redirect to start the installer",
+  "Check for and manually apply updates to installed official plugins",
+  "Browse, search and optionally sign in to the Chinese Obsidian forum"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a file or link opener; it installs community plugins and themes and adds a Chinese forum viewer.",
+ "extras": "Requires Obsidian 1.11.4 or later; desktop and mobile supported. README lists every HTTPS endpoint used, including GitHub mirrors, jsDelivr, translation APIs and the Chinese forum, and notes that mirror availability fluctuates. Forum sign-in is optional and its key is stored locally. MIT licensed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Users on restricted networks cannot reach the official plugin marketplace or GitHub to install and update community plugins and themes.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "c03cc04b2514cd237e50a370034a0ea01cb39747",
+ "readmeSource": "README-en.md",
+ "relations": [
+  {
+   "evidence": "The BRAT plugin can also track prerelease builds from jiaoyingxing/openplug.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Obsidian Chinese forum account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Installs official community plugins and themes without a VPN, using mirror downloads, version selection, update checks and a Chinese forum view.",
+ "tags": [
+  "plugin-management",
+  "chinese",
+  "translation",
+  "github"
+ ],
+ "textHash": "8289d92c780bd9d4f8fcf5decab83fc2615f3c85"
+}

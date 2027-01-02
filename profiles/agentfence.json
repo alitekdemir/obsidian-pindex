@@ -1,0 +1,77 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Assign Sanctuary, Reference and Sandbox zones to folders and notes",
+  "Sync AGENTS.md, CLAUDE.md, ignore files and Claude settings with a preview",
+  "Inject Bases schema summaries into agent policy files",
+  "Detect external edits to protected notes and restore snapshots",
+  "Show zone counts, sync status and guard alerts in a dashboard"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a network firewall or sandbox for running agents; it manages vault access zones and the policy files agents read.",
+ "extras": "Runs fully locally with no API keys or network requests, is mobile compatible, and leaves standard Markdown, YAML, ignore and JSON files behind if removed; installable manually or via BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author saw three friction points once vaults became memory layers for local AI agents: manual policy sprawl, prompt and schema drift, and anxiety about vault pollution from external CLI and MCP tools.",
+ "primary": "ai",
+ "problem": "AI coding agents connected to a vault can silently edit private notes, and hand-maintained policy and ignore files drift out of sync with the vault's folders and Bases schemas.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "2dcd495fcdf24a17be7f487468f611c056ec2c19",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect AI coding agents (Claude Code, Codex, Gemini CLI, Cursor, Claudian, Obsidian CLI, and MCP servers) to your Obsidian vault",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect AI coding agents (Claude Code, Codex, Gemini CLI, Cursor, Claudian, Obsidian CLI, and MCP servers) to your Obsidian vault",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect AI coding agents (Claude Code, Codex, Gemini CLI, Cursor, Claudian, Obsidian CLI, and MCP servers) to your Obsidian vault",
+   "plugin": "Gemini CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect AI coding agents (Claude Code, Codex, Gemini CLI, Cursor, Claudian, Obsidian CLI, and MCP servers) to your Obsidian vault",
+   "plugin": "Cursor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Connect AI coding agents (Claude Code, Codex, Gemini CLI, Cursor, Claudian, Obsidian CLI, and MCP servers) to your Obsidian vault",
+   "plugin": "MCP servers",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Visual AI agent boundary manager that assigns permission zones to vault folders, syncs AGENTS.md, CLAUDE.md and ignore files, and guards notes from external edits.",
+ "tags": [
+  "ai-agents",
+  "claude-code",
+  "codex",
+  "gemini-cli",
+  "mcp"
+ ],
+ "textHash": "15e9babc08a10093b29aa270ed12ad4cc49a4a42"
+}

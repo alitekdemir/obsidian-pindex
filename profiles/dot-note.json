@@ -1,0 +1,63 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Share one note at a time with named Google addresses",
+  "Check a note for passwords, hidden comments and unshared note names before it leaves",
+  "Sync shared notes both ways between team members",
+  "Keep edits to different lines of the same note",
+  "Run on a Supabase project the team owns"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a dotfile or bullet-journal tool; it shares individual notes with a team through a Supabase database.",
+ "extras": "Database owner can read every shared note (no end-to-end encryption); sign-in is kept in Obsidian's keychain and readable by other plugins; pictures and attachments are not sent; no button to stop sharing; only the database owner can share new notes; conflict suggestions and old versions need a website that new teams do not have yet.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "collaboration",
+ "problem": "A vault is all-or-nothing to share, so there is no way to give teammates a single note while keeping everything else on your device.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "a1dc80cdfb520eca6ef7db5489dc1d0447637716",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If you want to type in the same note at the same moment, Relay does that well.",
+   "plugin": "Relay",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Supabase",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Shares individual notes with chosen teammates through a team-owned Supabase database, keeping the rest of the vault private.",
+ "tags": [
+  "supabase",
+  "privacy",
+  "conflict-resolution",
+  "share-links"
+ ],
+ "textHash": "3929b05e23d352d2dd6d074a27c2376d4af106b3"
+}

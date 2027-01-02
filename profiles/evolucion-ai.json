@@ -1,0 +1,85 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Turn pasted progress notes and lab photos into Diagnosis, Evolution and Plan columns",
+  "Export ward-handoff tables to Word .docx, Markdown, clipboard, WhatsApp or email",
+  "Review drafts inline with ungrounded-data highlighting, version history and undo",
+  "Manage per-bed drafts, Recorrida round notes and Pendientes checklists",
+  "Connect Gemini, OpenAI, OpenRouter, custom endpoints or local Ollama"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general AI note-evolution or chat assistant; it only produces clinical Diagnosis/Evolution/Plan columns and ward handoffs.",
+ "extras": "Medical safety warnings: output is a draft, not a medical device; always verify numbers, dates, drugs and doses before the medical record, and do not send identifiable patient data to third-party AI services unless your institution allows it. Requires Obsidian 1.11.4+ because API keys are stored in Obsidian SecretStorage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Doctors documenting ward rounds in plain Markdown have no structured way to turn messy pasted progress notes and lab photos into clinical columns and a shift handoff.",
+ "profiledAt": "2026-12-31",
+ "provider": "PrimeIntellect",
+ "readmeHash": "2aae94094d2ce948a64460979652c7772730df4a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Cloud providers are optional: Google Gemini, OpenAI, OpenRouter or any OpenAI-compatible HTTPS endpoint.",
+   "plugin": "Google Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cloud providers are optional: Google Gemini, OpenAI, OpenRouter or any OpenAI-compatible HTTPS endpoint.",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cloud providers are optional: Google Gemini, OpenAI, OpenRouter or any OpenAI-compatible HTTPS endpoint.",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Choose Ollama local (for example MedGemma) for a local or LAN-only workflow with no API key.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Gemini, OpenAI or OpenRouter API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Clinical documentation AI that turns pasted progress notes and lab photos into Diagnosis, Evolution and Plan columns and a Word-exportable ward handoff.",
+ "tags": [
+  "llm",
+  "local-llm",
+  "ollama",
+  "gemini",
+  "openai",
+  "openrouter",
+  "byok",
+  "spanish"
+ ],
+ "textHash": "acc3bee25db0fdee5bac6bc8a6d462ebbe47cf97"
+}

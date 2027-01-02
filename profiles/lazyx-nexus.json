@@ -1,0 +1,141 @@
+{
+ "also": [
+  "calendar",
+  "workspaces"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Explore notes in an interactive 3D graph with folder nodes, drag, rotate, and zoom",
+  "Open notes in Obsidian's native editor from the graph, directory, or calendar",
+  "Create daily and weekly notes from the built-in calendar with templates",
+  "Track a year of activity with heatmaps, study bars, and weight trend from daily fields",
+  "Show a local graph of linked files in the workspace sidebar"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view",
+   "Daily notes",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Simplified Chinese interface with a parallel 中文指南; README states it sends no telemetry or vault data over the network; developed with AI coding assistance.",
+ "intent": "alternative",
+ "intentEvidence": "No additional calendar plugin is required.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "graph",
+ "problem": "Obsidian scatters note discovery, daily notes, calendar, and yearly activity review across separate views instead of one focused desktop workspace.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "23df910bff177cbc0eea7c11c5190aa5697e25d8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "No additional calendar plugin is required.",
+   "plugin": "Calendar",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Lyra checks Periodic Notes with daily notes enabled, then the core Daily notes plugin.",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "其次读取 Obsidian 核心插件“日记”的设置。",
+   "plugin": "Daily notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "A template containing <% requires Templater with its new-file trigger enabled.",
+   "plugin": "Templater",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If Tasks is enabled, the change can include a completion date.",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "今日概览 sums all simple-time-tracker blocks from Super Simple Time Tracker in today’s note, including running intervals.",
+   "plugin": "Super Simple Time Tracker",
+   "type": "integrates"
+  },
+  {
+   "evidence": "If the Charts plugin already renders bar charts titled Java Time and Algorithm Time in Calendar/Tracker.md",
+   "plugin": "Charts",
+   "type": "integrates"
+  },
+  {
+   "evidence": "跳转到 Copilot 需要启用该插件并有可用窗格",
+   "plugin": "Copilot",
+   "type": "integrates"
+  },
+  {
+   "evidence": "也可在正文中写 [java:: 1] [javaTime:: 01:15]，无需安装 Dataview",
+   "plugin": "Dataview",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian desktop 1.8.7+",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Periodic Notes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Daily notes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Templater",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Super Simple Time Tracker",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Charts",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Copilot",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Desktop workspace with an interactive 3D note graph, built-in calendar for daily notes, and yearly activity tracking.",
+ "tags": [
+  "3d",
+  "knowledge-graph",
+  "daily-notes",
+  "heatmap",
+  "habit-tracking",
+  "focus-mode",
+  "chinese"
+ ],
+ "textHash": "faea687b6cb7d28bc58bfa0081d6f7dee5bb0cf1"
+}

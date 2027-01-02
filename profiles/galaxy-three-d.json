@@ -1,0 +1,64 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Arranges folders, notes, and H2/H3 headings into clusters orbiting a WebGL2 black hole",
+  "Opens focused folders or notes in a side drawer or split pane",
+  "Dims other clusters when focusing a folder",
+  "Updates the view live as notes are created, edited, renamed, or deleted",
+  "Controls the galaxy with mouse, keyboard, and optional webcam hand gestures"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Hand controls download two MediaPipe binaries on demand from cdn.jsdelivr.net and storage.googleapis.com, checked against pinned SHA-256 hashes; webcam frames are processed locally and the core view makes no network requests.",
+ "intent": "improve",
+ "intentEvidence": "A 3D graph view for Obsidian that puts your vault around a WebGL2 black hole, grouped by folders",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "graph",
+ "problem": "Obsidian offers no 3D, folder-grouped way to explore a vault's notes and headings.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "607ca71eb1b3e043432d00d47fd682e9b2802c2b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "WebGL2 black hole shader (src/engine/*) adapted from williamwasen (MIT).",
+   "plugin": "williamwasen",
+   "type": "fork"
+  },
+  {
+   "evidence": "Hand tracking via MediaPipe Tasks Vision.",
+   "plugin": "MediaPipe Tasks Vision",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "webcam",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "A 3D graph view orbiting vault folders, notes, and headings around a WebGL2 black hole, with a note reader and optional webcam hand controls.",
+ "tags": [
+  "3d",
+  "offline",
+  "privacy"
+ ],
+ "textHash": "d83fa6f70c7879a43caef218795b6a7372e9077f"
+}

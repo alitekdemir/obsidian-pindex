@@ -1,0 +1,81 @@
+{
+ "also": [
+  "finance"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert company notes by name or CVR number",
+  "Refresh company data in existing notes from their cvr property",
+  "Render live company cards in code blocks",
+  "Open the company on delemin for the current note",
+  "Connect a delemin account by OAuth sign-in or API key"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Free key gives a monthly call quota without credits; Pro/Team look-ups draw credits (2 per company look-up, 5 per search; Insert company up to 11 credits, Refresh 6), and financial strength requires Pro or Team. Versions before 1.0.4 kept credentials in plain text in the vault's data.json; 1.0.4 moves them to device storage and old copies stop working.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Danish company data from the CVR register and filed annual reports lives outside Obsidian, so looking a company up means leaving your notes and copying figures by hand, and the data goes stale.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "d1cc6f860473b73de591ff8a0c17cb321efe1ba0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The data comes from delemin through deleminAPI and deleminMCP",
+   "plugin": "delemin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "paste a deleminAPI key (dlm_…) from Account → API keys",
+   "plugin": "deleminAPI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the plugin gets an access token (OAuth 2.1 with PKCE, through deleminMCP's sign-in)",
+   "plugin": "deleminMCP",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "delemin",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "deleminAPI key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "delemin Pro or Team",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Danish company data from the official registers in your notes: key figures, financial strength, owners and management by company name or CVR number.",
+ "tags": [
+  "api-key",
+  "oauth",
+  "mcp",
+  "rest-api",
+  "freemium",
+  "secret-storage",
+  "localization"
+ ],
+ "textHash": "13bf06f38d8d6cd8e66290885d28d4048e898711"
+}

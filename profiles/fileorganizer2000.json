@@ -1,0 +1,100 @@
+{
+ "also": [
+  "ai",
+  "automation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read, rename, tag and file inbox files automatically",
+  "Extract text from photos, whiteboards and PDFs",
+  "Transcribe voice memos and meetings into notes",
+  "Save YouTube videos as notes with summaries",
+  "Chat with notes and turn them into flashcards, quizzes or mind maps"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder",
+   "Files",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a chat-only companion; its core job is reading, renaming, tagging and filing inbox files automatically.",
+ "extras": "Freemium: free tier with 100,000 tokens (~20 notes) versus $15/month or $119/year subscription unlocking voice transcription and 5 million tokens/month; self-hosting with your own AI provider is free. AI features send note content to the Note Companion cloud server and OpenAI unless self-hosted. Desktop only; the separate mobile app's development is paused.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Handwritten notes, PDFs and voice memos dropped into a vault stay unread, untagged and unfiled, with no automatic way to turn them into clean, searchable notes.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "599fa80332a895aac8e99422307cc929019a6b31",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "YouTube, to fetch transcripts and video details when you use a YouTube link.",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama on your computer, only if you turn on the experimental local model option.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "On the cloud service, it goes to our servers and to OpenAI.",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cloudflare R2, for audio files of 4 MB or more on the cloud service.",
+   "plugin": "Cloudflare R2",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Note Companion account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Note Companion subscription",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Docker",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "AI-powered note organizer that reads inbox files, renames, tags, files them, transcribes audio, and chats with notes.",
+ "tags": [
+  "auto-tagging",
+  "transcription",
+  "voice-memos",
+  "youtube",
+  "mind-map",
+  "ai-chat"
+ ],
+ "textHash": "635412b2b397b50f09791d14f82b20c3be5a5314"
+}

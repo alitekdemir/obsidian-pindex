@@ -1,0 +1,77 @@
+{
+ "also": [
+  "syncing",
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Displays a customizable dashboard with writing heatmap, tasks, countdown and quick links",
+  "Captures quick notes into a single dated Markdown file",
+  "Manages projects and tasks in Gantt, list, calendar and kanban views",
+  "Searches the vault with a persistent full-text index",
+  "Syncs the vault with OneDrive"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Daily notes",
+   "Bookmarks",
+   "Themes and CSS snippets"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Bundles several unrelated tools in one plugin: dashboard, quick capture, project board, calendar, full-text search, OneDrive sync, a linter, Minimal theme settings and Dataview-style query blocks. Data is stored as plain Markdown with Chinese frontmatter keys; the sync engine is ported from an upstream project and the theme settings from obsidian-minimal-settings.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Getting quick capture, task and project tracking, full-text search and cloud sync in Obsidian otherwise means installing and configuring several separate plugins.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "f9a3f595bf1b0e8d17ee4f69e67d140c972c54c5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "recreating the omnisearch experience (UI only — no GPL code reused)",
+   "plugin": "omnisearch",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Clause order matches Dataview (FROM → WHERE → SORT → LIMIT)",
+   "plugin": "Dataview",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Graphical appearance settings for the Minimal theme (ported from obsidian-minimal-settings)",
+   "plugin": "obsidian-minimal-settings",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "OneDrive",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "All-in-one workspace plugin bundling a dashboard, quick capture, project board, vault search, OneDrive sync and Markdown tools.",
+ "tags": [
+  "dashboard",
+  "onedrive",
+  "quick-capture",
+  "gantt",
+  "kanban",
+  "dataview",
+  "heatmap"
+ ],
+ "textHash": "c1493cfc04bcd5b6a3105e9cba3e1104876bb104"
+}

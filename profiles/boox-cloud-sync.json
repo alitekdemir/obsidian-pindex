@@ -1,0 +1,64 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import notebooks as PDFs or PNG pages",
+  "Convert book highlights and annotations into Markdown notes",
+  "Import calendar memos as PDFs",
+  "Read notes from the tablet or the BOOX cloud",
+  "Name and place exported files with templates"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "One-way import only: it never writes to the tablet or the BOOX account, despite the name.",
+ "extras": "Tablet source reads the BOOX apps' private on-device databases and may break after a firmware update; cloud source uses BOOX's private API and sessions expire. Handwriting is not converted to searchable text. Requires Obsidian 1.13.0 or newer.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "BOOX handwriting, calendar memos and book highlights stay inside the tablet's apps or the BOOX cloud, with no way to read them in Obsidian.",
+ "profiledAt": "2026-12-08",
+ "provider": "Particle AI",
+ "readmeHash": "2889d06d7d0e59ff8668dafbb93c25f13f28c091",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Reads PDF highlights from the book file itself, where NeoReader saves them.",
+   "plugin": "NeoReader",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "BOOX tablet",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "BOOX account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Imports BOOX notebooks as PDFs or PNG pages and book highlights as Markdown notes, from the tablet or the BOOX cloud.",
+ "tags": [
+  "highlights",
+  "annotations",
+  "e-ink",
+  "ebooks",
+  "handwriting"
+ ],
+ "textHash": "6d43e3606ec5314bc78ac35930b7f1b1d7f82f13"
+}

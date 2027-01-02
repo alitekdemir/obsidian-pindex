@@ -1,0 +1,62 @@
+{
+ "also": [
+  "annotation",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Catalog external PDF folders and files on a cover bookshelf",
+  "Search books by title, author or tag",
+  "Extract standard PDF annotations into Markdown excerpts",
+  "Open PDFs in a configured external reader",
+  "Write daily reading journal entries linked to books"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general note or bookmark library; it catalogs PDF files stored outside the vault.",
+ "extras": "Desktop only, Chinese interface, macOS first; other desktop platforms unverified. Makes no network requests. Writes book metadata, covers, excerpts and journal entries under 我的书房/ in the vault, and stores absolute paths in plugin data. Manual edits to the generated annotation file stop automated replacement. No OCR or encrypted-file unlocking.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "pdf",
+ "problem": "PDFs kept outside the vault are hard to browse, and their highlights stay inside the reader instead of becoming searchable notes.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "e21e085a4773fc2b2cbeac158b49be808460a8b8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "On macOS the plugin uses UPDF if detected in Applications.",
+   "plugin": "UPDF",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "UPDF",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Bookshelf for PDFs stored outside the vault that extracts PDF annotations into Markdown excerpts and keeps a linked reading journal.",
+ "tags": [
+  "pdf-annotation",
+  "annotations",
+  "highlights",
+  "reading-tracker",
+  "journaling",
+  "local-first",
+  "macos"
+ ],
+ "textHash": "fa4bceaeb8d67eae3511247917fcbcb1002f2bce"
+}

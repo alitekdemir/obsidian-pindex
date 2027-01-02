@@ -1,0 +1,89 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Answer questions with links to source notes",
+  "Compile notes into a new cited note",
+  "Edit notes through approved diffs with undo history",
+  "Tidy vault: broken links, duplicates, orphans",
+  "Find related notes by meaning or shared words"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "MIT licensed, no account, API key or telemetry; benchmark results and detailed docs live in the repository and on a separate guide site; a beta channel exists.",
+ "intent": "alternative",
+ "intentEvidence": "This one is for people who want an assistant that works on the vault without anything leaving the machine.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Getting AI help with notes usually means sending them to a cloud service, and letting a model change notes without review.",
+ "profiledAt": "2026-12-26",
+ "provider": "Particle AI",
+ "readmeHash": "53a81086b8b45f3b8eb989a3edc3023371432d75",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Copilot with a frontier model will answer harder questions than a 9B model on your graphics card.",
+   "plugin": "Copilot",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Related notes beside you while you write are what Smart Connections is made for",
+   "plugin": "Smart Connections",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Text from prompts and templates",
+   "plugin": "Text Generator",
+   "type": "alternative"
+  },
+  {
+   "evidence": "With Lecture Companion installed it also answers from your lecture recordings",
+   "plugin": "Lecture Companion",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install Ollama, a free program that runs AI models on your computer, and start it.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama or another local model server (LM Studio, Jan, llama.cpp, vLLM)",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Lecture Companion",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Local AI agent that searches, compiles and edits vault notes through Ollama, showing every change as a diff to approve.",
+ "tags": [
+  "ollama",
+  "local-llm",
+  "llm",
+  "ai-chat",
+  "semantic-search",
+  "rag",
+  "privacy",
+  "diff"
+ ],
+ "textHash": "e22381bf7dede340f3fe0e28ee7dcdbdf567fc59"
+}

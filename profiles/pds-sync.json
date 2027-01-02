@@ -1,0 +1,98 @@
+{
+ "also": [
+  "publishing",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes, canvases, bases, and attachments across devices",
+  "Encrypt notes, attachments, file names, and folders on device",
+  "Merge non-overlapping edits and keep conflicting versions",
+  "Publish selected notes to Leaflet, pckt, or Sequoia",
+  "Sign in with an Atmosphere handle and manage a remote vault"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "Publish"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general PDS client; it syncs an Obsidian vault through an Atmosphere account and optionally publishes notes.",
+ "extras": "A recovery key or encryption password is required to decrypt the vault; turning off end-to-end encryption lets the hosting provider read it. Publishing requires a publication created in Leaflet, pckt, or Sequoia and extra access approval.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Users need a way to sync an entire vault across devices with end-to-end encryption and optionally publish selected notes to Atmosphere publications.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "b69147aeafaede5e02e792390d97bfd690e98adb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "through your Atmosphere account",
+   "plugin": "Atmosphere",
+   "type": "integrates"
+  },
+  {
+   "evidence": "such as an account hosted by Bluesky",
+   "plugin": "Bluesky",
+   "type": "integrates"
+  },
+  {
+   "evidence": "appears in your Leaflet, pckt or Sequoia publication",
+   "plugin": "Leaflet",
+   "type": "integrates"
+  },
+  {
+   "evidence": "appears in your Leaflet, pckt or Sequoia publication",
+   "plugin": "pckt",
+   "type": "integrates"
+  },
+  {
+   "evidence": "appears in your Leaflet, pckt or Sequoia publication",
+   "plugin": "Sequoia",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Publish the notes you choose to the Atmosphere with standard.site.",
+   "plugin": "standard.site",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Atmosphere account whose hosting provider supports personal spaces",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Obsidian 1.13.4 or later",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Leaflet, pckt, or Sequoia publication",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "End-to-end encrypted vault sync through an Atmosphere account, with optional publishing of selected notes to Leaflet, pckt, or Sequoia.",
+ "tags": [
+  "end-to-end-encryption",
+  "obsidian-sync",
+  "bluesky",
+  "conflict-resolution",
+  "encryption"
+ ],
+ "textHash": "f96d2b247023c7e6268dd68786926942be5142cc"
+}

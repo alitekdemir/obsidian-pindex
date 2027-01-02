@@ -1,0 +1,72 @@
+{
+ "also": [
+  "properties",
+  "bases"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert typed wikilinks via @ suggester",
+  "Create notes from type templates",
+  "Create and edit type/subtype notes",
+  "Generate .base files for new types",
+  "Decorate links with type icons and colors"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Quick switcher",
+   "Templates",
+   "Bases",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "v1 is out of scope for property schemas, validation, custom views, and icons in note text; compatibility mode does not resolve another plugin bound to @.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "To turn existing types/subtypes classification into a fast, typed linker without adding properties or folder structure.",
+ "primary": "links",
+ "problem": "Obsidian has no built-in way to turn existing types/subtypes frontmatter into fast typed note linking and creation.",
+ "profiledAt": "2026-12-02",
+ "provider": "Baidu",
+ "readmeHash": "715c75f8295b482457d7b6a61a0b3f505bb2d606",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "a matching .base file (if the core Bases plugin is enabled)",
+   "plugin": "Bases",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Blank uses the core Templates plugin's configured folder.",
+   "plugin": "Templates",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Typed-link suggester that uses existing types/subtypes properties to link, create, or classify notes with plain wikilinks.",
+ "tags": [
+  "wikilinks",
+  "auto-linking",
+  "note-creation",
+  "color-coding",
+  "aliases",
+  "offline",
+  "privacy"
+ ],
+ "textHash": "7281fbaab21c92a44a964adb8d879a6008389585"
+}

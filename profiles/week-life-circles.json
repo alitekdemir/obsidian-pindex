@@ -1,0 +1,67 @@
+{
+ "also": [
+  "visualization",
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Draw a life-in-weeks grid of colored circles",
+  "Create or open a note from each circle",
+  "Store the circle as a frontmatter property",
+  "Attach photos and videos to new week notes",
+  "Pick photos from an Immich server"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Page preview",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Immich picker is off by default and its API key is stored in plain text in data.json; the exported config code includes that key. Notes from versions 1.9 or earlier use in-text markers and can be converted by a command with a dry run.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Obsidian has no built-in way to see your life as a grid of weeks and jump from each week or day straight to its note.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "e33ed4e42b4414d86a6f3c9b338c7826f0a96283",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If you run your own Immich photo server, the \"Create week file\" dialog can show that week's photos",
+   "plugin": "Immich",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Immich",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Immich API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Life-in-weeks grid journal that draws one colored circle per week or day of your life, each linked to a Markdown note.",
+ "tags": [
+  "journaling",
+  "daily-notes",
+  "heatmap",
+  "localization"
+ ],
+ "textHash": "3e102e59abe4569b5b4848026d3c14567b4af37b"
+}

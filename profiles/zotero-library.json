@@ -1,0 +1,67 @@
+{
+ "also": [
+  "templating"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Browse Zotero items and annotations",
+  "Filter items by collections, fields and tags",
+  "Create Obsidian notes with Nunjucks templates",
+  "Copy formatted bibliographies to the clipboard",
+  "Copy annotation images to the vault"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Templates",
+   "Unique note creator"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Zotero client or sync tool; it only reads Zotero items and annotations through the local API.",
+ "extras": "Requires Obsidian Desktop 1.15.0 or later and is desktop-only; Nunjucks templates have autoescape disabled, so only use trusted templates.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian lacks a built-in way to browse Zotero items and annotations or turn them into reading notes.",
+ "profiledAt": "2026-12-12",
+ "provider": "Nvidia",
+ "readmeHash": "9d638a2b743d49e23b22cd15f788a823a21e850f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Plantillas compatibles con Zotero Integration para tarjetas y salidas.",
+   "plugin": "Zotero Integration",
+   "type": "integrates"
+  },
+  {
+   "evidence": "El plugin hace solicitudes de lectura a la API local de Zotero",
+   "plugin": "Zotero",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Zotero library browser that filters items and annotations and creates Obsidian reading notes using Nunjucks templates.",
+ "tags": [
+  "zotero",
+  "reading-notes",
+  "citations",
+  "annotations",
+  "offline"
+ ],
+ "textHash": "1cc97bc3171cf094348a21bcdd9de99d892594f2"
+}

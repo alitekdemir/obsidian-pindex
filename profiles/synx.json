@@ -1,0 +1,81 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Syncs the vault two-way with a Google Drive folder on desktop and mobile",
+  "Keeps both versions on conflicts instead of merging or overwriting",
+  "Moves deletions to the system trash, vault .trash or Drive trash, never permanently",
+  "Imports files and settings from Google Drive Sync when moving over",
+  "Shows sync state in the status bar, ribbon icon and Sync panel"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Pre-release 0.1.2: keep a backup of your vault until 1.0; do not combine Synx with another sync service on the same vault (iCloud, Syncthing, Obsidian Sync). Design notes SLA.md and PLAN.md are in Russian; the user guide, reference and other docs live on the plugin website.",
+ "intent": "alternative",
+ "intentEvidence": "Synx is a from-scratch rewrite of Google Drive Sync (obsidian-gdrive-sync 0.9.x) and installs as a separate plugin.",
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Synx was inspired by Google Drive Sync by stravo1 and its contributors, who had the original idea of syncing an Obsidian vault through your own Google Drive; the author rewrote it from scratch after auditing problems found in the original plugin (docs/AUDIT.md).",
+ "primary": "syncing",
+ "problem": "Keeping an Obsidian vault in step with a folder in your own Google Drive across several devices, without a server in between and without losing or overwriting notes.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "b3de9229794ee62eda9b2e2a7986e7ef14bd46f8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Synx is a from-scratch rewrite of Google Drive Sync (obsidian-gdrive-sync 0.9.x) and installs as a separate plugin.",
+   "plugin": "Google Drive Sync (obsidian-gdrive-sync)",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Synx was inspired by Google Drive Sync by stravo1 and its contributors",
+   "plugin": "Google Drive Sync by stravo1",
+   "type": "inspired"
+  },
+  {
+   "evidence": null,
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Synx keeps a vault in step with a folder in your Google Drive.",
+   "plugin": "Google Drive",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Google Drive Sync (obsidian-gdrive-sync)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Two-way sync between an Obsidian vault and a folder in your own Google Drive, on desktop and mobile.",
+ "tags": [
+  "google-drive",
+  "two-way-sync",
+  "conflict-resolution",
+  "version-history",
+  "trash"
+ ],
+ "textHash": "a8d32953c979ee818da4d1dc32689a6076456ed0"
+}

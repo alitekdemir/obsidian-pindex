@@ -1,0 +1,144 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Transcribe audio in real time or offline into Markdown transcripts with speakers and timestamps",
+  "Generate configurable AI meeting notes and analysis from transcripts using built-in or custom templates",
+  "Extract evidence-backed memory candidates, review assertions, and compile managed profiles",
+  "Automate transcription of Markdown audio links and newly created audio files",
+  "Track transcription, analysis, and memory tasks in Task Center with local diagnostics"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Privacy notice: network requests happen only during transcription, AI analysis, or memory extraction; audio and transcript text go to configured external providers, and Google AI Studio uploads may be human-reviewed under unpaid terms. Provider pricing and quota warnings (SiliconFlow, OpenCode Go) are documented in the README.",
+ "intent": "improve",
+ "intentEvidence": "The core Audio recorder's commands, hotkeys, and microphone button automatically insert the local start and end times",
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The author built it so actions, thoughts, and decisions continuously enter the personal knowledge system and eventually become long-term context for a Personal Agent, an AI version of yourself.",
+ "primary": "audio",
+ "problem": "Most transcription tools produce one generic text output, and meeting content stays trapped in separate platforms instead of becoming part of the Obsidian vault.",
+ "profiledAt": "2026-12-31",
+ "provider": "PrimeIntellect",
+ "readmeHash": "b7620f11cbe9db0c9fd74a4d93cd0f508250bfdc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Obsidian's Audio recorder core plugin is used only by the offline workflow",
+   "plugin": "Obsidian core Audio recorder",
+   "type": "extends"
+  },
+  {
+   "evidence": "Record Dataview-friendly AI analysis metadata for each generated template result",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Volcengine AgentPlan, fixed to doubao-seed-asr-2.0 and the official bigmodel_async endpoint",
+   "plugin": "Volcengine AgentPlan",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Alibaba Bailian with qwen-audio-3.1-asr-flash-filetrans (default on new installs)",
+   "plugin": "Alibaba Bailian",
+   "type": "integrates"
+  },
+  {
+   "evidence": "SiliconFlow with the five built-in model IDs Qwen/Qwen3-ASR-1.7B",
+   "plugin": "SiliconFlow",
+   "type": "integrates"
+  },
+  {
+   "evidence": "MOSI with selectable moss-transcribe plain transcription or moss-transcribe-diarize speaker diarization",
+   "plugin": "MOSI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google AI Studio (google-transcribe) with two built-in file transcription models",
+   "plugin": "Google AI Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama through its local OpenAI-compatible /audio/transcriptions endpoint",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "LM Studio through its local OpenAI-compatible /audio/transcriptions endpoint",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenCode Go works only for AI text analysis of completed transcripts and never uploads audio",
+   "plugin": "OpenCode Go",
+   "type": "integrates"
+  },
+  {
+   "evidence": "SenseVoice via MeetingSense in the same model picker for automatic speaker labels",
+   "plugin": "MeetingSense",
+   "type": "integrates"
+  },
+  {
+   "evidence": "AI analysis supports SiliconFlow, OpenCode Go, Alibaba Bailian, DeepSeek, OpenAI official",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI analysis uploads the transcript text and template instructions using your separate analysis API key",
+   "plugin": "OpenAI official",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "transcription provider API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI analysis provider API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Echo Memory provider API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio local server",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "paid provider service (e.g. Google AI Studio paid tier)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Audio transcription plugin that turns recordings into Markdown transcripts and generates configurable AI meeting notes, analysis, and personal memory.",
+ "tags": [
+  "speech-to-text",
+  "meeting-notes",
+  "llm",
+  "speaker-diarization",
+  "dataview",
+  "openai",
+  "ollama",
+  "deepseek"
+ ],
+ "textHash": "5e6aa3002899c298d44c05b87b2e46b2a46c6b3a"
+}

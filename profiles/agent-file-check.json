@@ -1,0 +1,79 @@
+{
+ "also": [
+  "code"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Check CLAUDE.md, CLAUDE.local.md, AGENTS.md, GEMINI.md and Cursor rules files for broken imports, quoted or backslash paths, and over-long files",
+  "Jump to the exact line of any finding from the findings window, status bar, or command palette",
+  "Show a live findings count for the open agent file in the status bar",
+  "Notice @imports left broken by renames or moves inside Obsidian",
+  "Fix broken imports, update imports on rename, and sync agent files from AGENTS.md (Pro)"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Free checks stay free; Pro (US$9, paid once) is optional and adds import fixing, syncing and reporting. Checks run fully offline except the Gumroad license verification when pressing Verify. Independent project, not made or endorsed by Anthropic, Google, Anysphere or Obsidian.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Broken @path imports in CLAUDE.md, AGENTS.md and Cursor rules fail silently, so the coding agent never sees those files and nothing points to the exact line.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "e0c90e799fb037c3c95497ef4ef78ed560e4e514",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claude Code reads CLAUDE.md, not AGENTS.md.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Gemini CLI imports files the same way, relative to the file.",
+   "plugin": "Gemini CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Cursor only uses it when you mention it with @ in chat.",
+   "plugin": "Cursor",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "a coding agent such as Claude Code, Gemini CLI or Cursor",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Agent File Check Pro",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "A checker for coding-agent instruction files that finds broken @path imports, quoted or backslash paths, and over-long files in the vault.",
+ "tags": [
+  "claude",
+  "cursor",
+  "gemini-cli",
+  "ai-agents",
+  "broken-links",
+  "rename"
+ ],
+ "textHash": "4928a962a4ea9a5ce2261e71a4cf3e677706045d"
+}

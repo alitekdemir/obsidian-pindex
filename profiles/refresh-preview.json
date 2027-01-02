@@ -1,0 +1,60 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Refresh a view in place while keeping scroll position",
+  "Refresh the active, visible or all open views by command",
+  "Auto refresh on a timer, file change, new day or app return",
+  "Pause and resume auto refresh from a command or the status bar",
+  "Show and copy a view's type for include and exclude lists"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a file reloader: it re-renders views from what Obsidian already knows rather than polling disk for changes made by other programs.",
+ "extras": "Documentation is an interactive demo vault available online, as a download, or through a command; beta versions install via BRAT. The plugin was renamed from Refresh Preview but keeps the internal id refresh-preview so settings and hotkeys persist.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "utilities",
+ "problem": "Obsidian renders a view only when it opens, so notes showing Dataview queries, embeds or other live content go stale and can only be updated by closing and reopening the tab, losing your place.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "ec8969493226483a2901f2d2c0e297909cf140a1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Broader refresh scope: whole views, regardless of content provider",
+   "plugin": "Dataview Toggle",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Re-renders views from what Obsidian already knows; does not poll the disk for missed outside changes",
+   "plugin": "Reload Current File",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Adds a refresh button and commands that re-render any Obsidian view in place, keeping scroll position, with optional automatic refresh.",
+ "tags": [
+  "dataview"
+ ],
+ "textHash": "99908e4fde85843e089cfb2d34a710835422cf84"
+}

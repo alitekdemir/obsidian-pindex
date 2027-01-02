@@ -1,0 +1,72 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files across desktop and mobile through a Cloudflare Worker",
+  "Merge edits to different lines of Markdown and text files",
+  "Keep both versions as conflict files when edits overlap",
+  "Encrypt file names and contents end-to-end with a passphrase",
+  "Retain 30 days of old versions on the server for offline devices"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a security or firewall tool; it syncs vault files through a Cloudflare Worker you deploy yourself.",
+ "extras": "Requires deploying the separate vaultflare-worker server and Obsidian 1.11.4 or later; the README advises backing up the vault before first connection, notes the encryption has not been independently audited, and says there is no screen for browsing old versions yet.",
+ "intent": "alternative",
+ "intentEvidence": "Vaultflare is for people who want to sync through their own Cloudflare account, with no server to maintain",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Vaultflare is for people who want to sync through their own Cloudflare account, with no server to maintain and conflict merging included.",
+ "primary": "syncing",
+ "problem": "Syncing a vault across devices without paying for a hosted service or maintaining a server, while still merging concurrent edits instead of overwriting files.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "d454530f4f2b44f1e07a20841fcb838bfb3097e9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Obsidian Sync if you want the least setup, official support, shared vaults or synced settings, and don't mind paying.",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Self-hosted LiveSync if you want continuous sync, your own hardware or peer-to-peer sync",
+   "plugin": "Self-hosted LiveSync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Remotely Save if you want to use storage you already have, such as Dropbox, OneDrive or WebDAV.",
+   "plugin": "Remotely Save",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Cloudflare account with R2 enabled",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Syncs a vault across desktop and mobile through a user-deployed Cloudflare Worker, with optional end-to-end encryption and conflict merging.",
+ "tags": [
+  "cloudflare",
+  "cloudflare-workers",
+  "end-to-end-encryption",
+  "conflict-resolution",
+  "self-hosted",
+  "obsidian-sync"
+ ],
+ "textHash": "ce2633708f6c7b18f830ae3969d72dd45e42c831"
+}

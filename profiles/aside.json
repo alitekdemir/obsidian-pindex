@@ -1,0 +1,85 @@
+{
+ "also": [
+  "ai",
+  "canvas"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add threaded side notes to files and selections",
+  "Comment on Canvas cards and Excalidraw elements",
+  "Preview linked comments in notes and Canvas",
+  "Browse pinned comments by tags and wikilinks",
+  "Ask local agents by mentioning them"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Live Preview",
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Agent scripts run local commands and should only be trusted scripts; further detail is in linked documentation elsewhere.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "Obsidian notes have no built-in place for threaded side comments anchored to a file, selection, Canvas card, or drawing element.",
+ "profiledAt": "2026-12-13",
+ "provider": "Google",
+ "readmeHash": "360e56a1ad73fae2ca79440847a24cd1a33dbded",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "attach comments to Markdown selections, Canvas cards, and Excalidraw elements or groups",
+   "plugin": "Excalidraw",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For durable storage and sync across devices, use Aside with Obsidian Sync.",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "@deepseek uses the model selected in your configured OpenCode CLI.",
+   "plugin": "OpenCode CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Excalidraw",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "local agent CLI",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Obsidian Sync",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Side-comment tool that attaches threaded notes to files, selections, Canvas cards and Excalidraw elements, with optional local agent replies.",
+ "tags": [
+  "annotations",
+  "comments",
+  "ai-agents",
+  "excalidraw",
+  "wikilinks",
+  "cli"
+ ],
+ "textHash": "366a8057ff8d770d78e3f899d03d4e20d918bbc1"
+}

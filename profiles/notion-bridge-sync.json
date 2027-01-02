@@ -1,0 +1,63 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Push notes to Notion",
+  "Pull Notion pages to Obsidian",
+  "Merge conflicting block changes",
+  "Preserve formatting across sync",
+  "Run automatic two-way sync"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "No payments, ads or paid tiers; works on desktop and mobile using only Obsidian APIs.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no native way to sync notes with Notion, so users must manually copy content and risk losing formatting or creating duplicates.",
+ "profiledAt": "2026-12-13",
+ "provider": "Nvidia",
+ "readmeHash": "033cc30f26345b424d049773fe467aa703fc3024",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Notion Bridge keeps an Obsidian vault and a Notion workspace in step, in both directions.",
+   "plugin": "Notion",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Notion account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Notion integration token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Two-way sync plugin that pushes and pulls Obsidian notes and Notion pages while preserving formatting and merging block-level changes.",
+ "tags": [
+  "notion",
+  "two-way-sync",
+  "secret-storage",
+  "backups",
+  "rest-api",
+  "api-key"
+ ],
+ "textHash": "1738e33f711621dfb24fb3ada4e05f894994d9a8"
+}

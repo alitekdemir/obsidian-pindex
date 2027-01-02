@@ -1,0 +1,75 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Edit marimo notebook cells in a native CodeMirror editor",
+  "Run Python cells against a local marimo kernel",
+  "Embed live interactive cells in Markdown notes",
+  "Save static snapshots of cells as embeds",
+  "Create companion Markdown notes and inspect variables, dependencies and data samples"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; requires exactly marimo 0.25.2 and a separately prepared Python environment. Local execution is not sandboxed. Snapshots, checkpoints and recovery drafts are stored outside the vault under ~/.local/state/obsidian-marimo/, and an AI key is saved in plaintext in the plugin data file. Windows and Linux GUI behavior is unverified.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "code",
+ "problem": "Obsidian notes cannot run Python, so explanations of a calculation sit apart from the code and results that produce them.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "4d54ec6686ea6122a81fcefb3c8bccf9d9fb14dc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "marimo runs the Python. Your local kernel tracks which cells depend on a changed value",
+   "plugin": "marimo",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python 3.12",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "marimo 0.25.2",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ruff 0.17.3",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "AI provider endpoint and key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Native marimo notebook editor that runs Python cells locally and embeds live sliders, charts and tables in Markdown notes.",
+ "tags": [
+  "python",
+  "local-first",
+  "local-server",
+  "embeds"
+ ],
+ "textHash": "4e9036e4e7d16e3b7b38f4910ff322fca2874298"
+}

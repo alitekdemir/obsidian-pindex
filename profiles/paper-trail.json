@@ -1,0 +1,96 @@
+{
+ "also": [
+  "research",
+  "tasks"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Queue Zotero papers through triage, read, summary and assessment stages",
+  "Open papers in Zotero's reader and sync annotations into notes",
+  "Record drop and defer reasons with dates in note properties",
+  "Insert quoted annotations with page citations",
+  "Export excluded papers as a Markdown table"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Templates"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a file-history or audit-log tool; it tracks reading decisions for papers in a Zotero library.",
+ "extras": "Free; needs Obsidian 1.13 or later on desktop; companion plugins by the same author; README includes a detailed network and file disclosure and release verification steps.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Reference managers help you collect papers and annotation tools help you read them, but neither keeps track of the choosing.",
+ "primary": "integrations",
+ "problem": "Reference managers collect papers and annotation tools help read them, but neither keeps track of which papers were judged, why, and what came of them.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "399fbf017b55aca75fd17368e4c330781f1284cf",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Zotero needs to be running while you use Paper Trail.",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Install Better BibTeX (optional) from retorque.re/zotero-better-bibtex",
+   "plugin": "Better BibTeX",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Works well with Due Credit, which exports a note to Word, PDF or Markdown",
+   "plugin": "Due Credit",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Tag Along, which lets you browse your papers by reading status",
+   "plugin": "Tag Along",
+   "type": "integrates"
+  },
+  {
+   "evidence": "In the Open publishes a note as a post on your own website",
+   "plugin": "In the Open",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Take the Floor presents a note as slides, with your speaker notes",
+   "plugin": "Take the Floor",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero 7 or later",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Better BibTeX",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Reading queue for a Zotero library that tracks each paper's stage, writes literature notes with synced annotations, and records drop or defer reasons.",
+ "tags": [
+  "zotero",
+  "literature-notes",
+  "citations",
+  "bibtex",
+  "reading-tracker",
+  "reading-progress"
+ ],
+ "textHash": "b65cedfcb393bfb59357fadcd9aa3311621fd680"
+}

@@ -1,0 +1,64 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Generate angel-and-devil banter about a note or selected text",
+  "Save the banter as a quote block at the end of the note",
+  "Let the user reply once and have the characters answer",
+  "Keep memos and impressions of past banters as vault notes",
+  "Read the banter aloud with Gemini TTS"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a decision-making or pros-and-cons tool; it generates AI commentary on your notes.",
+ "extras": "Requires users to be 18 or older per Gemini API terms; note text and optional images are sent to Google; memory and read-aloud are off by default to limit cost; API key stored in Obsidian SecretStorage; Japanese README and project website linked.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Notes get no playful outside reaction, so there is no built-in way to get a candid, characterful second read of what you wrote.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "40d87ae88a73e741034031cb2cb22e94cb571724",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Gemini API key",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Gemini API billing (especially TTS)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "AI banter plugin where an angel and a devil read a note and comment on it, using your own Gemini API key.",
+ "tags": [
+  "gemini",
+  "ai-chat",
+  "llm",
+  "text-to-speech",
+  "api-key",
+  "byok"
+ ],
+ "textHash": "3433c65846788548c200e3c3b0d3137b70d25db6"
+}

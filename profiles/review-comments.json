@@ -1,0 +1,81 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add review comments to text selections",
+  "Store comments as CriticMarkup in Markdown files",
+  "Review and accept or reject outside edits",
+  "Export comments as Markdown or JSON",
+  "Dictate comments through a custom transcription endpoint"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": null,
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "annotation",
+ "problem": "Obsidian has no native way to attach review comments to text spans inside Markdown notes, so feedback must live outside the note or be exported before an LLM can act on it.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "267b530b309e35a4cf3ae98f2cfc9f4875cdd4ea",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Query them with Bases or Dataview.",
+   "plugin": "Bases",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Query them with Bases or Dataview.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "whisper.cpp",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "transcription endpoint",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key for transcription endpoint",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Notion-style review comments stored as CriticMarkup in Markdown files, with an AI-friendly workflow for LLM-assisted editing and change review.",
+ "tags": [
+  "annotations",
+  "comments",
+  "llm",
+  "claude-code",
+  "notion",
+  "whisper",
+  "local-first"
+ ],
+ "textHash": "0adb7fe2f73a1eea263a5cd94e845ffeeae3a483"
+}

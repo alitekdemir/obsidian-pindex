@@ -1,0 +1,67 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show myICOR Home and Journey dashboard",
+  "Search Inner Circle knowledge base",
+  "Sync reflections as vault notes",
+  "Show per-folder dashboards by ICOR stage",
+  "Open courses and lessons in vault"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Beta software that may bring breaking changes; works best with the free ICOR for Life folder scaffold, without which some features may not work, and connecting requires desktop.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "To keep lessons and notes in the same place instead of carrying course content by hand from a browser window into the vault.",
+ "primary": "integrations",
+ "problem": "Course content and membership progress sit in a browser tab separate from vault notes, requiring manual copying between windows.",
+ "profiledAt": "2026-12-09",
+ "provider": "Google",
+ "readmeHash": "39c65afb05ddb566dfdcd952ff2716171415fd9d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Talks to app.myicor.com to fetch your own membership data.",
+   "plugin": "app.myicor.com",
+   "type": "integrates"
+  },
+  {
+   "evidence": "so ICOR Focus can show it after a restart",
+   "plugin": "ICOR Focus",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the same file ICOR Planner and ICOR Agents use",
+   "plugin": "ICOR Planner",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "myICOR account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "myICOR membership connector that shows Journey and Growth Assignment dashboards, knowledge-base search, and reflections as notes in the vault.",
+ "tags": [
+  "dashboard",
+  "mcp",
+  "one-way-sync"
+ ],
+ "textHash": "9958e47e864f20ba29ab0f9a7a1a9d0806ff2061"
+}

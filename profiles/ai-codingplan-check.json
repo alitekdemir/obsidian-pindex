@@ -1,0 +1,133 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Query plan balances and usage windows across supported AI coding platforms",
+  "Manage multiple accounts per service using API keys, AK/SK, subscription keys, or console cookies",
+  "Display usage windows with percent used and reset countdown, grouped by service",
+  "Refresh quotas per card or all, with sorting and expand/collapse",
+  "Export credentials encrypted across devices with a passphrase"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Warns that console session cookies equal login state and carry more privilege than an API key and must not be shared; several services' quota endpoints are unverified against real accounts; requires Obsidian 1.11.4 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Checking AI coding plan quotas means opening each provider's official web console separately; there is no aggregated view inside Obsidian.",
+ "profiledAt": "2026-12-31",
+ "provider": "PrimeIntellect",
+ "readmeHash": "c5dda5ff7c5a57f6561717c21caf620dc762863d",
+ "readmeSource": "README-en.md",
+ "relations": [
+  {
+   "evidence": "Shows the 5-hour / 7-day / 30-day USD budget windows and balance",
+   "plugin": "OpenCode Go",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The official side only provides 5-hour and weekly usage windows, plus a balance display",
+   "plugin": "Command Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Auto-detects both Coding Plan and Agent Plan subscriptions",
+   "plugin": "Volcengine Ark",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Shows the official 5-hour / daily / weekly windows (varies by plan tier); MCP quota listed separately",
+   "plugin": "Zhipu GLM",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Shows the 5-hour and weekly windows",
+   "plugin": "Kimi For Coding",
+   "type": "integrates"
+  },
+  {
+   "evidence": "5-hour and weekly windows of the Token Plan subscription",
+   "plugin": "MiniMax",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Pay-as-you-go balance: top-up / bonus breakdown",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Pay-as-you-go balance: top-up / bonus breakdown",
+   "plugin": "SiliconFlow",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Open-platform pay-as-you-go balance: cash / voucher breakdown",
+   "plugin": "Moonshot Platform",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Pay-as-you-go balance with total top-up / bonus",
+   "plugin": "StepFun",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Pay-as-you-go balance: cash / credit",
+   "plugin": "PPIO",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Domestic-site balance and voucher details",
+   "plugin": "SiliconFlow (Cookie)",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Query Coding Plan / Agent Plan usage with the console session when creating an AK/SK is inconvenient",
+   "plugin": "Volcengine Ark (Cookie)",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Plan usage and pay-as-you-go balance; one cookie yields both cards",
+   "plugin": "Xiaomi MiMo (Cookie)",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "AI coding platform account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "provider API key, AK/SK, subscription key, or console session cookie",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Obsidian side panel that aggregates AI coding plan quotas, usage windows, and balances across multiple platforms and accounts in one place.",
+ "tags": [
+  "opencode",
+  "deepseek",
+  "kimi",
+  "minimax",
+  "api-key",
+  "secret-storage",
+  "encryption"
+ ],
+ "textHash": "e9aa3744a4465ffaf751cfb55f2eac1ad6d9aed6"
+}

@@ -1,0 +1,70 @@
+{
+ "also": [
+  "links"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Link notes to code files and symbols",
+  "Show hover cards for code details",
+  "Generate module notes from codemaps",
+  "Render UML class diagrams",
+  "Check for broken code links"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Backlinks",
+   "Outgoing links",
+   "Page preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a code editor or snippet manager; it links Obsidian notes to external code files and symbols via contexture codemaps.",
+ "extras": "Desktop only; reads repos outside the vault via Node.js and never writes outside the vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "The author built it for themselves using contexture.",
+ "primary": "integrations",
+ "problem": "Obsidian has no native way to link notes to specific code symbols, view code details on hover, or see which notes reference a given file or symbol.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "090b76e56b99fd6f21d2cbcb8de6f3a38ab30851",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "reads the codemap that contexture's /update-codemap writes into a repo",
+   "plugin": "contexture",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "contexture",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Code-aware note linker that reads contexture codemaps to show hover cards, code panels, module notes, UML diagrams, and import maps.",
+ "tags": [
+  "local-first",
+  "broken-links",
+  "diagrams",
+  "backlinks",
+  "offline"
+ ],
+ "textHash": "6012d1e9ec5220dfe5db1a8a39f6845a87effc08"
+}

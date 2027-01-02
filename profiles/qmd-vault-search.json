@@ -1,0 +1,82 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search the vault with hybrid keyword and semantic results in one list",
+  "Run deep search with LLM query expansion on demand",
+  "Show related notes following the active note",
+  "Refresh the QMD index at startup and once a day",
+  "Insert links to search results at the cursor"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Page preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, Obsidian 1.13.0+; Windows untested. Model downloads on first use: ~330 MB embedding model, ~1.3 GB query model, ~640 MB reranker if Rerank deep search is on.",
+ "intent": "alternative",
+ "intentEvidence": "Upgrading from the qmd-search or obsidian-qmd folder: the plugin ID is now qmd-vault-search.",
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Vault search lacks semantic results and related notes, and running qmd through the CLI takes over ten seconds per search.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ac5d44a49d0883229bd8fce22f0e08bd7e839545",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin runs qmd inside the vault folder",
+   "plugin": "qmd",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Beta versions: install BRAT and add dingzy53/obsidian-qmd.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Upgrading from the qmd-search or obsidian-qmd folder: the plugin ID is now qmd-vault-search.",
+   "plugin": "qmd-search",
+   "type": "replaces"
+  },
+  {
+   "evidence": "Upgrading from the qmd-search or obsidian-qmd folder: the plugin ID is now qmd-vault-search.",
+   "plugin": "obsidian-qmd",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "qmd",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Search plugin that runs a local QMD index for hybrid keyword and semantic search, on-demand deep search with LLM query expansion, and related notes.",
+ "tags": [
+  "semantic-search",
+  "llm",
+  "embeddings",
+  "local-llm",
+  "hugging-face"
+ ],
+ "textHash": "bcb7c4fb2dbee7b072434fbc87beb098aa439219"
+}

@@ -1,0 +1,101 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Log media entries on a month calendar with cover art",
+  "Fetch covers, cast, genres and descriptions from online sources",
+  "Import and auto-refresh a Letterboxd diary",
+  "Track watched episodes season by season",
+  "Review diary, year view, monthly stats and on-this-day"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a scheduling or event calendar; it only records media you have already consumed.",
+ "extras": "All features are free; entries live in one JSON file in the vault with a per-session backup, and API keys are stored separately in the plugin's data.json. Installable via BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Obsidian has no built-in way to record what you watched, read or played on a given day and look back over months or years.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "bc9e74565f7d861fd055b2addbf5a5526ad074b1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Works with Letterboxd: import your diary, and new entries appear by themselves.",
+   "plugin": "Letterboxd",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Movies and TV | TMDb | Free key or read token from TMDb",
+   "plugin": "TMDb",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Anime and manga | AniList | Not needed",
+   "plugin": "AniList",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Games | IGDB or RAWG | Free: IGDB needs a Twitch Client ID and Secret",
+   "plugin": "IGDB",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Books and comics | Open Library, Google Books | Optional Google Books key",
+   "plugin": "Open Library",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Podcasts | Apple Podcasts | Not needed",
+   "plugin": "Apple Podcasts",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "TMDb",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "IGDB or RAWG",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Books",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Letterboxd",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Calendar that logs movies, TV, anime, books, comics, manga, games and podcasts as cover art, with online lookups and Letterboxd import.",
+ "tags": [
+  "movies",
+  "podcasts",
+  "reading-tracker",
+  "cover-art",
+  "open-library",
+  "google-books",
+  "statistics"
+ ],
+ "textHash": "6d9b50facaf6d0e6c6a3b19a48ebff57a71d0805"
+}

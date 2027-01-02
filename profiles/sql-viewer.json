@@ -1,0 +1,64 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Open SQLite database files",
+  "Browse tables, views, and indexes",
+  "Inspect schema and source SQL",
+  "Preview capped rows with filtering",
+  "Run read-only SELECT queries"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a general .sql script viewer; it opens SQLite database files for read-only inspection.",
+ "extras": "Bundles sql.js WebAssembly into main.js, making it larger; local-only with no network, clipboard, or write-back, and query execution cannot be interrupted mid-step.",
+ "intent": "alternative",
+ "intentEvidence": "This plugin exists only as a minimal, stricter read-only variant.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "The author built it as a minimal, stricter read-only variant because broader SQLite plugins already cover wider workflows.",
+ "primary": "data",
+ "problem": "Obsidian cannot open local SQLite database files, so tables, schema and rows cannot be inspected inside the vault.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "8e780247886a481b6b99ed701db445a54a0a00a5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "SQLite Explorer is close to this scope and offers table selection, schema inspection, and a read-only SQL runner.",
+   "plugin": "SQLite Explorer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "SQLite DB Viewer uses sql.js and describes broader query/edit/visualization behavior.",
+   "plugin": "SQLite DB Viewer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "SQLite DB focuses on queries, charts, and exports from notes.",
+   "plugin": "SQLite DB",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Read-only SQLite viewer that opens .sqlite, .sqlite3 and .db files to browse schema, preview rows, and run capped SELECT queries.",
+ "tags": [
+  "sqlite",
+  "sql",
+  "read-only",
+  "local-first"
+ ],
+ "textHash": "3246139e9b3a24af17456d902aada8a794369480"
+}

@@ -1,0 +1,53 @@
+{
+ "also": [
+  "dates"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Update created and updated timestamps at session end",
+  "Increment an optional revision counter",
+  "Detect edits from Properties, Bases and external programs",
+  "Complete pending sessions on quit or app backgrounding",
+  "Show an activity log of metadata writes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a track-changes or annotation tool; it only writes timestamps and revision counters into note properties.",
+ "extras": "Requires Obsidian 1.15.0 or newer and manual installation; warns that sync or Git can run before a session ends, and that other automatic writers of these properties should be disabled first. The activity log is stored on the device outside the vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "properties",
+ "problem": "Automatic timestamp and revision properties get written while you type, so metadata churns and sync tools can capture half-finished edits.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "db98132a1be416fd4a8816bbd67c574cbb6bf491",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "unrendered Templater expressions in frontmatter are deferred automatically",
+   "plugin": "Templater",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Writes created and updated timestamps plus an optional revision counter to note properties when an editing session ends.",
+ "tags": [
+  "timestamps",
+  "version-history",
+  "conflict-resolution"
+ ],
+ "textHash": "974c055605b9e0f3c960ac4130cc733ccfd0615f"
+}

@@ -1,0 +1,110 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read notes, PDFs, HTML and web pages aloud",
+  "Highlight the current passage and auto-follow",
+  "Navigate chapters from a mini outline",
+  "Export audio for a document or selection",
+  "Recognize scanned PDFs and images with optional OCR"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Optional local OCR helper for scanned PDFs and images; OpenAI Realtime is experimental; online speech sends text to the chosen provider; no developer telemetry.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian has no built-in way to listen to notes and PDFs with synchronized highlighting and chapter navigation.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "fbc7460db6d00f908cd2ff83b802b069a8661029",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This demo uses the optional Editing Toolbar plugin in its selection-following layout",
+   "plugin": "Editing Toolbar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Local HTML's original-page controls require HTML Reader",
+   "plugin": "HTML Reader",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Read the latest reply, recent replies or a question and answer from a saved Copilot conversation.",
+   "plugin": "Copilot",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Set up OpenAI Realtime.",
+   "plugin": "OpenAI Realtime",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "compatible system voice",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Xiaomi MiMo API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "edge-tts helper",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenRouter key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Local CosyVoice runtime",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Azure Speech key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "local OCR helper",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Text-to-speech reader that reads notes, PDFs, HTML and web pages aloud with local or online voices, highlighting, outline navigation and audio export.",
+ "tags": [
+  "text-to-speech",
+  "openai",
+  "accessibility",
+  "reading"
+ ],
+ "textHash": "f1450ac42ff532a9b9242be63a0bca092c6e85dc"
+}

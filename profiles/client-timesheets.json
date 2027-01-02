@@ -1,0 +1,84 @@
+{
+ "also": [
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read time tracked by TaskNotes, Super Simple Time Tracker and Timekeep",
+  "Report total time by client, project, task, context, day, tag or tracker for any period",
+  "Insert an up-to-date tracked-time block in daily notes",
+  "Export raw entries as CSV and copy reports as Markdown tables",
+  "Create client timesheets as PDF with hours, rates, tax and totals"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: clean PDF, Excel file with live formulas and mark-as-billed need a one-time $15 Gumroad unlock code covering all own devices and version 1 updates; README warns to check generated documents against local invoice and tax rules before sending.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Time already tracked in notes stays scattered across tasks and daily notes, with no way to see totals by client or produce a billable timesheet to send.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "3601df67470459f1ceb1f866d51275cfecd8d136",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "TaskNotes (the timeEntries property, including renamed properties)",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It reads time tracked with:",
+   "plugin": "Super Simple Time Tracker",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It reads time tracked with:",
+   "plugin": "Timekeep",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Super Simple Time Tracker",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Timekeep",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Gumroad unlock code",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Timesheet generator that reads time tracked by TaskNotes, Super Simple Time Tracker and Timekeep and turns it into client timesheets.",
+ "tags": [
+  "timer",
+  "freemium",
+  "excel"
+ ],
+ "textHash": "5971729f2e7f71d9d34972a4c67fd588a3fd1b8e"
+}

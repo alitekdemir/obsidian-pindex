@@ -1,0 +1,109 @@
+{
+ "also": [
+  "annotation",
+  "audio"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Read EPUB, MOBI, AZW3, FB2 and CBZ ebooks in the vault",
+  "Annotate books with marks, notes and bookmarks",
+  "Listen to books aloud with on-device text-to-speech",
+  "Download books from Project Gutenberg, Calibre and OPDS catalogs",
+  "Convert notes into books and export books as PDF, Markdown or EPUB"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Daily notes",
+   "Graph view",
+   "Search",
+   "Format converter",
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a PDF reader; it reads EPUB, MOBI, AZW3, FB2 and CBZ ebooks, and PDFs appear only as an export format.",
+ "extras": "Step-by-step User Guide lives outside this README. CBZ books can be read but not annotated, searched, listened to or exported. Interface is English-only; screen readers untested. No accounts, ads or telemetry; book files are never changed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "formats",
+ "problem": "Obsidian has no way to read, annotate or listen to ebooks inside the vault, so books and reading stay separate from your knowledge base.",
+ "profiledAt": "2026-12-31",
+ "provider": "PrimeIntellect",
+ "readmeHash": "3348ded2da379c4963d6b312eec25fd29d65724e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "export them as cards for the Spaced Repetition plugin",
+   "plugin": "Spaced Repetition plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Keep using the vault sync you already have, such as Obsidian Sync",
+   "plugin": "Obsidian Sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "your own Calibre server and other OPDS-compatible sources",
+   "plugin": "Calibre",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Browse, search and download books from Project Gutenberg (built in)",
+   "plugin": "Project Gutenberg",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Record a book to MP3, on your device or with your own Kokoro server",
+   "plugin": "Kokoro",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The Kokoro or OpenAI-compatible server address you enter, such as one on your own computer",
+   "plugin": "OpenAI-compatible server",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Spaced Repetition",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Calibre server",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Kokoro or OpenAI-compatible speech server",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "OPDS feed username and password",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Ebook reader for Obsidian vaults: read EPUB, MOBI, AZW3, FB2 and CBZ books, annotate them, and listen with on-device text-to-speech.",
+ "tags": [
+  "epub",
+  "ebooks",
+  "text-to-speech",
+  "offline",
+  "spaced-repetition",
+  "dictionary",
+  "pronunciation"
+ ],
+ "textHash": "f51562c5cacd609e8bcf4b6dd956f376d49102ed"
+}

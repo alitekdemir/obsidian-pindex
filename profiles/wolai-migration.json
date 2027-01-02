@@ -1,0 +1,64 @@
+{
+ "also": [
+  "bases",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import Wolai HTML ZIP exports",
+  "Preserve page tree, layouts, and attachments",
+  "Convert Wolai databases into Obsidian Bases",
+  "Resolve page and block references into Obsidian links",
+  "Recreate views and template buttons"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian Desktop 1.15.1+. Two-part tool: the Obsidian plugin plus a Chrome/Edge extension needed only when the export contains databases. Import command and migration report use Chinese names (一键导入 wolai 笔记; _wolai/迁移报告.md).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "Wolai's HTML export leaves databases as bare links, so the project pairs a plugin with a browser extension to fill that gap.",
+ "primary": "import",
+ "problem": "Wolai's HTML export leaves databases as bare links and loses page hierarchy, layouts, and attachments when moving notes into Obsidian.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "a9ca907c1518320cd7a71d64664a1e74d69814ef",
+ "readmeSource": "README.md#English",
+ "relations": [
+  {
+   "evidence": "reads database records and views straight from Wolai",
+   "plugin": "Wolai",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Chrome or Edge with the browser extension",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Wolai",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Import tool that moves a Wolai workspace into Obsidian from an HTML ZIP, preserving page hierarchy, layouts, attachments, databases, and links.",
+ "tags": [
+  "migration",
+  "browser-extension"
+ ],
+ "textHash": "7e92a554fa98739c7783840c6d3587979eabc01d"
+}

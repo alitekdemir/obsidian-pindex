@@ -1,0 +1,96 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Find nearby Wikipedia articles on a map",
+  "Query article locations with VaultQuery",
+  "Populate Places tables with Wikipedia search results",
+  "Display search results on a map",
+  "Fetch article introductions, thumbnails, and image credits"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a stand-alone Wikipedia plugin; it only works installed alongside Places.",
+ "extras": "Interactive examples, configuration options, and usage details live in the sandbox, not the README.",
+ "intent": "improve",
+ "intentEvidence": "This is not a stand-alone plugin, to use, install along side Places.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Places on its own cannot show nearby Wikipedia articles on a map or query article locations.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "bccc78933bd88814a622f4eb31b00a131e30f8e6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is not a stand-alone plugin, to use, install along side Places.",
+   "plugin": "Places",
+   "type": "extends"
+  },
+  {
+   "evidence": "query article locations with VaultQuery",
+   "plugin": "VaultQuery",
+   "type": "integrates"
+  },
+  {
+   "evidence": "places-shared | Overlay presets, article popups and note creation",
+   "plugin": "places-shared",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Searches request Wikipedia articles.",
+   "plugin": "Wikipedia",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GeoSearch, TextExtracts, PageImages",
+   "plugin": "GeoSearch",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GeoSearch, TextExtracts, PageImages",
+   "plugin": "TextExtracts",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GeoSearch, TextExtracts, PageImages",
+   "plugin": "PageImages",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Places",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "VaultQuery",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Wikipedia",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Companion plugin for Places that finds nearby Wikipedia articles on a map or queries article locations with VaultQuery.",
+ "tags": [
+  "wikipedia",
+  "maps"
+ ],
+ "textHash": "6c5e7943279f4e7701378163ef06c84a14e14c08"
+}

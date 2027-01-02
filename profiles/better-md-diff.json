@@ -1,0 +1,57 @@
+{
+ "also": [
+  "markdown"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Compare Markdown notes against Git HEAD in paired diff panels",
+  "Highlight changed lines and words with color coding",
+  "Navigate individual changes with arrow keys, headings, and line-number buttons",
+  "Restore individual changes after confirmation with current/HEAD preview",
+  "Display editor gutter flags for added, modified, and deleted lines"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Unreleased source migration to vscode-diff@3.0.1 (VS Code's diff engine) is not in public 0.4.1; validation incomplete, large deletions with adjacent edits can hit the computation limit; never stages, commits, or pushes, and back up notes first; accepted-baseline review and GitLab comparison not yet available.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "git",
+ "problem": "Obsidian has no built-in way to review Markdown changes against Git HEAD or restore individual hunks with confirmation.",
+ "profiledAt": "2026-12-25",
+ "provider": "PrimeIntellect",
+ "readmeHash": "6ea2660566823844d198000d7a59172c83644eee",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Requires desktop Obsidian 1.8.0+ and a local Git installation.",
+   "plugin": "Git",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Git",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Markdown diff tool comparing notes against Git HEAD with paired diffs, synchronized navigation, and confirmed per-hunk restoration.",
+ "tags": [
+  "version-history",
+  "split-view",
+  "keyboard-navigation"
+ ],
+ "textHash": "ca5e97d9dd189de3b28b758346c9ff075bb7d77a"
+}

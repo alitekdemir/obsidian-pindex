@@ -1,0 +1,59 @@
+{
+ "also": [
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Decode and display HEIC/HEIF images in notes, file explorer and Canvas",
+  "Open any image in a fullscreen lightbox with zoom, gallery grid and compare",
+  "Browse vault images in an Image Library with search and sorting",
+  "Batch convert, compress, resize and filter images",
+  "Rename pasted images and set embed display widths"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Page preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not limited to HEIC: it also opens and manages JPG, PNG, WebP, GIF, SVG and AVIF images.",
+ "extras": "Viewing writes no disk cache; batch processing briefly creates a hidden .flashview-backups/ recovery copy that is removed on success. Network requests happen only for explicit external image downloads. MIT licensed.",
+ "intent": "alternative",
+ "intentEvidence": "originally inspired by and forked from kiaraorq/heic-viewer",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Obsidian does not natively render .heic/.heif photos due to Chromium licensing restrictions, and the author found existing HEIC plugins slow, desktop-only and reliant on conversion or disk caches.",
+ "primary": "images",
+ "problem": "Obsidian cannot render .heic/.heif photos, and existing workarounds are slow, desktop-only, or force format conversion and disk caches.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "9217c214ae2e84cb4cdf344c74bf4bf980fd8a95",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "originally inspired by and forked from kiaraorq/heic-viewer",
+   "plugin": "kiaraorq/heic-viewer",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Hardware-accelerated HEIC/HEIF image viewer with in-memory decoding, plus a fullscreen lightbox, image library and batch tools for all images.",
+ "tags": [
+  "heic",
+  "image-viewer",
+  "exif",
+  "thumbnails",
+  "gallery",
+  "jpeg",
+  "webp",
+  "image-compression"
+ ],
+ "textHash": "a5970a6086b1df25404e1fd36801c8edd82c1ce4"
+}

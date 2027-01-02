@@ -1,0 +1,53 @@
+{
+ "also": [
+  "formats"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Audit vault Dataview queries and classify them",
+  "Convert DQL blocks into .base YAML definitions",
+  "Promote inline key:: value fields to frontmatter with a dry-run diff",
+  "Export .base files and a CSV inventory",
+  "Write a fenced Markdown migration readiness report"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Dataview query renderer; it only converts Dataview queries and inline fields into Bases views and frontmatter.",
+ "extras": "README promotes paid companion starter vaults ($29 and $79) from the same author; all parsing and writes run locally with no network requests and no Node.js built-ins, so it works on desktop and mobile.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Vaults that rely on Dataview queries and inline fields have no built-in way to move that metadata into native Bases views and frontmatter.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "d5fc3058e4744bd2f0bd7073bf1a13ed6d08fedc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "scans Markdown notes for fenced dataview and dataviewjs blocks",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Dry-run-first tool that converts Dataview DQL queries and inline fields into native Bases .base views and YAML frontmatter.",
+ "tags": [
+  "dataview",
+  "migration",
+  "yaml"
+ ],
+ "textHash": "fed7b5a065c5b38b4f7fb69c549cd061361e945c"
+}

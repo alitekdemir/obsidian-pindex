@@ -1,0 +1,101 @@
+{
+ "also": [
+  "writing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Handwrite and sketch with Apple Pencil live at the cursor in desktop notes",
+  "Convert circled handwriting to text or LaTeX maths",
+  "Draw circuit and network diagrams from a 629-symbol library with self-routing wires and templates",
+  "Save each drawing as editable SVG with its editable strokes beside it in the vault",
+  "Reopen and edit any drawing later on the iPad by hovering it in a note"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "By default the connection is plain HTTP: authenticated but not encrypted; use trusted networks or optional HTTPS and never forward port 8765. Handwriting-to-text needs Windows; macOS and Linux are untested. The maths model (134 MB) downloads once and can be turned off.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "drawing",
+ "problem": "Obsidian desktop notes cannot be handwritten or sketched with an Apple Pencil live at the cursor, and drawings are not saved as editable SVG that can be reopened and edited.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "6ea9855cbc8218ec1993628e80d336604809ac01",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Use Wi-Fi, or Tailscale when the iPad and computer are on different networks.",
+   "plugin": "Tailscale",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Maths typesetting uses MathJax (Apache-2.0) and recognition uses ONNX Runtime Web (MIT), both bundled.",
+   "plugin": "MathJax",
+   "type": "integrates"
+  },
+  {
+   "evidence": "recognition uses ONNX Runtime Web (MIT), both bundled",
+   "plugin": "ONNX Runtime Web",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The downloaded model is pix2text-mfr 1.5 by Breezedeus (MIT)",
+   "plugin": "pix2text-mfr",
+   "type": "integrates"
+  },
+  {
+   "evidence": "its LaTeX clean-up follows LaTeX-OCR (MIT)",
+   "plugin": "LaTeX-OCR",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Handwriting to text starts Windows PowerShell to use the Windows recognizer.",
+   "plugin": "Windows PowerShell",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "iPad with Safari",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Apple Pencil or stylus",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Windows",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Tailscale",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "iPad writing pad for the note you are editing: handwrite, sketch circuits and diagrams with Apple Pencil, live at the cursor, saved as editable SVG.",
+ "tags": [
+  "handwriting",
+  "svg",
+  "diagrams",
+  "stylus",
+  "ios",
+  "device-pairing",
+  "local-server"
+ ],
+ "textHash": "0a25c53bd0e295ca037c20799b3eeacad72806a8"
+}

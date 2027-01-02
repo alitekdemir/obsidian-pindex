@@ -1,0 +1,82 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with any OpenAI-compatible Chat Completions model via base URL, key, and model ID",
+  "Browse the web in a built-in dock browser with back, forward, reload, home, and open-in-system-browser controls",
+  "Resize the phone split view between the note and the AI/web panel with a draggable handle",
+  "Attach the active Markdown note as AI reference material, truncated at 16,000 characters",
+  "Insert AI answers into the current note at the cursor position"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "API key and conversation history are stored in plaintext in <vault>/.obsidian/plugins/ai-web-dock/data.json; do not publish or share that file. The UI is currently Chinese. Browser page content is not sent to the AI automatically in this version.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in AI chat or web browser dock, so chatting with a model or viewing web pages alongside notes means leaving the app or juggling separate tools.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "912fc748bcad0af6573025286478bb5534835a85",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The default values point to DeepSeek's API and an example model.",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Quick-fill presets for DeepSeek, OpenAI, OpenRouter, and Ollama",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Quick-fill presets for DeepSeek, OpenAI, OpenRouter, and Ollama",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Quick-fill presets for DeepSeek, OpenAI, OpenRouter, and Ollama",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "non-URL text is sent to Bing",
+   "plugin": "Bing",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Dock combining an OpenAI-compatible AI chat and a built-in web browser; phones get a resizable split view below the note.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "openai-compatible",
+  "webview",
+  "split-view",
+  "web-search"
+ ],
+ "textHash": "f5a3259baacc0f29c5b8463d7d16b876f431df12"
+}

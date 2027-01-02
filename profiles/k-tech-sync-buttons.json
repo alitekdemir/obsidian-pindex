@@ -1,0 +1,78 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Save repository URL, name and email once in settings",
+  "Trigger a sync from a button or command",
+  "Sync and then close the app on computers",
+  "Start GitSync through a shortcut on iPhone and iPad"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a sync engine; it only triggers the Git plugin or the GitSync app, which do the actual syncing.",
+ "extras": "Setup and troubleshooting steps are in a separate guide opened from the plugin settings. Not affiliated with GitHub, the Git plugin or GitSync; provided as-is under MIT license. Warns that GitHub flags files over 50 MB and rejects files over 100 MB. The free version of GitSync is enough; Android users sync from the GitSync app itself.",
+ "intent": "improve",
+ "intentEvidence": "On a computer it hands your settings and the sync to the Git plugin.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Syncing a vault with GitHub means configuring the Git plugin and running its commands, which is more steps than a single button press.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "2436c05bab62d7d16303513900f3b3aef885d684",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "On a computer it hands your settings and the sync to the Git plugin.",
+   "plugin": "Git",
+   "type": "extends"
+  },
+  {
+   "evidence": "On iPhone and iPad it starts GitSync through a shortcut.",
+   "plugin": "GitSync",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Git 2.37 or later",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Git community plugin (by Vinzent)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "GitSync app",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Adds one-click sync buttons that hand vault syncing to the Git plugin on desktop or to the GitSync app via a shortcut on iPhone and iPad.",
+ "tags": [
+  "github",
+  "apple-shortcuts",
+  "ios"
+ ],
+ "textHash": "70cce82a2240ac5ede87334b3a87b31dd6408cc9"
+}

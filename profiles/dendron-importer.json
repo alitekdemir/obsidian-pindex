@@ -1,0 +1,53 @@
+{
+ "also": [
+  "folders",
+  "tags"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import Dendron vault notes",
+  "Convert dot-notation names to folders",
+  "Rewrite wikilinks and asset paths",
+  "Convert Dendron tags to nested tags",
+  "Apply custom folder mapping rules"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "One-way importer only; existing destination notes are skipped and never overwritten. A companion VS Code extension performs the reverse import (Obsidian to Dendron).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "Inspired by the need to migrate between excellent note-taking systems",
+ "primary": "import",
+ "problem": "Moving from Dendron to Obsidian requires manually recreating dot-notation folder structures and fixing wikilinks, tags, and asset paths.",
+ "profiledAt": "2026-12-02",
+ "provider": "Nvidia",
+ "readmeHash": "5aa069908c033f1ab9cb14682e99157bd6fbe746",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "import your notes from Dendron vault with automatic folder structure conversion",
+   "plugin": "Dendron",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Dendron vault importer that converts dot-notation note names into Obsidian folder hierarchies and rewrites links, tags, and assets.",
+ "tags": [
+  "wikilinks",
+  "nested-tags",
+  "aliases",
+  "relative-paths"
+ ],
+ "textHash": "9c28826ef166d4db88c3d9631c8d84b50cc5244a"
+}

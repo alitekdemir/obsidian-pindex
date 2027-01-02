@@ -1,0 +1,82 @@
+{
+ "also": [
+  "attachments",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import Obsidian attachments into Eagle and replace note references",
+  "Sync note tags and folder structure to Eagle assets",
+  "Browse and filter referenced Eagle assets in a sidebar library view",
+  "Display Eagle images and attachments in notes through OneDrive or WebDAV",
+  "Export note share packages and ZIP archives"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a link or wikilink manager; it links Obsidian attachments to Eagle assets.",
+ "extras": "Not yet in the community plugin directory; install from GitHub release or BRAT. Cloud mode is read-only. Importing replaces original attachment references and cannot be restored automatically; automatic cleanup moves originals to the Obsidian trash.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To keep text in Obsidian and leave attachments to Eagle, reducing the burden large numbers of attachments place on the vault and synchronization.",
+ "primary": "integrations",
+ "problem": "Large attachment collections bloat Obsidian vaults and slow synchronization, while Eagle's asset management stays disconnected from notes.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "1d1048ec7bfd87061774d337b1762e00485c94b4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Parts of OE Link's workflows and interface design were inspired by the following community projects",
+   "plugin": "Obsidian-EagleBridge",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Parts of OE Link's workflows and interface design were inspired by the following community projects",
+   "plugin": "Imagine",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Eagle",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "OE Link Helper",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Microsoft OneDrive",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "WebDAV service",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Connects Obsidian notes and canvases to Eagle asset libraries, importing attachments and displaying referenced Eagle assets in notes.",
+ "tags": [
+  "onedrive",
+  "webdav",
+  "thumbnails",
+  "gallery"
+ ],
+ "textHash": "0339944c063aab621df247c2db1c504dc69a60d7"
+}

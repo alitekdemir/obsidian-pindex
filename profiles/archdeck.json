@@ -1,0 +1,69 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Draw architecture diagrams and ERDs from a text grammar",
+  "Render .dg files and dg code blocks as pictures",
+  "Export to SVG, PNG, PDF, draw.io, Excalidraw, Mermaid, D2 and PlantUML",
+  "Import from SQL, Mermaid and draw.io",
+  "Open another figure from a box with view="
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a slide-deck or presentation tool; it draws architecture diagrams and ERDs from a small text grammar.",
+ "extras": "README covers the whole monorepo (CLI, VS Code, Obsidian); PNG and PDF export need an installed Chrome, Edge or Chromium; includes an MCP server and Claude Code hook for AI tools.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "drawing",
+ "problem": "Architecture diagrams and ERDs normally need manual placement and line routing, which is slow to edit and keep in sync with notes.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "d876f7d76b53bd5e8d644e294bbfa192a164321d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "In: SQL (CREATE TABLE), Mermaid (flowchart, erDiagram), draw.io",
+   "plugin": "Mermaid",
+   "type": "integrates"
+  },
+  {
+   "evidence": "In: SQL (CREATE TABLE), Mermaid (flowchart, erDiagram), draw.io",
+   "plugin": "draw.io",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude Code hook: checks the .dg file or ```dg block just edited",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Text-grammar diagram tool that draws architecture diagrams and ERDs from .dg files and dg code blocks in notes.",
+ "tags": [
+  "diagrams",
+  "mermaid",
+  "drawio",
+  "excalidraw",
+  "plantuml",
+  "code-blocks",
+  "svg"
+ ],
+ "textHash": "aad0c35ae220b39055f1a63d84e7c09f0b30dd94"
+}

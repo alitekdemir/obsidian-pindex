@@ -1,0 +1,73 @@
+{
+ "also": [
+  "git",
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files to a chosen private GitHub repository",
+  "Clone repository notes into a vault on another device",
+  "Resolve same-file conflicts with a side-by-side modal",
+  "Exclude paths with editable glob patterns",
+  "Show sync state in a ribbon icon and status bar"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Free, with no telemetry; the access token is stored only in local plugin data. GitHub repositories have a soft limit of about 1 GB, one repository maps to one vault, and running it alongside Obsidian Sync is not recommended.",
+ "intent": "alternative",
+ "intentEvidence": "It is an alternative, not a companion.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Keeping one vault in step across several devices normally needs a paid sync service or a server that holds your notes.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "79f57852f9df71478e9d94c6734e8c4a9f5ec135",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Does this replace Obsidian Sync? It is an alternative, not a companion.",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Install the BRAT plugin from Community plugins.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "GitHub account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "GitHub personal access token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Syncs a vault to a private GitHub repository you choose, keeping desktop and mobile devices in step without a middleman server.",
+ "tags": [
+  "github",
+  "two-way-sync",
+  "conflict-resolution",
+  "android",
+  "ios",
+  "privacy"
+ ],
+ "textHash": "b1bb5818dad1e3e9d8eaea3de8b17023a1f2c978"
+}

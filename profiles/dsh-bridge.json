@@ -1,0 +1,58 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with a local DSH agent in a sidebar with streamed replies and tool cards",
+  "Edit selected note text inline with a word-level diff preview",
+  "Attach vault images and @mention vault files and folders",
+  "Surface DSH approvals, questions, todos, and goals inside the panel",
+  "Auto-discover DSH's port and reconnect after restarts"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop-only (isDesktopOnly); reads the local DSH signing secret from ~/.dsh/.credentials.yaml read-only to authenticate; remote or non-loopback DSH hosts need a manual DSH URL in Settings; dsh web launch mode is not separately end-to-end tested.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Most Obsidian ↔ agent bridges wrap a web UI or shell out to a CLI, so the author built a native client that speaks DSH's own RPC and event stream and renders everything with Obsidian's own UI.",
+ "primary": "integrations",
+ "problem": "Obsidian–agent bridges usually wrap a web UI or shell out to a CLI, so chat, approvals, and edits feel foreign and force window switching.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "cd55816e0583611d5b8994e7c4258df3f3a5dfcb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin is a client, not a runtime: it needs a local DSH to talk to",
+   "plugin": "DeepSeek Harness (DSH)",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "DeepSeek Harness (DSH)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Native client that embeds a local DeepSeek Harness (DSH) agent in Obsidian to chat, edit notes with diffs, and manage the vault.",
+ "tags": [
+  "deepseek",
+  "llm",
+  "ai-agents",
+  "local-llm"
+ ],
+ "textHash": "f64bc10822a40016eb207410b4c6287f0d35b826"
+}

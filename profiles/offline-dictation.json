@@ -1,0 +1,60 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Dictate text into the current note",
+  "Add punctuation and drop filler words",
+  "Detect the spoken language among 14 languages",
+  "Download and run local speech models",
+  "Start and stop dictation by swipe or hotkey"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Models are downloaded from Hugging Face (256 MB Nano, 1.5 GB Full) and stay on disk after uninstall; on phones the plugin takes over swipe-down; with Obsidian Sync the plugin may need installing on each device.",
+ "intent": "alternative",
+ "intentEvidence": "Nano gets about 30% fewer English words wrong than OpenAI's largest Whisper",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Typing on a phone is slow, and cloud dictation sends your voice to servers and needs accounts or API keys.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "e74ff720f8bdf246d4fdb01ba3942c49e9e3d606",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Nano gets about 30% fewer English words wrong than OpenAI's largest Whisper",
+   "plugin": "Whisper",
+   "type": "alternative"
+  },
+  {
+   "evidence": "It goes online only to download the model you pick from Hugging Face",
+   "plugin": "Hugging Face",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Local speech-to-text plugin that dictates into notes with punctuation, running compressed Cohere Transcribe models on desktop and mobile.",
+ "tags": [
+  "speech-to-text",
+  "transcription",
+  "offline",
+  "whisper",
+  "multilingual",
+  "local-first",
+  "hugging-face"
+ ],
+ "textHash": "502f93c548e2026137686a9d82a3b35a57d94fbc"
+}

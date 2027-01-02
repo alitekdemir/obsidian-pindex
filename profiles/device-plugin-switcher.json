@@ -1,0 +1,50 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Assign each plugin a mode: both, desktop only, mobile only, or disabled",
+  "Apply device rules automatically after Obsidian startup",
+  "Override rules per phone, tablet, or named device",
+  "Search and filter the plugin table by mode or current state",
+  "Set startup delays for plugins the switcher enables"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a settings sync or profile switcher; it only toggles which installed community plugins are active on each device.",
+ "extras": "Relies on Obsidian's internal plugin manager rather than a public API, so future Obsidian updates may require adjustments; it does not sync settings itself and needs an existing synced .obsidian folder. No telemetry or network requests.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted one shared .obsidian folder while still keeping heavy desktop plugins off mobile and mobile-only plugins off desktop.",
+ "primary": "utilities",
+ "problem": "Using separate configuration folders for desktop and mobile means shared plugins must be installed, updated, and configured twice.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "2e80895c0de9c5dbaeb12f7a90a29a65545c464b",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "Obsidian Sync",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Settings table that sets each community plugin to both, desktop only, mobile only, or disabled per device, keeping one shared .obsidian folder.",
+ "tags": [
+  "plugin-management",
+  "obsidian-sync"
+ ],
+ "textHash": "6bce9fd8ee522600a3f19cda1636ff372bc09d7e"
+}

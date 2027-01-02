@@ -1,0 +1,54 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render notes as a top-down tree anchored on the active note",
+  "Configure frontmatter keys for parent, sibling, child, requires and label",
+  "Style nodes by folder path prefix or tag",
+  "Show a hover list of requires notes",
+  "Filter visible nodes by title, path or tag"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a link-graph analysis tool; it draws a tree from frontmatter parent, sibling and child fields.",
+ "extras": "Works best with a vault organized hierarchically; implied reverse relations are derived automatically, and the view can open in the sidebar or a main tab.",
+ "intent": "improve",
+ "intentEvidence": "Unlike plugins that monkey-patch Obsidian's internal PixiJS graph renderer, Structured Graph runs in its own dedicated Obsidian view",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted a graph view that runs in its own dedicated view instead of patching Obsidian's internal PixiJS renderer, so layouts stay predictable and stable across Obsidian updates.",
+ "primary": "graph",
+ "problem": "Obsidian's graph view does not show a predictable hierarchy derived from frontmatter relations between notes.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "4bb213141dead882f0a50c4bf42b71d2317bdcdf",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "similar to the workflow used by the Breadcrumbs plugin",
+   "plugin": "Breadcrumbs",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Standalone graph view that draws notes as a top-down tree from frontmatter parent, sibling and child fields, with a requires hover list.",
+ "tags": [
+  "knowledge-graph",
+  "breadcrumbs",
+  "hover-preview",
+  "yaml"
+ ],
+ "textHash": "a93fcb05f3774b8ca83c83e6ab52935adb3de5d4"
+}

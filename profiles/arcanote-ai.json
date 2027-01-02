@@ -1,0 +1,87 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with selected notes or note selections through an AI assistant",
+  "Turn Markdown pages into editable AI conversations with per-note model, role and instructions",
+  "Preview and apply AI rewrites of selected text with added/removed highlighting",
+  "Connect cloud API models and desktop CLI coding agents as profiles",
+  "Summarize older page text automatically in smart notes"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Free for noncommercial use only; commercial use requires written permission under the Arcanote AI Noncommercial License 1.0, while releases 0.3.2 and 0.3.3 retain MIT terms. Warning: desktop CLI tools may act without requesting approval and stopping does not undo completed actions.",
+ "intent": "alternative",
+ "intentEvidence": "Disable Scroll AI before enabling Arcanote AI.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in AI chat tied to notes, so chatting with selections, previewing rewrites, and per-note AI conversations require external tools.",
+ "profiledAt": "2026-12-31",
+ "provider": "PrimeIntellect",
+ "readmeHash": "3cdcc5f3fc051540499610a353f3b51ae1044269",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "On the same device and vault, the plugin reuses existing profiles, key references, page settings, conversations and language preferences.",
+   "plugin": "Scroll AI",
+   "type": "replaces"
+  },
+  {
+   "evidence": "The editor, page conversation and preview modules adapt code from WebObsidian by xnohat, under the original MIT terms.",
+   "plugin": "WebObsidian",
+   "type": "fork"
+  },
+  {
+   "evidence": "Codex uses app-server.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Native Claude Code checks the version and verifies login on first use.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "cloud provider account",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "desktop CLI agent (Codex, Claude Code, etc.)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "AI assistant that chats with selected notes, previews AI rewrites, and turns Markdown pages into editable conversations with per-note instructions and rolling summaries.",
+ "tags": [
+  "openai",
+  "deepseek",
+  "kimi",
+  "ollama",
+  "llm",
+  "summarization",
+  "codex",
+  "claude-code"
+ ],
+ "textHash": "5b41e6e38a994898860f6ef947cf6b4356ff0a07"
+}

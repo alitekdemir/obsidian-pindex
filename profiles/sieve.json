@@ -1,0 +1,58 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Exclude files and folders from vault indexing",
+  "Apply Syncthing-compatible filter patterns with exceptions",
+  "Share rules across vaults with #include",
+  "Set display names for vaults",
+  "Restore the previous working configuration"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.14.4 or later and reopening the vault after enabling or disabling; untested on macOS, iOS and Android; the recovery copy stores included rule files unencrypted.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Large vaults index generated files and dependency trees, cluttering the file explorer, search and metadata index.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "e8cb33e1503be19d0b04c52395c10ecbe21dbdf8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Use Syncthing-compatible patterns, make exceptions and share rules across vaults",
+   "plugin": "Syncthing",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Rule-based filter that excludes files and folders from Obsidian's index, file explorer and search without moving or deleting them.",
+ "tags": [
+  "syncthing",
+  "glob-patterns",
+  "file-explorer",
+  "multi-vault",
+  "offline"
+ ],
+ "textHash": "5c687d09a8f290be624fc92d57aaa7d76820edf7"
+}

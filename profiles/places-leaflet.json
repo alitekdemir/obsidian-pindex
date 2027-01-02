@@ -1,0 +1,65 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render map surface with Leaflet",
+  "Load raster tiles from built-in styles (OpenStreetMap, OpenTopoMap, CartoDB, Esri)",
+  "Load custom XYZ tile layers",
+  "Display markers, tracks, and overlays"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a stand-alone map plugin; it only provides map rendering for Places and must be installed alongside it.",
+ "extras": "Usage examples, configuration options, and details live in the sandbox linked from the README, not in the README itself.",
+ "intent": "improve",
+ "intentEvidence": "Map provider for Places using Leaflet, with raster maps, custom tile layers, markers, tracks, and overlays.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Places cannot display maps on its own and needs a separate map provider plugin to render raster maps, markers, tracks, and overlays.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "555c3887a7a9882ef7210345cb5079053ee0c80a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is not a stand-alone plugin, to use, install along side Places.",
+   "plugin": "Places",
+   "type": "extends"
+  },
+  {
+   "evidence": "Leaflet | Renders the map surface",
+   "plugin": "Leaflet",
+   "type": "integrates"
+  },
+  {
+   "evidence": "places-shared | Shared map, overlay, routing, and utility code",
+   "plugin": "places-shared",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Places",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Map provider for Places that renders Leaflet raster maps with custom tile layers, markers, tracks, and overlays.",
+ "tags": [
+  "maps"
+ ],
+ "tagsBy": "z-ai/glm-5.3:free",
+ "textHash": "7a3bc32ff9d3a71e8bb7bd6e07112c03a0511782"
+}

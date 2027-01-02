@@ -1,0 +1,77 @@
+{
+ "also": [
+  "review"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Comment on selections or whole notes via command palette, hotkey, right-click, or mobile toolbar",
+  "Suggest edits and accept or decline replacements from the sidebar as one undoable edit",
+  "Manage threads: reply, edit entries, resolve, reopen, and re-anchor orphaned comments",
+  "Copy threads as Markdown or export all threads of a file to a review note",
+  "Export AI skill files for Claude Code and Codex"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Page preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Skill export is desktop-only; the comment format itself works on mobile. Comment bodies rely on Obsidian's Markdown renderer sanitization; the plugin adds no separate sanitizer (smoke-test matrix verified manually on Obsidian 1.12.4).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Inline comment markers break plain-text workflows: they show up in exports, confuse other tools, and make diffs noisy.",
+ "primary": "annotation",
+ "problem": "Obsidian has no review-comment system, and inline markers would pollute exports, confuse other tools, and make diffs noisy.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "fc3126c9194282ec4d8417e642ebf64325369947",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "for example on a Kanban card",
+   "plugin": "Kanban",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Export for Claude Code (writes ~/.claude/skills/obsidian-tandem-comments/)",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Export for Codex (writes ~/.agents/skills/obsidian-tandem-comments/)",
+   "plugin": "Codex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Quote-anchored comments and edit suggestions for Markdown notes, stored in a fenced block at the end of the file and reviewed in a sidebar.",
+ "tags": [
+  "comments",
+  "annotations",
+  "claude",
+  "codex",
+  "agent-skills",
+  "ai-agents"
+ ],
+ "textHash": "fd3ffa690a3eedc38b8ed48dafdc4e314a6536ca"
+}

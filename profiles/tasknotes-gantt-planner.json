@@ -1,0 +1,67 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Draw Gantt charts from TaskNotes tasks in a Bases view, a standalone tab, or a tngantt block inside any note",
+  "Edit tasks and dependencies by dragging bars, resize handles and connector dots, with group moves and undo",
+  "Compute critical path with float and fix dependency conflicts and cycles with one-click fixes",
+  "Level resources against per-resource capacity with a daily load histogram and one-click levelling",
+  "Export charts to SVG, PNG, CSV or Mermaid"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Upgrading from 0.2.0 or earlier: the plugin ID and installation folder changed in 0.3.0 and another project uses the old ID, so follow the one-time migration steps. The headless CLI runs outside Obsidian and edits frontmatter directly, so dateModified is not maintained on that path; try it against a git-initialized copy of your vault first.",
+ "intent": "improve",
+ "intentEvidence": "TaskNotes must be installed and enabled for editing. Without it the chart is read-only.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "TaskNotes tasks already carry real dates and dependencies, but Obsidian offers no Gantt view to plan, edit or level them.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "e2ed36c0d87543af9ca483df36a9bac6dd81ac6f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "TaskNotes must be installed and enabled for editing. Without it the chart is read-only.",
+   "plugin": "TaskNotes",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Gantt chart, critical path and resource planning for TaskNotes projects in Obsidian.",
+ "tags": [
+  "tasknotes",
+  "scheduling",
+  "drag-and-drop",
+  "mcp",
+  "cli",
+  "ai-agents"
+ ],
+ "textHash": "9452e06d57dd0c55b8ccbb58f8b4d112545a5f4c"
+}

@@ -1,0 +1,63 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Expand truncated file and folder names on hover in the File explorer",
+  "Expand truncated names in Folder Git change rows beside the row",
+  "Preserve native clicks, drag, and layout with a read-only overlay that takes no clicks or focus",
+  "Clear the overlay immediately on hover change, controls, scrolling, keyboard, dragging, or focus change",
+  "Disable the File explorer and Folder Git adapters independently in settings"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Settings labels are currently in Chinese; mobile is not supported (desktop only, isDesktopOnly: true). The market repository is a one-way mirror of the obsidian-plugins monorepo.",
+ "intent": "improve",
+ "intentEvidence": "Expand truncated file, folder, and Folder Git names in place on hover in Obsidian desktop.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "sidebar",
+ "problem": "Obsidian truncates long file and folder names in the sidebar, hiding their full text, and expanding them normally breaks layout or steals clicks and drag.",
+ "profiledAt": "2026-12-19",
+ "provider": "PrimeIntellect",
+ "readmeHash": "a1e60c421fc308b61958fb1a948a6cf74099483f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Folder Git change rows show the file name and directory.",
+   "plugin": "Folder Git",
+   "type": "extends"
+  },
+  {
+   "evidence": "Pointing at a Quiet Tree drag handle restores the original row immediately.",
+   "plugin": "Quiet Tree",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Folder Git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Sidebar overlay that expands truncated file, folder, and Folder Git names on hover while preserving native clicks, drag, and layout.",
+ "tags": [
+  "hover-preview",
+  "file-explorer"
+ ],
+ "textHash": "19d56e6126c0ddb7028451f132d0569467e939ec"
+}

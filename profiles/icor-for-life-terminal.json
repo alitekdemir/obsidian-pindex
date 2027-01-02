@@ -1,0 +1,58 @@
+{
+ "also": [],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run login shell in pane",
+  "Launch Claude Code in vault folder",
+  "Open terminal at note folder",
+  "Restore terminal folder after reload"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only on macOS and Linux; runs programs with user permissions and can reach files outside the vault, makes no network connection of its own, and the shell ends when Obsidian reloads or quits. Works best with the free ICOR for Life folder.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "developers",
+ "problem": "Running a command against the vault requires switching to a separate terminal app and navigating to the right folder each time.",
+ "profiledAt": "2026-12-09",
+ "provider": "Google",
+ "readmeHash": "7255c8855e618ec357f82ee489bd42ab12b75da8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "a one-command start for Claude Code already pointed at your vault.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Terminal pane that runs your login shell in a tab or split inside the vault and launches Claude Code in the vault folder.",
+ "tags": [
+  "cli",
+  "claude-code",
+  "claude",
+  "macos",
+  "linux"
+ ],
+ "textHash": "83e403e49f329abf4c841cae3dbcd92f19a9d8c4"
+}

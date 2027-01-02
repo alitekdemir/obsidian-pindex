@@ -1,0 +1,67 @@
+{
+ "also": [
+  "properties"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Infer expected properties, types, and dominant values from .base files without configuration",
+  "Diagnose frontmatter drift across five checks (near-miss, Dataview fields, type, casing, missing properties)",
+  "Rescue near-miss notes excluded by filter mismatches, typos, alias keys, and tag-only metadata",
+  "Migrate legacy Dataview inline fields into clean YAML frontmatter",
+  "Batch-normalize frontmatter with dry-run preview, one-click batch undo, and key reordering"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "100% local with zero network calls, telemetry, or API keys; mobile compatible (isDesktopOnly: false); uninstalling leaves no proprietary syntax behind.",
+ "intent": "improve",
+ "intentEvidence": "batch frontmatter normalization derived directly from your existing Obsidian Bases (.base) files",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Years of notes silently go missing or break Bases views during migration due to frontmatter drift, and hand-writing JSON schemas is painful, so the author treats existing .base files as the single source of truth instead.",
+ "primary": "bases",
+ "problem": "When migrating years of notes to Obsidian's core Bases plugin, notes silently go missing or break table/card views because of frontmatter drift: typos, casing mismatches, type drift, and legacy Dataview inline fields.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "36a1eafb9b2f4dca5b8ea4e9564d79af4eb4d0a5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "When migrating years of notes to Obsidian's core Bases plugin, notes silently go missing or break table/card views because of frontmatter drift",
+   "plugin": "Bases",
+   "type": "extends"
+  },
+  {
+   "evidence": "Detects key:: value, [key:: value], and (key:: value) fields in note bodies and promotes them into clean YAML frontmatter",
+   "plugin": "Dataview",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Bases",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Schema diagnostics for Bases frontmatter drift: rescues near-miss notes, migrates Dataview inline fields, batch-normalizes properties with preview and undo.",
+ "tags": [
+  "dataview",
+  "inline-fields",
+  "yaml",
+  "migration",
+  "vault-health",
+  "undo"
+ ],
+ "textHash": "ed50c00cdfb68c08c7c2e42f9515f6f3513d23b4"
+}

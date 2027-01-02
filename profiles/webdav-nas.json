@@ -1,0 +1,57 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files with a WebDAV server in upload, download or two-way direction",
+  "Preview which files will be uploaded or deleted before syncing",
+  "Auto-sync local changes after about 10 seconds and optionally poll on a timer",
+  "Abort a sync when the share of deletions exceeds a set threshold",
+  "Diagnose the connection and sync decisions with a copyable report"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a file browser for NAS contents; it only syncs the vault with a WebDAV directory.",
+ "extras": "README is in Chinese. Password is stored obfuscated with a key embedded in the plugin source, which the README states is not strong encryption. Optional .obsidian sync uploads this plugin's own config as a backup but never downloads it to other devices.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To sync notes straight to a NAS without a relay server, so data only moves between the user's own devices and storage.",
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to sync a vault directly to a self-hosted WebDAV or NAS location without a relay service.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "073bb8003f5d1edc509204ef87fa35154480e0c7",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "WebDAV server (NAS)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Lightweight WebDAV sync plugin that uploads, downloads or bidirectionally syncs a vault with a NAS, on desktop and mobile.",
+ "tags": [
+  "webdav",
+  "nas",
+  "nextcloud",
+  "self-hosted",
+  "two-way-sync",
+  "one-way-sync",
+  "encryption"
+ ],
+ "textHash": "69ff971d9eca601ab1ee86e62bf106f97346dcb1"
+}

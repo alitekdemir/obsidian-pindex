@@ -1,0 +1,72 @@
+{
+ "also": [
+  "syncing",
+  "collaboration"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes with the Ambi iPhone app",
+  "Merge edits from Obsidian and Ambi",
+  "Share notes for collaborative writing",
+  "Copy synced files to a private GitHub repository"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Beta release; README warns to keep a vault backup, notes are encrypted in transit but not end to end, and the whole vault except plugins syncs.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian notes are not available in the Ambi iPhone app, and notes cannot be edited together with another Ambi user.",
+ "profiledAt": "2026-12-09",
+ "provider": "Meta",
+ "readmeHash": "c9634a0dc873ec03d8cd9aa34404b58b0a3b5358",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "What you write in Obsidian appears in Ambi on your iPhone, and the other way round.",
+   "plugin": "Ambi iPhone app",
+   "type": "integrates"
+  },
+  {
+   "evidence": "copies them to a private GitHub repository: yours if you connected one, otherwise one of ours.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ambi iPhone app",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Ambi account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Sync plugin that syncs Obsidian notes with the Ambi iPhone app as you type and supports shared collaborative editing.",
+ "tags": [
+  "ios",
+  "two-way-sync",
+  "github",
+  "cloudflare",
+  "encryption",
+  "device-pairing"
+ ],
+ "textHash": "bcc7648de660130d11be034b2ffa31febb75569c"
+}

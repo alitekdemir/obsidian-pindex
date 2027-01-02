@@ -1,0 +1,108 @@
+{
+ "also": [
+  "tasks",
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Capture fleeting thoughts in Markdown",
+  "Store entries in journal files",
+  "Review notes with FSRS spaced repetition",
+  "Query memos with code blocks",
+  "Sync with Thino Web and native apps"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Live Preview",
+   "Tags view",
+   "Search",
+   "Hotkeys",
+   "Command palette"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Closed-source since v2.0.0; formerly Obsidian Memos. Core capture is free, Pro features require a paid license from thino.app.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Obsidian lacks a fast, calm capture interface for fleeting thoughts that remain in plain Markdown files with built-in spaced-repetition review.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "469d7509e18176e70575cb47ad2437f1b636c8b7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "now connected with Thino Desktop and Thino Web",
+   "plugin": "Thino Desktop and Thino Web",
+   "type": "integrates"
+  },
+  {
+   "evidence": "local HTTP API with the Thino Capture browser extension",
+   "plugin": "Thino Capture",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The legacy v1 codebase remains open-source under the MIT license at Quorafind/Obsidian-Memos (v1).",
+   "plugin": "Quorafind/Obsidian-Memos",
+   "type": "fork"
+  },
+  {
+   "evidence": "using your own OpenAI-compatible / embedding providers",
+   "plugin": "OpenAI-compatible providers",
+   "type": "integrates"
+  },
+  {
+   "evidence": "multi-source support for single file, multi-file folders, and Canvas organizer.",
+   "plugin": "Canvas",
+   "type": "integrates"
+  },
+  {
+   "evidence": "desktop WeChat integration",
+   "plugin": "WeChat",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Thino Desktop or Thino Web",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Thino Pro",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Thino account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Local-first memo capture plugin that stores fleeting thoughts in Markdown journal files and reviews them with FSRS spaced repetition.",
+ "tags": [
+  "local-first",
+  "journaling",
+  "spaced-repetition",
+  "fsrs",
+  "openai-compatible",
+  "code-blocks"
+ ],
+ "textHash": "e61b94c7c0499a5c82cbbfb9279a19e40f09f644"
+}

@@ -1,0 +1,79 @@
+{
+ "also": [
+  "ai",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Record microphone and optional system audio from the sidebar",
+  "Import audio clips from the vault or disk",
+  "Transcribe audio through an OpenAI-compatible speech endpoint",
+  "Summarize transcripts with a local LLM using optional context notes",
+  "Review and edit summary, transcript, memo, title and tags before saving"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Audio recorder"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a chat or messaging tool; it records, transcribes and summarizes meeting audio into notes.",
+ "extras": "Desktop only; README gives install-from-source steps rather than a community plugin listing. Checks GitHub once a day for new releases, which can be turned off. Unsaved recordings and text stay in Obsidian's local app storage, not the vault, until saved or deleted.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "audio",
+ "problem": "Obsidian has no built-in way to capture a meeting's audio, transcribe it, and turn it into a summarized, tagged note without leaving the vault.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "638e2d0bbc42e55f3d2a5d38fc9567b63fc24c71",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A local-first meeting companion that lives in your Obsidian sidebar, inspired by anarlog.",
+   "plugin": "anarlog",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Whisper/vLLM transcription server",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "LLM/vLLM summarization server",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key for the configured endpoints",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Loopback audio device such as BlackHole (macOS system audio)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sidebar meeting recorder that transcribes audio with a local Whisper/vLLM server, summarizes it with a local LLM, and saves one tagged note.",
+ "tags": [
+  "transcription",
+  "speech-to-text",
+  "whisper",
+  "llm",
+  "local-first",
+  "meeting-notes",
+  "summarization"
+ ],
+ "textHash": "3adfccaab3e1a87867b5fe756675c8a61cb42a5a"
+}

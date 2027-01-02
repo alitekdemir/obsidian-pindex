@@ -1,0 +1,62 @@
+{
+ "also": [
+  "code",
+  "theming"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Highlight code blocks with Tree-sitter grammars for 32 languages",
+  "Apply built-in, Obsidian or imported code themes",
+  "Preview hex, rgb() and hsl() colors on their own color",
+  "Flag security indicators, secrets and hidden characters",
+  "Mark risky text in normal note text as well as code"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview",
+   "Themes and CSS snippets"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a tree or graph visualization tool; it highlights code blocks and flags risky text in notes.",
+ "extras": "Desktop only (macOS, Windows, Linux); phone and tablet support is planned. The plugin file is about 4.6 MB because every grammar is bundled. The code, tests and README were generated with Claude; C# highlighting and the Windows and Linux builds were contributed by NathanRWoodward. No badge does not mean a note is safe to share, and note properties are not checked.",
+ "intent": "improve",
+ "intentEvidence": "Accurate syntax highlighting for code blocks in Obsidian, using Tree-sitter",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syntax",
+ "problem": "Obsidian's built-in code block highlighting is limited and gives no warning when a note contains leaked secrets, hidden characters or other risky text.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "491dae32eec481b2fd59c544270eea303e3c4b64",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Import a Helix theme (.toml)",
+   "plugin": "Helix",
+   "type": "integrates"
+  },
+  {
+   "evidence": "export your Neovim color scheme with tools/export-nvim-theme.lua and load it as a theme file",
+   "plugin": "Neovim",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Tree-sitter-based syntax highlighter for code blocks, with code themes, inline color previews and warnings for secrets and hidden characters.",
+ "tags": [
+  "syntax-highlighting",
+  "code-blocks",
+  "privacy"
+ ],
+ "textHash": "844773219e4efe36d2ee09a5fd6d9feb5e775490"
+}

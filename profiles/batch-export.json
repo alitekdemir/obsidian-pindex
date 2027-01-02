@@ -1,0 +1,64 @@
+{
+ "also": [
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Export all notes in a folder to a single PDF",
+  "Build a PDF outline and contents page with page numbers",
+  "Create clickable cross-references between exported notes",
+  "Unfold callouts and print in the light theme",
+  "Add linked notes outside the folder as an appendix"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only and requires Obsidian 1.13.1 or newer; beta versions install via BRAT.",
+ "intent": "improve",
+ "intentEvidence": "the PDF is produced through the print-to-pdf IPC call, the same one Obsidian's built-in PDF export uses",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "export",
+ "problem": "Obsidian's built-in PDF export prints one note at a time, so exporting a whole folder as a single structured PDF takes manual assembly.",
+ "profiledAt": "2026-12-28",
+ "provider": "PrimeIntellect",
+ "readmeHash": "3301682b54517de96b9bf65688b65bad3cd0e8cc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Optional: the Native TikZ plugin 1.2.0 or newer, so TikZ diagrams print in the light theme",
+   "plugin": "Native TikZ plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Beta versions: install BRAT and add dingzy53/obsidian-batch-export",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Native TikZ",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Exporter that turns all notes in a folder into one PDF with outline, contents page, cross-references and unfolded callouts.",
+ "tags": [
+  "callouts",
+  "cross-references",
+  "table-of-contents",
+  "print",
+  "tikz"
+ ],
+ "textHash": "f26204a6d09472a485796df7a23d5979ff72e53f"
+}

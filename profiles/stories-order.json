@@ -1,0 +1,46 @@
+{
+ "also": [
+  "folders"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sort notes and folders together by name (natural number order), creation time, or modification time in either direction",
+  "Assign each folder its own sort order that subfolders inherit or override",
+  "Filter each folder's direct contents by item type: All items, Notes only, Folders only, or Notes and folders",
+  "Restore Obsidian's native sort for chosen branches while preserving deeper explicit choices"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian Desktop 1.16.2 or later and uses the local file system for folder timestamps. Hooks the internal File Explorer method getSortedFolderItems, so Obsidian updates or other plugins replacing that method can affect compatibility; disabling the plugin restores the normal view. Runs locally with no network requests or analytics.",
+ "intent": "improve",
+ "intentEvidence": "The plugin hooks the internal File Explorer method getSortedFolderItems.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Obsidian's File Explorer applies a single native sort to every folder and cannot control which items appear in a folder.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "356014cc72a023c18ade696bac8345239341380b",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Plugin that sorts notes and folders together in the File Explorer with per-folder sort orders and item filters.",
+ "tags": [
+  "file-explorer",
+  "sorting",
+  "folder-structure"
+ ],
+ "textHash": "837e82c210ef369df1022b51023c1490192804df"
+}

@@ -1,0 +1,68 @@
+{
+ "also": [
+  "ai",
+  "interface"
+ ],
+ "audience": [
+  "obsidian-beginners"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Teaches Obsidian basics in six guided lessons",
+  "Walks through building an LLM Wiki in nine lessons",
+  "Points at folders and buttons and waits for the user",
+  "Runs cook, ask and clean-up actions on the practice wiki",
+  "Quizzes lesson questions on a spaced schedule"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an AI chat or wiki-generation plugin; it is a step-by-step tutorial that never calls an AI itself.",
+ "extras": "No network access; writes only inside a practice folder, previews every write and can undo the last lesson; desktop only; pointing relies on non-public file explorer internals and degrades to a spoken hint if they change.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author built it for people who saw an AI-kept wiki and wanted one but don't know Obsidian and find tutorials assume a terminal.",
+ "primary": "utilities",
+ "problem": "People who want an AI-maintained wiki often don't know Obsidian, and existing tutorials assume a terminal and prior knowledge.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "cff2cbd0f9df5a7f1c120703479076b0df071d6c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The layout matches the Karpathy LLM Wiki community plugin, so when you outgrow the tutor you can point that plugin at the same wiki/ folder",
+   "plugin": "Karpathy LLM Wiki",
+   "type": "extends"
+  },
+  {
+   "evidence": "If the Vault Pet plugin is also enabled, this plugin asks it to hide its cat during a lesson",
+   "plugin": "Vault Pet",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "an AI chat app (Claude desktop app, ChatGPT, etc.)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Pixel-cat tutorial that teaches Obsidian basics and building an LLM Wiki in 15 guided lessons, with a practice wiki and review quiz.",
+ "tags": [
+  "llm",
+  "wiki",
+  "prompts",
+  "clipboard",
+  "spaced-repetition",
+  "multilingual"
+ ],
+ "textHash": "f91420a236fc0845007673e4839bbf0e845cd762"
+}

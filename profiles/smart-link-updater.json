@@ -1,0 +1,55 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Update Wiki and Markdown heading links when headings move",
+  "Migrate block ID links across notes",
+  "Update YAML and Canvas links to moved headings",
+  "Scan vault for broken heading and block links",
+  "Undo link updates in batches"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Outgoing links",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: Wiki-link migration is free; Markdown, YAML, Canvas, fuzzy confirmation, Health Center, and multi-step undo require a paid Pro license. Runs locally; network only for license activation.",
+ "intent": "improve",
+ "intentEvidence": "Native Obsidian automatically updates links when you rename or move a file",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "To fix heading and block links that break when content is cut from one note to another, which Obsidian does not update automatically.",
+ "primary": "links",
+ "problem": "Obsidian updates links when files are renamed or moved, but not links to headings or blocks when content is cut and pasted to another note, leaving them pointing to an empty spot.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "3d68f2211ce77243d27a11c73a20b03fa974082e",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "paidService",
+   "name": "AnchorSync Pro license",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Link updater that rewrites Wiki, Markdown, YAML, and Canvas links to headings and block IDs when they move or are renamed.",
+ "tags": [
+  "wikilinks",
+  "headings",
+  "block-references",
+  "broken-links",
+  "vault-health",
+  "freemium"
+ ],
+ "textHash": "9d03ff45fdf05bf95e6a22466c155b3921857c85"
+}

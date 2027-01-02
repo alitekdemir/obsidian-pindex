@@ -1,0 +1,72 @@
+{
+ "also": [
+  "publishing",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render book notes as a shelf of spines in a Base",
+  "Size spines from book dimensions or spine photos",
+  "Pull a book out to see its cover and sizes",
+  "Publish the shelf to a website with filters and comments",
+  "Provide Web Clipper templates for Yes24 and Kyobo book pages"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a reading tracker or book catalogue; it is a Bases view that draws book notes as physical spines and can publish them.",
+ "extras": "Publishing is optional and off by default; the README lists exactly what data leaves the vault and states there is no telemetry, ads or payment. Requires Obsidian 1.11.4 or newer. Ships Web Clipper templates and a Supabase migration for the companion website.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "bases",
+ "problem": "Book notes in Obsidian stay as plain lists, with no way to see them as physical books at their real dimensions or to share the shelf with other people.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "62a2c038e935e649960128de1b2dd877cc6b2e3e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Obsidian Web Clipper templates that read a Yes24 book page into properties",
+   "plugin": "Obsidian Web Clipper",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The database part is made to share a Supabase project with other services",
+   "plugin": "Supabase",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "CMDS Bookshelf website account (Google sign-in)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Publishing key from the website's My page",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Bases view that draws book notes as a shelf of spines at real millimetre size, plus a command to publish the shelf to a website.",
+ "tags": [
+  "reading",
+  "reading-tracker",
+  "cover-art",
+  "supabase",
+  "web-clipper"
+ ],
+ "textHash": "2329413d6c1ffadacf2fee1062e673e9183f165b"
+}

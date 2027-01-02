@@ -1,0 +1,59 @@
+{
+ "also": [
+  "workspaces"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open configured sites in a workspace tab",
+  "Switch to a note when the cursor leaves the page",
+  "Return to the page by hovering the tab header",
+  "Pause and mute page media while hidden",
+  "Expose a read-only API for external agents"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a focus or distraction-blocking mode; it opens web pages in a tab and switches back to notes when the cursor leaves the page.",
+ "extras": "Desktop only, relies on Electron webview and screen APIs; the scriptable API needs Obsidian 1.12+ with the command line interface enabled; distributed via BRAT or manual install; README documents privacy, data access and all settings.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "Reading a web page next to your notes normally means a separate window or losing your place, because Obsidian tabs only hold notes.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "795d49e9466e9c8db453c850dec69bbd642c0ca1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Install through BRAT",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Obsidian CLI",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Opens configured websites in a workspace tab and switches back to a note when the cursor leaves the page.",
+ "tags": [
+  "webview",
+  "tabs",
+  "cli"
+ ],
+ "textHash": "e2c75366b34230da9d770892731b6ac03affb342"
+}

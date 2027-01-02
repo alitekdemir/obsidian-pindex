@@ -1,0 +1,93 @@
+{
+ "also": [
+  "finance",
+  "ttrpg"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Map learned topics from notes",
+  "Organize equipment inventory",
+  "Build timeline from journal entries",
+  "Track income and expenses"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a role-playing game; it presents personal learning, possessions, milestones, and finances as a character sheet.",
+ "extras": "Free plugin; optional AI providers may charge, API keys are stored in plain text in data.json, Wealth currently supports CNY only, and automatic analysis is off by default.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian notes do not show learned topics, possessions, journal milestones, and finances together as a personal character sheet.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "4d37e6c17d482542e0f8c4c6abc2dc2f118cb2ba",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "With Wealth MCP connected",
+   "plugin": "Wealth MCP",
+   "type": "integrates"
+  },
+  {
+   "evidence": "DeepSeek for text analysis",
+   "plugin": "DeepSeek",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenAI for optional concept matching via embeddings",
+   "plugin": "OpenAI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "DMXAPI for illustrations",
+   "plugin": "DMXAPI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "DeepSeek",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "DMXAPI",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Wealth MCP",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "RPG character sheet panel that maps skills, organizes equipment, builds a journal timeline, and tracks income and expenses.",
+ "tags": [
+  "gamification",
+  "knowledge-graph",
+  "inventory",
+  "timeline",
+  "journaling",
+  "budgeting",
+  "deepseek"
+ ],
+ "textHash": "89b18ce93f5f8497091806d70d1bcb0db0ae5ed2"
+}

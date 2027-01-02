@@ -1,0 +1,80 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with notebook sources with citations and insert answers into notes",
+  "Send notes, selections, files, and folders as sources or notebook notes",
+  "Sync linked notebook notes two-way with conflict review and backups",
+  "Generate Studio items and auto-download them to vault folders",
+  "Export whole notebooks to vault folders with an index note"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Mermaid"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (Obsidian 1.11.4+); the browser extension must be running with MCP enabled. Notebook content passes through ExtendLM's MCP server; ExtendLM is not affiliated with Google or Obsidian.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to use Gemini Notebook (NotebookLM), so sources, cited chats, and Studio outputs stay in the browser and must be moved by hand.",
+ "profiledAt": "2026-12-31",
+ "provider": "PrimeIntellect",
+ "readmeHash": "0d0aedb6151097383555ca392ee08b2afcdaedd7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Requires the ExtendLM browser extension with MCP enabled.",
+   "plugin": "ExtendLM browser extension",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Integrate Gemini Notebook (NotebookLM) into the right sidebar with notebook selection, chat with citations",
+   "plugin": "Gemini Notebook",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "ExtendLM browser extension",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "ExtendLM account",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Sidebar integration with Gemini Notebook (NotebookLM) for chat with citations, sending sources, two-way note sync, and Studio generation with auto-download.",
+ "tags": [
+  "gemini",
+  "mcp",
+  "browser-extension",
+  "citations",
+  "ai-chat",
+  "two-way-sync",
+  "mind-map",
+  "mermaid"
+ ],
+ "textHash": "8e273b6c67c72f1f7cecb0fbe95802e400a7c424"
+}

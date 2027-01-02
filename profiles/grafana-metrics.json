@@ -1,0 +1,76 @@
+{
+ "also": [
+  "data",
+  "bases"
+ ],
+ "audience": [
+  "homelab operators",
+  "devops engineers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Render live Prometheus query results in properties and Bases cells",
+  "Embed metric chips in inline code spans and fenced blocks",
+  "Style chips with icons, colours, and thresholds",
+  "Refresh metrics automatically or on demand",
+  "Install agent skills so AI agents can write metric properties"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Properties view",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a tool for sending vault data to Grafana; it only displays Prometheus query results inside notes.",
+ "extras": "Desktop only; the Grafana URL must use HTTPS except for localhost. The optional agent-skills feature can write the Grafana token in plain text to a file in the vault.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Note properties and tables are static, so there is no way to see current server or infrastructure metrics next to the notes that describe them.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "251de56998ac2ef6b67642362888b127df5c30ed",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect to Grafana with a URL and a token stored in Obsidian's secret storage.",
+   "plugin": "Grafana",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Show live Prometheus results in properties whose value starts with promql:.",
+   "plugin": "Prometheus",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Grafana",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Grafana service account token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Displays live Grafana Prometheus query results as metric chips in note properties, Bases table cells, and inline code spans or blocks.",
+ "tags": [
+  "query-language",
+  "secret-storage",
+  "agent-skills",
+  "ai-agents",
+  "dashboard"
+ ],
+ "textHash": "7e9946ee54e28197c3c409063c7025321f2019f7"
+}

@@ -1,0 +1,54 @@
+{
+ "also": [
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "stub",
+ "capabilities": [
+  "Supply Protomaps vector map tiles and styles",
+  "Load label fonts and icons named by the style",
+  "Provide POI discovery data",
+  "Configure the map provider for Places"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a standalone map plugin; it only supplies Protomaps tiles, styles and POI data to the Places plugin.",
+ "extras": "README points to a sandbox for examples and configuration; the plugin makes network requests for map tiles, styles, glyphs and sprites, and lists its bundled libraries.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "The Places plugin needs a source of map tiles, styles and points of interest to display maps in a vault.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "80110657a2a2aae7f31ff9cad476a9e358af94ed",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is not a stand-alone plugin, to use, install along side Places.",
+   "plugin": "Places",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Places",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 2,
+  "focus": 5
+ },
+ "summary": "Map provider for the Places plugin that supplies Protomaps vector map tiles, styles and POI discovery.",
+ "tags": [
+  "maps"
+ ],
+ "textHash": "7139b8077dfa79136b50e3e2306c95d29ac6c0bb"
+}

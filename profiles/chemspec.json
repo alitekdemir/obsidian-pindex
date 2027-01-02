@@ -1,0 +1,67 @@
+{
+ "also": [
+  "research",
+  "visualization"
+ ],
+ "audience": [
+  "chemists",
+  "analytical chemists"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Open and stack spectra from vendor and open formats",
+  "Process NMR FID with phasing, baseline correction and referencing",
+  "Pick peaks, integrate and analyse multiplets with J values",
+  "Predict 1H and 13C shifts and assign signals to structure atoms",
+  "Export figures, CSV, JCAMP-DX and report lines"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Optional 13C prediction needs a separate chemspec-hose-13c.json.gz data file downloaded from Releases; .mnova files are view-only and the packed trace is not decoded; on desktop it can read (never write) NMR data folders outside the vault; not affiliated with Mestrelab Research; MIT licence with a citation request.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "science",
+ "problem": "Analytical chemistry data sits in vendor formats outside the vault, so spectra cannot be viewed, processed or reported next to lab notes in Obsidian.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "ee00cf791a6285d0bc2703a87bb9133a5e57391a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Built to be used alongside ChemEdit.",
+   "plugin": "ChemEdit",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ChemSpec never edits or writes .mnova.",
+   "plugin": "MestReNova",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "ChemEdit",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Offline spectroscopy workspace that opens, processes, analyses and reports NMR, IR, Raman, UV-Vis, MS, XRD and CV data inside Obsidian.",
+ "tags": [
+  "chemistry",
+  "offline",
+  "local-first",
+  "batch-processing"
+ ],
+ "textHash": "91c709f15bd527c7173ab5f8df46b78054e7cac8"
+}

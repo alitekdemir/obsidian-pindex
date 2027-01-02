@@ -1,0 +1,87 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Scan vault, note, folder or changed notes",
+  "Report broken links and duplicate references",
+  "Detect block ID issues and dangling stubs",
+  "Apply selectable repairs with recovery records",
+  "Compare scans and run optional AI review tools"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Outgoing links"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a code linter; it checks vault links, references and stubs.",
+ "extras": "Freemium: free allowance and purchased credits via Paddle; optional AI review tools send excerpts to OpenRouter; error reports go to Datadog. Requires Obsidian 1.5.0 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Vaults accumulate broken links, duplicate references and dangling stubs that are hard to find and repair consistently.",
+ "profiledAt": "2026-12-05",
+ "provider": "Particle AI",
+ "readmeHash": "af78fe93840751e33142a57e703605f25f97cf36",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Connect your Constance account in plugin settings.",
+   "plugin": "Constance",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Seven optional AI review tools send relevant paths, short excerpts or report details to OpenRouter only when requested",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  },
+  {
+   "evidence": "New purchases use Paddle and USD.",
+   "plugin": "Paddle",
+   "type": "integrates"
+  },
+  {
+   "evidence": "plugin error reports sent to Datadog",
+   "plugin": "Datadog",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Constance",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenRouter",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Constance credits",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Vault health scanner that reports broken links, duplicate references, block IDs and dangling stubs, with selectable repairs and recovery records.",
+ "tags": [
+  "broken-links",
+  "duplicate-detection",
+  "vault-health",
+  "block-references",
+  "local-first",
+  "openrouter"
+ ],
+ "textHash": "c1b57f2ae355fa1ef19e31ee81fc27581efef234"
+}

@@ -1,0 +1,90 @@
+{
+ "also": [
+  "links"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Rename notes preserving old link text",
+  "Add old title as alias",
+  "Rename link target from cursor",
+  "Update title property and first heading"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation is an interactive demo vault available online, by desktop command, and as a downloadable zip from Releases; beta versions are offered via BRAT.",
+ "intent": "improve",
+ "intentEvidence": "Obsidian's own renames ask whether to update the note's title and first heading too.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Renaming a note in Obsidian rewrites its links, changing the wording readers see in sentences that link to it.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "adb0eed71611bb4eb90951cb95c8f0b1e3e1742e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Different trigger: note rename rather than alias rename",
+   "plugin": "Alias Picker",
+   "type": "alternative"
+  },
+  {
+   "evidence": "also renames a link's target from the cursor; adds: old title kept in backlinks and as an alias",
+   "plugin": "F2 Quick Rename",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different trigger: a rename rather than a sync command; adds: old title kept in backlinks",
+   "plugin": "File Title Updater",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Covers part of it: first header update on rename; adds: backlinks, alias and title key",
+   "plugin": "Filename Heading Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different trigger: note rename; rewrites existing backlinks",
+   "plugin": "Link with alias",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Opposite goal: links keep the old display text instead of following the new title",
+   "plugin": "Title As Link Text",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Covers part of it: first header update; adds: backlinks, alias and title key",
+   "plugin": "Title renamer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Broader rename handling: backlinks, aliases and headers",
+   "plugin": "Update Title on Rename",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Rename tool that updates links to a new title while keeping the old title as display text and as an alias.",
+ "tags": [
+  "rename",
+  "backlinks",
+  "aliases",
+  "wikilinks",
+  "filenames"
+ ],
+ "textHash": "64c5dd9187954253101cb601911ffbdf10d77c08"
+}

@@ -1,0 +1,56 @@
+{
+ "also": [
+  "syncing",
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Records path, size, SHA-256 and modification time of every vault file",
+  "Keeps local copies of notes and attachments within size limits",
+  "Alerts once per incident for removed, emptied or rolled-back files",
+  "Restores one file or a whole incident byte for byte",
+  "Logs incidents and quiet changes behind a ribbon icon"
+ ],
+ "coreOverlap": {
+  "features": [
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a sync tool; it watches for changes made by other sync tools and restores files they removed or rolled back.",
+ "extras": "Desktop only and tested on Linux; copies are stored in IndexedDB outside the vault, so uninstalling leaves them unless cleared in settings; the author calls it a safety net, not a backup.",
+ "intent": "improve",
+ "intentEvidence": "Obsidian's built-in File Recovery keeps periodic snapshots of notes you have changed. It gives no alert",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "backup",
+ "problem": "Sync tools can silently delete notes, drop attachments or roll notes back to older versions, and users often do not notice for days.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "62f9de2e3d65bee3ed66d96564a0ca7992d55975",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Obsidian's built-in File Recovery keeps periodic snapshots of notes you have changed. It gives no alert",
+   "plugin": "File Recovery",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Watches vault files for silent removals, emptying or rollbacks by sync tools, alerts once per incident, and restores the exact bytes.",
+ "tags": [
+  "version-history",
+  "conflict-resolution",
+  "obsidian-sync",
+  "local-first",
+  "privacy"
+ ],
+ "textHash": "088f241cd1de723b62baf2efaeded2c7920508a7"
+}

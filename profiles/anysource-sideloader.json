@@ -1,0 +1,63 @@
+{
+ "also": [
+  "integrations",
+  "files"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Install plugins from a repository URL",
+  "Subscribe to JSON plugin catalogs",
+  "Check for and apply updates with release notes",
+  "Adopt already-installed plugins for tracking",
+  "Verify downloaded assets against checksums.sha256"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.16.2 or newer; one catalog on git.jkaindl.de is subscribed by default; private GitHub sources are described as experimental; full documentation, security model and limitations are hosted outside the README; a German README is available.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted to install and update plugins that are not in the Community Store — own plugins, an organisation's internal plugins, and plugins on self-hosted forges — and to remove the single point of failure of a store that depends on GitHub.",
+ "primary": "utilities",
+ "problem": "Plugins kept in private repositories or on self-hosted forges cannot be installed or updated from inside Obsidian, and the Community Store depends on a single host.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "c3e1430289497a2b5ce7b30b1ef2a3e09e0508c1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It is a complement to the Store, not a replacement",
+   "plugin": "Community Store",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Per-host forge access token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Installs and updates Obsidian plugins from GitHub, GitLab, Forgejo, Gitea or raw URLs, with subscribable catalogs and checksum checks.",
+ "tags": [
+  "github",
+  "gitlab",
+  "gitea",
+  "plugin-management",
+  "self-hosted",
+  "cli"
+ ],
+ "textHash": "716a2a1b070ecda87da78d3ee0bfbee8cfc4e854"
+}

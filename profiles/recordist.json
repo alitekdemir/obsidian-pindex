@@ -1,0 +1,62 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "List and search recent Recordist meetings",
+  "Import a meeting as a Markdown note",
+  "Include transcript, notes and action items",
+  "Reopen meetings already in the vault without changing them",
+  "Escape unsafe content in meeting text"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an audio recorder; it imports meetings recorded in the separate Recordist desktop app.",
+ "extras": "Requires the closed-source Recordist desktop app on the same device; the plugin is MIT-licensed. The app is free but limits monthly meeting notes without paid Pro. The plugin reads Recordist's local api_token file outside the vault, and an optional custom token is stored in Obsidian's secret storage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Meetings recorded in the Recordist desktop app live outside the vault, so their notes, action items and transcripts have to be exported by hand.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "dcf6cc4a34c9e3d89eb908f5c03d6bd7de9961b9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin talks to the Recordist app on the same device",
+   "plugin": "Recordist",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Recordist desktop app",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Recordist Pro",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Command that imports a chosen Recordist meeting into the vault as a Markdown note with its notes, action items and transcript.",
+ "tags": [
+  "meeting-notes",
+  "transcription",
+  "local-first"
+ ],
+ "textHash": "c70a2d8f8229ee95d9cca05c078204ff407e18f0"
+}

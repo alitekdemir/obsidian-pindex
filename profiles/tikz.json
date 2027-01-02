@@ -1,0 +1,60 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Compile tikz code blocks with a local TeX engine",
+  "Show compiler logs and fix hints on failure",
+  "Open diagrams in a zoomable, pannable viewer",
+  "Cache rendered SVGs inside the plugin folder",
+  "Share rendered diagrams to mobile through a vault folder"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a built-in Obsidian renderer; it needs a locally installed TeX distribution to compile diagrams.",
+ "extras": "Compiling requires desktop Obsidian; phones and tablets only display diagrams a desktop shared. Shell escape is off by default, but TeX runs are not sandboxed and can read any file the user account can access. Beta builds are installed through BRAT.",
+ "intent": "alternative",
+ "intentEvidence": "A rewrite of artisticat1/obsidian-tikzjax, see License.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "latex",
+ "problem": "TikZ diagrams in Obsidian normally depend on a browser WASM engine, which limits available packages and hides the real compiler errors when a drawing fails.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "fd6a07a6f6fa088990828671618d84ba6c180c8a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A rewrite of artisticat1/obsidian-tikzjax, see License.",
+   "plugin": "artisticat1/obsidian-tikzjax",
+   "type": "fork"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "TeX distribution with dvisvgm (TeX Live, MacTeX or MiKTeX)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Renders ```tikz code blocks into SVG diagrams using a locally installed TeX distribution, with caching, real compiler logs and a zoom viewer.",
+ "tags": [
+  "tikz",
+  "diagrams",
+  "svg",
+  "obsidian-sync"
+ ],
+ "textHash": "f931f7cd9274ef08bc9ef7e9552e9d08734eb1f8"
+}

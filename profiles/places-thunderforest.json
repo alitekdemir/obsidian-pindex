@@ -1,0 +1,69 @@
+{
+ "also": [
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Provide Thunderforest as a map provider for Places",
+  "Render raster and vector maps",
+  "Offer outdoor, cycling, transport, and atlas styles",
+  "Load map styles, glyphs, sprites, and tiles"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Not stand-alone; interactive examples, configuration options, and usage details live in the Places sandbox.",
+ "intent": "improve",
+ "intentEvidence": "Map provider for Places using Thunderforest, with raster and vector maps, and outdoor, cycling, transport, and atlas styles.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Places cannot show Thunderforest's raster and vector maps with outdoor, cycling, transport, and atlas styles on its own.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "fc9f9d941ba86b573931e01fd438e33b17b58f38",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is not a stand-alone plugin, to use, install along side Places.",
+   "plugin": "Places",
+   "type": "extends"
+  },
+  {
+   "evidence": "Map provider for Places using Thunderforest",
+   "plugin": "Thunderforest",
+   "type": "integrates"
+  },
+  {
+   "evidence": "maplibre-gl | GL map engine",
+   "plugin": "maplibre-gl",
+   "type": "integrates"
+  },
+  {
+   "evidence": "places-shared | Shared map, overlay, routing, and utility code",
+   "plugin": "places-shared",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Places",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 2,
+  "focus": 5
+ },
+ "summary": "Thunderforest map provider for Places offering raster and vector maps in outdoor, cycling, transport, and atlas styles.",
+ "tags": [
+  "maps"
+ ],
+ "textHash": "9e641fe5a4835d1075b778b1244b8694fbae4828"
+}

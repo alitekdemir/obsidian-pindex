@@ -1,0 +1,84 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes, images, and attachments bidirectionally or one-way",
+  "Connect to WebDAV, GitHub, Google Drive, OneDrive, and iCloud Drive",
+  "Encrypt file contents with AES-256-GCM",
+  "Preview changes and filter files for selective sync",
+  "Back up, compare, merge, and restore conflict copies"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "2.0.0 does not migrate 1.x credentials, sync records, or encrypted files; filenames and paths are not encrypted; auto-sync and delete propagation are off by default; test connection only verifies read access.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Users who want to keep notes in their own cloud storage lack a built-in way to sync vault files across providers with encryption and conflict handling.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "49f4035cd07f9c360d9c5139354b3d46f9027fb0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "WebDAV | 服务器地址、用户名、密码（支持坚果云、Nextcloud）",
+   "plugin": "WebDAV",
+   "type": "integrates"
+  },
+  {
+   "evidence": "GitHub | 仓库、Token、分支",
+   "plugin": "GitHub",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Google Drive | 自建 OAuth 客户端或手动令牌（移动端使用手动凭据）",
+   "plugin": "Google Drive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OneDrive | 自建 OAuth 客户端或手动令牌（移动端支持设备码）",
+   "plugin": "OneDrive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "iCloud Drive | 系统已同步且下载到本地的目录，仅桌面端",
+   "plugin": "iCloud Drive",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "cloud storage service account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Cloud storage sync plugin that syncs notes, images, and attachments to WebDAV, GitHub, Google Drive, OneDrive, or iCloud Drive, with optional AES-256-GCM encryption and conflict recovery.",
+ "tags": [
+  "webdav",
+  "github",
+  "google-drive",
+  "onedrive",
+  "icloud",
+  "encryption",
+  "end-to-end-encryption",
+  "conflict-resolution"
+ ],
+ "textHash": "fa7b92e19a466b7dacf6130439011ea2c28437e2"
+}

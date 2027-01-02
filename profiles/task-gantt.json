@@ -1,0 +1,90 @@
+{
+ "also": [
+  "tasks",
+  "visualization"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render a folder of Markdown notes as an interactive Gantt with table and timeline",
+  "Drag bars to reschedule tasks and write dates back to frontmatter",
+  "Create task dependencies (FS/SS/FF) with automatic rescheduling of successors",
+  "Show tasks as a Kanban board with status columns, swimlanes and subtasks",
+  "Save multiple views per board (Gantt, Table, Kanban) with filters, grouping and PNG/PDF/CSV export"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a checkbox task-list board: each task is its own Markdown file scheduled through frontmatter dates and status.",
+ "extras": "Requires Obsidian 1.11.4 or later. MIT licensed; design rationale in docs/adr/ and CONTEXT.md; sample project in examples/. Google Calendar sync is desktop-only; OAuth secret and refresh token are stored in the OS keychain, not data.json.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "project-management",
+ "problem": "Obsidian has no project-management view: tasks kept as Markdown notes cannot be scheduled on a timeline, linked by dependencies, or dragged across status columns.",
+ "profiledAt": "2026-12-23",
+ "provider": "PrimeIntellect",
+ "readmeHash": "855133d89b20bfa5833e0a90b467f2a148244bc7",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "shown as tabs above the toolbar, like Wrike's views",
+   "plugin": "Wrike",
+   "type": "inspired"
+  },
+  {
+   "evidence": "over the days, like ClickUp",
+   "plugin": "ClickUp",
+   "type": "inspired"
+  },
+  {
+   "evidence": null,
+   "plugin": "Discord, Slack and/or Microsoft Teams",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Power Automate",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Google Cloud OAuth client ID and secret",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Discord, Slack or Microsoft Teams webhook",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Interactive Gantt and Kanban project-management board for Obsidian: one Markdown file = one task, drag bars to reschedule, saved views per board.",
+ "tags": [
+  "gantt",
+  "kanban",
+  "milestones",
+  "subtasks",
+  "due-dates"
+ ],
+ "textHash": "2bc1261561a9d347cd994c5979e9f15b06ed69cc"
+}

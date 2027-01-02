@@ -1,0 +1,73 @@
+{
+ "also": [
+  "drawing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Write handwritten notes with Apple Pencil using five pen tools, eraser, and lasso",
+  "Embed .handwrite notes inline in Markdown and edit them in place",
+  "Erase whole strokes; lasso strokes to move, recolour, or duplicate",
+  "Export handwritten notes to cropped PNGs alongside a Markdown file",
+  "Pick paper styles, page or infinite canvas, and pinch zoom"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Handwriting is never converted to text; Apple Pencil Pro squeeze needs a manual Apple Shortcut workaround because Obsidian does not expose Pencil squeeze to plugins.",
+ "intent": "improve",
+ "intentEvidence": "embed them in Markdown with ![[Lecture.handwrite]] and sketch right inside the page",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Obsidian on iPad offers no way to take handwritten notes with Apple Pencil.",
+ "profiledAt": "2026-12-21",
+ "provider": "PrimeIntellect",
+ "readmeHash": "a1657d41391584587db54bc811ecae955de3276c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Run BRAT: Add a beta plugin and enter nour-am/obsidian-handwrite.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "create an Apple Shortcut with Open URLs set to obsidian://handwrite-previous-tool",
+   "plugin": "Apple Shortcut",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Apple Shortcut",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Apple Pencil handwriting for Obsidian on iPad that writes ink into .handwrite files embeddable inline in Markdown.",
+ "tags": [
+  "handwriting",
+  "ios",
+  "touch",
+  "embeds",
+  "split-view",
+  "apple-shortcuts",
+  "png"
+ ],
+ "textHash": "5b9bf2ba921663d3e2885b5d99264c4a64dd85fd"
+}

@@ -1,0 +1,80 @@
+{
+ "also": [
+  "ai",
+  "backup"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Serve vault folders as OKF bundles over a local MCP server",
+  "Expose browse, search, read, graph, history and lint tools to agents",
+  "Queue agent writes as drafts for approve or reject review",
+  "Record provenance, trust state and staleness in log.md and an audit log",
+  "Revert agent writes from snapshots with per-token rate limits"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a wiki site generator or publishing tool; it serves selected vault folders to AI agents over a local MCP server.",
+ "extras": "Desktop only, Obsidian 1.13.1 or later, no mobile. Local server binds 127.0.0.1:27150 and starts only after a token is created; tokens are stored as SHA-256 hashes and shown once. Optional Windows background server and agent install write files outside the vault (with .bak copies) and run Node.js; no telemetry or remote service. Full usage guide is hosted outside the README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": "Agents that remember things in your notes should say where each fact came from, and you should decide which knowledge counts as reviewed, not the agent.",
+ "primary": "integrations",
+ "problem": "Agents that read and write vault notes leave no record of where a fact came from, who reviewed it, or when it goes stale.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "1875452275c842f0e66b488cd22770489e961e35",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "obsidian-local-rest-api for the design of a local server inside Obsidian",
+   "plugin": "obsidian-local-rest-api",
+   "type": "inspired"
+  },
+  {
+   "evidence": "An MCP client that speaks streamable HTTP, such as Claude Code",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "you can let the plugin do it for Claude Code or Codex",
+   "plugin": "Codex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "MCP client speaking streamable HTTP (e.g. Claude Code)",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Local MCP server plugin that serves vault folders to AI agents as Open Knowledge Format bundles, with draft review, provenance and trust tracking.",
+ "tags": [
+  "mcp",
+  "ai-agents",
+  "provenance",
+  "local-server",
+  "yaml",
+  "claude-code",
+  "codex",
+  "cli"
+ ],
+ "textHash": "b87f09dc374f1029a5e5a72201b2e3b272c872ec"
+}

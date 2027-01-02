@@ -1,0 +1,57 @@
+{
+ "also": [
+  "collaboration"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Send ntfy alerts when local Markdown edits are made",
+  "Generate a personal ntfy topic and subscribe to it on a phone",
+  "Keep a shared member list in a Vault Chime.md file",
+  "Open the edited note in Obsidian from the alert",
+  "Restrict alerts to selected folders"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Relies on the user's existing folder sync to move notes; alerts go through ntfy's public service, and the README warns that anyone with a public topic can read or send messages. By default only note title, vault and path are sent, never the note body.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "People who share a vault through folder sync have no way to learn that someone else changed a note without checking the files themselves.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "fd75307cb02082b417463be828d16b3d3f3fa911",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Subscribe only to your own topic in ntfy on your phone.",
+   "plugin": "ntfy",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "ntfy",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Sends ntfy phone alerts when a collaborator edits Markdown in shared folders, with a tap that opens the note in Obsidian.",
+ "tags": [
+  "notifications",
+  "obsidian-uri",
+  "privacy"
+ ],
+ "textHash": "30dd15ed57bfc47e0f5f30500c67df8727250b81"
+}

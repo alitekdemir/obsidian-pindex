@@ -1,0 +1,64 @@
+{
+ "also": [
+  "utilities"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Check web links across notes",
+  "List dead links with note usage",
+  "Replace dead links with archived copies",
+  "Skip domains, folders, and ignored links",
+  "Remember working links for repeat checks"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Checks send requests to linked sites; archived-copy lookup sends the URL to archive.org; no telemetry; notes change only when using a copy.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Web links in notes can rot without notice, leaving saved references broken when needed.",
+ "profiledAt": "2026-12-01",
+ "provider": "Baidu",
+ "readmeHash": "a725a10702ff967a6d0bef28d40ba6cfcab134ef",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It pairs with Broken Heading Links",
+   "plugin": "Broken Heading Links",
+   "type": "integrates"
+  },
+  {
+   "evidence": "ask the Wayback Machine for its closest copy",
+   "plugin": "Wayback Machine",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Internet Archive",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Link Rot Checker checks web links in notes, reports dead ones, and replaces them with Wayback Machine copies.",
+ "tags": [
+  "broken-links",
+  "external-links",
+  "archiving"
+ ],
+ "textHash": "75c6bdeed85da674652b4a06078d148039ce6358"
+}

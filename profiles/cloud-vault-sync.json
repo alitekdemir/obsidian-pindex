@@ -1,0 +1,76 @@
+{
+ "also": [
+  "integrations",
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault bidirectionally with Google Drive or Baidu Netdisk",
+  "Merge concurrent edits with 3-way merge and .conflict copies",
+  "Encrypt files locally with AES-256-GCM before upload",
+  "Filter synced folders, patterns, sizes, and attachment types",
+  "Restore overwritten or deleted files from cloud history"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires the user to create and configure their own Google Cloud OAuth client or Baidu Netdisk app; README notes the plugin is pending Community Plugins approval and includes manual install steps, a bilingual Chinese section, and an FAQ. Baidu Netdisk developer registration is required.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian's own sync is a paid service and other cloud storage does not give encrypted, conflict-safe bidirectional vault sync across desktop and mobile, especially in regions where Google Drive is hard to reach.",
+ "profiledAt": "2026-12-03",
+ "provider": "Baidu",
+ "readmeHash": "54b186b50b9fab9ac47eadaf123192f82457a61e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google Cloud project with OAuth Client ID and Secret",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Baidu Netdisk Open Platform app with AppKey and SecretKey",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google Drive or Baidu Netdisk",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Cloud sync plugin that syncs an Obsidian vault across desktop and mobile through Google Drive or Baidu Netdisk APIs, with optional end-to-end encryption, 3-way merge, selective sync, and version history.",
+ "tags": [
+  "google-drive",
+  "encryption",
+  "end-to-end-encryption",
+  "conflict-resolution",
+  "version-history",
+  "mobile",
+  "ios",
+  "android"
+ ],
+ "textHash": "a41aac4113a5c3992429662a8ce8d6721e5bdfb1"
+}

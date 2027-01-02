@@ -1,0 +1,92 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "supplement clipped notes with source metadata",
+  "extract webpage text and images locally",
+  "download audio, video, subtitles and comments",
+  "transcribe media with local Whisper",
+  "import selected Bilibili, Xiaohongshu and Douyin favorites"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Freemium cloud quotas apply; market version requires manually installed FFmpeg, yt-dlp and whisper-cli, while website build prepares tools automatically. Credentials are stored in Obsidian SecretStorage and original media/cookies are not uploaded.",
+ "intent": "improve",
+ "intentEvidence": "requires the main plugin, and supplements notes with source text, metadata, media, subtitles, images and comments.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Cloud-generated clipped notes can lack locally extracted source text, images, media, subtitles and comments from the original sites.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "0123e7a34f87662342e6b69199bfb820b3243e6c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "requires the main plugin, and supplements notes with source text, metadata, media, subtitles, images and comments.",
+   "plugin": "Clip2MD main plugin",
+   "type": "extends"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Clip2MD main plugin",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Clip2MD account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Clip2MD API Key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "FFmpeg",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "yt-dlp",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "whisper-cli",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Clip2MD Plus/Pro membership or permanent credits",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Desktop companion to Clip2MD that supplements clipped notes with source text, metadata, images, media, subtitles and comments saved in the vault.",
+ "tags": [
+  "web-clipper",
+  "bilibili",
+  "xiaohongshu",
+  "whisper",
+  "yt-dlp",
+  "ffmpeg",
+  "subtitles",
+  "transcription"
+ ],
+ "textHash": "3d863fdce19476926b9a83e9fa2c234a5eb11eb2"
+}

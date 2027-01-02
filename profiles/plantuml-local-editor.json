@@ -1,0 +1,69 @@
+{
+ "also": [
+  "code"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Render PlantUML diagrams offline with local jar",
+  "Show floating live preview while editing",
+  "Highlight and complete PlantUML syntax",
+  "Open full-screen diagram viewer",
+  "Copy diagrams as PNG or SVG"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; user must supply plantuml.jar and Java, neither is bundled or downloaded, and the plugin makes no network requests.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": "To let users pin an exact PlantUML jar version, upgrade on their own schedule, and keep rendering local without bundling or downloading the jar.",
+ "primary": "visualization",
+ "problem": "In Live Preview, a code block shows editable source while the cursor is inside it, so Obsidian does not render the inline image.",
+ "profiledAt": "2026-12-14",
+ "provider": "Meta",
+ "readmeHash": "605b4f87f46b8542dd4fcff40acb022002db921c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "let the plugin render it with the plantuml.jar on your machine",
+   "plugin": "PlantUML",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Java",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "plantuml.jar",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "PlantUML editor that renders diagrams offline with a user-supplied jar, with floating preview, highlighting, completion, viewer and PNG/SVG copy.",
+ "tags": [
+  "plantuml",
+  "diagrams",
+  "offline",
+  "syntax-highlighting",
+  "code-blocks",
+  "clipboard",
+  "png",
+  "svg"
+ ],
+ "textHash": "b08315d6ff10b42577be10c4276f5933241a5a1a"
+}

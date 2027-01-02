@@ -1,0 +1,72 @@
+{
+ "also": [
+  "ai",
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create flashcards from selected note text",
+  "Review cards with FSRS v6 scheduling",
+  "Generate and grade cards with an AI provider",
+  "Import Anki decks and export to Anki, CSV or TSV",
+  "Track progress with statistics, heatmaps and inline widgets"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: AI features work with your own key or a paid True Recall Pro subscription, and Cloud Sync needs an account. Data lives in a SQLite database inside the vault. Requires Obsidian 1.11.4+ for secure session storage. Desktop-only opt-in local API server with a companion CLI/MCP server. Full documentation is hosted off-site.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "flashcards",
+ "problem": "Obsidian has no built-in spaced repetition, so memorizing material means keeping flashcards in a separate app instead of next to the notes they come from.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "91f5c200702b5cf930107d4d8050ae99d962a2cb",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Anki Compatible: Import .apkg decks and export to Anki or CSV/TSV.",
+   "plugin": "Anki",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider key (OpenRouter, LM Studio or custom endpoint)",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "True Recall Pro",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "True Recall account for Cloud Sync",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Spaced-repetition flashcard system that creates cards inside notes and reviews them with FSRS v6 scheduling, analytics and optional AI help.",
+ "tags": [
+  "anki",
+  "fsrs",
+  "spaced-repetition",
+  "active-recall",
+  "ai-chat",
+  "sqlite",
+  "local-first"
+ ],
+ "textHash": "0b70bc2bac4aa62eb372ad3f3a67896c64344f4a"
+}

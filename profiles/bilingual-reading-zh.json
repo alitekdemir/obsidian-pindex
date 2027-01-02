@@ -1,0 +1,70 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Show Simplified Chinese translations above original passages",
+  "Translate headings, paragraphs, list items and table cells",
+  "Use local Codex CLI translation",
+  "Use OpenAI-compatible API translation",
+  "Cache translated passages locally"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Custom license permits noncommercial use only and prohibits redistribution and sublicensing; when automatic translation is enabled, visible passages are sent to the chosen provider.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "languages",
+ "problem": "Foreign-language notes are hard to read alongside a translation without altering the original Markdown file.",
+ "profiledAt": "2026-12-11",
+ "provider": "Meta",
+ "readmeHash": "9eb69b3b399f9e55445ed0bd432a3943861ca1d6",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "choose 本机已登录的 Codex to use a locally installed, signed-in Codex CLI",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "如果仓库中已安装「小红书选题工作台」，把 翻译范围 设为仓库根目录下的「小红书 AI 自媒体」文件夹或整个仓库，进入 选题雷达 或 爆款素材库，也能看到卡片标题和摘录的双语对照。",
+   "plugin": "小红书选题工作台",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Codex CLI",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Bilingual translation tool that shows Simplified Chinese translations above foreign-language passages in Reading view.",
+ "tags": [
+  "chinese",
+  "translation",
+  "codex",
+  "openai-compatible",
+  "llm",
+  "reading-view"
+ ],
+ "textHash": "86e10e1d0c4d7d07081bf6ae16909a64f06809db"
+}

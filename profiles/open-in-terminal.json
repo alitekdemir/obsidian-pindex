@@ -1,0 +1,103 @@
+{
+ "also": [
+  "developers",
+  "commands"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Open the vault in a terminal at the vault root, active note folder or a custom folder",
+  "Launch coding-agent CLIs such as Claude Code, Codex, Copilot, Cursor, Gemini, OpenCode and Rovo",
+  "Pass the active note path into the agent prompt with custom prefix and suffix",
+  "Run git commit and push, and git pull, from the vault root",
+  "Store terminal and start-folder settings per platform"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not an embedded terminal inside Obsidian; it launches your system terminal app and CLI tools in a separate window.",
+ "extras": "Desktop only, requires Obsidian 1.5.0 or later; agent and Git commands are off by default and need the matching CLI on the login shell PATH. The plugin makes no network requests, but on macOS and Windows it writes a short-lived launch script in the OS temp folder outside the vault, and Git: commit and push stages all files under the vault root. Beta builds are installable through BRAT.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author notes that a vault is a folder of Markdown files, which is what coding agents and Git work best with, so getting there should be one command.",
+ "primary": "integrations",
+ "problem": "Reaching a terminal at the vault folder normally means opening a terminal, finding the vault path and typing cd before any CLI tool or coding agent can start.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "cc2249301e8fb07c2a10d49a90945808dcdb355b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "dedicated commands for Claude Code, Codex CLI, GitHub Copilot, Cursor CLI, Gemini CLI, OpenCode and Rovo CLI",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "dedicated commands for Claude Code, Codex CLI, GitHub Copilot, Cursor CLI, Gemini CLI, OpenCode and Rovo CLI",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "dedicated commands for Claude Code, Codex CLI, GitHub Copilot, Cursor CLI, Gemini CLI, OpenCode and Rovo CLI",
+   "plugin": "GitHub Copilot",
+   "type": "integrates"
+  },
+  {
+   "evidence": "dedicated commands for Claude Code, Codex CLI, GitHub Copilot, Cursor CLI, Gemini CLI, OpenCode and Rovo CLI",
+   "plugin": "Cursor CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "dedicated commands for Claude Code, Codex CLI, GitHub Copilot, Cursor CLI, Gemini CLI, OpenCode and Rovo CLI",
+   "plugin": "Gemini CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "dedicated commands for Claude Code, Codex CLI, GitHub Copilot, Cursor CLI, Gemini CLI, OpenCode and Rovo CLI",
+   "plugin": "OpenCode",
+   "type": "integrates"
+  },
+  {
+   "evidence": "dedicated commands for Claude Code, Codex CLI, GitHub Copilot, Cursor CLI, Gemini CLI, OpenCode and Rovo CLI",
+   "plugin": "Rovo CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "A terminal emulator",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Coding-agent CLIs (claude, codex, copilot, agent, gemini, opencode, rovo)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Launches your vault in an external terminal window and runs coding-agent CLIs such as Claude Code, Codex or Gemini CLI from the command palette.",
+ "tags": [
+  "terminal",
+  "cli",
+  "claude-code",
+  "codex",
+  "gemini-cli",
+  "ai-agents"
+ ],
+ "textHash": "e703cfdf828c893b579566b73b53b211d66d9fb3"
+}

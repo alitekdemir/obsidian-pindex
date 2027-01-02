@@ -1,0 +1,76 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create track notes with ratings",
+  "Browse and search track collection",
+  "Import public Yandex Music playlists",
+  "Sync Yandex playlists by track ID",
+  "Mark tracks to listen later"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Russian interface only. Mobile behavior has not been verified. Metadata, cover art and playback contact external services; use trusted links only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "music",
+ "problem": "Obsidian has no built-in way to keep tracks as rated Markdown notes, browse a listening collection, or sync Yandex Music playlists into the vault.",
+ "profiledAt": "2026-12-13",
+ "provider": "Meta",
+ "readmeHash": "5aa39fc9c270b2d10639924e28ef1e1e359d7eac",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Yandex metadata and playlist requests use api.music.yandex.net.",
+   "plugin": "Yandex Music",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Spotify, YouTube and SoundCloud lookups send the supplied link to their oEmbed endpoints.",
+   "plugin": "Spotify",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Spotify, YouTube and SoundCloud lookups send the supplied link to their oEmbed endpoints.",
+   "plugin": "YouTube",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Spotify, YouTube and SoundCloud lookups send the supplied link to their oEmbed endpoints.",
+   "plugin": "SoundCloud",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Yandex Music",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Listening journal that stores each track as a Markdown note with ratings and syncs public Yandex Music playlists.",
+ "tags": [
+  "playlists",
+  "journaling",
+  "russian",
+  "spotify",
+  "youtube"
+ ],
+ "textHash": "c14e2ce06d7b82709e3682077a152866d39b9307"
+}

@@ -1,0 +1,75 @@
+{
+ "also": [
+  "review"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Create flashcards from tagged notes and headings",
+  "Schedule reviews with FSRS-7",
+  "Build practice exams from notes",
+  "Import Anki packages and Spaced Repetition schedules",
+  "Track statistics and study goals"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a slide-deck or presentation tool; it builds spaced-repetition flashcards from notes.",
+ "extras": "Works offline with no telemetry; AI features are off until an API key or paid DecksMD Pro credits are added, and API keys are stored in ai-keys.json in the plugin folder, which vault-wide sync services may copy. A companion DecksMD app for iOS and Android shares the same vault and review history.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "flashcards",
+ "problem": "Making flashcards usually means a separate app or special card syntax, so study material drifts away from the notes it came from.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "63d298496091094624e1597eee11ddbe90a0985c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Import an Anki .apkg with its media and review history",
+   "plugin": "Anki",
+   "type": "integrates"
+  },
+  {
+   "evidence": "migrate cards and schedules from the Spaced Repetition plugin",
+   "plugin": "Spaced Repetition",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "DecksMD Pro",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "DecksMD mobile app",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Spaced-repetition flashcard plugin that turns tagged notes and headings into cards, scheduled with FSRS-7.",
+ "tags": [
+  "spaced-repetition",
+  "fsrs",
+  "anki",
+  "cloze",
+  "image-occlusion",
+  "exam-prep"
+ ],
+ "textHash": "d41f6ec512f8a666fc82ee36e5ad944477dcba6d"
+}

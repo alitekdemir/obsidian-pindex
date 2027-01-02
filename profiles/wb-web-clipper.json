@@ -1,0 +1,70 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Clip web articles as Markdown notes",
+  "Save WeChat, Zhihu, Toutiao and generic pages with layout and images",
+  "Capture URLs from system share sheets, command palette and protocol links",
+  "Download remote images into the vault",
+  "Extract publications and profile data from academic homepages"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Fetching pages requires an internet connection; failed parses still save the shared text and link with an 'auto-parse failed' marker; the Zhihu ticket is stored locally and never uploaded; no telemetry, ads or automatic updates.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": null,
+ "primary": "import",
+ "problem": "Obsidian has no built-in way to save web articles, including pages from Chinese platforms like WeChat, Zhihu and Toutiao, as Markdown notes.",
+ "profiledAt": "2026-12-19",
+ "provider": "Decart",
+ "readmeHash": "e4f400a0d65659338516424609ae61159350543c",
+ "readmeSource": "README.md#English",
+ "relations": [
+  {
+   "evidence": "WeChat Official Account articles",
+   "plugin": "WeChat",
+   "type": "integrates"
+  },
+  {
+   "evidence": "An optional Zhihu z_c0 login ticket can be stored locally to fetch protected content",
+   "plugin": "Zhihu",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Toutiao articles",
+   "plugin": "Toutiao",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Zhihu account (z_c0 login ticket)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Web clipper that saves articles from WeChat, Zhihu, Toutiao and generic web pages as Markdown notes, with optional image downloads.",
+ "tags": [
+  "web-clipper",
+  "wechat",
+  "zhihu",
+  "chinese",
+  "quick-capture",
+  "privacy"
+ ],
+ "textHash": "87b88f9cb29ae072b64f69a268b1fc89b8374698"
+}

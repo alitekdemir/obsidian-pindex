@@ -1,0 +1,52 @@
+{
+ "also": [
+  "navigation",
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Jump to the next or previous search match",
+  "Select the matched text in the editor for editing",
+  "Continue navigating after hiding the search sidebar",
+  "Wrap around results and follow the search file and text order",
+  "Reuse a tab or open a new one for cross-file jumps"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; reads Obsidian's internal Search data and the editor's CodeMirror instance, so Obsidian updates can break it. Distributed as a GitHub Releases zip or through BRAT. No network requests, separate index or query history.",
+ "intent": "improve",
+ "intentEvidence": "Enable the Search core plugin.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Vault search results live in a sidebar list, so moving from one match to the next inside a note means leaving the editor or falling back to local find.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "8b83b172f2891fb04cbc4103b203f2c593e15f71",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Search",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Keyboard commands that step through vault search matches inside the editor, selecting each match so it can be edited, even with the search sidebar hidden.",
+ "tags": [
+  "keyboard-navigation"
+ ],
+ "textHash": "2b9c7417ab35df35b1ad1d1dffa1303ae4dc8a06"
+}

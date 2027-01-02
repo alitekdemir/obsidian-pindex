@@ -1,0 +1,80 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [
+  "Vim learners"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Play Vim exercises as story missions",
+  "Track XP, levels, and best times",
+  "Show line-by-line hints and diffs",
+  "Provide a searchable Vim cheatsheet",
+  "Offer optional AI advice via CIPHER"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Vim mode"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Vim keybinding engine; it is a game that runs exercises in Obsidian's existing Vim mode.",
+ "extras": "CIPHER uplink is marked experimental; mission notes are throwaway and stored in a configurable folder; run traces are local and optional.",
+ "intent": "improve",
+ "intentEvidence": "Missions materialize as throwaway notes you edit with Obsidian's own Vim mode",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted the story to be the hook so players learn Vim almost by accident.",
+ "primary": "vim",
+ "problem": "Learning Vim keybindings is dry and easy to abandon without practice in real notes.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "bbb7683e69530b6de0089186cd1b8c764f2e1bf8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "If the LLM Endpoint Manager plugin is installed, the endpoints (and their keys) come from it instead",
+   "plugin": "LLM Endpoint Manager",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Claude is only offered through the manager: with a Claude entry in its list, CIPHER can use it",
+   "plugin": "Claude",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "LLM Endpoint Manager",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible LLM endpoint (LM Studio, Ollama, OpenRouter)",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "API key for endpoints that require one",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Gamified Vim trainer that turns Obsidian notes into cyberpunk spy-thriller missions with XP, hints, and optional AI advice.",
+ "tags": [
+  "gamification",
+  "llm",
+  "ai-chat",
+  "openai-compatible",
+  "local-llm",
+  "ollama",
+  "claude"
+ ],
+ "textHash": "87e6cf6562f6e10c599b6879600f2dceebd5d37d"
+}

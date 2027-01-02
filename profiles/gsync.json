@@ -1,0 +1,65 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files two-way with a Google Drive folder",
+  "Keep both versions when a file changed on both sides",
+  "Hold back mass deletions and trash instead of deleting",
+  "Sync extra vault folders with their own Drive folders",
+  "Optionally sync settings, themes and plugins across devices"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general Google account or Gmail sync tool; it only syncs vault files with a chosen Google Drive folder.",
+ "extras": "Setup takes about 5-10 minutes because each user creates their own Google Cloud OAuth client; the README warns not to run GSync on a device where Google Drive for Desktop already syncs the same folder. A separate paid plugin, GSync Teams, adds Shared Drives and access management.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built for the opposite case: notes already live in Google Drive and the user wants them on phone and tablet too, alongside Google Drive for Desktop.",
+ "primary": "syncing",
+ "problem": "Google Drive sync plugins usually require an empty vault and exclusive control of the Drive folder, so notes that already live in Drive cannot be brought to phones and tablets.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "7cc48a2a0f206bbfc7c0992cb5dca6872b87af93",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Google account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Own Google OAuth client ID and secret from a Google Cloud project",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "GSync Teams add-on (Shared Drives and access management)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Two-way sync between an Obsidian vault and a Google Drive folder via the Drive API, with conflict copies and deletion guards.",
+ "tags": [
+  "google-drive",
+  "two-way-sync",
+  "conflict-resolution",
+  "android",
+  "ios"
+ ],
+ "textHash": "d97d7f9b51178d3e6fe6a0a9aa01846af404442b"
+}

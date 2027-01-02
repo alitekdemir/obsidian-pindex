@@ -1,0 +1,62 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Validate .mcp.json server definitions",
+  "Check settings.json hooks and permission rules",
+  "Check subagent and skill frontmatter",
+  "Report findings with severity and line numbers",
+  "Copy the report to the clipboard"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "All checks are free and read-only; the optional US$9 one-time Pro key adds automatic fixes and unlocks features in the sibling Agent File Check plugin, and verifying the key sends one request to Gumroad's license API. Independent project, not made or endorsed by Anthropic or Obsidian.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "developers",
+ "problem": "Mistakes in Claude Code configuration files fail silently, so hooks never fire, MCP servers never load and subagents are never picked without any error shown.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "11fdb24111d478cf1f96e2a8d9f1aa892c10efc8",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Agent File Check Pro key (Gumroad)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Validator that scans a vault's Claude Code config files (.mcp.json, settings.json, subagents, skills) for mistakes that make agents skip them.",
+ "tags": [
+  "claude-code",
+  "claude",
+  "ai-agents",
+  "mcp",
+  "agent-skills",
+  "offline",
+  "privacy"
+ ],
+ "textHash": "e316b707403a80309b52f531646463f8bfe6d6e8"
+}

@@ -1,0 +1,70 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search Overture Maps places by name or coordinates",
+  "Download Overture Maps release details and place data for selected areas",
+  "Schedule refreshes of configured Overture Maps tables via VaultQuery",
+  "Query local place data with VaultQuery"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a stand-alone place search; it only adds Overture Maps as a search provider for the Places plugin.",
+ "extras": "README is a privacy and dependency overview; interactive examples, configuration options, and usage details live in the sandbox. Downloads can reveal the approximate area.",
+ "intent": "improve",
+ "intentEvidence": "Search provider for Places using Overture Maps.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Places users cannot search Overture Maps place data by name or coordinates or query local place tables without this provider add-on.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "d56551a0b6945e124d4b369d881838ecb684c019",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Search provider for Places using Overture Maps.",
+   "plugin": "Places",
+   "type": "extends"
+  },
+  {
+   "evidence": "VaultQuery schedules refreshes for configured Overture Maps tables.",
+   "plugin": "VaultQuery",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Places",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "VaultQuery",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Overture Maps API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Search provider for Places that queries Overture Maps by name or coordinates and downloads local place data via VaultQuery.",
+ "tags": [
+  "api-key",
+  "s3"
+ ],
+ "textHash": "e517147bbb3a39f4849d0bf6a842669878e6f691"
+}

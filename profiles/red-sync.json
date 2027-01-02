@@ -1,0 +1,73 @@
+{
+ "also": [
+  "backup"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Live-sync vault files between devices through a self-hosted server",
+  "Merge concurrent edits, keeping conflicted copies instead of losing them",
+  "Encrypt file contents, names, and metadata end-to-end per vault",
+  "Keep and restore 30 days of file history per file",
+  "Sync folders to Linux devices without Obsidian, e.g. for AI agents"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync",
+   "File recovery"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "No hosted service exists — you run the server yourself or use one run by someone you trust, and there is nothing to pay for; an encrypted vault's passphrase cannot be recovered if every device is lost.",
+ "intent": "alternative",
+ "intentEvidence": "Red Sync is a self-hosted alternative to a sync subscription.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Syncing a vault between devices means paying for a sync subscription or running two sync tools that fight over the same files.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "07286a04482a68989c8cae7a3b2462c1f96975c9",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Use one sync tool per vault; two would fight over the same files.",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Cloudflare R2 keeps every file and a snapshot of each vault",
+   "plugin": "Cloudflare R2",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Red Sync server",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Cloudflare R2 API token",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Self-hosted sync plugin that keeps vaults in live sync between devices through your own server, with merging, optional end-to-end encryption, and file history.",
+ "tags": [
+  "self-hosted",
+  "two-way-sync",
+  "end-to-end-encryption",
+  "conflict-resolution",
+  "version-history",
+  "ai-agents"
+ ],
+ "textHash": "b096ae7407134e3cb260f5a0703fe709a1fa28a4"
+}

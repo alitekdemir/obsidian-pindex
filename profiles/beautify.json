@@ -1,0 +1,81 @@
+{
+ "also": [
+  "tasks",
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Turn folders into page notes",
+  "Manually reorder file explorer items",
+  "Assign emoji and line icons to vault items",
+  "Hide files and folders by name or path",
+  "Manage inline Markdown tasks with dashboard, kanban, and matrix views"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Outline",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a theme or CSS beautifier; it restructures the file explorer and adds inline task views.",
+ "extras": "Formerly Branch & Order; settings and order data migrate automatically on first launch. All configuration lives in a single vault note (Beautify.md) that syncs with the vault. Command IDs changed from branch-order: to beautify:.",
+ "intent": "improve",
+ "intentEvidence": "Make Obsidian's file explorer work like Notion.",
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "files",
+ "problem": "Obsidian's native file explorer lacks Notion-style folder pages, manual ordering, per-item icons, hide rules, per-note view modes, and an integrated inline task system.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "73350a02ff26f0bde26bca58742d53399cc6b0f4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The behaviour of the ordering and page cores follows elfmedy/branch-note and vcarus/obsidian-explorer-order-editor",
+   "plugin": "elfmedy/branch-note",
+   "type": "inspired"
+  },
+  {
+   "evidence": "The behaviour of the ordering and page cores follows elfmedy/branch-note and vcarus/obsidian-explorer-order-editor",
+   "plugin": "vcarus/obsidian-explorer-order-editor",
+   "type": "inspired"
+  },
+  {
+   "evidence": "The task model follows obsidian-tasks.",
+   "plugin": "obsidian-tasks",
+   "type": "inspired"
+  },
+  {
+   "evidence": "With Remotely Save installed, a refresh button in the status bar runs its sync at once",
+   "plugin": "Remotely Save",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Remotely Save",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "File-explorer enhancer that turns folders into pages, adds manual ordering, icons, hide rules, per-note view modes, floating outlines, and an inline task dashboard/kanban/matrix.",
+ "tags": [
+  "notion",
+  "file-explorer",
+  "kanban",
+  "dashboard",
+  "icon-picker",
+  "tasks-plugin",
+  "ios"
+ ],
+ "textHash": "1e90a36f32f1297e4d5ac8de463b36c65f553ad1"
+}

@@ -1,0 +1,77 @@
+{
+ "also": [
+  "backup",
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Encrypt note content and paths on-device",
+  "Sync vault changes across devices",
+  "Restore notes at original filenames and folders",
+  "Merge conflict copies with 3-way merge",
+  "Re-encrypt notes after passphrase change"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Markdown-only in v1; attachments are not supported. Requires Obsidian 1.11.5+ for SecretStorage. Losing the passphrase makes notes unrecoverable by design. Windows/Linux are untested; iOS is verified.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "To let users bring their own database and encryption key, with no company in the middle, no telemetry, and no account.",
+ "primary": "syncing",
+ "problem": "Users who want to back up and sync their vault to their own PostgreSQL database without exposing plaintext notes or relying on a hosted sync service.",
+ "profiledAt": "2026-12-29",
+ "provider": "Particle AI",
+ "readmeHash": "2f3339b1c2dccba3d7babf80809248eec618c79f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the plugin sends your CF-Access-Client-Id / CF-Access-Client-Secret (or any headers you configure) on every request",
+   "plugin": "Cloudflare Zero Trust",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "PostgreSQL",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "PostgREST",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "PostgREST JWT secret",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Syncs and backs up an Obsidian vault to a self-hosted PostgreSQL database through PostgREST, encrypting notes and paths on-device.",
+ "tags": [
+  "end-to-end-encryption",
+  "encryption",
+  "self-hosted",
+  "rest-api",
+  "sql",
+  "conflict-resolution",
+  "docker",
+  "privacy"
+ ],
+ "textHash": "af6f42b4e70283086cdcc4ec1e38feb13789038e"
+}

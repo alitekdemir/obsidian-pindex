@@ -1,0 +1,87 @@
+{
+ "also": [
+  "export",
+  "pdf"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Typeset notes into books with Vivliostyle CSS paged media",
+  "Show a live page-composition preview synced with the editor cursor",
+  "Export print-ready PDF with bookmarks, page labels and embedded fonts",
+  "Export reflowable EPUB 3 with cover and landmarks",
+  "Typeset Japanese vertical writing, ruby, emphasis dots and tate-chu-yoko"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Callouts",
+   "Task lists",
+   "Mermaid",
+   "Math"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only (isDesktopOnly); the typesetting engine ships in the plugin and the PDF is printed by the Chromium Obsidian already runs. Full user manual in Japanese under manual/, spec at docs/SPEC.md. Bundled themes are Vivliostyle Themes v2; v3 stylesheets are silently ignored. Print sample packages are separate ZIPs tested with Vivlio 0.17.3.",
+ "intent": "alternative",
+ "intentEvidence": "Vertical writing, hanging punctuation and Japanese/Latin spacing included, none of which Obsidian's own PDF export can produce.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "publishing",
+ "problem": "Obsidian's own PDF export cannot produce Japanese vertical writing, hanging punctuation or Japanese/Latin spacing, and notes cannot be typeset into print-ready books.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "4301666cdb5fa28954d93a11c1ae55b00852614d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Typeset Obsidian notes with Vivliostyle — CSS paged media, Japanese vertical writing, ruby and emphasis dots",
+   "plugin": "Vivliostyle",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Code Space is a useful community plugin; it is also what the author of this README uses.",
+   "plugin": "Code Space",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a mermaid or dataview block | drawn by Obsidian's own renderer, then placed as a figure",
+   "plugin": "dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Temml does the conversion, so a formula is part of the document itself",
+   "plugin": "Temml",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Desktop Obsidian 1.8.7 or later",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Code Space",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Typesets Obsidian notes into print-ready books with Vivliostyle CSS paged media: live preview, PDF/EPUB export, Japanese vertical writing, ruby, emphasis dots.",
+ "tags": [
+  "japanese",
+  "epub",
+  "print",
+  "typography",
+  "furigana",
+  "manuscript"
+ ],
+ "textHash": "e43d60e1c87c5965454723107b7b1f463ef5bae8"
+}

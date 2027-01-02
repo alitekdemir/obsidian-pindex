@@ -1,0 +1,82 @@
+{
+ "also": [
+  "export",
+  "graph"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Highlight a node's directly connected nodes and edges",
+  "Fade the rest of the diagram",
+  "Open diagrams in a fullscreen zoom and pan viewer",
+  "Export diagrams as PNG or SVG",
+  "Copy a diagram as PNG to the clipboard"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only and requires Obsidian 1.15 or later. No settings and no stored data; makes no network requests. Highlighting depends on the HTML structure of rendered diagrams, so an Obsidian rendering change may hide the toolbar or disable highlighting until the plugin is updated. No default hotkeys; saved images go to the system save dialog, falling back to the note's attachment folder.",
+ "intent": "improve",
+ "intentEvidence": "Node highlighting only works on flowcharts drawn by Obsidian's built-in diagram renderer",
+ "lifecycle": null,
+ "model": "baidu/ernie-5.5-flash-preview:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian shows a Mermaid diagram as a static whole, so tracing a single node's connections or inspecting a large diagram closely is difficult.",
+ "profiledAt": "2026-12-05",
+ "provider": "Baidu",
+ "readmeHash": "ac6dcd6a1a25c4b0c17e1392c23d42f52575e92c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Mermaid Flow Enhancer highlights the ancestors of a hovered or focused node",
+   "plugin": "Mermaid Flow Enhancer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Mermaid Flowchart Navigator highlights the path to an outcome",
+   "plugin": "Mermaid Flowchart Navigator",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Zoom and pan viewers such as Zoomdrag (any SVG or image)",
+   "plugin": "Zoomdrag",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Mermaid Viewer (fullscreen canvas) focus on viewing",
+   "plugin": "Mermaid Viewer",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Mermaid View adds .mermaid / .mmd file support with a built-in editor",
+   "plugin": "Mermaid View",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Mermaid Tools is a toolbar for inserting Mermaid syntax while writing",
+   "plugin": "Mermaid Tools",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Mermaid flowchart viewer that highlights a clicked node's incoming and outgoing links, with a fullscreen zoom viewer and PNG/SVG export.",
+ "tags": [
+  "mermaid",
+  "diagrams",
+  "zoom",
+  "fullscreen",
+  "png",
+  "svg"
+ ],
+ "textHash": "4f4bffcd1d85b752c9a4686c80e9f8f356442c0c"
+}

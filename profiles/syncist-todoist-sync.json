@@ -1,0 +1,73 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync tasks bidirectionally between Obsidian and Todoist",
+  "Create Todoist tasks from #todoist-tagged checkboxes and indented subtasks",
+  "Assign projects and sync labels bidirectionally via metadata and hashtags",
+  "Import Todoist tasks with subtasks via fuzzy-search command",
+  "Embed live Todoist task lists in syncist query blocks with Todoist filters"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a vault or file sync tool; it syncs Todoist tasks only.",
+ "extras": "README stresses it was AI-crafted (Claude in Cursor IDE, Context7 MCP) but human-validated; direct Todoist API v1 via Obsidian's built-in requestUrl with the token stored locally in plugin data.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in Todoist connection, so tasks written in notes stay separate from Todoist and must be re-created or copied by hand.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "c63fa44fbdb9f2cfa4bee1419b0a9191ad52204c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Changes in Obsidian or Todoist are synced both ways",
+   "plugin": "Todoist",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Works with the popular Obsidian Tasks plugin emojis",
+   "plugin": "Obsidian Tasks plugin",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Todoist",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Todoist API token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Bidirectional Todoist task sync: #todoist-tagged tasks sync both ways, with subtasks, projects, labels, shorthand priorities and dates, and live query blocks.",
+ "tags": [
+  "todoist",
+  "two-way-sync",
+  "subtasks",
+  "due-dates",
+  "priorities",
+  "labels",
+  "tasks-plugin"
+ ],
+ "textHash": "fd5a2432d1e4671eb7894074cbd855b90b2bdf03"
+}

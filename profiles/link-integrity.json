@@ -1,0 +1,50 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Find links to missing files, headings and blocks",
+  "List files with no incoming or outgoing connections",
+  "Flag isolated files that also contain broken links",
+  "Mark templates, archives and periodic notes as expected isolated",
+  "Underline broken links in note text"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Outgoing links",
+   "Backlinks"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an external link checker; it only checks links between files inside the vault and never requests URLs.",
+ "extras": "Read-only: never deletes files or rewrites links, and the index stays in memory. External URLs and dynamic Bases query results are out of scope. Requires Obsidian 1.12.7 or later; iOS and Android physical devices are outside the stated test scope.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "links",
+ "problem": "Missing link targets and files that nothing links to are easy to overlook, and checking for them by hand across a vault is slow.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "1931810df57d5262d18faef8cd9332f9a7aee33b",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sidebar scanner that reports broken internal links and files with no connections in the vault.",
+ "tags": [
+  "broken-links",
+  "orphan-notes",
+  "vault-health",
+  "wikilinks",
+  "embeds"
+ ],
+ "textHash": "d1a436f0251ab3a19f96b51d8249a6f02aca9aa4"
+}

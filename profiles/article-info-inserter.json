@@ -1,0 +1,77 @@
+{
+ "also": [
+  "data",
+  "outlining"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Insert auto-counted text, image, and block statistics",
+  "Insert edit marks and author name",
+  "Insert custom text, images, and links",
+  "Write computed values to frontmatter",
+  "Generate article structure mind map"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Word count",
+   "Properties view",
+   "Outline"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; no automatic refresh; full Chinese tutorial in docs/; optional Pandoc filter pack needed for styled Word/DOCX export.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "writing",
+ "problem": "Obsidian counts words but does not insert updated statistics, edit marks, or an outline diagram into a note or its frontmatter in place.",
+ "profiledAt": "2026-12-16",
+ "provider": "Meta",
+ "readmeHash": "893fabe412d6dca86a053d6194c44f15df2d3ed0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This lets tools that read Frontmatter — the built-in Bases, Dataview, and similar — query the numbers the plugin computed.",
+   "plugin": "Bases",
+   "type": "integrates"
+  },
+  {
+   "evidence": "This lets tools that read Frontmatter — the built-in Bases, Dataview, and similar — query the numbers the plugin computed.",
+   "plugin": "Dataview",
+   "type": "integrates"
+  },
+  {
+   "evidence": "an optional Pandoc filter pack shipped in optional/word-export/.",
+   "plugin": "Pandoc",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Pandoc",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Note info inserter that adds auto-counted statistics, edit marks, custom content, and an article structure mind map to frontmatter and head/tail lines.",
+ "tags": [
+  "word-count",
+  "reading-time",
+  "statistics",
+  "mind-map",
+  "dataview",
+  "pandoc",
+  "docx",
+  "svg"
+ ],
+ "textHash": "2dd8e85d0b02651485da13097025f857532edbc1"
+}

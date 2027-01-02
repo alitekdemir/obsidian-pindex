@@ -1,0 +1,71 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Rename imported paper PDFs using author, year, and title",
+  "Create notes with title, authors, year, abstract, DOI or arXiv ID, and citekey",
+  "Append BibTeX entries to a references.bib file per paper folder",
+  "Look up metadata for a note by DOI or arXiv ID",
+  "Import PDFs automatically per device or by hand"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Privacy: metadata lookup sends DOIs, arXiv IDs, or the title or first 120 characters of text to Crossref and arXiv; the PDF itself is never uploaded, and the README warns not to put confidential documents in the PDF folder. Automatic import is per-device and off by default on phones and tablets; syncing users should enable it on one device only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "The author reads and annotates papers in Obsidian but used a reference manager only to get metadata, and wanted that part to happen inside the vault on any device without a background service or script.",
+ "primary": "research",
+ "problem": "Getting metadata for papers read in Obsidian meant using an outside reference manager, background service, or script.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "eaa90c8d33962a432f81d89da3bf566149685510",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "PDF++ for highlighting and quoting.",
+   "plugin": "PDF++",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Custom Selectors for a reading status you pick from a dropdown.",
+   "plugin": "Custom Selectors",
+   "type": "integrates"
+  },
+  {
+   "evidence": "To get the metadata, the plugin contacts Crossref (api.crossref.org) and arXiv (export.arxiv.org).",
+   "plugin": "Crossref",
+   "type": "integrates"
+  },
+  {
+   "evidence": "arXiv (export.arxiv.org). It sends the DOIs and arXiv IDs found in the PDF.",
+   "plugin": "arXiv",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Paper Drop imports paper PDFs dropped into a vault folder, renaming each PDF and creating a metadata note plus a BibTeX entry.",
+ "tags": [
+  "arxiv",
+  "bibtex",
+  "citations",
+  "crossref",
+  "doi",
+  "rename"
+ ],
+ "textHash": "0bcfe5694671ef89cf9e81a374a190791856715a"
+}

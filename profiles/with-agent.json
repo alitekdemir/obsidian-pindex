@@ -1,0 +1,102 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with Claude Code, Codex, Gemini CLI, or Cursor in a sidebar",
+  "Attach the open note to messages",
+  "Show a per-agent setup checklist with fix links",
+  "Manage past conversations (rename, search, archive, delete)",
+  "Open note links in replies"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a built-in AI assistant; it launches external CLI agents (Claude Code, Codex, Gemini CLI, Cursor CLI) over the Agent Client Protocol.",
+ "extras": "Beta plugin installed via BRAT only; desktop only; the plugin itself sends nothing anywhere, has no telemetry, and never handles your credentials.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Chatting with CLI coding agents means leaving Obsidian for a terminal, with no way to attach your open note or keep past chats.",
+ "profiledAt": "2026-12-22",
+ "provider": "PrimeIntellect",
+ "readmeHash": "c6eb6968e42eb8b2bf471c616faf9bc7e5a17467",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It looks for the programs above in your PATH and the usual install folders, and runs them.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It looks for the programs above in your PATH and the usual install folders, and runs them.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It looks for the programs above in your PATH and the usual install folders, and runs them.",
+   "plugin": "Gemini CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It looks for the programs above in your PATH and the usual install folders, and runs them.",
+   "plugin": "Cursor CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Node.js 22 or later",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code with ACP adapter @agentclientprotocol/claude-agent-acp",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex via @agentclientprotocol/codex-acp",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Gemini CLI @google/gemini-cli",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Cursor CLI",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "an account for the chosen agent (for example a Claude or ChatGPT plan)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Sidebar chat with Claude Code, Codex, Gemini CLI, or Cursor that attaches your open note and keeps past chats searchable.",
+ "tags": [
+  "claude-code",
+  "codex",
+  "gemini-cli",
+  "cursor",
+  "ai-agents",
+  "ai-chat"
+ ],
+ "textHash": "2234a3982f752979ac5e0b2931038594532fa02b"
+}

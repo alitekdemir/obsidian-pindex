@@ -1,0 +1,67 @@
+{
+ "also": [
+  "links",
+  "tables"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Number headings and renumber them on demand",
+  "Number figures and tables and update links to them",
+  "Rewrite heading links as heading text or numbers change",
+  "Center tables with a marker comment",
+  "Evaluate tinycalc blocks and draw tinygantt timelines"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Outgoing links"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Not yet in the community plugin list; install with BRAT or by copying files by hand. Bundles several separate tools (heading and caption numbering, table centering, TinyCalc, TinyGantt) in one plugin.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "formatting",
+ "problem": "Obsidian updates links when a file is renamed but not when a heading's text or number changes, so links to that heading break.",
+ "profiledAt": "2026-12-24",
+ "provider": "Particle AI",
+ "readmeHash": "90587637f9e1d47a314ad011bc91156126576aee",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A table with column widths from the Cult Wide Tables plugin keeps them",
+   "plugin": "Cult Wide Tables",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The same block is drawn by SimpleMarkdownEditor (in the HDLDiagram repository).",
+   "plugin": "SimpleMarkdownEditor",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 2
+ },
+ "summary": "Numbers headings, figures and tables, keeps links to them updated as they change, and adds centered tables, a calc block and a Gantt block.",
+ "tags": [
+  "headings",
+  "wikilinks",
+  "block-references",
+  "cross-references",
+  "code-blocks"
+ ],
+ "textHash": "ea180b2cfef4604656cacee1eb557ac7b193f6cd"
+}

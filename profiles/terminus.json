@@ -1,0 +1,85 @@
+{
+ "also": [
+  "commands",
+  "editing"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run a PTY-backed terminal inside Obsidian",
+  "Track Claude Code file edits with word-level diffs",
+  "Accept or reject pending changes per file or hunk",
+  "Run multiple Claude sessions side by side with groups and inbox",
+  "Explain failed commands and suggest fixes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Command palette",
+   "Backlinks",
+   "Bases",
+   "Files",
+   "Hotkeys"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "macOS or Linux only; Windows is not supported. Python 3.9+ and the claude CLI are required; git is optional.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in terminal, so users must leave the vault to run shell commands or Claude Code, losing context and making AI-made file changes hard to review.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "600bfe3f4bb10b30f05c6e5ef0297097646ca613",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "A real terminal inside Obsidian that never lets you lose the thread on what Claude Code just did.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Vault Publisher",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Python 3.9+",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "claude CLI",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "git",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "A real PTY-backed terminal inside Obsidian that runs Claude Code and reviews its file edits with diffs, accept/reject controls, and multi-agent session tracking.",
+ "tags": [
+  "claude",
+  "claude-code",
+  "cli",
+  "ai-agents",
+  "diff",
+  "notifications",
+  "undo"
+ ],
+ "textHash": "c469334bdc6857c649067ac020feb58825c144e8"
+}

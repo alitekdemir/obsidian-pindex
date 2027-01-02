@@ -1,0 +1,62 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Track movies, TV shows, games and books on a card wall",
+  "Search TMDB by title for film and show metadata",
+  "Edit status, date, rating, platform and review from cards",
+  "Filter and sort the wall by year, platform, type and status",
+  "Store records as plain Markdown and JSON files in the vault"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only, Obsidian 1.7.2 or later; beta. Warning: the TMDB API key is stored in the plugin's data.json inside the vault, so do not publish that file.",
+ "intent": "alternative",
+ "intentEvidence": "MediaLog grew out of MovieLog by tinazz / zzditto: the year files, the TMDB search and the first card wall",
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "For people who already keep their notes in Obsidian and want their watching, playing and reading there too, without another account.",
+ "primary": "utilities",
+ "problem": "Obsidian has no card-wall view for media you watch, play and read, so tracking them means leaving the vault or signing up for another service.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "1970d9e00df8188b0b820699e0c0eded7ffa10dd",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "MediaLog grew out of MovieLog by tinazz / zzditto",
+   "plugin": "MovieLog",
+   "type": "fork"
+  },
+  {
+   "evidence": "Search by title. Cover, genres, running time, release date and plot come from TMDB.",
+   "plugin": "TMDB",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "TMDB API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Card wall that tracks movies, TV shows, games and books as plain files in your Obsidian vault.",
+ "tags": [
+  "tmdb",
+  "movies",
+  "reading-tracker"
+ ],
+ "textHash": "b1fab9a03f564206eced55db82c74b9f86ed918e"
+}

@@ -1,0 +1,68 @@
+{
+ "also": [
+  "integrations",
+  "attachments"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Upload clipboard images and insert links",
+  "Pick local images and insert links",
+  "Replace or migrate local image references in the current note",
+  "Track upload tasks and upload history",
+  "Auto-upload pasted or dropped images and clean up local attachments"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a Git client or version-control tool; it only uploads images to a GitHub repository used as an image host.",
+ "extras": "Desktop only (Obsidian 1.8.7+); interface is primarily Chinese with English setting descriptions; free and open source under MIT; no telemetry or relay service; the plugin does not install or update the CLI.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "images",
+ "problem": "Notes that use local images have no public URL, and uploading each image to GitHub and pasting its link by hand is slow.",
+ "profiledAt": "2026-12-03",
+ "provider": "Particle AI",
+ "readmeHash": "5b9d6dab15015abd4f9c5ffc47d803a1ce7cfdd2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "GitPic is a desktop-only plugin that uses your locally installed GitPic CLI.",
+   "plugin": "GitPic CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Upload images to a public GitHub repository and insert their links in your notes.",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GitPic CLI 0.21.5+",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "GitHub account with a public writable repository",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Desktop plugin that uploads images to a public GitHub repository through the GitPic CLI and inserts the resulting links into notes.",
+ "tags": [
+  "github",
+  "image-hosting",
+  "cli"
+ ],
+ "textHash": "542219a6e2ad82764aeef4dac06f21d084418ebe"
+}

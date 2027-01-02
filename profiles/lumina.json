@@ -1,0 +1,98 @@
+{
+ "also": [
+  "search",
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with cloud and local LLMs",
+  "Index the vault for semantic search and RAG",
+  "Run terminal CLI agents and MCP tools",
+  "Rewrite text with inline AI actions",
+  "Generate research reports, summaries, and daily note briefings"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Search",
+   "Canvas",
+   "Graph view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium: core features are free with your own API keys or local models; a one-time Pro license ($19 early bird, planned $29) unlocks full-vault scale and advanced automation. Several features (local LLMs, CLI agents, local embeddings, local Whisper, external MCP) are desktop-only. No telemetry; API keys stored via Obsidian SecretStorage.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Vaults have no built-in way to chat with AI over notes, search them semantically, or run agent workflows, so users must juggle separate tools outside Obsidian.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "e99bf679de266035411038c518f919d55e0e704c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Run Claude Code, Antigravity, OpenCode, or Codex inside Obsidian",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "expose your vault to external AI apps like Claude Desktop and Cursor",
+   "plugin": "Claude Desktop",
+   "type": "integrates"
+  },
+  {
+   "evidence": "expose your vault to external AI apps like Claude Desktop and Cursor",
+   "plugin": "Cursor",
+   "type": "integrates"
+  },
+  {
+   "evidence": "local LLMs via Ollama / LM Studio (Desktop) from a dedicated side panel",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "local LLMs via Ollama / LM Studio (Desktop) from a dedicated side panel",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key (e.g. Google Gemini, OpenAI) or a local LLM",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Terminal CLI agents (Claude Code, Antigravity, OpenCode, Codex)",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "Lumina Pro one-time license",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "All-in-one AI assistant with multi-LLM chat, local RAG, CLI agents, MCP, and optional Pro workflows like research and voice notes.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "rag",
+  "mcp",
+  "semantic-search",
+  "cli",
+  "claude-code",
+  "whisper"
+ ],
+ "textHash": "400c05b3360e7fa48eed7f37df9eeda2e373b8cd"
+}

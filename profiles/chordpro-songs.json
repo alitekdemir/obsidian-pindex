@@ -1,0 +1,58 @@
+{
+ "also": [
+  "editing",
+  "formats"
+ ],
+ "audience": [
+  "musicians"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Open and display ChordPro song files in the vault",
+  "Edit chords by dragging, keyboard or touch toolbar",
+  "Transpose songs and show chord tones, chord numbers and key signatures",
+  "Search song lyrics across the songs folder",
+  "Export a song or folder to PDF"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search",
+   "Quick switcher",
+   "Bases",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "PDF export needs a ~27 MB ChordPro engine (Perl compiled to WebAssembly) that the plugin downloads from its GitHub release after user confirmation and verifies by SHA-256; no telemetry. Install manually or via BRAT until listed in the community plugin list. Song metadata is exposed read-only for Bases, with a sample docs/songs.base file. UI available in English and German.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "music",
+ "problem": "Obsidian's Markdown notes cannot display or edit ChordPro song sheets, and its search does not look inside them.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "79ad3a478fb6775cc388f951488c5950409d3439",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The PDF is rendered by ChordPro 6, so it looks exactly like the output of the chordpro command.",
+   "plugin": "ChordPro 6",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Plugin that opens ChordPro song files in Obsidian, with chord editing, transposing, chord tones, key signatures and PDF songbook export.",
+ "tags": [
+  "guitar",
+  "lyrics"
+ ],
+ "textHash": "705d56e3446e599b17611b6bb1ca746a1ea287cf"
+}

@@ -1,0 +1,67 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import meeting summaries and transcripts as linked notes",
+  "Write meeting properties, people and project links, and action items as tasks",
+  "Save screen pictures to the attachment folder",
+  "Collect daily dictation notes",
+  "Sync project memory notes and a Decisions.base table"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Bases",
+   "Task lists"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a vault sync or backup tool; it pulls Bridge AI content into notes on the same computer and never deletes notes.",
+ "extras": "Desktop only (macOS, Windows, Linux). Reads a key file in Bridge AI's data folder outside the vault; talks only to 127.0.0.1 with no telemetry. Can also be installed by hand or via BRAT. Apache-2.0.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Meeting summaries, transcripts and dictations made in Bridge AI stay outside Obsidian, and importing them risks overwriting notes you wrote yourself.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "b3985a4b6a72b5e0355388e3963f4dfe10624a06",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "it finds Bridge AI by itself and syncs when Obsidian starts, every 5 minutes",
+   "plugin": "Bridge AI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "With BRAT: install the BRAT plugin from Community plugins, choose Add beta plugin",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Bridge AI on the same computer (3.31 or later for project memory)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Syncs Bridge AI meetings, transcripts, action items, dictations and project memory into vault notes while preserving your own edits.",
+ "tags": [
+  "meeting-notes",
+  "transcription",
+  "action-items",
+  "local-first",
+  "privacy"
+ ],
+ "textHash": "7634a78db46ed3a887b135a7d149fa93b368b380"
+}

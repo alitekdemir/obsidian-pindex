@@ -1,0 +1,71 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [
+  "self-hosters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Encrypts files locally with AES-256-GCM before upload",
+  "Synchronizes vault files with a self-hosted server",
+  "Keeps both versions on conflicts and can auto-merge Markdown",
+  "Supports ignore patterns and optional hidden-config sync",
+  "Rotates keys when the E2EE password changes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires running the bundled self-hosted server; the server operator can see file paths, sizes and timestamps. The E2EE password is stored in data.json by default unless session-only mode is enabled. Hidden-configuration sync is marked experimental.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Users who want to sync vaults through their own server lack an end-to-end encrypted, file-by-file option that keeps the server from reading note contents.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "a8e4bfe42a64563f7274ee9e36478684bbefe82c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "the plugin can be distributed for beta testing via the BRAT plugin",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "self-hosted sync server",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "API bearer token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "File-by-file, end-to-end encrypted sync between Obsidian vaults and a self-hosted server, with conflict handling and key rotation.",
+ "tags": [
+  "end-to-end-encryption",
+  "self-hosted",
+  "two-way-sync",
+  "conflict-resolution",
+  "docker",
+  "privacy",
+  "android",
+  "ios"
+ ],
+ "textHash": "58d59a7e1baca458d9b20336357155f73192f523"
+}

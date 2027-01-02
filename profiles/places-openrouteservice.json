@@ -1,0 +1,65 @@
+{
+ "also": [
+  "navigation"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Build directions between waypoints in a block",
+  "Build isochrone reachability polygons around a center point",
+  "Resolve POI search terms to place suggestions and coordinates",
+  "Read elevation for the points of a track",
+  "Snap recorded tracks to the road or path network"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a stand-alone routing app; it only provides openrouteservice services to the Places plugin and must be installed alongside it.",
+ "extras": "Not stand-alone; requires the Places plugin. Interactive examples, configuration options, and usage details live in the Places sandbox, not this README.",
+ "intent": "improve",
+ "intentEvidence": "Routing provider for Places using openrouteservice, with directions, isochrones, POI search, elevation replacement, and track snapping.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Places needs routing providers to offer directions, isochrones, POI search, elevation, and track snapping, which it cannot do on its own.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "87e59a23d687c9b05eaee51305cf3c0f003dfc2c",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "This is not a stand-alone plugin, to use, install along side Places.",
+   "plugin": "Places",
+   "type": "extends"
+  },
+  {
+   "evidence": "Requests go to HeiGIT's host for openrouteservice",
+   "plugin": "openrouteservice",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Shared map, overlay, routing, and utility code",
+   "plugin": "places-shared",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Places",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 4
+ },
+ "summary": "Routing provider for Places using openrouteservice, with directions, isochrones, POI search, elevation replacement, and track snapping.",
+ "tags": [
+  "maps"
+ ],
+ "textHash": "cde9ab80046a8425b748b55210af0fc6f93dd2b7"
+}

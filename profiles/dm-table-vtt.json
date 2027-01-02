@@ -1,0 +1,85 @@
+{
+ "also": [],
+ "audience": [
+  "ttrpg-game-masters"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Paste battle maps with automatic square detection",
+  "Move tokens with fog of war, ruler, spell areas, and hidden monsters",
+  "Run fights with initiative, hit points, and conditions",
+  "Show a player screen on a TV, second monitor, or stream",
+  "Invite players by link to move their own characters in a browser"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "No server, account, or tracking; notes and maps stay on the computer. Works on desktop Obsidian only, not the mobile app; players need any browser and no account. Practice mode undoes everything afterwards; the detailed guide lives outside this README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ttrpg",
+ "problem": "Obsidian has no way to run tabletop RPG sessions: battle maps with tokens and fog, fight tracking, a player screen, and remote players joining from a link.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "a3d6f70315f8d16d5826e7ee97e6591116610d81",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Fantasy Statblocks gives your monsters their numbers.",
+   "plugin": "Fantasy Statblocks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "That's Cloudflare if you have installed their free program cloudflared",
+   "plugin": "cloudflared",
+   "type": "integrates"
+  },
+  {
+   "evidence": "otherwise localhost.run, through the ssh that comes with your computer",
+   "plugin": "localhost.run",
+   "type": "integrates"
+  },
+  {
+   "evidence": "DM Table starts another program: cloudflared or ssh",
+   "plugin": "ssh",
+   "type": "integrates"
+  },
+  {
+   "evidence": "It plays in YouTube's own player.",
+   "plugin": "YouTube",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "cloudflared",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "Fantasy Statblocks",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Virtual tabletop for tabletop RPGs: paste battle maps, move tokens with fog, run initiative fights, show a player screen, and invite players by link.",
+ "tags": [
+  "maps",
+  "initiative-tracker",
+  "statblocks",
+  "youtube",
+  "cloudflare",
+  "ssh"
+ ],
+ "textHash": "cc44674c8dafbf790ff56f49465f4cacf605f2f1"
+}

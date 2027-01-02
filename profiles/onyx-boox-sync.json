@@ -1,0 +1,76 @@
+{
+ "also": [
+  "import",
+  "export"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "watch folders for Boox exports",
+  "import highlights and annotations into vault notes",
+  "convert handwriting PDFs to lossless SVG",
+  "export notes as ePubs for Boox",
+  "transcribe handwriting to text optionally"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Folder watching outside the vault is desktop-only; on mobile imports come from inside the vault. ePub export works offline unless the note contains web images.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": "To remove the manual rename-and-move steps after exporting from an Onyx Boox so new exports become notes automatically.",
+ "primary": "integrations",
+ "problem": "Exporting from an Onyx Boox and getting the files into Obsidian requires manual renaming, moving and extraction.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "4c0b351834ce56d8669d22dc848a28717675fcc1",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "it delegates to the companion PDF2MACMD plugin",
+   "plugin": "PDF2MACMD",
+   "type": "integrates"
+  },
+  {
+   "evidence": "a modernized, rewritten take on the parsing logic in Akos Balasko's",
+   "plugin": "Akos Balasko's Onyx Boox Annotation & Highlight Extractor",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Anthropic or OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "PDF2MACMD",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Syncthing or BooxDrop",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Folder watcher that imports Onyx Boox highlights, handwriting and annotated PDFs into an Obsidian vault and exports notes as ePubs.",
+ "tags": [
+  "annotations",
+  "highlights",
+  "handwriting",
+  "ebooks",
+  "local-first",
+  "privacy"
+ ],
+ "textHash": "f3fab8547618ac7ec5ca86a071232a5d23543ee6"
+}

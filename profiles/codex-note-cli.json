@@ -1,0 +1,81 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Run Codex sessions from a note",
+  "Stream answers and approval cards into the note",
+  "Resume, fork and summarize Codex threads",
+  "Complete Codex commands, options and file paths",
+  "Open an interactive Codex terminal tab"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Callouts",
+   "Properties view"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a standalone command-line tool; it runs the Codex CLI from inside Obsidian notes.",
+ "extras": "Desktop only; tested on Linux, with macOS and Windows untested. Starts Codex CLI and other local programs; the plugin itself makes no network requests. Not affiliated with OpenAI.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Codex CLI work normally happens in a terminal, separate from the notes where instructions and results are kept.",
+ "profiledAt": "2026-11-30",
+ "provider": "Particle AI",
+ "readmeHash": "f5940229f541ddc16e1470e334b4ae61fc69ae33",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin starts the Codex CLI that you install yourself; it does not include or redistribute any OpenAI software.",
+   "plugin": "Codex CLI",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Codex CLI",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Python 3.8 or later",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Codex account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Note-based front end for Codex CLI that streams answers, approvals and file changes into the note.",
+ "tags": [
+  "codex",
+  "openai",
+  "cli",
+  "ai-agents",
+  "terminal",
+  "mcp",
+  "prompts"
+ ],
+ "textHash": "e1bba2efbf6b4918d1885725cb3dbd1eaa632ba2"
+}

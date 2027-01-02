@@ -1,0 +1,69 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Route pasted and dropped attachments into pattern-named folders",
+  "Rename attachments using token patterns such as note name, date, and properties",
+  "Collect existing attachments into configured folders and merge identical files",
+  "Delete attachments that nothing links, after confirmation",
+  "Move attachments along with renamed, moved, or deleted notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Documentation lives in an interactive demo vault browsable online, via the Open demo vault command, or as a release zip, rather than in the README itself.",
+ "intent": "improve",
+ "intentEvidence": "Until you choose, attachments stay where Obsidian puts them.",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "attachments",
+ "problem": "Obsidian saves every attachment to one default folder with generic names like Pasted image 20250101120000, and attachments do not follow their notes when notes move.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "caf97371d69222bc4ac1ad7e65de1d436d4c7d79",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "It asks for its companion, Advanced Rename and Delete Handler, and installs it in one click.",
+   "plugin": "Advanced Rename and Delete Handler",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Beta versions: install the latest beta with BRAT, by clicking Install via BRAT.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Advanced Rename and Delete Handler",
+   "optional": true
+  },
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Attachment manager that routes pasted and dropped files into token-pattern folders and names, and tidies existing attachments.",
+ "tags": [
+  "typora",
+  "filenames",
+  "rename",
+  "placeholders",
+  "duplicate-detection"
+ ],
+ "textHash": "dc15c2187eef5f553b5a78bcd40d66441bf5291e"
+}

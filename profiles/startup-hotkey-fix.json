@@ -1,0 +1,54 @@
+{
+ "also": [
+  "commands"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Queue Ctrl+T during startup",
+  "Queue Ctrl+P during startup",
+  "Open new tab after workspace loads",
+  "Open command palette after workspace loads"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Hotkeys",
+   "Command palette"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "No settings to configure; collects no telemetry, makes no network requests, and does not read or modify notes.",
+ "intent": "improve",
+ "intentEvidence": "an early Ctrl+T was handled but left no new tab after startup",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "hotkeys",
+ "problem": "In Obsidian 1.15.1 on Windows, pressing Ctrl+T before the workspace is ready can leave no new tab after startup.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "d36987953cd5a09f8af52d51a8c948303d4195dd",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Windows",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Windows startup fix that queues Ctrl+T and Ctrl+P presses during loading and runs them after the workspace is ready.",
+ "tags": [
+  "windows",
+  "command-palette",
+  "tabs",
+  "keyboard-navigation"
+ ],
+ "textHash": "6615255340147c71c9e85e65fc244bf92d217a73"
+}

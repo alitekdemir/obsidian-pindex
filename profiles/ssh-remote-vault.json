@@ -1,0 +1,64 @@
+{
+ "also": [
+  "files"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Mirror a remote folder into the vault over SFTP",
+  "Upload local edits automatically after typing stops",
+  "Pull remote changes on a schedule or on demand",
+  "Resolve conflicts in a side-by-side compare and merge window",
+  "Choose which remote folders sync"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a live remote filesystem mount: it keeps a synced mirror of the remote folder inside the local vault, with an optional experimental live mode.",
+ "extras": "Desktop only and requires Obsidian 1.13.2 or later; installed by building from source rather than from the community plugin list. An experimental live-mount mode replaces the vault's file layer for one folder and is meant for throwaway vaults. No ProxyJump or ProxyCommand support; remote changes are detected by polling.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Obsidian can only open a vault that is a local folder, and its search, links, graph and other plugins all depend on that, so the plugin keeps a synced mirror instead of mounting a remote filesystem.",
+ "primary": "syncing",
+ "problem": "Obsidian can only open a local folder, so notes stored on another computer cannot be browsed or edited directly from the vault.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "efce13dad2b77dcf18d419b86a0b2f9eb90ef379",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Conflicts open in a side-by-side compare and merge window, similar to Meld.",
+   "plugin": "Meld",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "SSH server (sshd with SFTP) on the remote machine",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "SSH key pair",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Syncs a remote folder of notes into a local vault mirror over SSH/SFTP, with a side-by-side compare and merge window for conflicts.",
+ "tags": [
+  "ssh",
+  "conflict-resolution",
+  "diff"
+ ],
+ "textHash": "7dbc0cdfb8cac6138d3d4c7190eaf5e68b3614be"
+}

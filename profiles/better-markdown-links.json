@@ -1,0 +1,144 @@
+{
+ "also": [
+  "links"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Write angle-bracket links for paths with spaces",
+  "Add leading ./ to relative links",
+  "Convert links in bulk across selection, note, folder or vault, on command or on save",
+  "Demote embeds to plain links",
+  "Resolve links strictly or by GitHub heading anchors"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Format converter",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a web-link formatter; it rewrites the paths and syntax of links to notes and files in the vault.",
+ "extras": "Formerly known as Better Markdown Links; the id better-markdown-links is kept internally so settings and hotkeys stay the same. Full documentation lives in an interactive demo vault browsable online or via the Open demo vault command. Rename and delete handling moved to Advanced Rename and Delete Handler in 5.0.0.",
+ "intent": "improve",
+ "intentEvidence": "The plugin extends Obsidian's own New link format setting with more formats",
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "formatting",
+ "problem": "Obsidian writes paths with spaces as %20-encoded links and relative links without a leading ./, which other editors misread as vault-root paths, and its link forms are inconsistent.",
+ "profiledAt": "2026-12-26",
+ "provider": "PrimeIntellect",
+ "readmeHash": "38c00b6bbe973df41a20e388710cfbf7dd0de992",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Alternative alias handling: explicit rewrite to a unique target",
+   "plugin": "Alias Linker",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative path policy: one format for all links, including Markdown",
+   "plugin": "Better Relative Wikilinks",
+   "type": "alternative"
+  },
+  {
+   "evidence": "demotes embeds to links rather than changing embed syntax",
+   "plugin": "Embed Link Converter",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Broader conversion: selections/folders, angle brackets, leading ./ and automatic save-time conversion",
+   "plugin": "Link Converter",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different subject: the paths and syntax of links to notes and files, not lists of web links",
+   "plugin": "Link Formatter",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative alias handling: explicit rewrites; optional note creation",
+   "plugin": "Logseq Style Alias",
+   "type": "alternative"
+  },
+  {
+   "evidence": "writes and resolves the same slugs for every generated or converted link, behind a setting",
+   "plugin": "Markdown Heading Links",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative space handling: angle-bracketed paths; spaces preserved",
+   "plugin": "Markdown Link Space Encoder",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps on creating missing notes, which here is an opt-in step of link conversion",
+   "plugin": "Missing Link File Creator",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Same goal for angle brackets; adds the other path formats and link syntax, selection, folder and vault scopes",
+   "plugin": "Pointificate Links",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Different subject: rewrites links to notes and files in the vault; fetches nothing from the web",
+   "plugin": "Smart Link Formatter",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Alternative unresolved-link handling: resolves via existing aliases or creates the note during conversion, with no dialog",
+   "plugin": "Unresolved Link Helper",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Overlaps on paths; other path formats and angle brackets; delegates move handling",
+   "plugin": "Update Relative Links",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Overlaps on save-time normalization: link paths regenerated from the resolved file; no display-text insertion",
+   "plugin": "Wikilink Helper",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Broader conversion scope: a selection, note, folder or vault to one syntax",
+   "plugin": "Wikilinks to MDLinks",
+   "type": "alternative"
+  },
+  {
+   "evidence": "install the latest beta with BRAT, by clicking Install via BRAT",
+   "plugin": "BRAT",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the rename and delete handling that moved to Advanced Rename and Delete Handler in 5.0.0",
+   "plugin": "Advanced Rename and Delete Handler",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "BRAT",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Link formatter that writes angle-bracket and relative Markdown links with title-based text, converts links in bulk, demotes embeds to links, and resolves GitHub heading anchors.",
+ "tags": [
+  "wikilinks",
+  "relative-paths",
+  "embeds",
+  "headings",
+  "github",
+  "aliases",
+  "autosave"
+ ],
+ "textHash": "a5c914f2f5a3cbc8b4358668dc7f0efc64baac1e"
+}

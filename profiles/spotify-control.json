@@ -1,0 +1,85 @@
+{
+ "also": [
+  "music",
+  "audio"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Control Spotify playback from a sidebar",
+  "Show time-synced lyrics from LRCLIB",
+  "Search and queue tracks, albums, playlists, shows and episodes",
+  "Insert the now-playing track or its lyrics into notes",
+  "Pin tracks and choose a playback device"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Playback control needs Spotify Premium and a developer app whose owner has Premium; free accounts can only use display and capture features when allowlisted on someone else's app. Mobile support is labelled preview, and on mobile OAuth tokens are stored in plaintext. Soloist is a separately downloaded Spotify executable that the plugin does not bundle, and it is unavailable on mobile and Intel Macs.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "People who listen to Spotify while writing in Obsidian have to leave the app to change tracks, read lyrics, or copy what is playing into a note.",
+ "profiledAt": "2026-12-01",
+ "provider": "Particle AI",
+ "readmeHash": "70c8b37ee5bb3c327d27c5a8a1f9977efc56fa06",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Optional Soloist support adds local desktop playback.",
+   "plugin": "Soloist",
+   "type": "integrates"
+  },
+  {
+   "evidence": "were informed by Spotifast's open-source integration; the TypeScript implementation here is independent",
+   "plugin": "Spotifast",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Spotify",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Spotify Client ID from a developer app (PKCE)",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Spotify Premium",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Soloist",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Soloist personal key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sidebar player that controls Spotify playback from Obsidian, with synced lyrics, queue, search, pins and capture of the current track into notes.",
+ "tags": [
+  "spotify",
+  "lyrics",
+  "playlists",
+  "podcasts",
+  "oauth"
+ ],
+ "textHash": "a05842dcec3a2972103bc4b9c1965a14e6fb4b06"
+}

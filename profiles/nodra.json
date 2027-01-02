@@ -1,0 +1,76 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Open vault in browser",
+  "Sync notes two-way across devices",
+  "Encrypt vault before upload",
+  "Manage connected devices",
+  "Keep version history"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Plugin is desktop-only (Windows, macOS, Linux); phone access is through Nodra Web in a browser. Do not run alongside Obsidian Sync, iCloud Drive, Dropbox, OneDrive, Syncthing or Git plugins. The sync server is closed-source; the plugin is MIT-licensed.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian vaults cannot be read or edited in a browser on devices where Obsidian is not installed.",
+ "profiledAt": "2026-12-17",
+ "provider": "Nvidia",
+ "readmeHash": "5bc17a39c53fe1fa61633fac040efff1cd9e768e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Running it next to Obsidian Sync, iCloud Drive, Dropbox, OneDrive, Syncthing or an auto-committing Git plugin creates duplicates.",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Free plan | Yes, forever (750 files or 200 MB) | 14-day trial",
+   "plugin": "Syncstone",
+   "type": "alternative"
+  },
+  {
+   "evidence": "zlsckqzllncgreukxhqt.supabase.co: Nodra's sign-in service (Supabase Auth)",
+   "plugin": "Supabase",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Payments are handled on nodranotes.com, in Nodra Web, through Stripe;",
+   "plugin": "Stripe",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Nodra account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Hosted service that opens your Obsidian vault in any browser and keeps it in two-way encrypted sync across devices.",
+ "tags": [
+  "end-to-end-encryption",
+  "encryption",
+  "two-way-sync",
+  "version-history",
+  "supabase"
+ ],
+ "textHash": "a47eb33700428528f5691f89a9a812fa2ab21379"
+}

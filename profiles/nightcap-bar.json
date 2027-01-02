@@ -1,0 +1,73 @@
+{
+ "also": [
+  "theming"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Add back, forward, new tab, split and zoom buttons to the tab row",
+  "Show file icons, extensions and a Markdown icon in tabs",
+  "Show relative line numbers when line numbers are enabled",
+  "Add sidebar, outline, search, cursor position, language and Git branch items to the status bar",
+  "Colour new, changed and deleted files in the file panel using Git status"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Themes and CSS snippets"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a general toolbar plugin; it adds its buttons and status bar items only while the Nightcap theme is active.",
+ "extras": "Desktop only; adds no commands or hotkeys; each feature group has its own toggle, all on by default. Git colours need the Git plugin to be reading status, and the branch is shown only when the vault folder is the root of a Git repository. The interface font in the screenshots is not included.",
+ "intent": "improve",
+ "intentEvidence": "The companion plugin of the Nightcap theme for Obsidian.",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "interface",
+ "problem": "The Nightcap theme alone cannot add tab row buttons, relative line numbers, status bar items or Git colouring to the interface.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "63913f620fed31d314e8474273a8a3c44f03932d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The companion plugin of the Nightcap theme for Obsidian.",
+   "plugin": "Nightcap theme",
+   "type": "extends"
+  },
+  {
+   "evidence": "With the Git plugin on, the branch is a button that opens its Switch branch command.",
+   "plugin": "Git plugin",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The look comes from the Nightcap theme, which is based on Vesper by Rauno Freiberg.",
+   "plugin": "Vesper",
+   "type": "inspired"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Nightcap theme",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Git plugin",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Companion plugin for the Nightcap theme that adds tab row buttons, tab icons, relative line numbers, status bar items and Git colours, only while that theme is active.",
+ "tags": [
+  "tabs",
+  "line-numbers"
+ ],
+ "textHash": "d4b63648472bda4ab3f6dee260241e7d9a8f4da9"
+}

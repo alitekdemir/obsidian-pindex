@@ -1,0 +1,98 @@
+{
+ "also": [
+  "ocr"
+ ],
+ "audience": [
+  "academics"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Scan screenshots and PDFs into LaTeX",
+  "Recognize handwritten equations",
+  "Edit formulas visually in Obsidian",
+  "Insert formulas from a searchable library",
+  "Convert PDF pages to Markdown notes"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Math",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Freemium cloud model with trial and monthly credits; self-hosted scanning is free; the visual editor is open source (MIT).",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "math",
+ "problem": "Getting equations into Obsidian requires a screenshot-to-browser-to-copy-to-paste loop, and typing LaTeX by hand is slow.",
+ "profiledAt": "2026-12-19",
+ "provider": "Nvidia",
+ "readmeHash": "c221434444eba87d763aa3f89e369e89d1b18ee4",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "MathLive by Arno Gourdol, the math editor this plugin is built on",
+   "plugin": "MathLive by Arno Gourdol",
+   "type": "extends"
+  },
+  {
+   "evidence": "LaTeX-OCR by Lukas Blecher, for self-hosted scanning",
+   "plugin": "LaTeX-OCR",
+   "type": "integrates"
+  },
+  {
+   "evidence": null,
+   "plugin": "Quick Latex",
+   "type": "extends"
+  },
+  {
+   "evidence": "MathLive works alongside Latex Suite instead of fighting it.",
+   "plugin": "Latex Suite",
+   "type": "extends"
+  },
+  {
+   "evidence": null,
+   "plugin": "Mathpix",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Claude by Anthropic writes it.",
+   "plugin": "Claude",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "MathLive account",
+   "optional": true
+  },
+  {
+   "kind": "paidService",
+   "name": "MathLive cloud plan",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "MathLive API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Math OCR scanner and visual LaTeX equation editor that converts screenshots, PDFs and handwriting into editable inline and block math in Obsidian.",
+ "tags": [
+  "handwriting",
+  "claude",
+  "self-hosted",
+  "freemium"
+ ],
+ "textHash": "edea086ae3c97e729ace1fcf1db30ba26787d635"
+}

@@ -1,0 +1,73 @@
+{
+ "also": [
+  "integrations",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Pull Memos entries into daily notes",
+  "Push notes or selections to Memos",
+  "Round-trip attachments between vault and Memos",
+  "Update only marked sync blocks",
+  "Polish text and generate tags with AI"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian 1.8.7+; access token is stored in the system keychain on Obsidian 1.11.4+; AI features need an OpenAI-compatible chat-completions endpoint and never run automatically on pull.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to pull self-hosted Memos entries into daily notes or push notes back without overwriting the user's own writing.",
+ "profiledAt": "2026-12-25",
+ "provider": "Particle AI",
+ "readmeHash": "b5df9ffa85a4671857970daf6159264dd3a0496b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "syncs your self-hosted Memos into your vault as daily notes, and pushes your notes back as Memos",
+   "plugin": "Memos",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Self-hosted Memos server",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Memos access token",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI-compatible API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Syncs self-hosted Memos into daily notes and pushes notes back, with attachments, marked-block updates and optional AI polish and tagging.",
+ "tags": [
+  "self-hosted",
+  "daily-notes",
+  "auto-tagging",
+  "openai-compatible",
+  "prompts"
+ ],
+ "textHash": "20c0c9649dd938923dc6dd317bedcc3b4ffb069d"
+}

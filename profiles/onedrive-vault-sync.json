@@ -1,0 +1,72 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync the vault bidirectionally with a OneDrive App Folder",
+  "Keep multiple devices in sync via OneDrive",
+  "Detect renames and merge conflicts with 3-way merge",
+  "Encrypt files end-to-end with a password",
+  "Schedule auto sync and skip large files or regex-matched paths"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Unofficial and not a Microsoft or Obsidian product; supports OneDrive personal accounts only (no business/enterprise), and there is no background sync after Obsidian is closed. Sync-core code retains the upstream PolyForm Strict 1.0.0 license.",
+ "intent": "alternative",
+ "intentEvidence": "OneDrive Vault Sync is forked from remotely-save v0.5.25 and adapted to OneDrive only.",
+ "lifecycle": null,
+ "model": "z-ai/glm-5.3:free@v4",
+ "motivation": "To offer a free alternative to Obsidian Sync, running on the OneDrive personal free tier instead of a paid sync subscription.",
+ "primary": "syncing",
+ "problem": "Obsidian's official Sync is a paid subscription, and users with existing OneDrive storage lack a free way to keep one vault consistent across devices.",
+ "profiledAt": "2026-12-17",
+ "provider": "Decart",
+ "readmeHash": "ad629c778a8739d06082b332224395fad8a0b54d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "OneDrive Vault Sync is forked from remotely-save v0.5.25 and adapted to OneDrive only.",
+   "plugin": "remotely-save",
+   "type": "fork"
+  },
+  {
+   "evidence": "Free alternative to Obsidian Sync.",
+   "plugin": "Obsidian Sync",
+   "type": "alternative"
+  },
+  {
+   "evidence": "it only talks to OneDrive through Microsoft's public Graph API",
+   "plugin": "OneDrive",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "Personal Microsoft account (OneDrive personal)",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Fork of Remotely Save that syncs an Obsidian vault bidirectionally with a personal OneDrive App Folder across devices.",
+ "tags": [
+  "onedrive",
+  "two-way-sync",
+  "end-to-end-encryption",
+  "conflict-resolution",
+  "oauth",
+  "scheduling"
+ ],
+ "textHash": "0147fd609a7d1c411fcb2f5e5126b731b1c51824"
+}

@@ -1,0 +1,64 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with an AI in a sidebar using the current note, folder or vault as context",
+  "Rewrite selected text inline with diff preview and apply",
+  "Run one-click full-note polish, proofread, translate and summarize",
+  "Review notes for structure, tone and summary",
+  "Connect to DeepSeek, Qwen, GLM, SiliconFlow or a custom OpenAI-compatible endpoint"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Web viewer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an autonomous agent that edits notes on its own; AI actions run only on text you select or commands you trigger.",
+ "extras": "API key is kept in the system keychain via Obsidian secretStorage by default, falling back to plain text in data.json with a notice; web search works only with Qwen/DashScope; reading web viewer tabs as context is desktop-only and can be switched off; on mobile, stopping generation ends the display but cannot cancel the in-flight request; no telemetry.",
+ "intent": "alternative",
+ "intentEvidence": "Compared to Copilot-style plugins, FleurPilot is designed around how Chinese users actually work",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author found that most Obsidian AI plugins are built for English-first users and wanted Chinese to be the first-class language of the UI, prompts and workflow.",
+ "primary": "ai",
+ "problem": "Most Obsidian AI plugins are English-first, leaving Chinese writers with translated interfaces and no preconfigured access to Chinese model providers.",
+ "profiledAt": "2026-12-27",
+ "provider": "Particle AI",
+ "readmeHash": "5f8f1266a5ed0d6b36b2201806f7d5c6db5d8fd5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Compared to Copilot-style plugins, FleurPilot is designed around how Chinese users actually work",
+   "plugin": "Copilot",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "API key for the chosen model provider",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "AI writing companion with a chat sidebar, inline rewriting of selected text with diff preview, and one-click full-note polish, proofread, translate and analysis skills.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "chinese",
+  "deepseek",
+  "openai-compatible",
+  "translation",
+  "proofreading",
+  "byok"
+ ],
+ "textHash": "a7bacfcc6b002a17bd896e0acdde9c7c2f120c75"
+}

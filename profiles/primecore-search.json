@@ -1,0 +1,72 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Search notes, full text, tags, properties, bookmarks and links",
+  "Match Chinese text and pinyin filenames, aliases and headings",
+  "Search commands and the web from the same bar",
+  "Save filter rules as reusable presets",
+  "Embed search bars in notes and dashboards"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Plugin controls are currently in Chinese only; manual install from release files (main.js, manifest.json, styles.css). Optional AI search sends queries to third-party providers and stores keys in data.json; web suggestions can be disabled.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "search",
+ "problem": "Obsidian's built-in search covers vault notes but not commands, web results or pinyin/CJK filename matching, and it cannot be embedded in a note or dashboard.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "27422d5dea3b22b8d464129cbcf5625ec71cc8d2",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "No Dataview or icon plugin is required.",
+   "plugin": "Dataview",
+   "type": "replaces"
+  },
+  {
+   "evidence": "sends your question to the providers you select (Tavily, Exa, Jina AI Search, or a custom endpoint)",
+   "plugin": "Tavily",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Tavily, Exa or Jina AI Search API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "AI search provider account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Unified search bar for notes, full text, tags, properties, links, commands and the web, with CJK and pinyin matching.",
+ "tags": [
+  "cjk",
+  "chinese",
+  "pinyin",
+  "fuzzy-search",
+  "web-search",
+  "command-palette"
+ ],
+ "textHash": "ae6f4d8f23063d833fa8fa253530518ae4bf3830"
+}

@@ -1,0 +1,84 @@
+{
+ "also": [
+  "data",
+  "visualization"
+ ],
+ "audience": [
+  "gamers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Browse a cover wall of games with status tabs, platform filters, search and sorting",
+  "Sync owned titles, playtime and trophy or achievement summaries from four platforms on desktop",
+  "Merge or split the same game played on several platforms into one card",
+  "Rate, review and set status on games, linking vault notes with @ and [[ autocomplete",
+  "Add games manually with optional Bangumi metadata lookup"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Platform syncing is desktop-only; mobile devices read library data synced through Obsidian Sync or another vault sync method. Platform credentials are kept in desktop localStorage and never written into vault files. Nintendo Switch sync depends on a third-party open-source signing service, and Switch games can be added manually instead. Community plugin listing is pending approval, so manual installation is documented.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "null",
+ "primary": "integrations",
+ "problem": "Obsidian has no place to keep a multi-platform game library with playtime, trophies, ratings and reviews alongside your notes.",
+ "profiledAt": "2026-12-06",
+ "provider": "Particle AI",
+ "readmeHash": "9569d2f9f7e2306087c0f224caafed2f316347ba",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "optional metadata lookup via Bangumi",
+   "plugin": "Bangumi",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Steam",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Steam Web API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "PlayStation Network",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Nintendo Account",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Microsoft account (Xbox Live)",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Cover-wall game library that syncs playtime, trophies and achievements from Steam, PlayStation, Switch and Xbox into your vault.",
+ "tags": [
+  "steam",
+  "cover-art",
+  "gallery",
+  "dashboard",
+  "statistics",
+  "obsidian-sync",
+  "backlog"
+ ],
+ "textHash": "b347595e3926f1a8e1cac6f30fe91195b2386f70"
+}

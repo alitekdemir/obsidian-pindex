@@ -1,0 +1,71 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with an agent about a note and its sources",
+  "Add sources from files, links, or drag-and-drop",
+  "Fact-check the note with Check my note",
+  "Apply or reject AI edits to the note",
+  "Search the web with visible citations"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Note composer"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not an ebook or library reader; it chats with an AI agent about a note and its sources.",
+ "extras": "Desktop only. Your note, checked sources and chat are sent to the chosen AI provider. Renaming a note while Obsidian is closed disconnects its chat.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian gives no way to ask an AI agent questions grounded in a note and its sources with verifiable, clickable citations.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "cbc8d987be2bf9f54109198a1dd19948df11ab61",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "paste your Gemini or OpenRouter key",
+   "plugin": "Gemini",
+   "type": "integrates"
+  },
+  {
+   "evidence": "OpenRouter charges credit for it.",
+   "plugin": "OpenRouter",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Gemini or OpenRouter API key",
+   "optional": false
+  },
+  {
+   "kind": "paidService",
+   "name": "Paid Gemini key for web search",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 4
+ },
+ "summary": "Agent chat over an Obsidian note and its sources with clickable citations, fact-checking, and AI edits.",
+ "tags": [
+  "ai-chat",
+  "citations",
+  "web-search",
+  "gemini",
+  "openrouter"
+ ],
+ "textHash": "a61a7a866104af5adfd6dc4dcb0f761e3cc0558b"
+}

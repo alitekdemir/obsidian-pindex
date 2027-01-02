@@ -1,0 +1,63 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault via rclone bisync, push, and pull",
+  "Trigger automatic sync on startup, interval, and file changes",
+  "Show real-time progress and logs",
+  "Manage .rcloneignore rules",
+  "Run dry-run and cancel sync"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Warns that sync modes can overwrite or delete files; advises backing up the vault and running Dry Run before first sync and avoiding simultaneous sync tools.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian has no built-in way to sync a vault to an rclone remote with automatic triggers and live progress.",
+ "profiledAt": "2026-12-15",
+ "provider": "Meta",
+ "readmeHash": "b3a7224080f99bf0e104eeb9e3472cb2323e7e8a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "syncs your vault using your local rclone binary",
+   "plugin": "rclone",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "rclone",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Desktop plugin that syncs a vault via a local rclone binary with bisync, push, pull, auto-sync, and progress logs.",
+ "tags": [
+  "two-way-sync",
+  "one-way-sync",
+  "cli",
+  "s3",
+  "onedrive",
+  "google-drive",
+  "progress-bar"
+ ],
+ "textHash": "3e02ad1cde19b97cf8ea4a03fb6e318834b4b6b7"
+}

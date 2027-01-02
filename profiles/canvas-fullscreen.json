@@ -1,0 +1,52 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Maximize an entire Canvas in the Obsidian work area",
+  "Maximize a selected group or selected cards",
+  "Show a Canvas or selection in OS fullscreen",
+  "Restore the original viewport with Esc or a second click",
+  "Choose the display mode in plugin settings"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not only OS fullscreen: the default mode maximizes the Canvas inside the Obsidian work area.",
+ "extras": "Desktop only, requires Obsidian 1.15.1 or later; relies on Canvas internal APIs so compatibility after Obsidian updates is not guaranteed; pop-out windows are unsupported; makes no network requests or telemetry and does not write notes.",
+ "intent": "improve",
+ "intentEvidence": "Click the expand icon next to the built-in zoom-to-selection icon in the selection toolbar.",
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "canvas",
+ "problem": "Obsidian's Canvas offers no one-click way to enlarge a whole canvas or a selection to fill the work area or the screen.",
+ "profiledAt": "2026-11-28",
+ "provider": "Particle AI",
+ "readmeHash": "a52c6f46c9966fc7a1365dac53db585c90ea9e74",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Do not enable the older canvas-fullscreen-trial plugin at the same time.",
+   "plugin": "canvas-fullscreen-trial",
+   "type": "replaces"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Adds expand icons that maximize a whole Canvas or a selected group or cards inside the Obsidian work area or in OS fullscreen, with Esc to restore.",
+ "tags": [
+  "fullscreen",
+  "zoom"
+ ],
+ "textHash": "f045991b3224e404ecc7f21b9b7adf4870726d5a"
+}

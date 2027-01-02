@@ -1,0 +1,96 @@
+{
+ "also": [
+  "calendar",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Builds morning briefings and evening reviews from vault tasks",
+  "Shows tasks in day, week, month and agenda calendar views",
+  "Chats with an AI assistant that proposes note and task changes",
+  "Runs configurable AI actions on selected note text",
+  "Awards coins, trophies and streaks for completed tasks"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Task lists",
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a vault or knowledge-management tool; it plans tasks from existing notes and adds a calendar and AI assistant.",
+ "extras": "Full guide is in a separate GUIDE.md; part of the code was written with AI tools; every major feature can be switched off; API keys are kept in Obsidian's secret storage; Google Calendar sign-in is desktop only.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author built the plugin for their own vault, with part of the code written using AI tools.",
+ "primary": "tasks",
+ "problem": "Tasks spread across vault notes have no daily planning view, no calendar, and no assistant that can act on them.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "28e5e00b0a75b88aa0ff88734f4bfed8b3c35e4a",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "The plugin reads and writes the Tasks format",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Eisenhower quadrants with TaskMatrix-style tags (#tm/q1…#tm/q4)",
+   "plugin": "TaskMatrix",
+   "type": "integrates"
+  },
+  {
+   "evidence": "optionally, your Google Calendar events",
+   "plugin": "Google Calendar",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama or LM Studio to keep everything on your machine, no key needed",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Ollama or LM Studio to keep everything on your machine, no key needed",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "API key for Gemini, OpenAI, OpenRouter or Infomaniak",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Google Calendar",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama or LM Studio",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 2
+ },
+ "summary": "Task planning suite that builds morning briefings from vault tasks, shows them on a calendar, and adds an AI assistant that can edit notes.",
+ "tags": [
+  "tasks-plugin",
+  "ai-chat",
+  "daily-notes",
+  "google-calendar",
+  "ollama",
+  "gamification",
+  "eisenhower-matrix",
+  "whisper"
+ ],
+ "textHash": "4ee49f5c68762f8b17cfdf4f016625b23c180074"
+}

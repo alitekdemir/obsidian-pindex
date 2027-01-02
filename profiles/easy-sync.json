@@ -1,0 +1,66 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync vault files across devices through OneDrive",
+  "Switch between two-way and one-way sync modes",
+  "Detect and resolve file conflicts with keep-local, keep-cloud, or keep-both options",
+  "Selectively sync Obsidian settings, themes, snippets, and community plugins",
+  "Free local space by keeping attachments cloud-only and downloading them later"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "full"
+ },
+ "disambiguation": null,
+ "extras": "Open source under MIT; no end-to-end encryption; WebDAV and LAN acceleration are experimental; requires Obsidian 1.11.4 or later.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Obsidian vaults need to stay consistent across computers, phones, and tablets without a server or complex setup.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "3321f01da37665f52a815f498bf1ff3e636fb95d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "sign in to OneDrive and sync",
+   "plugin": "OneDrive",
+   "type": "integrates"
+  },
+  {
+   "evidence": "EasySync checks the OneDrive app folder for a Remotely Save repository with the same vault name",
+   "plugin": "Remotely Save",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "account",
+   "name": "OneDrive account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "OneDrive-based sync plugin that keeps an Obsidian vault in sync across devices, with two-way or one-way modes and conflict handling.",
+ "tags": [
+  "onedrive",
+  "conflict-resolution",
+  "two-way-sync",
+  "one-way-sync",
+  "webdav"
+ ],
+ "textHash": "5a37c7a46525b800058d6e1393d967ffadce04d7"
+}

@@ -1,0 +1,74 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with notes and canvases through tool calls",
+  "Search the vault with keyword plus semantic hybrid search",
+  "Read PDF, Word, and image files as context",
+  "Create and edit notes and canvas cards with write confirmation",
+  "Manage multiple conversation sessions with rename, search, and export"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Canvas",
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "README is bilingual (English and Chinese) and documents limits, privacy, and setup. Scanned PDFs are not OCR'd and legacy .doc is unsupported; images need a vision-capable model. API keys, embeddings cache, and write backups live in the plugin folder, so the README advises excluding them from vault sync.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Obsidian has no built-in way to ask an AI about vault contents without pasting notes, and no assistant that can look up, create, or edit notes and canvas cards on request.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "a106981e82b0ee191626fe91c9241c039d507ccc",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "defaults to an OpenAI-compatible endpoint (OpenCode Go) and can be pointed at any compatible API",
+   "plugin": "OpenCode Go",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenAI-compatible chat and embeddings endpoint",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Chat provider API key",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Embedding provider API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "AI chat assistant that reads and writes vault notes and canvases through tool calls, with sessions, hybrid search, and your own OpenAI-compatible provider.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "openai-compatible",
+  "tool-calling",
+  "semantic-search",
+  "rag",
+  "byok"
+ ],
+ "textHash": "c9857fe4c85f593ccd12a2bb690a98cebe21f802"
+}

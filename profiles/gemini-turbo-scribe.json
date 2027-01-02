@@ -1,0 +1,71 @@
+{
+ "also": [
+  "editing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with AI models in a sidebar or editor tab",
+  "Run parallel tool calls and batch file writes, edits, appends and frontmatter updates",
+  "Compact conversation history and cache prompts to cut token use",
+  "Transcribe audio recordings into structured Markdown notes",
+  "Rewrite, explain, summarize and complete text from the editor"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not only a transcription tool despite the name; it is a full AI chat assistant that also transcribes audio.",
+ "extras": "API keys are stored in Obsidian's Keychain; no telemetry is used; explicit context caching is off by default for free-tier API keys; distributed as a beta via BRAT.",
+ "intent": "alternative",
+ "intentEvidence": "clean-room rewrite focused on parallel tool calling, multi-provider flexibility, and minimal token/request overhead",
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built as a clean-room rewrite focused on parallel tool calling, multi-provider flexibility, and minimal token and request overhead.",
+ "primary": "ai",
+ "problem": "AI assistants in Obsidian spend many tokens and requests on sequential tool calls and long chat histories, and usually lock users to one provider.",
+ "profiledAt": "2026-12-30",
+ "provider": "Particle AI",
+ "readmeHash": "4084fc0f75c3662d148d3929c31e2aefdfcd0cac",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Inspired by Gemini Scribe by Allen Hutchison",
+   "plugin": "Gemini Scribe",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Install the BRAT community plugin in Obsidian.",
+   "plugin": "BRAT",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "AI provider API key (Gemini, OpenAI, OpenRouter, Groq, Anthropic)",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 3
+ },
+ "summary": "AI chat assistant for Obsidian with parallel tool calling, batch file edits, context compaction, and support for several AI providers.",
+ "tags": [
+  "ai-chat",
+  "llm",
+  "gemini",
+  "openai",
+  "ollama",
+  "claude",
+  "transcription"
+ ],
+ "textHash": "9f741c74ad6aee8e9b69baa0aec9ba2d4f28b532"
+}

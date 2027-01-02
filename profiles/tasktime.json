@@ -1,0 +1,87 @@
+{
+ "also": [
+  "tasks"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Drag tasks from daily notes onto day, week and month calendars",
+  "Resize, move and copy scheduled entries, updating Markdown",
+  "Record actual time with an activity timer",
+  "Group and color categories by tag",
+  "Compare workload and availability across planning cycles"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Pomodoro or timer app; its main job is placing tasks and events on calendars, though it includes an optional activity timer.",
+ "extras": "Requires Obsidian 1.13.4 or later; works locally with no network requests or telemetry; MIT licensed; full user guide and upgrade notes are hosted outside the README.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "calendar",
+ "problem": "Tasks in daily notes have no times, so planning a day or week means hand-editing Markdown to assign, move and resize slots.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "92edb0b794428a3c50c37ca5a540bb5629efe980",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Day Planner can share timed entries when both plugins use the same notes and heading.",
+   "plugin": "Day Planner",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Tasks tags, emoji metadata, recurrence text, and block references stay in your notes.",
+   "plugin": "Tasks",
+   "type": "integrates"
+  },
+  {
+   "evidence": "The interface takes inspiration from Day Planner Enhanced.",
+   "plugin": "Day Planner Enhanced",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Daily Notes, Periodic Notes, and Journals provide the notes where you plan.",
+   "plugin": "Periodic Notes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "For Journals, select the daily journal and, optionally, a weekly journal.",
+   "plugin": "Journals",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "Daily Notes or Periodic Notes",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Tasks",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Calendar planner that turns tasks and events in daily and weekly notes into day, week and month schedules, writing times back to Markdown.",
+ "tags": [
+  "daily-notes",
+  "time-blocking",
+  "scheduling",
+  "time-tracking",
+  "recurring-events",
+  "periodic-notes"
+ ],
+ "textHash": "c9ae0b360c8340b16d4dd73eaf8071333cb7f649"
+}

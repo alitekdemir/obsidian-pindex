@@ -1,0 +1,75 @@
+{
+ "also": [
+  "tasks",
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Send note lines or selections to OpenTodo as tasks",
+  "Parse checkbox and quick-add task syntax into fields",
+  "Link tasks back to their origin notes and repair links after renames",
+  "Queue tasks offline and send them when the server is reachable",
+  "Two-way sync a vault folder of task files with OpenTodo"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a task manager inside Obsidian; it sends lines to a self-hosted OpenTodo server and syncs a task folder with it.",
+ "extras": "Requires Obsidian 1.8.7 or newer; the API token is stored in Obsidian's device storage rather than the vault's data.json; the README's table of manual device runs is still marked not yet run.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Lines captured in notes stay trapped there, with no way to push them to a self-hosted task server and keep the two in step.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "97c97bcab1640a4d213a03699e235af99af01d6f",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Tasks",
+   "type": "extends"
+  },
+  {
+   "evidence": "in two-way sync with OpenTodo, with the files and rules of ot vault",
+   "plugin": "ot vault",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "OpenTodo server (0.19.1 or newer)",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "OpenTodo account",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenTodo API token with Full scope",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Sends note lines to a self-hosted OpenTodo server as tasks that link back to the note, and two-way syncs a folder of task files.",
+ "tags": [
+  "self-hosted",
+  "two-way-sync",
+  "offline",
+  "end-to-end-encryption",
+  "tasks-plugin"
+ ],
+ "textHash": "b39885f1d9b24e710dd2e528efecfb555fd49f14"
+}

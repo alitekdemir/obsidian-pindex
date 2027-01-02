@@ -1,0 +1,50 @@
+{
+ "also": [
+  "formats"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Preview HEIC and HEIF images",
+  "Embed HEIC images in notes",
+  "Zoom and pan HEIC images",
+  "Convert HEIC images to PNG"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Embeds",
+   "Files"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Desktop only; decoding is local via bundled libheif/WebAssembly with no network requests, and HDR/10-bit images are tone-mapped to 8-bit sRGB.",
+ "intent": "improve",
+ "intentEvidence": "This plugin uses a FileView plus transform, reproducing the native interactions.",
+ "lifecycle": "experimental",
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "images",
+ "problem": "Obsidian's Chromium has no HEVC/HEIF decoder, so .heic files open as a blank tab and embeds render as a dead file card.",
+ "profiledAt": "2026-12-08",
+ "provider": "Google",
+ "readmeHash": "35f4b03a81bb36686e3568ebefd8ef3ff5cc31b2",
+ "readmeSource": "README.md",
+ "relations": [],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "HEIC image viewer that decodes .heic and .heif files in Obsidian with zoom, pan, note embeds, and PNG conversion.",
+ "tags": [
+  "heic",
+  "image-viewer",
+  "embeds",
+  "png",
+  "jpeg",
+  "zoom"
+ ],
+ "textHash": "31c4f8c0bdd37b2c39350985fed49357fcab7721"
+}

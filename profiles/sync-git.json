@@ -1,0 +1,66 @@
+{
+ "also": [
+  "syncing"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "sync vault files across devices",
+  "resolve three-way conflicts",
+  "detect offline status",
+  "normalize line endings",
+  "store GitHub tokens securely"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a Git client; it syncs via GitHub's REST API without requiring local Git.",
+ "extras": "Detailed setup, authentication modes, commands, and troubleshooting are in USAGE.md; the README does not include usage examples.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "nvidia/nemotron-3.5-super-vl:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to sync vaults across desktop and mobile without installing Git locally.",
+ "profiledAt": "2026-12-18",
+ "provider": "Nvidia",
+ "readmeHash": "ad55e74946d4fccbfc7bdd559a8e77a5236972e0",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Upload, download, and commit vault files to a private GitHub repository",
+   "plugin": "GitHub",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "GitHub",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Personal Access Token",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Vault sync plugin that syncs Obsidian notes across devices using GitHub's REST API without local Git.",
+ "tags": [
+  "github",
+  "rest-api",
+  "offline",
+  "local-first",
+  "privacy"
+ ],
+ "textHash": "143d2ad432342c2b712e21772d4f66d0d2ffb706"
+}

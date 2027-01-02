@@ -1,0 +1,78 @@
+{
+ "also": [
+  "audio",
+  "video"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Upload pasted or dropped audio, video, and images to PicList, S3, or Alibaba Cloud OSS",
+  "Insert cloud links (Markdown images, audio/video tags) in place of local embeds",
+  "Upload existing local media embeds to OSS and replace them with cloud links",
+  "Rotate, crop, and manage cloud images and media from right-click menus",
+  "Refresh expiring presigned links and clean up orphan bucket objects"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Files",
+   "Embeds"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a replacement for Image Auto Upload; it coexists with it and leaves images to that plugin when both are enabled.",
+ "extras": "Stores AccessKey ID/Secret as plain text in data.json unless master-password encryption is enabled; the PicList backend is desktop-only (127.0.0.1) while the built-in S3/OSS backends work on mobile.",
+ "intent": "improve",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian saves pasted or dropped media as local attachments with ![[file]] embeds instead of uploading to a cloud host, and the existing PicList upload workflow covers images only.",
+ "profiledAt": "2026-12-20",
+ "provider": "PrimeIntellect",
+ "readmeHash": "ec013d105c3e0399d6066e72e3ee705af63efb7d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": null,
+   "plugin": "Image Auto Upload",
+   "type": "extends"
+  },
+  {
+   "evidence": "The event handling, placeholder replacement and webUtils.getPathForFile approach were inspired by obsidian-image-auto-upload-plugin (MIT).",
+   "plugin": "obsidian-image-auto-upload-plugin",
+   "type": "inspired"
+  },
+  {
+   "evidence": "Upload audio, video, and images to a local PicList instance by pasting or dropping files into the editor",
+   "plugin": "PicList",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "PicList",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "S3 or Alibaba Cloud OSS AccessKey ID/Secret",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Media uploader that sends pasted or dropped audio, video, and images to PicList, S3, or Alibaba Cloud OSS and inserts the cloud links into notes.",
+ "tags": [
+  "image-hosting",
+  "s3",
+  "drag-and-drop",
+  "clipboard",
+  "self-hosted"
+ ],
+ "textHash": "46e0b171aa24c92499359144f4c651315b722a36"
+}

@@ -1,0 +1,86 @@
+{
+ "also": [
+  "formats",
+  "integrations"
+ ],
+ "audience": [
+  "students"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "View Word, Excel and PowerPoint files in Obsidian",
+  "Open documents in LibreOffice for editing with automatic reload",
+  "Send whole documents or a selected region to Claude to solve exercises",
+  "Write Claude answers into notes with Obsidian formatting",
+  "Generate summary, handout or presentation PDFs"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Daily notes",
+   "Bases"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a flashcard or spaced-repetition tool; it views Office documents and has Claude solve exercises into notes.",
+ "extras": "Desktop only, Obsidian 1.11.4 or newer. Previews are cached outside the vault in ~/.cache/obsidian-study-desk. API-key use is billed per request. README is in German with an English disclosure section.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "ai",
+ "problem": "Office study materials and exercise sheets live outside Obsidian, so viewing them, solving tasks and keeping the solutions in the vault means switching apps and copying results by hand.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "47afb8821fafac1c426771b69c022266c7d0c366",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Claude Code (claude, angemeldet) oder ein API-Key von Anthropic",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Obsidians eigener PDF-Viewer (oder PDF++), ergänzt um die Claude-Knöpfe",
+   "plugin": "PDF++",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "LibreOffice",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Anthropic API key",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Claude account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 3
+ },
+ "summary": "Views Word, Excel and PowerPoint files inside Obsidian and has Claude solve exercises or write into notes, saving results as vault notes.",
+ "tags": [
+  "claude",
+  "claude-code",
+  "docx",
+  "excel",
+  "pptx",
+  "api-key"
+ ],
+ "textHash": "64b90db6225e6431e49b8830eeaa3d5ce4b1e59c"
+}

@@ -1,0 +1,63 @@
+{
+ "also": [
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with local Ollama models in a side panel",
+  "Stream answers from Ollama via /api/chat",
+  "Load models via /api/tags dropdown",
+  "Load system prompts from vault .md files",
+  "Track context-window usage via num_ctx"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Only two network requests, both to the Ollama endpoint; no other server is contacted. Chat history is not saved; per-note prompt mappings live in prompt-mappings.json in the plugin folder.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": "experimental",
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Obsidian has no built-in way to chat with a local LLM, so users must leave the app to talk to a local Ollama model.",
+ "profiledAt": "2027-01-01",
+ "provider": "PrimeIntellect",
+ "readmeHash": "54b9e91ac1d7e7465fa86c319aafca574ece40bf",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "adds a chat side panel backed by a local Ollama server",
+   "plugin": "Ollama",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": false
+  },
+  {
+   "kind": "externalApp",
+   "name": "Node.js",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Chat side panel for Obsidian backed by a local Ollama server, with streaming answers, model and prompt dropdowns, and per-note prompt memory.",
+ "tags": [
+  "ollama",
+  "local-llm",
+  "ai-chat",
+  "prompts"
+ ],
+ "textHash": "b0d4f79c9c603afa2fa93fe6e1b74ddde7098bb6"
+}

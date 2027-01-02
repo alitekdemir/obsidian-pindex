@@ -1,0 +1,103 @@
+{
+ "also": [
+  "visualization",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Log tick-box and number habits",
+  "Track streaks and 7/30-day rates",
+  "Show week grid, heatmap and line charts",
+  "Embed habit view in notes",
+  "Provide AI coach messages and chat"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Coach is off by default and desktop-only for Claude Code/Codex; habit data is stored in a single vault note (Apollo/habits.md) and survives uninstalling.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "tasks",
+ "problem": "Obsidian has no built-in page for logging daily habits with streaks, rates and charts.",
+ "profiledAt": "2026-12-11",
+ "provider": "Google",
+ "readmeHash": "93dd1e67ba52f0972d0aa354f74805b1126a713d",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "In Apollo pick Claude Code and press Test.",
+   "plugin": "Claude Code",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Pick Codex and press Test. Apollo runs codex exec in a temporary folder, read-only.",
+   "plugin": "Codex",
+   "type": "integrates"
+  },
+  {
+   "evidence": "In Apollo pick Ollama (local), type the model name (e.g. qwen3.5:4b) and press Test.",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "In Apollo pick LM Studio / local server.",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Codex",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Ollama",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "LM Studio",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "Claude account",
+   "optional": true
+  },
+  {
+   "kind": "account",
+   "name": "ChatGPT/OpenAI account",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Habit tracker page with streaks, charts, photos and messages, plus an optional AI coach using Claude Code, Codex or a local model.",
+ "tags": [
+  "habit-tracking",
+  "streaks",
+  "heatmap",
+  "claude-code",
+  "codex",
+  "ollama",
+  "lm-studio",
+  "local-llm"
+ ],
+ "textHash": "e4da41df402ad04e737524f6edcdb602a41220de"
+}

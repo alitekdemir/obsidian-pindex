@@ -1,0 +1,85 @@
+{
+ "also": [
+  "integrations"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Run Claude Code agent sessions in a chat panel",
+  "Manage parallel conversation tabs and browse past sessions",
+  "Switch models, context size and permission modes",
+  "Attach the current note or other text and image files",
+  "Approve or deny tool requests inline and track plan usage"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Optional voice calls and dictation send audio to OpenAI or ElevenLabs with user-supplied keys; mobile access routes through the user's own computer over Tailscale; no telemetry. README notes users who installed it via BRAT should remove it from BRAT's list.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted Claude Code's agent capability inside Obsidian for people who don't want to use the terminal.",
+ "primary": "ai",
+ "problem": "Using Claude Code means working in a terminal, with no way to run its agent sessions against vault notes from inside Obsidian.",
+ "profiledAt": "2026-12-31",
+ "provider": "Particle AI",
+ "readmeHash": "6cfc3923a3d65aa08966ab052d786df956a7ff90",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Hyo runs Claude Code CLI as a background process and streams the conversation into Obsidian.",
+   "plugin": "Claude Code CLI",
+   "type": "integrates"
+  },
+  {
+   "evidence": "runs the tailscale CLI to make your computer reachable from your phone",
+   "plugin": "Tailscale",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Claude Code CLI",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Claude account (Pro, Max, Team or Enterprise)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "OpenAI API key",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "ElevenLabs API key",
+   "optional": true
+  },
+  {
+   "kind": "externalApp",
+   "name": "Tailscale",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Chat panel that runs the Claude Code CLI in the background, streaming agent conversations with tools, MCP servers and file attachments into Obsidian.",
+ "tags": [
+  "claude-code",
+  "claude",
+  "ai-agents",
+  "ai-chat",
+  "mcp",
+  "tailscale"
+ ],
+ "textHash": "e18a60fc23afb5d62ddfb2579faff6d52f3910ea"
+}

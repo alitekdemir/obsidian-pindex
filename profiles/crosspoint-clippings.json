@@ -1,0 +1,69 @@
+{
+ "also": [
+  "import"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Import highlights from a crosspoint-sync server",
+  "Create one note per book grouped by chapter",
+  "Incrementally sync highlight edits and deletions",
+  "Regenerate the managed clippings zone in notes",
+  "Resync all clippings ignoring cursors"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": null,
+ "extras": "Only the MD5 hash of the password (the KOSync auth key) is stored in data.json; that key is equivalent to a credential, so the vault should be kept private.",
+ "intent": "alternative",
+ "intentEvidence": "No Readwise, no third-party service.",
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "integrations",
+ "problem": "Highlights stored on a crosspoint-sync server are not available as notes in the vault.",
+ "profiledAt": "2026-12-16",
+ "provider": "Google",
+ "readmeHash": "74139c45e60106e8fbc07bb23dfecb0ccfcf2349",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "imports the highlights stored on a crosspoint-sync server into your vault",
+   "plugin": "crosspoint-sync",
+   "type": "integrates"
+  },
+  {
+   "evidence": "No Readwise, no third-party service.",
+   "plugin": "Readwise",
+   "type": "alternative"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "crosspoint-sync server",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "crosspoint-sync account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 5
+ },
+ "summary": "Obsidian plugin that imports highlights from a crosspoint-sync server into one note per book, grouped by chapter.",
+ "tags": [
+  "highlights",
+  "self-hosted",
+  "ebooks",
+  "reading",
+  "block-references"
+ ],
+ "textHash": "5a841652ee5f587827c9594cac9891d87fcb5b7b"
+}

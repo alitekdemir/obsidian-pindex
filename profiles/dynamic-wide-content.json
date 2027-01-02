@@ -1,0 +1,69 @@
+{
+ "also": [
+  "interface"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Widen wide Markdown tables, code blocks, Mermaid and PlantUML diagrams, images, embedded bases, and TaskNotes widgets",
+  "Add horizontal scrolling inside widened frames when content is too wide for the pane",
+  "Apply widening in Reading view and Live Preview",
+  "Keep table cells on one line to prevent wide tables becoming tall wrapped rows",
+  "Configure maximum wide width, viewport side margin, and per-block-type toggles"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid",
+   "Embeds",
+   "Bases",
+   "Live Preview"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a full-width layout plugin; only blocks wider than the reading column widen, and normal prose keeps its readable width.",
+ "extras": "Privacy: local UI plugin that does not read note content, contact network services, collect analytics, or write files. Content inside callouts and embedded notes keeps normal width and scrolls if it does not fit.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": "Readable line length is excellent for paragraphs, headings, lists, and normal notes, but painful for wide content such as pipeline tables, architecture diagrams, generated Mermaid and PlantUML output, and long code blocks.",
+ "primary": "appearance",
+ "problem": "Wide material gets squeezed, clipped, or forced into awkward wrapping by Obsidian's readable line length.",
+ "profiledAt": "2026-12-27",
+ "provider": "PrimeIntellect",
+ "readmeHash": "75ee6f06fe521f9af600175521f6b4188429fe9b",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Widen TaskNotes widgets: Allows TaskNotes relationship boards and widgets to break out of the normal reading column.",
+   "plugin": "TaskNotes",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Widen diagrams: Allows Mermaid and PlantUML diagrams to use a wider frame.",
+   "plugin": "PlantUML",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "plugin",
+   "name": "TaskNotes",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 3,
+  "focus": 5
+ },
+ "summary": "Widens wide tables, diagrams, images, and code blocks into scrollable frames while keeping normal note text at Obsidian's readable width.",
+ "tags": [
+  "code-blocks",
+  "mermaid",
+  "plantuml",
+  "tasknotes",
+  "live-preview"
+ ],
+ "textHash": "e0ca88ef38b2e9182a553befecf50fdfbefdc7be"
+}

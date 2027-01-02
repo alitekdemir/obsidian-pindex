@@ -1,0 +1,111 @@
+{
+ "also": [
+  "research",
+  "pdf"
+ ],
+ "audience": [
+  "academics",
+  "researchers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Sync Zotero libraries and annotations bidirectionally",
+  "Browse Zotero collections, items, and attachments",
+  "Read and annotate PDFs in-tab",
+  "Generate literature notes from templates",
+  "Run hygiene checks and citation discovery"
+ ],
+ "coreOverlap": {
+  "features": [],
+  "level": "none"
+ },
+ "disambiguation": "Not a standalone Zotero client; it is an Obsidian plugin that connects to a running Zotero desktop library.",
+ "extras": "Public Beta; README advises backing up the vault and Zotero library first. Local-first by default with zero cloud telemetry; remote Web API fallback is opt-in and stores the key in Obsidian SecretStorage.",
+ "intent": "alternative",
+ "intentEvidence": "with zero reliance on ZotLit, ZotFlow, Better BibTeX, or Zotero Cloud Storage.",
+ "lifecycle": "experimental",
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "Built as a zero-dependency, local-first Zotero sync plugin with no reliance on ZotLit, ZotFlow, Better BibTeX, or Zotero Cloud Storage.",
+ "primary": "integrations",
+ "problem": "Researchers need a local way to keep Zotero libraries, PDF annotations, and literature notes synchronized with Obsidian without relying on cloud storage or separate bridge plugins.",
+ "profiledAt": "2027-01-02",
+ "provider": "Particle AI",
+ "readmeHash": "b461d1b09d4edd3b7541efa7c12758af88cc876e",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "syncs directly with Zotero 7 / 8 / 10's official Local HTTP API",
+   "plugin": "Zotero",
+   "type": "integrates"
+  },
+  {
+   "evidence": "with zero reliance on ZotLit, ZotFlow, Better BibTeX, or Zotero Cloud Storage.",
+   "plugin": "ZotLit",
+   "type": "alternative"
+  },
+  {
+   "evidence": "with zero reliance on ZotLit, ZotFlow, Better BibTeX, or Zotero Cloud Storage.",
+   "plugin": "ZotFlow",
+   "type": "alternative"
+  },
+  {
+   "evidence": "with zero reliance on ZotLit, ZotFlow, Better BibTeX, or Zotero Cloud Storage.",
+   "plugin": "Better BibTeX",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Local Write Bridge (POST /aporia-atelier/sync-write, provided by Taxonomy Triage for Zotero 7–11)",
+   "plugin": "Taxonomy Triage for Zotero 7–11",
+   "type": "integrates"
+  },
+  {
+   "evidence": "shares sentinel-core.js byte-identically (cmp -s) with Library Sentinel for Zotero 7–11",
+   "plugin": "Library Sentinel for Zotero 7–11",
+   "type": "integrates"
+  },
+  {
+   "evidence": "Pulls the active 9-slot palette from Taxonomy Note-Taker (Layer 1) via window.__researcherSuiteRegistry",
+   "plugin": "Taxonomy Note-Taker",
+   "type": "integrates"
+  },
+  {
+   "evidence": "3-Way OpenAlex Living Frontier",
+   "plugin": "OpenAlex",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Zotero Desktop 7–11",
+   "optional": false
+  },
+  {
+   "kind": "plugin",
+   "name": "Taxonomy Triage for Zotero 7–11",
+   "optional": true
+  },
+  {
+   "kind": "apiKey",
+   "name": "Zotero Web API key",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 1
+ },
+ "summary": "Obsidian plugin that syncs Zotero libraries, annotations, and literature notes locally, with an in-tab PDF reader and research tools.",
+ "tags": [
+  "zotero",
+  "pdf-annotation",
+  "literature-notes",
+  "citations",
+  "annotations",
+  "two-way-sync",
+  "openalex",
+  "e-ink"
+ ],
+ "textHash": "91f098e22f2e85ed3334c8c9223edda07540e26e"
+}

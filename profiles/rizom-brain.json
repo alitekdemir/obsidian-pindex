@@ -1,0 +1,67 @@
+{
+ "also": [
+  "integrations",
+  "ai"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Sync notes, images, PDFs and EPUBs both ways with a Rizom brain",
+  "Mirror brain entries into the vault and flag files that are out of step",
+  "Keep both versions of a conflicting note and compare them side by side",
+  "Ask the brain questions and approve or decline changes it proposes",
+  "Create, reply to and resolve comment threads on selected text"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Sync"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not only an AI chat panel; its main job is syncing the vault with a Rizom brain.",
+ "extras": "Some features (related entries, asking the brain, comments, publishing) need a newer brain version (0.2.0-alpha.931 or later). Notes in custom folders and canvases are not synced, and Obsidian settings are not synced between devices. The app password is kept in Obsidian's secret storage; the plugin writes _obsidian/ and Conflicts/ in the vault. Licensed AGPL-3.0.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": null,
+ "primary": "syncing",
+ "problem": "Keeping a local vault in step with a Rizom brain without losing edits made in either place.",
+ "profiledAt": "2027-01-01",
+ "provider": "Particle AI",
+ "readmeHash": "b7884b3050a5ce9404a1857df5e28439170b36e5",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Notes and images go both ways between the vault and your brain.",
+   "plugin": "Rizom brain",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Rizom brain (version 0.2.0-alpha.769 or later, drive turned on)",
+   "optional": false
+  },
+  {
+   "kind": "account",
+   "name": "Rizom brain account",
+   "optional": false
+  }
+ ],
+ "scores": {
+  "docs": 4,
+  "focus": 3
+ },
+ "summary": "Two-way sync between an Obsidian vault and a Rizom brain, with conflict handling, comment threads, and an ask-your-brain panel.",
+ "tags": [
+  "two-way-sync",
+  "conflict-resolution",
+  "ai-chat",
+  "comments",
+  "epub"
+ ],
+ "textHash": "b60b5c8f2071ec9798bddf6f0569bfa95cd93bb0"
+}

@@ -1,0 +1,61 @@
+{
+ "also": [],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Schedule full and incremental vault backups with customizable rules",
+  "Back up to local folders, NAS, Alibaba Cloud OSS, or S3-compatible storage",
+  "Verify recovery points and restore old versions into new folders",
+  "Import and export backup plans, excluding sensitive credentials by default",
+  "Clean up expired backups with retention rules and grace periods"
+ ],
+ "coreOverlap": {
+  "features": [
+   "File recovery"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": "Not a sync tool despite the SnapVault family name; it only backs up, verifies, and restores recovery points, never syncing devices or merging conflicts.",
+ "extras": "Free and open source (MIT); optional Afdian coffee unlocks no features. S3-compatible storage is Beta—test on a non-critical bucket first. Backups are not end-to-end encrypted. Requires Obsidian 1.11.4+; detailed user guide lives in linked external docs.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "prime-intellect/intellect-4:free@v4",
+ "motivation": null,
+ "primary": "backup",
+ "problem": "Obsidian has no scheduled, versioned backups to local folders, NAS, or cloud object storage, leaving vault notes exposed to data loss.",
+ "profiledAt": "2027-01-02",
+ "provider": "PrimeIntellect",
+ "readmeHash": "73975aecfabc8535b3414d76450dcfde01d63e13",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "To keep multiple devices in step, use its family companion SnapVault Sync",
+   "plugin": "SnapVault Sync",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "apiKey",
+   "name": "Alibaba Cloud OSS AccessKey ID/Secret or S3 credentials",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "Scheduled backup plugin with full and incremental recovery points, verification, restore, and local/NAS/OSS/S3 destinations.",
+ "tags": [
+  "scheduling",
+  "version-history",
+  "nas",
+  "s3",
+  "secret-storage",
+  "android",
+  "ios"
+ ],
+ "textHash": "f2e8bbff09ef1c237680e5add658128cde3f6c1c"
+}

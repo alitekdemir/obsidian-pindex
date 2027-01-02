@@ -1,0 +1,93 @@
+{
+ "also": [
+  "search"
+ ],
+ "audience": [],
+ "basis": "readme",
+ "capabilities": [
+  "Chat with a local LLM about vault notes",
+  "Search notes with BM25 and grep and list the notes read",
+  "Read text from PDFs, canvases and images",
+  "Create, edit, move and delete notes after per-change approval",
+  "Save chat history and reusable prompt templates"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Search"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Requires Obsidian on Mac or Windows; no embeddings index, search runs over files on disk; chats are stored in .obsidian/private-ai/chats; includes a built-in review request pop-up; free and open source.",
+ "intent": "alternative",
+ "intentEvidence": "Private Local AI is built only for local models, so there is no cloud setting to switch on by mistake",
+ "lifecycle": null,
+ "model": "particle-ai/particle-1:free@v4",
+ "motivation": "The author wanted AI help on the notes people would least want to send to someone else's servers, such as journals, health notes and finances.",
+ "primary": "ai",
+ "problem": "Cloud AI plugins send note contents to third-party servers, so the notes people most want AI help with, such as journals, health notes and finances, stay out of reach.",
+ "profiledAt": "2026-12-28",
+ "provider": "Particle AI",
+ "readmeHash": "015211774d48ab20d4606b409c49543c446658e8",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Several popular Obsidian AI plugins, such as Copilot and Smart Connections, can also work with local models",
+   "plugin": "Copilot",
+   "type": "alternative"
+  },
+  {
+   "evidence": "Smart Connections builds its embeddings locally by default. Private Local AI is built only for local models",
+   "plugin": "Smart Connections",
+   "type": "alternative"
+  },
+  {
+   "evidence": "the model runs locally in LM Studio, Ollama, llama.cpp or Jan",
+   "plugin": "LM Studio",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the model runs locally in LM Studio, Ollama, llama.cpp or Jan",
+   "plugin": "Ollama",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the model runs locally in LM Studio, Ollama, llama.cpp or Jan",
+   "plugin": "llama.cpp",
+   "type": "integrates"
+  },
+  {
+   "evidence": "the model runs locally in LM Studio, Ollama, llama.cpp or Jan",
+   "plugin": "Jan",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [
+  {
+   "kind": "externalApp",
+   "name": "Local AI server (LM Studio, Ollama, llama.cpp or Jan)",
+   "optional": false
+  },
+  {
+   "kind": "apiKey",
+   "name": "Jan API key, if one is set in Jan",
+   "optional": true
+  }
+ ],
+ "scores": {
+  "docs": 5,
+  "focus": 4
+ },
+ "summary": "Offline chat plugin that runs a local LLM in LM Studio, Ollama, llama.cpp or Jan to search, read and edit vault notes.",
+ "tags": [
+  "ai-chat",
+  "local-llm",
+  "ollama",
+  "lm-studio",
+  "privacy",
+  "offline",
+  "mcp"
+ ],
+ "textHash": "8b7f06c66e3b664006d5a8177f4310cc487b479a"
+}

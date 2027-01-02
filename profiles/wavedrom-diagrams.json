@@ -1,0 +1,55 @@
+{
+ "also": [
+  "markdown"
+ ],
+ "audience": [
+  "developers"
+ ],
+ "basis": "readme",
+ "capabilities": [
+  "Render timing diagrams from wavedrom code blocks",
+  "Render logic gate schematics from assign blocks",
+  "Render register bit-field diagrams from reg blocks",
+  "Copy diagrams as SVG or PNG"
+ ],
+ "coreOverlap": {
+  "features": [
+   "Mermaid"
+  ],
+  "level": "partial"
+ },
+ "disambiguation": null,
+ "extras": "Works offline with no network requests. Source is parsed as JSON5 and never executed as JavaScript, so function calls or expressions are not supported. Disable other plugins that handle the wavedrom code block language to avoid conflicts.",
+ "intent": "new",
+ "intentEvidence": null,
+ "lifecycle": null,
+ "model": "meta/muse-ember-1.1:free@v4",
+ "motivation": null,
+ "primary": "visualization",
+ "problem": "Obsidian does not render wavedrom code blocks as timing, logic, or register diagrams.",
+ "profiledAt": "2026-12-09",
+ "provider": "Google",
+ "readmeHash": "2dc6396818e3b2b77818d122eb6462f91b615030",
+ "readmeSource": "README.md",
+ "relations": [
+  {
+   "evidence": "Layout is done by the official WaveDrom engine (v3.11), so diagrams look the same as in WaveDrom.",
+   "plugin": "WaveDrom",
+   "type": "integrates"
+  }
+ ],
+ "replacedBy": null,
+ "requires": [],
+ "scores": {
+  "docs": 5,
+  "focus": 5
+ },
+ "summary": "WaveDrom diagram renderer that renders timing, logic, and register diagrams from wavedrom code blocks.",
+ "tags": [
+  "diagrams",
+  "svg",
+  "code-blocks",
+  "offline"
+ ],
+ "textHash": "eef59b386b45b9352653fb1c91e8a796eb578772"
+}
